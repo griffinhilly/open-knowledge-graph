@@ -1,0 +1,231 @@
+{
+ "title": "Subsets and supersets",
+ "intro": "You are learning when one set lies inside another, and how to write that with signs.",
+ "errors": {
+  "takes-the-element-for-a-set": {
+   "means": "An element and the set that holds it are different things.",
+   "next": "Look for a pair of braces around it."
+  },
+  "turns-the-inclusion-around": {
+   "means": "The sign ⊆ opens toward the larger set.",
+   "next": "Ask which set must have all the elements of the other."
+  },
+  "one-common-element-is-enough": {
+   "means": "One shared element is not enough.",
+   "next": "Go through the first set, one element at a time."
+  },
+  "leaves-out-the-set-itself": {
+   "means": "A subset may be equal to the set, but a proper subset may not.",
+   "next": "Ask whether any element is missing."
+  },
+  "leaves-out-the-empty-set": {
+   "means": "The empty set has nothing that could be missing.",
+   "next": "Try to name an element of ∅ that is not in the set."
+  },
+  "goes-by-the-size": {
+   "means": "A smaller set can still hold something else.",
+   "next": "Check whether its elements are in the other set."
+  },
+  "goes-by-the-order": {
+   "means": "Order and repeats change nothing about a set.",
+   "next": "Ask if anything is in one and not in the other."
+  },
+  "counts-the-elements-only": {
+   "means": "You counted the elements, but the subsets were asked.",
+   "next": "Write the subsets down, beginning with ∅."
+  },
+  "finds-a-gap-that-is-not-there": {
+   "means": "No element is missing here.",
+   "next": "Try to name the missing element."
+  },
+  "goes-by-the-look": {
+   "means": "Commas separate elements, so the look of the digits can mislead.",
+   "next": "Count the elements of each set."
+  },
+  "counts-the-set-itself": {
+   "means": "A proper subset is not equal to the set.",
+   "next": "Find the whole set in your list and leave it out."
+  },
+  "adds-instead-of-doubling": {
+   "means": "Each old subset gives two new ones.",
+   "next": "Write the 4 subsets of {a, b}, then add c to each."
+  },
+  "goes-both-ways-without-reason": {
+   "means": "One direction is told, but the other is not.",
+   "next": "Ask if every one of the second kind is also of the first."
+  },
+  "finds-no-conclusion": {
+   "means": "One direction does work here.",
+   "next": "Ask whether x could be in A and not in B."
+  },
+  "leaves-out-the-difference": {
+   "means": "A proper subset must leave something out.",
+   "next": "Find what A does not hold."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every case.",
+   "next": "Try a case that looks quite different."
+  }
+ },
+ "tasks": {
+  "true-or-false-with-signs": {
+   "title": "True or false?",
+   "about": "This checks that you can read the signs for elements and subsets."
+  },
+  "claims-about-sets": {
+   "title": "Claims about sets",
+   "about": "This checks that you can count subsets and test claims about sets."
+  },
+  "every-choice": {
+   "title": "Every choice",
+   "materials": "paper and a pencil",
+   "setup": "Three things:\n{t}.\nYou may take any of them, all of them or none.",
+   "say": "1. Write every possible choice as a set in braces. Keep a plan: none, one, two, three.\n2. How many are there? Check: 8.\n3. Which one is ∅, and which is the whole set? Are both subsets?\n4. A fourth thing comes in: {f}. Do not start again. How can your list help? Check: {h}.\n5. How many subsets has a set of 5 elements? Check: 32.\n6. Explain to someone why the number doubles each time.",
+   "watch": [
+    {
+     "see": "If ∅ or the whole set is missing:",
+     "means": "Taking none or all may not feel like a choice.",
+     "next": "Ask whether taking nothing is allowed."
+    },
+    {
+     "see": "If one set appears twice in another order:",
+     "means": "A set has no order.",
+     "next": "Cross out what has the same elements."
+    },
+    {
+     "see": "If your reason is only “2 times 2 times 2”:",
+     "means": "That is right, but say what the 2 stands for.",
+     "next": "Say for each thing that it is taken or not."
+    }
+   ]
+  },
+  "one-inside-the-other": {
+   "title": "One inside another",
+   "materials": "paper and a pencil",
+   "setup": "Three sets:\n{a}\n{b}\n{c}",
+   "say": "1. Which set lies inside which? Write it with ⊆. Check: {o}.\n2. Draw three closed curves, one inside the next.\n3. Put one example in each region: {e}.\n4. Is there a region that must stay empty?\n5. Read your drawing aloud with “every”. Turn one around and show it is false: {f}.\n6. Find three sets of your own, one inside another.",
+   "watch": [
+    {
+     "see": "If your curves lie side by side or cross:",
+     "means": "That says something is in one and not the other.",
+     "next": "Name such a thing, or move the curve inside."
+    },
+    {
+     "see": "If you draw the “over 100” set outside, since 100 is larger:",
+     "means": "A harder condition is met by fewer numbers.",
+     "next": "Check whether 150 is over 10 too."
+    },
+    {
+     "see": "If your middle example also fits the inner set:",
+     "means": "Then it belongs farther in.",
+     "next": "Find a rectangle that is no square."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sets.i1": "Which number can x be, other than 1 or 2? Tap one. Then tap the check mark.",
+  "sets.i1.why": "The number x must be in {1, 2, 5}.",
+  "sets.i2": "How many subsets does it have? Tap one. Then tap the check mark.",
+  "sets.i2.why": "The subsets are ∅, {red}, {blue} and {red, blue}.",
+  "sets.i3": "How many subsets does it have? Tap one. Then tap the check mark.",
+  "sets.i3.why": "There is 1 with none, 3 with one, 3 with two, 1 with all.",
+  "sets.i4": "How many proper subsets does it have? Tap one. Then tap the check mark.",
+  "sets.i4.why": "Take all 8 subsets except the set itself.",
+  "sets.i5": "How many subsets are there now? Tap one. Then tap the check mark.",
+  "sets.i5.why": "Each old subset can stay as it is or take the new element along.",
+  "sets.i6": "Which one says the same with sets? Tap one. Then tap the check mark.",
+  "sets.i6.why": "Every rose is in the set of flowers. There are other flowers too.",
+  "sets.i7": "Does it follow that the set of birds is a subset of the set of swimmers? Tap one. Then tap the check mark.",
+  "sets.i7.why": "“Some” is too little for ⊆.",
+  "sets.i8": "What follows? Tap one. Then tap the check mark.",
+  "sets.i8.why": "Whatever is in A is in B, and so it is in C.",
+  "sets.i9": "What follows? Tap one. Then tap the check mark.",
+  "sets.i9.why": "Neither set has an element that the other one lacks.",
+  "sets.i10": "What follows? Tap one. Then tap the check mark.",
+  "sets.i10.why": "If x were in A, it would have to be in B.",
+  "sets.i11": "What follows about A? Tap one. Then tap the check mark.",
+  "sets.i11.why": "The set B may hold more than A, but it need not.",
+  "sets.i12": "Which pair shows that she is wrong? Tap one. Then tap the check mark.",
+  "sets.i12.why": "A is smaller, but 9 is not in B.",
+  "sets.i13": "Which set shows that he is wrong? Tap one. Then tap the check mark.",
+  "sets.i13.why": "The set ∅ has only itself, while {1} has the proper subset ∅.",
+  "sets.i14": "What is the best answer? Tap one. Then tap the check mark.",
+  "sets.i14.why": "To break ⊆ you need an element of ∅ that is not in A. There is none.",
+  "sets.i15": "Which set is a superset of A? Tap one. Then tap the check mark.",
+  "sets.i15.why": "A superset must hold 2, 4, 6 and 8. The even numbers from 3 to 10 lack the 2.",
+  "sets.i16": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sets.i16.why": "Write {3} ⊆ {1, 2, 3} or 3 ∈ {1, 2, 3}.",
+  "sets.i17": "What is missing? Tap one. Then tap the check mark.",
+  "sets.i17.why": "The set {2, 1} is the same set as {1, 2}.",
+  "sets.i18": "What is true? Tap one. Then tap the check mark.",
+  "sets.i18.why": "Every multiple of 6 is a multiple of 3. But 9 is not a multiple of 6.",
+  "sets.i19": "What is true? Tap one. Then tap the check mark.",
+  "sets.i19.why": "The number 12 is in both, but 4 is only in X and 6 only in Y.",
+  "sets.i20": "Which one is certain? Tap one. Then tap the check mark.",
+  "sets.i20.why": "The club is a subset of the 7th grade. It may even be the whole grade.",
+  "sets.i21": "How many different pizzas can you order? Tap one. Then tap the check mark.",
+  "sets.i21.why": "Each choice is a subset of the three toppings, and the plain pizza is ∅.",
+  "sets.i22": "Which set is it? Tap one. Then tap the check mark.",
+  "sets.i22.why": "Its only subset is itself. A set with one element already has two.",
+  "sets.i23": "Which one can A not be? Tap one. Then tap the check mark.",
+  "sets.i23.why": "The number 3 is missing there.",
+  "sets.i24": "Which set is A? Tap one. Then tap the check mark.",
+  "sets.i24.why": "It must leave something out, and only 2 can be left out.",
+  "sub": "Is the statement true or false? Tap one. Then tap the check mark.",
+  "sub.r1": "Both 1 and 2 are in the second set.",
+  "sub.r2": "The only element of {4} is 4, and 4 is in the second set.",
+  "sub.r3": "The number 4 is one of the elements.",
+  "sub.r4": "No element is missing. A set is a subset of itself.",
+  "sub.r5": "The set ∅ has no element that could be missing.",
+  "sub.r6": "Every set is a subset of itself, the empty one too.",
+  "sub.r7": "Both sets have the same elements. The order means nothing.",
+  "sub.r8": "The first set holds 2 and 4, so it is a superset.",
+  "sub.r9": "Both a and e are in the second set.",
+  "sub.r10": "Both 10 and 20 are even.",
+  "sub.r11": "Every square has four right angles, so it is a rectangle.",
+  "sub.r12": "The number 9 is odd, so it is an element.",
+  "sub.r13": "Both 2 and 4 are there, and 6 is one more.",
+  "sub.r14": "Whatever is over 10 is also over 5.",
+  "sub.r15": "Writing 6 twice adds nothing. Both sets have 6 and 8.",
+  "sub.r16": "The number 5 is missing in the second set.",
+  "sub.r17": "Here 3 is an element, so write 3 ∈ {1, 2, 3} or {3} ⊆ {1, 2, 3}.",
+  "sub.r18": "The elements are 1, 2 and 3. The set {2} is not one of them.",
+  "sub.r19": "The numbers 1 and 3 are missing in the second set.",
+  "sub.r20": "The set {7} is small, but 7 is not in the second set.",
+  "sub.r21": "Both sets are equal. A proper subset must leave something out.",
+  "sub.r22": "The elements are 1 and 2. The set ∅ is a subset here, not an element.",
+  "sub.r23": "The empty set has no elements, not even zero.",
+  "sub.r24": "A long, narrow rectangle is not a square.",
+  "sub.r25": "The number 3 is odd.",
+  "sub.r26": "The letter c is missing in the first set.",
+  "sub.r27": "A penguin is a bird and cannot fly.",
+  "sub.r28": "The second set has one element, the number 12.",
+  "sub.r29": "The set {0} has the element 0, and ∅ has none.",
+  "sub.r30": "The number 7 is over 5, but not over 10.",
+  "sets.i25": "How many of its subsets have a as an element? Tap one. Then tap the check mark.",
+  "sets.i25.why": "They are {a}, {a, b}, {a, c} and {a, b, c}.",
+  "sets.i26": "Which pair shows that he is wrong? Tap one. Then tap the check mark.",
+  "sets.i26.why": "The number 1 is missing in B, and 3 is missing in A. So neither is a subset.",
+  "sets.i27": "What do you know about B? Tap one. Then tap the check mark.",
+  "sets.i27.why": "All 5 are in B too. B can be equal to A or hold more.",
+  "sets.i28": "How many different sets can A be? Tap one. Then tap the check mark.",
+  "sets.i28.why": "Only 3 and 4 are free, and each is in or out: 2 × 2 = 4.",
+  "sets.i29": "Which pair shows that she is wrong? Tap one. Then tap the check mark.",
+  "sets.i29.why": "Both have the same elements, so each is a subset of the other.",
+  "sets.i30": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sets.i30.why": "The sign ⊆ tells one direction only. A long, narrow rectangle is not a square."
+ }
+}

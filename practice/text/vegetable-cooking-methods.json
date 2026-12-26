@@ -1,0 +1,182 @@
+{
+ "title": "Ways to cook vegetables",
+ "intro": "You are learning how water and heat change a vegetable, so you can pick a way for the bite you want.",
+ "errors": {
+  "water-forgotten": {
+   "means": "Water may not be on the list of the recipe.",
+   "next": "Ask yourself: does water come in, stay or leave?"
+  },
+  "one-best-way": {
+   "means": "Somebody praised one way, so it may seem the best.",
+   "next": "Ask yourself: best for what: bite, color, taste or time?"
+  },
+  "pieces-unlike": {
+   "means": "One tray looks like one dish.",
+   "next": "Ask yourself: which piece is hardest, and which is smallest?"
+  },
+  "loses-count-of-time": {
+   "means": "The pot is off, so the job may seem done.",
+   "next": "Ask yourself: how long is it still hot, or already warm?"
+  },
+  "raw-always-better": {
+   "means": "People say that heat destroys vitamins.",
+   "next": "Ask yourself: which plant, and what does heat do for it?"
+  }
+ },
+ "tasks": {
+  "what-you-will-get": {
+   "title": "What will you get?",
+   "about": "This checks that you can predict look and bite from the way of cooking."
+  },
+  "choose-a-way": {
+   "title": "Choose a way",
+   "about": "This checks that you can choose a way of cooking for a goal and explain it."
+  },
+  "one-plant-four-ways": {
+   "title": "One plant, four ways",
+   "materials": "Paper and a pencil",
+   "setup": "The plant:\n{veg}",
+   "say": "Draw four plates.\nBeside each, write: does water come in, stay or leave?\nHow long does it cook, and what are the bite and color?\nName a dish from any kitchen for each.\nWhich one would you ask a grown-up to cook this week? What can you do: washing, tearing, timing?\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If all four plates are the same color:",
+     "means": "Look at heat and water again.",
+     "next": "Which one can brown?"
+    },
+    {
+     "see": "If you ranked them from healthy to unhealthy:",
+     "means": "Each has its place.",
+     "next": "Rank by crispness or by minutes."
+    },
+    {
+     "see": "If you wrote where the water goes:",
+     "means": "You can now predict new dishes.",
+     "next": "Try it on eggplant."
+    },
+    {
+     "see": "If you planned to try all four alone:",
+     "means": "Boiling water, steam and trays are hot.",
+     "next": "Pick one and cook it with a grown-up."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "cabbage": "Cabbage.",
+    "raw slaw: crisp; blanched rolls: supple; braised: soft and sweet; browned in a pan: nutty": "Raw slaw: crisp.\nBlanched rolls: supple.\nBraised: soft and sweet.\nBrowned in a pan: nutty.",
+    "carrots": "Carrots.",
+    "raw sticks: crunchy; steamed: bright; roasted: sweet with dark edges; in soup: soft, thickens it": "Raw sticks: crunchy.\nSteamed: bright.\nRoasted: sweet with dark edges.\nIn soup: soft, thickens it.",
+    "cauliflower": "Cauliflower.",
+    "raw with dip: crisp; steamed: mild; roasted: brown and nutty; mashed: soft": "Raw with dip: crisp.\nSteamed: mild.\nRoasted: brown and nutty.\nMashed: soft.",
+    "green beans": "Green beans.",
+    "blanched and cold: bright; stir-fried: blistered; stewed with tomato: soft; steamed: mild; not raw in large amounts": "Blanched and cold: bright.\nStir-fried: blistered.\nStewed with tomato: soft.\nSteamed: mild.\nNot raw in large amounts."
+   }
+  },
+  "tray-plan": {
+   "title": "Tray plan",
+   "materials": "Paper and a pencil",
+   "setup": "The tray:\n{tray}",
+   "say": "Count back for each one.\nDraw the tray. Where are the gaps, and where do late ones go?\nOr cut the hard ones smaller. Which times change?\nWrite a grown-up’s name beside the oven door and the hot tray.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If everything goes in at once:",
+     "means": "Some will burn while others are hard.",
+     "next": "Start with the longest time."
+    },
+    {
+     "see": "If the drawing has no gaps:",
+     "means": "Water cannot get away.",
+     "next": "Take a second tray or cook less."
+    },
+    {
+     "see": "If you gave the hot tray to yourself:",
+     "means": "Trays burn hands and drip oil.",
+     "next": "You call the time, a grown-up opens the door."
+    },
+    {
+     "see": "If you changed the size in place of the time:",
+     "means": "That is another good way.",
+     "next": "Say how small the hard ones must be."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "sweet potato 35 min, onion 30, broccoli 18, ready at 6:30, oven heats 15 min": "Sweet potato 35 min, onion 30, broccoli 18, ready at 6:30, oven heats 15 min.",
+    "oven 5:40; sweet potato 5:55; onion 6:00; broccoli 6:12": "Oven 5:40.\nSweet potato 5:55.\nOnion 6:00.\nBroccoli 6:12.",
+    "potatoes 45 min, carrots 35, zucchini 15, ready at 7:00, oven heats 15 min": "Potatoes 45 min, carrots 35, zucchini 15, ready at 7:00, oven heats 15 min.",
+    "oven 6:00; potatoes 6:15; carrots 6:25; zucchini 6:45": "Oven 6:00.\nPotatoes 6:15.\nCarrots 6:25.\nZucchini 6:45.",
+    "beets in cubes 40 min, cauliflower 30, cherry tomatoes 12, ready at 12:30, oven heats 15 min": "Beets in cubes 40 min, cauliflower 30, cherry tomatoes 12, ready at 12:30, oven heats 15 min.",
+    "oven 11:35; beets 11:50; cauliflower 12:00; tomatoes 12:18": "Oven 11:35.\nBeets 11:50.\nCauliflower 12:00.\nTomatoes 12:18.",
+    "squash 40 min, brussels sprouts 25, peppers 20, ready at 5:45, oven heats 15 min": "Squash 40 min, brussels sprouts 25, peppers 20, ready at 5:45, oven heats 15 min.",
+    "oven 4:50; squash 5:05; brussels sprouts 5:20; peppers 5:25": "Oven 4:50.\nSquash 5:05.\nBrussels sprouts 5:20.\nPeppers 5:25."
+   }
+  }
+ },
+ "lines": {
+  "get": "What will it be like? Tap one. Then tap the check mark.",
+  "get.c": "Dry heat and space let water leave, so it browns.",
+  "get.g": "Hot and short, then cold or served at once.",
+  "get.s": "Time and moisture loosen the walls of the plant.",
+  "get.l": "Water stayed around it, or the heat was too low.",
+  "get.w1": "It goes on cooking in the hot water and turns gray-green.",
+  "way.i1": "What will happen? Tap one. Then tap the check mark.",
+  "way.i1.why": "Cut alike, or put the thick ones in earlier.",
+  "way.i2": "What is the plan? Tap one. Then tap the check mark.",
+  "way.i2.why": "Both are ready at the end.",
+  "way.i3": "Why the ice water? Tap one. Then tap the check mark.",
+  "way.i3.why": "Without it they go on cooking in their own heat.",
+  "way.i4": "What may you say? Tap one. Then tap the check mark.",
+  "way.i4.why": "The vitamin goes into the water; in a soup you eat it with the broth.",
+  "way.i5": "What does that show? Tap one. Then tap the check mark.",
+  "way.i5.why": "It depends on the plant and on what you look at.",
+  "way.i6": "What is right? Tap one. Then tap the check mark.",
+  "way.i6.why": "Dry beans have to boil hard on the stove, by a grown-up; canned ones are ready.",
+  "way.i7": "Why? Tap one. Then tap the check mark.",
+  "way.i7.why": "Salted and pressed, or roasted with a brushed-on film, it takes less.",
+  "way.i8": "What was the likely cause? Tap one. Then tap the check mark.",
+  "way.i8.why": "Water has to leave each leaf.",
+  "way.i9": "How long do they need? Tap one. Then tap the check mark.",
+  "way.i9.why": "Before freezing they were dipped in boiling water.",
+  "way.i10": "What helps? Tap one. Then tap the check mark.",
+  "way.i10.why": "Heat is not the same everywhere; one tray at a time is another way.",
+  "way.i11": "What is better? Tap one. Then tap the check mark.",
+  "way.i11.why": "The outside was faster than the inside.",
+  "way.i12": "What about the carrots? Tap one. Then tap the check mark.",
+  "way.i12.why": "Cooked vegetables are kept hot, or go into the cold within 2 hours, 1 hour if it is hotter than 90°F.",
+  "way.i13": "Which dish browns there? Tap one. Then tap the check mark.",
+  "way.i13.why": "Browning needs dry heat, not an oven.",
+  "way.i14": "Which way gives three different dinners? Tap one. Then tap the check mark.",
+  "way.i14.why": "The way of cooking changes a cheap thing more than any spice.",
+  "way.i15": "How long for 2 pounds, two layers? Tap one. Then tap the check mark.",
+  "way.i15.why": "Steam reaches the inner ones later; test one bean.",
+  "way.i16": "What happened? Tap one. Then tap the check mark.",
+  "way.i16.why": "Buy more than it looks like you need.",
+  "way.i17": "What may help? Tap one. Then tap the check mark.",
+  "way.i17.why": "Bite and sweetness change; and nobody has to like everything.",
+  "way.i18": "Why? Tap one. Then tap the check mark.",
+  "way.i18.why": "The middle of a cube is close to the outside.",
+  "way.i19": "What for? Tap one. Then tap the check mark.",
+  "way.i19.why": "The beads are wiped off, and then it needs no more salt.",
+  "way.i20": "What is the difference to boiling? Tap one. Then tap the check mark.",
+  "way.i20.why": "And they are not bumped about.",
+  "way.i21": "Who does it, and how? Tap one. Then tap the check mark.",
+  "way.i21.why": "Steam burns like boiling water; you keep 3 feet (1 meter) away.",
+  "way.i22": "What is that for? Tap one. Then tap the check mark.",
+  "way.i22.why": "It belongs outdoors or at a stove with a grown-up.",
+  "way.i23": "How does the cook know the middle? Tap one. Then tap the check mark.",
+  "way.i23.why": "Look for color outside and test the middle with a fork.",
+  "way.i24": "What will be missing? Tap one. Then tap the check mark.",
+  "way.i24.why": "Browning needs strong dry heat. At low heat they get soft and stay pale.",
+  "way.i25": "What about the vitamin C that went into the water? Tap one. Then tap the check mark.",
+  "way.i25.why": "Some is destroyed by heat. What has only moved into the water is still in the bowl.",
+  "way.i26": "How do both get done together? Tap one. Then tap the check mark.",
+  "way.i26.why": "Heat needs longer to reach the middle of a thick piece.",
+  "way.i27": "What is a good plan? Tap one. Then tap the check mark.",
+  "way.i27.why": "Each pound needs its own tray, or the beans steam and stay pale.",
+  "way.i28": "When do the peppers go in? Tap one. Then tap the check mark.",
+  "way.i28.why": "The potatoes end at 6:05, and 20 minutes before that is 5:45.",
+  "way.i29": "What will come out? Tap one. Then tap the check mark.",
+  "way.i29.why": "While water is in the pan, the heat goes into making steam.",
+  "way.i30": "What is a fair answer? Tap one. Then tap the check mark.",
+  "way.i30.why": "Each way has its strong side, and changing makes meals less dull."
+ }
+}

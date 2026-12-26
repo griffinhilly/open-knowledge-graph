@@ -30,7 +30,7 @@
  "errors": {
   "facts-overlooked": {
    "looks": "takes a dispute about facts for one about words or values",
-   "suggests": "may think that every moral dispute is about values",
+   "suggests": "may think that every moral dispute is about values or words",
    "next": "ask: is there something that they could look up, count or test?"
   },
   "word-overlooked": {
@@ -57,6 +57,11 @@
    "looks": "misjudges whether the news has to do with the dispute",
    "suggests": "any news on the subject may look important",
    "next": "ask: which sentence of the two does this news make true or false?"
+  },
+  "words-end-it-all": {
+   "looks": "takes a dispute about values for one about words",
+   "suggests": "may think that a dispute ends once the words are clear",
+   "next": "ask: suppose they agreed on all the words. Would they still differ?"
   }
  },
  "tasks": [
@@ -276,7 +281,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -284,7 +289,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -292,7 +297,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -300,7 +305,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -308,7 +313,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -316,7 +321,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -324,7 +329,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -332,7 +337,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -340,7 +345,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -348,7 +353,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -356,7 +361,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      },
      {
@@ -364,7 +369,7 @@
       "g": "v",
       "e": {
        "f": "value-overlooked",
-       "w": "value-overlooked"
+       "w": "words-end-it-all"
       }
      }
     ]

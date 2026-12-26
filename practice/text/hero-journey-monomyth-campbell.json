@@ -1,0 +1,167 @@
+{
+ "title": "The hero’s journey",
+ "intro": "You are learning a theory about hero stories, Joseph Campbell’s, and its critics. You will test it against heroes and count honestly.",
+ "errors": {
+  "picks-stage-d": {
+   "means": "The hero may already be far from the known world.",
+   "next": "Look for home, a call or a first step."
+  },
+  "picks-stage-i": {
+   "means": "The prize may be won already, or the hero may not have left yet.",
+   "next": "Ask: is there something to pass here?"
+  },
+  "picks-stage-r": {
+   "means": "The main thing may not be won yet.",
+   "next": "Ask whether the hero is on the way back or bringing something home."
+  },
+  "picks-objection-p": {
+   "means": "No case may have been put aside here.",
+   "next": "Ask what happened to the other stories."
+  },
+  "picks-objection-m": {
+   "means": "The speaker may not be leaving women out here.",
+   "next": "Ask: who is allowed to be the hero here?"
+  },
+  "picks-objection-c": {
+   "means": "The story’s own setting may not be the point here.",
+   "next": "Ask: what would the tellers miss?"
+  },
+  "picks-objection-f": {
+   "means": "The use may claim more than was looked at.",
+   "next": "Look for “all”, “only”, “just” or a case that is left out."
+  }
+ },
+ "tasks": {
+  "leave-tested-return": {
+   "title": "Leave, be tested, return",
+   "about": "This checks that you can place a scene into one of Campbell’s three parts."
+  },
+  "which-objection": {
+   "title": "Which objection?",
+   "about": "This checks that you can match a use of the pattern with what a critic would say."
+  },
+  "test-one-hero": {
+   "title": "Test one hero",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The hero: {h}\nThe story, in short:\n{s}.",
+   "say": "Make three columns: departure, tests, return. Departure means leaving home. Write under each what fits, and “missing” where nothing fits. Do not stretch a word to fill a gap. Then compare:\n“{k}.”\nWrite what the pattern helped you to see and what it made you overlook.",
+   "watch": [
+    {
+     "see": "If you found something for every column:",
+     "means": "You may have stretched a word.",
+     "next": "Ask whether a friend would accept it without your help."
+    },
+    {
+     "see": "If you want to change the story so that it fits:",
+     "means": "The pattern has become a rule.",
+     "next": "Go back to what is told."
+    },
+    {
+     "see": "If you think a story without the pattern is worse:",
+     "means": "That does not follow.",
+     "next": "Write what is good about it as it is."
+    }
+   ]
+  },
+  "write-against-the-plan": {
+   "title": "Write against the plan",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Break this part of the pattern: {b}.\nA beginning: {i}.",
+   "say": "Write your plan in six lines. Here is a hint: {h}. Then write one scene of 120 words. Under it, say which part of Campbell’s pattern is missing and what holds the story together instead. Would Campbell say “that is no hero story”? Answer him in two sentences.",
+   "watch": [
+    {
+     "see": "If the story has a journey after all:",
+     "means": "The pattern is a strong habit.",
+     "next": "Ask what happens if everybody stays in the room."
+    },
+    {
+     "see": "If nothing is at stake:",
+     "means": "A story without the pattern still needs a question.",
+     "next": "Write what somebody could lose."
+    },
+    {
+     "see": "If it is good, and you cannot say why:",
+     "means": "Something makes you want to read on, and it holds the story together.",
+     "next": "Write what you want to know while you read."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stage": "In which part of Campbell’s pattern would this scene stand?",
+  "stage.d": "The hero is still at home or just leaving it.",
+  "stage.i": "The hero is in the other world and has to pass something.",
+  "stage.r": "The prize is won, and the way home begins or ends.",
+  "stage.w1": "The call reaches him at home.",
+  "stage.w2": "Campbell calls this refusing the call.",
+  "stage.w3": "The helper’s gift comes at the start.",
+  "stage.w4": "He steps over the first threshold.",
+  "stage.w5": "The usual world gets a crack.",
+  "stage.w6": "He is just leaving the world he knows.",
+  "stage.w7": "Somebody takes on the task.",
+  "stage.w8": "This is the door, not yet the other side.",
+  "stage.w9": "She is preparing to leave.",
+  "stage.w10": "The news gives her a reason to set out.",
+  "stage.w11": "A chain of tests, far from home.",
+  "stage.w12": "The great test in the middle.",
+  "stage.w13": "One of the tasks that she has to pass.",
+  "stage.w14": "A temptation to forget the goal.",
+  "stage.w15": "A new test, harder than the last.",
+  "stage.w16": "The hardest meeting stands at the center.",
+  "stage.w17": "Need tests the friendship.",
+  "stage.w18": "The prize is near but not won.",
+  "stage.w19": "A lost test belongs to the road as well.",
+  "stage.w20": "The giant must be passed before the way goes on.",
+  "stage.w21": "The prize is won; now comes the flight.",
+  "stage.w22": "The gain goes to those who need it.",
+  "stage.w23": "She might have refused to go back.",
+  "stage.w24": "It is hard to bring the news home.",
+  "stage.w25": "Rescue from outside, after the deed.",
+  "stage.w26": "The threshold again, from the other side.",
+  "stage.w27": "The gain is shared with all.",
+  "stage.w28": "He is at home in two worlds.",
+  "stage.w29": "Home has something from the journey.",
+  "stage.w30": "She is on the run, and home is near.",
+  "objection": "What would a critic say to this use of Campbell’s pattern?",
+  "objection.p": "Cases that do not fit were left out.",
+  "objection.m": "Women are left out or only stand by the road.",
+  "objection.c": "Place, language and use of the story are cut away.",
+  "objection.f": "It says what was looked at and claims no more.",
+  "objection.w1": "What does not fit is called incomplete.",
+  "objection.w2": "Three Greek heroes stand for the whole world.",
+  "objection.w3": "Four versions are thrown away.",
+  "objection.w4": "The teacher chose the fitting films.",
+  "objection.w5": "The rule shuts out every counterexample.",
+  "objection.w6": "The part that does not fit is hidden.",
+  "objection.w7": "He knows of others and says so only by the way.",
+  "objection.w8": "The choice was made before the proof.",
+  "objection.w9": "Unwelcome cases are called bad.",
+  "objection.w10": "She has no road of her own.",
+  "objection.w11": "Her deeds do not count.",
+  "objection.w12": "Half of all listeners are missing.",
+  "objection.w13": "The male tale is made the standard.",
+  "objection.w14": "She plans, waits and tests; that is passed over.",
+  "objection.w15": "The pattern stays cut to the man’s measure.",
+  "objection.w16": "Women are only stations.",
+  "objection.w17": "Their own tales are not even heard.",
+  "objection.w18": "Her place is fixed beside the road.",
+  "objection.w19": "The use of the song is thrown away.",
+  "objection.w20": "For the tellers these names are the story.",
+  "objection.w21": "Words that matter to the tellers are ignored.",
+  "objection.w22": "He corrects the people whose story it is.",
+  "objection.w23": "What is special here, acting together, is lost.",
+  "objection.w24": "A rule of the tellers is brushed aside.",
+  "objection.w25": "The critics speak of a soup without local flavor.",
+  "objection.w26": "The warning disappears in the pattern.",
+  "objection.w27": "Without its dance nobody knows what it does.",
+  "objection.w28": "The four are counted as well.",
+  "objection.w29": "There is a source for the link.",
+  "objection.w30": "The gap is used as a finding.",
+  "objection.w31": "The claim has an owner and an answer.",
+  "objection.w32": "The claim is as large as the evidence.",
+  "objection.w33": "The use comes first.",
+  "objection.w34": "The counterexample is allowed to count.",
+  "objection.w35": "One stage is honestly crossed out.",
+  "objection.w36": "Plan and law are kept apart."
+ }
+}

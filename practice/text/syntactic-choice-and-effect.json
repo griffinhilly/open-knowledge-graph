@@ -25,6 +25,14 @@
   "sees-a-doer-that-is-not-there": {
    "means": "No doer is named here. “By” can also tell a time, a place or a way.",
    "next": "Ask whether a person, an animal or a force acts."
+  },
+  "takes-the-front-for-the-doer": {
+   "means": "Other words stand in front here. You may have taken them for the doer.",
+   "next": "Find the verb and ask who or what does it."
+  },
+  "overlooks-the-doer-in-front": {
+   "means": "The doer stands right in front here. You may have looked for it at the end.",
+   "next": "Find the verb and ask who or what does it."
   }
  },
  "tasks": {

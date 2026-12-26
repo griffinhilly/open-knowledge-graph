@@ -1,0 +1,862 @@
+{
+ "topic": "meat-resting-and-carryover-temperature",
+ "learner": "self",
+ "understand": {
+  "heat": "after the heat is off, heat goes on moving from the hot outside to the cooler middle: carryover cooking",
+  "size": "thick pieces rise more, thin ones hardly at all; then all cool down",
+  "count": "the safe number is read on the heat; the later rise never counts for safety: poultry, also ground, 165°F (74°C); ground beef and pork 160°F (71°C); whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "rest": "for whole cuts the 3 minutes are part of the safety rule",
+  "juice": "after a rest less juice runs onto the board; testers do not agree whether the meat tastes juicier",
+  "cover": "a tight cover traps steam and softens the crust"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "says what the grown-up does next from kind, number and minutes"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what happens to heat and juice in the resting minutes"
+  },
+  "table": {
+   "claim": "transfer",
+   "does": "reads a table of minutes and degrees and says what counts for safety"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "plans a fair test of a kitchen claim"
+  }
+ },
+ "errors": {
+  "counts-on-the-rise": {
+   "looks": "adds the later rise to a number that is too low",
+   "suggests": "may think that the rise makes meat safe",
+   "next": "cross out the rise and read the number on the heat alone"
+  },
+  "forgets-the-rest": {
+   "looks": "serves a whole cut the moment it reaches 145°F (63°C)",
+   "suggests": "may take the rest for a matter of taste only",
+   "next": "say the rule in two parts: number, then 3 minutes"
+  },
+  "wrong-kind": {
+   "looks": "uses the rule of another kind of meat",
+   "suggests": "may have mixed up whole, ground and poultry",
+   "next": "ask first: a bird, ground, or one whole piece?"
+  },
+  "juice-is-the-only-reason": {
+   "looks": "explains every rest with juice",
+   "suggests": "the juice story is told most often",
+   "next": "ask: what happens to the heat in these minutes?"
+  },
+  "treats-all-sizes-alike": {
+   "looks": "expects the same rise from thin and thick pieces",
+   "suggests": "one number is easy to remember",
+   "next": "ask: how much hot outside is there around the middle?"
+  },
+  "sees-a-look-as-proof": {
+   "looks": "goes by color, crust or feel",
+   "suggests": "a look is quicker than a thermometer",
+   "next": "ask: which number was read, and when?"
+  },
+  "number-slip": {
+   "looks": "slips in a sum",
+   "suggests": "two numbers and one question",
+   "next": "write the later number on top, then subtract"
+  }
+ },
+ "tasks": [
+  {
+   "id": "on-rest-or-serve",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "groups": {
+     "h": "leave it on the heat",
+     "r": "take it off and let it rest for 3 minutes",
+     "s": "serve it when you like: number and rest are done"
+    },
+    "items": [
+     {
+      "t": "Chicken breast, 160°F. The cook expects five degrees more on the plate.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Pork chop, 141°F, with a dark crust.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      }
+     },
+     {
+      "t": "Beef burger, 154°F, still sizzling.",
+      "g": "h",
+      "e": {
+       "r": "wrong-kind",
+       "s": "wrong-kind"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Whole turkey: breast 168°F, thigh 159°F.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Leg of lamb, 138°F, wanted pink.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      }
+     },
+     {
+      "t": "Turkey burger, 161°F.",
+      "g": "h",
+      "e": {
+       "r": "wrong-kind",
+       "s": "wrong-kind"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Beef roast, 139°F. The recipe promises ten degrees of rise.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      }
+     },
+     {
+      "t": "Pork sausage, raw at the start, 150°F.",
+      "g": "h",
+      "e": {
+       "r": "wrong-kind",
+       "s": "wrong-kind"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Duck leg, 158°F, the skin is crisp.",
+      "g": "h",
+      "e": {
+       "r": "wrong-kind",
+       "s": "wrong-kind"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Veal cutlet, 135°F, thin and brown.",
+      "g": "h",
+      "e": {
+       "r": "counts-on-the-rise",
+       "s": "counts-on-the-rise"
+      }
+     },
+     {
+      "t": "Lamb kofta on a skewer, 147°F.",
+      "g": "h",
+      "e": {
+       "r": "wrong-kind",
+       "s": "wrong-kind"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Pork tenderloin, 146°F, just now.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Beef steak, 148°F at 6:00, and it is 6:00 now.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Lamb chops, 145°F in the thickest one, still on the grill.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Veal roast, 150°F, this very minute.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Pork loin roast, 147°F, slightly pink. Guests are waiting.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Beef roast, 152°F, read a second ago.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Leg of lamb, 149°F in three places, not yet off the rack.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Fresh ham, raw at the start, one piece, 146°F.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Thick beef steak, 145°F. The crust looks perfect.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Pork chops, 151°F, the pan is still on.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      }
+     },
+     {
+      "t": "Bison steak, one whole piece, 147°F, just read.",
+      "g": "r",
+      "e": {
+       "h": "wrong-kind",
+       "s": "forgets-the-rest"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Chicken thighs, 167°F, read on the heat.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Pork chop: 147°F on the heat, then four minutes on a clean plate.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Beef burger, 162°F in the middle.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Beef roast: 150°F in the oven, then a rest of 15 minutes.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Turkey meatballs, 166°F in the biggest one.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Leg of lamb: 146°F on the heat, sliced after ten minutes.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Whole chicken: 170°F in the breast, 168°F in the thigh.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Veal cutlet: 148°F in the pan, eaten five minutes later.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Lamb kofta, 161°F.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Steak: 145°F on the grill at 6:10. Now it is 6:14.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     },
+     {
+      "t": "Goose breast, 169°F, juice still pink.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Pork meatballs, 163°F, all of them measured.",
+      "g": "s",
+      "e": {
+       "h": "wrong-kind",
+       "r": "wrong-kind"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-minutes",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "min",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A roast leaves the oven at 150°F. After 10 minutes the middle shows 157°F.",
+      "a": "from its hotter outside",
+      "no": {
+       "from the air in the room": "counts-on-the-rise",
+       "from the juice that turned hot": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two pieces come off the heat at 150°F: a thin cutlet and a thick roast.",
+      "a": "the thick roast’s",
+      "no": {
+       "the thin cutlet’s": "treats-all-sizes-alike",
+       "both rise by the same amount": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The middle reads 150, 155, 157, 157, 154 at 0, 5, 10, 15, 20 minutes.",
+      "a": "between 10 and 15 minutes",
+      "no": {
+       "at the start, on the heat": "counts-on-the-rise",
+       "at the end of the 20 minutes": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cook wants a beef roast at 155°F in the end. She takes it off at 150°F.",
+      "a": "yes, 150°F is above 145°F",
+      "no": {
+       "no, whole beef needs 165°F": "wrong-kind",
+       "yes, but only without a rest": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A cook wants chicken at 165°F in the end. He takes it off at 160°F.",
+      "a": "165°F must show on the heat",
+      "no": {
+       "nothing, it will climb by five": "counts-on-the-rise",
+       "chicken should never be measured": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Resting keeps every drop of juice in the meat.”",
+      "a": "less runs out, not none",
+      "no": {
+       "they all agree: every drop stays": "juice-is-the-only-reason",
+       "a rested roast loses more": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A test: roast A is cut at once, roast B after 10 minutes. A was cooked to 150°F, B to 160°F.",
+      "a": "two things differ, not one",
+      "no": {
+       "ten minutes is far too short": "juice-is-the-only-reason",
+       "roasts cannot be compared": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cook wraps a crisp roast tightly in foil for its rest.",
+      "a": "steam makes it soft",
+      "no": {
+       "it gets even crisper": "sees-a-look-as-proof",
+       "nothing, foil does nothing": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The meat rests, so I can leave it out all evening.”",
+      "a": "2 hours is the limit",
+      "no": {
+       "3 minutes is the limit": "forgets-the-rest",
+       "cooked meat keeps by itself": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Steak, 145°F on the heat. The guests want to cut it right now.",
+      "a": "three more minutes, please",
+      "no": {
+       "go ahead, it is hot enough": "forgets-the-rest",
+       "it needs twenty more degrees": "wrong-kind"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The rest is over. The plate under the roast held the raw roast before.",
+      "a": "germs from the raw meat",
+      "no": {
+       "the roast will stop rising": "counts-on-the-rise",
+       "the plate is too cold now": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A graph shows the middle of a turkey breast on the counter: 165, 166, 166, 165.",
+      "a": "a rise can be very small",
+      "no": {
+       "every rise is ten degrees": "counts-on-the-rise",
+       "the turkey was never safe": "wrong-kind"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“My grandfather never rested a steak and nobody fell ill.”",
+      "a": "luck is not a rule",
+      "no": {
+       "resting is useless": "forgets-the-rest",
+       "his steaks were always at 165°F": "wrong-kind"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cook puts the thermometer in after the rest: 147°F. She never measured before.",
+      "a": "no, only what it is now",
+      "no": {
+       "yes, 147 is above 145": "counts-on-the-rise",
+       "yes, if the crust is brown": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Meat on a hot pan, burner off.",
+      "a": "no, the pan goes on heating",
+      "no": {
+       "yes, the burner is off": "sees-a-look-as-proof",
+       "yes, and it cools it faster": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A recipe says: rest 15 minutes. The vegetables need 15 minutes.",
+      "a": "vegetables cook while it rests",
+      "no": {
+       "vegetables cook before the roast": "treats-all-sizes-alike",
+       "leave out the rest": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The longer it rests, the better.”",
+      "a": "the meat gets cold",
+      "no": {
+       "the meat gets hotter and hotter": "treats-all-sizes-alike",
+       "the juice comes back": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two readings in one roast: 139°F in the thickest part, 151°F right beside the bone.",
+      "a": "the one in the thickest part",
+      "no": {
+       "the one beside the bone": "sees-a-look-as-proof",
+       "the average of the two": "counts-on-the-rise"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A tofu slab comes out of the oven.",
+      "a": "no, that rule is for whole cuts of meat",
+      "no": {
+       "yes, all protein needs it": "wrong-kind",
+       "yes, or the juice runs out": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Searing first locks the juice in, so no rest is needed.”",
+      "a": "a crust does not seal",
+      "no": {
+       "only boiling seals it": "juice-is-the-only-reason",
+       "a seared piece is always safe": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ground beef, 160°F on the heat.",
+      "a": "not at all",
+      "no": {
+       "3 minutes, like a steak": "wrong-kind",
+       "until it is no longer pink": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The oven is off, the roast is still inside with the door shut.",
+      "a": "it goes on cooking",
+      "no": {
+       "it stops at once": "treats-all-sizes-alike",
+       "it rests as on a board": "sees-a-look-as-proof"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A thermometer shows 143°F, then 144°F, then 143°F.",
+      "a": "wait for 145°F on the heat",
+      "no": {
+       "round it up and take it off": "counts-on-the-rise",
+       "start the 3 minutes now": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A table: 1-inch steak, rise 3°F; 5-inch roast, rise 8°F.",
+      "a": "about 5 or 6°F",
+      "no": {
+       "about 15°F": "treats-all-sizes-alike",
+       "none at all": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A pork chop shows 145°F at 6:20 and comes off the heat.",
+      "a": "at 6:23, for the 3 minutes belong to the rule",
+      "no": {
+       "at 6:20, since 145°F is enough": "forgets-the-rest",
+       "at 6:50": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A roast went from 148°F to 156°F while it rested.",
+      "a": "8°F",
+      "no": {
+       "4°F": "number-slip",
+       "304°F": "number-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A turkey burger shows 160°F. A beef burger beside it shows 160°F too.",
+      "a": "the beef one; turkey needs 165°F",
+      "no": {
+       "both, for a burger is a burger": "wrong-kind",
+       "none, both must rest": "wrong-kind"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A roast rests on a cold metal plate in a draft. Another rests on a warm board.",
+      "a": "the one on cold metal, since it loses heat quickly",
+      "no": {
+       "the one on the board, since wood is cold": "treats-all-sizes-alike",
+       "both alike": "treats-all-sizes-alike"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cook asks: “Why does a thin cutlet hardly climb at all?”",
+      "a": "its outside holds little heat to pass on",
+      "no": {
+       "its middle is colder than that of a roast": "treats-all-sizes-alike",
+       "it has no juice": "juice-is-the-only-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The number after the rest is higher than the number on the heat.",
+      "a": "the one on the heat, read before the rest",
+      "no": {
+       "the higher one, since it is the better number": "counts-on-the-rise",
+       "the average": "counts-on-the-rise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-table",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meat": "beef roast",
+      "tab": "on the heat 151°F; after 5 min 156; after 10 min 158; after 20 min 155",
+      "key": "151°F on the heat is above 145°F, and the rest was longer than 3 minutes: safe; the top was about 158°F"
+     },
+     {
+      "meat": "chicken breast",
+      "tab": "on the heat 161°F; after 5 min 163; after 10 min 163",
+      "key": "not safe: poultry needs 165°F on the heat, and the rise stopped at 163°F; back on the heat"
+     },
+     {
+      "meat": "pork chop, thin",
+      "tab": "on the heat 146°F; after 3 min 147; after 6 min 143",
+      "key": "safe after the 3 minutes; the rise was one degree, since a thin piece cools soon"
+     },
+     {
+      "meat": "leg of lamb",
+      "tab": "on the heat 142°F; after 10 min 149; after 20 min 150",
+      "key": "not by the rule: 142°F on the heat is below 145°F, though it climbed later; back on the heat until 145°F, then 3 minutes"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "the notes of a cook, {meat}: {tab}",
+   "ask": "draw the line: minutes along, degrees up | mark the number that counts for safety | mark the hottest moment | write two sentences: is it safe, and why | compare: {key} | what would a piece twice as thick do?",
+   "watch": [
+    {
+     "see": "If you marked the highest number as the safe one",
+     "means": "That is the common trap.",
+     "next": "Cover everything after minute 0 and judge again."
+    },
+    {
+     "see": "If you used 145°F for every kind of meat",
+     "means": "It is only for whole cuts.",
+     "next": "Write bird, ground, whole and one number beside each."
+    },
+    {
+     "see": "If your line goes up and then down",
+     "means": "You have seen the whole story: heat moves in, then the piece cools.",
+     "next": "Say where the heat went after the top."
+    },
+    {
+     "see": "If you said nothing about the 3 minutes",
+     "means": "For whole cuts they belong to the rule.",
+     "next": "Add a mark at minute 3."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "a-fair-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "“A rested roast loses less juice on the board.”",
+      "vary": "minutes of rest: 0, 10, 20"
+     },
+     {
+      "claim": "“Foil makes the crust soft.”",
+      "vary": "cover: none, loose, tight"
+     },
+     {
+      "claim": "“A thick piece rises more than a thin one.”",
+      "vary": "thickness: 1 inch, 3 inches"
+     },
+     {
+      "claim": "“A roast on a cold plate rises less.”",
+      "vary": "plate: cold, warm"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the claim: {claim}",
+   "ask": "plan a test that a grown-up could cook one day | what is changed: {vary} | list what must stay the same: kind, weight, oven, number on the heat | what is measured, and with what? | how many pieces, and why not one of each? | write which result would prove the claim wrong",
+   "watch": [
+    {
+     "see": "If two things change at once",
+     "means": "You cannot tell which one did it.",
+     "next": "Cross out one of them."
+    },
+    {
+     "see": "If you planned one piece of each",
+     "means": "One piece can be odd.",
+     "next": "Plan three of each and compare the middle one."
+    },
+    {
+     "see": "If you named a result that would prove the claim wrong",
+     "means": "That is the heart of a test.",
+     "next": "Give your plan to a partner who believes the claim."
+    },
+    {
+     "see": "If your pieces stop below the safe number",
+     "means": "Then nobody could eat them.",
+     "next": "Write the safe number on top of the plan."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking and measuring meat": "raw meat and heat: a grown-up does it",
+  "numbers for each food": "meat-and-protein-doneness and food-temperature-safety",
+  "resting makes meat juicier": "tests disagree, so it is told as open"
+ },
+ "lines": {
+  "next": "the number was read in the thickest part, on the heat; what does the grown-up do next?",
+  "next.h": "the number on the heat is below the safe one, and a later rise does not count",
+  "next.r": "a whole cut has reached 145°F (63°C); now the 3 minutes belong to the rule",
+  "next.s": "the safe number was read on the heat, and no more waiting is needed for safety",
+  "next.w1": "poultry must show 165°F (74°C) on the heat; the five degrees are only a hope",
+  "next.w2": "ground beef needs 160°F (71°C)",
+  "next.w3": "the lowest reading counts, and poultry needs 165°F (74°C)",
+  "next.w4": "ground poultry is poultry: 165°F (74°C)",
+  "next.w5": "sausage is ground meat: 160°F (71°C)",
+  "next.w6": "duck is poultry: 165°F (74°C)",
+  "next.w7": "kofta is ground meat: 160°F (71°C); 145°F is for whole cuts",
+  "next.w8": "raw ham is a whole cut of pork",
+  "next.w9": "treated like beef: a whole cut",
+  "next.w10": "165°F (74°C) is reached; the color of the juice shows nothing",
+  "min.i1": "where did the heat come from?",
+  "min.i1.why": "the outside is hotter than the middle, and heat moves toward the cooler place",
+  "min.i2": "which middle rises more?",
+  "min.i2.why": "a big piece holds more heat in its outer part; a thin one cools at once",
+  "min.i3": "when was it hottest?",
+  "min.i3.why": "the number climbs, stands still and then falls as the piece cools",
+  "min.i4": "is that allowed?",
+  "min.i4.why": "early is fine only when the number on the heat is already safe; then come the 3 minutes",
+  "min.i5": "what is wrong?",
+  "min.i5.why": "in a thin breast the rise can be very small, and nobody has measured it",
+  "min.i6": "what do tests say?",
+  "min.i6.why": "in one kitchen test a pork roast rested for 10 minutes lost 4 tablespoons and one cut at once lost 10; other testers doubt that it tastes juicier",
+  "min.i7": "why is the test unfair?",
+  "min.i7.why": "hotter meat loses more juice before the rest even begins",
+  "min.i8": "what happens to the crust?",
+  "min.i8.why": "the steam cannot get out; a loose tent or no cover keeps it crisper",
+  "min.i9": "where is the mistake?",
+  "min.i9.why": "minutes of rest are fine; after 2 hours in the warm it is no longer safe, 1 hour above 90°F",
+  "min.i10": "what does the cook say?",
+  "min.i10.why": "for whole cuts the rest is part of the safety rule",
+  "min.i11": "what is the trouble?",
+  "min.i11.why": "cooked meat goes on a clean plate or board",
+  "min.i12": "what does it show?",
+  "min.i12.why": "that is why the number has to be there before the rise",
+  "min.i13": "what follows?",
+  "min.i13.why": "most risky meals go well; the rule is for the one that would not",
+  "min.i14": "does she know that it is safe?",
+  "min.i14.why": "the rule asks for 145°F on the heat; she writes it down next time",
+  "min.i15": "is that resting?",
+  "min.i15.why": "a pan stays hot for minutes; for a rest the meat goes on a clean board",
+  "min.i16": "what is a clever plan?",
+  "min.i16.why": "the pause of one dish is the time of another",
+  "min.i17": "what does the clock do?",
+  "min.i17.why": "the rise stops after some minutes, and then everything cools",
+  "min.i18": "which number does the cook trust?",
+  "min.i18.why": "bone misleads; the tip belongs in the thickest part, away from bone; so the roast stays on the heat until 145°F shows there",
+  "min.i19": "does it need the 3 minutes?",
+  "min.i19.why": "the rule is about germs on beef, pork, veal and lamb",
+  "min.i20": "what is wrong?",
+  "min.i20.why": "the pan hisses because juice still comes out; browning is for flavor",
+  "min.i21": "how long must it rest for safety?",
+  "min.i21.why": "at 160°F (71°C) ground beef is safe without a waiting time",
+  "min.i22": "what happens to the middle?",
+  "min.i22.why": "the hot walls go on giving heat",
+  "min.i23": "what does the cook do?",
+  "min.i23.why": "near is not there; the pan stays on until the number shows",
+  "min.i24": "which guess fits a 3-inch roast?",
+  "min.i24.why": "it lies between the two; it is still a guess and never counts for safety",
+  "min.i25": "When may it be cut?",
+  "min.i25.why": "For whole cuts, 145°F (63°C) and 3 minutes of rest go together.",
+  "min.i26": "By how much did it climb?",
+  "min.i26.why": "156 − 148 = 8.",
+  "min.i27": "Which one is done?",
+  "min.i27.why": "Ground beef needs 160°F (71°C), all poultry 165°F (74°C).",
+  "min.i28": "Which one cools faster?",
+  "min.i28.why": "Metal and moving air carry heat away. So the climb on the plate can be small.",
+  "min.i29": "What is the reason?",
+  "min.i29.why": "A thin piece gives its bit of heat to the air at once.",
+  "min.i30": "Which one goes into the safety note?",
+  "min.i30.why": "The climb is a guess that changes from piece to piece. The rule counts on what was read on the heat."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.americastestkitchen.com/articles/5710-resting-meat-is-worth-it-and-we-ve-got-the-data-to-prove-it",
+  "https://www.aol.com/major-rule-cooking-meat-turns-155336379.html (summary only: testers who doubt the juice story)",
+  "size of the rise (3 to 10°F): the page and cooking guides, from memory"
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "topic": "emphasis-and-scale-relationship-dominance",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: size works by comparison (divide, do not look at the number alone), and size means different things in different pictures",
+  "ratio": "60 beside 12 is five times as large; 90 beside 80 is hardly larger",
+  "meanings": "large may mean: higher in rank, nearer to us, really big, or read this first",
+  "rank": "ancient Egypt, Akkad, the Maya, the kingdom of Benin and others showed people of higher rank larger",
+  "measure": "a tiny person beside a mountain tells how large the mountain is",
+  "limit": "large is not always first: a huge pale shape can give way to a small vivid one"
+ },
+ "can": {
+  "ratio": {
+   "claim": "produce",
+   "does": "finds the design with the strongest size contrast by dividing"
+  },
+  "meaning": {
+   "claim": "explain",
+   "does": "says what size means in a described picture"
+  },
+  "giant": {
+   "claim": "produce",
+   "does": "makes the same thing look huge and tiny without changing it"
+  },
+  "rank": {
+   "claim": "transfer",
+   "does": "draws one scene by rank and by distance"
+  }
+ },
+ "errors": {
+  "goes-by-the-largest-number": {
+   "looks": "chooses the largest title",
+   "suggests": "may look at one number only",
+   "next": "divide the title by the next size"
+  },
+  "goes-by-the-difference": {
+   "looks": "subtracts instead of comparing",
+   "suggests": "20 more is a lot beside 10 and little beside 100",
+   "next": "ask: how many times as large?"
+  },
+  "reads-rank-as-distance": {
+   "looks": "takes a high-ranking person for a near one",
+   "suggests": "we are used to photos",
+   "next": "is there any other sign of depth: overlap, ground, haze?"
+  },
+  "reads-distance-as-rank": {
+   "looks": "takes a near person for an important one",
+   "suggests": "large looks important",
+   "next": "would the size change if they walked away?"
+  },
+  "forgets-the-real-size": {
+   "looks": "overlooks that the thing is really of that size",
+   "suggests": "may look for a hidden meaning",
+   "next": "how large are the two in life?"
+  },
+  "forgets-the-layout": {
+   "looks": "overlooks that size serves the reading",
+   "suggests": "may look for people and depth",
+   "next": "is it a page to read?"
+  },
+  "goes-by-the-smallest-line": {
+   "looks": "takes the poster with the smallest next line",
+   "suggests": "small text makes any title look large",
+   "next": "divide each title by its own next line"
+  },
+  "takes-it-for-real-size": {
+   "looks": "calls a pictured size the real size",
+   "suggests": "in life the two do not differ this much. The size comes from something else.",
+   "next": "Ask how large the two are in life."
+  },
+  "takes-it-for-a-page": {
+   "looks": "calls a pictured size a reading order",
+   "suggests": "this is a picture, not a page of text.",
+   "next": "Ask: is there anything to read in order?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-times-as-large",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ratio",
+    "items": [
+     {
+      "id": "i1",
+      "show": "",
+      "a": "title 27, next line 9",
+      "no": {
+       "title 132, next line 110": "goes-by-the-largest-number",
+       "title 72, next line 36": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "",
+      "a": "title 80, next line 20",
+      "no": {
+       "title 15, next line 10": "goes-by-the-smallest-line",
+       "title 108, next line 90": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "",
+      "a": "title 30, next line 6",
+      "no": {
+       "title 100, next line 80": "goes-by-the-largest-number",
+       "title 64, next line 32": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "",
+      "a": "title 95, next line 19",
+      "no": {
+       "title 130, next line 104": "goes-by-the-largest-number",
+       "title 9, next line 6": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "",
+      "a": "title 50, next line 10",
+      "no": {
+       "title 96, next line 64": "goes-by-the-largest-number",
+       "title 85, next line 34": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "",
+      "a": "title 60, next line 12",
+      "no": {
+       "title 132, next line 88": "goes-by-the-largest-number",
+       "title 15, next line 10": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "",
+      "a": "title 24, next line 6",
+      "no": {
+       "title 55, next line 22": "goes-by-the-difference",
+       "title 87, next line 58": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "",
+      "a": "title 63, next line 21",
+      "no": {
+       "title 129, next line 86": "goes-by-the-largest-number",
+       "title 18, next line 9": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "",
+      "a": "title 48, next line 12",
+      "no": {
+       "title 86, next line 43": "goes-by-the-difference",
+       "title 120, next line 80": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "",
+      "a": "title 36, next line 12",
+      "no": {
+       "title 20, next line 10": "goes-by-the-smallest-line",
+       "title 84, next line 70": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "",
+      "a": "title 35, next line 7",
+      "no": {
+       "title 102, next line 68": "goes-by-the-largest-number",
+       "title 65, next line 26": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "",
+      "a": "title 110, next line 22",
+      "no": {
+       "title 120, next line 100": "goes-by-the-largest-number",
+       "title 14, next line 7": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "",
+      "a": "title 33, next line 11",
+      "no": {
+       "title 125, next line 100": "goes-by-the-largest-number",
+       "title 80, next line 40": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "",
+      "a": "title 76, next line 19",
+      "no": {
+       "title 105, next line 84": "goes-by-the-largest-number",
+       "title 22, next line 11": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "",
+      "a": "title 36, next line 9",
+      "no": {
+       "title 70, next line 35": "goes-by-the-difference",
+       "title 115, next line 92": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "",
+      "a": "title 54, next line 18",
+      "no": {
+       "title 12, next line 8": "goes-by-the-smallest-line",
+       "title 108, next line 72": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "",
+      "a": "title 44, next line 11",
+      "no": {
+       "title 80, next line 32": "goes-by-the-difference",
+       "title 96, next line 80": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "",
+      "a": "title 42, next line 14",
+      "no": {
+       "title 12, next line 8": "goes-by-the-smallest-line",
+       "title 75, next line 50": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "",
+      "a": "title 18, next line 6",
+      "no": {
+       "title 46, next line 23": "goes-by-the-difference",
+       "title 110, next line 100": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "",
+      "a": "title 75, next line 15",
+      "no": {
+       "title 20, next line 10": "goes-by-the-smallest-line",
+       "title 99, next line 90": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "",
+      "a": "title 52, next line 13",
+      "no": {
+       "title 105, next line 70": "goes-by-the-largest-number",
+       "title 95, next line 38": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "",
+      "a": "title 70, next line 14",
+      "no": {
+       "title 121, next line 110": "goes-by-the-largest-number",
+       "title 16, next line 8": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "",
+      "a": "title 28, next line 7",
+      "no": {
+       "title 88, next line 80": "goes-by-the-largest-number",
+       "title 60, next line 30": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "",
+      "a": "title 45, next line 15",
+      "no": {
+       "title 12, next line 8": "goes-by-the-smallest-line",
+       "title 85, next line 68": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "",
+      "a": "title 32, next line 8",
+      "no": {
+       "title 93, next line 62": "goes-by-the-largest-number",
+       "title 80, next line 32": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "",
+      "a": "title 60, next line 20",
+      "no": {
+       "title 120, next line 96": "goes-by-the-largest-number",
+       "title 18, next line 9": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "",
+      "a": "title 45, next line 9",
+      "no": {
+       "title 123, next line 82": "goes-by-the-largest-number",
+       "title 95, next line 38": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "",
+      "a": "title 100, next line 20",
+      "no": {
+       "title 117, next line 78": "goes-by-the-largest-number",
+       "title 16, next line 8": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "",
+      "a": "title 24, next line 8",
+      "no": {
+       "title 72, next line 48": "goes-by-the-largest-number",
+       "title 70, next line 35": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "",
+      "a": "title 68, next line 17",
+      "no": {
+       "title 95, next line 76": "goes-by-the-largest-number",
+       "title 12, next line 6": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "",
+      "a": "title 21, next line 7",
+      "no": {
+       "title 68, next line 34": "goes-by-the-difference",
+       "title 77, next line 70": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "",
+      "a": "title 64, next line 16",
+      "no": {
+       "title 14, next line 7": "goes-by-the-smallest-line",
+       "title 90, next line 72": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "",
+      "a": "title 30, next line 10",
+      "no": {
+       "title 80, next line 40": "goes-by-the-difference",
+       "title 84, next line 56": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "",
+      "a": "title 39, next line 13",
+      "no": {
+       "title 12, next line 8": "goes-by-the-smallest-line",
+       "title 66, next line 60": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "",
+      "a": "title 40, next line 10",
+      "no": {
+       "title 114, next line 76": "goes-by-the-largest-number",
+       "title 94, next line 47": "goes-by-the-difference"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "",
+      "a": "title 57, next line 19",
+      "no": {
+       "title 69, next line 46": "goes-by-the-largest-number",
+       "title 15, next line 10": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "",
+      "a": "title 48, next line 16",
+      "no": {
+       "title 96, next line 48": "goes-by-the-difference",
+       "title 111, next line 74": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "",
+      "a": "title 66, next line 22",
+      "no": {
+       "title 80, next line 64": "goes-by-the-largest-number",
+       "title 20, next line 10": "goes-by-the-smallest-line"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "",
+      "a": "title 55, next line 11",
+      "no": {
+       "title 95, next line 38": "goes-by-the-difference",
+       "title 110, next line 88": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "",
+      "a": "title 56, next line 14",
+      "no": {
+       "title 15, next line 10": "goes-by-the-smallest-line",
+       "title 126, next line 84": "goes-by-the-largest-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-large-mean-here",
+   "can": "meaning",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "meaning",
+    "groups": {
+     "r": "rank",
+     "d": "distance",
+     "s": "real size",
+     "l": "reading order"
+    },
+    "items": [
+     {
+      "t": "Brass plaque from Benin: a warrior chief stands between two attendants half as tall, all on one line",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Stone stele from Akkad: the king towers over his soldiers on the same slope",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Tomb painting from Egypt: the owner as tall as three rows of workers",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Altar painting: the couple who paid for it kneel, as small as dolls beside the saints",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Maya panel: the ruler is far larger than the men who sit before him in the same room",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Mughal page: a prince on a low seat is larger than the servant who touches his sleeve",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Carved lintel: the judge fills the middle, the people beside his feet reach his knee",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A child draws the family: Grandma, who tells stories, is twice as tall as the house",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Relief: a king grips several enemies at once, each as small as his arm",
+      "g": "r",
+      "e": {
+       "d": "reads-rank-as-distance",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Photo: a hand reaches to the lens and covers half the friend behind it",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Street scene: a man at the front is taller than the church at the end of the road",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Fence posts that shrink toward the horizon",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Print from Japan: a wave in front rises higher than the mountain behind it",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two equal cars, one half as long and higher up on the road",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A bee as large as the barn: it sits on the window we look through",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Row of soldiers seen from one end: each a little smaller than the last",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A table seen from one end: the near cup is twice the far cup, from one set",
+      "g": "d",
+      "e": {
+       "r": "reads-distance-as-rank",
+       "s": "takes-it-for-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Drawing in a field guide: an oak and, beside its trunk, a person",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Chart in a museum: a whale above a diver, drawn to one scale",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Ink scroll from China: a mule train, tiny at the foot of a cliff",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A mouse beside a cat, both on the same rug",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A baby’s hand on its father’s palm",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A pyramid with a camel that leans on its lowest stone",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A coin laid on a fossil in a photo",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "A tugboat tied to an ocean ship",
+      "g": "s",
+      "e": {
+       "r": "forgets-the-real-size",
+       "d": "forgets-the-real-size",
+       "l": "takes-it-for-a-page"
+      }
+     },
+     {
+      "t": "Newspaper: one line in letters an inch high, the rest in small print",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "A timetable: the hours large, the minutes small",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "Medicine box: the name large, the maker small",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "Slide: one word fills it, the source is tiny below",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "Price tag: 7 large, .99 small and raised",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "Book page: chapter title twice as high as the text",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "Bus: the line number fills the front window, the end stop is smaller",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     },
+     {
+      "t": "A form: “Sign here” large, the rules small",
+      "g": "l",
+      "e": {
+       "r": "forgets-the-layout",
+       "d": "forgets-the-layout",
+       "s": "forgets-the-layout"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "huge-and-tiny-without-growing",
+   "can": "giant",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a tree as tall as your thumb",
+      "g": "a bird’s nest, a ladder, tiny people",
+      "k": "a huge mushroom, a boot"
+     },
+     {
+      "o": "a stone as wide as two fingers",
+      "g": "goats on its ledges, a waterfall",
+      "k": "a giant ant, a blade of grass"
+     },
+     {
+      "o": "a cube as wide as three fingers",
+      "g": "rows of windows, cars",
+      "k": "a hand that holds it like a die"
+     },
+     {
+      "o": "a fish as long as your finger",
+      "g": "divers, a ship above",
+      "k": "a cup in which it swims"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw or trace twice, in exactly the same size: {o}",
+   "ask": "first picture: make it gigantic; ideas: {g} | second picture: make it tiny; ideas: {k} | the thing itself may not change at all | ask somebody how tall it is in each picture, in feet or in fingers; alone: write a guess for both tomorrow | measure both with a ruler: they are equal | write: what did the size come from, if not from the thing? | without sight: describe the thing in one sentence and add one neighbor; let a partner guess the size",
+   "watch": [
+    {
+     "see": "it still looks middle-sized",
+     "means": "the neighbor has no known size",
+     "next": "use something everybody knows: a person, a door, a hand"
+    },
+    {
+     "see": "the thing changed after all",
+     "means": "more detail easily creeps in",
+     "next": "trace it a second time"
+    },
+    {
+     "see": "they guess different heights",
+     "means": "that is normal; compare the two pictures, not the people",
+     "next": "ask: larger or smaller than a house?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "by-rank-and-by-distance",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "a teacher and four pupils",
+      "v": "one pupil who has just won a race"
+     },
+     {
+      "z": "a captain and six sailors on a deck",
+      "v": "the cook who saved the ship"
+     },
+     {
+      "z": "a queen and her messenger",
+      "v": "the messenger who carries the news"
+     },
+     {
+      "z": "a baker and five customers",
+      "v": "the smallest customer"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, pencil; stick figures are fine",
+   "setup": "the scene: {z}",
+   "ask": "sheet one: size by rank: who counts most is largest; everybody stands on one line | sheet two: size by distance: choose where the viewer stands; near is large | sheet three: by rank again, but now this one counts most: {v} | who loses size from sheet one to sheet two? | artists of the kingdom of Benin and of ancient Egypt often used the first way, and it was no lack of skill: say what it can tell that a photo cannot | find a modern case, such as a poster for a film or a game",
+   "watch": [
+    {
+     "see": "sheet one looks “wrong” to you",
+     "means": "you compare it with a photo",
+     "next": "ask what it wants to tell, then judge"
+    },
+    {
+     "see": "sheets one and two come out alike",
+     "means": "the important one also stands in front",
+     "next": "put the important one far back on sheet two"
+    },
+    {
+     "see": "you decide who counts more by a title",
+     "means": "a story can turn it round",
+     "next": "read sheet three again: who carries the story?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "other tools of emphasis": "emphasis-focal-point-and-hierarchy",
+  "drawing people in right proportion": "proportion-and-scale",
+  "that people look at large things as a danger": "taken off the page: no source"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hierarchical_proportion",
+  "https://en.wikipedia.org/wiki/Fan_Kuan",
+  "https://www.metmuseum.org/art/collection/search/316393 (summary only)",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ],
+ "lines": {
+  "ratio.i1": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i1.why": "27 is 3 times 9. 132 is only 1.2 times 110, and 72 is 2 times 36.",
+  "ratio.i2": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i2.why": "80 is 4 times 20. 108 is only 1.2 times 90, and 15 is 1.5 times 10.",
+  "ratio.i3": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i3.why": "30 is 5 times 6. 100 is only 1.25 times 80, and 64 is 2 times 32.",
+  "ratio.i4": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i4.why": "95 is 5 times 19. 130 is only 1.25 times 104, and 9 is 1.5 times 6.",
+  "ratio.i5": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i5.why": "50 is 5 times 10. 96 is only 1.5 times 64, and 85 is 2.5 times 34.",
+  "ratio.i6": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i6.why": "60 is 5 times 12. 132 is only 1.5 times 88, and 15 is 1.5 times 10.",
+  "ratio.i7": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i7.why": "24 is 4 times 6. 87 is only 1.5 times 58, and 55 is 2.5 times 22.",
+  "ratio.i8": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i8.why": "63 is 3 times 21. 129 is only 1.5 times 86, and 18 is 2 times 9.",
+  "ratio.i9": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i9.why": "48 is 4 times 12. 120 is only 1.5 times 80, and 86 is 2 times 43.",
+  "ratio.i10": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i10.why": "36 is 3 times 12. 84 is only 1.2 times 70, and 20 is 2 times 10.",
+  "ratio.i11": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i11.why": "35 is 5 times 7. 102 is only 1.5 times 68, and 65 is 2.5 times 26.",
+  "ratio.i12": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i12.why": "110 is 5 times 22. 120 is only 1.2 times 100, and 14 is 2 times 7.",
+  "ratio.i13": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i13.why": "33 is 3 times 11. 125 is only 1.25 times 100, and 80 is 2 times 40.",
+  "ratio.i14": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i14.why": "76 is 4 times 19. 105 is only 1.25 times 84, and 22 is 2 times 11.",
+  "ratio.i15": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i15.why": "36 is 4 times 9. 115 is only 1.25 times 92, and 70 is 2 times 35.",
+  "ratio.i16": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i16.why": "54 is 3 times 18. 108 is only 1.5 times 72, and 12 is 1.5 times 8.",
+  "ratio.i17": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i17.why": "44 is 4 times 11. 96 is only 1.2 times 80, and 80 is 2.5 times 32.",
+  "ratio.i18": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i18.why": "42 is 3 times 14. 75 is only 1.5 times 50, and 12 is 1.5 times 8.",
+  "ratio.i19": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i19.why": "18 is 3 times 6. 110 is only 1.1 times 100, and 46 is 2 times 23.",
+  "ratio.i20": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i20.why": "75 is 5 times 15. 99 is only 1.1 times 90, and 20 is 2 times 10.",
+  "ratio.i21": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i21.why": "52 is 4 times 13. 105 is only 1.5 times 70, and 95 is 2.5 times 38.",
+  "ratio.i22": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i22.why": "70 is 5 times 14. 121 is only 1.1 times 110, and 16 is 2 times 8.",
+  "ratio.i23": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i23.why": "28 is 4 times 7. 88 is only 1.1 times 80, and 60 is 2 times 30.",
+  "ratio.i24": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i24.why": "45 is 3 times 15. 85 is only 1.25 times 68, and 12 is 1.5 times 8.",
+  "ratio.i25": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i25.why": "32 is 4 times 8. 93 is only 1.5 times 62, and 80 is 2.5 times 32.",
+  "ratio.i26": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i26.why": "60 is 3 times 20. 120 is only 1.25 times 96, and 18 is 2 times 9.",
+  "ratio.i27": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i27.why": "45 is 5 times 9. 123 is only 1.5 times 82, and 95 is 2.5 times 38.",
+  "ratio.i28": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i28.why": "100 is 5 times 20. 117 is only 1.5 times 78, and 16 is 2 times 8.",
+  "ratio.i29": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i29.why": "24 is 3 times 8. 72 is only 1.5 times 48, and 70 is 2 times 35.",
+  "ratio.i30": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i30.why": "68 is 4 times 17. 95 is only 1.25 times 76, and 12 is 2 times 6.",
+  "ratio.i31": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i31.why": "21 is 3 times 7. 77 is only 1.1 times 70, and 68 is 2 times 34.",
+  "ratio.i32": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i32.why": "64 is 4 times 16. 90 is only 1.25 times 72, and 14 is 2 times 7.",
+  "ratio.i33": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i33.why": "30 is 3 times 10. 84 is only 1.5 times 56, and 80 is 2 times 40.",
+  "ratio.i34": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i34.why": "39 is 3 times 13. 66 is only 1.1 times 60, and 12 is 1.5 times 8.",
+  "ratio.i35": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i35.why": "40 is 4 times 10. 114 is only 1.5 times 76, and 94 is 2 times 47.",
+  "ratio.i36": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i36.why": "57 is 3 times 19. 69 is only 1.5 times 46, and 15 is 1.5 times 10.",
+  "ratio.i37": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i37.why": "48 is 3 times 16. 111 is only 1.5 times 74, and 96 is 2 times 48.",
+  "ratio.i38": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i38.why": "66 is 3 times 22. 80 is only 1.25 times 64, and 20 is 2 times 10.",
+  "ratio.i39": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i39.why": "55 is 5 times 11. 110 is only 1.25 times 88, and 95 is 2.5 times 38.",
+  "ratio.i40": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i40.why": "56 is 4 times 14. 126 is only 1.5 times 84, and 15 is 1.5 times 10.",
+  "meaning": "Two things in a picture differ in size. What does the size tell you here?",
+  "meaning.r": "The picture gives the more important person more size. Nobody is nearer or really a giant.",
+  "meaning.d": "The larger one stands nearer to us.",
+  "meaning.s": "One is really larger than the other in life.",
+  "meaning.l": "Size tells the reader what to read first.",
+  "meaning.w8": "No grandmother is taller than a house. The child gave her size for what she means.",
+  "meaning.w11": "A church is larger than a man, so only nearness can explain it.",
+  "meaning.w13": "The mountain is far off. The boats in the water show how near we are to the wave.",
+  "meaning.w20": "The mules stand right at the cliff, so distance does not explain it. The cliff really is that large."
+ }
+}

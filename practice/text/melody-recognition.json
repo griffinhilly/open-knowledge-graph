@@ -37,6 +37,10 @@
   "picks-higher-always": {
    "means": "You may be listening for one word only.",
    "next": "Read the question again: higher or lower?"
+  },
+  "thinks-one-must-hear-it": {
+   "means": "You may think that one has to hear it first, but the sentence says what was done to the pattern.",
+   "next": "Ask: what happened to the gaps and the rhythm?"
   }
  },
  "tasks": {

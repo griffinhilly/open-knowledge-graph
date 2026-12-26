@@ -23,61 +23,97 @@ status: validated
 # Moral Facts and Objectivity
 
 ## Core Idea
-The question of whether moral facts exist independently of human beliefs and preferences is central to metaethics. Moral realists argue that some claims like 'torturing children for amusement is wrong' are objectively true, not merely opinions. Anti-realists deny objective moral facts but disagree about what moral language really does—express emotions, prescribe action, or construct meaning relative to perspective.
+Some claims are true whatever people think, such as “The earth is round.” Is “It is wrong to blame the innocent” like that? Realists say yes: some moral claims are true, and no opinion makes them so. Some say that fair thinking brings the answers out. Others say that moral talk shows our attitudes. Still others say it aims at facts that do not exist. Whoever denies moral facts need not say that anything goes.
 
 ## How It's Best Learned
-Examine cases where moral agreement seems universal (harm to innocent) versus cases of persistent disagreement (priority of liberty versus equality) to test realist intuitions against skepticism about objectivity.
+You can do this alone or with any partner.
+
+1. Write one moral sentence that you are sure of, such as “Do not blame the innocent.”
+2. Write one plain fact next to it, and one matter of taste.
+3. Ask of all three: could everybody be wrong about it?
+4. Explain the moral sentence as a realist, and then as somebody who denies moral facts.
+5. Collect one argument for each side. Mark what it is built on: agreement, how we know, or how we talk.
+6. Look for the best reply to each argument.
+
+If you are stuck, ask two questions. Does the sentence try to state a fact? Is there such a fact?
 
 ## Common Misconceptions
-Denying objective moral facts doesn't commit you to nihilism or the view that anything goes; many anti-realists defend rigorous, rationally compelling moral standards. Also, agreement alone doesn't establish objectivity—widespread false belief is possible.
+- “No moral facts, so anything goes.” Many who deny such facts defend strict standards with reasons.
+- “Everybody agrees, so it is a fact.” Everybody can be wrong.
+- “People disagree, so there is no fact.” People disagree about the past too.
+- “Objective means proven.” It means that what anybody thinks does not make it true.
+- “Error theorists are bad people.” They hold a view about what sentences claim.
 
 ## Questions
 
 ```yaml
-- question: "A friend argues: 'If moral anti-realism is true, then nothing is really wrong — not even genocide.' What is the most accurate response?"
+- question: "“If there are no moral facts, then nothing is really wrong and anything goes.” What is the best reply?"
   type: multiple-choice
   options:
-    - "The friend is right — anti-realism entails that moral judgments are arbitrary"
-    - "Anti-realists can defend rigorous moral standards even without mind-independent moral facts"
-    - "Anti-realism must be false because genocide is obviously wrong"
-    - "This is a question that only realists can answer"
+    - "That is so, and thinkers of every school agree that it is so."
+    - "Many who deny such facts still argue for strict standards."
+    - "That is why we can be quite sure that there must be such facts."
+    - "Whether there are moral facts can be settled by a vote of everybody."
   answer: 1
-  explanation: "Anti-realism does not entail nihilism or 'anything goes.' Expressivists can express deep and well-reasoned commitments against genocide; constructivists can derive robust norms from rational procedures. The absence of mind-independent moral facts does not mean morality is arbitrary — it means moral standards are grounded differently, not that they don't exist. The misconception that anti-realism leads to nihilism is explicitly flagged in the Common Misconceptions section."
+  explanation: "Attitudes can be deep and have reasons, and fair thinking can bring out firm rules. So the step to “anything goes” is too quick. Votes do not make facts."
 
-- question: "What does J.L. Mackie's error theory claim about moral statements like 'gratuitous cruelty is wrong'?"
+- question: "What does an error theorist such as J. L. Mackie say about “stealing is wrong”?"
   type: multiple-choice
   options:
-    - "They express genuine feelings but don't assert facts"
-    - "They are true because they reflect what rational agents would choose"
-    - "They attempt to assert objective facts, but those facts don't exist, so they are systematically false"
-    - "They are true because they reflect the consensus of most people"
+    - "It shows a feeling, not a claim."
+    - "It is true if most people agree."
+    - "It claims a fact, and there is none."
+    - "It is true if clear thinkers agree."
   answer: 2
-  explanation: "Error theory (Mackie) holds that moral sentences purport to describe mind-independent moral facts — unlike expressivism, which denies they are fact-assertions at all. But since Mackie believes no such facts exist, all positive moral claims are literally false. This distinguishes error theory from expressivism: rather than reinterpreting what moral language does, error theory says moral language is trying to do what it appears to do (assert facts) but systematically failing."
+  explanation: "An expressivist says that it only shows a feeling. A constructivist says that clear thinkers decide. For the error theorist the sentence aims at a fact and misses."
 
-- question: "The fact that nearly all human societies condemn murder is strong evidence that 'murder is wrong' is an objective moral fact."
+- question: "If everybody agrees on something, it must be true."
   type: true-false
   answer: false
-  explanation: "Widespread agreement does not establish objectivity. Many false beliefs have been held nearly universally. A moral realist cannot simply point to agreement to prove mind-independent facts; an anti-realist can explain near-universal condemnation of murder through convergent expressions of attitude or parallel social constructions without positing objective facts. As the topic notes, 'agreement alone doesn't establish objectivity — widespread false belief is possible.'"
+  explanation: "Agreement can be a sign, but all can be wrong together. Once nearly everybody thought that the sun moves around the earth."
 
-- question: "Both moral realists and moral anti-realists can, in principle, defend the view that certain moral standards are compelling and non-arbitrary."
+- question: "Realists and their critics can both hold firm moral standards."
   type: true-false
   answer: true
-  explanation: "This is one of the most important points in the debate. Realists ground standards in mind-independent facts; constructivists ground them in rational procedures; expressivists ground them in deeply held, carefully reasoned commitments. Anti-realism does not mean 'anything goes' — it means moral standards are grounded in something other than mind-independent facts, not that they lack all grounding."
+  explanation: "They differ on what the standards rest on, not on whether one should have any."
 
-- question: "What is the key difference between how an expressivist and an error theorist understand the sentence 'Torturing innocents is wrong'?"
+- question: "An expressivist and an error theorist both deny moral facts. How do they differ about “lying is wrong”?"
   type: short-answer
-  answer: "An expressivist says the sentence does not assert a fact at all — it expresses an attitude or commitment (like 'Boo to torturing innocents!'). An error theorist says the sentence does try to assert an objective fact, but since no such moral facts exist, the claim is literally false."
-  explanation: "The distinction turns on what moral language is doing. Expressivists reinterpret moral sentences as non-cognitive — they aren't in the business of asserting truths. Error theorists take moral sentences at face value as fact-assertions, but then argue that the facts they would need to be true (mind-independent moral properties) don't exist in the world. Both are anti-realist, but they disagree about the function of moral language."
+  answer: "The expressivist says: the sentence does not try to state a fact, it shows where the speaker stands. The error theorist says: it does try to, and it fails, because there is no such fact."
+  explanation: "Ask two questions: Does it aim at a fact? Is there one? Expressivist: no. Error theorist: it aims at one, and there is none."
 ```
 
 ## Explainer
 
-You've distinguished normative from metaethical questions. This topic is firmly metaethical: not "what should we do?" but "what kind of thing are moral claims?" When someone says "torturing children for amusement is wrong," are they stating an objective fact that exists independently of human attitudes — like the fact that water is H₂O — or are they doing something else: expressing an attitude, prescribing behavior, or constructing a norm relative to their community? This is the central debate between **moral realism** and **moral anti-realism**.
+Tom is blamed for something he did not do. You say, “That is wrong.” Is this true in the way that “The lake is deep” is true? Or is it true at all?
 
-**Moral realists** hold that there are **mind-independent moral facts**: truths about what is right or wrong that are not made true by anyone's beliefs, preferences, or social practices. Just as "the Earth is roughly spherical" would be true even if everyone believed it was flat, realists claim "gratuitous cruelty is wrong" is true even if every human believed otherwise. Realism comes in multiple varieties. **Non-naturalists** (like G.E. Moore) hold that moral properties are real but not reducible to natural properties like pleasure or evolutionary fitness. **Naturalists** (like Peter Railton) hold that moral facts are real and can be identified with natural facts — "good" means something like "what promotes flourishing." The challenge for realism is **epistemological**: if moral facts are objective features of reality, how do we access them? We can't observe wrongness through a microscope.
+Something is **objective** if it does not become true because somebody thinks so. Are there objective moral truths, or **moral facts**?
 
-**Moral anti-realists** deny that there are mind-independent moral facts but disagree about what moral language is doing instead. **Expressivists** (Hare, Blackburn, Gibbard) say moral statements don't assert facts at all — "gratuitous cruelty is wrong" expresses disapproval or commits the speaker to a norm, rather than describing a state of affairs. **Error theorists** (Mackie) take a harder line: moral statements do try to assert facts, but those facts don't exist, so all positive moral claims are systematically false. **Constructivists** (Korsgaard, Rawls) stake out a middle ground: moral facts are constructed through rational procedures or the conditions of agency, making them objective in a procedural sense without requiring mind-independent moral properties in nature.
+Take your sentence and ask two questions.
 
-The debate has practical implications that are easy to miss. If anti-realism is true, cross-cultural moral disagreement is not surprising — it may reflect different constructions or different expressions of attitude, not different responses to the same moral fact. If realism is true, persistent disagreement becomes harder to explain: why do rational people, looking at the same moral reality, persistently disagree about it? One influential realist response is that moral perception, like perceptual experience, can be distorted by bias, limited perspective, or self-interest — moral disagreement is like disagreement about contested empirical questions rather than like disagreement about mathematics. The sophistication of the debate lies in seeing that both sides have genuine resources: anti-realists can defend rigorous moral standards without facts, and realists can explain disagreement without abandoning objectivity. Neither position entails that morality is arbitrary or that it cannot be reasoned about.
+1. Does it try to state a fact?
+2. Is there such a fact?
+
+The answers give four positions.
+
+**Yes and yes.** This is **moral realism**. Blaming Tom would be wrong even if the whole class were for it.
+
+**No to the first question.** This is **expressivism**. The sentence shows where you stand, and you can give reasons for it. It does not report anything.
+
+**Yes, then no.** This is **error theory**. The philosopher J. L. Mackie held it. We do mean to state a fact, he said, but the world holds no such facts.
+
+**Yes, and in a way of its own.** This is **constructivism**. There is a right answer, but it does not lie there ready. It comes out when people think clearly and fairly.
+
+Notice that all four may stand up for Tom tomorrow.
+
+Why be a realist? We argue as if one of us could be wrong, and we speak of progress, of getting better.
+
+Why doubt it? People have disagreed for thousands of years. And nobody can say with which sense we notice “wrong”.
+
+Realists reply that we do not see numbers either. People may disagree because the question is hard, or because disagreeing suits them.
+
+There are two quick steps to avoid. “All agree, so it is a fact” is one. “No facts, so anything goes” is the other.
+
+The question is open. Each of the four positions still has defenders, and each still has something hard to explain.
 
 

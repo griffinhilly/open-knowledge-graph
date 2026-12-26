@@ -1,0 +1,166 @@
+{
+ "title": "Aesop’s fables",
+ "intro": "You are learning what a fable’s animals stand for. You will read what each plot rewards and test big claims with one story.",
+ "errors": {
+  "picks-decides-c": {
+   "means": "You may be seeing cleverness where something else settles the end.",
+   "next": "Ask: would it end the same way without the idea?"
+  },
+  "picks-decides-s": {
+   "means": "You may be looking at who is big, not at what settles the end.",
+   "next": "Look at who gets the last word."
+  },
+  "picks-decides-p": {
+   "means": "You may be seeing patience where something else settles the end.",
+   "next": "Write down what was done before the danger came."
+  },
+  "picks-decides-k": {
+   "means": "You may be seeing kindness where no good deed comes back.",
+   "next": "Ask who owes something to whom."
+  },
+  "picks-test-f": {
+   "means": "The plot may speak against the claim, or not speak to it at all.",
+   "next": "Say the claim again with the names of these animals."
+  },
+  "picks-test-x": {
+   "means": "The claim may fit this plot, or speak of another kind of case.",
+   "next": "Find the exact word that the plot contradicts."
+  },
+  "picks-test-o": {
+   "means": "The claim’s subject may be in the plot under another name.",
+   "next": "Underline the claim’s subject and search the plot for it."
+  }
+ },
+ "tasks": {
+  "what-decides-it": {
+   "title": "What decides it?",
+   "about": "This checks that you can say what settles the end of a fable."
+  },
+  "fits-breaks-or-beside": {
+   "title": "Fits, breaks or beside",
+   "about": "This checks that you can test a claim about fables with one case."
+  },
+  "animal-or-human": {
+   "title": "Type or real animal?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The type: “{a}”\nThe real animal: {z}.",
+   "say": "Write what the type stands for, in three words. Write what the type gets wrong about the real animal. What does a fable gain by the type? Who could be hurt if people take it for a fact? Then look at this saying:\n{w}\nDoes it speak of an animal or of people? Last, invent another animal for the same behavior. Say why it fits.",
+   "watch": [
+    {
+     "see": "If you call the fable “wrong”:",
+     "means": "You are reading it as a report about animals.",
+     "next": "Ask what it says about people."
+    },
+    {
+     "see": "If your new animal is a type too:",
+     "means": "This is hard to avoid in ten lines.",
+     "next": "Write what your type leaves out."
+    },
+    {
+     "see": "If you put a person or a group in the animal’s place:",
+     "means": "Here a type can become a prejudice.",
+     "next": "Describe one deed instead of a kind of people."
+    }
+   ]
+  },
+  "wolf-in-court": {
+   "title": "The other side speaks",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The fable, in short:\n{p}",
+   "say": "Let {o} speak, in 100 to 120 words. Change no event. Only look at the events from this side. Let the speech answer this question: “{q}” Write the moral that this speaker would print. Set the old moral beside it. Which event does each one lean on?",
+   "watch": [
+    {
+     "see": "If your speaker changes what happened:",
+     "means": "Then it is another fable.",
+     "next": "Keep the events and change what they mean."
+    },
+    {
+     "see": "If your speaker is only sorry for himself or herself:",
+     "means": "A plea needs a reason.",
+     "next": "Add one fact that the others have left out."
+    },
+    {
+     "see": "If both morals seem right:",
+     "means": "A plot can carry more than one.",
+     "next": "Write for whom each would be useful."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "decides": "What decides how this story ends?",
+  "decides.c": "Somebody gets there by an idea or a trick.",
+  "decides.s": "The stronger side wins, right or wrong.",
+  "decides.p": "Steady effort or early care pays.",
+  "decides.k": "A good deed returns to the one who did it.",
+  "decides.w1": "Flattery is his tool.",
+  "decides.w2": "He gets out by a trick, not by force.",
+  "decides.w3": "She has an idea that beaks alone could not replace.",
+  "decides.w4": "Reading the tracks saves him.",
+  "decides.w5": "The right word at the right time.",
+  "decides.w6": "The last wish was a plan.",
+  "decides.w7": "He beats the fox with the fox’s own weapon.",
+  "decides.w8": "She uses an idea instead of a jump.",
+  "decides.w9": "The reasons do not matter; his power does.",
+  "decides.w10": "Nobody dares to object.",
+  "decides.w11": "She is in his claws; words do not help.",
+  "decides.w12": "The harder one has nothing to fear.",
+  "decides.w13": "The heavy ones decide what happens to the small.",
+  "decides.w14": "Right without power gets them nothing here.",
+  "decides.w15": "Scolding does not stop his claws.",
+  "decides.w16": "The lions answer with their strength.",
+  "decides.w17": "The work was done long before the cold came.",
+  "decides.w18": "She never stops, and that is enough.",
+  "decides.w19": "He prepares in good time.",
+  "decides.w20": "The digging itself was the treasure.",
+  "decides.w21": "Early care would have saved them.",
+  "decides.w22": "Small steps, many times.",
+  "decides.w23": "The hundred small stores were made in time.",
+  "decides.w24": "One bucket a day, for years.",
+  "decides.w25": "The good deed comes back.",
+  "decides.w26": "Each saves the other.",
+  "decides.w27": "The lion remembers.",
+  "decides.w28": "The freed bird pays back.",
+  "decides.w29": "The loan is answered by help.",
+  "decides.w30": "She cared for him, and he is there for her.",
+  "decides.w31": "The shared water comes back as a warning.",
+  "decides.w32": "The shared lunch comes back.",
+  "test": "What does the fable do to the claim?",
+  "test.f": "The plot does what the claim says.",
+  "test.x": "One case like this is enough against “always”, “never” or “all”.",
+  "test.o": "The claim speaks of something that is not in this fable.",
+  "test.w1": "The lamb is innocent and loses.",
+  "test.w2": "Here the fox is the one who is tricked.",
+  "test.w3": "He goes away without grapes.",
+  "test.w4": "There are only people in this one.",
+  "test.w5": "The small one saves the big one.",
+  "test.w6": "This lion is weak.",
+  "test.w7": "The fast one loses.",
+  "test.w8": "Her words change nothing.",
+  "test.w9": "This bird has the best idea of all.",
+  "test.w10": "The fox does no work for it.",
+  "test.w11": "Here an oak talks.",
+  "test.w12": "He thinks before he walks in.",
+  "test.w13": "Praise is what robs her.",
+  "test.w14": "The smallest one wins this fight.",
+  "test.w15": "Nobody punishes him.",
+  "test.w16": "He wants all at once and ends with none.",
+  "test.w17": "He tells the truth too late.",
+  "test.w18": "His voice gives him away.",
+  "test.w19": "He can attack only when they are apart.",
+  "test.w20": "The plan ends with this question.",
+  "test.w21": "What is sweet in one is trouble in the other.",
+  "test.w22": "The bending plant is left.",
+  "test.w23": "No fox comes into it.",
+  "test.w24": "There is no lion here.",
+  "test.w25": "The fable has no wolf.",
+  "test.w26": "No person takes part.",
+  "test.w27": "Nobody races.",
+  "test.w28": "There are only ants and a grasshopper.",
+  "test.w29": "No donkey far or near.",
+  "test.w30": "There is no trap in it.",
+  "test.w31": "The pots have no age.",
+  "test.w32": "No wolf comes in this fable.",
+  "test.w33": "Nothing is lent."
+ }
+}

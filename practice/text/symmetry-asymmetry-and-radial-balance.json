@@ -1,0 +1,184 @@
+{
+ "title": "Check it or judge it",
+ "intro": "You are learning that a mirror can be checked square by square. Balance is something that people judge.",
+ "errors": {
+  "right-row-wrong-square": {
+   "means": "The row is right, but this square already has its twin. You may have paired the wrong squares.",
+   "next": "Find the mirror line first. Then count squares outward from it on both sides."
+  },
+  "picks-a-whole-row": {
+   "means": "This row is in order. A dark spot may have caught your attention.",
+   "next": "Compare twin with twin across the mirror line until one pair differs."
+  },
+  "takes-taste-for-fact": {
+   "means": "This is a judgment. Feeling sure is not the same as proof.",
+   "next": "Ask: could two careful people disagree after looking closely?"
+  },
+  "takes-fact-for-taste": {
+   "means": "This can be checked. Not everything about art is opinion.",
+   "next": "How would you check it? Count, fold or measure."
+  },
+  "misses-the-contradiction": {
+   "means": "The two parts of this sentence cannot both be true. You may have read only the first half.",
+   "next": "Draw the smallest case, three squares in a row."
+  },
+  "sees-a-contradiction-that-is-not-there": {
+   "means": "Nothing in this sentence rules the rest out. A picture can be like this.",
+   "next": "Draw the smallest picture that fits it."
+  }
+ },
+ "tasks": {
+  "mend-the-mirror": {
+   "title": "Mend the mirror",
+   "about": "This checks that you can find the square that breaks a mirror."
+  },
+  "check-judge-or-impossible": {
+   "title": "Check, judge or impossible?",
+   "about": "This checks that you can tell a fact from a judgment, and both from a contradiction."
+  },
+  "from-mirror-to-steady": {
+   "title": "From mirror to steady",
+   "materials": "paper and pencil, or cut paper shapes you already have",
+   "setup": "Start as a mirror picture: {a}.",
+   "say": "Draw it. Then change it: {b}. Now it is not a mirror. Move, shrink or darken other parts until it seems steady to you again. You may not add the twin back. Write your judgment in one sentence that starts “To me …”. Ask a partner, or two people one after the other, without saying what you wanted. Alone, turn the sheet upside down and judge again.",
+   "watch": [
+    {
+     "see": "If you made it a mirror again:",
+     "means": "The easy road is closed for this task.",
+     "next": "Undo one twin and use size or place."
+    },
+    {
+     "see": "If your partner says it tips:",
+     "means": "That is their judgment, and it counts.",
+     "next": "Ask which side and try one change."
+    },
+    {
+     "see": "If you say “it is balanced” as a fact:",
+     "means": "A mirror is a fact, and steadiness is a judgment.",
+     "next": "Add who found it steady."
+    }
+   ]
+  },
+  "equal-is-not-enough": {
+   "title": "Equal is not enough",
+   "materials": "paper with squares, or ruled by hand, and a pencil",
+   "setup": "Use {n}.",
+   "say": "Draw a picture that mirrors left to right. Count the dark squares on each side. Explain why the two numbers must be the same, for every mirror picture: what does each dark square on the left have? Now draw one with equal numbers that is no mirror. Show both to a partner and let them find the broken pair, or check yourself by folding. Write the two sentences: “Every mirror …” and “Not every …”.",
+   "watch": [
+    {
+     "see": "If your reason is “it looks equal”:",
+     "means": "That is what you want to explain.",
+     "next": "Speak about one square and its twin."
+    },
+    {
+     "see": "If your second picture is still a mirror:",
+     "means": "The places still match.",
+     "next": "Move one dark square up or down on one side."
+    },
+    {
+     "see": "If you use a square on the middle line:",
+     "means": "It is its own twin.",
+     "next": "Say that the count leaves it out."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mend.i1": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i1.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i2": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i2.why": "Square 5 of row 1 should match square 5 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i3": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i3.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i4": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i4.why": "Square 5 of row 1 should match square 5 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i5": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i5.why": "In row 4, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i6": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i6.why": "Square 5 of row 2 should match square 5 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i7": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i7.why": "In row 1, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i8": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i8.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i9": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i9.why": "In row 4, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i10": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i10.why": "Square 1 of row 1 should match square 1 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i11": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i11.why": "In row 3, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i12": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i12.why": "Square 3 of row 5 should match square 3 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i13": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i13.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i14": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i14.why": "Square 1 of row 4 should match square 1 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i15": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i15.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i16": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i16.why": "Square 5 of row 2 should match square 5 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i17": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i17.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i18": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i18.why": "Square 4 of row 2 should match square 4 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i19": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i19.why": "In row 1, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i20": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i20.why": "Square 1 of row 1 should match square 1 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i21": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i21.why": "In row 1, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i22": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i22.why": "Square 3 of row 5 should match square 3 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i23": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i23.why": "In row 3, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i24": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i24.why": "Square 2 of row 1 should match square 2 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i25": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i25.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i26": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i26.why": "Square 5 of row 5 should match square 5 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i27": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i27.why": "In row 3, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i28": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i28.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i29": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i29.why": "In row 1, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i30": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i30.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i31": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i31.why": "In row 5, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i32": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i32.why": "Square 5 of row 4 should match square 5 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i33": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i33.why": "In row 5, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i34": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i34.why": "Square 3 of row 4 should match square 3 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i35": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i35.why": "In row 3, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i36": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i36.why": "Square 1 of row 4 should match square 1 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i37": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i37.why": "In row 3, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i38": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i38.why": "Square 3 of row 4 should match square 3 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i39": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i39.why": "In row 5, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i40": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i40.why": "Square 2 of row 4 should match square 2 of row 2. One is dark, one is light. All other pairs match.",
+  "kind": "What kind of statement is this about a picture?",
+  "kind.f": "Count, fold or measure: everybody who does it carefully gets the same answer.",
+  "kind.j": "It tells how the picture strikes somebody. Another careful viewer may say something else.",
+  "kind.x": "The parts of the sentence exclude each other.",
+  "kind.w14": "The sizes can be measured, but “holds in balance” is what a viewer feels.",
+  "kind.w17": "The match can be checked. “Dull” cannot.",
+  "kind.w21": "A window on the left needs its twin on the right. Without it there is no mirror.",
+  "kind.w22": "In a mirror each dark square has a twin, so both sides have the same number.",
+  "kind.w23": "If all are equal, no part is larger than the rest.",
+  "kind.w24": "Twins in a left-right mirror stand at the same height.",
+  "kind.w25": "Evenly around means on every side.",
+  "kind.w26": "If all five are round, none of them has corners.",
+  "kind.w27": "One dot has one place.",
+  "kind.w28": "Color belongs to the match. With color on one side only the halves differ.",
+  "kind.w29": "The quarter turn brings the top edge to the side, so the side needs its dark square too.",
+  "kind.w30": "Then the right half is empty, and the left has no twins."
+ }
+}

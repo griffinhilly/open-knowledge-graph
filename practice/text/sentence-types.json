@@ -29,6 +29,10 @@
   "first-word-means-exclamation": {
    "means": "Your child may be going by the first word.",
    "next": "Read on to the end. What she said is only what the sentence is about. Then we are told that it was true."
+  },
+  "no-person-named": {
+   "means": "No person is named, so your child may not hear that somebody is told to do something.",
+   "next": "Ask, \"Is somebody told to do something?\""
   }
  },
  "tasks": {

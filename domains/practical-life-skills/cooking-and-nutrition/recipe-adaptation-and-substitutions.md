@@ -37,42 +37,77 @@ status: validated
 # Adapting Recipes and Substituting Ingredients
 
 ## Core Idea
-Recipes are guides, not laws. Understanding the role of each ingredient lets you substitute intelligently—if a recipe calls for milk, you can choose cream, coconut milk, or broth depending on what you're making. Similarly, you can substitute vegetables if you match water content and texture. Understanding cooking science lets you adapt with confidence.
+You can change a recipe when you know what each thing in it does. The first question is: is anybody allergic? The second is: what is its job, to hold together, raise, wet, thicken or only taste? What gives only taste is free to change. What holds a dish together or makes it rise needs a stand-in that does the same job.
 
 ## How It's Best Learned
-Make a simple recipe (like a soup or sauce) with exact ingredients first. Then make it again, deliberately substituting one or two ingredients based on what's in your kitchen. Observe what changes and what stays the same.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Take a recipe and write a job beside each thing.
+2. Mark what you could change freely.
+3. Pick a thing with a job and look for a stand-in.
+4. Read the label of the stand-in. Does it contain milk, egg, wheat, nuts, soy, sesame, fish or shellfish?
+5. Work out the amounts for more or fewer people.
+6. Change one thing only, and write what you expect.
+7. A grown-up bakes or cooks it with you. Compare when it has cooled.
+
+Do not taste raw dough or batter. If you are stuck, ask: what would fall apart without this thing?
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- Recipes must be followed exactly; any substitution will ruin the dish. - If an ingredient isn't in the recipe, you can't use it; recipes are rigid.
+- “Leaving it out is the same as swapping it.” Without its glue, a burger falls apart.
+- “A little of it will not hurt an allergic guest.” A trace can be enough.
+- “Natural means free of allergens.” Goat butter is milk, and spelt is wheat.
+- “Double the food, double the time.” Time follows thickness.
+- “Recipes are laws.” Spices, herbs and toppings are yours. Rising and binding have rules.
 
 ## Questions
 
 ```yaml
-- question: "A cake recipe calls for 1 cup of buttermilk but you only have regular whole milk. Which substitution best replicates buttermilk's role?"
+- question: "Pancakes need an egg, and a guest is allergic to egg. What can bind them?"
   type: multiple-choice
-  options: ["Use 1 cup of heavy cream", "Use 1 cup of whole milk with 1 tablespoon of lemon juice stirred in, rested 5 minutes", "Use 1 cup of water", "Use 1/2 cup of sour cream thinned with 1/2 cup water"]
+  options:
+    - "a spoon of mayonnaise"
+    - "ground flax in water"
+    - "the egg white only"
+    - "a spoon of cornflakes"
   answer: 1
-  explanation: "Buttermilk is acidic and liquid. The acid activates baking soda (a common leavener) and tenderizes gluten. Acidified whole milk replicates both the acidity and the liquid volume, making it the closest functional substitute. Heavy cream lacks sufficient acidity and changes the fat content dramatically. Water provides liquid but no acid or protein. Sour cream thinned with water is workable but alters fat content and viscosity more than necessary."
+  explanation: "One tablespoon of ground flax in 3 of water gets thick in 5 minutes and holds the batter. Mayonnaise and egg white are egg."
 
-- question: "Baking recipes and stovetop recipes are equally tolerant of ingredient substitutions."
+- question: "Twice the batter in the same deep pan bakes in the same time."
   type: true-false
   answer: false
-  explanation: "Baking relies on precise chemical reactions — acid-base leavening, gluten development, fat-to-liquid ratios, and protein coagulation — all of which depend on exact ingredient properties. A wrong substitution can prevent a cake from rising or cause cookies to spread flat. Stovetop cooking (soups, stir-fries, sautés) is far more forgiving because the primary variables are heat and flavor, which tolerate a wide range of ingredient swaps without structural failure."
+  explanation: "The batter is deeper, so heat needs longer to reach the middle. Two pans of the first size keep the time."
 
-- question: "Before substituting an ingredient, what is the most important question to ask?"
+- question: "Before you swap anything: which two questions come first, and why?"
   type: short-answer
-  answer: "What function does this ingredient serve in the dish — does it provide structure, moisture, fat, acidity, leavening, binding, or flavor — and can my substitute replicate that function?"
-  explanation: "Every ingredient does a job. Eggs bind, emulsify, and leaven. Butter adds fat and flavor. Buttermilk provides acid and liquid. Oil keeps baked goods moist. If you understand the role, you can find a substitute that shares the key property. Substituting based solely on flavor or appearance (e.g., swapping applesauce for eggs because both are wet) often fails because it misses structural functions. Asking 'why is this ingredient here?' is the core skill of confident, improvisational cooking."
+  answer: "Is anybody allergic? What does the thing do in the dish? The first keeps guests safe, the second keeps the dish together."
+  explanation: "Butter can be swapped in ten ways. Not every way is free of milk or keeps a pie crust crisp."
 ```
 
 ## Explainer
 
-The key insight behind successful ingredient substitution is that every ingredient plays one or more functional roles in a dish, and a good substitute is one that replicates the relevant function — not necessarily the flavor or appearance. Eggs, for example, can bind (holding a patty together), emulsify (combining fat and water in a sauce), leaven (trapping air in a batter), or add moisture depending on the recipe. Substituting eggs with flax meal works for binding in a burger but fails for leavening in a soufflé, because flax meal cannot trap air. Before making any substitution, the question to ask is: what is this ingredient actually doing here?
+There is no egg in the house, and guests are at the door. Is dinner lost? No, if you know what the egg was doing.
 
-Common ingredient functions fall into a few categories. Fats (butter, oil, cream) add richness, carry fat-soluble flavors, tenderize gluten, and help with browning. Acids (buttermilk, yogurt, vinegar, citrus) activate baking soda, tenderize proteins, and brighten flavor. Binders (eggs, flaxseed, cornstarch) hold structure together. Leaveners (baking soda, baking powder, yeast) produce gas that makes baked goods rise. Moisture sources (milk, broth, juice) hydrate dry ingredients and affect final texture. Once you categorize an ingredient by its function, the field of valid substitutes becomes much clearer.
+A substitute is a stand-in that does the same job. There are five jobs to look for.
 
-Baking and stovetop cooking tolerate substitutions very differently. Stovetop dishes — soups, stir-fries, braises, sautés — are primarily flavor and texture problems. You can swap one vegetable for another, use chicken broth instead of beef broth, or omit an herb entirely, and the dish adapts. Baking is a chemistry problem. The ratios of acid to base (for leavening), fat to flour (for tenderness), liquid to dry ingredients (for hydration), and protein to structure matter precisely. A substitution that changes the pH, fat content, or moisture level can prevent a cake from rising or cause bread to come out dense. This is not a reason to avoid baking substitutions, but it is a reason to understand the chemistry before improvising.
+- Bind, or hold together: egg in a burger.
+- Raise: baking soda in pancakes.
+- Wet: milk in a batter.
+- Thicken: cornstarch in a sauce.
+- Taste: parsley on top.
 
-Scaling a recipe (from your cooking-conversions-scaling work) interacts with substitution in an important way. Some ingredients scale linearly — if you double a soup recipe, you double the broth. Others do not — leavening agents often need less than double when doubling a baked recipe, because too much baking soda produces a metallic taste. When you are both scaling and substituting, consider each ingredient's function at the new quantity, not just its flavor contribution.
+**One example.** You plan lentil patties, and one guest is allergic to egg. The egg's job here is glue. Your stand-in is 1 tablespoon of ground flax in 3 tablespoons of water. You read its label. The grown-up uses a clean pan, and the patties hold.
 
-Building confidence with substitutions comes from practice and observation. Start with low-stakes stovetop dishes and make deliberate swaps — use coconut milk instead of cream in a curry, swap spinach for kale in a frittata — then note what changed in texture, flavor, and cooking behavior. Keep a mental or written log of what worked and why. Over time, this builds the intuition to improvise freely, which is the difference between following a recipe and actually knowing how to cook.
+Four swaps are worth knowing.
+
+- 1 cup buttermilk: 1 tablespoon lemon juice, then milk up to 1 cup.
+- 1 teaspoon baking powder: ¼ teaspoon baking soda and ⅝ teaspoon cream of tartar.
+- 1 tablespoon cornstarch: 2 tablespoons flour.
+- Dried herbs for fresh: use about a third. Take 1 teaspoon dried for 1 tablespoon fresh, then taste.
+
+For more people, multiply. Soup for 6 takes 2 cups of lentils. For 15 that is 2½ times as much, so 5 cups. Start lower with spices. Time follows thickness: more cookies take the same minutes, while a deeper cake takes more.
+
+Ask your guest about allergies. Nine are common: milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame. Names can hide them: whey is milk, tahini is sesame and spelt is wheat. A severe reaction can start within minutes, with a swollen face, tongue or throat, hard breathing or fainting. Tell a grown-up at once. Use epinephrine at once if it is there, then call 911. With no grown-up near, you call 911.
+
+Cooks who lacked something have invented much: bread without wheat, and milk from oats or beans.

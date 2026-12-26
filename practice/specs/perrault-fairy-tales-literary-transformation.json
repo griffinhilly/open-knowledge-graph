@@ -1,0 +1,834 @@
+{
+ "topic": "perrault-fairy-tales-literary-transformation",
+ "learner": "self",
+ "jobs": {
+  "whose-cinderella": "recognize by text evidence",
+  "can-the-book-show-it": "what a source can and cannot prove",
+  "two-morals": "produce; morals that disagree",
+  "into-the-salon": "transfer; dress a plot for other listeners"
+ },
+ "understand": {
+  "who": "Charles Perrault, 1628 to 1703, a French official and member of the French Academy, published eight prose tales in 1697: “Stories or Tales of Past Times, with Morals”",
+  "salon": "he wrote for people of high society who met in salons to talk, joke and read to one another; women such as Madame d’Aulnoy wrote wonder tales there before him",
+  "signs": "in his tales you find mirrors, coaches, court dress and polite speech, small jokes for grown-ups, and rhymed morals, often two that do not agree",
+  "source": "he used plots that people knew; what exactly he heard or read we do not know, so we cannot say for each detail that he took it out",
+  "compare": "some things we think belong to a tale are his (glass slipper, godmother, pumpkin); others are from the Grimms or from films"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells by its details which printed Cinderella a line comes from"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "says what a book can prove about its writer and what it cannot"
+  },
+  "judge": {
+   "claim": "produce",
+   "does": "tests two morals against one plot and writes a third"
+  },
+  "recast": {
+   "claim": "transfer",
+   "does": "tells one plot for two circles of listeners and names what changed"
+  }
+ },
+ "errors": {
+  "picks-whose-p": {
+   "looks": "thinks it is Perrault",
+   "suggests": "glass, pumpkin and godmother are his; tree and pigeons are not",
+   "next": "ask: does the magic come from a godmother?"
+  },
+  "picks-whose-g": {
+   "looks": "thinks it is the Grimms",
+   "suggests": "tree and pigeons are theirs; the godmother is not",
+   "next": "ask: does the magic come from the mother’s grave?"
+  },
+  "picks-whose-b": {
+   "looks": "thinks it is in both",
+   "suggests": "the plot is shared, many details are not",
+   "next": "look for the detail: glass or gold, wand or tree?"
+  },
+  "picks-prove-y": {
+   "looks": "thinks the book shows it",
+   "suggests": "ask on which page it would stand",
+   "next": "look for the exact words that prove it"
+  },
+  "picks-prove-n": {
+   "looks": "thinks the book speaks against it",
+   "suggests": "perhaps the book is only silent",
+   "next": "silence is not a no; look for words that say the opposite"
+  },
+  "picks-prove-o": {
+   "looks": "thinks another source is needed",
+   "suggests": "perhaps the book itself is enough",
+   "next": "ask: is this about the text, or about things around it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-cinderella",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whose",
+    "groups": {
+     "p": "only Perrault, 1697",
+     "g": "only the Grimms, 1812",
+     "b": "both books"
+    },
+    "items": [
+     {
+      "t": "Her godmother touches a pumpkin with a wand, and it becomes a coach.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One of her slippers is made of glass.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Six mice become six horses.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A rat with fine whiskers is made into the coachman.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The sisters talk for days about red velvet, French trimming and the right hairdresser.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "She gives her sisters oranges and lemons at the ball, and they do not know her.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "In the end she forgives both sisters and marries them to two great lords.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Two rhymed morals stand at the end.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Do lend me your yellow dress,” she says to test her sister.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The lizards from behind the watering can become footmen.",
+      "g": "p",
+      "e": {
+       "g": "picks-whose-g",
+       "b": "picks-whose-b"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "She shakes a little tree on her mother’s grave, and a dress falls down.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two pigeons pick the bad lentils out of the ashes.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“The bad ones go into your crop, the good ones go into the pot.”",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "She climbs to the pigeon roost to see the lights of the ball.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The prince has the stairs covered with pitch, and the slipper sticks.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The lost slipper is made of gold.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Her dying mother tells her to plant a tree.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The feast lasts three days.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Peas and lentils are thrown into the ashes for her to sort.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The birds call out that the wrong bride is sitting in the coach.",
+      "g": "g",
+      "e": {
+       "p": "picks-whose-p",
+       "b": "picks-whose-b"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Her father has married a second time.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "She sleeps by the ashes, and from there she has her name.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "There are two stepsisters.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "She must leave the ball before midnight.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "She helps her sisters to get dressed for the feast.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The king’s son stays at her side at the feast.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The prince does not know who the beautiful stranger is.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She loses a slipper as she runs away.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Many try the slipper, and it fits only one.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "She rides to the feast in a fine coach.",
+      "g": "b",
+      "e": {
+       "p": "picks-whose-p",
+       "g": "picks-whose-g"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-the-book-show-it",
+   "can": "prove",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prove",
+    "groups": {
+     "y": "the book shows it",
+     "n": "the book speaks against it",
+     "o": "you need another source"
+    },
+    "items": [
+     {
+      "t": "“Each tale is followed by a moral in verse.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Cinderella has two morals that do not say the same.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The tales speak of mirrors, coaches and court dress.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The slipper is made of glass here.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The writer likes to joke with grown-up readers.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Little Red Riding Hood ends badly in this book.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The book has a tale about a cat in boots.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The moral on the wolf speaks of gentle wolves that are the most dangerous.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The cat gets the king’s favor by lies and good manners.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Cinderella forgives her sisters.”",
+      "g": "y",
+      "e": {
+       "n": "picks-prove-n",
+       "o": "picks-prove-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Perrault’s tales are told in the rough words of the street.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“In this book Cinderella’s help comes from a tree.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“The book leaves it to you to find a lesson.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“A hunter saves Little Red Riding Hood.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The sisters are punished at the end.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“All the morals are deadly serious.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Sleeping Beauty’s tale ends with the wedding.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The people in the tales live like farmers of the year 1000.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“At the end of his tale Puss in Boots is as poor as before.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“The first moral of ‘Cinderella’ praises beauty as the greatest gift of all.”",
+      "g": "n",
+      "e": {
+       "y": "picks-prove-y",
+       "o": "picks-prove-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“He heard this tale from his children’s nurse.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Older tellers had a crueler ending, and he cut it.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Ladies in the salons had written such tales before him.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The king liked the book.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“It sold better than any other book of that year.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“A Cinderella was printed in Italy sixty years earlier.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Farmers at that time told this tale by the fire.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“The Grimms had read his tales.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“His son wrote a part of it.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“He was the first who ever told of a glass slipper.”",
+      "g": "o",
+      "e": {
+       "y": "picks-prove-y",
+       "n": "picks-prove-n"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-morals",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Cinderella”: a girl is treated like a servant. A godmother gives her clothes and a coach. A slipper finds her, and she forgives.",
+      "a": "grace is worth more than beauty",
+      "b": "wit and courage are good, but without a godfather or godmother they may not help you",
+      "q": "which one is the joke, and at whom is it aimed?"
+     },
+     {
+      "t": "“Puss in Boots”: a cat lies to a king, tricks an ogre and makes a miller’s son a marquis.",
+      "a": "skill and industry are worth more than an inheritance",
+      "b": "clothes, a good face and youth help to win a heart",
+      "q": "who did the work here, and who got the prize?"
+     },
+     {
+      "t": "“The Fairies”: a girl gives an old woman water, and from then on jewels fall from her lips as she speaks. Her rude sister gets toads.",
+      "a": "kind words are worth more than jewels",
+      "b": "politeness costs some effort, but it is repaid when you least expect it",
+      "q": "would she still be kind if there were no reward?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the tale by Perrault, in short: {t}",
+   "ask": "first moral: {a} | second moral: {b} | find for each the event that carries it | say where they pull in different directions | answer: {q} | write a third moral of 25 words at most that Perrault would not have printed",
+   "watch": [
+    {
+     "see": "you choose the “right” one at once",
+     "means": "both are printed; the book lets them stand side by side",
+     "next": "write what each one is blind to"
+    },
+    {
+     "see": "you find no joke",
+     "means": "the tone is polite, so it is easy to miss",
+     "next": "read the second moral as if somebody smiled while saying it"
+    },
+    {
+     "see": "your third moral fits any tale",
+     "means": "it leans on no event",
+     "next": "put one thing from this tale into it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "into-the-salon",
+   "can": "recast",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "A boy trades a cow for beans, and his mother is angry. The beans grow.",
+      "a": "a gaming group online",
+      "b": "a dinner of rich business people"
+     },
+     {
+      "p": "Three little pigs build three houses. A wolf blows.",
+      "a": "builders on their lunch break",
+      "b": "the guests at a royal wedding"
+     },
+     {
+      "p": "A wolf lies about his voice to get into a house where seven little goats are alone.",
+      "a": "a class that learns about fake messages",
+      "b": "fashion people who care about looks"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the plot: {p}",
+   "ask": "tell it in 80 words for {a} | tell it in 80 words for {b} | change dress, words, jokes and things; keep the plot | give each version a moral in two lines | make a list: what did the listeners change without saying a word? | write one sentence: what did Perrault do that you have done here?",
+   "watch": [
+    {
+     "see": "only the names are different",
+     "means": "the listeners have not changed anything yet",
+     "next": "ask what they would laugh at"
+    },
+    {
+     "see": "one version makes fun of its listeners",
+     "means": "Perrault joked with his readers, not only about them",
+     "next": "let them win one point"
+    },
+    {
+     "see": "the plot has changed too",
+     "means": "perhaps these listeners need another end",
+     "next": "say so; it is a finding, not a mistake"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Little Red Riding Hood in three versions": "fairy-tale-oral-literary-roots has it",
+  "Bluebeard": "a man who murders his wives; not told, only named in the source",
+  "the wolf’s bed scene and the cannibalism that the old page describes": "left out for this age"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/29021 (Perrault in English, with both morals)",
+  "https://sites.pitt.edu/~dash/type0510a.html (Cinderella: Perrault; Grimm 1812)",
+  "https://en.wikipedia.org/wiki/Charles_Perrault"
+ ],
+ "lines": {
+  "whose": "in which printed “Cinderella” does this stand?",
+  "whose.p": "it is his: the godmother, the glass, the court",
+  "whose.g": "it is theirs: the tree on the grave, the pigeons, the gold",
+  "whose.b": "the two tales share the plot",
+  "whose.w1": "the pumpkin rolls only in the French book",
+  "whose.w2": "glass is Perrault’s; the Grimms have gold",
+  "whose.w3": "the changed animals belong to the godmother",
+  "whose.w4": "this joke is Perrault’s",
+  "whose.w5": "he has the fashion of Paris in it",
+  "whose.w6": "courtly manners, only in the French tale",
+  "whose.w7": "the forgiveness is Perrault’s ending",
+  "whose.w8": "verse morals are the mark of his book",
+  "whose.w9": "the sly little joke is his",
+  "whose.w10": "another change made by the godmother",
+  "whose.w11": "the help comes from the dead mother",
+  "whose.w12": "the birds sort only in the German tale",
+  "whose.w13": "this is her rhyme for the pigeons",
+  "whose.w14": "she looks from outside on the first night",
+  "whose.w15": "this trick is not in the French tale",
+  "whose.w16": "the Grimms print gold, not glass",
+  "whose.w17": "so the tree has its power",
+  "whose.w18": "in Perrault there are two evenings",
+  "whose.w19": "sorting is her task in the German book",
+  "whose.w20": "the pigeons know the truth",
+  "whose.w21": "the new marriage starts both tales",
+  "whose.w22": "the name comes from ash and cinder in both",
+  "whose.w23": "the number is the same",
+  "whose.w24": "Perrault has it, and the version of 1812 too",
+  "whose.w25": "she has to do it in both books",
+  "whose.w26": "nobody else interests him in either tale",
+  "whose.w27": "the secret drives both plots",
+  "whose.w28": "the slipper is the heart of the plot",
+  "whose.w29": "the test is shared",
+  "whose.w30": "in 1697 it was a pumpkin, in 1812 it just stands there",
+  "prove": "you have only Perrault’s book of 1697 in front of you. What about this statement?",
+  "prove.y": "you can put your finger on the page",
+  "prove.n": "the page says the opposite",
+  "prove.o": "the book says nothing about it",
+  "prove.w1": "the verses stand on the page",
+  "prove.w2": "one praises grace, the other says you need a godmother",
+  "prove.w3": "the words are in the text",
+  "prove.w4": "it is already in the title",
+  "prove.w5": "read what he says about a hundred years of waiting",
+  "prove.w6": "the tale stops there",
+  "prove.w7": "you can open it at that page",
+  "prove.w8": "it is there in rhyme",
+  "prove.w9": "the plot tells it step by step",
+  "prove.w10": "she says it at the end",
+  "prove.w11": "his sentences are polite and polished",
+  "prove.w12": "it comes from a godmother with a wand",
+  "prove.w13": "it prints a moral under each tale",
+  "prove.w14": "no hunter comes in this book",
+  "prove.w15": "they are forgiven and married to lords",
+  "prove.w16": "several of them wink at the reader",
+  "prove.w17": "here it goes on, with an ogress as mother-in-law",
+  "prove.w18": "they have mirrors and hairdressers",
+  "prove.w19": "he becomes a great lord and hunts mice only for fun",
+  "prove.w20": "the moral puts grace above beauty",
+  "prove.w21": "the book does not name a teller",
+  "prove.w22": "for that you need an older version",
+  "prove.w23": "you must look into their books",
+  "prove.w24": "a letter or a diary could tell",
+  "prove.w25": "the printer’s lists would show it",
+  "prove.w26": "for that you must open Basile’s book",
+  "prove.w27": "the page cannot hear them",
+  "prove.w28": "their notes would tell you, not his book",
+  "prove.w29": "people still argue about it, with other papers",
+  "prove.w30": "“first” needs a look at everything before"
+ }
+}

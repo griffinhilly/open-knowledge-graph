@@ -1,0 +1,861 @@
+{
+ "topic": "food-handling-and-contamination",
+ "learner": "self",
+ "understand": {
+  "road": "germs travel by hands, by tools and cloths, and by drops",
+  "order": "ready food first, raw meat last, then soap",
+  "wash": "hands, 20 seconds with soap; boards and knives with hot water and soap; no washing of raw chicken; produce under running water without soap; bagged washed salad not again",
+  "heat": "heat helps only the food that gets hot, and not against every poison or any allergen",
+  "raw": "not only meat: eggs, flour, sprouts and unwashed produce too",
+  "allergy": "a severe reaction can start within minutes: swelling of face, tongue or throat, hard breathing, faint: tell a grown-up at once; epinephrine at once if it is there; then 911; no grown-up near: you call 911",
+  "ill": "who has diarrhea or vomits does not cook for others until two days after it ends"
+ },
+ "can": {
+  "road": {
+   "claim": "explain",
+   "does": "names the way by which germs or allergens reached the food"
+  },
+  "stop": {
+   "claim": "transfer",
+   "does": "finds the best moment to stop a germ road and explains it"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "orders the steps of a meal so that raw and ready never meet"
+  },
+  "allergy": {
+   "claim": "explain",
+   "does": "compares how germs and allergens travel and what stops them"
+  }
+ },
+ "errors": {
+  "heat-fixes-everything": {
+   "looks": "expects cooking to undo every slip",
+   "suggests": "heat is the best-known defense",
+   "next": "ask: is there a food in the story that is never cooked?"
+  },
+  "rinse-is-enough": {
+   "looks": "takes a rinse or a wipe for washing",
+   "suggests": "it looks clean",
+   "next": "say the full wash: soap, 20 seconds, rinse, dry"
+  },
+  "only-meat-counts": {
+   "looks": "looks only at raw meat",
+   "suggests": "it is the best-known source",
+   "next": "think of eggs, flour, sprouts, unwashed produce, hands and cloths"
+  },
+  "danger-everywhere": {
+   "looks": "sees a germ road where there is none",
+   "suggests": "once you look for germs, they seem to be everywhere",
+   "next": "name the road: from what, by what, to what"
+  },
+  "time-forgotten": {
+   "looks": "does not count the warm hours",
+   "suggests": "nothing seems to happen",
+   "next": "write the clock time beside each step"
+  },
+  "allergen-is-no-germ": {
+   "looks": "treats an allergen like a germ",
+   "suggests": "both are carried in the same way",
+   "next": "ask: does heat change it? no"
+  },
+  "wrong-road": {
+   "looks": "sees the danger but names another road",
+   "suggests": "the scene has hands, tools and drops",
+   "next": "ask: what touched the food last?"
+  },
+  "missed-road": {
+   "looks": "sees no road where there is one",
+   "suggests": "the slip is one small step in the story",
+   "next": "ask: where did raw or dirty meet the food?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-road",
+   "can": "road",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "road",
+    "groups": {
+     "h": "by hands",
+     "t": "by a tool, board or cloth",
+     "d": "by drops or splashes",
+     "n": "there is no such road here"
+    },
+    "items": [
+     {
+      "t": "Egg shells were cracked, then the same fingers tore the basil for the salad.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "He shaped burgers, wiped his palms on his pants and sliced bread.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Chicken juice on a thumb got onto the phone; later the same person tapped the phone and then ate an apple.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A cook changed a diaper, rinsed for three seconds and mixed the slaw.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "rinse-is-enough"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The dog got a pat; then grapes were pulled off the stem for guests.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Gloves touched raw fish, and the same gloves laid lettuce on the buns.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Someone sneezed into a palm and went on filling dumplings.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "One knife: raw pork first, then a cucumber, with a wipe in between.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "rinse-is-enough"
+      }
+     },
+     {
+      "t": "The sponge that cleaned up raw egg then wiped the fruit plate.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Tongs put raw chicken on the grill and served it an hour later.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "A wooden board: raw beef, a quick rinse, then tomatoes for a salad.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "rinse-is-enough"
+      }
+     },
+     {
+      "t": "The spoon that stirred wheat pasta went into the pot for a guest who may not eat wheat.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Cooked kebabs came back on the platter that had held them raw.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "A towel dried hands after raw fish, and then the salad bowls.",
+      "g": "t",
+      "e": {
+       "h": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "A chicken was rinsed in the sink next to a bowl of berries.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Thawing beef sat on the top shelf; a cake stood below it.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Raw marinade dripped onto peppers that were done already.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A bag of raw shrimp leaked onto the bread in the shopping cart.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Juice from a pack of ground turkey ran under the lettuce drawer.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Meat was pounded without a cover; beside it lay sliced fruit.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Somebody poured the liquid from the raw chicken pack into a sink full of washed greens.",
+      "g": "d",
+      "e": {
+       "h": "wrong-road",
+       "t": "wrong-road",
+       "n": "missed-road"
+      }
+     },
+     {
+      "t": "Onions were cut first, then raw chicken on the same board; all of it was cooked together to 165°F.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Raw fish on one board, salad on another, soap for the hands in between.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Tongs for raw chicken went into the sink; clean tongs served it.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Beef thawed in a closed box on the lowest shelf.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Hands were washed for 20 seconds after the eggs; then the bread was cut.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Raw potatoes were peeled, and after them carrots, with the same peeler.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "The marinade boiled hard before it became the sauce.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Cheese was cut, then washed apples, on one board.",
+      "g": "n",
+      "e": {
+       "h": "danger-everywhere",
+       "t": "danger-everywhere",
+       "d": "danger-everywhere"
+      }
+     },
+     {
+      "t": "Fingers cracked eggs and then took a cookie out of the jar.",
+      "g": "h",
+      "e": {
+       "t": "wrong-road",
+       "d": "wrong-road",
+       "n": "missed-road"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stop-the-story",
+   "can": "stop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Raw chicken is in the sink. The cook turns on the tap to rinse it.",
+      "a": "“Leave the water off, please.”",
+      "no": {
+       "“Use warm water, not cold.”": "rinse-is-enough",
+       "“Use a little soap with it.”": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A board looks clean after raw meat. It was wiped with a dry cloth.",
+      "a": "no, germs cannot be seen",
+      "no": {
+       "yes, because it is dry now": "rinse-is-enough",
+       "yes, if the meat was fresh": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chicken touched the lettuce. The chicken is then cooked to 170°F.",
+      "a": "the lettuce",
+      "no": {
+       "the chicken": "heat-fixes-everything",
+       "neither, all is hot now": "heat-fixes-everything"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The salad board is used first, the meat board after it.",
+      "a": "raw salad meets no meat",
+      "no": {
+       "meat gets much softer that way": "danger-everywhere",
+       "salad needs a board that is dry": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A home has one board and one knife.",
+      "a": "ready food first, soap at the end",
+      "no": {
+       "meat first, a quick rinse, then salad": "rinse-is-enough",
+       "never again a salad with a meat dish": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Alma is allergic to peanuts. The satay pot was boiled out for ten minutes, no soap.",
+      "a": "no, heat does not remove peanut",
+      "no": {
+       "yes, ten minutes of boiling clean it": "allergen-is-no-germ",
+       "yes, allergens are gone at 165°F": "allergen-is-no-germ"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I will just pick the nuts off her plate.”",
+      "a": "traces stay on the food",
+      "no": {
+       "nothing, since nuts are dry": "allergen-is-no-germ",
+       "only the taste of them stays": "allergen-is-no-germ"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A child near the counter tastes raw cookie dough without egg.",
+      "a": "no, raw flour can carry germs",
+      "no": {
+       "yes, without egg it always is": "only-meat-counts",
+       "yes, the sugar kills the germs": "only-meat-counts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Bean sprouts are put on a sandwich for Grandmother, who is ill.",
+      "a": "germs grow in warm sprouts",
+      "no": {
+       "sprouts are too hard for her teeth": "only-meat-counts",
+       "sprouts are only made for soup": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lemons are washed before they are cut.",
+      "a": "the knife carries dirt inside",
+      "no": {
+       "the peel gets softer in water": "danger-everywhere",
+       "it makes them taste more sour": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bagged salad says: washed, ready to eat.",
+      "a": "no, that can only add germs",
+      "no": {
+       "yes, three times is the rule": "danger-everywhere",
+       "yes, with a small drop of soap": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Apples are to be cleaned.",
+      "a": "running water and a rub",
+      "no": {
+       "a drop of dish soap": "rinse-is-enough",
+       "a cap of bleach in water": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Raw chicken, two hours on the counter “to come to room temperature”, then cooked to 165°F.",
+      "a": "no, it stays cold until its turn",
+      "no": {
+       "yes, 165°F repairs all of that": "heat-fixes-everything",
+       "yes, chicken needs two hours for it": "time-forgotten"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hands are washed for as long as it takes to say “clean”.",
+      "a": "20 seconds with soap",
+      "no": {
+       "5 seconds with hot water": "rinse-is-enough",
+       "a minute without soap": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cook has diarrhea and wants to cook for the club.",
+      "a": "someone else cooks",
+      "no": {
+       "he wears gloves": "heat-fixes-everything",
+       "he cooks everything very hot": "heat-fixes-everything"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cut on a finger, covered with a bandage. Salad has to be made.",
+      "a": "a clean glove over it",
+      "no": {
+       "nothing, since it is covered": "rinse-is-enough",
+       "a rinse of the bandage": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Six at the table, one platter. The raw kebabs were on it.",
+      "a": "a clean platter",
+      "no": {
+       "a paper towel on top": "rinse-is-enough",
+       "a hotter grill": "heat-fixes-everything"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The kitchen towel has hung there for a week.",
+      "a": "the washing machine",
+      "no": {
+       "drying lettuce": "rinse-is-enough",
+       "wiping up raw egg": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A lunch box with a chicken sandwich lies in a warm bag from 7 to 12.",
+      "a": "something frozen beside it",
+      "no": {
+       "some more bread around it": "time-forgotten",
+       "a box with a tighter lid": "time-forgotten"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“We always washed our chicken, and nobody got ill.”",
+      "a": "“You were lucky so far; it splashes.”",
+      "no": {
+       "“Then it is safe in your kitchen.”": "rinse-is-enough",
+       "“You did everything wrong for years.”": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three hours after a picnic, two people feel sick.",
+      "a": "no; some germs take days",
+      "no": {
+       "yes, the last thing they ate": "time-forgotten",
+       "yes, the one that smelled odd": "only-meat-counts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone has bloody diarrhea after a meal.",
+      "a": "a doctor is called",
+      "no": {
+       "a day of waiting": "time-forgotten",
+       "a big glass of juice": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cook tastes the soup and puts the spoon back into the pot.",
+      "a": "a clean spoon each time",
+      "no": {
+       "a quick lick before it goes in": "rinse-is-enough",
+       "a spoon with a longer handle": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Raw meat, eggs and salad go into one shopping bag.",
+      "a": "meat gets its own closed bag",
+      "no": {
+       "eggs go on the salad": "only-meat-counts",
+       "meat goes on top": "only-meat-counts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The cook washed hands before raw chicken, but not after it. Then the cook opened the drawer.",
+      "a": "on the hands and on the handle of the drawer",
+      "no": {
+       "nowhere, since the hands were clean at the start": "rinse-is-enough",
+       "only in the pan": "heat-fixes-everything"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two cutting boards: one is green, one is red. A cook uses the red one only for raw meat.",
+      "a": "it shows at a glance which board met raw meat",
+      "no": {
+       "red boards kill germs, green ones do not": "rinse-is-enough",
+       "it is only pretty": "danger-everywhere"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Raw chicken is thawed in a bowl of cold water in the sink. Then the lettuce is washed in the same sink.",
+      "a": "the sink is scrubbed with soap and hot water",
+      "no": {
+       "nothing, since the water ran down the drain": "rinse-is-enough",
+       "a longer thaw": "time-forgotten"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cook rinses a whole melon before cutting it, though the peel is thrown away.",
+      "a": "no, the knife would push dirt from the peel inside",
+      "no": {
+       "yes, because nobody ever eats the peel of a melon": "only-meat-counts",
+       "yes, melons are clean": "only-meat-counts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A guest is allergic to milk. The cook fried cheese in the pan and wiped it with paper.",
+      "a": "a wash with soap and water, or another pan",
+      "no": {
+       "a very hot minute on the burner": "allergen-is-no-germ",
+       "a second paper towel, a dry one": "rinse-is-enough"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Someone wears gloves for raw meat and then takes the salt with them on.",
+      "a": "gloves off, hands washed, then the salt",
+      "no": {
+       "salt first with the gloves, wash them later": "rinse-is-enough",
+       "rinse the gloves": "rinse-is-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-board-kitchen",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "chicken tacos with fresh salsa and lettuce",
+      "key": "salsa and lettuce first, into closed bowls; chicken last; then board, knife, sink and hands with soap; clean plate for the cooked chicken"
+     },
+     {
+      "meal": "fish cakes with cucumber salad",
+      "key": "cucumber first; fish and egg next; soap; clean plate"
+     },
+     {
+      "meal": "burgers with tomato and onion",
+      "key": "tomato and onion first; shape the meat; soap for 20 seconds; new plate and clean tongs"
+     },
+     {
+      "meal": "stir-fry with pork, peppers and fresh herbs on top",
+      "key": "herbs first, set aside; peppers; pork last; soap before anybody touches the herbs"
+     }
+    ]
+   },
+   "materials": "paper strips, a pencil",
+   "setup": "the kitchen has one board and one knife | the meal: {meal}",
+   "ask": "write each step on a strip | put them in an order in which raw meat, fish or egg meets nothing that is eaten raw | add the strips soap 20 seconds and clean plate where they belong | write a grown-up’s name beside raw meat and the blade | compare: {key} | what may you do?",
+   "watch": [
+    {
+     "see": "If raw meat comes first",
+     "means": "Then everything has to be washed before the salad.",
+     "next": "Try the other way round and count the washes."
+    },
+    {
+     "see": "If the soap strip lies right after the raw meat",
+     "means": "That is its best place.",
+     "next": "Ask what was touched in between: tap, phone, drawer."
+    },
+    {
+     "see": "If you forgot the plate",
+     "means": "It is the most common slip at a grill.",
+     "next": "Add a strip: clean plate."
+    },
+    {
+     "see": "If you gave yourself washing greens, setting the table and calling the time",
+     "means": "These are real jobs.",
+     "next": "Offer them at the next meal."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "two-roads",
+   "can": "allergy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "guest": "Alma, allergic to peanuts; satay is on the menu",
+      "key": "her food first, in clean pans with clean tools, or a menu without peanuts for all; heat does not help"
+     },
+     {
+      "guest": "Ben has celiac disease; there is wheat pasta",
+      "key": "his own pot, colander and spoon; no shared water; heat does not help"
+     },
+     {
+      "guest": "Chidi is allergic to egg; there is fried rice",
+      "key": "his portion without egg from a clean pan before the others; read the label of every sauce"
+     },
+     {
+      "guest": "Dana is allergic to shellfish; there is shrimp soup",
+      "key": "another pot; the same oil or broth is not shared; heat does not help"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the guest: {guest}",
+   "ask": "draw two columns: germ, allergen | fill in: how does it travel? does soap help? does heat help? how little is enough? | write four sentences to the cook | compare: {key} | what would you ask the guest before the meal?",
+   "watch": [
+    {
+     "see": "If you wrote that heat helps against allergens",
+     "means": "It does not.",
+     "next": "Cross it out and write clean tools."
+    },
+    {
+     "see": "If you wrote picking it off",
+     "means": "Traces stay.",
+     "next": "Write a new plate from a clean pan."
+    },
+    {
+     "see": "If you planned to ask the guest in private",
+     "means": "That is kind and gets better answers.",
+     "next": "Write your question down."
+    },
+    {
+     "see": "If the guest should bring their own food and sit apart",
+     "means": "Being safe should not mean being alone.",
+     "next": "Find one dish that all can eat."
+    },
+    {
+     "see": "If a guest’s lips swell or breathing gets hard",
+     "means": "That can be a severe reaction.",
+     "next": "Tell a grown-up at once: epinephrine first if it is there, then 911."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cutting raw meat, washing knives": "blade and raw meat: a grown-up does it",
+  "temperatures": "food-temperature-safety"
+ },
+ "lines": {
+  "road": "a grown-up cooks; by which road did trouble reach the food?",
+  "road.h": "hands touched something raw or dirty and then the food",
+  "road.t": "a thing was used twice without a proper wash",
+  "road.d": "liquid fell or sprayed onto other food",
+  "road.n": "raw and ready food never met, or the thing was washed in between",
+  "road.w1": "the phone passed it back to the hand",
+  "road.w2": "a rinse without soap is no wash",
+  "road.w3": "gloves carry germs like skin; they are changed",
+  "road.w4": "here it is not a germ but wheat that travels",
+  "road.w5": "used marinade has to boil first",
+  "stp.i1": "what do you say?",
+  "stp.i1.why": "splashes carry germs to the sink, the counter and other food; heat does the work",
+  "stp.i2": "is it clean?",
+  "stp.i2.why": "soap, hot water, rinse, air or a clean towel",
+  "stp.i3": "which food is the risk?",
+  "stp.i3.why": "the lettuce never gets hot",
+  "stp.i4": "why this order?",
+  "stp.i4.why": "even with one board only: salad first, then meat, then the wash",
+  "stp.i5": "what is a safe plan?",
+  "stp.i5.why": "order and soap do the job of a second board",
+  "stp.i6": "is the pot safe for her?",
+  "stp.i6.why": "allergens are no germs; soap, water and separate tools are needed",
+  "stp.i7": "what is wrong?",
+  "stp.i7.why": "a trace can be enough; she gets a fresh plate made with clean tools",
+  "stp.i8": "is that safe?",
+  "stp.i8.why": "flour is a raw food; there are doughs made to be eaten raw, and their label says so",
+  "stp.i9": "what is the trouble?",
+  "stp.i9.why": "the FDA says that children, older people, pregnant women and people with a weak immune system should not eat raw sprouts",
+  "stp.i10": "why, if nobody eats the peel?",
+  "stp.i10.why": "the blade goes through the skin into the fruit",
+  "stp.i11": "wash it again?",
+  "stp.i11.why": "the FDA says such bags need no second wash",
+  "stp.i12": "with what?",
+  "stp.i12.why": "soap can stay in the skin and make you ill",
+  "stp.i13": "is that good practice?",
+  "stp.i13.why": "some germs leave poisons that heat does not destroy",
+  "stp.i14": "how long should it be?",
+  "stp.i14.why": "the time is needed to rub palms, backs, between the fingers and under the nails",
+  "stp.i15": "what is right?",
+  "stp.i15.why": "germs from the gut travel by hands; he stays away from other people’s food for two days after it ends",
+  "stp.i16": "what is needed besides?",
+  "stp.i16.why": "bandages get wet and slip off",
+  "stp.i17": "what do you ask for?",
+  "stp.i17.why": "cooked meat never goes back onto the raw plate",
+  "stp.i18": "what is the best use for it?",
+  "stp.i18.why": "damp cloth is a good home for germs; paper towels go into the trash after raw meat",
+  "stp.i19": "what is missing?",
+  "stp.i19.why": "5 hours without cold are too long",
+  "stp.i20": "what is a fair answer?",
+  "stp.i20.why": "habits come from people we love; the reason can change, and the love stays",
+  "stp.i21": "can you tell which food it was?",
+  "stp.i21.why": "the time between eating and illness goes from hours to weeks",
+  "stp.i22": "what is done?",
+  "stp.i22.why": "also with fever above 102°F, more than 3 days of diarrhea, or when no drink stays down",
+  "stp.i23": "what is better?",
+  "stp.i23.why": "mouths have germs too",
+  "stp.i24": "what do you change?",
+  "stp.i24.why": "drops run down onto food that is never cooked",
+  "stp.i25": "Where are the germs now?",
+  "stp.i25.why": "The wash that counts comes after the raw meat, before anything else is touched.",
+  "stp.i26": "What is the color good for?",
+  "stp.i26.why": "The color does nothing by itself. It helps everyone to keep to the plan.",
+  "stp.i27": "What was needed in between?",
+  "stp.i27.why": "Juice from the meat stays in the sink. The lettuce takes it along.",
+  "stp.i28": "Is the rinse wasted?",
+  "stp.i28.why": "Germs sit on the peel. The blade goes through it into the fruit.",
+  "stp.i29": "What does the pan need before the guest’s food?",
+  "stp.i29.why": "Wiping leaves traces, and heat does not remove an allergen.",
+  "stp.i30": "What is the best order?",
+  "stp.i30.why": "Gloves carry germs just as skin does. The next cook takes hold of the same salt."
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "https://www.cdc.gov/clean-hands/about/index.html",
+  "https://www.cdc.gov/food-safety/signs-symptoms/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "staying away from cooking for two days after diarrhea or vomiting: CDC norovirus advice, from memory"
+ ]
+}

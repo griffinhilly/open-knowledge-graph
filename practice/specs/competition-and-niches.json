@@ -68,6 +68,11 @@
    "looks": "chooses an answer that does not follow from the text",
    "suggests": "may have read too fast",
    "next": "read the text again and point to the words that decide"
+  },
+  "forgets-the-plenty": {
+   "looks": "sees competition where there is enough for all",
+   "suggests": "may see competition wherever two share one thing",
+   "next": "ask whether one leaves less for the other"
   }
  },
  "tasks": [
@@ -318,8 +323,8 @@
       "t": "Two kinds of whale breathe the air over one ocean.",
       "g": "none",
       "e": {
-       "one": "overlooks-the-difference",
-       "two": "overlooks-the-difference"
+       "one": "forgets-the-plenty",
+       "two": "forgets-the-plenty"
       },
       "w": "w26"
      },
@@ -381,8 +386,8 @@
       "t": "Two kinds of fish in a huge swarm of plankton, far more than both can eat.",
       "g": "none",
       "e": {
-       "one": "overlooks-the-difference",
-       "two": "overlooks-the-difference"
+       "one": "forgets-the-plenty",
+       "two": "forgets-the-plenty"
       },
       "w": "w33"
      }

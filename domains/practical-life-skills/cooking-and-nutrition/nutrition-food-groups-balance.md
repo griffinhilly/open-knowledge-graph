@@ -26,59 +26,89 @@ status: validated
 # Food Groups and Creating Nutritious Meals
 
 ## Core Idea
-Foods fall into groups: fruits, vegetables, grains, proteins, and dairy. A balanced meal includes some of each group. Fruits and vegetables provide vitamins, minerals, and fiber. Grains provide carbohydrates and energy. Proteins (meat, beans, eggs, nuts) build muscles. Dairy provides calcium for bones. Eating mostly whole, unprocessed foods from all groups keeps you healthy. Understanding portions helps you eat the right amounts.
+Foods can be sorted into groups: vegetables, fruit, grains, protein foods, and milk with foods like it. Each group brings something the others have less of. So it helps to eat many different foods over some days. No single plate has to be perfect. No food is good or bad, and every kitchen in the world can fill the groups.
 
 ## How It's Best Learned
-Plan a week of meals making sure each meal includes something from every food group. Use a nutrition label or app to check how much of each group you're eating daily. Compare the nutritional content of similar foods from different groups.
+You can do this alone or with a partner. Cooking is for doing with a grown-up, who works at the stove and oven and with sharp knives. Everything here needs only a table and paper.
+
+1. Pick a dish you like. Say which food groups are in it.
+2. Ask someone from another family for a dish, and do the same with it.
+3. Start with plain rice, bread or potatoes. Invent three dishes by asking what could join.
+4. Look at a shelf in a shop. Which groups come in cans, dry or frozen?
+5. Practice one kind sentence to say when somebody remarks on food.
+
+If you are stuck, ask: what could join it? Never ask what must go.
+
+If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.
 
 ## Common Misconceptions
-- Carbohydrates are bad for you (whole grains are healthy; refined carbohydrates and added sugars are the concern). - Fat should be avoided (healthy fats from nuts, avocado, and fish are important; saturated and trans fats are the ones to limit). - All proteins are equal (beans and nuts have different nutrients than meat; variety in protein sources is beneficial).
+- “Each plate needs all groups.” Some days together count.
+- “Carbs are bad.” Rice, bread and corn feed most of the world.
+- “Only fresh food counts.” Frozen, canned and dried food counts as well.
+- “Without meat there is no protein.” Beans, eggs, nuts and tofu bring it.
+- “Dessert must be earned.” No food has to be earned.
 
 ## Questions
 
 ```yaml
-- question: "A person cuts out all carbohydrates because they heard 'carbs are bad.' What does the food group framework suggest about this decision?"
+- question: "Which foods belong to the protein group?"
   type: multiple-choice
   options:
-    - "It is correct — refined carbohydrates and whole grains are equally harmful to health"
-    - "It is fine as long as the person eats extra protein and fat to compensate for the missing energy"
-    - "Whole grains are a healthy source of energy, fiber, and B vitamins; it is refined carbohydrates and added sugars that are the concern, not carbohydrates as a category"
-    - "Carbohydrates are only necessary for athletes; sedentary people can safely eliminate them"
-  answer: 2
-  explanation: "The food group framework distinguishes between whole grains (which retain fiber, B vitamins, and complex carbohydrates) and refined grains (stripped of fiber, leaving fast-digesting starch). Eliminating all grains removes a major source of fiber and B vitamins along with the refined carbohydrates that are genuinely worth limiting. This misconception — treating an entire food group as bad because one form of it is problematic — is one of the three listed in the topic. The framework's power is precisely that it guides toward variety and proportion rather than elimination."
+    - "rice, millet and corn"
+    - "lentils, eggs and fish"
+    - "mango, dates and guava"
+    - "okra, beets and kale"
+  answer: 1
+  explanation: "Beans and lentils stand beside meat, fish, eggs, nuts and tofu. They count as vegetables too."
 
-- question: "According to the food group framework, why is organizing foods into groups more useful than tracking every individual nutrient separately?"
+- question: "Why does it help to eat from several groups over some days?"
   type: multiple-choice
   options:
-    - "Because it identifies which food groups are 'bad' and should be avoided"
-    - "Because government nutritional guidelines require group-based tracking"
-    - "Because ensuring variety across groups tends to provide the nutrients each group contributes, making balanced eating practical without detailed calculation"
-    - "Because individual nutrients are too small to matter; only food groups have measurable health effects"
+    - "one of the groups is dangerous"
+    - "the picture on the poster says so"
+    - "each group brings something else"
+    - "plates look better in five colors"
   answer: 2
-  explanation: "Food groups are a practical organizing heuristic: each group clusters foods that share a dominant nutritional contribution (vitamins and fiber in produce, energy and B vitamins in grains, amino acids in protein foods, calcium in dairy). Eating across groups means the nutrients tend to follow — you don't need to count vitamins and minerals individually if you're covering the groups in reasonable proportions. This is the core utility of the framework: it makes nutritional variety achievable for people who aren't dietitians."
+  explanation: "Grains bring energy, vegetables bring vitamins and milk foods bring calcium. Protein foods bring what the body builds with."
 
-- question: "A meal that is mostly pasta might meet calorie needs but is likely to fall short on vitamins, minerals, and protein compared to a meal that combines multiple food groups."
-  type: true-false
-  answer: true
-  explanation: "Pasta (a refined grain) provides carbohydrates and some B vitamins, but is low in vitamins A, C, and K, low in fiber, and provides little protein or calcium. A plate centered on pasta and missing vegetables, protein, and dairy leaves most micronutrient needs unaddressed. Adding vegetables (vitamins, minerals, fiber), a protein source (amino acids, iron), and perhaps dairy or a healthy fat covers far more nutritional ground with no more total calories. This is the logic behind MyPlate's half-plate-of-produce guidance."
-
-- question: "All fats should be minimized in a balanced diet because fat is an unhealthy macronutrient."
+- question: "Every single meal must have food from all five groups."
   type: true-false
   answer: false
-  explanation: "This is one of the three misconceptions listed in the topic. Healthy fats from nuts, avocado, olive oil, and fish are important for hormone production, fat-soluble vitamin absorption (A, D, E, K), and cell membrane integrity. The concern is with saturated and trans fats, not with fat as a category. Eliminating fat as a food group is as misguided as eliminating carbohydrates — the framework's lesson is that all major nutrient categories play a role, and the goal is proportion and food quality within each group, not elimination."
+  explanation: "What counts is the mix over some days. A breakfast of bread and tea is fine."
 
-- question: "Why is 'eat from all food groups' better nutritional advice than 'avoid carbs' or 'avoid fat'? What does the food group framework help ensure that single-nutrient rules do not?"
+- question: "Canned beans and frozen spinach count just like fresh food."
+  type: true-false
+  answer: true
+  explanation: "They keep well and often cost less. Many good dishes start with them."
+
+- question: "There is plain rice for dinner. Name two things that could join it, and the groups they come from."
   type: short-answer
-  answer: "Single-nutrient rules ('avoid carbs,' 'avoid fat') treat a broad category as uniformly harmful when the actual concern is a subset within it — refined carbohydrates, not whole grains; saturated fats, not all fats. They also tend to create compensatory deficits: cutting one group usually means eating more of another, which can create imbalances. The food group framework helps ensure nutritional variety — the range of vitamins, minerals, fiber, protein, and energy that different groups provide. By asking 'am I covering each group in reasonable proportion?' rather than eliminating groups, you get the nutrients each contributes without overcorrecting on any one dimension."
-  explanation: "The framework's strength is that it operates at the level of practical meal construction rather than biochemical tracking. It is designed to be usable without a nutrition degree: look at your plate, check that roughly half is produce, a quarter is protein, a quarter is grains. That visual check approximates the variety and proportion that dietitians recommend in much more detailed terms — making good nutrition accessible, not just accurate."
+  answer: "For example lentils, a protein food, and spinach, a vegetable. Or an egg and kimchi."
+  explanation: "There are many right answers. Nothing has to be taken away from the rice."
 ```
 
 ## Explainer
 
-You already know from basic nutrition fundamentals that food provides macronutrients (carbohydrates, fats, proteins) and micronutrients (vitamins, minerals), and that your body needs each type for different functions. **Food groups** are a practical organizing system that clusters foods together based on their dominant nutritional contribution. Instead of tracking every individual nutrient separately, you ensure variety across groups — and the nutrients tend to follow.
+One pot of rice travels round the world. In India it meets lentils, and in Brazil it meets beans. In Senegal it comes with fish, and in Korea with kimchi and egg.
 
-The major groups each contribute something distinct. **Vegetables and fruits** are the primary source of vitamins (A, C, K, folate), minerals (potassium, magnesium), and dietary fiber. They are dense with micronutrients relative to their calorie content, which is why general guidance recommends filling roughly half a plate with them. **Grains** provide carbohydrates — the body's preferred energy source — along with B vitamins and fiber, particularly in whole grains that retain the bran and germ. Refined grains like white flour are stripped of fiber and much of their micronutrient content, leaving mostly fast-digesting starch. **Protein foods** (meat, poultry, fish, eggs, legumes, nuts, seeds) supply amino acids for building and repairing tissue, plus iron, zinc, and B12 in animal sources. **Dairy** (or fortified alternatives) provides calcium and vitamin D for bone density, along with protein.
+Food groups are a way to sort foods. There are five, and every kitchen has its own foods for them.
 
-The practical skill is building meals that combine these groups rather than centering on one. A plate that is mostly pasta might meet calorie needs but provides limited vitamins, minerals, or protein for satiety. Adding vegetables, a protein source, and a healthy fat creates a meal that covers more nutritional ground with no more total calories. This is the logic behind visual tools like the USDA's MyPlate — proportions, not precise grams, are the actionable guidance for most people.
+- Vegetables, such as okra, cabbage and carrots, bring vitamins and fiber.
+- Fruit, such as mango, apples and dates, brings vitamins and fiber.
+- Grains, such as rice, corn and millet, bring energy and fiber.
+- Protein foods, such as lentils, eggs and fish, bring what the body builds with.
+- Milk foods, such as yogurt, cheese and soy drink with calcium, bring calcium.
 
-Portions add the quantitative layer your prerequisite math supports. You don't need to weigh food to use this framework, but developing a sense of reasonable serving sizes prevents the common pattern of technically including all food groups while eating three servings of grains for every half-serving of vegetables. A useful check: what fraction of this plate is produce? What fraction is grain? Your fraction-and-percentage skills let you evaluate any meal at a glance against rough proportion targets — half produce, a quarter grains, a quarter protein. That visual check is a practical shortcut to consistent nutritional balance without requiring precise measurement.
+Beans stand in two groups: vegetables and protein foods. Fats, such as oil and butter, stand beside the groups, and you need them too.
+
+**One example.** Omar has flatbread, so grains are there. Tomato and cucumber join it, then yogurt, then chickpeas. Now four groups are there. Fruit comes at another time, and that is fine.
+
+The mix counts over some days, not on each plate. Pictures of the groups change. It was a plate for years, and since 2026 it is a pyramid again. The idea of many different foods stays.
+
+Good food need not cost much: dry beans, cabbage, oats, canned fish and frozen vegetables all count. School meals, food banks and SNAP, a program that helps pay for food, are there for families.
+
+Faith, an allergy or a choice may leave out meat or milk. Each group has other foods that can take the place.
+
+No food is good or bad, and none has to be earned. If someone remarks on a plate, you can say, “Every kitchen does it its own way.”
+
+If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.

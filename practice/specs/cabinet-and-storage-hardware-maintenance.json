@@ -96,6 +96,16 @@
    "looks": "changes the place of two steps",
    "suggests": "may know the steps and not what each one needs",
    "next": "for each step ask: what must be done before it?"
+  },
+  "swaps-a-sound-part": {
+   "looks": "swaps a part that only needs adjusting",
+   "suggests": "may take loose or crooked for worn",
+   "next": "ask whether anything is worn or broken, or only loose or out of place"
+  },
+  "overlooks-old-paint": {
+   "looks": "does not see that sanding old paint is the thing to stop",
+   "suggests": "may not know what old paint can hold",
+   "next": "paint from before 1978 may hold lead; nobody sands or scrapes it before a test"
   }
  },
  "tasks": [
@@ -121,7 +131,7 @@
       "t": "Kitchen door hangs a little crooked. Its hinge has three small screws and is whole.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w1"
@@ -130,7 +140,7 @@
       "t": "A knob turns loosely in your hand.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w2"
@@ -139,7 +149,7 @@
       "t": "Two doors touch in the middle when they shut.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w3"
@@ -148,7 +158,7 @@
       "t": "The door stands a bit out at the bottom, hinge firm.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w4"
@@ -157,7 +167,7 @@
       "t": "A drawer stops early. A pencil lies on the slide behind it.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w5"
@@ -166,7 +176,7 @@
       "t": "A handle is tight at one end and loose at the other.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w6"
@@ -175,7 +185,7 @@
       "t": "The door clicks shut only at the second try. The magnet has slid aside.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w7"
@@ -184,7 +194,7 @@
       "t": "A shelf pin is in the wrong hole, so the shelf tilts a little. Nothing stands on it.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w8"
@@ -193,7 +203,7 @@
       "t": "The drawer front is 1/8 inch too low on one side. Its slide has a slot for that.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w9"
@@ -202,7 +212,7 @@
       "t": "The hinge screw is a quarter turn loose and gets tight again.",
       "g": "a",
       "e": {
-       "r": "does-too-much",
+       "r": "swaps-a-sound-part",
        "d": "too-careful"
       },
       "w": "w10"
@@ -498,8 +508,8 @@
       "show": "The door of a painted cabinet from 1950 sticks. Its paint flakes.",
       "a": "Sand the edge",
       "no": {
-       "Take a photo and write a note about it": "too-careful",
-       "Read the hinge's name": "too-careful"
+       "Take a photo and write a note about it": "overlooks-old-paint",
+       "Read the hinge's name": "overlooks-old-paint"
       }
      },
      {

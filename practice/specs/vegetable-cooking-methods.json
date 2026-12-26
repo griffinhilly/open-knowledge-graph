@@ -1,0 +1,830 @@
+{
+ "topic": "vegetable-cooking-methods",
+ "learner": "self",
+ "understand": {
+  "water": "ask where the water goes: leaves (roasting, pan, grill), stays (steaming, braising), comes in (boiling)",
+  "brown": "browning needs dry, hot and space",
+  "green": "short and hot, then cold water, keeps color and bite",
+  "pieces": "cut alike, or start the hard ones earlier",
+  "vitamins": "some vitamins move into the water; other plants give more when cooked: no single best way",
+  "after": "cooked vegetables go into the cold within 2 hours, 1 hour if it is hotter than 90°F; raw kidney beans are poisonous"
+ },
+ "can": {
+  "result": {
+   "claim": "explain",
+   "does": "predicts look and bite from the way of cooking"
+  },
+  "way": {
+   "claim": "transfer",
+   "does": "chooses a way of cooking for a goal and explains it"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans one vegetable in four ways and compares"
+  },
+  "tray": {
+   "claim": "transfer",
+   "does": "plans a tray so that everything is ready together"
+  }
+ },
+ "errors": {
+  "water-forgotten": {
+   "looks": "does not ask where the water goes",
+   "suggests": "water is not on the list of the recipe",
+   "next": "ask: does water come in, stay, or leave?"
+  },
+  "one-best-way": {
+   "looks": "believes in one best way for every vegetable",
+   "suggests": "somebody praised it",
+   "next": "ask: best for what: bite, color, taste, time?"
+  },
+  "pieces-unlike": {
+   "looks": "does not see size and hardness",
+   "suggests": "one tray looks like one dish",
+   "next": "ask: which piece is hardest, which is smallest?"
+  },
+  "loses-count-of-time": {
+   "looks": "cooks on after the heat, or lets food stand",
+   "suggests": "the pot is off, so all is done",
+   "next": "ask: how long is it still hot, or already warm?"
+  },
+  "raw-always-better": {
+   "looks": "takes raw for the better food, or for safe in every case",
+   "suggests": "heat destroys vitamins, people say",
+   "next": "ask: which plant, and what does heat do for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-you-will-get",
+   "can": "result",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "get",
+    "groups": {
+     "c": "brown and crisp at the edges",
+     "g": "bright and firm",
+     "s": "soft all through",
+     "l": "limp and pale, not as planned"
+    },
+    "items": [
+     {
+      "t": "Cauliflower with oil, wide gaps on the tray, 425°F, 30 minutes.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Carrot sticks, dried with a cloth, one layer, hot oven.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Corn on the grill, turned until it has dark spots.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Brussels sprouts, cut side down in a hot iron pan, left alone.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Potato cubes, boiled first, then dry and roasted for 40 minutes.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Okra, dry and whole, in a very hot wide pan.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Broccoli in an air fryer, half a basket.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Green beans, 3 minutes in boiling water, then ice water.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Snow peas, one minute in a very hot wok, served at once.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Asparagus, 3 minutes over steam, lifted out at once.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Broccoli, 2 minutes in boiling water, then ice water, for a cold salad.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Bok choy, half a minute in boiling water, drained, on the plate.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Sugar snap peas, steamed for 2 minutes and cooled in ice water.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Spinach, ten seconds in boiling water, then cold water.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Pumpkin, simmered for 25 minutes for a soup.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Eggplant in tomato sauce under a lid for 40 minutes.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Collard greens, an hour in broth.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Parsnips, boiled for a mash.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Onions, half an hour on low heat with a lid.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Cabbage, braised with apple for 50 minutes.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Whole beets, steamed for 45 minutes.",
+      "g": "s",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Zucchini, wet from the sink, in a full pan.",
+      "g": "l",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "s": "water-forgotten"
+      }
+     },
+     {
+      "t": "Mushrooms piled three layers deep on low heat.",
+      "g": "l",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "s": "water-forgotten"
+      }
+     },
+     {
+      "t": "Broccoli, boiled for 6 minutes, left in the hot pot for 15 more.",
+      "g": "l",
+      "e": {
+       "c": "loses-count-of-time",
+       "g": "loses-count-of-time",
+       "s": "loses-count-of-time"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Peppers from the freezer, still icy, in a cool pan.",
+      "g": "l",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "s": "water-forgotten"
+      }
+     },
+     {
+      "t": "Potatoes for roasting, wet and touching, at 300°F.",
+      "g": "l",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "s": "water-forgotten"
+      }
+     },
+     {
+      "t": "Bean sprouts, a full wok, lid on.",
+      "g": "l",
+      "e": {
+       "c": "water-forgotten",
+       "g": "water-forgotten",
+       "s": "water-forgotten"
+      }
+     },
+     {
+      "t": "Asparagus, kept warm under a lid for half an hour.",
+      "g": "l",
+      "e": {
+       "c": "loses-count-of-time",
+       "g": "loses-count-of-time",
+       "s": "loses-count-of-time"
+      }
+     },
+     {
+      "t": "Thin potato slices, dry, one layer, very hot oven.",
+      "g": "c",
+      "e": {
+       "g": "water-forgotten",
+       "s": "water-forgotten",
+       "l": "water-forgotten"
+      }
+     },
+     {
+      "t": "Kale, half a minute in boiling water, then ice water.",
+      "g": "g",
+      "e": {
+       "c": "water-forgotten",
+       "s": "loses-count-of-time",
+       "l": "loses-count-of-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "choose-a-way",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Carrots in thick coins and in thin slices on one tray.",
+      "a": "thin ones burn before thick ones soften",
+      "no": {
+       "thick ones burn before the thin ones": "pieces-unlike",
+       "all of them get done at the same time": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Potatoes and peppers for one tray. Potatoes need 40 minutes, peppers 20.",
+      "a": "peppers go in 20 minutes later",
+      "no": {
+       "peppers go in 20 minutes earlier": "pieces-unlike",
+       "both go in now, at half the heat": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Beans have to stay green for a salad tonight.",
+      "a": "it stops the cooking at once",
+      "no": {
+       "it washes off the green color": "water-forgotten",
+       "it makes them safe to eat raw": "raw-always-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Broccoli: raw 90 mg of vitamin C, steamed 75, boiled 50 (made-up numbers).",
+      "a": "boiled lost most in this test",
+      "no": {
+       "steamed food has more than raw food": "one-best-way",
+       "boiled food is worth nothing at all": "one-best-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tomatoes, cooked with a little oil, give more of their red pigment to the body.",
+      "a": "raw is not always more",
+      "no": {
+       "raw tomatoes should not be eaten": "raw-always-better",
+       "every plant gets better by heat": "one-best-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Raw kidney beans are healthier than cooked ones.”",
+      "a": "raw ones are poisonous",
+      "no": {
+       "yes, raw is always richer": "raw-always-better",
+       "yes, if they are soaked": "raw-always-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Eggplant drinks up all the oil in the pan.",
+      "a": "it is full of small air spaces",
+      "no": {
+       "oil has a taste for purple food": "one-best-way",
+       "it was cut from the wrong side": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Kale chips came out chewy.",
+      "a": "leaves were wet or on a heap",
+      "no": {
+       "leaves were too green for it": "one-best-way",
+       "leaves were torn by hand": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Frozen peas for a pasta.",
+      "a": "a minute or two; they were blanched",
+      "no": {
+       "as long as dry peas: an hour": "loses-count-of-time",
+       "they need to thaw for a day": "loses-count-of-time"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The oven has two trays. The lower one stays pale.",
+      "a": "a grown-up swaps them halfway",
+      "no": {
+       "the oven door open a little": "water-forgotten",
+       "a lid over the lower tray": "water-forgotten"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Cut squash is roasted at 425°F. It is brown outside, hard in the middle.",
+      "a": "smaller pieces, or a cooler oven for longer",
+      "no": {
+       "bigger pieces in an even hotter oven": "pieces-unlike",
+       "the same again, but with wet pieces": "water-forgotten"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Cooked rice, peas and carrots stand on the table since three hours ago.",
+      "a": "out: cooked vegetables count too",
+      "no": {
+       "fine, only meat goes bad": "loses-count-of-time",
+       "fine, since they grew in the soil": "loses-count-of-time"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A family has a pot and one hot plate, no oven.",
+      "a": "cabbage in a dry, wide, hot pan",
+      "no": {
+       "nothing can brown on a hot plate": "one-best-way",
+       "cabbage in a pot full of water": "water-forgotten"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Vegetables cost little today: cabbage, onions, carrots.",
+      "a": "raw slaw, soup, browned noodles",
+      "no": {
+       "boil all of them for a week ahead": "one-best-way",
+       "steam all of them the same way": "one-best-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Green beans, steamed: 5 minutes for 1 pound in a wide pot.",
+      "a": "a little longer, with a stir",
+      "no": {
+       "exactly 10 minutes, twice as long": "pieces-unlike",
+       "exactly 5 minutes, steam is steam": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cook steams spinach: a full pot becomes a cup.",
+      "a": "leaves fell together as water left",
+      "no": {
+       "half of it burned away in the pot": "water-forgotten",
+       "the steam ate up the small leaves": "water-forgotten"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One child at the table says: “I hate cooked carrots.”",
+      "a": "another way: roasted or raw sticks",
+      "no": {
+       "the same ones each day until it works": "one-best-way",
+       "a speech on how good they are": "one-best-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Beets were roasted whole, 50 minutes. Cubes take 30.",
+      "a": "heat has a shorter way",
+      "no": {
+       "cubes have less taste to lose": "pieces-unlike",
+       "cubes hold more water": "water-forgotten"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Salt goes on zucchini an hour before frying. Water beads up.",
+      "a": "less water in the pan, so it browns",
+      "no": {
+       "more water in the pan, so it steams": "water-forgotten",
+       "to make it safe to eat raw": "raw-always-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Steaming: the vegetables hang above the water.",
+      "a": "less goes over into the water",
+      "no": {
+       "steam is colder than the water": "water-forgotten",
+       "steam gives them a brown crust": "water-forgotten"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Lifting the lid of a steaming pot.",
+      "a": "a grown-up, tilting it away",
+      "no": {
+       "anyone, with the face close by": "loses-count-of-time",
+       "anyone, with a wet cloth": "water-forgotten"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Cooks in many places char peppers, eggplant or corn over a flame.",
+      "a": "a smoky taste and loose skin",
+      "no": {
+       "to make them last for weeks": "loses-count-of-time",
+       "to keep all vitamins inside": "one-best-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A tray of roasted roots looks right.",
+      "a": "a fork slides in",
+      "no": {
+       "the edges are black": "pieces-unlike",
+       "the oven has beeped": "loses-count-of-time"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A tray of carrots is dry and has gaps, but the oven is at 250°F.",
+      "a": "brown edges",
+      "no": {
+       "vitamins of every kind": "raw-always-better",
+       "salt, which leaves in low heat": "water-forgotten"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Cabbage is cooked in a soup, and all of the soup is eaten.",
+      "a": "you eat what is left of it with the broth",
+      "no": {
+       "it is lost with the steam, all of it": "raw-always-better",
+       "it turns into salt": "raw-always-better"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Broccoli stems are thicker than the tops.",
+      "a": "the stems are cut thin or go in first",
+      "no": {
+       "the tops go in first": "pieces-unlike",
+       "the tops are cut off and thrown out": "pieces-unlike"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One pound of green beans fills one tray with gaps. There are three pounds and two trays.",
+      "a": "two trays now, one tray after them",
+      "no": {
+       "all on two trays, pressed close": "water-forgotten",
+       "all in one heap, stirred once": "water-forgotten"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Potatoes go in at 5:20 for 45 minutes. Peppers need 20 and should end together with them.",
+      "a": "at 5:45",
+      "no": {
+       "at 5:40": "loses-count-of-time",
+       "at 6:05": "loses-count-of-time"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A stir-fry: the pan is very hot, the vegetables are dry, but a cup of water is added first.",
+      "a": "steamed and soft, not browned",
+      "no": {
+       "crisper than without the water": "water-forgotten",
+       "burned at once on every side": "water-forgotten"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Steaming is the healthiest way, so I steam everything.”",
+      "a": "steaming is gentle, but other ways are good too",
+      "no": {
+       "right, all the other ways are bad": "one-best-way",
+       "wrong, steaming takes all vitamins away": "one-best-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-plant-four-ways",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "veg": "cabbage",
+      "key": "raw slaw: crisp; blanched rolls: supple; braised: soft and sweet; browned in a pan: nutty"
+     },
+     {
+      "veg": "carrots",
+      "key": "raw sticks: crunchy; steamed: bright; roasted: sweet with dark edges; in soup: soft, thickens it"
+     },
+     {
+      "veg": "cauliflower",
+      "key": "raw with dip: crisp; steamed: mild; roasted: brown and nutty; mashed: soft"
+     },
+     {
+      "veg": "green beans",
+      "key": "blanched and cold: bright; stir-fried: blistered; stewed with tomato: soft; steamed: mild; not raw in large amounts"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the plant: {veg}",
+   "ask": "draw four plates | beside each: does water come in, stay or leave? how long? what is the bite, the color? | name a dish from any kitchen for each | which one would you ask a grown-up to cook this week, and what can you prepare: washing, tearing, timing? | compare: {key}",
+   "watch": [
+    {
+     "see": "If all four plates are the same color",
+     "means": "Look at heat and water again.",
+     "next": "Which one can brown?"
+    },
+    {
+     "see": "If you ranked them from healthy to unhealthy",
+     "means": "Each has its place.",
+     "next": "Rank by crispness or by minutes."
+    },
+    {
+     "see": "If you wrote where the water goes",
+     "means": "You can now predict new dishes.",
+     "next": "Try it on eggplant."
+    },
+    {
+     "see": "If you planned to try all four alone",
+     "means": "Boiling water, steam and trays are hot.",
+     "next": "Pick one and cook it with a grown-up."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "tray-plan",
+   "can": "tray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tray": "sweet potato 35 min, onion 30, broccoli 18, ready at 6:30, oven heats 15 min",
+      "key": "oven 5:40; sweet potato 5:55; onion 6:00; broccoli 6:12"
+     },
+     {
+      "tray": "potatoes 45 min, carrots 35, zucchini 15, ready at 7:00, oven heats 15 min",
+      "key": "oven 6:00; potatoes 6:15; carrots 6:25; zucchini 6:45"
+     },
+     {
+      "tray": "beets in cubes 40 min, cauliflower 30, cherry tomatoes 12, ready at 12:30, oven heats 15 min",
+      "key": "oven 11:35; beets 11:50; cauliflower 12:00; tomatoes 12:18"
+     },
+     {
+      "tray": "squash 40 min, brussels sprouts 25, peppers 20, ready at 5:45, oven heats 15 min",
+      "key": "oven 4:50; squash 5:05; brussels sprouts 5:20; peppers 5:25"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the tray: {tray}",
+   "ask": "count back for each one | draw the tray: where are gaps, where do late ones go? | or cut the hard ones smaller: which times change? | write a grown-up’s name beside oven door and hot tray | compare: {key}",
+   "watch": [
+    {
+     "see": "If everything goes in at once",
+     "means": "Some will burn while others are hard.",
+     "next": "Start with the longest time."
+    },
+    {
+     "see": "If the drawing has no gaps",
+     "means": "Water cannot get away.",
+     "next": "Take a second tray or cook less."
+    },
+    {
+     "see": "If you gave the hot tray to yourself",
+     "means": "Trays burn hands and drip oil.",
+     "next": "You call the time, a grown-up opens the door."
+    },
+    {
+     "see": "If you changed the size in place of the time",
+     "means": "That is another good way.",
+     "next": "Say how small the hard ones must be."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking four ways alone": "boiling water, steam and trays: a grown-up does it",
+  "exact vitamin losses": "differ by plant and study; numbers in the game are made up and say so",
+  "roasting and steaming one by one": "roasting-techniques, steaming-and-poaching"
+ },
+ "lines": {
+  "get": "what will it be like?",
+  "get.c": "dry heat and space let water leave, so it browns",
+  "get.g": "hot and short, then cold or served at once",
+  "get.s": "time and moisture loosen the walls of the plant",
+  "get.l": "water stayed around it, or the heat was too low",
+  "get.w1": "it goes on cooking in the hot water and turns gray-green",
+  "way.i1": "what will happen?",
+  "way.i1.why": "cut alike, or put the thick ones in earlier",
+  "way.i2": "what is the plan?",
+  "way.i2.why": "both are ready at the end",
+  "way.i3": "why the ice water?",
+  "way.i3.why": "without it they go on cooking in their own heat",
+  "way.i4": "what may you say?",
+  "way.i4.why": "the vitamin goes into the water; in a soup you eat it with the broth",
+  "way.i5": "what does that show?",
+  "way.i5.why": "it depends on the plant and on what you look at",
+  "way.i6": "what is right?",
+  "way.i6.why": "dry beans have to boil hard on the stove, by a grown-up; canned ones are ready",
+  "way.i7": "why?",
+  "way.i7.why": "salted and pressed, or roasted with a brushed-on film, it takes less",
+  "way.i8": "what was the likely cause?",
+  "way.i8.why": "water has to leave each leaf",
+  "way.i9": "how long do they need?",
+  "way.i9.why": "before freezing they were dipped in boiling water",
+  "way.i10": "what helps?",
+  "way.i10.why": "heat is not the same everywhere; one tray at a time is another way",
+  "way.i11": "what is better?",
+  "way.i11.why": "the outside was faster than the inside",
+  "way.i12": "what about the carrots?",
+  "way.i12.why": "cooked vegetables are kept hot, or go into the cold within 2 hours, 1 hour if it is hotter than 90°F",
+  "way.i13": "which dish browns there?",
+  "way.i13.why": "browning needs dry heat, not an oven",
+  "way.i14": "which way gives three different dinners?",
+  "way.i14.why": "the way of cooking changes a cheap thing more than any spice",
+  "way.i15": "how long for 2 pounds, two layers?",
+  "way.i15.why": "steam reaches the inner ones later; test one bean",
+  "way.i16": "what happened?",
+  "way.i16.why": "buy more than it looks like you need",
+  "way.i17": "what may help?",
+  "way.i17.why": "bite and sweetness change; and nobody has to like everything",
+  "way.i18": "why?",
+  "way.i18.why": "the middle of a cube is close to the outside",
+  "way.i19": "what for?",
+  "way.i19.why": "the beads are wiped off, and then it needs no more salt",
+  "way.i20": "what is the difference to boiling?",
+  "way.i20.why": "and they are not bumped about",
+  "way.i21": "who does it, and how?",
+  "way.i21.why": "steam burns like boiling water; you keep 3 feet (1 meter) away",
+  "way.i22": "what is that for?",
+  "way.i22.why": "it belongs outdoors or at a stove with a grown-up",
+  "way.i23": "how does the cook know the middle?",
+  "way.i23.why": "look for color outside and test the middle with a fork",
+  "way.i24": "What will be missing?",
+  "way.i24.why": "Browning needs strong dry heat. At low heat they get soft and stay pale.",
+  "way.i25": "What about the vitamin C that went into the water?",
+  "way.i25.why": "Some is destroyed by heat. What has only moved into the water is still in the bowl.",
+  "way.i26": "How do both get done together?",
+  "way.i26.why": "Heat needs longer to reach the middle of a thick piece.",
+  "way.i27": "What is a good plan?",
+  "way.i27.why": "Each pound needs its own tray, or the beans steam and stay pale.",
+  "way.i28": "When do the peppers go in?",
+  "way.i28.why": "The potatoes end at 6:05, and 20 minutes before that is 5:45.",
+  "way.i29": "What will come out?",
+  "way.i29.why": "While water is in the pan, the heat goes into making steam.",
+  "way.i30": "What is a fair answer?",
+  "way.i30.why": "Each way has its strong side, and changing makes meals less dull."
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002404.htm",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "kidney beans: practice/SAFETY-FACTS.md and sister specs (not opened again)",
+  "times, color, tomato pigment: cooking books and the page, from memory"
+ ]
+}

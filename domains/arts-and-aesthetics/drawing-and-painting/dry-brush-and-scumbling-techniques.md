@@ -22,59 +22,90 @@ status: validated
 # Dry Brush and Scumbling Techniques
 
 ## Core Idea
-Dry brush and scumbling use minimal water or medium, allowing paint to skip across the surface and reveal underlying layers. Dry brush requires minimal paint on the brush; scumbling drags opaque paint loosely over dried layers. Both techniques create optical mixing effects and textural variety. They are essential for suggesting surfaces like aged walls, foliage, and weathered fabric.
+Paint does not have to cover everything. In dry brush, a brush with very little paint catches the bumps of the paper and skips the hollows. In scumbling, you rub a thin, broken layer of light, opaque paint over a dry darker one. The lower color shows through. Opaque means not see-through. The lower layer must be dry. The side of a soft pencil on rough paper shows the same effect.
 
 ## How It's Best Learned
-Practice on textured surfaces and rough paper first. Experiment with pressure and brush angle to create varied marks.
+1. Take rough paper and a soft pencil. Rub with the side of the lead, very lightly, and look for white specks.
+2. Rub again with more pressure, and compare how much white is left.
+3. With paint, dip a stiff brush. Wipe it on a paper towel until a test stroke on scrap paper looks scratchy.
+4. Paint a dark patch and let it dry. Then rub a pale color loosely over it.
+5. Stop after two passes. A third often closes the gaps.
+
+Work alone or with any partner. Use paint only with the AP seal and no warning on the label. Use no thinner.
+
+If you are stuck, change one thing only: less paint, a lighter hand or rougher paper.
 
 ## Common Misconceptions
-Using worn brushes thinking they're ideal for dry techniques. A stiff, full brush gives better control than a splayed, worn one.
+- “An old, bent brush is the best one for this.” It can make broken marks, but a stiff, whole brush is easier to steer.
+- “Dry brush means a brush without paint.” It holds a little paint and hardly any water.
+- “The brush makes the gaps.” Brush, paint, pressure and paper make them together.
+- “More passes make it better.” Each pass closes some gaps.
+- “You can do it over wet paint.” The brush then smears the layer below.
 
 ## Questions
 
 ```yaml
-- question: "A painter tries dry brush on rough paper but gets a solid, opaque stroke rather than a broken, textured effect. She used a full load of paint and applied it directly. What most likely caused the failure?"
+- question: "A painter wants broken strokes on rough paper but gets solid ones. The brush was dripping. What should change first?"
   type: multiple-choice
   options:
-    - "The paper's texture was too rough to allow dry brush technique"
-    - "She applied the stroke too lightly, not letting the bristles catch the surface"
-    - "She didn't remove enough paint from the brush first — dry brush requires most paint to be wiped away so only a thin film remains on the bristles"
-    - "She should have used a worn, splayed brush to get irregular marks"
-  answer: 2
-  explanation: "The defining requirement of dry brush is having almost no paint on the brush. You load the brush, then wipe or squeeze off most of the paint so the bristles carry only a thin film. When this near-dry brush drags across textured paper, paint catches on the high points (the 'tooth') and skips over the valleys, creating the broken, textured effect. A fully loaded brush fills in the valleys and produces smooth coverage — the opposite of what's wanted. Option D names the common misconception: a worn brush is not ideal; a stiff, full brush gives better control."
+    - "paper that is still rougher"
+    - "less paint on the brush"
+    - "a smaller picture"
+    - "a brighter color of paint"
+  answer: 1
+  explanation: "The paper is rough already. A dripping brush fills the hollows, so wipe it first."
 
-- question: "What is the main visual effect created when you scumble a warm color over a cooled, dried cool-colored underlayer?"
+- question: "You rub pale yellow loosely over a dry dark blue. What do you see from close by?"
   type: multiple-choice
   options:
-    - "The two colors mix physically on the surface to create a single flat intermediate color"
-    - "The top scumbled layer completely covers the underlayer, establishing the new color as dominant"
-    - "The viewer's eye blends the two colors optically, creating luminosity and visual energy that neither color alone would produce"
-    - "The dried underlayer shows through unchanged while the scumbled layer dries beside it"
+    - "one flat, even green"
+    - "only yellow, with no blue left"
+    - "yellow specks and blue gaps"
+    - "blue lying on top of the yellow"
   answer: 2
-  explanation: "Scumbling creates optical mixing, not physical mixing. Because the scumbled layer partially covers — not completely — the dried underlayer, both colors remain visible on the surface. The eye perceives a blended result, but since the component colors are still present, the effect has more visual energy and luminosity than a palette-mixed color would. This is why the Impressionists and Post-Impressionists preferred layering and broken color over palette mixing: the resulting surface vibrates in a way that physically mixed paint cannot achieve."
+  explanation: "The two colors stay side by side. They only seem to mix when you look from farther away."
 
-- question: "Both dry brush and scumbling require a completely dried underlayer because applying these techniques to a wet surface causes the brush to pick up and smear existing paint rather than skipping over it."
+- question: "Before you scumble, the layer below has to be dry."
   type: true-false
   answer: true
-  explanation: "This is a practical and important constraint of both techniques. Dry brush and scumbling work by the brush making selective contact with the surface texture, leaving existing paint intact in the valleys. If the underlying paint is still wet, the brush instead drags and blends it, destroying the textural separation the technique depends on. The dried underlayer is not just convenient — it is structurally necessary for the broken-color effect to work."
+  explanation: "On a wet layer the brush picks the lower color up and smears it."
 
-- question: "A worn, splayed brush is ideal for dry brush technique because the irregular bristles create unpredictable, organic-looking broken marks."
+- question: "Pressing harder leaves more gaps in a dry-brush stroke."
   type: true-false
   answer: false
-  explanation: "This is the named misconception in the topic. A worn, splayed brush produces unpredictable results and poor control — the bristles don't hold paint consistently, and the irregular spread makes it hard to govern where paint catches and where it skips. A stiff, full brush gives better control: you can predict how the bristles will distribute the thin film of paint across the surface's texture. The marks may still look organic, but you achieve that organicism with intention, not accident."
+  explanation: "Pressure pushes the bristles into the hollows, so the gaps close."
 
-- question: "What does it mean to say that dry brush and scumbling create 'optical mixing,' and how does this differ from mixing colors on the palette?"
+- question: "How is mixing on the paper by eye different from mixing on a plate?"
   type: short-answer
-  answer: "Optical mixing means the colors are not physically combined before reaching the surface — separate layers remain partially visible and the viewer's eye perceives a blended result. When you scumble warm yellow over a dried cool blue, both colors remain present on the surface; the eye averages them into something like green, but with luminous vibrance that a palette-mixed green lacks because both component colors still contribute to the visual sensation. Palette mixing combines pigments physically into a single flat color; optical mixing keeps component colors distinct and exploits the eye's tendency to blend layered and adjacent colors, producing a result with more visual energy and complexity."
-  explanation: "The practical implication is that a painter who always mixes colors on the palette before applying them is working with a smaller range of visual effects than one who also uses layering techniques. Scumbling and dry brush don't replace palette mixing — they extend the range of what's achievable by working with light differently."
+  answer: "On a plate the paints become one color. In a broken layer both colors stay on the paper in small pieces, and your eye mixes them from far away."
+  explanation: "You can test it: walk back from a scumbled patch until the pieces melt together."
 ```
 
 ## Explainer
 
-From your understanding of texture in art, you know that surfaces carry visual and tactile qualities that affect how a viewer reads a work. Dry brush and scumbling are two techniques that exploit the physical texture of both the painting surface and the paint itself to create effects impossible with smooth, fluid application. They belong to a family of **broken color** techniques where paint doesn't fully cover the underlying surface, allowing what's beneath to show through.
+Hold a sheet of paper near a lamp and look at it from the side. Rough paper has tiny bumps and hollows. They are called its tooth.
 
-**Dry brush** is exactly what it sounds like: you load a brush with paint, then remove most of it — by wiping on a rag, squeezing with fingers, or dragging across a palette — so the bristles carry only a thin film. When you then drag this nearly-dry brush across the surface, paint catches on the raised texture (the "tooth") of the paper or canvas and skips over the valleys. The result is a rough, broken mark where the underlying layer peeks through in irregular gaps. This effect is ideal for suggesting rough textures: tree bark, weathered stone, dry grass, the sparkle of light on water. The key variable is pressure — light pressure leaves more gaps and a more broken texture; heavier pressure forces paint into the valleys for more coverage.
+Dry brush uses that tooth. Take a little thick paint, wipe most of it off and stroke lightly. The bumps take the paint and the hollows stay free. The mark looks scratchy. It suits bark, stone, dry grass and light on water.
 
-**Scumbling** is related but distinct. Instead of a nearly-dry brush, you use a small amount of opaque or semi-opaque paint and drag it loosely over a dried underlayer, usually with a scrubbing or circular motion. The effect is a veil of color that partially obscures what's beneath, creating an **optical mixture** — the viewer's eye blends the top color and the underlying color rather than seeing either in isolation. Scumbling warm color over a cool underlayer (or vice versa) creates a luminous, vibrating quality that's different from physically mixing those colors on the palette. The Impressionists and Post-Impressionists used this principle extensively: instead of mixing green on the palette, you might scumble yellow over blue, producing a green that has more visual energy because the component colors remain partially visible.
+Three things close the gaps: more paint, more pressure and smoother paper.
 
-Both techniques require a dried underlayer — if the surface is still wet, your brush will pick up and smear the existing paint rather than skipping over it. They also require restraint: the temptation is to overwork, adding more and more broken strokes until the surface becomes muddy. The best results come from decisive, confident passes. Apply, evaluate, and stop. You can always add another layer of dry brush or scumble after the current one dries, but you can't easily undo overworked texture.
+Scumbling is a relative of dry brush. You take a thin, opaque paint, which means one you cannot see through, usually a light one. You rub it loosely over a dry, darker layer. It lies there like a veil. A clear dark layer over a light one is something else, called a glaze.
+
+The lower layer has to be dry, because a wet layer mixes with your brush.
+
+Here is an old wall, from start to end.
+
+1. Paint a dark brown patch.
+2. Wait until it looks dull and no longer feels cool.
+3. Take pale gray, wipe the brush and test it on scrap. The stroke should look scratchy.
+4. Rub the gray on loosely, in two passes.
+5. Step back five steps. It reads as a wall.
+6. One corner has closed up. Do not scrub. When it is dry, add a few light strokes of brown.
+
+From close up you see two colors, and from far away one. Your eye mixes them. The exact color is hard to foretell, so test it first.
+
+You can study this without paint. The side of a soft pencil on a paper bag follows the same rule.
+
+The hard part is to stop. You can always add a stroke, but it is very hard to open a filled gap again.
+
+If you paint, use only paint with the AP seal and no warning on the label. Use no thinner and no spray. Wash your hands afterward.

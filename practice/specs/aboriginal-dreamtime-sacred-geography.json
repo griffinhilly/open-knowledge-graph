@@ -68,6 +68,11 @@
    "looks": "hears that all peoples are made one",
    "suggests": "a people may be named, perhaps far back in the sentence",
    "next": "ask: who exactly is meant?"
+  },
+  "overlooks-the-present": {
+   "looks": "hears the past in a sentence about today",
+   "suggests": "may feel that something is wrong, but it is not the time",
+   "next": "ask: one people, or all?"
   }
  },
  "tasks": [
@@ -683,7 +688,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w28"
@@ -693,7 +698,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w29"
@@ -703,7 +708,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w30"
@@ -713,7 +718,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w31"
@@ -723,7 +728,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w32"
@@ -733,7 +738,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w33"
@@ -743,7 +748,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w34"
@@ -753,7 +758,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w35"
@@ -763,7 +768,7 @@
       "g": "o",
       "e": {
        "g": "finds-the-sentence-good",
-       "p": "hears-the-past",
+       "p": "overlooks-the-present",
        "u": "hears-unreal"
       },
       "w": "w36"

@@ -44,6 +44,11 @@
    "looks": "takes a print, a shine or a shadow for an edge",
    "suggests": "may follow every change of color",
    "next": "ask: could you feel it with closed eyes?"
+  },
+  "overlooks-an-overlap": {
+   "looks": "does not count the line where one part covers another",
+   "suggests": "may think that a contour is only the outline",
+   "next": "trace the place where one part lies over the other"
   }
  },
  "lines": {
@@ -130,7 +135,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      },
      {
@@ -146,7 +151,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      },
      {
@@ -154,7 +159,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      },
      {
@@ -162,7 +167,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      },
      {
@@ -178,7 +183,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      },
      {
@@ -242,7 +247,7 @@
       "g": "inner",
       "e": {
        "outer": "mixes-outer-and-inner",
-       "none": "takes-the-rim-for-all"
+       "none": "overlooks-an-overlap"
       }
      }
     ]

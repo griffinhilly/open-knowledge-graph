@@ -56,6 +56,11 @@
    "looks": "taps some other word",
    "suggests": "may be guessing, or may not know the question yet",
    "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "overlooks-the-change": {
+   "looks": "does not notice a change of time",
+   "suggests": "the story is clear, so your child may not notice that the time changes",
+   "next": "ask: do both things happen at the same time?"
   }
  },
  "tasks": [
@@ -193,7 +198,7 @@
       "t": "My aunt lives in Peru. She moved there long ago.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -201,7 +206,7 @@
       "t": "I lost a glove yesterday, so my hand is cold now.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -209,7 +214,7 @@
       "t": "We learned that whales breathe air.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -217,7 +222,7 @@
       "t": "The bus had left before we came.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -225,7 +230,7 @@
       "t": "I was tired this morning, so I slept, and now I feel fine.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -233,7 +238,7 @@
       "t": "Omar planted this tree, and it still grows.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -241,7 +246,7 @@
       "t": "We ate all the bread, so I will buy more.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -249,7 +254,7 @@
       "t": "She says that she was ill last week.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -257,7 +262,7 @@
       "t": "This bridge is old. The Romans built it.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -265,7 +270,7 @@
       "t": "Mei fell and hurt her foot, so she will not play tomorrow.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -273,7 +278,7 @@
       "t": "When I was small, I feared dogs. Now I have two.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -281,7 +286,7 @@
       "t": "My great-aunt wrote this song, and we still sing it.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -289,7 +294,7 @@
       "t": "We are late because the car broke down.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },
@@ -297,7 +302,7 @@
       "t": "Ben got up late and forgot his lunch, so he is eating mine.",
       "g": "c",
       "e": {
-       "s": "overlooks-the-jump",
+       "s": "overlooks-the-change",
        "j": "each-change-is-wrong"
       }
      },

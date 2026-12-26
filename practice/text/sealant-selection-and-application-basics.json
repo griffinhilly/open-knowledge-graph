@@ -49,6 +49,10 @@
   "old-rule": {
    "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
    "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "sees-damage-in-a-sound-bead": {
+   "means": "A mark, a color or a wavy line may look like damage, but the edges and the middle hold.",
+   "next": "Check two things: do both edges sit tight, and is the middle whole?"
   }
  },
  "tasks": {

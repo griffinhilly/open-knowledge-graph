@@ -29,6 +29,10 @@
   "looks-for-a-change": {
    "means": "Your child may take two different things in the piece for a change, or may have guessed.",
    "next": "Find the whole piece, then compare it with the next one and ask, \"What is different?\""
+  },
+  "sees-one-big-thing": {
+   "means": "Your child may see one big thing and not the piece that comes again.",
+   "next": "Ask, \"Which piece do you see more than once?\""
   }
  },
  "tasks": {

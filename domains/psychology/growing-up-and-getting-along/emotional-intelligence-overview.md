@@ -23,63 +23,87 @@ status: draft
 # Emotional Intelligence
 
 ## Core Idea
-Emotional intelligence (EQ) is the ability to recognize, understand, manage, and effectively use emotions — both your own and others'. It includes four main skills: self-awareness (knowing what you feel), self-management (regulating your emotions), social awareness (reading others' emotions), and relationship management (handling interpersonal dynamics well). Research shows that emotional intelligence is as important as academic intelligence for success in work, relationships, and personal well-being.
+Emotional intelligence means noticing feelings, understanding them and dealing with them, yours and other people’s. A common model has four parts: self-awareness, self-management, social awareness and relationship skills. Each can be practiced. It helps a little at school and with people, but it does not replace knowledge or measure your worth. What somebody else feels is always partly a guess, so ask.
 
 ## How It's Best Learned
-Take a self-assessment of the four EQ components and identify your strongest and weakest areas. Practice specific EQ skills through targeted exercises — journaling for self-awareness, breathing techniques for self-management, people-watching for social awareness, and conflict resolution for relationship management. Set personal EQ development goals and track progress over time.
+Work alone or with any partner. Your own feelings stay yours: write or tell only what you like.
+
+1. Take a scene from a book or a film.
+2. Write what one could see or hear.
+3. Write what a character says about their own feeling.
+4. Write what you only guess.
+5. Name the part: does somebody notice something in themselves, do something with it, notice something about others, or do something between people?
+6. Turn one guess into a question that allows a no.
+
+If you are stuck, give three possible reasons, one of them harmless.
+
+If you are afraid of somebody’s moods, that is not a skill you lack. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- Thinking emotional intelligence means being emotional or overly sensitive; it means being skilled at understanding and using emotions effectively.
-- Believing EQ is fixed and cannot be improved; emotional intelligence is a set of learnable skills that develop with practice.
-- Assuming high EQ means always being nice or agreeable; emotionally intelligent people can be assertive, set boundaries, and have difficult conversations.
+- "It counts as much as intelligence." In studies of grades it counts, but less.
+- "Whoever has it can read minds." A face is only a hint, and angry people often do not scowl.
+- A common idea is that "it means being nice." You can say no, be angry and set a limit.
+- "It is fixed." The parts can be practiced.
+- "Whoever shows little feels little." People show feelings in very different ways.
+- "If I only understood him better, he would stop hurting me." No. Whoever hurts you has to stop, whatever they feel.
 
 ## Questions
 
 ```yaml
-- question: "What are the four main parts of emotional intelligence?"
+- question: "Leila notices that she is jealous. She has not said or done anything yet. Which part is this?"
   type: multiple-choice
   options:
-    - "Memory, speed, strength, coordination"
-    - "Self-awareness, self-management, social awareness, relationship management"
-    - "Happiness, sadness, anger, fear"
-    - "IQ, athleticism, creativity, luck"
-  answer: 1
-  explanation: "These four skills — knowing yourself, managing yourself, understanding others, and handling relationships — are the core of emotional intelligence."
+    - "Self-awareness"
+    - "Self-management"
+    - "Social awareness"
+    - "Relationship skills"
+  answer: 0
+  explanation: "She notices a feeling of her own. If she then went for a walk to settle down, that would be self-management."
 
-- question: "Emotional intelligence is something you're born with and can't improve."
+- question: "A person who hardly shows feelings on their face may feel them strongly."
+  type: true-false
+  answer: true
+  explanation: "Faces differ, and so do habits and customs. What is inside can only be told by the person."
+
+- question: "Studies show that skill with feelings counts more for grades than intelligence does."
   type: true-false
   answer: false
-  explanation: "False. Emotional intelligence is made up of learnable skills. You can get better at recognizing emotions, managing them, and connecting with others through practice."
+  explanation: "It was linked with grades, but less than intelligence and careful work. A link also does not show what causes what."
 
-- question: "Having high emotional intelligence means you never feel angry, sad, or upset."
-  type: true-false
-  answer: false
-  explanation: "False. Emotionally intelligent people feel all emotions. They just understand them better and know how to work with them instead of being overwhelmed."
-
-- question: "Why is emotional intelligence important?"
+- question: "A friend has said nothing for ten minutes. Which question leaves most room for an answer?"
   type: multiple-choice
   options:
-    - "It doesn't matter; just focus on grades"
-    - "It helps you understand yourself and others, handle stress, build better relationships, and make wiser decisions"
-    - "It's only for adults"
-    - "It's the same as IQ"
-  answer: 1
-  explanation: "Emotional intelligence affects every part of your life — from friendships to school to how you handle problems."
+    - "“Why are you mad at me?”"
+    - "“You are sad, right?”"
+    - "“What is wrong with you today, and why so silent?”"
+    - "“You are quiet. Do you want to talk, or not now?”"
+  answer: 3
+  explanation: "It says what can be noticed and allows a no. “You are sad, right?” already claims a feeling, and “What is wrong with you” a fault."
 
-- question: "Choose one of the four EQ skills and describe how you could improve it."
+- question: "“She scowls, so she is angry.” What is wrong with this step, and what could one do instead?"
   type: short-answer
-  answer: "Examples: Self-awareness (journaling about your feelings), self-management (breathing when you're angry), social awareness (noticing others' body language), relationship management (listening better in conversations)."
-  explanation: "Good answers show concrete practices that target a specific EQ skill and are realistic for your life."
+  answer: "A scowl does not prove anger. She may be thinking, or the sun may be in her eyes. One can say what one sees and ask, or wait and see."
+  explanation: "A good answer gives another reason for the same face and a way to check."
 ```
 
 ## Explainer
 
-**Emotional intelligence (EQ)** is different from IQ. Your IQ is mostly about how fast you think and solve logic problems. Your EQ is about understanding emotions — yours and other people's — and using that understanding skillfully. Research shows that EQ matters *as much* as IQ for success in relationships, school, work, and overall happiness.
+**Emotional intelligence** means noticing feelings, understanding them and dealing with them, your own and other people’s.
 
-**The four skills of emotional intelligence**: **Self-awareness** means knowing what you're feeling and why — noticing when you're anxious, knowing what triggers your anger, understanding your strengths and weaknesses. **Self-management** means being able to calm yourself down, handle stress, deal with setbacks, and make good decisions even when you're upset. **Social awareness** (also called empathy) means reading other people — noticing their emotions, understanding their perspective, caring about how they feel. **Relationship management** means handling conflicts, communicating well, cooperating, and building strong connections.
+One common model has four parts. **Self-awareness:** you notice you are nervous. **Self-management:** you take a break before you shout. **Social awareness:** you see that a classmate looks left out. **Relationship skills:** you ask, mend or thank.
 
-**You can strengthen your EQ**. If you're low on self-awareness, journaling helps — write about your day, your feelings, what triggered them. For self-management, practice calming strategies like deep breathing or taking a walk when you're upset. For social awareness, pay attention in conversations — really listen instead of just waiting for your turn to talk. For relationship management, practice speaking up for yourself respectfully and working through conflicts instead of avoiding them.
+Other researchers divide it in another way. The model is a map, not the land.
 
-**Emotional intelligence isn't about being nice all the time**. An emotionally intelligent person can be assertive. They can say no. They can have difficult conversations. They're not a doormat. They just have the awareness and skills to navigate emotions and relationships in a way that respects themselves *and* others.
+**An example.** Hugo’s friend Emre answers him with “ok.” Hugo feels a sting and names it: “I am hurt.” That is self-awareness. He puts the phone away for ten minutes. That is self-management. He thinks of three reasons: Emre is in a hurry, hurt, or has nothing to add. That is social awareness. He writes, “Your ‘ok’ sounded short. Is something up? Fine if not.” That is a relationship skill. Emre answers, “Was on the bus, sorry!”
 
-**The payoff is real**. People with high EQ tend to have better friendships, handle stress better, make smarter decisions, and get more of what they want out of life. They also understand themselves, so they know what they actually care about and what's worth pursuing. That self-knowledge is powerful — it guides you toward choices that actually fit *you*, not just what others expect.
+The first guess was wrong. A question was quicker than an evening of brooding.
+
+Why ask? A face is a hint, not proof. One review found that angry people often did not scowl. People also scowl when they think.
+
+How much does it count? A large review found a link with better grades, smaller than for intelligence and careful work. It does not show what causes what.
+
+People differ. Some show little, and some find faces hard to read, many autistic people among them. Saying it in words helps both sides.
+
+Understanding somebody does not mean putting up with everything. If you are afraid of somebody, you need help and not more practice.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -1,0 +1,149 @@
+{
+ "title": "Layers on posters and screens",
+ "intro": "You are learning to read which layer lies on top, what a shadow says, and when a flat page is better.",
+ "errors": {
+  "follows-order-wrongly": {
+   "means": "You may be keeping only the last sentence in mind.",
+   "next": "Write the names in a column, the top one first."
+  },
+  "reads-order-where-there-is-none": {
+   "means": "You may be reading size, color or place on the page as height.",
+   "next": "Ask: does one cover the other, or throw a shadow on it?"
+  },
+  "misses-a-known-order": {
+   "means": "You may not be joining two sentences.",
+   "next": "Look for the layer that both sentences share."
+  },
+  "misreads-the-shadow": {
+   "means": "You may think that a darker or bigger shadow always means nearer.",
+   "next": "Hold a card close over paper, then higher, and watch its shadow."
+  },
+  "more-depth-is-better": {
+   "means": "You may be taking depth for quality.",
+   "next": "Count the things that should stand out. If there is one, only one should float."
+  }
+ },
+ "tasks": {
+  "which-layer-lies-higher": {
+   "title": "Which layer is higher?",
+   "about": "This checks that you can work out the order of layers from what covers what."
+  },
+  "shadows-windows-posters": {
+   "title": "Shadows, windows, posters",
+   "about": "This checks that you can explain what shadows and covers do on a page, and repair layouts."
+  },
+  "paper-screen": {
+   "title": "A screen of paper",
+   "materials": "paper torn or folded into pieces, a pencil, and a table near a window",
+   "setup": "Your page: {p}. Make each part as its own piece of paper.",
+   "say": "Lay the pieces in the order that a reader needs, and list it, top one first.\nWrite three sentences with “covers” from which a partner, or you tomorrow, can rebuild it.\nWhich two pieces never meet? What do your sentences say about them?\nLift the most important piece a finger’s width, then higher. What does its shadow do?\nDraw the page with that shadow. May a second piece have one too?",
+   "watch": [
+    {
+     "see": "If your sentences leave two orders open:",
+     "means": "Two pieces have no chain between them.",
+     "next": "Add one sentence that joins them."
+    },
+    {
+     "see": "If every piece gets a shadow:",
+     "means": "Then none of them stands out.",
+     "next": "Keep one and take away the rest."
+    },
+    {
+     "see": "If the shadow does not change:",
+     "means": "The light comes from all sides.",
+     "next": "Move closer to the window."
+    },
+    {
+     "see": "If an important word is covered:",
+     "means": "Order and place work together.",
+     "next": "Move the piece or change the order."
+    }
+   ]
+  },
+  "take-the-depth-away": {
+   "title": "Flat or layered?",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "The job: {p}.",
+   "say": "Sketch it with layers: covers, one shadow, something pale behind.\nSketch it flat: no cover, no shadow, only place and size.\nUnder each, write who can use it faster, and when: in bad light, printed in gray, or read aloud.\nWrite the strongest reason for the version you like less.\nChoose one for the job. Your reason must be about the job, not about fashion.",
+   "watch": [
+    {
+     "see": "If your reason is that it looks modern:",
+     "means": "That is taste.",
+     "next": "Ask what a reader can do with it that was hard before."
+    },
+    {
+     "see": "If your flat one has no order left:",
+     "means": "Order also comes from size and place.",
+     "next": "Make the first thing larger or put it at the top of the page."
+    },
+    {
+     "see": "If your layered one hides words:",
+     "means": "Covering costs room.",
+     "next": "Cover only empty parts."
+    },
+    {
+     "see": "If both seem equally good:",
+     "means": "That can be so.",
+     "next": "Name one reader for whom they differ."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stack": "All layers are flat sheets, and each lies at one height. How do the photo and the note lie? Tap one. Then tap the check mark.",
+  "stack.k": "The chain of covers leads from the photo down to the note.",
+  "stack.b": "The chain of covers leads from the note down to the photo.",
+  "stack.u": "No chain of covers or shadows joins the two.",
+  "stack.w1": "Both lie above the map; which of the two is higher is not said.",
+  "stack.w2": "Both lie below the map; their own order is not said.",
+  "stack.w3": "Two chains that never join.",
+  "page.i1": "A card on a screen gets a small, sharp shadow. A second card gets a wide, soft one, shifted farther. What do viewers tend to read? Tap one. Then tap the check mark.",
+  "page.i1.why": "A sheet close to the page has a tight shadow; as it rises, the shadow moves away and gets softer.",
+  "page.i2": "What is wrong with this page? Tap one. Then tap the check mark.",
+  "page.i2.why": "The first shadow needs a light at the far left, the second one a light at the far right.",
+  "page.i3": "A small window opens over a page, and the page behind turns dim. What does this tell the user? Tap one. Then tap the check mark.",
+  "page.i3.why": "The dim page is still there, underneath, and waits.",
+  "page.i4": "In which case may the close button be hard to find? Tap one. Then tap the check mark.",
+  "page.i4.why": "What is covered cannot be seen or pressed as a whole.",
+  "page.i5": "A school page has 24 cards, and all of them have large shadows. What is the likely effect? Tap one. Then tap the check mark.",
+  "page.i5.why": "A mark that everything carries marks nothing.",
+  "page.i6": "Which of these pages needs an order of layers most? Tap one. Then tap the check mark.",
+  "page.i6.why": "The legend covers a part of the map, so it must be clear what lies on top.",
+  "page.i7": "A ball on a poster hides part of the title. Everybody can still read the title. What has the designer gained? Tap one. Then tap the check mark.",
+  "page.i7.why": "What covers looks nearer; the letters stay readable, because only a small part is hidden.",
+  "page.i8": "A ring passes in front of a pole on its left side and behind it on its right side. What does a viewer see? Tap one. Then tap the check mark.",
+  "page.i8.why": "Two covers in opposite order say that the ring goes around, so here it is not one flat layer.",
+  "page.i9": "Why can the sentences below not be true of flat sheets that each lie at one height? Tap one. Then tap the check mark.",
+  "page.i9.why": "The photo would have to be above the map and below it; bent sheets can do it, like the flaps of a box.",
+  "page.i10": "A page puts pale gray pictures behind black text. Which clue pushes the pictures back? Tap one. Then tap the check mark.",
+  "page.i10.why": "Pale things with little contrast look farther, as in haze.",
+  "page.i11": "The same page is printed in black and white, and all shadows are lost. Which order can still be read? Tap one. Then tap the check mark.",
+  "page.i11.why": "What covers still covers; clues that do not hang on one trick are safer.",
+  "page.i12": "A user cannot see the screen and has it read aloud. A message lies on top of the page. How can this user know? Tap one. Then tap the check mark.",
+  "page.i12.why": "Depth that is only drawn does not reach everybody; words or a change of focus must carry it.",
+  "page.i13": "What is the fair reply? Tap one. Then tap the check mark.",
+  "page.i13.why": "A shadow is useful if it says something, such as: this can be lifted.",
+  "page.i14": "Icons get smaller from left to right in one row, at one height, with equal spaces. What may a viewer read? Tap one. Then tap the check mark.",
+  "page.i14.why": "Size alone leaves both readings open; nothing is covered.",
+  "page.i15": "A row of icons gets smaller from left to right. Which pair of clues would make the row go back more clearly? Tap one. Then tap the check mark.",
+  "page.i15.why": "Covering gives the order, and shrinking spaces fit things that go away.",
+  "page.i16": "A price tag lies on a photo. The photo lies on a colored field. How many layers are there? Tap one. Then tap the check mark.",
+  "page.i16.why": "Field, photo, tag, from the bottom to the top.",
+  "page.i17": "In a drawing program you choose “send to back” for the top one of five layers. What happens to the other four? Tap one. Then tap the check mark.",
+  "page.i17.why": "The first place becomes free, and the sent layer takes the last one.",
+  "page.i18": "Order from top to bottom: star, ring, card. You bring the ring to the front. What is the new order? Tap one. Then tap the check mark.",
+  "page.i18.why": "Only the ring moves; star and card keep their order.",
+  "page.i19": "Order from top to bottom: photo, text, field. The text cannot be read. Which step helps? Tap one. Then tap the check mark.",
+  "page.i19.why": "The photo covers the text; on top the text is free.",
+  "page.i20": "A paper cutout is glued flat on a poster, but it has a painted shadow. What is real and what is shown? Tap one. Then tap the check mark.",
+  "page.i20.why": "The shadow is paint, so the height is only told to the eye.",
+  "page.i21": "Order from top to bottom: cup, book, cloth. The book is taken away. What lies on top of the cloth now? Tap one. Then tap the check mark.",
+  "page.i21.why": "The order of the others stays: the cup was above the book, and so it is above the cloth.",
+  "page.i22": "A drawn note has a tight, dark shadow right at its edge. How high does it seem to lie? Tap one. Then tap the check mark.",
+  "page.i22.why": "The closer a sheet is, the tighter its shadow.",
+  "page.i23": "Two photos lie side by side with a gap between them, no shadows. Which one is on top? Tap one. Then tap the check mark.",
+  "page.i23.why": "Neither covers the other, and no shadow helps.",
+  "page.i24": "A sheet lies on a table under a lamp that hangs on the left. It is lifted a little. Where does its shadow show? Tap one. Then tap the check mark.",
+  "page.i24.why": "Light comes from the left, so the sheet keeps it from the table on the right."
+ }
+}

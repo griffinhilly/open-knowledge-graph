@@ -49,6 +49,14 @@
   "goes-by-size": {
    "means": "You may have gone by the size of the sum.",
    "next": "A theft can be small or large. Look for the receipt."
+  },
+  "mixes-up-the-freeze-rules": {
+   "means": "You may have mixed up freeze and fraud alert, or heard a rumor.",
+   "next": "Ask for a freeze at each bureau. It stays until you lift it and leaves your score alone. For a fraud alert, one bureau is enough."
+  },
+  "sees-one-account-only": {
+   "means": "You may be looking at one account or one code by itself.",
+   "next": "Ask: what else could a thief open with this, and what would still stop them?"
   }
  },
  "tasks": {

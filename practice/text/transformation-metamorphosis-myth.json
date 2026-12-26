@@ -1,0 +1,163 @@
+{
+ "title": "Changes of shape",
+ "intro": "You are learning about stories in which somebody changes shape. You will ask why it happens and whether the mind changes too.",
+ "errors": {
+  "picks-cause-p": {
+   "means": "There may be no deed that this answers.",
+   "next": "Ask: what is this person being punished for?"
+  },
+  "picks-cause-h": {
+   "means": "Nobody may be better off afterward.",
+   "next": "Look for thanks, a rescue or a wish that comes true."
+  },
+  "picks-cause-s": {
+   "means": "The one who changes may have done something, or may do it alone.",
+   "next": "Look at who gains by a spell, if there is one."
+  },
+  "picks-cause-o": {
+   "means": "Somebody else may be behind this change.",
+   "next": "Ask who causes the change."
+  },
+  "picks-mind-k": {
+   "means": "No thought or memory of the person may be shown.",
+   "next": "Underline what an animal would not think."
+  },
+  "picks-mind-c": {
+   "means": "Nothing may show that the person has forgotten.",
+   "next": "Ask: what does this being want now?"
+  },
+  "picks-mind-u": {
+   "means": "One word may tell about thinking, wanting or remembering.",
+   "next": "Look for that word. If there is none, the question stays open."
+  }
+ },
+ "tasks": {
+  "why-the-change": {
+   "title": "Why the change?",
+   "about": "This checks that you can say why a change of shape happens in a story."
+  },
+  "what-stays": {
+   "title": "What stays?",
+   "about": "This checks that you can find in a passage whether the mind has changed too."
+  },
+  "one-day-as": {
+   "title": "One day as something else",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your new shape: {f}.\nThe moment: {d}.\nThe rule: {r}.",
+   "say": "Write 120 to 150 words from inside the new shape. Use a sense that you do not have, or do not use much. Answer this without explaining: “{q}” Then give the text to somebody, or read it again tomorrow. Which sentence shows the rule? Write one line about the reason for the change: punishment, help, spell or own power.",
+   "watch": [
+    {
+     "see": "If it is still you in a costume:",
+     "means": "The body does nothing yet.",
+     "next": "Write what the ears, the skin or the roots notice."
+    },
+    {
+     "see": "If you explain the rule:",
+     "means": "The reader believes a sign sooner than a rule.",
+     "next": "Cut the explanation and keep the sign."
+    },
+    {
+     "see": "If you do not want to write as yourself:",
+     "means": "You never have to.",
+     "next": "Take a made-up person."
+    }
+   ]
+  },
+  "fair-or-not": {
+   "title": "Fair or not?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The story, after Ovid:\n{s}",
+   "say": "One reading: {a}.\nAnother reading: {b}.\nFor each, find something in the story, not in your opinion. Then answer: “{q}” Somebody says: “In myths people are always changed because they were bad.” Name one story that breaks this sentence. Write three sentences: how does the new shape fit the deed?",
+   "watch": [
+    {
+     "see": "If you decide at once who is bad:",
+     "means": "The story may be cleverer than that.",
+     "next": "Look for the detail that disturbs your answer."
+    },
+    {
+     "see": "If you say “that is how it was then”:",
+     "means": "Ovid himself lets us feel sorry for some of them.",
+     "next": "Find a word that shows it."
+    },
+    {
+     "see": "If you find no story that breaks the sentence:",
+     "means": "The old couple with the two trees can help.",
+     "next": "Ask what they had done wrong."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cause": "Why does this change of shape happen?",
+  "cause.p": "Somebody did something, and this is the answer to it.",
+  "cause.h": "The change saves or honors somebody.",
+  "cause.s": "Somebody does it to a person who has not earned it.",
+  "cause.o": "Nobody else does it; this being can change by itself.",
+  "cause.w1": "The wolf’s shape answers the crime.",
+  "cause.w2": "The ears answer the bad judgment.",
+  "cause.w3": "Whoever fouls the water shall stay in it.",
+  "cause.w4": "The goddess is angry about the weaving.",
+  "cause.w5": "The meanness is answered.",
+  "cause.w6": "The insult costs them their voices.",
+  "cause.w7": "His greed is answered.",
+  "cause.w8": "The waste of bread is punished.",
+  "cause.w9": "They had wished never to be parted.",
+  "cause.w10": "The change catches him in the fall.",
+  "cause.w11": "The prayer is heard.",
+  "cause.w12": "The gods take pity on the two.",
+  "cause.w13": "The change is a godmother’s present.",
+  "cause.w14": "A wish comes true.",
+  "cause.w15": "The change honors a good deed.",
+  "cause.w16": "The shape of a bird saves her.",
+  "cause.w17": "He has done nothing to deserve it.",
+  "cause.w18": "The stepmother wants to be rid of them.",
+  "cause.w19": "He was only thirsty.",
+  "cause.w20": "The girls only came too near to her castle.",
+  "cause.w21": "They came as guests and did her no harm.",
+  "cause.w22": "The rival wants her place.",
+  "cause.w23": "He only said no.",
+  "cause.w24": "The boy is used for profit.",
+  "cause.w25": "Changing is his own art.",
+  "cause.w26": "He takes the shape himself.",
+  "cause.w27": "Both change by their own magic.",
+  "cause.w28": "The ogre shows off his skill.",
+  "cause.w29": "They do it when they like.",
+  "cause.w30": "The animal has this gift by itself.",
+  "cause.w31": "He chooses the shape for the job.",
+  "cause.w32": "Nobody has made her do it.",
+  "mind": "What does this passage show about the mind in the new shape?",
+  "mind.k": "Thoughts, memories or wishes of the person are there.",
+  "mind.c": "The being feels and wants like its new shape.",
+  "mind.u": "It tells only what can be seen from outside.",
+  "mind.w1": "He remembers the sign.",
+  "mind.w2": "Wish and shame are human.",
+  "mind.w3": "The swan knows the page.",
+  "mind.w4": "The mind can still write.",
+  "mind.w5": "He has kept what he knew.",
+  "mind.w6": "That is a pupil’s thought.",
+  "mind.w7": "It looks for something from before.",
+  "mind.w8": "It follows people’s speech.",
+  "mind.w9": "She counts and worries like a mother.",
+  "mind.w10": "The thought of her mother is there.",
+  "mind.w11": "The name means nothing to him now.",
+  "mind.w12": "The memory has gone.",
+  "mind.w13": "The grass has pushed out the reason.",
+  "mind.w14": "The house is only a smell now.",
+  "mind.w15": "He does not know her.",
+  "mind.w16": "Words are no longer there.",
+  "mind.w17": "They care about acorns now.",
+  "mind.w18": "The old fear is gone.",
+  "mind.w19": "The last human thing has faded.",
+  "mind.w20": "The wish of a bird takes the place of her own.",
+  "mind.w21": "We see only a dog running.",
+  "mind.w22": "Only the outside is told.",
+  "mind.w23": "Nothing is said about their thoughts.",
+  "mind.w24": "A word about the stone, none about him.",
+  "mind.w25": "The wing and the hand tell nothing about his mind.",
+  "mind.w26": "Flash, chair, lizard, and no more.",
+  "mind.w27": "A hill with sheep, seen from outside.",
+  "mind.w28": "A fish might do that with or without a king’s mind.",
+  "mind.w29": "The donkey goes along; why, we do not learn.",
+  "mind.w30": "A star is seen; no thought is told."
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "title": "Value studies",
+ "intro": "You are learning to plan light and dark in small, quick sketches before you start. Then you can choose a plan by the job you gave it.",
+ "errors": {
+  "swaps-two-groups": {
+   "means": "Two fields may have changed places.",
+   "next": "Go field by field with a finger."
+  },
+  "puts-the-border-wrong": {
+   "means": "Values such as 3 and 4, or 6 and 7, lie close together.",
+   "next": "Remember that light ends at 3 and dark begins at 7."
+  },
+  "wants-detail-too-early": {
+   "means": "Details are fun, so you may want them too early.",
+   "next": "Ask whether it would be seen on a stamp."
+  },
+  "takes-the-study-for-the-picture": {
+   "means": "The job of a study may not be clear to you yet.",
+   "next": "Say the question it answers."
+  },
+  "stops-at-the-first-plan": {
+   "means": "The first idea may feel right to you.",
+   "next": "Make one more before you judge."
+  },
+  "goes-by-taste": {
+   "means": "You may be judging by what you like, with no job named.",
+   "next": "Write the job over the sketch."
+  },
+  "says-study": {
+   "means": "It may seem important to you in the scene.",
+   "next": "Ask whether it changes a big light or dark shape."
+  },
+  "says-later": {
+   "means": "You may think that all decisions wait.",
+   "next": "Ask whether it is a question of light and dark."
+  }
+ },
+ "tasks": {
+  "three-tones-and-a-job": {
+   "title": "Three tones and a job",
+   "about": "This checks that you can turn a scene into three tones and pick the study that does a job."
+  },
+  "now-or-later": {
+   "title": "Now or later?",
+   "about": "This checks that you can decide what belongs in a study and what waits."
+  },
+  "three-stamps-one-change": {
+   "title": "Three stamps, one change",
+   "materials": "paper, one soft or ordinary pencil with a blunt tip; a timer if you like",
+   "setup": "Draw three small frames in a row, each as big as a large stamp or a playing card. Your scene: {s}.",
+   "say": "Write the job: what should be seen first? Make sketch 1 in about three minutes: light, middle and dark, with no lines inside. For sketches 2 and 3 draw the same scene and change only {c}. Hold all three at arm’s length and nearly close your eyes. Which one does the job? Say why in one sentence, using “step” or “shape”. If you cannot choose, the job is not clear yet: write it again.",
+   "watch": [
+    {
+     "see": "If the three look nearly alike:",
+     "means": "The change was too shy.",
+     "next": "Go to the other extreme."
+    },
+    {
+     "see": "If two things changed:",
+     "means": "You lost the thread, and that happens.",
+     "next": "Write the change under each frame first."
+    },
+    {
+     "see": "If the sketches fill with detail:",
+     "means": "The pencil is too sharp or the frame too large.",
+     "next": "Turn the pencil on its side."
+    },
+    {
+     "see": "If the nicest one does not do the job:",
+     "means": "Liking and working are two things.",
+     "next": "Keep it for another picture."
+    }
+   ]
+  },
+  "from-stamp-to-sheet": {
+   "title": "From stamp to sheet",
+   "materials": "one of your small studies, a sheet of paper, pencil, eraser",
+   "setup": "Draw your study again as a picture, about four times as wide.",
+   "say": "Divide the study and the sheet into four fields each, to keep the places. Put in the big shapes first: light, middle, dark. Then add what waited: texture and small things. Stop {d} and compare with the study. Where the sheet has left the plan, decide: go back, or keep it and say why in writing. At the end lay both side by side. Which question had the study already answered?",
+   "watch": [
+    {
+     "see": "If the light shapes have shrunk:",
+     "means": "Shading creeps into them.",
+     "next": "Lift some of it with the eraser."
+    },
+    {
+     "see": "If the picture has turned middle gray everywhere:",
+     "means": "Details have eaten the steps.",
+     "next": "Make one dark shape stronger."
+    },
+    {
+     "see": "If you like the study better:",
+     "means": "Many painters know this.",
+     "next": "Note what it has that the sheet has not."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "study.i1": "L is light, M middle, D dark. Which study matches? Tap one. Then tap the check mark.",
+  "study.i1.why": "Top: 3, 5, 7, 2 turns into LMDL. Bottom: LMDM.",
+  "study.i2": "Turn the values into three tones. Which sketch is right? (L, M, D) Tap one. Then tap the check mark.",
+  "study.i2.why": "Sorted into tones, 6, 3, 3, 9 reads MLLD, and the row under it MDML.",
+  "study.i3": "Sort each field into L, M or D. Which study do you get? Tap one. Then tap the check mark.",
+  "study.i3.why": "Go field by field. The top row 9, 3, 2, 6 gives DLLM, the lower row DDMM.",
+  "study.i4": "Which study in three tones fits? (L light, M middle, D dark) Tap one. Then tap the check mark.",
+  "study.i4.why": "The values 4, 6, 6, 4 on top become MMMM. Below them stands DDDL.",
+  "study.i5": "L is light, M middle, D dark. Which study matches? Tap one. Then tap the check mark.",
+  "study.i5.why": "Top: 2, 5, 7, 8 turns into LMDD. Bottom: DDLD.",
+  "study.i6": "Turn the values into three tones. Which sketch is right? (L, M, D) Tap one. Then tap the check mark.",
+  "study.i6.why": "Sorted into tones, 4, 8, 5, 3 reads MDML, and the row under it DLML.",
+  "study.i7": "Sort each field into L, M or D. Which study do you get? Tap one. Then tap the check mark.",
+  "study.i7.why": "Go field by field. The top row 9, 1, 5, 7 gives DLMD, the lower row MLDL.",
+  "study.i8": "Which study in three tones fits? (L light, M middle, D dark) Tap one. Then tap the check mark.",
+  "study.i8.why": "The values 3, 3, 4, 8 on top become LLMD. Below them stands MMLD.",
+  "study.i9": "L is light, M middle, D dark. Which study matches? Tap one. Then tap the check mark.",
+  "study.i9.why": "Top: 2, 4, 8, 9 turns into LMDD. Bottom: DLLL.",
+  "study.i10": "Turn the values into three tones. Which sketch is right? (L, M, D) Tap one. Then tap the check mark.",
+  "study.i10.why": "Sorted into tones, 6, 2, 3, 9 reads MLLD, and the row under it DDMM.",
+  "study.i11": "Sort each field into L, M or D. Which study do you get? Tap one. Then tap the check mark.",
+  "study.i11.why": "Go field by field. The top row 6, 6, 5, 7 gives MMMD, the lower row DLDD.",
+  "study.i12": "Which study in three tones fits? (L light, M middle, D dark) Tap one. Then tap the check mark.",
+  "study.i12.why": "The values 4, 4, 3, 3 on top become MMLL. Below them stands LLLD.",
+  "study.i13": "L is light, M middle, D dark. Which study matches? Tap one. Then tap the check mark.",
+  "study.i13.why": "Top: 2, 6, 7, 9 turns into LMDD. Bottom: DDMM.",
+  "study.i14": "Turn the values into three tones. Which sketch is right? (L, M, D) Tap one. Then tap the check mark.",
+  "study.i14.why": "Sorted into tones, 4, 8, 8, 3 reads MDDL, and the row under it LMLD.",
+  "study.i15": "Sort each field into L, M or D. Which study do you get? Tap one. Then tap the check mark.",
+  "study.i15.why": "Go field by field. The top row 5, 4, 3, 2 gives MMLL, the lower row DLDD.",
+  "study.i16": "Which study in three tones fits? (L light, M middle, D dark) Tap one. Then tap the check mark.",
+  "study.i16.why": "The values 6, 7, 2, 2 on top become MDLL. Below them stands MLDD.",
+  "study.i17": "What are value studies for? Tap one. Then tap the check mark.",
+  "study.i17.why": "Trying is cheap while the sketch is small.",
+  "study.i18": "What do you tell yourself? Tap one. Then tap the check mark.",
+  "study.i18.why": "Single bricks do not change the plan of big shapes.",
+  "study.i19": "What is a good next step before the big sheet? Tap one. Then tap the check mark.",
+  "study.i19.why": "You can compare only if there are two.",
+  "study.i20": "What do you learn from the pair? Tap one. Then tap the check mark.",
+  "study.i20.why": "Only one thing differs, so you can see its effect.",
+  "study.i21": "Why is it hard to learn from this? Tap one. Then tap the check mark.",
+  "study.i21.why": "You cannot tell which change made the difference.",
+  "study.i22": "Which study does the job? Tap one. Then tap the check mark.",
+  "study.i22.why": "Light on dark is a large step, light on light a small one.",
+  "study.i23": "Which study does the job? Tap one. Then tap the check mark.",
+  "study.i23.why": "Dark in dark melts together.",
+  "study.i24": "Which change does the job? Tap one. Then tap the check mark.",
+  "study.i24.why": "A gap of another tone separates two shapes.",
+  "study.i25": "What is good about that size? Tap one. Then tap the check mark.",
+  "study.i25.why": "So only the big shapes are left to decide.",
+  "study.i26": "What do you do? Tap one. Then tap the check mark.",
+  "study.i26.why": "You may leave the plan, but on purpose.",
+  "study.i27": "What do you do? Tap one. Then tap the check mark.",
+  "study.i27.why": "Either can work. The study is there to try it out.",
+  "study.i28": "What does that do for the study? Tap one. Then tap the check mark.",
+  "study.i28.why": "That is the view you want on the small sheet.",
+  "study.i29": "What is a fair answer? Tap one. Then tap the check mark.",
+  "study.i29.why": "It answers one question: where do light and dark go?",
+  "study.i30": "What do you check? Tap one. Then tap the check mark.",
+  "study.i30.why": "The job names the test: far away only big, clear shapes count.",
+  "now": "You make a small study in three tones. Does this belong in it, or does it wait? Tap one. Then tap the check mark.",
+  "now.n": "It belongs in the study.",
+  "now.l": "It waits for the big picture.",
+  "now.w1": "It decides where all the dark shapes lie.",
+  "now.w2": "It covers a large part of the picture.",
+  "now.w3": "A big dark shape is part of the plan.",
+  "now.w4": "That is one of the questions a study answers.",
+  "now.w5": "Joining shapes is a matter of tone.",
+  "now.w6": "It is a large dark shape.",
+  "now.w7": "It changes all big shapes.",
+  "now.w8": "Two of the largest areas are compared.",
+  "now.w9": "It splits one shape in two.",
+  "now.w10": "A clear light shape on a darker one.",
+  "now.w11": "Tone can decide it here.",
+  "now.w12": "That is the key of the plan.",
+  "now.w13": "It is cheap to try here.",
+  "now.w14": "One big shape, one tone.",
+  "now.w15": "A small shape, but the largest step.",
+  "now.w16": "Small steps inside one shape.",
+  "now.w17": "Too small to change the plan.",
+  "now.w18": "In the study the tree is one shape.",
+  "now.w19": "A study has no hues.",
+  "now.w20": "They are lost at this size.",
+  "now.w21": "Too small for the plan.",
+  "now.w22": "Texture inside one tone.",
+  "now.w23": "They lie within one tone group.",
+  "now.w24": "It has nothing to do with light and dark.",
+  "now.w25": "The wall is one tone here.",
+  "now.w26": "Hue is decided later; its tone counts now.",
+  "now.w27": "It comes at the very end.",
+  "now.w28": "That is a matter of the finish.",
+  "now.w29": "Nobody could count them on a stamp.",
+  "now.w30": "The sail is one light shape."
+ }
+}

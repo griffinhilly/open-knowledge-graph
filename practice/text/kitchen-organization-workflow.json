@@ -1,0 +1,193 @@
+{
+ "title": "Order in the kitchen",
+ "intro": "You are learning where things belong, how food moves from washing to serving and where dangers hide.",
+ "errors": {
+  "danger-not-seen": {
+   "means": "People get used to a danger and stop seeing it.",
+   "next": "Ask yourself: what could a small child reach, or a sleeve catch?"
+  },
+  "far-from-its-job": {
+   "means": "A thing may seem right where it has always been.",
+   "next": "Ask yourself: which hand needs it, and when?"
+  },
+  "looks-before-use": {
+   "means": "Kitchens in photos are bare, and that may look like order.",
+   "next": "Count the steps of one dish."
+  },
+  "all-people-alike": {
+   "means": "Most kitchens are built for one kind of person.",
+   "next": "Ask yourself: who else works here?"
+  },
+  "mixes-raw-and-ready": {
+   "means": "Space is short, so raw and ready food may end up together.",
+   "next": "Draw the way of the raw meat."
+  },
+  "sees-a-problem-too-soon": {
+   "means": "You may have seen a danger or a problem where there is none.",
+   "next": "Ask yourself: who is held up by it?"
+  },
+  "counts-wrong": {
+   "means": "You may have left out the way back, or a number slipped.",
+   "next": "Write it down: trips × steps × 2."
+  }
+ },
+ "tasks": {
+  "look-around": {
+   "title": "Look around",
+   "about": "This checks that you can find what is dangerous, what is slow and what is fine."
+  },
+  "better-flow": {
+   "title": "Better flow",
+   "about": "This checks that you can find a better place or order and say why."
+  },
+  "kitchen-map": {
+   "title": "Kitchen map",
+   "materials": "Paper, a pencil, a red pen and a blue pen",
+   "setup": "Who cooks:\n{who}\nThe dish:\n{dish}",
+   "say": "Draw the kitchen from above: door, sink, board, stove, refrigerator and table.\nDraw the way of the food in blue.\nMark in red where it could burn, cut or make someone fall.\nMove two things and draw again.\nCompare with this answer:\n{key}\nWhich line got shorter?",
+   "watch": [
+    {
+     "see": "If the blue line crosses itself many times:",
+     "means": "Hands and feet do extra work.",
+     "next": "Move the thing it returns to."
+    },
+    {
+     "see": "If you moved things to please a picture:",
+     "means": "The cook matters more.",
+     "next": "Ask what this person can reach."
+    },
+    {
+     "see": "If red marks stand near the stove:",
+     "means": "That is where most of them belong.",
+     "next": "Write what a grown-up changes there."
+    },
+    {
+     "see": "If you drew your own kitchen next to it:",
+     "means": "Good: you see it with new eyes.",
+     "next": "Offer one change, and ask before you move anything."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a father who uses a wheelchair and his son": "A father who uses a wheelchair and his son.",
+    "bean soup with bread": "Bean soup with bread.",
+    "things between lap and shoulder height; free floor to turn; a tray for the lap; hot pots are slid, not carried": "Things between lap and shoulder height.\nFree floor to turn.\nA tray for the lap.\nHot pots are slid, not carried.",
+    "three friends sharing one small kitchen": "Three friends sharing one small kitchen.",
+    "fried rice from cold rice": "Fried rice from cold rice.",
+    "one place each: wash, cut, stove; call out when passing; one box per person in the refrigerator": "One place each: wash, cut, stove.\nCall out when passing.\nOne box per person in the refrigerator.",
+    "a grandmother with weak hands and her granddaughter": "A grandmother with weak hands and her granddaughter.",
+    "stuffed peppers": "Stuffed peppers.",
+    "light pans at hip height; the grown-up with strong hands lifts; a bowl for peel at the board": "Light pans at hip height.\nThe grown-up with strong hands lifts.\nA bowl for peel at the board.",
+    "a family with a toddler": "A family with a toddler.",
+    "noodle soup": "Noodle soup.",
+    "3 feet around the stove free; handles turned in; cords out of reach; the toddler plays at a far table": "3 feet around the stove free.\nHandles turned in.\nCords out of reach.\nThe toddler plays at a far table."
+   }
+  },
+  "pauses": {
+   "title": "Pauses",
+   "materials": "Paper and a pencil",
+   "setup": "The dish:\n{plan}",
+   "say": "Draw a bar for the minutes.\nColor it red where somebody must watch the heat all the time.\nColor it green where there is a pause for clearing up.\nWhich three things are cleared in the first green part?\nWho does what? Hot pans and sharp knives are a grown-up’s.\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you put cleaning into a red part:",
+     "means": "Nobody would look at the pan.",
+     "next": "Move it into a green one."
+    },
+    {
+     "see": "If the dish has no green part:",
+     "means": "Then clear up before the heat goes on.",
+     "next": "Write what is cleared."
+    },
+    {
+     "see": "If you gave yourself the bowls, the table and the counter:",
+     "means": "These are real jobs.",
+     "next": "Say them aloud at the next meal."
+    },
+    {
+     "see": "If the hot pan goes under water:",
+     "means": "It spits and can warp.",
+     "next": "It cools down first."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "soup: cut vegetables 15 min; fry onions 5 min; simmer with a lid 30 min, somebody stays in the kitchen; serve": "Soup: cut vegetables 15 min.\nFry onions 5 min.\nSimmer with a lid 30 min, somebody stays in the kitchen.\nServe.",
+    "board and bowls during the simmering; nothing during the frying": "Board and bowls during the simmering.\nNothing during the frying.",
+    "stir-fry: cut 20 min; high heat 6 min; serve at once": "Stir-fry: cut 20 min.\nHigh heat 6 min.\nServe at once.",
+    "clear and wipe before the heat; nothing during the 6 minutes; pan when it is cold": "Clear and wipe before the heat.\nNothing during the 6 minutes.\nPan when it is cold.",
+    "cookies: mix 10 min; cold dough 30 min; oven 12 min; cool 10 min": "Cookies: mix 10 min.\nCold dough 30 min.\nOven 12 min.\nCool 10 min.",
+    "bowls during the cold rest; table while they cool; a grown-up takes out the tray": "Bowls during the cold rest.\nTable while they cool.\nA grown-up takes out the tray.",
+    "fried eggs and toast: 5 min in all": "Fried eggs and toast: 5 min in all.",
+    "nothing during it; one pan, one plate afterward": "Nothing during it.\nOne pan, one plate afterward."
+   }
+  }
+ },
+ "lines": {
+  "loo": "You look around a kitchen; what do you see? Tap one. Then tap the check mark.",
+  "loo.d": "It can burn, cut, poison, start a fire or make someone fall.",
+  "loo.s": "Nobody gets hurt, but hands and feet do extra work.",
+  "loo.f": "Things stand where they are used, and nobody is at risk.",
+  "loo.w1": "Cleaners are kept apart from food, in their own bottles, out of children’s reach.",
+  "flo.i1": "What is the simplest change? Tap one. Then tap the check mark.",
+  "flo.i1.why": "One bowl saves ten walks.",
+  "flo.i2": "How many steps in all? Tap one. Then tap the check mark.",
+  "flo.i2.why": "12 × 4 × 2 = 96; one tray for all things makes it 8.",
+  "flo.i3": "How many steps are saved? Tap one. Then tap the check mark.",
+  "flo.i3.why": "96 − 8 = 88.",
+  "flo.i4": "What do you change first? Tap one. Then tap the check mark.",
+  "flo.i4.why": "Ready food moves out of the way of drops; then the raw meat is worked on.",
+  "flo.i5": "What helps? Tap one. Then tap the check mark.",
+  "flo.i5.why": "One washes and cuts, one is at the stove; they call: “Behind you!”",
+  "flo.i6": "What do they call? Tap one. Then tap the check mark.",
+  "flo.i6.why": "A short, loud word keeps people from turning into each other.",
+  "flo.i7": "What is the mistake? Tap one. Then tap the check mark.",
+  "flo.i7.why": "Cleaning as you go fits the pauses when nothing is on the heat that needs eyes.",
+  "flo.i8": "What would have helped? Tap one. Then tap the check mark.",
+  "flo.i8.why": "A hot pan needs a free, dry, heat-proof place, planned beforehand.",
+  "flo.i9": "What is easy to change? Tap one. Then tap the check mark.",
+  "flo.i9.why": "A place should fit the person.",
+  "flo.i10": "What is a kind solution? Tap one. Then tap the check mark.",
+  "flo.i10.why": "Heavy things belong between knee and shoulder.",
+  "flo.i11": "Who is it good for? Tap one. Then tap the check mark.",
+  "flo.i11.why": "What is used daily may stand out, if it is clean and away from the flame.",
+  "flo.i12": "How does the work fit in? Tap one. Then tap the check mark.",
+  "flo.i12.why": "Fetch, prepare, clear, cook, clear: order replaces space.",
+  "flo.i13": "What speaks against it? Tap one. Then tap the check mark.",
+  "flo.i13.why": "Steam makes them clump, and sleeves catch fire.",
+  "flo.i14": "Why is that a poor place? Tap one. Then tap the check mark.",
+  "flo.i14.why": "It hangs near the way out; a grown-up uses it only if trained, on a small fire, with the exit behind.",
+  "flo.i15": "What do you do? Tap one. Then tap the check mark.",
+  "flo.i15.why": "Climbing on counters and chairs leads to falls.",
+  "flo.i16": "What do you say? Tap one. Then tap the check mark.",
+  "flo.i16.why": "The points can stab a hand that reaches in.",
+  "flo.i17": "What makes it easier? Tap one. Then tap the check mark.",
+  "flo.i17.why": "One trip with the box, and nothing gets lost.",
+  "flo.i18": "What would you try first? Tap one. Then tap the check mark.",
+  "flo.i18.why": "A free place as wide as a board changes everything.",
+  "flo.i19": "What is a good place for the recipe? Tap one. Then tap the check mark.",
+  "flo.i19.why": "No dirty screen, no lost place.",
+  "flo.i20": "What is better? Tap one. Then tap the check mark.",
+  "flo.i20.why": "Setting out helps as long as there is room to work.",
+  "flo.i21": "What order is better? Tap one. Then tap the check mark.",
+  "flo.i21.why": "What is eaten raw or first goes first.",
+  "flo.i22": "Why do cooks like that? Tap one. Then tap the check mark.",
+  "flo.i22.why": "Washed, cut, cooked, served: nobody crosses back.",
+  "flo.i23": "Where does the child work? Tap one. Then tap the check mark.",
+  "flo.i23.why": "3 feet (1 meter) around stove and hot food stay free of children.",
+  "flo.i24": "How many steps are that? Tap one. Then tap the check mark.",
+  "flo.i24.why": "6 × 5 × 2 = 60. The way back counts too.",
+  "flo.i25": "What do you do first? Tap one. Then tap the check mark.",
+  "flo.i25.why": "A short, loud word stops the walk. Then the floor is wiped.",
+  "flo.i26": "Which change comes first? Tap one. Then tap the check mark.",
+  "flo.i26.why": "What is used every day gets the best place. The others may stand farther away.",
+  "flo.i27": "What helps this cook most? Tap one. Then tap the check mark.",
+  "flo.i27.why": "A kitchen should fit the person. Fixed places can be found by hand.",
+  "flo.i28": "Which plan is safe? Tap one. Then tap the check mark.",
+  "flo.i28.why": "Bread is eaten as it is. So it goes first and is out of the way.",
+  "flo.i29": "What do you say? Tap one. Then tap the check mark.",
+  "flo.i29.why": "Water in the cloth turns to steam at once and burns.",
+  "flo.i30": "Is there a problem? Tap one. Then tap the check mark.",
+  "flo.i30.why": "Order is there to help. If nobody loses time and nobody can get hurt, it is fine."
+ }
+}

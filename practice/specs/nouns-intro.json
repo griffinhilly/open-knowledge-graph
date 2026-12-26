@@ -57,7 +57,7 @@
   },
   "own-name-left-small": {
    "looks": "leaves a day, month or place name small",
-   "suggests": "may know names of people only",
+   "suggests": "may not see yet that this is the name of one special person, place, day or month",
    "next": "make a list of special names: people, places, days, months"
   }
  },

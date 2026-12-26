@@ -1,0 +1,114 @@
+{
+ "title": "Judging by what comes of it",
+ "intro": "You are learning consequentialism, the view that in the end only results make an act right or wrong.",
+ "errors": {
+  "act-for-rule": {
+   "means": "Both ways count results, so judging one act and judging a rule can look alike.",
+   "next": "Ask: does the speaker look at this one time, or at what happens when everybody has the rule?"
+  },
+  "overlooks-the-worse-off": {
+   "means": "Plain adding up and extra weight for the worse off both count results, so they can look alike.",
+   "next": "Ask: would the speaker choose a smaller gain because it goes to those who have least?"
+  },
+  "no-results-here": {
+   "means": "You may be going by whether the advice is good, not by the reason for it.",
+   "next": "Ask: would the reason still stand if the results were the same either way?"
+  },
+  "mixes-up-objections": {
+   "means": "Every objection is against the view, so two of them can sound alike.",
+   "next": "Ask what goes wrong: it costs too much, nobody can know, or somebody is treated badly?"
+  }
+ },
+ "tasks": {
+  "which-member-speaks": {
+   "title": "Which view speaks?",
+   "about": "This checks whether you can tell which member of the consequentialist family speaks."
+  },
+  "what-is-the-objection": {
+   "title": "Name the objection",
+   "about": "This checks whether you can tell three common objections apart."
+  },
+  "ripples-of-one-act": {
+   "title": "Rings around an act",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An act:\n{a}",
+   "say": "Draw a dot for the act and three rings around it.\nRing one: what comes of it today, and for whom?\nRing two: what comes of it in a month, for trust and habits?\nRing three: what happens if many people do the same?\nSome thoughts:\n{x}\nNow judge twice. An act consequentialist weighs this one act with all its results. A rule consequentialist asks which rule would go best. Do they agree?",
+   "watch": [
+    {
+     "see": "If your rings hold only bad things:",
+     "means": "Most acts have good and bad results.",
+     "next": "Add one good result to each ring."
+    },
+    {
+     "see": "If your rings hold only what happens to the one who acts:",
+     "means": "This view counts everybody.",
+     "next": "Write a name into each ring that is not there yet."
+    },
+    {
+     "see": "If both judges say the same:",
+     "means": "That is common once trust and habit are counted.",
+     "next": "Change the act so that nobody could ever learn of it, and ask again."
+    },
+    {
+     "see": "If you are not sure about the third ring:",
+     "means": "Nobody can be sure, and that is one of the objections.",
+     "next": "Mark your guesses with a question mark."
+    }
+   ],
+   "values": {
+    "Lin breaks a promise to help set up chairs, because a cousin has come to visit.": "Lin breaks a promise to help set up chairs, because a cousin has come to visit.",
+    "A shop owner lets one customer pay less, because she likes him.": "A shop owner lets one customer pay less, because she likes him.",
+    "Amir tells his friend that the dull play was great.": "Amir tells his friend that the dull play was great.",
+    "Somebody takes one shell from a beach where it is not allowed.": "Somebody takes one shell from a beach where it is not allowed.",
+    "today: a glad cousin, tired helpers; later: they ask somebody else next time; many: nobody can plan a feast": "Today: a glad cousin and tired helpers. Later: they ask somebody else next time. If many do it: nobody can plan a feast.",
+    "today: one glad person; later: others hear of it; many: prices no longer mean anything": "Today: one glad person. Later: others hear of it. If many do it: prices no longer mean anything.",
+    "today: a happy friend; later: praise from Amir is worth less; many: nobody can trust applause": "Today: a happy friend. Later: praise from Amir is worth less. If many do it: nobody can trust applause.",
+    "today: a nice shell and hardly any harm; later: a habit; many: a beach without shells": "Today: a nice shell and hardly any harm. Later: a habit. If many do it: a beach without shells."
+   }
+  },
+  "answer-the-objection": {
+   "title": "Answer the objection",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An objection:\n“{o}”",
+   "say": "Say the objection as strongly as you can, in two sentences.\nThen answer it as a consequentialist, in three.\nPossible answers:\n{x}\nNow step back. What is left of the objection? Say it in one sentence.\nYou need not say which side you are on.",
+   "watch": [
+    {
+     "see": "If your objection sounds weak:",
+     "means": "You may already be answering it.",
+     "next": "Say it as somebody who is really worried."
+    },
+    {
+     "see": "If your reply is “but that would never happen”:",
+     "means": "That may be true and still leave the question open.",
+     "next": "Add: “And if it did happen, then ...”"
+    },
+    {
+     "see": "If something of the objection remains:",
+     "means": "Every view in ethics leaves something like that.",
+     "next": "Name what remains in one honest sentence."
+    }
+   ],
+   "values": {
+    "It asks too much. I could never rest.": "It asks too much. I could never rest.",
+    "Nobody can know all the results.": "Nobody can know all the results.",
+    "It would let us blame an innocent person to calm the class.": "It would let us blame an innocent person to calm the class.",
+    "It has no place for friendship. I would have to treat my friend like a stranger.": "It has no place for friendship. I would have to treat my friend like a stranger.",
+    "rested people do more good over the years; or: yes, it asks a lot, and maybe we do too little; or: only the rules count, and good rules leave room": "Rested people do more good over the years. Or: yes, it asks a lot, and maybe we do too little. Or: only the rules count, and good rules leave room.",
+    "nobody can, on any view; we use experience and rules of thumb, as a sailor uses a forecast": "Nobody can, on any view. We use experience and rules of thumb, as a sailor uses a forecast.",
+    "count fear and lost trust when it comes out; or: a rule that allows this would do terrible harm; what remains: would it be fine if it never came out?": "Count the fear and lost trust when it comes out. Or: a rule that allows this would do terrible harm. What remains: would it be fine if it never came out?",
+    "friendship is among the best results there are; people who keep friends do more good; what remains: is that why you value your friend?": "Friendship is among the best results there are. People who keep friends do more good. What remains: is that why you value your friend?"
+   }
+  }
+ },
+ "lines": {
+  "member": "Which view speaks here? Tap one. Then tap the check mark.",
+  "member.a": "The speaker looks at what comes of this one act, this time.",
+  "member.r": "The speaker asks how things go if people in general keep the rule.",
+  "member.p": "The speaker looks at results and gives more weight to those who have less.",
+  "member.n": "The speaker’s reason would still stand if the results were the same either way.",
+  "objection": "Which objection to consequentialism is this? Tap one. Then tap the check mark.",
+  "objection.d": "The complaint is that the view leaves no room for your own life or people.",
+  "objection.k": "The complaint is that results lie too far away or cannot be compared.",
+  "objection.u": "The complaint is that one person’s claim is given up for a larger sum."
+ }
+}

@@ -114,7 +114,7 @@
       "t": "“I counted nine ducks on the pond this morning.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -122,7 +122,7 @@
       "t": "“Right beside the band it was so loud that my ears rang.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -130,7 +130,7 @@
       "t": "“My thermometer shows 41 degrees.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -138,7 +138,7 @@
       "t": "“We watched the egg hatch.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -146,7 +146,7 @@
       "t": "“The box is six pounds, so says my scale.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -154,7 +154,7 @@
       "t": "“I heard the bell ring twice.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },
@@ -162,7 +162,7 @@
       "t": "“I was on the boat when the whale came up.”",
       "g": "s",
       "e": {
-       "h": "hearsay-for-seen",
+       "h": "wrong-group",
        "w": "worked-out-for-seen"
       }
      },

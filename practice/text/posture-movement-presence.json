@@ -1,0 +1,101 @@
+{
+ "title": "Posture and movement",
+ "intro": "You are learning when a movement helps your listeners, whether you stand or sit.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "sees-no-reason": {
+   "means": "You missed the reason for a movement. You may think good speakers stand still.",
+   "next": "Ask what is new or different after this movement."
+  },
+  "gives-every-step-a-reason": {
+   "means": "You found a reason where none was named. One can invent one for everything.",
+   "next": "Ask if the sentence says why."
+  },
+  "mixes-the-senses": {
+   "means": "You mixed up what one cannot see and cannot hear. Both depend on where somebody stands.",
+   "next": "Ask if it would help to speak louder."
+  }
+ },
+ "tasks": {
+  "why-this-movement": {
+   "title": "Why this movement?",
+   "about": "This checks that you can tell what a movement is for."
+  },
+  "see-hear-or-where-to-look": {
+   "title": "See, hear, or look?",
+   "about": "This checks that you can tell what listeners lack."
+  },
+  "a-map-for-a-talk": {
+   "title": "A map for a talk",
+   "materials": "paper, pencil, a coin or small stone",
+   "setup": "Speaker: {w}\nTalk: {m}",
+   "say": "Draw the room from above: listeners, screen, table, door, light.\nDivide the talk into three parts. Give each a place, or the same place with another gesture.\nMove the coin while you say one sentence for each part.\nCheck from the last seat: can one see, hear and know where to look?\nCross out one movement that is not needed.\nLast, what stays the same if the speaker does not move at all?",
+   "watch": [
+    {
+     "see": "If each place in your plan has a reason.",
+     "means": "Listeners notice the parts without being told.",
+     "next": "Leave one movement out and see if anything is missing."
+    },
+    {
+     "see": "If your plan works only for somebody who can walk.",
+     "means": "Many plans are like that.",
+     "next": "Plan it once more with looks, hands, pauses or a picture."
+    },
+    {
+     "see": "If you planned nine places.",
+     "means": "Then you think of your feet and not of the talk.",
+     "next": "Keep two."
+    },
+    {
+     "see": "If you are to speak yourself, and standing is hard for you.",
+     "means": "Sitting is a full way of giving a talk.",
+     "next": "Tell the teacher beforehand “I speak sitting down.” You need not say why."
+    }
+   ],
+   "safety": "Walk only where nothing lies in the way, such as cables, bags or the edge of a stage."
+  },
+  "what-could-be-behind-it": {
+   "title": "What could be behind it?",
+   "materials": "paper and pencil",
+   "setup": "What one sees: {p}\nWhat somebody makes of it: {g}",
+   "say": "Find three other reasons. One has to do with the body, and one with the room.\nSome reasons:\n{o}\nWhich one could you check, and how, without hurting anybody?\nRewrite the guess as a remark that helps: what you saw, and what it did for you as a listener.\nLast, find a case that breaks the sentence “Whoever stands upright tells the truth.”",
+   "watch": [
+    {
+     "see": "If your remark names something seen and what it did for you.",
+     "means": "The speaker can use that.",
+     "next": "Add one thing that worked."
+    },
+    {
+     "see": "If the first guess still seems right to you.",
+     "means": "It may be right, but it is still a guess.",
+     "next": "Ask the person, or leave it."
+    },
+    {
+     "see": "If you think of your own posture now.",
+     "means": "Nobody has to stand like somebody else.",
+     "next": "Choose what lets you breathe and be heard."
+    }
+   ],
+   "safety": "These speakers are invented. Nobody corrects the body of anybody present.",
+   "values": {
+    "back pain; tired; tall man, low microphone; feels safer that way": "Back pain. Tired. A tall man and a low microphone. It feels safer that way.",
+    "it is how she learned it; she is concentrating; she wants the words to work alone": "It is how she learned it. She is concentrating. She wants the words to work alone.",
+    "he cannot stand, or not for long; it is usual where he comes from; the camera is set that way": "He cannot stand, or not for long. It is usual where he comes from. The camera is set that way.",
+    "nervous; habit; a planned path; walking tells nothing about knowing": "Nerves. Habit. A planned path. Walking tells nothing about knowing."
+   }
+  }
+ },
+ "lines": {
+  "move": "An invented speaker moves. What is the movement for? Tap one. Then tap the check mark.",
+  "move.t": "Place and part change together, so listeners notice that something new begins.",
+  "move.n": "The speaker goes toward people or things that matter at this moment.",
+  "move.r": "It comes from nerves or habit. Most people have some of that, and it is no fault.",
+  "need": "This is a scene from an invented talk. What do the listeners lack? Tap one. Then tap the check mark.",
+  "need.v": "Something is in the way, too small or in bad light.",
+  "need.h": "The voice does not reach them, or noise covers it.",
+  "need.d": "Something else draws the eyes, or two things happen at once."
+ }
+}

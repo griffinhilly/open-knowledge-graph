@@ -67,7 +67,7 @@
   },
   "thinks-stuff-disappears": {
    "looks": "says the stuff is gone",
-   "suggests": "may think that rotting makes things vanish",
+   "suggests": "may think that things vanish when they rot or are breathed out",
    "next": "ask: where did the minerals go? where did the gas go?"
   },
   "does-not-know-the-three-jobs": {

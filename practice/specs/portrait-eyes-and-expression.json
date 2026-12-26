@@ -1,0 +1,792 @@
+{
+ "topic": "portrait-eyes-and-expression",
+ "learner": "self",
+ "understand": {
+  "ball": "the eye is a ball; the lids are soft covers with a thickness, and they bend round the ball",
+  "move": "brows, lids and the place of the iris change with an expression; the ball itself does not change its form",
+  "gaze": "where the person looks is shown by the place of the iris between the lids; both eyes work together",
+  "light": "the highlight is a mirror picture of the lamp or window; with one far light it lies at about the same place in both eyes; the white of the eye has shade too",
+  "read": "a drawn face can suggest a mood; what somebody really feels cannot be read off the eyes for sure; smiling eyes are also seen when people do not report feeling happy",
+  "context": "viewers use the whole face, the body and the story; people and cultures differ",
+  "vary": "lids, folds, brows and eye shapes differ from person to person; none is the right one"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "says which part of the drawn eye was changed"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "follows light, gaze and evidence in a drawn eye and finds claims that go too far"
+  },
+  "wrap": {
+   "claim": "produce",
+   "does": "draws lids that bend round a ball"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "tests how differently people read the same drawn eyes"
+  }
+ },
+ "errors": {
+  "looks-at-the-mood": {
+   "looks": "names a part by the mood and not by what moved",
+   "suggests": "may guess from the feeling",
+   "next": "cover the face and say only what changed place"
+  },
+  "mixes-lids-and-brows": {
+   "looks": "mixes up lids and brows",
+   "suggests": "they often move together",
+   "next": "the lids touch the ball; the brows are the hair above"
+  },
+  "mixes-gaze-and-light": {
+   "looks": "mixes up the iris with the highlight",
+   "suggests": "both are spots on the ball",
+   "next": "the iris turns with the look; the highlight stays with the lamp"
+  },
+  "reads-minds": {
+   "looks": "takes a drawn or seen eye as proof of a feeling",
+   "suggests": "this is often said, but it does not hold",
+   "next": "say what you see, then: it could mean ..."
+  },
+  "forgets-the-ball": {
+   "looks": "treats the eye as a flat shape",
+   "suggests": "may draw the sign for an eye",
+   "next": "think of a ball behind a slit"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-was-moved",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "b": "the eyebrows",
+     "l": "the eyelids",
+     "g": "the iris: where the look goes",
+     "h": "the light on the eye"
+    },
+    "items": [
+     {
+      "t": "The inner ends of the two hair lines were pulled down toward the nose.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Both arches of hair now sit higher on the forehead.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "One hair line is raised, the other stayed where it was.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The outer ends of the short hairs above the eyes slope down.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Two small upright wrinkles appeared because the hair lines moved together.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The gap between eye and hair line grew, and the eye opening stayed the same.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The straight strip of hair above the eye became a steep arch.",
+      "g": "b",
+      "e": {
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The opening became a narrow slit.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "White now shows above the colored ring, which did not move.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The lower cover was pushed up, so its rim is flatter.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The upper cover hangs down to the middle of the pupil.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A thin line was added along the lower rim to show how thick it is.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The eye is shut: one curved line with lashes.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The fold in the skin right above the opening was drawn deeper.",
+      "g": "l",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The colored rings sit in the left corners of both eyes.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "In both eyes more white shows under the colored ring, and its top hides behind the lid.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Both dark centers moved toward the nose, as if a fly sat there.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The round ring became a narrow oval near the corner.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The rings were moved down, as if to a book on the lap.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One ring looks straight ahead, the other to the side.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The rings now point past the viewer’s shoulder.",
+      "g": "g",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "h": "mixes-gaze-and-light"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The small white dot jumped from the upper left to the upper right in both eyes.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The white of the eye got a soft gray under the upper cover.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The small bright square now has a cross in it, like a window.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The bright dot was rubbed out, and the eye looks dull.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Two white dots shine in each eye where there was one.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The corners of the ball were shaded darker than its middle.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The white spot became bigger and softer, as from a cloudy sky.",
+      "g": "h",
+      "e": {
+       "b": "mixes-lids-and-brows",
+       "l": "mixes-lids-and-brows",
+       "g": "mixes-gaze-and-light"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "light-look-or-guess",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "light",
+    "items": [
+     {
+      "id": "i1",
+      "show": "One window, upper left. In the drawn left eye the highlight sits at the upper left of the iris.",
+      "a": "at the upper left too",
+      "no": {
+       "at the upper right, as in a mirror": "mixes-gaze-and-light",
+       "in the middle of the pupil": "forgets-the-ball"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The highlights sit upper left in one eye and lower right in the other. There is one lamp.",
+      "a": "The two do not fit one lamp.",
+      "no": {
+       "The person must be sad or tired.": "reads-minds",
+       "The brows are too low.": "looks-at-the-mood"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The iris turns to the right. The lamp stays where it was.",
+      "a": "It stays on the lamp’s side.",
+      "no": {
+       "It travels along with the iris.": "mixes-gaze-and-light",
+       "It vanishes at once.": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The white of a drawn eye is left as pure white paper from corner to corner. It looks like a sticker.",
+      "a": "some gray under the upper lid",
+      "no": {
+       "a black line all round the white": "forgets-the-ball",
+       "a larger pupil": "looks-at-the-mood"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lids are drawn as two thin lines. The eye looks as if it were printed on the skin.",
+      "a": "the thickness of the lids",
+      "no": {
+       "longer lashes": "looks-at-the-mood",
+       "a second highlight": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I can see in her eyes that she is lying.”",
+      "a": "where she looks, not whether she lies",
+      "no": {
+       "that she tells a lie, if she looks away": "reads-minds",
+       "that she lies, if she blinks": "reads-minds"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a study many people had smiling eyes even when they did not report feeling happy.",
+      "a": "Smiling eyes suggest joy, but prove nothing.",
+      "no": {
+       "Smiling eyes always mean real joy.": "reads-minds",
+       "Smiling eyes always mean false joy.": "reads-minds"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You draw a smile with the mouth only. Three of four viewers say: stiff.",
+      "a": "push the lower lids up a little",
+      "no": {
+       "raise the whole eye toward the brow": "forgets-the-ball",
+       "move both irises to the corners": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want a drawn person to look at a cup on the left.",
+      "a": "both irises toward the cup",
+      "no": {
+       "only the iris next to the cup": "mixes-gaze-and-light",
+       "both highlights toward the cup": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A drawn eye shows a round iris that touches neither lid.",
+      "a": "a wide-open eye",
+      "no": {
+       "a closing eye": "mixes-lids-and-brows",
+       "an eye that looks down": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Four viewers name four moods for the same pair of eyes.",
+      "a": "Eyes alone leave room for many readings.",
+      "no": {
+       "Three of the four cannot read faces properly.": "reads-minds",
+       "The drawing has no expression.": "looks-at-the-mood"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The same eyes are drawn twice: over a birthday cake, and over a broken bike. Viewers name different moods.",
+      "a": "the story around the eyes",
+      "no": {
+       "the shape of the lids": "mixes-lids-and-brows",
+       "the place of the highlight": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Plan: 1 lashes. 2 ball. 3 lids round the ball. 4 iris.",
+      "a": "step 1",
+      "no": {
+       "step 2": "forgets-the-ball",
+       "step 3": "forgets-the-ball"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You draw a ball and wrap two paper strips round it, with a slit between them.",
+      "a": "the lids",
+      "no": {
+       "the brows": "mixes-lids-and-brows",
+       "the iris": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A person looks far to the side. You draw the iris as a full circle at the corner.",
+      "a": "an oval, narrower from side to side",
+      "no": {
+       "a bigger full circle": "forgets-the-ball",
+       "an oval, flatter from top to bottom": "forgets-the-ball"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A friend says: “All people have a fold above the eye, so you must draw it.”",
+      "a": "Many have a fold that shows, many do not.",
+      "no": {
+       "Only grown-ups have such a fold.": "looks-at-the-mood",
+       "The fold is a sign of being tired.": "reads-minds"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a drawing the brows are low and close together. One viewer says angry, one says thinking hard, one says bright sun.",
+      "a": "all three",
+      "no": {
+       "only the first": "reads-minds",
+       "only the last": "reads-minds"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want the darkest dark of an eye.",
+      "a": "in the pupil",
+      "no": {
+       "in the white": "forgets-the-ball",
+       "in the highlight": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You move only the brows up. A viewer says: “Now the person looks at something high.”",
+      "a": "No, the irises stayed.",
+      "no": {
+       "Yes, brows show where we look.": "mixes-lids-and-brows",
+       "Yes, because the lids moved.": "mixes-lids-and-brows"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Test: you copy one drawing four times and change only the lower lid.",
+      "a": "So you know what made the difference.",
+      "no": {
+       "So that all viewers feel the same thing.": "reads-minds",
+       "So that the brows look bigger.": "mixes-lids-and-brows"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A window with a cross in it is the only light.",
+      "a": "a small bent window",
+      "no": {
+       "a small face": "looks-at-the-mood",
+       "a small iris": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A drawn person shuts their eyes.",
+      "a": "its round form under the lids",
+      "no": {
+       "its white between the lids": "forgets-the-ball",
+       "its highlight on the pupil": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The drawing is meant to say “surprised”. You raise brows and upper lids. Two of five viewers say “scared”.",
+      "a": "show what the person sees",
+      "no": {
+       "make the pupils blue": "looks-at-the-mood",
+       "take the highlight away": "mixes-gaze-and-light"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You turn your portrait upside down. One eye now looks bigger.",
+      "a": "You see shapes, not a face.",
+      "no": {
+       "You see what the person feels.": "reads-minds",
+       "You see where the lamp was.": "mixes-gaze-and-light"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lids-round-a-ball",
+   "can": "wrap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "straight at you",
+      "l": "upper left"
+     },
+     {
+      "d": "far to the right",
+      "l": "upper right"
+     },
+     {
+      "d": "down at a book",
+      "l": "upper left"
+     }
+    ]
+   },
+   "materials": "an orange or another ball about that size, a strip of paper or cloth, pencil, paper; no mirror and no photo needed",
+   "setup": "an eye that looks {d}; the lamp is at the {l}",
+   "ask": "lay the strip over the ball: see how its edge bends; that is a lid | draw the ball lightly, then two lids that bend round it, with a narrow rim for their thickness | put the iris where the look goes; toward the side it becomes a narrow oval | draw the second ball, one ball’s width away, with the same look | highlight: the same place in both eyes, toward the {l}; a little gray under the upper lids | check 1: turn the sheet upside down; are both irises shifted to the same side by the same amount? measure | check 2: cover the irises; do the lids still look as if they lay on a ball? | change one thing: lower the upper lids by 2 millimeters; what is different?",
+   "watch": [
+    {
+     "see": "the lids are two straight lines",
+     "means": "the ball got lost",
+     "next": "lay the strip over the orange again and follow its edge"
+    },
+    {
+     "see": "the irises are shifted by different amounts",
+     "means": "then the eyes look at two places",
+     "next": "measure from the inner corner in both eyes"
+    },
+    {
+     "see": "the highlights are mirror images of each other",
+     "means": "there would have to be two lamps",
+     "next": "move one of them to the side of the lamp"
+    },
+    {
+     "see": "the eyes look different from other people’s drawings",
+     "means": "eyes differ, and there is no model shape",
+     "next": "go on with your own"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | no light into eyes; nobody touches an eye"
+  },
+  {
+   "id": "what-do-others-see",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "only the brows",
+      "a": "up, down at the inner ends, one up"
+     },
+     {
+      "c": "only the upper lids",
+      "a": "high, middle, half shut"
+     },
+     {
+      "c": "only the direction of the look",
+      "a": "up, down, to one side"
+     }
+    ]
+   },
+   "materials": "pencil, paper, thin paper to trace on or a window by day, small paper slips",
+   "setup": "draw one pair of made-up eyes with brows, no mouth, no real person; then change {c}",
+   "ask": "trace it three times and change only this: {a} | number the sheets; write nothing about moods | ask three people, one after another: what could be going on here? write down their words; alone: write three different stories for each sheet | make a table: sheet, word 1, word 2, word 3 | on which sheet do the words agree most? on which least? | now add a small scene to the sheet with the least agreement, such as rain or a present; ask again | finish with two sentences: these eyes can suggest ..., but they do not show ...",
+   "watch": [
+    {
+     "see": "all give the same word",
+     "means": "this change is read alike by these people",
+     "next": "ask somebody older or younger, or from another place"
+    },
+    {
+     "see": "every word is different",
+     "means": "eyes alone leave much open; that is a result, not a failure",
+     "next": "see what the scene changes"
+    },
+    {
+     "see": "somebody says what mood a real person is in",
+     "means": "a drawing test cannot tell that",
+     "next": "say what you see and ask the person if you want to know"
+    },
+    {
+     "see": "two things were changed at once",
+     "means": "then you cannot tell which one worked",
+     "next": "trace again and change one"
+    }
+   ],
+   "safety": "made-up faces only; nobody’s real face is judged, copied or photographed; nobody has to tell how they feel"
+  }
+ ],
+ "left_out": {
+  "what a real person feels": "cannot be told from the eyes; the page says so",
+  "which mood a drawn face shows": "viewers differ; card",
+  "where the eyes sit on the head": "basic-facial-proportions-and-measuring"
+ },
+ "sources": [
+  "https://www.cmu.edu/news/stories/archives/2021/january/smiling-eyes.html",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7193529 (summary only)",
+  "https://www.bps.org.uk/research-digest/most-people-can-fake-genuine-duchenne-smile (summary only)",
+  "from memory, please check: with a far light the highlights sit at about the same place in both eyes; the upper lid usually covers a little of the iris"
+ ],
+ "lines": {
+  "part": "Somebody changed one thing in a drawing of eyes. Which part was changed?",
+  "part.b": "The change is in the hair above the eye.",
+  "part.l": "The change is in the covers that touch the ball.",
+  "part.g": "The change is in the place of the colored ring.",
+  "part.h": "The change is in the bright spot or the shade.",
+  "part.w1": "The hair lines above the eyes are the brows.",
+  "part.w2": "Hair on the forehead above the eye is the brow.",
+  "part.w3": "Only one brow moved.",
+  "part.w4": "The slope of the brows changed.",
+  "part.w5": "The brows moved toward each other and folded the skin between them.",
+  "part.w6": "The opening did not change, so only the brow went up.",
+  "part.w7": "The strip of hair above the eye is the brow.",
+  "part.w8": "Upper and lower cover came closer together.",
+  "part.w9": "The upper lid went up and uncovered more of the ball.",
+  "part.w10": "The lower lid moved up.",
+  "part.w11": "The upper lid sank.",
+  "part.w12": "The rim of the lid has a thickness.",
+  "part.w13": "Both lids meet in that line.",
+  "part.w14": "This fold belongs to the upper lid. Not everybody has one that shows.",
+  "part.w15": "The eyes have turned to one side.",
+  "part.w16": "The eyes have rolled up, so the ring went with them.",
+  "part.w17": "Both eyes turn in to look at something very near.",
+  "part.w18": "A ring on a ball looks narrower when it turns away from us.",
+  "part.w19": "The eyes have turned down.",
+  "part.w20": "The two rings no longer point the same way.",
+  "part.w21": "The direction of the look changed, and lids and brows did not.",
+  "part.w22": "The dot is the mirror picture of the lamp, so the lamp moved.",
+  "part.w23": "Shade was added on the ball.",
+  "part.w24": "The highlight shows the window that lights the room.",
+  "part.w25": "The highlight is gone.",
+  "part.w26": "Two lamps make two highlights.",
+  "part.w27": "Shade makes the ball look round.",
+  "part.w28": "A large, soft light makes a large, soft highlight.",
+  "light.i1": "Where does it belong in the other eye?",
+  "light.i1.why": "Both eyes look at the same window from almost the same place.",
+  "light.i2": "What is the fault?",
+  "light.i2.why": "One lamp gives nearly the same place in both eyes.",
+  "light.i3": "What happens to the highlight?",
+  "light.i3.why": "The highlight belongs to the lamp, the iris to the look.",
+  "light.i4": "What helps?",
+  "light.i4.why": "The lid throws a little shade, and the ball turns away at the corners.",
+  "light.i5": "What is missing?",
+  "light.i5.why": "The lids are soft covers with a rim, lying on a ball.",
+  "light.i6": "What can the eyes really tell here?",
+  "light.i6.why": "There is no sign in the eyes that proves a lie.",
+  "light.i7": "What follows for an artist?",
+  "light.i7.why": "Viewers read joy into them. What the person felt is another question.",
+  "light.i8": "What could you try?",
+  "light.i8.why": "In a strong smile the cheeks push the lower lids up. Try it and ask again.",
+  "light.i9": "What do you move?",
+  "light.i9.why": "Both eyes turn together to the thing they look at.",
+  "light.i10": "What do many viewers see?",
+  "light.i10.why": "In a relaxed eye the upper lid usually covers a little of the iris.",
+  "light.i11": "What do you conclude?",
+  "light.i11.why": "Without mouth, body and story there is little to go by.",
+  "light.i12": "What changed the reading?",
+  "light.i12.why": "The eyes are the same. We read them together with what happens.",
+  "light.i13": "Which step came too early?",
+  "light.i13.why": "Lashes grow on the rim of the lids, so the lids have to be there first.",
+  "light.i14": "Which part of the eye do the strips stand for?",
+  "light.i14.why": "The lids lie on the ball and bend with it.",
+  "light.i15": "What would look rounder?",
+  "light.i15.why": "The ring turns away sideways, so it gets narrower sideways.",
+  "light.i16": "What is true?",
+  "light.i16.why": "Eyelids differ. Draw what is there.",
+  "light.i17": "Who can be right?",
+  "light.i17.why": "The same brows go with several reasons.",
+  "light.i18": "Where do you often find it?",
+  "light.i18.why": "The pupil is an opening into the dark inside of the eye.",
+  "light.i19": "Did the direction of the look change?",
+  "light.i19.why": "Only the irises show the direction.",
+  "light.i20": "Why change only one thing?",
+  "light.i20.why": "If two things change, you cannot tell which one the viewers answered to.",
+  "light.i21": "What shape can a careful painter give the highlight?",
+  "light.i21.why": "The highlight is a tiny mirror picture on a curved surface.",
+  "light.i22": "What stays visible of the ball?",
+  "light.i22.why": "The closed lids still bulge over the ball. That is why a closed eye is not flat.",
+  "light.i23": "What would make it clearer?",
+  "light.i23.why": "Raised brows and lids go with both. The story decides.",
+  "light.i24": "What is this check good for?",
+  "light.i24.why": "Upside down the habit of seeing a face is weaker, so sizes are easier to compare."
+ }
+}

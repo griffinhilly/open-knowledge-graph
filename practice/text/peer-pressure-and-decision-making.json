@@ -19,7 +19,7 @@
    "next": "Ask whether they would do it if nobody ever heard of it."
   },
   "misses-the-forecast": {
-   "means": "This reason is about what will happen, not about a value.",
+   "means": "This reason is about what will happen, not about a value or about what others think.",
    "next": "Ask whether the sentence speaks about a result."
   }
  },

@@ -25,6 +25,10 @@
   "calls-too-high": {
    "means": "This is an everyday thing, so an office or emergency line is more than it needs.",
    "next": "Ask who near this person could do it today."
+  },
+  "takes-soon-for-now": {
+   "means": "This is heavy, and it needs a trained person soon. You may feel that it cannot wait an hour.",
+   "next": "Ask whether somebody is in danger right now. If yes, or if you are not sure, call."
   }
  },
  "tasks": {

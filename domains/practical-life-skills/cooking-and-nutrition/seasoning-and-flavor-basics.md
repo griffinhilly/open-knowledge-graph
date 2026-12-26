@@ -23,41 +23,80 @@ status: validated
 # Seasoning and Flavor Basics
 
 ## Core Idea
-Flavor is built from five primary tastes — sweet, salty, sour, bitter, and umami — and seasoning involves adjusting these in balance. Salt is the most fundamental seasoning: it suppresses bitterness and amplifies other flavors rather than just making food 'salty'. Acid (lemon juice, vinegar) brightens dishes by adding contrast, and fat carries fat-soluble flavor compounds from herbs and spices. Tasting and adjusting throughout cooking, not just at the end, is the core discipline of seasoning.
+Seasoning means helping a dish to taste clear. First you name what is wrong: dull, flat, sharp or heavy. Then you add the counterweight, a little at a time: salt for dull, sour for heavy, fat or sweet for sharp. You taste with a clean spoon when the food has cooled. There is no single right taste.
 
 ## How It's Best Learned
-Taste a bland soup before and after adding small amounts of salt, then acid, then fat and note how each changes the overall profile. Build a spice pantry starting with 10 versatile spices (cumin, paprika, garlic powder, oregano, etc.) and practice using each in different contexts. Learn to distinguish fresh versus dried herb usage rules (fresh herbs added at the end; hardy dried herbs can cook longer).
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Take a cold food, such as plain yogurt or mashed beans.
+2. Add a pinch of salt and taste. Add something sour and taste. Add a little oil and taste. Use a clean spoon each time.
+3. Write one word for each step.
+4. Let a second person taste, and compare your words.
+5. At dinner, ask for a spoonful on a small plate, let it cool and say what is missing.
+6. Suggest one small step. A grown-up adds it.
+
+Never taste raw meat, egg, dough or batter. If you are stuck, ask: is it dull, flat, sharp or heavy?
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- Adding salt at the table is the same as cooking with salt — salt added during cooking penetrates food and integrates with flavor; table salt sits on the surface.
-- More seasoning is always better — over-seasoning is as problematic as under-seasoning; the goal is balance.
+- “If something is missing, it is salt.” If it is salty enough, try something sour.
+- “More spice, more taste.” Too much covers everything else.
+- “A recipe knows how it should taste.” Tomatoes, salt and tongues differ.
+- “Salt at the end is the same.” On top it tastes sharp. In the pot it gets into the food.
+- “Cooks taste everything.” Not raw meat, egg or dough, and never twice with one spoon.
 
 ## Questions
 
 ```yaml
-- question: "You taste a soup and it seems flat and dull, even though the recipe was followed exactly. Which adjustment is most likely to make the biggest improvement?"
+- question: "A soup is salty enough and still tastes heavy and flat. What do you suggest?"
   type: multiple-choice
-  options: ["Add more of the main spice (e.g., cumin)", "Add a small amount of salt", "Add extra water to balance the flavors", "Increase the cooking time"]
+  options:
+    - "another pinch of salt"
+    - "a few drops of lemon"
+    - "another spoon of butter"
+    - "an hour more on the stove"
   answer: 1
-  explanation: "Salt is the primary seasoning that suppresses bitterness and amplifies all other flavors. A flat-tasting soup is most commonly under-salted. Adding more of a single spice changes the flavor profile rather than correcting it. Adding water dilutes existing flavor. More cooking time can help in some cases but will not fix under-seasoning."
+  explanation: "Something sour lifts a heavy dish. Salt would only make it too salty."
 
-- question: "Seasoning food with salt at the table gives the same result as seasoning it during cooking."
+- question: "A pot of soup that boils down gets saltier, even if nobody adds salt."
   type: true-false
-  answer: false
-  explanation: "Salt added during cooking dissolves into the food and interacts with moisture and proteins throughout — it integrates with and transforms the dish. Salt sprinkled at the table sits on the surface and delivers a sharp burst of saltiness without the same depth. For pasta, salting the cooking water allows the pasta to absorb seasoning throughout, something table salt cannot replicate after the fact."
+  answer: true
+  explanation: "Water leaves as steam and the salt stays. So the last salt goes in at the end."
 
-- question: "A dish tastes rich and savory but slightly 'heavy' or one-dimensional. What single ingredient would most likely brighten it, and why?"
+- question: "A tomato sauce tastes sharp and sour. Give two things that could help, and say how you would add them."
   type: short-answer
-  answer: "A squeeze of lemon juice or a small splash of vinegar (acid). Acid adds contrast and brightness, cutting through richness and making the other flavors more distinct and vivid."
-  explanation: "Fat carries flavor but can make a dish feel heavy or flat if unbalanced. Acid — the sour taste — provides contrast that makes the palate register other flavors more clearly. This is why a squeeze of lemon over roasted fish or a splash of vinegar in a braise transforms the dish. The goal is not to make the dish taste sour but to use just enough acid to lift the other flavors."
+  answer: "A little oil or butter, or a pinch of sugar. A little at a time, stir, let a spoonful cool, taste with a clean spoon."
+  explanation: "There is more than one good answer. Cream, grated carrot or roasted onion work as well."
 ```
 
 ## Explainer
 
-Your tongue can detect five primary tastes: sweet, salty, sour, bitter, and umami (savory). Every ingredient you add to a dish shifts the balance between these. Seasoning is the practice of deliberately adjusting that balance — not by overwhelming one taste but by finding the combination where each taste reinforces the others. A well-seasoned dish does not taste "salty" or "sour"; it tastes *complete*, like all the flavors are in focus.
+Two cooks taste one soup. One says, “It needs salt.” The other says, “It needs nothing.” Who is right? Perhaps both, since there is no single right taste.
 
-Salt is the most important seasoning tool, and it does something counterintuitive: it suppresses bitterness while amplifying sweetness and umami. This is why a pinch of salt improves chocolate desserts and why unsalted food tastes flat even when it is full of herbs and spices. Think of salt as a lens that brings other flavors into sharper relief rather than as a flavor in its own right. The goal is never to taste the salt — it is to taste everything else more clearly. This is also why salt added during cooking works differently from salt added at the table: dissolved into the food, it interacts throughout the structure rather than sitting on the surface.
+Clear words help more than “good” or “bad”: dull, flat, sharp, heavy, bitter, thin and boring. Each has a counterweight, something that pulls the other way.
 
-Acid (lemon juice, vinegar, wine) plays a complementary role: it adds brightness and contrast, cutting through richness and preventing flavors from blending into a muddy sameness. A braise of beef that tastes heavy and one-dimensional after three hours of cooking will often transform with a tablespoon of red wine vinegar added at the end — not to make it taste sour, but to make the other flavors distinct and vivid. Fat has the opposite character: it is a flavor carrier that makes the palate linger. Herbs and spices release their aromatic compounds into fat, which is why sautéing garlic and spices in oil before adding liquid builds deeper flavor than adding them later in water.
+- dull: salt
+- heavy: something sour
+- sharp: fat or a pinch of sweet
+- bitter: salt and sour
+- thin: something savory, such as mushrooms, soy sauce or browned onion
+- boring: contrast, such as something crunchy or fresh
 
-The most important habit in seasoning is continuous tasting, not just tasting at the end. Flavors change as ingredients cook: onions go from sharp and pungent to sweet; tomatoes lose acidity; stock reduces and concentrates. A dish that tastes correct halfway through cooking may need adjustment by the time it is done — or vice versa. Build the habit of tasting at each stage and asking: what is missing? More body (fat)? More brightness (acid)? More depth (salt, umami)? Over time this becomes intuitive, but it starts with deliberate attention at the stove.
+**One example.** Bean soup for 8 is salty enough but heavy. A squeeze of lime goes in. You taste, and it is better. Cilantro joins in the last minute. Chili goes on the table for those who want it.
+
+Time matters. Bay leaf and cinnamon go in early. Basil and lemon peel go in late. A pot that boils down gets saltier.
+
+For salt, a recipe for 4 may use 1 teaspoon. For 10, begin with 2 teaspoons, taste and stop at about 2½.
+
+Kitchens all over the world pair tastes the same way: lime with fish sauce, yogurt with cumin, vinegar with greens, miso with butter.
+
+**Another example.** A tomato sauce tastes sharp and sour. A little oil or butter can help, or a pinch of sugar. Cream, grated carrot or roasted onion work too. Add a little, stir, let a spoonful cool and taste.
+
+More spice does not mean more taste, since too much covers everything else. A recipe cannot taste your food. Tomatoes, salt and tongues differ.
+
+Salt added on top tastes sharp. Salt added in the pot gets into the food.
+
+With a stuffy nose you taste little, so ask someone else to taste that day.
+
+Use a clean spoon, taste only cooled food and taste nothing raw. Ask about allergies before adding nuts, sesame, fish sauce or soy.

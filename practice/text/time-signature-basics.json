@@ -21,6 +21,10 @@
   "overlooks-what-it-tells": {
    "means": "Your child may not know the word measure.",
    "next": "A measure is what stands between two bar lines."
+  },
+  "bottom-number-is-new": {
+   "means": "Your child may not know yet what the bottom number is for.",
+   "next": "Ask, \"Which number names the kind of note?\""
   }
  },
  "tasks": {

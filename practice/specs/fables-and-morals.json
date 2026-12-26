@@ -1,0 +1,749 @@
+{
+ "topic": "fables-and-morals",
+ "learner": "self",
+ "understand": {
+  "what": "a fable is a very short story built to show a lesson about how people act; the lesson is called the moral",
+  "who": "often animals, sometimes people, plants or things; each stands for one way of acting",
+  "moral": "the moral is often said at the end, but some fables leave it to the reader",
+  "fit": "a moral fits if the outcome of the story shows it; too wide, or beside the point, and it does not fit",
+  "argue": "a fable is a made-up case: it shows what the teller holds to be true, and does not prove it; another fable may say the opposite",
+  "types": "“the sly fox” is a custom of storytelling, not a fact about foxes; other peoples give the parts to other animals"
+ },
+ "can": {
+  "moral": {
+   "claim": "recognize",
+   "does": "picks the moral that the outcome of a fable shows"
+  },
+  "ending": {
+   "claim": "explain",
+   "does": "picks the ending that would show a given moral"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "finds a case in which a moral is wrong, and turns the fable round"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a fable for a lesson and lets the outcome teach it"
+  }
+ },
+ "errors": {
+  "good-advice-not-shown": {
+   "looks": "picks wise advice that this fable does not show",
+   "suggests": "true in life is not yet the point here",
+   "next": "what happens in the end, and because of what?"
+  },
+  "too-wide-or-turned": {
+   "looks": "picks a moral that goes much too far, or says the opposite of the outcome",
+   "suggests": "“always” and “never” sound like morals",
+   "next": "does one small story show that much?"
+  },
+  "ending-shows-other": {
+   "looks": "picks an ending that shows another lesson",
+   "suggests": "it is a neat ending",
+   "next": "read the moral, then ask: who did it, and what came of it?"
+  },
+  "ending-against": {
+   "looks": "picks an ending that shows the opposite",
+   "suggests": "it may be how things often go",
+   "next": "would a listener believe the moral after this?"
+  }
+ },
+ "jobs": [
+  "counterexample: card when-the-moral-is-wrong",
+  "find the error: quiz question 2 (a moral that does not fit)",
+  "new use: card when-the-moral-is-wrong, last step"
+ ],
+ "left_out": {
+  "the idea of a longer story": "the page on theme",
+  "fables among the other old tales": "the page on fairy tales and folklore"
+ },
+ "sources": [
+  "https://www.gutenberg.org/files/11339/11339-h/11339-h.htm",
+  "own fables; for each one the plot was put into one line and compared with the well-known fables of Aesop"
+ ],
+ "lines": {
+  "moral.i1": "which moral does this fable show?",
+  "moral.i1.why": "The buttons have the nest, and she has the branch. One magpie does not show that all collectors are unhappy.",
+  "moral.i2": "which moral does this fable show?",
+  "moral.i2.why": "The tested logs held. That fast work can never be good is not shown.",
+  "moral.i3": "which moral does this fable show?",
+  "moral.i3.why": "Neither gets anything out of it, and supper is gone.",
+  "moral.i4": "which moral does this fable show?",
+  "moral.i4.why": "His silence led the others straight to the bees.",
+  "moral.i5": "which moral does this fable show?",
+  "moral.i5.why": "He knows tunnels, not the sky, and he answers all the same.",
+  "moral.i6": "which moral does this fable show?",
+  "moral.i6.why": "The same thorns are bad on the neighbor and good on oneself.",
+  "moral.i7": "which moral does this fable show?",
+  "moral.i7.why": "The deal saves him for one day only.",
+  "moral.i8": "which moral does this fable show?",
+  "moral.i8.why": "The guard loves honey. He keeps everyone away from it, the owners as well.",
+  "moral.i9": "which moral does this fable show?",
+  "moral.i9.why": "It got one night, and paid with its inside.",
+  "moral.i10": "which moral does this fable show?",
+  "moral.i10.why": "Each finds her own feathers beautiful only on the other.",
+  "moral.i11": "which moral does this fable show?",
+  "moral.i11.why": "He saw “the shortest” and did not look where it went.",
+  "moral.i12": "which moral does this fable show?",
+  "moral.i12.why": "Without a match the candle gives no light.",
+  "moral.i13": "which moral does this fable show?",
+  "moral.i13.why": "All three waited, so nobody fetched anything.",
+  "moral.i14": "which moral does this fable show?",
+  "moral.i14.why": "The boy knows who was there. That the parrot was lying is not said.",
+  "moral.i15": "which moral does this fable show?",
+  "moral.i15.why": "All of the drops together made the hole.",
+  "moral.i16": "which moral does this fable show?",
+  "moral.i16.why": "The crow says what she is paid for, so her words tell him nothing.",
+  "moral.i17": "which moral does this fable show?",
+  "moral.i17.why": "To the snail the tortoise is fast. For others she is slow.",
+  "moral.i18": "which moral does this fable show?",
+  "moral.i18.why": "The warning saves the other sheep too, and it grumbles.",
+  "moral.i19": "which moral does this fable show?",
+  "moral.i19.why": "She goes without her nuts, and the wood gets new trees.",
+  "moral.i20": "which moral does this fable show?",
+  "moral.i20.why": "The old one has an opinion, too. He waits for calmer weather.",
+  "moral.i21": "which moral does this fable show?",
+  "moral.i21.why": "They know everything about flying and have not tried it.",
+  "moral.i22": "which moral does this fable show?",
+  "moral.i22.why": "She laughs without having heard what he said.",
+  "moral.i23": "which moral does this fable show?",
+  "moral.i23.why": "The coat was meant to serve him, and he is serving the coat.",
+  "moral.i24": "which moral does this fable show?",
+  "moral.i24.why": "Only the two of them together can cut.",
+  "end.i1": "which ending would show this moral?",
+  "end.i1.why": "Clean paws show that the promise was not kept.",
+  "end.i2": "which ending would show this moral?",
+  "end.i2.why": "It pays to listen, and nobody forces the goat to do anything.",
+  "end.i3": "which ending would show this moral?",
+  "end.i3.why": "She asks, and it is good for all of them.",
+  "end.i4": "which ending would show this moral?",
+  "end.i4.why": "The dog comes at once, and her words do not hold.",
+  "end.i5": "which ending would show this moral?",
+  "end.i5.why": "The help was there and walked past, because he had hidden it.",
+  "end.i6": "which ending would show this moral?",
+  "end.i6.why": "Without the ox it is plain who did the work.",
+  "end.i7": "which ending would show this moral?",
+  "end.i7.why": "She has cared for it, and it stays with her.",
+  "end.i8": "which ending would show this moral?",
+  "end.i8.why": "Without the string, the kite falls.",
+  "end.i9": "which ending would show this moral?",
+  "end.i9.why": "The pond is drying up right in front of him, and he sees only antlers.",
+  "end.i10": "which ending would show this moral?",
+  "end.i10.why": "One word at the start would have saved the tree.",
+  "end.i11": "which ending would show this moral?",
+  "end.i11.why": "On land it is big and heavy; in the water nothing is left of that.",
+  "end.i12": "which ending would show this moral?",
+  "end.i12.why": "The shut doors come from the violin that he kept.",
+  "end.i13": "which ending would show this moral?",
+  "end.i13.why": "All are different, so there is nothing to be ashamed of.",
+  "end.i14": "which ending would show this moral?",
+  "end.i14.why": "The gift in the fall comes back as help in the spring.",
+  "end.i15": "which ending would show this moral?",
+  "end.i15.why": "She says what she is, and it turns out well for her.",
+  "end.i16": "which ending would show this moral?",
+  "end.i16.why": "Neither gets anything out of it: he does not eat it, and the puppy may not.",
+  "end.i17": "which ending would show this moral?",
+  "end.i17.why": "Only when the clock stops do they see how much hung on it.",
+  "end.i18": "which ending would show this moral?",
+  "end.i18.why": "The river gives way and flows on. The straight road is stuck.",
+  "end.i19": "which ending would show this moral?",
+  "end.i19.why": "It was good, and “bigger” is what brings it down.",
+  "end.i20": "which ending would show this moral?",
+  "end.i20.why": "One question is enough to show how little she has seen.",
+  "end.i21": "which ending would show this moral?",
+  "end.i21.why": "They did go in a circle. The doubt would have helped.",
+  "end.i22": "which ending would show this moral?",
+  "end.i22.why": "What it does not give away weighs it down.",
+  "end.i23": "which ending would show this moral?",
+  "end.i23.why": "He looks like all the others, so nobody sees him.",
+  "end.i24": "which ending would show this moral?",
+  "end.i24.why": "The one who asks instead of shouting shows that he can think."
+ },
+ "tasks": [
+  {
+   "id": "which-moral-does-it-show",
+   "can": "moral",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "moral",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A magpie filled her nest with shiny buttons until there was no room left for herself. That night she slept on a bare branch beside it, in the rain.",
+      "a": "What you own can push you out.",
+      "no": {
+       "Tell the truth, even if it is hard.": "good-advice-not-shown",
+       "Whoever collects things is always unhappy.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The young beaver laughed at the old one, who tested each log with his teeth. He built twice as fast. In the spring there was one dam left in the river. It had tooth marks.",
+      "a": "Care may be worth more than speed.",
+      "no": {
+       "Share what you have with others.": "good-advice-not-shown",
+       "Whoever is fast can never do good work.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two crabs argued about which of them walked straight. Each drew a line in the sand to prove it. The tide came in and took both the lines and their supper.",
+      "a": "Being right can cost more than it is worth.",
+      "no": {
+       "Be kind to those who are weaker than you are yourself.": "good-advice-not-shown",
+       "Whoever argues longest will win in the end.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An elephant was ashamed because he was afraid of bees, and told no one. “Why do you walk around this tree?” asked the others. He shrugged. They took the short way.",
+      "a": "Speak of a danger, even if you feel silly.",
+      "no": {
+       "Eat only as much as you need, and leave the rest.": "good-advice-not-shown",
+       "A brave animal is afraid of nothing.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The mole gave directions to everyone, for he knew every tunnel. One day the swallow asked him the way to Africa. “Third left,” said the mole. The swallow thanked him, and flew by the stars.",
+      "a": "Know where your knowledge ends.",
+      "no": {
+       "Good friends are hard to find.": "good-advice-not-shown",
+       "One should never ask others for the way.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A rose bush asked the gardener to take off all the thorns of its neighbor. “And yours?” he asked. “Mine are for protection,” said the rose bush.",
+      "a": "We judge others more strictly than ourselves.",
+      "no": {
+       "Begin early if you want to be finished in good time.": "good-advice-not-shown",
+       "Those who have thorns are always bad.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sparrow told the hawk where the other sparrows were nesting, and was allowed to go free. The next day the hawk had eaten them all. “Now,” he said, “tell me where you are nesting.”",
+      "a": "Whoever betrays others is not safe either.",
+      "no": {
+       "Patience is hard, but it brings the best reward.": "good-advice-not-shown",
+       "A deal with the strong is always worth it.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The bees asked the bear to guard their honey, because he was so strong. He guarded it well against the ants, the wasps and the bees.",
+      "a": "Ask what a guard himself would like to have.",
+      "no": {
+       "Do not put off until tomorrow what you can do today.": "good-advice-not-shown",
+       "The strong are the best guards of all.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pumpkin wanted to be a lamp, and let itself be hollowed out. For one night all the children admired it. In the morning it was too light to roll home.",
+      "a": "Think of what you give up for a moment of fame.",
+      "no": {
+       "Listen to those who are older and have seen more.": "good-advice-not-shown",
+       "Nobody should ever try to be admired.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The goose and the swan traded feathers for the ball. All evening each looked at the other and thought, “She looks better in mine than I did.”",
+      "a": "What we have may seem dull until another has it.",
+      "no": {
+       "Hard work pays off for everybody.": "good-advice-not-shown",
+       "Fine clothes always make one happy.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A donkey was allowed to vote on the new path. He voted for the shortest one. It went straight through his own meadow.",
+      "a": "Look at the whole plan before you agree.",
+      "no": {
+       "Do not laugh at the bad luck of others.": "good-advice-not-shown",
+       "Those who vote always harm themselves.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The candle said to the matchbox, “Without me you are of no use to anybody.” The matchbox said nothing. It got dark.",
+      "a": "Those who seem small may be needed most.",
+      "no": {
+       "Clean up after yourself.": "good-advice-not-shown",
+       "Whoever is silent has no answer.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Three hedgehogs were cold. Each waited for one of the others to fetch leaves. In the morning there was frost on all three, and the leaves lay where they had been.",
+      "a": "If everyone waits for the others, nothing gets done.",
+      "no": {
+       "Do not trust a stranger too soon.": "good-advice-not-shown",
+       "Those who wait are always rewarded.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The parrot could say “I love you” in nine languages. The old dog lay down each night on the feet of the sick boy. When the boy got well, he did not call for the parrot.",
+      "a": "Deeds may speak louder than words.",
+      "no": {
+       "Learn as many languages as you can while you are young.": "good-advice-not-shown",
+       "Fine words are always lies.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A drop of water complained that it was too small to matter. The one before it had said the same, and so had the one before that. Under them lay a stone with a hole in it.",
+      "a": "Many small things can do something great.",
+      "no": {
+       "Save water while there is enough of it.": "good-advice-not-shown",
+       "A single drop can break any stone.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The peacock hired the crow to praise him. After a week he no longer knew whether he was beautiful. “Am I?” he asked the crow. “That costs extra,” said the crow.",
+      "a": "Praise that is paid for tells you nothing.",
+      "no": {
+       "Look after your health.": "good-advice-not-shown",
+       "Whoever praises you is a true friend.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A tortoise carried a snail across the road. “How fast you are!” cried the snail. All that day the tortoise walked a little more upright.",
+      "a": "Fast and slow depend on who is looking.",
+      "no": {
+       "Look both ways before you cross a busy road.": "good-advice-not-shown",
+       "A tortoise can beat any other animal.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two sheep found a gap in the fence. One of them told the shepherd about it. He mended it, and the wolf that came that night went hungry. “Tattletale,” said the other sheep, alive and well.",
+      "a": "Not everyone will thank you for a good warning.",
+      "no": {
+       "Do not eat between meals.": "good-advice-not-shown",
+       "One should always keep what one finds a secret.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The squirrel hid her nuts in a hundred places, so that nobody would find them all. In the winter she found eleven. In the spring there were many little trees.",
+      "a": "Our mistakes may turn out well for others.",
+      "no": {
+       "Never lend anything to a friend if you need it back.": "good-advice-not-shown",
+       "Forgetting is always better than remembering.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The new weathercock wanted to have his own opinion, and turned against the wind. He broke on the first day. The old one said, “I have an opinion as well. I only do not have it in a storm.”",
+      "a": "Choose the moment for your protest.",
+      "no": {
+       "Take a present with you when you visit.": "good-advice-not-shown",
+       "It is always wrong to have your own opinion.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An owl taught the young birds to fly by means of a very fine lecture. They took notes. The nest was full of paper, and nobody had left it.",
+      "a": "Some things are learned only by doing them.",
+      "no": {
+       "Do not speak with your mouth full.": "good-advice-not-shown",
+       "Teachers are never of any use.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The hyena laughed at each joke of the lion’s, even before the end. One day the lion said, in the middle of a sentence, “I am ill.” The hyena laughed.",
+      "a": "Whoever only flatters does not listen.",
+      "no": {
+       "Get up early and you will get more done.": "good-advice-not-shown",
+       "To laugh with the mighty is always wise.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A frog bought a coat so that he would not get wet. Now he sat beside the pond and guarded the coat.",
+      "a": "Something that should help you can hold you back.",
+      "no": {
+       "Think of the poor when you have plenty.": "good-advice-not-shown",
+       "A frog in a coat is better than one without.": "too-wide-or-turned"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The two halves of the scissors quarreled, and had themselves taken apart. Each of them was now free, and neither could cut.",
+      "a": "Some can do together what neither can alone.",
+      "no": {
+       "Ask before you borrow anything from somebody.": "good-advice-not-shown",
+       "Whoever is alone is always stronger.": "too-wide-or-turned"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-ending-shows-the-moral",
+   "can": "ending",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A fox and a badger want to share a den. The fox promises to help with the digging.\nMoral: Judge people by what they do, not by what they promise.",
+      "a": "When the den is done, the fox comes with clean paws.",
+      "no": {
+       "The two of them find an old coin while they dig.": "ending-shows-other",
+       "The fox digs all night, just as he had promised.": "ending-against"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A goat stands in front of a river and wants to get to the other side. An old turtle offers advice.\nMoral: Listen first; you can still say no.",
+      "a": "The goat hears her out, thanks her, and takes the bridge that she named.",
+      "no": {
+       "The goat eats the grass on this side, lies down in the sun and stays there.": "ending-shows-other",
+       "The goat runs off at the first word and gets across all the same.": "ending-against"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An ant finds a crumb that is much too big for her.\nMoral: To ask for help is no shame.",
+      "a": "She calls the others, and in the evening they all eat of it.",
+      "no": {
+       "She paints the crumb red, gives it a name and sits down on it.": "ending-shows-other",
+       "She calls the others, and they laugh at her and go.": "ending-against"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cat boasts that she is not afraid of any dog.\nMoral: Big words do not make anybody brave.",
+      "a": "Around the corner comes a dog, and the cat is on the roof.",
+      "no": {
+       "The cat finds a fish head behind the house and forgets the time.": "ending-shows-other",
+       "Around the corner comes a dog, and the cat stays seated.": "ending-against"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A crane has a splinter in his foot. He is ashamed, and says that he likes to stand on one leg.\nMoral: Whoever hides a trouble cannot be helped.",
+      "a": "The doctor walks past him and admires how well he stands.",
+      "no": {
+       "The other cranes find a pond full of fish and stay there all summer.": "ending-shows-other",
+       "The splinter falls out by itself, and nobody ever knew.": "ending-against"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A mouse and an ox pull a cart. The mouse says to everyone, “How we pull!”\nMoral: Do not take the credit for the work of others.",
+      "a": "One day the ox is ill, and all see how the mouse pulls alone.",
+      "no": {
+       "The cart gets a new wheel, and the road is mended.": "ending-shows-other",
+       "The mouse is given a medal, and the ox claps for her.": "ending-against"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A hen finds an egg that is not hers.\nMoral: Care makes a family.",
+      "a": "She hatches it, and a duckling follows her wherever she goes.",
+      "no": {
+       "She sells it at the market and buys corn with the money.": "ending-shows-other",
+       "She hatches it, and the duckling swims off and never looks back.": "ending-against"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The wind and a kite argue about which of them is flying.\nMoral: Even the free need something to hold on to.",
+      "a": "The kite tears loose from its string, and lies in the mud.",
+      "no": {
+       "The wind blows a hat into the river and laughs.": "ending-shows-other",
+       "The kite tears loose from its string, and flies higher than ever.": "ending-against"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A young stag looks at his antlers in the pond every morning.\nMoral: Whoever sees only himself overlooks the world.",
+      "a": "He does not notice that the pond gets smaller each day.",
+      "no": {
+       "He grows, and his antlers grow with him, until they are the biggest of all.": "ending-shows-other",
+       "He looks up in time and leads the herd to water.": "ending-against"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two woodpeckers work on the same tree, one from the left and one from the right.\nMoral: Talk to each other before you begin.",
+      "a": "Their holes meet in the middle, and the tree falls down.",
+      "no": {
+       "A beetle moves out and looks for another tree.": "ending-shows-other",
+       "They never say a word, and their two nests turn out well.": "ending-against"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A salt block and a sponge are to cross a brook. The salt block laughs at the sponge because it is so light.\nMoral: What makes you proud today may not help you tomorrow.",
+      "a": "In the water the salt block gets smaller and smaller.",
+      "no": {
+       "On the other side there is a meadow with cows.": "ending-shows-other",
+       "In the water the sponge gets heavy, and the salt block pulls it out.": "ending-against"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A lazy cricket borrows a violin and does not give it back.\nMoral: Whoever keeps what is borrowed will find that nobody lends to him again.",
+      "a": "In winter he asks for a coat, and all the doors are shut.",
+      "no": {
+       "In winter he plays so well that they all come to listen.": "ending-shows-other",
+       "In winter he asks for a coat, and he gets three.": "ending-against"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A snowflake is ashamed because it does not look like the others.\nMoral: Nobody has to be like the rest.",
+      "a": "It looks around and sees that no two of them are alike.",
+      "no": {
+       "It lands on a warm nose and melts at once.": "ending-shows-other",
+       "It changes its shape, and only then do the others like it.": "ending-against"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A rich hamster and a poor hamster live next door to each other. In the fall the poor one knocks.\nMoral: What you give may come back to you.",
+      "a": "He gets a sack of corn. In the spring, when the rich one’s burrow is flooded, he takes him in.",
+      "no": {
+       "He gets a sack of corn, plants half of it, and becomes a farmer.": "ending-shows-other",
+       "He gets a sack of corn, and in the spring he takes the rest as well.": "ending-against"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A bat is asked whether she belongs to the birds or to the mice, for there is to be a feast for each.\nMoral: Be what you are, and say it.",
+      "a": "“I am a bat,” she says, and is invited to both.",
+      "no": {
+       "She sleeps through both feasts, because it is day.": "ending-shows-other",
+       "“I am a bat,” she says, and nobody lets her in.": "ending-against"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A dog guards a bone that he no longer likes.\nMoral: Do not keep from others what you do not need.",
+      "a": "He gets thin beside the bone, and so does the puppy in front of the fence.",
+      "no": {
+       "He digs a hole, and finds a second bone there.": "ending-shows-other",
+       "He keeps the bone, and in the winter he is glad of it.": "ending-against"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The clock on the tower wants a rest, and stops.\nMoral: You notice what somebody does when it is missing.",
+      "a": "The baker sleeps late, the train waits, and all of them look up.",
+      "no": {
+       "A pair of storks builds a nest on the big hand, and the children wave to them.": "ending-shows-other",
+       "Nobody notices, and the town goes on as before.": "ending-against"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A river and a road run side by side through the valley. The road boasts that it is straight.\nMoral: Whoever can give way gets farther.",
+      "a": "A rock falls. The river goes around it, and the road ends there.",
+      "no": {
+       "In the evening the road is empty, and the river sings.": "ending-shows-other",
+       "A rock falls. The river stops, and the road goes over it.": "ending-against"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A spider is praised for her web. She makes it bigger each day.\nMoral: Too much of a good thing can spoil it.",
+      "a": "The web gets so heavy that it tears in the first dew.",
+      "no": {
+       "The web catches the light, and a painter paints it.": "ending-shows-other",
+       "The web gets so big that she never goes hungry again.": "ending-against"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A pigeon has seen the king from behind. She tells everyone what he is like.\nMoral: Whoever has seen a part should not speak of the whole.",
+      "a": "“And his face?” asks a small sparrow. The pigeon is silent.",
+      "no": {
+       "“Coo,” says the pigeon, and gets a bread crumb for it.": "ending-shows-other",
+       "The king turns round, and he is just as she has told everyone.": "ending-against"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two moles dig a tunnel in the dark. One of them says, “I think we are going in a circle.” The other one says, “Dig, do not talk.”\nMoral: A doubt can save a lot of work.",
+      "a": "In the evening they dig their way into their own bedroom.",
+      "no": {
+       "In the evening they find a fat worm and share it.": "ending-shows-other",
+       "In the evening they come out right where they wanted to.": "ending-against"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An apple tree is angry that people take its apples. One year it keeps all of them.\nMoral: Giving can make you lighter.",
+      "a": "Under the weight of the fruit its best branch breaks.",
+      "no": {
+       "In the fall a storm blows away its leaves, the yellow ones first.": "ending-shows-other",
+       "In the fall it is prouder than ever, and does well.": "ending-against"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A chameleon wants to please everybody, and takes on the color of whoever he is talking to.\nMoral: Whoever is everybody’s copy is overlooked.",
+      "a": "They sit down for the group photo, and nobody notices that he is missing.",
+      "no": {
+       "He learns to paint, and paints the meadow in green.": "ending-shows-other",
+       "They sit down for the group photo, and he is put in the middle.": "ending-against"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The lion wants to find out who is the wisest animal, and offers a prize for it.\nMoral: Those who know a lot need not say so.",
+      "a": "All of them shout, “I!” Only the elephant asks what the question means.",
+      "no": {
+       "The prize is a melon, and it rolls down the hill.": "ending-shows-other",
+       "Only one of them shouts, “I!”, and he knows every answer.": "ending-against"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-the-moral-is-wrong",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "A tortoise and a hare race. The hare lies down to sleep, and the tortoise wins.",
+      "m": "Slow and steady wins the race.",
+      "c": "the bus leaves in two minutes; a hare who does not fall asleep",
+      "b": "Do not feel safe too early."
+     },
+     {
+      "f": "A cricket sings all summer, and an ant gathers food. In the winter the ant gives the cricket nothing.",
+      "m": "Work now, or go hungry later.",
+      "c": "somebody who could not work, or whose music helped the others through the summer",
+      "b": "It is wise to put something by, and it is kind to share."
+     },
+     {
+      "f": "A boy calls “Wolf!” twice as a joke. The third time it is true, and nobody comes.",
+      "m": "Nobody believes a liar, even when he tells the truth.",
+      "c": "the villagers would have done better to look a third time",
+      "b": "Whoever cries wolf for fun may be alone when the wolf comes."
+     },
+     {
+      "f": "A fox cannot reach the grapes. “They are sour anyway,” he says, and goes away.",
+      "m": "It is easy to scorn what you cannot get.",
+      "c": "somebody who gives up a goal for good reasons",
+      "b": "Be honest about why you give up."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the fable, in short, as Aesop is said to have told it: {f} | a common moral: {m}",
+   "ask": "does the moral fit the outcome? which event shows it? | look for a case in life in which the moral would be bad advice; one that you could use: {c} | make the moral more exact; one way: {b} | now turn the fable round: change one thing so that it shows the opposite | what does this tell you: can a fable prove anything? | listen for a saying in the next days, and ask: when is it right, and when is it not?",
+   "watch": [
+    {
+     "see": "“It is a fable, so it is right”",
+     "means": "a story shows a case; it was made up for this",
+     "next": "who gains if we believe it?"
+    },
+    {
+     "see": "“Then the moral is nonsense”",
+     "means": "it may be right in many cases",
+     "next": "for whom, and when?"
+    },
+    {
+     "see": "the turned fable has become a new, long story",
+     "means": "not needed",
+     "next": "change only the last event"
+    },
+    {
+     "see": "the moral is made so exact that nobody can remember it",
+     "means": "morals live on being short",
+     "next": "cut it down to ten words"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-fable-of-your-own",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "whoever is always right is soon alone",
+      "w": "a rake and a broom"
+     },
+     {
+      "m": "a small lie grows up quickly",
+      "w": "a kitten and a mirror"
+     },
+     {
+      "m": "who shares a secret gives it away",
+      "w": "a well and a bucket"
+     },
+     {
+      "m": "rest is a part of the work",
+      "w": "two mill wheels"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the lesson: {m} | who could act in it: {w}, or others that you like",
+   "ask": "write a fable of at most ten sentences | give each figure one way of acting, not more | the trouble must come from this way of acting, not from bad luck | stop at the outcome, without the moral | a partner says the moral in one sentence; is it yours? alone: write three morals under it, and cross out the ones that the outcome does not show | then decide: do you put the moral under it, or do you leave it out?",
+   "watch": [
+    {
+     "see": "the figure explains the lesson to the other one",
+     "means": "preaching instead of showing",
+     "next": "let the outcome speak"
+    },
+    {
+     "see": "the partner finds another moral",
+     "means": "the outcome allows it",
+     "next": "which event led there? change that one, or be glad of it"
+    },
+    {
+     "see": "a stone falls on the bad one",
+     "means": "chance, not a result",
+     "next": "what would come of his own way of acting?"
+    },
+    {
+     "see": "it has become three pages long",
+     "means": "then it is a tale",
+     "next": "keep only what the outcome needs"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "title": "Judging right and being moved",
+ "intro": "You are learning a question: if you truly think you ought to do something, must that move you at least a little?",
+ "errors": {
+  "takes-one-side-for-the-other": {
+   "means": "The two names may have changed places.",
+   "next": "Ask: is the pull inside the judgment (internal) or added to it (external)?"
+  },
+  "misses-common-ground": {
+   "means": "Some sentences belong to one side only, and some fit both.",
+   "next": "Ask: could the other side say this too without giving up its view?"
+  },
+  "weak-for-missing": {
+   "means": "You may be looking only at what the person did in the end.",
+   "next": "Look for a sign of a struggle: a sigh, a second thought, regret."
+  },
+  "pull-from-elsewhere": {
+   "means": "What somebody does and what moves them to it are two things.",
+   "next": "Ask first whether the right act is done. If it is, ask what brought the person to it."
+  }
+ },
+ "tasks": {
+  "who-could-say-it": {
+   "title": "Who could say it?",
+   "about": "This checks whether you can tell what only one side can say and what both accept."
+  },
+  "what-happened-to-the-pull": {
+   "title": "Where is the pull?",
+   "about": "This checks whether you can tell a missing pull, a losing pull and a pull from elsewhere apart."
+  },
+  "the-unmoved-speaker": {
+   "title": "The unmoved speaker",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up person:\n{p}",
+   "say": "Give each side its best answer, in two or three sentences.\nThe internalist: why did this person not really judge so, or where is a hidden pull?\nThe externalist: how can the judgment be sincere all the same?\nOne way:\n{x}\nThen say what you would have to find out about the person to choose between the two.",
+   "watch": [
+    {
+     "see": "If both answers say the same thing in other words:",
+     "means": "The debate is only about a pull of exactly zero.",
+     "next": "Use the words “not even the faintest pull” in both answers."
+    },
+    {
+     "see": "If you want to say that the person is just bad:",
+     "means": "That may be so, and both sides can say it.",
+     "next": "Ask what is missing: the judgment or the care."
+    },
+    {
+     "see": "If the internalist answer adds “if the person were rested or thinking clearly”:",
+     "means": "Many internalists say so, and it is a milder form of the view.",
+     "next": "Say why this is still a tie between judgment and pull."
+    },
+    {
+     "see": "If one side seems plainly right to you:",
+     "means": "Its rival may still have a strong reply.",
+     "next": "Write the one sentence that would worry you most."
+    }
+   ],
+   "values": {
+    "Nora says that eating the last piece without asking is unfair. She eats it and feels nothing.": "Nora says that eating the last piece without asking is unfair. She eats it and feels nothing.",
+    "After a very hard week Yusuf says that he should visit his friend. He feels no wish at all to go.": "After a very hard week Yusuf says that he should visit his friend. He feels no wish at all to go.",
+    "A clever man in a novel says: “Yes, cheating is wrong. So what?”": "A clever man in a novel says: “Yes, cheating is wrong. So what?”",
+    "A judge in a story knows all duties and explains them well. She never lifts a finger for one of them.": "A judge in a story knows all duties and explains them well. She never lifts a finger for one of them.",
+    "internalist: “unfair” is here only what others call it; externalist: she sees the unfairness as she sees the color of the plate, and it does not move her": "Internalist: “unfair” is here only what others call it. Externalist: she sees the unfairness as she sees the color of the plate, and it does not move her.",
+    "internalist: he would be moved if he were rested, and that is enough; or a small pull is hidden under the tiredness; externalist: he judges as he did last week, only the wish is gone": "Internalist: he would be moved if he were rested, and that is enough. Or a small pull is hidden under the tiredness. Externalist: he judges as he did last week, and only the wish is gone.",
+    "internalist: the “so what” shows that he only borrows the word; externalist: he knows what is wrong and does not care, and that is just what is bad about him": "Internalist: the “so what” shows that he only borrows the word. Externalist: he knows what is wrong and does not care, and that is just what is bad about him.",
+    "internalist: she knows what people call duties, as one knows the rules of a foreign game; externalist: her knowledge is real, her care is missing": "Internalist: she knows what people call duties, as one knows the rules of a foreign game. Externalist: her knowledge is real, and her care is missing."
+   }
+  },
+  "one-step-too-far": {
+   "title": "One step too far",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody argues:\n“{a}”",
+   "say": "Find the step that does not follow.\nSay in one sentence what is missing. One way to put it:\n{x}\nWrite a careful version that does follow.\nWhich side, if any, gains from the careful version?",
+   "watch": [
+    {
+     "see": "If you attack the ending and not the step:",
+     "means": "The ending may even be true.",
+     "next": "Write: “Even if the first sentence is true, it could be that ...”"
+    },
+    {
+     "see": "If your careful version has the word “maybe” or “often” in it:",
+     "means": "That is often just what was missing.",
+     "next": "Check that it claims no more than the reason gives."
+    },
+    {
+     "see": "If you find no fault:",
+     "means": "The fault often hides at the word “so”.",
+     "next": "Invent a case in which the first sentence is true and the second is false."
+    }
+   ],
+   "values": {
+    "He did not help. So he does not really think that helping is right.": "He did not help. So he does not really think that helping is right.",
+    "She helped. So she must have judged that it was right.": "She helped. So she must have judged that it was right.",
+    "Externalists say that you can judge without being moved. So they say that morality does not matter.": "Externalists say that you can judge without being moved. So they say that morality does not matter.",
+    "Most people who find something wrong feel a pull not to do it. So internalism is true.": "Most people who find something wrong feel a pull not to do it. So internalism is true.",
+    "from no act to no judgment: the pull may have been there and lost; even internalists allow that": "No act does not show no judgment. The pull may have been there and lost, and even internalists allow that.",
+    "she may have helped for a reward, from habit or because she likes him": "She may have helped for a reward, from habit or because she likes him.",
+    "they speak about what moves people, and not about what is binding; a duty can hold for somebody whom it leaves cold": "They speak about what moves people, not about what is binding. A duty can hold for somebody whom it leaves cold.",
+    "internalism says always and by its nature; externalists also expect that most people care": "Internalism says that this happens always and by its nature. Externalists also expect that most people care."
+   }
+  }
+ },
+ "lines": {
+  "claim": "Take internalism in its strict form: some pull always belongs to the judgment. Who could say this? Tap one. Then tap the check mark.",
+  "claim.i": "The sentence says that judging and the pull cannot come apart.",
+  "claim.x": "By this sentence, a sincere judge may feel no pull at all.",
+  "claim.b": "The sentence leaves open whether there can be no pull at all.",
+  "pull": "What does the text tell about the pull? Tap one. Then tap the check mark.",
+  "pull.n": "The person judges what is right, and nothing in them answers.",
+  "pull.l": "A pull shows, and another wish is stronger, which is called weakness of will.",
+  "pull.o": "The person does the right thing, moved by a gain, a fear or a habit."
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "title": "Neighbors change colors",
+ "intro": "You are learning how the colors around a patch change the way it looks. Then you can tell a change in the paint from a change in the look.",
+ "errors": {
+  "same-paint-same-look": {
+   "means": "You may be taking the look for a fact about the paint.",
+   "next": "Cover the neighbors, then uncover them."
+  },
+  "turns-the-shift-round": {
+   "means": "You may think a color rubs off on its neighbor.",
+   "next": "Say to yourself: beside dark it is the light one."
+  },
+  "same-vividness-same-lightness": {
+   "means": "You may be mixing up vivid with light.",
+   "next": "Picture a gray copy and ask which one comes out darker."
+  },
+  "takes-the-look-for-the-paint": {
+   "means": "One of the two questions may have got lost.",
+   "next": "Ask what a meter would say, and then what you see."
+  },
+  "says-paint": {
+   "means": "You may be trusting the look too much.",
+   "next": "Ask whether anything was mixed, added or washed."
+  },
+  "says-light": {
+   "means": "You may have overlooked the lamp or the neighbor.",
+   "next": "Ask whether there is another lamp, hour or shade."
+  },
+  "says-neighbor": {
+   "means": "You may be using the new rule everywhere.",
+   "next": "Ask what lies around it now that was not there before."
+  }
+ },
+ "tasks": {
+  "what-does-the-neighbor-do": {
+   "title": "What does the neighbor do?",
+   "about": "This checks that you can predict which way a neighbor pushes the look of a color."
+  },
+  "what-really-changed": {
+   "title": "What really changed?",
+   "about": "This checks that you can tell whether the paint, the light or the neighbors changed."
+  },
+  "one-paper-two-looks": {
+   "title": "One paper, two looks",
+   "materials": "colored paper or patches from old magazines and packages; a spare sheet with two holes as wide as your finger; blunt scissors, glue",
+   "setup": "Cut two squares, stamp size, from one piece of {g} paper. Your grounds are {a} and {b}.",
+   "say": "Lay one square in the middle of each ground, side by side. How does each look: lighter, darker, more vivid, a hint of which color? Cover all but the squares with the two-hole sheet, then uncover. Does knowing help? Try bigger and smaller squares: which shift more? Show someone without saying that it is one paper. If hues are hard to see, use the gray squares on white and black.",
+   "watch": [
+    {
+     "see": "If you see no difference:",
+     "means": "It is a tendency, and the size matters.",
+     "next": "Make the squares smaller and the grounds larger."
+    },
+    {
+     "see": "If the difference stays when the grounds are covered:",
+     "means": "The two pieces may not be from one paper.",
+     "next": "Lay them edge to edge."
+    },
+    {
+     "see": "If the squares match through the holes and differ without the sheet:",
+     "means": "That is the whole lesson, since knowing does not switch it off.",
+     "next": "Write what the paint did and what the look did."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand.",
+   "values": {
+    "black or very dark": "black or very dark"
+   }
+  },
+  "two-papers-one-look": {
+   "title": "Two papers, one look",
+   "materials": "paper scraps in many tones, or pencil patches on paper; blunt scissors, glue",
+   "setup": "Now work the other way round. Take {h} and find two grounds that make them look the same.",
+   "say": "Before you try, say which patch needs the lighter ground, and write why. Then test it: {k}. Change only the grounds, never the patches. Glue the best pair down. On the back, write what a meter would say and what your eye says. Let someone guess whether the patches are equal. Then lift the secret with the two-hole sheet.",
+   "watch": [
+    {
+     "see": "If you chose the grounds the wrong way round:",
+     "means": "The shift goes away from the neighbor.",
+     "next": "Say: beside white it seems darker."
+    },
+    {
+     "see": "If the patches never look the same:",
+     "means": "They are too far apart.",
+     "next": "Take two that you can only just tell apart."
+    },
+    {
+     "see": "If you found it by trying, not by thinking:",
+     "means": "That is fine, and now you can explain it.",
+     "next": "Finish the sentence: “The lighter one had to be pushed …”"
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand."
+  }
+ },
+ "lines": {
+  "near.i1": "Which piece looks lighter to most people? Tap one. Then tap the check mark.",
+  "near.i1.why": "Beside value 8 the gray is the light one of the two. Beside value 2 it is the dark one.",
+  "near.i2": "Which gray seems lighter to most eyes? Tap one. Then tap the check mark.",
+  "near.i2.why": "Value 1 is lighter than the gray, so the gray seems dark there.",
+  "near.i3": "Where do most people see the lighter gray? Tap one. Then tap the check mark.",
+  "near.i3.why": "Value 3 makes this gray look dark, and value 9 makes it look light.",
+  "near.i4": "Which dot looks darker to most people? Tap one. Then tap the check mark.",
+  "near.i4.why": "The ground of value 1 is the lighter neighbor, and it pushes the gray toward dark.",
+  "near.i5": "Which gray seems darker to most eyes? Tap one. Then tap the check mark.",
+  "near.i5.why": "Against value 6 the gray is the light one. Against value 1 it is the dark one.",
+  "near.i6": "Where do most people see the darker gray? Tap one. Then tap the check mark.",
+  "near.i6.why": "A ground of value 4 is lighter than this gray and makes it seem darker.",
+  "near.i7": "Which one tends to look a little greenish? Tap one. Then tap the check mark.",
+  "near.i7.why": "A neighbor pushes the look away from itself, and green lies across from red.",
+  "near.i8": "Which one tends to look a little orange? Tap one. Then tap the check mark.",
+  "near.i8.why": "The look shifts away from the ground; away from blue is toward orange.",
+  "near.i9": "Where does it look more vivid to most people? Tap one. Then tap the check mark.",
+  "near.i9.why": "Blue is the opposite, and it pushes the look farther toward orange.",
+  "near.i10": "Where does it look redder? Tap one. Then tap the check mark.",
+  "near.i10.why": "Blue pushes the look away from blue, toward red.",
+  "near.i11": "Where does it look more yellowish? Tap one. Then tap the check mark.",
+  "near.i11.why": "The ground pushes the look away from its own color.",
+  "near.i12": "Which one lies on white? Tap one. Then tap the check mark.",
+  "near.i12.why": "White makes a gray seem darker. So the piece on white must really be lighter to look the same.",
+  "near.i13": "How will it probably look there? Tap one. Then tap the check mark.",
+  "near.i13.why": "Its neighbor used to be white and is now dark.",
+  "near.i14": "How will it probably look there? Tap one. Then tap the check mark.",
+  "near.i14.why": "On black any color seems light; on white the paper wins.",
+  "near.i15": "How does the strip look to most people? Tap one. Then tap the check mark.",
+  "near.i15.why": "At each end the strip is compared with what lies around it.",
+  "near.i16": "What does that show? Tap one. Then tap the check mark.",
+  "near.i16.why": "Only the surroundings were taken away; the paint was not touched.",
+  "near.i17": "What is likely? Tap one. Then tap the check mark.",
+  "near.i17.why": "With the same neighbors all around, the difference stayed.",
+  "near.i18": "Which one comes out darker? Tap one. Then tap the check mark.",
+  "near.i18.why": "At full strength, yellow is a light color and blue-violet a dark one.",
+  "near.i19": "What happens to the yellow? Tap one. Then tap the check mark.",
+  "near.i19.why": "Yellow is vivid only when it is light. Made dark, it stops looking yellow.",
+  "near.i20": "What happens to the blue? Tap one. Then tap the check mark.",
+  "near.i20.why": "Pure blue is a dark color. Lifted that far, it is mostly white.",
+  "near.i21": "What happens to their edge in a gray copy? Tap one. Then tap the check mark.",
+  "near.i21.why": "A gray copy keeps only light and dark, and those are equal here.",
+  "near.i22": "Why is it tiring to read? Tap one. Then tap the check mark.",
+  "near.i22.why": "The eye finds fine edges mostly by light and dark.",
+  "near.i23": "What is a simpler reason? Tap one. Then tap the check mark.",
+  "near.i23.why": "The look can change with no change in the paint. Cover the neighbors to test it.",
+  "near.i24": "Which changed? Tap one. Then tap the check mark.",
+  "near.i24.why": "The hole returns even less light than the paint.",
+  "near.i25": "How will the snow look? Tap one. Then tap the check mark.",
+  "near.i25.why": "It is by far the lightest thing in sight, so the eye reads it as white.",
+  "near.i26": "What helps? Tap one. Then tap the check mark.",
+  "near.i26.why": "You cannot change the white, but you can change its neighbors.",
+  "near.i27": "How does the blue look to many people? Tap one. Then tap the check mark.",
+  "near.i27.why": "Fine lines pull the look too. Here they often pull it toward their own lightness, not away.",
+  "near.i28": "What follows? Tap one. Then tap the check mark.",
+  "near.i28.why": "It is a tendency. Its strength differs with people, size and light.",
+  "near.i29": "Which is wrong, the meter or you? Tap one. Then tap the check mark.",
+  "near.i29.why": "The meter tells about the paint, you tell about the look. A picture needs both.",
+  "near.i30": "Which card do they mostly mean? Tap one. Then tap the check mark.",
+  "near.i30.why": "Against black any middle color seems lighter.",
+  "cause": "A color looks different from before. What changed? Tap one. Then tap the check mark.",
+  "cause.p": "The paint or dye itself.",
+  "cause.l": "The light that falls on it.",
+  "cause.n": "Only the colors around it.",
+  "cause.w1": "Something was mixed in.",
+  "cause.w2": "Light has slowly broken down the dye, and the change stays.",
+  "cause.w3": "Red dye went into the white cloth.",
+  "cause.w4": "The hole hides the neighbors, and still the paint is darker.",
+  "cause.w5": "There is more pigment now.",
+  "cause.w6": "Paper and dye aged, with no light at all.",
+  "cause.w7": "Less pigment lies on the paper.",
+  "cause.w8": "The acid changed the dye itself.",
+  "cause.w9": "Air changed the surface.",
+  "cause.w10": "There is less charcoal on the paper.",
+  "cause.w11": "The evening light holds more red and orange.",
+  "cause.w12": "The lamp sends hardly any blue.",
+  "cause.w13": "Only the light is another one.",
+  "cause.w14": "Less direct sunlight falls on everything.",
+  "cause.w15": "The costume has no red to send back.",
+  "cause.w16": "Less light falls on that half.",
+  "cause.w17": "One change of lamp reached everything at once.",
+  "cause.w18": "In dim light the eye is weak for red.",
+  "cause.w19": "The lamp now sends mostly green.",
+  "cause.w20": "There is less light on it.",
+  "cause.w21": "The square itself was only carried.",
+  "cause.w22": "Nobody touched the orange.",
+  "cause.w23": "The wall is new, the cat is not.",
+  "cause.w24": "The wall around it is the only new thing.",
+  "cause.w25": "The two cloths push the look in different ways.",
+  "cause.w26": "The hole hides the surroundings.",
+  "cause.w27": "The photo is untouched. Beside black it seems lighter.",
+  "cause.w28": "The old yellow has a new rival.",
+  "cause.w29": "The word has one gray on both pages.",
+  "cause.w30": "The new white is the lightest thing now."
+ }
+}

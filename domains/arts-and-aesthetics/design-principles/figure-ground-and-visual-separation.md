@@ -19,53 +19,91 @@ status: validated
 # Figure-Ground Relationship and Visual Separation
 
 ## Core Idea
-Figure is the main subject or form that stands out; ground is the background that surrounds it. Clear figure-ground separation makes designs easier to read and understand. Weak separation (when figure and ground are similar in color, value, or texture) creates visual confusion. Most effective designs make the intended figure obvious to serve the content.
+A thing is easy to find when something sets it off from what is around it. Four means do this: light against dark, an outline, free space and color. Light against dark can be measured, from 1 to 1 for equal tones to 21 to 1 for black and white. Color alone is risky, because not everybody sees it, and a gray copy loses it.
+
+## How It's Best Learned
+
+1. Draw twelve equal dots and make one of them easy to find by tone.
+2. Do it again by an outline, by free space and, with a second pen, by color. A ring among dots, a change of form, can help beside color.
+3. Look with half-shut eyes. Which one survives?
+4. Take a page or a package. What do you find first? Which means does it use?
+5. Imagine it in gray. What is lost?
+6. Mend one weak place by making something else quieter.
+
+If you are stuck, ask: what would I have to change to make this thing vanish? That is what sets it off now.
+
+## Common Misconceptions
+
+- “Another color is enough.” Red and green of equal brightness look alike in a gray copy and to some people.
+- “If it is hard to find, make it bigger.” Space or tone may do more.
+- “The more contrast everywhere, the clearer.” If all is strong, nothing stands out.
+- “A ratio of 2 to 1 is good.” For small text the web guideline asks for at least 4.5 to 1.
 
 ## Questions
 
 ```yaml
-- question: "A designer places a medium-gray call-to-action button on a slightly lighter gray background. Users report the button is hard to find. What figure-ground principle explains this?"
+- question: "Small text on a web page has a contrast of 3.2 to 1. The guideline asks for 4.5 to 1. Which change can make it pass?"
   type: multiple-choice
   options:
-    - "The button is too large to function as a figure element"
-    - "The low contrast between button and background weakens figure-ground separation, making the figure fail to visually detach from the ground"
-    - "Buttons must always be placed on white backgrounds to function as figures"
-    - "The problem is bad color harmony, not figure-ground"
+    - "The same letters in another font"
+    - "Darker letters on the same ground"
+    - "A wider gap between the lines"
+    - "A colored line under the text"
   answer: 1
-  explanation: "Figure-ground separation is achieved primarily through contrast — differences in value, color, or texture between the foreground element and its surroundings. When figure and ground are similar in value (both medium gray), the visual system cannot automatically assign one as figure and one as ground. The button 'fails to pop' because the contrast signal that normally drives figure detection is absent. Strong figure-ground separation is why accessibility guidelines specify minimum contrast ratios for text and interactive elements."
+  explanation: "Only the tones of letters and ground go into the ratio."
 
-- question: "The Rubin vase illusion — where the same image reads as either a white vase or two black faces — demonstrates which key principle about figure-ground perception?"
+- question: "A page marks “full” in red and “free” in green, equally dark. Which change helps a reader who cannot tell the two apart?"
   type: multiple-choice
   options:
-    - "Figure-ground assignment is fixed by the physical properties of the image"
-    - "Figure-ground is a conscious choice made by the viewer"
-    - "Figure-ground assignment is constructed by the brain and can shift based on perceptual biases, not just image content"
-    - "Figures must always be lighter than their grounds"
+    - "A stronger red and a stronger green"
+    - "Larger red and green dots"
+    - "A cross for full, a ring for free"
+    - "A green frame around both"
   answer: 2
-  explanation: "The Rubin vase reveals that figure-ground is not simply 'read off' the image — it is actively constructed by the visual system, and the same image supports two competing constructions. The brain can only maintain one interpretation at a time (try to see both simultaneously — you can't). This shows that figure-ground is a perceptual decision, influenced by factors like size, enclosure, and contrast, but not determined by them alone. Designers exploit this to guide, but cannot fully control, how viewers parse a composition."
+  explanation: "Form works without color; stronger or larger colors stay hard to tell apart."
 
-- question: "A viewer can perceive both interpretations of the Rubin vase (the vase and the two faces) at the same time."
+- question: "Pure yellow text on white is easy to read, because yellow is a strong color."
   type: true-false
   answer: false
-  explanation: "The hallmark of the Rubin vase illusion is that the two percepts are mutually exclusive — you can see one or the other, but not simultaneously. This demonstrates the fundamental nature of figure-ground as a binary perceptual assignment: any region is either figure or ground at a given moment, not both. The brain flips between the two interpretations, which is why the illusion is called 'bistable.' For designers, this means that when figure-ground is ambiguous, viewers will experience the design as unstable and effortful to read."
+  explanation: "The two are almost equally bright: about 1.07 to 1; on black, yellow is very clear."
 
-- question: "Visual elements that are smaller and more enclosed tend to be perceived as figure rather than as ground."
+- question: "If everything on a page has strong contrast, it can be hard to find the one thing that matters."
   type: true-false
   answer: true
-  explanation: "Several perceptual biases drive figure-ground assignment. Smaller areas tend to be seen as figure (objects are usually smaller than the environments they're in). More enclosed areas also read as figure — a closed shape 'pops' from its surroundings more readily than an open one. Higher contrast, more texture, and lower position in the visual field also bias toward figure perception. Designers use these biases deliberately: a card component (small, enclosed, higher contrast) on a larger, more uniform background reliably reads as figure."
+  explanation: "Standing out needs something quieter beside it."
 
-- question: "Why is figure-ground separation an automatic perceptual process rather than a conscious decision, and what does this mean for designers?"
+- question: "A dark title lies half on a dark photo and half on white. What happens, and what are two ways to mend it?"
   type: short-answer
-  answer: "Figure-ground separation is handled by early visual processing — the same neural mechanisms that evolved to detect objects against backgrounds. It happens in milliseconds, before conscious attention or analysis. Viewers don't choose which element is figure; their visual system assigns it instantly based on contrast, size, enclosure, and similar low-level cues. For designers, this means: you cannot instruct a viewer to see the figure — you must engineer the visual conditions that make the intended element automatically read as figure. If the design relies on viewers consciously 'trying' to find the subject, the figure-ground relationship has failed."
-  explanation: "This is why weak figure-ground separation produces effort and fatigue in users. The visual system keeps reprocessing the scene looking for clear figure-ground assignment. Strong separation (achieved through contrast, spatial separation, and enclosure) lets the visual system settle immediately, allowing cognitive resources to be directed at understanding the content rather than parsing the layout."
+  answer: "The half on the photo is hard to read; put a plain light field behind the title, or move it to the white part; an outline around the letters helps too."
+  explanation: "Letters need one even difference in tone along their whole length."
 ```
 
 ## Explainer
 
-From your study of positive and negative space, you know that every composition involves a relationship between occupied areas and empty areas. **Figure-ground** is the perceptual mechanism that determines which of those areas your brain treats as the "thing" (the figure) and which it treats as the "background" (the ground). This is not a conscious decision — it happens automatically and almost instantly. Your visual system evolved to separate objects from their surroundings because survival depended on it: spotting a predator against a landscape, recognizing a face in a crowd, finding a berry among leaves. Design leverages this same perceptual machinery.
+A black crow on snow is easy to find. A white cat on snow is not. Something must set a figure off. A difference of light and dark still shows in a gray print.
 
-The classic demonstration is the **Rubin vase** illusion: a single image that can be perceived either as a white vase on a black background or as two black faces in profile on a white background, but never both simultaneously. This reveals that figure-ground assignment is not fixed by the image itself — it is constructed by the viewer's brain. Several factors bias this construction: elements that are **smaller**, **more enclosed**, **higher in contrast**, **more detailed**, or **lower in the visual field** tend to be perceived as figure. Elements that are larger, more uniform, and surrounding tend to be perceived as ground. Designers exploit these biases to ensure that the intended subject — a headline, a call-to-action button, a product image — reads unambiguously as the figure.
+Four means can do it.
 
-**Clear figure-ground separation** is achieved primarily through contrast: differences in value (light vs. dark), color, texture, or sharpness between the foreground element and its surroundings. A dark text heading on a light background has strong figure-ground separation. A medium-gray heading on a slightly different medium-gray background has weak separation — the figure struggles to detach from the ground, forcing the viewer to work harder to read it. In interface design, common figure-ground techniques include card-based layouts (where a white card "floats" above a gray background), drop shadows (suggesting elevation and thus separation), and **contrast ratios** specified by accessibility guidelines to ensure text remains legible for all users.
+- **Light against dark:** white letters on a black board.
+- **An outline:** a thin pen line around a white cloud on white paper.
+- **Free space:** one chair alone, while equal chairs stand packed together.
+- **Color:** one orange fish among blue fish.
 
-The most sophisticated use of figure-ground is **layering** — establishing multiple levels of depth so that the design has a clear foreground, middle ground, and background. A modal dialog sitting above a dimmed page, which itself sits above a navigation bar, creates three distinct figure-ground layers. Each layer has a clear relationship to the others, and the viewer instantly knows what demands attention now (the modal), what is still present but secondary (the dimmed page), and what is structural and persistent (the navigation). When figure-ground relationships are well-managed, designs feel effortless to parse. When they are ambiguous — when it is unclear what is figure and what is ground — the result is visual confusion, the design equivalent of trying to hear a conversation in a noisy room.
+The difference between light and dark has a number, the **contrast ratio**. It runs from 1 to 1, for equal tones, up to 21 to 1, for black and white. A web guideline, WCAG 2.2 at level AA, asks for at least 4.5 to 1 for normal text. Large text needs 3 to 1.
+
+Pure yellow on white has 1.07, but yellow on black has 19.56. Pure red on white has 4. The gray 777777 on white has 4.48, which is not enough for small text.
+
+**A worked example.** A notice shows time and place in pale gray. It has a big bright picture and black small print. Readers need the time and place, but their tone is weak.
+
+1. Print the time and place in black.
+2. Make the picture smaller or paler.
+3. Leave blank space around the time and place.
+4. Look with half-shut eyes. The time and place should remain.
+
+**Color alone** is weak. A gray copy loses it, and some people do not tell red and green apart. Add a form or a word.
+
+Try the gray test yourself. Whatever vanishes in a gray copy was held by color alone.
+
+**Quiet parts** belong to the plan. If everything is strong, nothing is found first.
+
+Camouflage uses the same facts the other way round. It hides the edge, so that the figure is lost.

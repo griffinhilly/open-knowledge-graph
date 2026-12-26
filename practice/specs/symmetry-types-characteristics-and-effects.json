@@ -1,0 +1,971 @@
+{
+ "topic": "symmetry-types-characteristics-and-effects",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: the motions behind symmetry: mirror, turn, slide; and what a planned break does",
+  "mirror": "mirror: flipped over a line, like left and right hand",
+  "turn": "turn: turned around a point; it need not have a mirror line (pinwheel, S, Z)",
+  "slide": "slide: the same piece moved on without flip or turn; borders and wallpaper",
+  "mix": "one thing can have several: X folds and turns; J has none",
+  "break": "a break is only seen where the rest keeps the rule; Kuba weavers and embroiderers in Congo often interrupt a line on purpose"
+ },
+ "can": {
+  "motion": {
+   "claim": "recognize",
+   "does": "finds out how the second half was made from the first"
+  },
+  "signs": {
+   "claim": "transfer",
+   "does": "sorts letters and things by fold and half turn"
+  },
+  "border": {
+   "claim": "produce",
+   "does": "makes three borders from one motif"
+  },
+  "break": {
+   "claim": "explain",
+   "does": "breaks a rule once and explains why it is seen"
+  }
+ },
+ "errors": {
+  "takes-a-turn-for-a-mirror": {
+   "looks": "takes a half turn for a mirror",
+   "suggests": "both turn left and right around; the turn also puts the top at the bottom",
+   "next": "follow one corner square: did it stay in its row?"
+  },
+  "takes-a-mirror-for-a-slide": {
+   "looks": "takes a flipped piece for a slid one",
+   "suggests": "the same number of squares in the same rows looks alike",
+   "next": "read the first row of both halves from left to right"
+  },
+  "overlooks-a-change": {
+   "looks": "calls a changed piece an exact one",
+   "suggests": "one square is easy to overlook",
+   "next": "compare the halves row by row"
+  },
+  "finds-no-rule": {
+   "looks": "sees no rule where there is one",
+   "suggests": "may have tried one motion only",
+   "next": "try all three: read it straight, backward, and upside down"
+  },
+  "forgets-the-turn": {
+   "looks": "finds the fold and forgets the half turn",
+   "suggests": "may stop at the first test",
+   "next": "turn the page upside down and look again"
+  },
+  "forgets-the-fold": {
+   "looks": "finds the turn and forgets the fold",
+   "suggests": "may stop at the first test",
+   "next": "try a line down the middle and one across"
+  },
+  "misses-a-slide": {
+   "looks": "calls a slide a flip or a turn",
+   "suggests": "this piece is neither flipped nor turned. It only moved over.",
+   "next": "Read the first row of both halves from left to right."
+  },
+  "sees-a-motion-that-fails": {
+   "looks": "finds a fold or turn in a thing that has none",
+   "suggests": "it nearly works, but one part ends up in the wrong place or faces the wrong way.",
+   "next": "Name one part and say where it lands."
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-was-the-second-half-made",
+   "can": "motion",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "motion",
+    "groups": {
+     "m": "flipped, like a mirror",
+     "t": "turned halfway around",
+     "s": "slid, without flip or turn",
+     "n": "none of these three"
+    },
+    "items": [
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LDDDDL, LDDDDL, LLDDLL",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDLDDL, LDLLDL, LDDLDL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DLLDLL, DLDDLD, LLLLLL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LLLLDL, DLLLLD, DDDDDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLDDLL, DLDDLD, DDLLDD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DLLDDD, LLDDLL, DDDLLD",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LDLLDL, LDLLDL, DLLDLL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDLLDL, LDDDLL, DDLLDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DDDDDD, LLDDLL, LDLLDL",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDLLL, LDLLDL, LLLDDL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LLDLLD, LDLLDL, DDDDDD",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DLLDLL, DLLDLL, LDLDDL",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDDL, LLLLLL, DDDDDD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDLLLD, LDLLDL, DLLLDL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDLDD, LLLLLL, DDDDDD",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DLLDLL, LLLLLL, LDDDDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: LLDDLL, LDDDDL, DLLLLD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLLDLD, LLDDLL, DLDLLL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLLLLL, DDDDDD, LDDLDD",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDDL, LDLLDL, DLDDDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DDDDDD, DDLLDD, LLLLLL",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DDLDDD, LLLLLL, DDDLDD",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDDLDD, LDDLDD, LDLLDL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DDDDDD, DLLLDD, DDLLDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DLLLLD, LDLLDL, DDDDDD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLLLDD, LDDDDL, DDLLLL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDDDDD, LLLLLL, DLLDLL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DDLLDD, LDLLDD, LDLLDL",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DLDDLD, DLLLLD, DDLLDD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDLLL, DDDDDD, LLLDDL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLDLLD, DLLDLL, LDDLDD",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDDLDL, LDDDLL, LDLDDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLLLLL, LDDDDL, DDLLDD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DLLLLL, LDDDDL, LLLLLD",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDLLDL, DDLDDL, DDLDDL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDLLLL, LDDLDD, LDDLDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DDDDDD, LLDDLL, DLLLLD",
+      "g": "m",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-mirror-for-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDDLL, DDDDDD, LLDDDL",
+      "g": "t",
+      "e": {
+       "m": "takes-a-turn-for-a-mirror",
+       "s": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DLDDLD, DDLDDL, LDLLDL",
+      "g": "s",
+      "e": {
+       "m": "misses-a-slide",
+       "t": "misses-a-slide",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDLL, DDLLDD, LLDDDD",
+      "g": "n",
+      "e": {
+       "m": "overlooks-a-change",
+       "t": "overlooks-a-change",
+       "s": "overlooks-a-change"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-turn-both-or-neither",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "signs",
+    "groups": {
+     "f": "only a fold",
+     "t": "only a turn",
+     "b": "a fold and a turn",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "the letter A",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "the letter E",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the word MUM",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the word TOT",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "an arrow that points up",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a heart",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a plain key hole: a round hole above a slit",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a butterfly with matching wings",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a wine glass, drawn from the side",
+      "g": "f",
+      "e": {
+       "t": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "the letter S",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "the letter Z",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the word NOON",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the word SWIMS",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a toy pinwheel with four blades that all bend the same way",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a fan with three slanted blades",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "three arrows that chase each other in a triangle",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a playing-card king whose lower half is the upper half turned around",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "two commas in a circle, head to tail",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-mirror",
+       "b": "takes-a-turn-for-a-mirror",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "the letter X",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "the letter H",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the word OXO",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a plus sign",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a square floor tile, all one color",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a snow crystal with six equal arms",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a wheel with eight straight spokes",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a daisy with twelve equal petals",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      }
+     },
+     {
+      "t": "a rectangle",
+      "g": "b",
+      "e": {
+       "f": "forgets-the-turn",
+       "t": "forgets-the-fold",
+       "n": "finds-no-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the letter F",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      }
+     },
+     {
+      "t": "the letter R",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      }
+     },
+     {
+      "t": "the word POP",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "a mitten",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "a question mark",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      }
+     },
+     {
+      "t": "a teapot from the side: spout left, handle right",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "a musical note: one oval, one stem, one flag",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      }
+     },
+     {
+      "t": "a snail shell from the side",
+      "g": "n",
+      "e": {
+       "f": "sees-a-motion-that-fails",
+       "t": "sees-a-motion-that-fails",
+       "b": "sees-a-motion-that-fails"
+      },
+      "w": "w35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-motif-three-borders",
+   "can": "border",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a flag on a pole",
+      "w": "on a letter to a friend"
+     },
+     {
+      "m": "a bird that looks to one side",
+      "w": "around a page of a recipe"
+     },
+     {
+      "m": "a foot with five toes",
+      "w": "along the edge of a poster"
+     },
+     {
+      "m": "a boat with its sail on one side",
+      "w": "on a paper bag"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, a small piece of cardboard torn or cut to trace",
+   "setup": "your motif: {m}, about 1 inch tall. The border is {w}.",
+   "ask": "check first: your motif must not fold or turn onto itself, or the three borders look alike | border one, slide: draw it five times, always the same way round | border two, mirror: every second one is flipped | border three, turn: every second one is turned upside down, a half turn | say for each border what the motion does to left and to top | choose one for {w} and give a reason | without sight: press the cardboard piece into a row of soft dough or cloth folds and feel which way each one points",
+   "watch": [
+    {
+     "see": "borders two and three look the same",
+     "means": "your motif has a mirror line of its own",
+     "next": "add something on one side only, such as a dot"
+    },
+    {
+     "see": "the border wobbles",
+     "means": "that is the hand, not the rule",
+     "next": "draw a base line first"
+    },
+    {
+     "see": "you flipped where you wanted to turn",
+     "means": "the two are easy to mix up",
+     "next": "keep a finger on the top of the piece: after a half turn it points down, after a side flip it still points up"
+    }
+   ],
+   "safety": "if you cut cardboard: blunt scissors, sitting down"
+  },
+  {
+   "id": "one-planned-break",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a mirror front of a house",
+      "b": "one window with its light on"
+     },
+     {
+      "k": "a row of nine equal fish",
+      "b": "one that swims the other way"
+     },
+     {
+      "k": "a ring of eight equal leaves",
+      "b": "one leaf missing"
+     },
+     {
+      "k": "a cloth of diamonds in even rows",
+      "b": "one row that shifts by half a diamond"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your order: {k}. The break: {b}.",
+   "ask": "draw the order first, without any break; keep it strict | draw it again with the one break | now a third time with six breaks of different kinds | show the three to somebody, or look at them again tomorrow | which break is easy to name, and why is none of the six easy to name? | embroiderers of the Kuba people in Congo often interrupt a line where a viewer expects it to go on; write one sentence: what might a maker want with a break like yours?",
+   "watch": [
+    {
+     "see": "nobody notices the break",
+     "means": "the order may be loose already, or the break small",
+     "next": "make the rest stricter before you make the break bigger"
+    },
+    {
+     "see": "they think it is a mistake",
+     "means": "a break does not say by itself that it was meant",
+     "next": "keep all other parts very exact, or repeat the break once at a chosen place"
+    },
+    {
+     "see": "you say what the Kuba makers meant",
+     "means": "the cloth alone does not tell us",
+     "next": "write “might”, and look for a source where makers or their families speak"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fold and quarter turn as tests for a whole picture": "balance-symmetrical-asymmetrical-radial",
+  "mending one square": "symmetry-asymmetry-and-radial-balance",
+  "flip and slide at once (glide)": "told on the page in one sentence, not scored",
+  "emblems with one bent-arm cross": "a turn without a mirror, but a sign of hatred in much of the world; never shown",
+  "whether a broken symmetry is more beautiful": "taste"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rotational_symmetry",
+  "https://en.wikipedia.org/wiki/Kuba_textiles",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5937629/fullTextXML",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://math.hws.edu/eck/math110_s08/symmetries (summary only)"
+ ],
+ "lines": {
+  "motion": "The field is 6 squares wide. How was the right half made from the left half?",
+  "motion.m": "Each row of the right half is the row of the left half, read backward. No row changed its height.",
+  "motion.t": "The top row of the left half, read backward, is the bottom row of the right half.",
+  "motion.s": "Each row of the right half reads exactly like the row beside it.",
+  "motion.n": "No flip, half turn or slide gives this piece.",
+  "motion.w4": "It is nearly the flipped piece, but one square in the first row of the right half is different.",
+  "motion.w8": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w12": "It is nearly the slid piece, but one square in the third row of the right half is different.",
+  "motion.w16": "It is nearly the slid piece, but one square in the third row of the right half is different.",
+  "motion.w20": "It is nearly the flipped piece, but one square in the third row of the right half is different.",
+  "motion.w24": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w28": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w32": "It is nearly the turned piece, but one square in the second row of the right half is different.",
+  "motion.w36": "It is nearly the slid piece, but one square in the first row of the right half is different.",
+  "motion.w40": "It is nearly the turned piece, but one square in the third row of the right half is different.",
+  "signs": "Take the letters as plain printed capitals. Which motion leaves the sign or thing unchanged? A turn may be a half turn or a smaller one.",
+  "signs.f": "It has a mirror line. Upside down it looks different.",
+  "signs.t": "Turned part of the way around it looks the same. No line gives mirror halves.",
+  "signs.b": "It has a mirror line, and it also looks the same after part of a turn.",
+  "signs.n": "No line gives mirror halves, and only a full turn brings it back.",
+  "signs.w2": "The line runs across: top and bottom mirror each other. Upside down the arms point the other way.",
+  "signs.w3": "The line runs through the U. Upside down, M looks like W.",
+  "signs.w10": "Turn it halfway: S again. A mirror would make it face the other way.",
+  "signs.w11": "Halfway around it is Z again. A mirror turns its slanted line the other way.",
+  "signs.w12": "Halfway around it reads NOON again. In a mirror each N would be the wrong way round.",
+  "signs.w13": "Halfway around, M becomes W and the word reads SWIMS again.",
+  "signs.w14": "In a mirror the blades would bend the other way.",
+  "signs.w16": "In a mirror they would run the other way.",
+  "signs.w20": "It folds down the middle and across. Halfway around it is H again.",
+  "signs.w21": "It folds through the X, and halfway around it reads OXO again.",
+  "signs.w27": "It folds two ways, down and across, and a half turn leaves it as it was.",
+  "signs.w30": "Backward it reads POP, but a mirror also turns each P around.",
+  "signs.w31": "The thumb is on one side only.",
+  "signs.w33": "Spout and handle are different things.",
+  "signs.w35": "A spiral has no mirror line, and it winds inward, so no turn brings it back."
+ }
+}

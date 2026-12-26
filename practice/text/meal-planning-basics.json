@@ -1,0 +1,203 @@
+{
+ "title": "Planning meals",
+ "intro": "You are learning to plan dinners from the days, the shelf and how long food keeps.",
+ "errors": {
+  "plans-an-ideal-week": {
+   "means": "You may have matched the dinner to a week with more time or less than this one.",
+   "next": "Ask yourself: who is home, and how much time is there that day?"
+  },
+  "fresh-food-too-late": {
+   "means": "The days that fresh food keeps may have slipped past you.",
+   "next": "Write the last day beside each fresh food."
+  },
+  "counts-wrong": {
+   "means": "Several numbers are easy to mix up.",
+   "next": "Write what one person needs, then multiply."
+  },
+  "rule-over-people": {
+   "means": "A plan can feel like a promise.",
+   "next": "Ask yourself: which dinner can move without spoiling?"
+  },
+  "buys-before-looking": {
+   "means": "You may have thought of new shopping before looking at what keeps.",
+   "next": "Ask yourself: is all of it in the cupboard or the freezer?"
+  }
+ },
+ "tasks": {
+  "which-evening": {
+   "title": "Which evening?",
+   "about": "This checks that you can match dinners to the evenings of a week."
+  },
+  "repair-the-week": {
+   "title": "Repair the week",
+   "about": "This checks that you can find what is wrong with a plan and change it."
+  },
+  "five-dinners": {
+   "title": "Five dinners",
+   "materials": "Paper with five boxes and a pencil",
+   "setup": "The family:\n{home}",
+   "say": "Plan five dinners.\nUse one food in two of them.\nWrite a time beside each.\nLeave one evening open.\nThe made-up shelf has rice, oil, onions and one can of beans. Look at it, then write what is bought.\nCompare with this answer:\n{key}\nWho cooks, and what can you do?",
+   "watch": [
+    {
+     "see": "If all five evenings are full and new:",
+     "means": "One surprise breaks the plan.",
+     "next": "Leave one open."
+    },
+    {
+     "see": "If fresh fish or poultry stands on day four:",
+     "means": "It keeps 1 to 2 days.",
+     "next": "Move it forward or write freeze."
+    },
+    {
+     "see": "If two dinners share a cabbage, a pot of beans or a roast:",
+     "means": "That is planning.",
+     "next": "Draw a line between them."
+    },
+    {
+     "see": "If you wrote good or bad beside a food:",
+     "means": "A plan needs no grades.",
+     "next": "Write quick, slow, keeps, spoils."
+    },
+    {
+     "see": "If someone goes without a meal in your plan:",
+     "means": "Every day has its meals.",
+     "next": "Add what that person eats and when."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade. Nobody writes down or counts what people at home eat.",
+   "values": {
+    "Shopping on Sunday. Tuesday and Thursday everybody comes home at 7 p.m. One person eats no meat.": "Shopping on Sunday. Tuesday and Thursday everybody comes home at 7 p.m. One person eats no meat.",
+    "quick dishes on Tuesday and Thursday; fresh fish or poultry at most on Monday; beans, eggs or tofu for all, or a base that everyone tops": "Quick dishes on Tuesday and Thursday.\nFresh fish or poultry at most on Monday.\nBeans, eggs or tofu for all, or a base that everyone tops.",
+    "Shopping on Saturday. One hot plate, no oven. Eight people.": "Shopping on Saturday. One hot plate, no oven. Eight people.",
+    "one-pot dishes; scale each recipe; dry beans, rice, lentils, cabbage; two open evenings": "One-pot dishes.\nScale each recipe.\nDry beans, rice, lentils, cabbage.\nTwo open evenings.",
+    "Food bank on Wednesday, little money before that. A toddler and a grandmother live there.": "Food bank on Wednesday, little money before that. A toddler and a grandmother live there.",
+    "Monday and Tuesday from the shelf; three open days; soft dishes; no hard round pieces for the toddler": "Monday and Tuesday from the shelf.\nThree open days.\nSoft dishes.\nNo hard round pieces for the toddler.",
+    "Shopping on Friday. One parent works nights and eats at 3 p.m. One guest is allergic to milk.": "Shopping on Friday. One parent works nights and eats at 3 p.m. One guest is allergic to milk.",
+    "dishes that can be warmed once, in the cold within 2 hours, 1 hour if it is hotter than 90°F; the milk-free guest’s dish marked at the top": "Dishes that can be warmed once, and go into the cold within 2 hours, 1 hour if it is hotter than 90°F.\nThe milk-free guest’s dish marked at the top."
+   }
+  },
+  "plan-b": {
+   "title": "Plan B",
+   "materials": "Paper and a pencil",
+   "setup": "The plan:\n{plan}\nWhat happens:\n{happens}",
+   "say": "What has to be used now?\nWhat can wait, and how long?\nWrite the new order.\nWrite one sentence to the family that explains it calmly.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you kept the old order at any price:",
+     "means": "The plan serves the people.",
+     "next": "Ask which food spoils first."
+    },
+    {
+     "see": "If the freezer solved it:",
+     "means": "Then it was in time.",
+     "next": "Write the day on the pack."
+    },
+    {
+     "see": "If you threw everything out:",
+     "means": "Look at each food by itself.",
+     "next": "Which one keeps for weeks?"
+    },
+    {
+     "see": "If your new order is written with reasons:",
+     "means": "Everybody can follow it.",
+     "next": "Say it in one breath."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "Monday fish, Tuesday bean tacos, Wednesday chicken stew (chicken bought Sunday, raw)": "Monday fish, Tuesday bean tacos, Wednesday chicken stew (chicken bought Sunday, raw).",
+    "on Monday the power fails from 4 p.m. to 6 p.m.": "On Monday the power fails from 4 p.m. to 6 p.m.",
+    "2 hours with the door shut are fine; fish today or tomorrow; the chicken would reach day three: cook it by Tuesday or freeze it now": "2 hours with the door shut are fine.\nFish today or tomorrow.\nThe chicken would reach day three: cook it by Tuesday or freeze it now.",
+    "Monday curry, Tuesday curry from the box, Wednesday soup": "Monday curry, Tuesday curry from the box, Wednesday soup.",
+    "on Monday six cousins come to dinner": "On Monday six cousins come to dinner.",
+    "the curry will be gone; Tuesday needs a dish from the shelf; add rice or bread today": "The curry will be gone.\nTuesday needs a dish from the shelf.\nAdd rice or bread today.",
+    "Thursday pizza, Friday leftovers, Saturday beans": "Thursday pizza, Friday leftovers, Saturday beans.",
+    "on Thursday nobody is hungry before 9 p.m.": "On Thursday nobody is hungry before 9 p.m.",
+    "small dinner; the dough can wait in the cold until Friday; beans keep for weeks": "Small dinner.\nThe dough can wait in the cold until Friday.\nBeans keep for weeks.",
+    "on Tuesday everybody comes home late": "On Tuesday everybody comes home late.",
+    "eggs today; the turkey was bought Sunday: freeze it today or cook it late tonight": "Eggs today.\nThe turkey was bought Sunday: freeze it today or cook it late tonight.",
+    "Monday lentils, Tuesday ground turkey (bought Sunday, raw), Wednesday eggs": "Monday lentils, Tuesday ground turkey (bought Sunday, raw), Wednesday eggs."
+   }
+  }
+ },
+ "lines": {
+  "eve": "The family shops on Sunday; which evening fits this dinner best? Tap one. Then tap the check mark.",
+  "eve.e": "It is quick, or it uses raw fish, poultry or ground meat within 1 to 2 days.",
+  "eve.m": "It takes long, and its food keeps until then.",
+  "eve.l": "All of it comes from cans, the freezer or the dry shelf.",
+  "eve.w1": "Raw ground meat keeps 1 to 2 days.",
+  "eve.w2": "Raw shellfish keeps 1 to 2 days.",
+  "eve.w3": "Raw poultry keeps 1 to 2 days.",
+  "eve.w4": "Raw ground meat keeps 1 to 2 days.",
+  "eve.w5": "Mussels are eaten within a day or two.",
+  "eve.w6": "Raw fish keeps 1 to 2 days.",
+  "eve.w7": "Raw roasts keep 3 to 5 days.",
+  "eve.w8": "Raw roasts keep 3 to 5 days.",
+  "eve.w9": "Chops keep 3 to 5 days; spinach would not last until Saturday.",
+  "eve.w10": "Spinach would be tired by Saturday.",
+  "eve.w11": "It needs time and hands; the herbs do not last until Saturday.",
+  "eve.w12": "Roasts keep 3 to 5 days.",
+  "eve.w13": "A short evening is not enough, and the eggplant is past its best on Saturday.",
+  "rep.i1": "What is the best change? Tap one. Then tap the check mark.",
+  "rep.i1.why": "Raw fish keeps 1 to 2 days in the cold.",
+  "rep.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "rep.i2.why": "Swap it with a free day, or cook it the day before.",
+  "rep.i3": "What will happen? Tap one. Then tap the check mark.",
+  "rep.i3.why": "Dishes that share food use up what is bought.",
+  "rep.i4": "Which step was missing? Tap one. Then tap the check mark.",
+  "rep.i4.why": "First look, then plan, then list.",
+  "rep.i5": "How many cans? Tap one. Then tap the check mark.",
+  "rep.i5.why": "10 ÷ 4 = 2½, and 2½ × 2 = 5.",
+  "rep.i6": "What does one bowl cost? Tap one. Then tap the check mark.",
+  "rep.i6.why": "12 ÷ 4 = 3.",
+  "rep.i7": "What is the cost of all five? Tap one. Then tap the check mark.",
+  "rep.i7.why": "11 + 8 + 6 + 14 + 6 = 45.",
+  "rep.i8": "What is left for each of the others? Tap one. Then tap the check mark.",
+  "rep.i8.why": "50 − 24 = 26, and 26 ÷ 3 is about 8.67.",
+  "rep.i9": "What do you change? Tap one. Then tap the check mark.",
+  "rep.i9.why": "Cooked food keeps 3 to 4 days in the cold.",
+  "rep.i10": "What now? Tap one. Then tap the check mark.",
+  "rep.i10.why": "A plan is a help; beans can wait.",
+  "rep.i11": "What would you plan for them? Tap one. Then tap the check mark.",
+  "rep.i11.why": "Bread, hummus and salad, or soup out of the freezer, is a real dinner.",
+  "rep.i12": "Where does that belong? Tap one. Then tap the check mark.",
+  "rep.i12.why": "Then every dish is chosen to be safe for all.",
+  "rep.i13": "What makes a good plan? Tap one. Then tap the check mark.",
+  "rep.i13.why": "Stews, noodles, rice with vegetables, soups: whole kitchens work that way.",
+  "rep.i14": "What does the plan need? Tap one. Then tap the check mark.",
+  "rep.i14.why": "The order of the week follows how long food keeps.",
+  "rep.i15": "How can one plan? Tap one. Then tap the check mark.",
+  "rep.i15.why": "Look into the bag, then fill the open days; many families plan like this.",
+  "rep.i16": "Which plan uses it twice? Tap one. Then tap the check mark.",
+  "rep.i16.why": "Cooked meat keeps 3 to 4 days, in shallow boxes in the cold.",
+  "rep.i17": "What is a fair answer? Tap one. Then tap the check mark.",
+  "rep.i17.why": "One open evening catches everything that was too much.",
+  "rep.i18": "Which step helps? Tap one. Then tap the check mark.",
+  "rep.i18.why": "People like to eat what they helped to choose.",
+  "rep.i19": "Is that a mistake? Tap one. Then tap the check mark.",
+  "rep.i19.why": "Every day has its meals; the plan may cover them with a short list.",
+  "rep.i20": "How much is right? Tap one. Then tap the check mark.",
+  "rep.i20.why": "8 ÷ 5 × 2 = 3⅕; you multiply, you do not add.",
+  "rep.i21": "What is a sensible plan? Tap one. Then tap the check mark.",
+  "rep.i21.why": "Raw ground meat keeps 1 to 2 days in the cold; frozen it stays safe.",
+  "rep.i22": "Is the big pack still the cheap one? Tap one. Then tap the check mark.",
+  "rep.i22.why": "You pay for what you throw out as well.",
+  "rep.i23": "Which plan was the better one? Tap one. Then tap the check mark.",
+  "rep.i23.why": "Soup, toast and rice are a plan too.",
+  "eve.wx1": "It needs a long evening, and the mushrooms would not stay fresh until Saturday.",
+  "rep.i24": "Does it last until then? Tap one. Then tap the check mark.",
+  "rep.i24.why": "Cooked food keeps 3 to 4 days in the cold. It goes in within 2 hours, 1 hour if it is hotter than 90°F.",
+  "rep.i25": "How many potatoes is that? Tap one. Then tap the check mark.",
+  "rep.i25.why": "9 ÷ 6 = 1½ for each person, and 4 × 1½ = 6.",
+  "rep.i26": "Which step was missing? Tap one. Then tap the check mark.",
+  "rep.i26.why": "Thawing in the refrigerator takes about a day. A plan needs a line for it too.",
+  "rep.i27": "Which one is cheaper per pound? Tap one. Then tap the check mark.",
+  "rep.i27.why": "6 ÷ 4 = 1.50 and 10 ÷ 8 = 1.25. White rice does not spoil soon, so the big bag is no risk.",
+  "rep.i28": "What is a friendly way out? Tap one. Then tap the check mark.",
+  "rep.i28.why": "People eat with more joy when a plan makes room for them.",
+  "rep.i29": "What can Saturday do for Sunday? Tap one. Then tap the check mark.",
+  "rep.i29.why": "One round of work gives two dinners. The second one only has to be heated until it steams all through.",
+  "rep.i30": "What would a better list say? Tap one. Then tap the check mark.",
+  "rep.i30.why": "A list helps when it names the thing and the amount."
+ }
+}

@@ -1,0 +1,849 @@
+{
+ "topic": "modern-cooking-appliances",
+ "learner": "self",
+ "understand": {
+  "heat": "pressure and slow cooker: wet heat, no crust; air fryer: dry moving air; microwave: warms the water in food, unevenly",
+  "pressure": "electric ones cook at about 9 to 11 psi; not above the line, half for beans and rice; vent free; lid only when the pin is down; a grown-up opens",
+  "slow": "thawed food, half to two thirds full, lid on, somebody at home; no leftovers warmed in it, no dry kidney beans; power out while nobody was home: throw out",
+  "micro": "cover, stir, wait, 165°F (74°C) for leftovers; no metal, no eggs in shells, no closed jars; water can boil up suddenly; not with a damaged door",
+  "air": "one layer; chicken 165°F (74°C); free space around it",
+  "time": "heating up and letting off steam belong to the time"
+ },
+ "can": {
+  "machine": {
+   "claim": "recognize",
+   "does": "matches dish and machine by the kind of heat"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "judges a described use and says what to do"
+  },
+  "time": {
+   "claim": "produce",
+   "does": "works out the whole time of two ways"
+  },
+  "leaflet": {
+   "claim": "explain",
+   "does": "writes a short leaflet for one machine"
+  }
+ },
+ "errors": {
+  "pressure-forgotten": {
+   "looks": "opens or fills a pressure cooker like a normal pot",
+   "suggests": "it looks like a pot with a lid",
+   "next": "ask: is the pin down, is it below the line?"
+  },
+  "microwave-surprise": {
+   "looks": "trusts a microwave to heat evenly",
+   "suggests": "the plate is hot",
+   "next": "ask: stirred, waited, measured?"
+  },
+  "slow-is-safe-anyhow": {
+   "looks": "forgets the cold hours in a slow cooker",
+   "suggests": "it cooks all day, so it must be done",
+   "next": "ask: thawed? lid on? power on the whole time?"
+  },
+  "fits-everything": {
+   "looks": "uses one machine for all foods",
+   "suggests": "the box promises everything",
+   "next": "ask: dry heat or wet heat, and how much time?"
+  },
+  "leaves-it-alone": {
+   "looks": "leaves heat without a person",
+   "suggests": "it switches itself off",
+   "next": "ask: who is in the house and hears it?"
+  },
+  "time-not-whole": {
+   "looks": "counts only the minutes on the display",
+   "suggests": "the packet says 8 minutes",
+   "next": "add heating up and letting off steam"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-machine",
+   "can": "machine",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "mac",
+    "groups": {
+     "p": "electric pressure cooker",
+     "s": "slow cooker",
+     "a": "air fryer",
+     "m": "microwave"
+    },
+    "items": [
+     {
+      "t": "Dried chickpeas, soaked, for tonight; it is five o’clock.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Tough beef for a stew in about an hour in all.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "A whole pot of brown rice in less time than on the stove.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Broth from bones in about two hours, not a whole day.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Split pea soup in half an hour.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Oxtail, soft by seven, begun at five.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Lentils and barley, soft, with little gas for the stove.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "A stew that starts at nine, eaten at five; Grandfather is at home all day.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Thawed pork shoulder that may take eight hours.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Chili kept hot at 140°F or more for guests who come one by one.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Tomato sauce that thickens gently through the whole afternoon.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Chicken thighs, thawed, in sauce, six hours on low, someone in the house.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Spiced apple drink that stays warm for a winter party.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Cabbage and beans from a can, slowly, from noon to six.",
+      "g": "s",
+      "e": {
+       "p": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Frozen fries for two, crisp.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Pizza from yesterday with a crisp base again.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Breaded fish sticks, brown on all sides.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Chickpeas from a can as a crunchy snack.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Six chicken wings with crackling skin.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "A small tray of brussels sprouts with dark edges.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "Spring rolls, brushed with a little oil.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "One bowl of soup from the refrigerator, stirred twice.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "A cup of frozen peas, two minutes.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "One potato, pierced with a fork, for a quick lunch.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "Butter that should be soft for a cake.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "Leftover rice for one, with a spoon of water and a cover.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "Thawing ground beef that is cooked right after it.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A mug of milk for cocoa, stirred before drinking.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "Dried black beans, soaked, soft in under an hour.",
+      "g": "p",
+      "e": {
+       "s": "fits-everything",
+       "a": "fits-everything",
+       "m": "fits-everything"
+      }
+     },
+     {
+      "t": "One cup of cooked vegetables, covered, hot in two minutes.",
+      "g": "m",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "a": "fits-everything"
+      }
+     },
+     {
+      "t": "Breaded cauliflower bites, crisp all around.",
+      "g": "a",
+      "e": {
+       "p": "fits-everything",
+       "s": "fits-everything",
+       "m": "fits-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-all-right",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "iar",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The pressure cooker beeps. The pin is still up.",
+      "a": "waits until the pin has dropped",
+      "no": {
+       "turns the lid with more strength": "pressure-forgotten",
+       "holds it under cold water at once": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The lid opens although steam is still hissing.",
+      "a": "stay back and tell a grown-up",
+      "no": {
+       "press it down with a towel": "pressure-forgotten",
+       "look in to see what is wrong": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pressure cooker is filled to the rim with beans.",
+      "a": "half full",
+      "no": {
+       "completely full": "pressure-forgotten",
+       "up to the lid, not above": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The packet says: 8 minutes under pressure. Dinner is in 10 minutes.",
+      "a": "no, heating up takes time too",
+      "no": {
+       "yes, two minutes are left over": "time-not-whole",
+       "yes, if the lid is opened at once": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The steam vent points at a cupboard and a wall socket.",
+      "a": "a free place, steam into the room",
+      "no": {
+       "a towel over the vent": "pressure-forgotten",
+       "a place under the cupboard": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Frozen chicken goes into the slow cooker.",
+      "a": "no, it warms up too slowly",
+      "no": {
+       "yes, it has eight hours for it": "slow-is-safe-anyhow",
+       "yes, if the lid stays shut": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Raw kidney beans, soaked, eight hours on low.",
+      "a": "the poison in them stays",
+      "no": {
+       "they will be too soft to eat": "slow-is-safe-anyhow",
+       "nothing, eight hours are enough": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Power went out while everybody was at work. The slow cooker is on again now.",
+      "a": "throw it out",
+      "no": {
+       "let it cook two hours longer": "slow-is-safe-anyhow",
+       "eat it, the light is on": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The lid of the slow cooker is lifted every half hour to look.",
+      "a": "heat, and so time",
+      "no": {
+       "nothing, it is glass": "slow-is-safe-anyhow",
+       "only a little of the smell": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A lunch box: chicken and rice, 2 minutes in the microwave, steam at the edge.",
+      "a": "stir, wait, measure the middle",
+      "no": {
+       "yes, steam means 165°F": "microwave-surprise",
+       "yes, two minutes are always right": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Water in a smooth cup is heated for three minutes. It does not bubble.",
+      "a": "it can boil up all at once",
+      "no": {
+       "it has lost all its heat": "microwave-surprise",
+       "none, no bubbles, no heat": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Foil and a spoon are in the microwave.",
+      "a": "sparks, even a fire",
+      "no": {
+       "the food gets hot sooner": "microwave-surprise",
+       "the spoon keeps it even": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fire is in the microwave.",
+      "a": "door shut; out, and shout for a grown-up",
+      "no": {
+       "door open, so that the smoke can leave": "microwave-surprise",
+       "a cup of water into it": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An egg in its shell is heated in the microwave.",
+      "a": "it can burst in your face",
+      "no": {
+       "it is done like a boiled one": "microwave-surprise",
+       "the shell turns soft": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The door of the microwave does not close well.",
+      "a": "nobody uses it",
+      "no": {
+       "hold it shut with a hand": "microwave-surprise",
+       "use it, but only for a minute": "microwave-surprise"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The air fryer basket is packed to the top. Fries are pale.",
+      "a": "room for the air",
+      "no": {
+       "a cup of water in it": "fits-everything",
+       "a lid on the basket": "fits-everything"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Chicken in the air fryer is dark brown after 12 minutes.",
+      "a": "only 165°F in the middle tells",
+      "no": {
+       "yes, brown is done": "fits-everything",
+       "yes, 12 minutes is the rule": "time-not-whole"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An air fryer is on a plastic tray under a shelf.",
+      "a": "hot air has no way out",
+      "no": {
+       "it needs a wet cloth below": "fits-everything",
+       "it is too far from the sink": "leaves-it-alone"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“An air fryer fries.”",
+      "a": "it bakes with a strong wind",
+      "no": {
+       "it holds hidden oil in the wall": "fits-everything",
+       "it boils food in steam": "fits-everything"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cake and a crisp potato crust are planned in a slow cooker.",
+      "a": "soft: the air in it is wet",
+      "no": {
+       "crisp after eight hours": "fits-everything",
+       "burned black in an hour": "fits-everything"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A rice cooker switches to warm. Nobody eats until tomorrow.",
+      "a": "flat boxes, into the cold",
+      "no": {
+       "leave it on warm all night": "slow-is-safe-anyhow",
+       "switch it off, lid on": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three machines are plugged into one extension cord.",
+      "a": "“One heater per wall socket.”",
+      "no": {
+       "“Put a rug over the cord.”": "leaves-it-alone",
+       "“Take a thinner cord.”": "leaves-it-alone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cord hangs over the edge, and a toddler is in the room.",
+      "a": "a pull, and hot food falls",
+      "no": {
+       "the cord gets dirty on the floor": "leaves-it-alone",
+       "the machine uses more power": "leaves-it-alone"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family thinks about buying one machine. They have a pot, a pan and little space.",
+      "a": "what do you cook most often?",
+      "no": {
+       "which one has the most buttons?": "fits-everything",
+       "which one do the neighbors have?": "fits-everything"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A used pressure cooker from a flea market, no leaflet, a cracked ring.",
+      "a": "no: ring, recall and leaflet first",
+      "no": {
+       "yes, it only holds steam": "pressure-forgotten",
+       "yes, with tape on the ring": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A slow cooker recipe takes 8 hours on low. Dinner is at 6 p.m.",
+      "a": "at 10 a.m., with someone at home",
+      "no": {
+       "at 2 p.m., it will hurry": "time-not-whole",
+       "at 6 a.m.": "time-not-whole"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Cold leftovers are to be warmed in a slow cooker on low.",
+      "a": "no, it warms too slowly",
+      "no": {
+       "yes, low heat is kind to food": "slow-is-safe-anyhow",
+       "yes, with the lid off": "slow-is-safe-anyhow"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pressure cooker has finished. Someone wants to open the vent with a bare hand.",
+      "a": "steam shoots out and burns the hand",
+      "no": {
+       "the food gets cold": "pressure-forgotten",
+       "the machine loses its number": "pressure-forgotten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Fish sticks need 10 minutes in an air fryer that holds 8. There are 24.",
+      "a": "30 minutes, for there are three rounds",
+      "no": {
+       "10 minutes, all of them go in at once": "fits-everything",
+       "24 minutes": "time-not-whole"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A plastic tub from the shop has no word on it about the microwave.",
+      "a": "a dish marked for the microwave",
+      "no": {
+       "the tub, but only for a short time": "microwave-surprise",
+       "a metal bowl, for it cannot melt": "microwave-surprise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "time-from-start-to-plate",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "chickpeas for hummus: stove 75 min; pressure: 15 min to heat up, 15 min under pressure, 15 min to let off",
+      "key": "stove 75, pressure 45: 30 minutes saved"
+     },
+     {
+      "dish": "beef stew: stove 2 h 15 min; pressure: 15 min to heat up, 35 min, 20 min to let off",
+      "key": "stove 135, pressure 70: 65 minutes saved"
+     },
+     {
+      "dish": "white rice: stove 5 min to boil, 17 min; pressure: 8 min to heat up, 4 min, 10 min to let off",
+      "key": "stove 22, pressure 22: nothing saved"
+     },
+     {
+      "dish": "fries for two: oven 15 min to heat, 25 min; air fryer 3 min to heat, 15 min",
+      "key": "oven 40, air fryer 18: 22 minutes saved; for six people the small basket needs three rounds: 3 + 45 = 48"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish}",
+   "ask": "draw two bars, one for each way, with every part in it | how much is saved? | when is it worth it, when not? | write what a grown-up does: lid, steam, basket | compare: {key} | what would change for twelve people?",
+   "watch": [
+    {
+     "see": "If you took only the minutes on the display",
+     "means": "The machine also heats up and cools down.",
+     "next": "Add both ends to the bar."
+    },
+    {
+     "see": "If the machine saves nothing",
+     "means": "That is a real result.",
+     "next": "Say when it still helps, for example no watching of a flame."
+    },
+    {
+     "see": "If your bars are honest",
+     "means": "You could advise a neighbor.",
+     "next": "Write one sentence without praise or blame."
+    },
+    {
+     "see": "If you want to test it yourself",
+     "means": "Steam under pressure burns badly.",
+     "next": "Watch from the table and note the times."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "leaflet-for-the-house",
+   "can": "leaflet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mach": "electric pressure cooker",
+      "key": "line inside, half for beans; ring clean; vent free; lid only when the pin is down; hand and face away; a grown-up opens"
+     },
+     {
+      "mach": "slow cooker",
+      "key": "thawed food; half to two thirds full; lid on; somebody at home; no warming up of leftovers in it; no dry kidney beans"
+     },
+     {
+      "mach": "microwave",
+      "key": "cover, stir, wait, measure 165°F; no metal, no eggs in shells, no closed jars; water can boil up late; no broken door"
+     },
+     {
+      "mach": "air fryer",
+      "key": "one layer; shake; 165°F for chicken; free space behind; basket and tray are hot; unplug and let it cool before cleaning"
+     }
+    ]
+   },
+   "materials": "a sheet folded into four, a pencil",
+   "setup": "the machine: {mach}",
+   "ask": "page 1: what it does, in one sentence | page 2: three foods it is good for, one it is not | page 3: four safety lines, each with its reason | page 4: who does what: grown-up, you | compare: {key}",
+   "watch": [
+    {
+     "see": "If a rule stands there without a reason",
+     "means": "People forget it.",
+     "next": "Add because."
+    },
+    {
+     "see": "If the leaflet says be careful",
+     "means": "Nobody knows what to do.",
+     "next": "Write the exact act."
+    },
+    {
+     "see": "If someone who never saw the machine understands it",
+     "means": "It is good.",
+     "next": "Hang it near the machine."
+    },
+    {
+     "see": "If your name is beside lid or basket",
+     "means": "Hot steam and metal burn at once.",
+     "next": "Write a grown-up’s name there."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "opening, frying, lifting baskets": "steam and hot metal: a grown-up does it",
+  "air fryer against deep fryer, health claims": "advertising",
+  "brand names and prices": "they change"
+ },
+ "lines": {
+  "mac": "which machine suits this plan best?",
+  "mac.p": "wet heat above the normal boiling point: tough and dry food gets soft in less time",
+  "mac.s": "wet, gentle heat for many hours with somebody at home",
+  "mac.a": "a small oven with a strong fan: dry heat, brown and crisp",
+  "mac.m": "it warms small amounts of food with water in it, quickly",
+  "mac.w1": "thawed this way it has to be cooked at once",
+  "iar.i1": "what does the grown-up do?",
+  "iar.i1.why": "under pressure a lid can fly off, and the food sprays out boiling hot",
+  "iar.i2": "what do you do?",
+  "iar.i2.why": "the cooker is not used any more; the maker’s number and recall lists help",
+  "iar.i3": "what is the limit for beans?",
+  "iar.i3.why": "beans foam and swell and can block the vent; for other food the line inside counts",
+  "iar.i4": "will it work?",
+  "iar.i4.why": "10 to 20 minutes to build pressure, and then some to let it off",
+  "iar.i5": "what is better?",
+  "iar.i5.why": "steam burns skin and spoils wood; nobody covers the vent",
+  "iar.i6": "good idea?",
+  "iar.i6.why": "it would stay for hours in the zone in which germs grow",
+  "iar.i7": "what is wrong?",
+  "iar.i7.why": "the heat is too low; use canned ones, or a grown-up boils them hard on the stove for 30 minutes first",
+  "iar.i8": "what about the stew?",
+  "iar.i8.why": "nobody knows how long it stood warm",
+  "iar.i9": "what does it cost?",
+  "iar.i9.why": "each time it needs long to get hot again",
+  "iar.i10": "is it hot enough?",
+  "iar.i10.why": "the middle can be cold; leftovers need 165°F (74°C)",
+  "iar.i11": "what is the danger?",
+  "iar.i11.why": "let it stand, put in a wooden stick first, and never heat it longer than the maker says",
+  "iar.i12": "what may happen?",
+  "iar.i12.why": "metal stays out unless the maker allows it",
+  "iar.i13": "what is right?",
+  "iar.i13.why": "closed in, it often goes out. The grown-up switches it off if that is safe. If it goes on burning, everyone gets out and calls 911 from outside",
+  "iar.i14": "what happens?",
+  "iar.i14.why": "steam inside has no way out; the same goes for unpierced potatoes and closed jars",
+  "iar.i15": "what now?",
+  "iar.i15.why": "the FDA says: not with a damaged door, hinge or seal",
+  "iar.i16": "what was missing?",
+  "iar.i16.why": "one layer, shaken halfway; the basket is hot",
+  "iar.i17": "is it done?",
+  "iar.i17.why": "dry heat browns early",
+  "iar.i18": "what is wrong?",
+  "iar.i18.why": "a firm, heat-proof place with room behind it, away from curtains and walls",
+  "iar.i19": "what is true?",
+  "iar.i19.why": "that is why wet batter drips off and dry crumbs work",
+  "iar.i20": "what will the crust be like?",
+  "iar.i20.why": "browning needs dry, strong heat; the same is true for a pressure cooker",
+  "iar.i21": "what is right?",
+  "iar.i21.why": "cooked rice goes into the cold within 1 hour if you can, 2 at most",
+  "iar.i22": "what do you say?",
+  "iar.i22.why": "cords get hot and can start a fire",
+  "iar.i23": "what is the danger?",
+  "iar.i23.why": "many bad burns of small children happen in this way",
+  "iar.i24": "what do you ask first?",
+  "iar.i24.why": "none of them is a must; pot, pan and lid do all of it, only slower",
+  "iar.i25": "what is a good answer?",
+  "iar.i25.why": "a new ring and the leaflet can often be had from the maker; recall lists are free to read",
+  "iar.i26": "When does it start at the latest?",
+  "iar.i26.why": "8 hours before 6 p.m. is 10 a.m.",
+  "iar.i27": "Is that a good way?",
+  "iar.i27.why": "Leftovers have to reach 165°F (74°C) soon. The slow cooker leaves them warm for too long. A grown-up uses the stove or the microwave.",
+  "iar.i28": "What is the danger?",
+  "iar.i28.why": "A grown-up lets the steam off as the leaflet says, with hand and face away.",
+  "iar.i29": "How long do all rounds take?",
+  "iar.i29.why": "24 ÷ 8 = 3 rounds, and 3 × 10 = 30.",
+  "iar.i30": "What does the grown-up use?",
+  "iar.i30.why": "Some plastic melts or warps when hot, and metal can spark."
+ },
+ "sources": [
+  "https://cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Gourmia-Pressure-Cookers-Due-to-Serious-Burn-Hazard-Multiple-Burn-Injuries-Reported-Majority-Sold-at-Best-Buy",
+  "https://extension.umaine.edu/food-health/2022/03/31/tips-for-cooking-with-electric-pressure-cookers/",
+  "https://hgic.clemson.edu/factsheet/slow-cooker-food-safety/",
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+  "https://food.unl.edu/free-resources/newsletters/food-safety-tips-electric-air-fryers",
+  "https://extension.msstate.edu/publications/nutrition-and-wellness-all-about-air-fryers",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "pressure of 9 to 11 psi: Idaho extension (summary only)",
+  "cooking times: typical values, partly made up for practice"
+ ]
+}

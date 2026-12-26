@@ -1,0 +1,165 @@
+{
+ "title": "Journeys to the underworld",
+ "intro": "You are learning about old stories in which a living person goes to the land of the dead and comes back. You will ask why, and what the journey holds.",
+ "errors": {
+  "picks-reason-l": {
+   "means": "The traveler may want a person or a thing, not an answer.",
+   "next": "Look for a question. What does the traveler have in the end?"
+  },
+  "picks-reason-b": {
+   "means": "The traveler may only want to speak with somebody.",
+   "next": "Look for “come with me” or “give back”."
+  },
+  "picks-reason-t": {
+   "means": "Nobody may have given an order, and no thing may be needed.",
+   "next": "Ask who gave an order. Look for a thing to carry up."
+  },
+  "picks-partof-g": {
+   "means": "This figure may not be helping.",
+   "next": "Look for “this way”."
+  },
+  "picks-partof-w": {
+   "means": "The traveler may not be stopped here.",
+   "next": "Look for a gate, a dog or a “halt”."
+  },
+  "picks-partof-p": {
+   "means": "The traveler may not lose or give anything here.",
+   "next": "Look for something handed over."
+  },
+  "picks-partof-r": {
+   "means": "Nothing may be forbidden or required here.",
+   "next": "Look for “do not” or “only if”."
+  }
+ },
+ "tasks": {
+  "why-go-down": {
+   "title": "Why go down?",
+   "about": "This checks that you can say why somebody goes to the land of the dead in a story."
+  },
+  "which-part": {
+   "title": "Which part?",
+   "about": "This checks that you can name guide, guard, price and rule in a scene."
+  },
+  "a-rule-and-a-reason": {
+   "title": "A rule and a reason",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{w}.",
+   "say": "The one who meets the visitor: {g}. A made-up traveler comes with one question. Write it down. Invent a rule of the place and the reason for it. Write 120 to 150 words in which the rule becomes hard to keep. The traveler goes home at the end. Answer in your story: {q}",
+   "watch": [
+    {
+     "see": "If the rule could stand anywhere:",
+     "means": "It is not yet a rule of this place.",
+     "next": "Ask what the place has to protect."
+    },
+    {
+     "see": "If the traveler wants to stay:",
+     "means": "Then it is another story.",
+     "next": "Let somebody above call, and let the traveler hear it."
+    },
+    {
+     "see": "If the place turns dark and cruel:",
+     "means": "It need not be so. In many old stories the land is only gray and quiet.",
+     "next": "Leave the cruel things out and write what the traveler misses from above."
+    }
+   ],
+   "safety": "This story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life."
+  },
+  "why-did-he-turn": {
+   "title": "Why did he turn?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Orpheus may lead Eurydice up if he does not look back. He looks back, and she is gone. One telling:\n{v}",
+   "say": "One reading: {a}.\nAnother reading: {b}.\nFor each, find a word in this telling. Choose the stronger one and give your reason in three sentences. Write a sentence for somebody who sees it the other way. What would the story lose if Orpheus did not turn?",
+   "watch": [
+    {
+     "see": "If you say that Orpheus was stupid:",
+     "means": "Then the story is over quickly.",
+     "next": "Ask what you would have to hear in order to turn round."
+    },
+    {
+     "see": "If your reason is not in this telling:",
+     "means": "It may be from another one, or from a film.",
+     "next": "Write where you have it from."
+    },
+    {
+     "see": "If the story makes you sad:",
+     "means": "It has made people sad for 2,000 years.",
+     "next": "Stop when you like, or go on with the last question."
+    }
+   ],
+   "safety": "This story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life."
+  }
+ },
+ "lines": {
+  "reason": "Why does somebody go down to the land of the dead here?",
+  "reason.l": "An answer is wanted.",
+  "reason.b": "A person who has died is to return.",
+  "reason.t": "Somebody has ordered it, or a thing is needed.",
+  "reason.w1": "He wants advice for the voyage.",
+  "reason.w2": "He comes back with a picture of the future.",
+  "reason.w3": "He rides for an answer.",
+  "reason.w4": "Words are something to know, not a thing to carry.",
+  "reason.w5": "Only the dead witness knows.",
+  "reason.w6": "One question, one answer.",
+  "reason.w7": "She looks for counsel.",
+  "reason.w8": "The verse is knowledge.",
+  "reason.w9": "He wants to hear what was left unsaid.",
+  "reason.w10": "She needs his knowledge.",
+  "reason.w11": "He wants to lead her up.",
+  "reason.w12": "The gods want Baldr back.",
+  "reason.w13": "In this story it works.",
+  "reason.w14": "The lamp is for his return.",
+  "reason.w15": "She wants him back at her table.",
+  "reason.w16": "The teacher should return.",
+  "reason.w17": "He asks for his friend’s return.",
+  "reason.w18": "The second seat is for the one who is missed.",
+  "reason.w19": "She calls him to come with her.",
+  "reason.w20": "They want to pull him up.",
+  "reason.w21": "It is the last of his labors.",
+  "reason.w22": "One of the four tasks.",
+  "reason.w23": "A thing is to be fetched.",
+  "reason.w24": "He is a messenger with an order.",
+  "reason.w25": "The task is to return a thing.",
+  "reason.w26": "He fetches fire.",
+  "reason.w27": "The work is her test.",
+  "reason.w28": "A stone, because of a bet.",
+  "reason.w29": "They are after the bell.",
+  "reason.w30": "A thing on a list of errands.",
+  "partof": "Which part of the journey does this scene show?",
+  "partof.g": "Somebody shows or knows the way.",
+  "partof.w": "Somebody or something bars the way.",
+  "partof.p": "Something must be given.",
+  "partof.r": "Something must or must not be done.",
+  "partof.w1": "She knows the way down.",
+  "partof.w2": "He is the one who leads.",
+  "partof.w3": "She describes the way.",
+  "partof.w4": "It leads them on.",
+  "partof.w5": "He knows the place.",
+  "partof.w6": "She has marked the road.",
+  "partof.w7": "He takes over the lead.",
+  "partof.w8": "It gives her the directions.",
+  "partof.w9": "The dog lets nobody pass.",
+  "partof.w10": "She keeps the bridge.",
+  "partof.w11": "He bars every gate.",
+  "partof.w12": "The river itself bars the way.",
+  "partof.w13": "He will not let the living in.",
+  "partof.w14": "They block the stairs.",
+  "partof.w15": "The gate keeps the living out.",
+  "partof.w16": "He stops the traveler.",
+  "partof.w17": "The crossing must be paid for.",
+  "partof.w18": "It is the gift that she claims.",
+  "partof.w19": "He gives before he may ask.",
+  "partof.w20": "She pays gate by gate.",
+  "partof.w21": "He gives his voice.",
+  "partof.w22": "A memory is the payment.",
+  "partof.w23": "The braid is given.",
+  "partof.w24": "She pays with years.",
+  "partof.w25": "Orpheus gets this condition.",
+  "partof.w26": "Something is forbidden to her.",
+  "partof.w27": "A “do not” for the visit.",
+  "partof.w28": "Time is limited by a condition.",
+  "partof.w29": "It lays down with whom one may speak.",
+  "partof.w30": "The return hangs on a condition.",
+  "partof.w31": "A law over the door.",
+  "partof.w32": "It says how one has to go."
+ }
+}

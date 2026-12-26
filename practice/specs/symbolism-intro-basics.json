@@ -52,6 +52,11 @@
    "looks": "chooses a place that speaks against the reading",
    "suggests": "may have heard only the feeling",
    "next": "read the reading and the place one after the other: do they agree?"
+  },
+  "misses-the-return": {
+   "looks": "misses that the thing comes back",
+   "suggests": "may have passed over how often it comes back, since it looks like a small thing",
+   "next": "count: in how many scenes is it there?"
   }
  },
  "tasks": [
@@ -490,7 +495,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w13"
      },
@@ -499,7 +504,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w14"
      },
@@ -508,7 +513,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w15"
      },
@@ -517,7 +522,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w16"
      },
@@ -526,7 +531,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w17"
      },
@@ -535,7 +540,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w18"
      },
@@ -544,7 +549,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w19"
      },
@@ -553,7 +558,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w20"
      },
@@ -562,7 +567,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w21"
      },
@@ -571,7 +576,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w22"
      },
@@ -580,7 +585,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w23"
      },
@@ -589,7 +594,7 @@
       "g": "y",
       "e": {
        "x": "often-is-enough",
-       "z": "often-is-enough"
+       "z": "misses-the-return"
       },
       "w": "w24"
      },

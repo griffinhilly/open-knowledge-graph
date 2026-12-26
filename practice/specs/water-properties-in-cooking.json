@@ -59,6 +59,11 @@
    "looks": "thinks that equal heat means equal cooking",
    "suggests": "one number seems enough",
    "next": "ask how big the pieces are and how much water there is"
+  },
+  "mixes-up-the-properties": {
+   "looks": "names another of the three properties",
+   "suggests": "may know what happens, but not which property of water explains it",
+   "next": "ask: is it about steady heat, about drying, or about something mixed into the water?"
   }
  },
  "tasks": [
@@ -84,8 +89,8 @@
       "t": "Eggs take as long in a wild boil as in a calm one.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r1"
      },
@@ -93,8 +98,8 @@
       "t": "A cook turns the burner down once the pot boils, and nothing slows down.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r2"
      },
@@ -102,8 +107,8 @@
       "t": "A sauce over a pot of boiling water does not scorch.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r3"
      },
@@ -111,8 +116,8 @@
       "t": "The thermometer in the soup climbs to 212°F and stops.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r4"
      },
@@ -120,8 +125,8 @@
       "t": "On a high mountain potatoes need longer.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r5"
      },
@@ -129,8 +134,8 @@
       "t": "Food in boiling water never turns brown.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r6"
      },
@@ -138,8 +143,8 @@
       "t": "A pot that has boiled dry burns within minutes.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r7"
      },
@@ -147,8 +152,8 @@
       "t": "Cook’s notes: 5 minutes of boiling, 212°F; 20 minutes, 212°F.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r8"
      },
@@ -156,8 +161,8 @@
       "t": "A pressure cooker cooks faster.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r9"
      },
@@ -165,8 +170,8 @@
       "t": "A chef checks a thermometer in boiling water.",
       "g": "b",
       "e": {
-       "s": "forgets-steam-takes-heat",
-       "d": "dissolved-is-gone"
+       "s": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r10"
      },
@@ -174,8 +179,8 @@
       "t": "Wet tofu stays pale in the hot pan for minutes.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r11"
      },
@@ -183,8 +188,8 @@
       "t": "Sweat cools a runner.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r12"
      },
@@ -192,8 +197,8 @@
       "t": "Blowing over soup cools it.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r13"
      },
@@ -201,8 +206,8 @@
       "t": "Rinsed potatoes do not get crisp in the oven.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r14"
      },
@@ -210,8 +215,8 @@
       "t": "A wet cloth round a jug keeps the milk cool on a dry day.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r15"
      },
@@ -219,8 +224,8 @@
       "t": "The crust of bread browns only when its surface has dried.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r16"
      },
@@ -228,8 +233,8 @@
       "t": "The hiss stops, and then the onions begin to brown.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r17"
      },
@@ -237,8 +242,8 @@
       "t": "Uncovered soup cools faster than covered soup.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r18"
      },
@@ -246,8 +251,8 @@
       "t": "Dry hands feel warmer than wet ones in the same wind.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r19"
      },
@@ -255,8 +260,8 @@
       "t": "Fries go in dry, so the oil does not cool so much.",
       "g": "s",
       "e": {
-       "b": "more-heat-is-hotter",
-       "d": "dissolved-is-gone"
+       "b": "mixes-up-the-properties",
+       "d": "mixes-up-the-properties"
       },
       "w": "r20"
      },
@@ -264,8 +269,8 @@
       "t": "The potatoes taste salty to the middle.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r21"
      },
@@ -273,8 +278,8 @@
       "t": "Tea colors the whole cup without a spoon.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r22"
      },
@@ -282,8 +287,8 @@
       "t": "Boiled beets turn their water red.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r23"
      },
@@ -291,8 +296,8 @@
       "t": "Soup is less salty after more water goes in.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r24"
      },
@@ -300,8 +305,8 @@
       "t": "The kettle has a white crust inside.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r25"
      },
@@ -309,8 +314,8 @@
       "t": "Sugar goes out of sight in lemonade.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r26"
      },
@@ -318,8 +323,8 @@
       "t": "Boiled kale can lose some of its vitamin C to the water.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r27"
      },
@@ -327,8 +332,8 @@
       "t": "Bones and vegetables turn water into broth.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r28"
      },
@@ -336,8 +341,8 @@
       "t": "Soaking salty olives makes them milder.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r29"
      },
@@ -345,8 +350,8 @@
       "t": "Seawater dries up in a dish, and crystals lie there.",
       "g": "d",
       "e": {
-       "b": "more-heat-is-hotter",
-       "s": "forgets-steam-takes-heat"
+       "b": "mixes-up-the-properties",
+       "s": "mixes-up-the-properties"
       },
       "w": "r30"
      }

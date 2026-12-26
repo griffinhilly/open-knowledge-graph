@@ -1,0 +1,752 @@
+{
+ "topic": "linear-perspective-1-and-2-point",
+ "learner": "self",
+ "understand": {
+  "rule": "edges that are parallel in the real world run to one common vanishing point, unless they are parallel to the picture; then they stay parallel in the drawing",
+  "level": "the points of all level edges lie on the horizon line, at eye height; edges that rise or fall have points above or below it",
+  "one": "one point: a face of the box is parallel to the picture; only the edges that go straight back run together",
+  "two": "two points: the box is turned, only its uprights are parallel to the picture; both sets of level edges run to points of their own",
+  "more": "each differently turned box on the same floor has its own pair of points, all on one horizon line",
+  "near": "points close together belong to an eye close to the paper; seen from farther away the box looks stretched",
+  "choice": "one or two is a question of how the thing is turned, not of quality"
+ },
+ "can": {
+  "edge": {
+   "claim": "recognize",
+   "does": "says for an edge in the world what it does in the drawing"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses the system, counts points and finds what does not fit"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "draws one box with one and with two points on one horizon line"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the points and eye height in a photo"
+  }
+ },
+ "errors": {
+  "every-edge-runs-to-a-point": {
+   "looks": "lets uprights or facing edges run to a point",
+   "suggests": "may think that all lines must meet",
+   "next": "ask: does this edge go away from me at all?"
+  },
+  "forgets-the-edge-that-runs-back": {
+   "looks": "keeps a receding edge level or upright",
+   "suggests": "may draw what is known: the edges are parallel",
+   "next": "ask which end of the edge is farther away"
+  },
+  "puts-every-point-on-the-line": {
+   "looks": "puts the point of a sloping edge on the horizon line",
+   "suggests": "may have learned the rule without the word level",
+   "next": "ask: would a ball roll on this edge?"
+  },
+  "mixes-one-and-two": {
+   "looks": "chooses the wrong number of points",
+   "suggests": "may count the walls and not ask how the box is turned",
+   "next": "ask: is one face turned flat toward me?"
+  },
+  "gives-each-thing-its-own-eye": {
+   "looks": "gives things in one picture different horizon lines",
+   "suggests": "may draw each thing by itself",
+   "next": "ask: how many eyes look at this picture?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-this-edge-run",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "groups": {
+     "h": "runs to a point on the horizon line",
+     "u": "stays upright",
+     "l": "stays level",
+     "s": "runs to a point above or below the line"
+    },
+    "items": [
+     {
+      "t": "a rail of a flat railroad track that runs straight away, seen from a bridge above it",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the top edge of a side wall in a hallway, seen from its end",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the gutter of a house whose corner points at you, on the left side",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the gutter of a house whose corner points at you, on the right side",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the edge of a table that points straight at your chest, tabletop level",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "a painted line on a gym floor that runs straight away from you",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the long edge of a box on the floor, turned a little away from you",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the bottom line of a long wall that runs off to the right into the distance",
+      "g": "h",
+      "e": {
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "the corner of a house that points at you",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a flagpole beside a level road",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the left edge of a door, open or shut",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the leg of a table far away",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a lamppost at the end of a street",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the edge where two walls of a room meet",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the side of a window in a wall that runs away from you",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a plumb line, a weight that hangs on a string",
+      "g": "u",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "l": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the top edge of a wall that faces you squarely",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the front edge of a step, when you stand right before the stairs",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a railroad tie that lies across the track, seen from a bridge above it",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the lower edge of the back wall, seen from the other end of the hallway",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a shelf on the wall straight ahead of you",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the front edge of a table that you face squarely",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the crossbar of a goal, when you stand on its center line and look at the net",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "a line painted across a gym floor, right before your feet",
+      "g": "l",
+      "e": {
+       "h": "every-edge-runs-to-a-point",
+       "u": "wrong-group",
+       "s": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "t": "the edge of a ramp that leads up and away from you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "the handrail of stairs that climb straight away from you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "a road that runs steeply down ahead of you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "the slanting edge of a roof that rises away from you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "the edge of a slide that falls away from you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "a cable that runs up from your feet to a far tower",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "the side of an open trapdoor that leans up and away from you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "t": "the edge of a ladder that leans against a wall in front of you",
+      "g": "s",
+      "e": {
+       "h": "puts-every-point-on-the-line",
+       "u": "forgets-the-edge-that-runs-back",
+       "l": "forgets-the-edge-that-runs-back"
+      },
+      "w": "w1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-two-or-more",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "choose",
+    "items": [
+     {
+      "id": "i1",
+      "a": "one",
+      "no": {
+       "two": "mixes-one-and-two",
+       "four": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "two",
+      "no": {
+       "one": "mixes-one-and-two",
+       "three": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "four",
+      "no": {
+       "two": "mixes-one-and-two",
+       "one": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two boxes on one level floor, each turned another way.",
+      "a": "all on one level line",
+      "no": {
+       "on two lines, one for each box": "gives-each-thing-its-own-eye",
+       "anywhere on the page": "puts-every-point-on-the-line"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "They stay upright.",
+      "no": {
+       "They run to the center point.": "every-edge-runs-to-a-point",
+       "They lean outward.": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“A house is drawn with two points. A window in its wall is seen straight on, so it gets one point.”",
+      "a": "If the wall is turned, its window is turned too.",
+      "no": {
+       "A window always needs three points.": "mixes-one-and-two",
+       "Windows have no edges that run back.": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "to a point of its own on the horizon line",
+      "no": {
+       "to the same point as the wall": "mixes-one-and-two",
+       "to a point above the horizon line": "puts-every-point-on-the-line"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "straight above the point of the street",
+      "no": {
+       "at the same point as the street": "puts-every-point-on-the-line",
+       "below the point of the street": "puts-every-point-on-the-line"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "It comes down.",
+      "no": {
+       "It stays at the same windows.": "gives-each-thing-its-own-eye",
+       "It goes up.": "gives-each-thing-its-own-eye"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "all on the horizon line",
+      "no": {
+       "lower for those farther away": "gives-each-thing-its-own-eye",
+       "higher for those farther away": "gives-each-thing-its-own-eye"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "This person is shorter, or sits.",
+      "no": {
+       "This person is much farther away.": "gives-each-thing-its-own-eye",
+       "This person is nearer.": "gives-each-thing-its-own-eye"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In a drawing the edges of a table run to a point at the top of the page. The edges of the room run to a point in the middle. Table and floor are level.",
+      "a": "The table and the room are seen from two eye heights.",
+      "no": {
+       "The table needs two points at the top.": "gives-each-thing-its-own-eye",
+       "Rooms and tables may not be together in one drawing.": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "60 cm",
+      "no": {
+       "30 cm": "mixes-one-and-two",
+       "15 cm": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "17.3 cm to one side, 52 cm to the other",
+      "no": {
+       "30 cm to both sides": "mixes-one-and-two",
+       "both on the same side": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "one that is about 5 cm from the paper",
+      "no": {
+       "one that is about 5 meters away": "mixes-one-and-two",
+       "none, for the lines are wrong": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "It moves off, farther and farther.",
+      "no": {
+       "It moves over to the first point.": "mixes-one-and-two",
+       "It stays where it is.": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "a street corner that points at you",
+      "no": {
+       "a hallway seen from its end": "mixes-one-and-two",
+       "a straight railroad track, seen from a bridge above it": "mixes-one-and-two"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "It uses another system.",
+      "no": {
+       "Its painter forgot the point.": "every-edge-runs-to-a-point",
+       "Its painter stood too near.": "gives-each-thing-its-own-eye"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "the uprights",
+      "no": {
+       "the level ones on the left": "forgets-the-edge-that-runs-back",
+       "the level ones on top": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "Now they run together too.",
+      "no": {
+       "They stay upright as before.": "forgets-the-edge-that-runs-back",
+       "They become level.": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Parallel lines never meet, so it is wrong to draw rails that meet.”",
+      "a": "The drawing shows how rails look, not how they are.",
+      "no": {
+       "Rails are not really parallel.": "forgets-the-edge-that-runs-back",
+       "The rails do meet, but too far away to see.": "every-edge-runs-to-a-point"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "still on the horizon line",
+      "no": {
+       "above the horizon line, with the box": "gives-each-thing-its-own-eye",
+       "nowhere, for it has lost its point": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "its underside",
+      "no": {
+       "its top, since it is so high up": "gives-each-thing-its-own-eye",
+       "no other side at all": "forgets-the-edge-that-runs-back"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "three",
+      "no": {
+       "one": "mixes-one-and-two",
+       "two": "mixes-one-and-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-box",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "above both boxes, so that their tops show"
+     },
+     {
+      "h": "below both boxes, as if they floated above you"
+     },
+     {
+      "h": "right through the middle of both boxes"
+     }
+    ]
+   },
+   "materials": "paper, wide side at the bottom | pencil | ruler",
+   "setup": "draw a level line across the sheet: the horizon line. it lies {h}",
+   "ask": "box one: a square that faces you; mark one point on the line; run light lines from the corners to it; close the back | box two, beside it: begin with the nearest upright; mark two points on the same line, as far out as the sheet allows; run light lines from top and bottom to both; close the sides | write 1, 2 or none on each edge: to which point does it run? | check with the ruler: lengthen each receding edge; does it hit its point? | say in one sentence when you choose which way",
+   "watch": [
+    {
+     "see": "the uprights of box two lean",
+     "means": "they have no point",
+     "next": "draw them parallel to the side of the sheet"
+    },
+    {
+     "see": "box two bulges like a ship’s bow",
+     "means": "the points are close together",
+     "next": "lay a second sheet beside the first and move a point out"
+    },
+    {
+     "see": "the two boxes have two lines",
+     "means": "then two eyes look at one picture",
+     "next": "lengthen the edges of both until they meet one line"
+    },
+    {
+     "see": "the far edges are guessed",
+     "means": "the depth of a box is your choice here",
+     "next": "only a grid or a measure can fix it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "photo-to-points",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a street"
+     },
+     {
+      "k": "a room or a hallway"
+     },
+     {
+      "k": "a building seen at a corner"
+     }
+    ]
+   },
+   "materials": "a printed photo that you may draw on, or a careful sketch of it | pencil | long ruler or a straight strip of paper | extra paper",
+   "setup": "your photo: {k}",
+   "ask": "mark edges that are level in the real world and run away from the camera | lengthen them with the ruler, also beyond the photo | where do those of one direction meet? | join two such points, or draw a level line through the one you have: how high was the camera? | find a person or a door on the same ground: does your answer fit? | look for one edge that must not run to this line, and say why",
+   "watch": [
+    {
+     "see": "the lines miss each other by a little",
+     "means": "lenses bend and pencils slip",
+     "next": "take the longest edges and use the middle of the crossings"
+    },
+    {
+     "see": "a roof edge runs to a point above the line",
+     "means": "right if it climbs",
+     "next": "mark it with an s for sloping"
+    },
+    {
+     "see": "the uprights run together",
+     "means": "the camera was tilted up or down",
+     "next": "then a third point belongs to them"
+    },
+    {
+     "see": "camera height comes out as 30 feet",
+     "means": "perhaps it was held from a window",
+     "next": "look what is seen from above"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "depth of tiles": "perspective-grid-construction",
+  "rooms": "perspective-in-interior-spaces",
+  "first drawings with one or two points": "one-point-perspective, two-point-perspective"
+ },
+ "sources": [
+  "https://gutenberg.org/files/20165/20165-h/20165-h.htm",
+  "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+  "computed by script: vanishing points at distance times tangent"
+ ],
+ "lines": {
+  "edge": "you look straight ahead, and the paper stands upright before you. what does this edge do in the drawing?",
+  "edge.h": "the edge is level and goes away from you",
+  "edge.u": "an upright edge is parallel to the paper",
+  "edge.l": "the edge runs from left to right, parallel to the paper",
+  "edge.s": "the edge goes away from you and also climbs or falls",
+  "edge.w1": "the ladder rises and goes away from you at the same time",
+  "choose.i1": "you stand in the middle of a long hallway and look at its far end. how many points do its edges run to?",
+  "choose.i1.why": "the far wall faces you; only the edges that go straight back run together",
+  "choose.i2": "a box lies on a table with one corner turned toward you. its level edges run to how many points?",
+  "choose.i2.why": "no face looks straight at you; the left edges run to one point, the right edges to another",
+  "choose.i3": "two boxes lie on one floor. each is turned another way, and neither faces you squarely. how many points for all their level edges?",
+  "choose.i3.why": "each box has two directions of its own; four directions give four points",
+  "choose.i4": "Together the two boxes have four vanishing points. Where do those four points lie?",
+  "choose.i4.why": "all edges are level, and one eye looks at them, so there is one horizon line",
+  "choose.i5": "a box is turned so that one side faces you squarely. what do the left and right edges of this side do?",
+  "choose.i5.why": "the side is parallel to the paper, so it keeps its form",
+  "choose.i6": "what is wrong with this textbook line?",
+  "choose.i6.why": "the window lies in the wall; its level edges run to the point of that wall",
+  "choose.i7": "a door in a turned wall stands half open. where does the top edge of the door run?",
+  "choose.i7.why": "the edge is level, so its point is on the line; its direction differs from that of the wall",
+  "choose.i8": "a ramp climbs straight away from you on a flat street. where is the point of its side edges?",
+  "choose.i8.why": "same direction on the map, but climbing: so the point moves up",
+  "choose.i9": "you squat to draw the street. what happens to the horizon line on the houses?",
+  "choose.i9.why": "it lies at the height of your eyes, and they are lower now",
+  "choose.i10": "people of your height stand on a flat beach, near and far. your eyes are at the height of theirs. where are their eyes in the drawing?",
+  "choose.i10.why": "whatever is as high as your eyes falls on the line, at every distance; only the feet move",
+  "choose.i11": "Many people stand on a flat beach, and most have their eyes on the horizon line. One person has the eyes far below it. What follows?",
+  "choose.i11.why": "distance does not move the eyes off the line; only height does",
+  "choose.i12": "what is wrong here?",
+  "choose.i12.why": "level edges have their points at one height, that of the eye",
+  "choose.i13": "your eye is 30 cm from the paper. a box is turned by half a right angle. how far apart are its two points?",
+  "choose.i13.why": "each point lies 30 cm from the middle, one to the left and one to the right",
+  "choose.i14": "your eye is 30 cm from the paper. a box is turned a little, 30 degrees one way and 60 the other. where are its points?",
+  "choose.i14.why": "they are not equally far away unless the box is turned exactly halfway",
+  "choose.i15": "both points were drawn only 10 cm apart, and the box looks wildly stretched. for which eye would it look right?",
+  "choose.i15.why": "the drawing is right for a very near eye; nobody looks from there, so set the points farther apart",
+  "choose.i16": "the box is turned little by little until one side faces you squarely. what happens to the second point?",
+  "choose.i16.why": "at last its edges are parallel to the paper and have no point: two points have become one",
+  "choose.i17": "which scene is no case for one point only?",
+  "choose.i17.why": "both streets run away from the corner, each to its own point",
+  "choose.i18": "an old scroll shows a house whose slanting edges stay parallel and never meet. what is the best remark?",
+  "choose.i18.why": "parallel slanting edges have been used on purpose for centuries; near and far things keep their size, which suits a long scroll",
+  "choose.i19": "which edges of a box have no point, whether you use one point or two?",
+  "choose.i19.why": "as long as the paper stands upright, the uprights are parallel to it",
+  "choose.i20": "you tilt your head and paper back to draw a tower from its foot. what changes for the uprights?",
+  "choose.i20.why": "they are no longer parallel to the paper; a third point appears",
+  "choose.i21": "what is wrong with this reason?",
+  "choose.i21.why": "on the ground they keep their distance; in the view the gap gets smaller and smaller",
+  "choose.i22": "a box faces you squarely. it is lifted straight up above your eyes. where is its vanishing point now?",
+  "choose.i22.why": "its edges are still level and run back; only the box has moved, not your eyes",
+  "choose.i23": "the box hangs above the horizon line. which side of it do you see besides the front?",
+  "choose.i23.why": "it is higher than your eyes, so you look at it from below",
+  "choose.i24": "a square table faces you, and a square rug lies turned on the floor. how many points do you need for both?",
+  "choose.i24.why": "one for the table edges that run back, and two for the rug"
+ }
+}

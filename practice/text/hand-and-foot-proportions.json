@@ -1,0 +1,178 @@
+{
+ "title": "Proportions of hands and feet",
+ "intro": "You are learning to check the size of a drawn hand and foot. You also learn to build each one from a big shape first.",
+ "errors": {
+  "too-small": {
+   "means": "You may be calling a fitting size too large, perhaps because you are used to small drawn hands.",
+   "next": "Compare it with the face from chin to hairline."
+  },
+  "too-large": {
+   "means": "You may be calling a fitting size too small, perhaps by comparing the hand with the whole head.",
+   "next": "Remember that the hand goes from chin to hairline, not to the top of the head."
+  },
+  "straight-row": {
+   "means": "You may be putting knuckles or tips in a straight row, like a rake.",
+   "next": "Look at the curve of your own finger tips."
+  },
+  "details-first": {
+   "means": "You may be beginning with nails and wrinkles, because details are fun to draw.",
+   "next": "Draw the mitten first, then the fingers."
+  },
+  "takes-average-for-law": {
+   "means": "You may not have compared the two numbers, or you may be taking an average for a rule.",
+   "next": "Write the two lengths side by side, and remember that real people differ."
+  }
+ },
+ "tasks": {
+  "does-the-size-fit": {
+   "title": "Does the size fit?",
+   "about": "This checks that you can compare a hand or foot with the guide."
+  },
+  "lengths-and-wrong-steps": {
+   "title": "Lengths and wrong steps",
+   "about": "This checks that you can work out lengths and mend a drawing or a plan."
+  },
+  "from-mitten-to-hand": {
+   "title": "From mitten to hand",
+   "materials": "pencil, paper, ruler; your own hand or, if you like, a glove filled with paper or a picture of a statue",
+   "setup": "The pose is {p}.",
+   "say": "1. Draw with one hand and look at the other.\n2. Draw the palm as a flat box, the fingers as one mitten shape, the thumb as a low wedge.\n3. Check size. On a flat hand seen from the back, are finger part and palm part equally long? For a fist or a mug, compare with your own hand by eye.\n4. Curve the knuckles and split the mitten.\n5. Look: {c}\n6. Add two or three nails and folds.\n7. Compare three lengths with a paper strip. Which is most off?\n8. Tomorrow, draw it from memory and compare.",
+   "watch": [
+    {
+     "see": "If the fingers are too short:",
+     "means": "This is a very common slip.",
+     "next": "Measure from the knuckle, not from the skin between the fingers."
+    },
+    {
+     "see": "If all fingers point straight up:",
+     "means": "The fan shape was forgotten.",
+     "next": "Draw their middle lines down to the wrist."
+    },
+    {
+     "see": "If there are many wrinkles but the hand does not hold together:",
+     "means": "Details came too early.",
+     "next": "Begin a new mitten in one minute."
+    },
+    {
+     "see": "If your hand does not fit the guide:",
+     "means": "Hands differ, and the guide is an average.",
+     "next": "Draw your hand as it is."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse your own hand only, or a glove. Nobody measures or comments on another person’s face or body. You need no photos of real people. There is no ideal: averages are only a place to start."
+  },
+  "a-wedge-becomes-a-shoe": {
+   "title": "A wedge becomes a shoe",
+   "materials": "an empty shoe, pencil, paper, ruler",
+   "setup": "An empty shoe: {s}, seen {v}.",
+   "say": "1. Set the shoe on newspaper on the table or floor.\n2. Hold the pencil at arm’s length. How many times does height go into length?\n3. Draw a box like that. Cut a wedge from it, high at the heel.\n4. Add the sole, then the ankle opening.\n5. Measure your drawing. Is it the same number?\n6. Now add laces or straps, seams and one shadow.\n7. Draw a clothed leg. Guides often make a head a bit lower than the foot is long.\n8. Cover the laces or straps. Is it still this shoe?",
+   "watch": [
+    {
+     "see": "If the number of times is different:",
+     "means": "The arm was bent while measuring, or the box was guessed.",
+     "next": "Stretch the arm and measure again."
+    },
+    {
+     "see": "If the shoe stands on its toes:",
+     "means": "The sole is not on one line.",
+     "next": "Rule the ground line first."
+    },
+    {
+     "see": "If the laces are perfect but the form is not:",
+     "means": "The laces came too early.",
+     "next": "Trace the wedge and begin again."
+    },
+    {
+     "see": "If the front looks longer than it is:",
+     "means": "We know how long a shoe is, and we draw that.",
+     "next": "Trust your measurement."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nWash your hands after touching the shoe. Nobody has to take off shoes or socks."
+  }
+ },
+ "lines": {
+  "fit": "Guide for a drawn adult, flat view. A hand is about as long as the face from chin to hairline. Many guides make a foot a little longer than the head is high. Does the size fit? Tap one. Then tap the check mark.",
+  "fit.s": "It is far too short for the guide.",
+  "fit.f": "The two lengths fit the guide.",
+  "fit.l": "It is far too long for the guide.",
+  "fit.w1": "12 is much shorter than 19. The guide wants them about equal.",
+  "fit.w2": "5 is much shorter than 10. The guide wants them about equal.",
+  "fit.w3": "9 is much shorter than 15. The guide wants them about equal.",
+  "fit.w4": "14 is much shorter than 24. The guide wants them about equal.",
+  "fit.w5": "4 is much shorter than 8. The guide wants them about equal.",
+  "fit.w6": "19 and 19 are about equal, as in the guide.",
+  "fit.w7": "10 and 10 are about equal, as in the guide.",
+  "fit.w8": "14.5 and 15 are about equal, as in the guide.",
+  "fit.w9": "24 and 24 are about equal, as in the guide.",
+  "fit.w10": "8 and 8 are about equal, as in the guide.",
+  "fit.w11": "27 is much longer than 19. The guide wants them about equal.",
+  "fit.w12": "16 is much longer than 10. The guide wants them about equal.",
+  "fit.w13": "23 is much longer than 15. The guide wants them about equal.",
+  "fit.w14": "35 is much longer than 24. The guide wants them about equal.",
+  "fit.w15": "13 is much longer than 8. The guide wants them about equal.",
+  "fit.w16": "It should reach about to the hairline.",
+  "fit.w17": "Two of three parts is too short: the hand should cover all three.",
+  "fit.w18": "The guide makes a foot a little longer than the head is high. 11 is hardly more than half.",
+  "fit.w19": "The shoe is half as long as the head is high, and it should be a little longer than it.",
+  "fit.w20": "From chin to mouth is only a small part of the face.",
+  "fit.w21": "Chin to hairline is the guide for the hand.",
+  "fit.w22": "22 is a little more than 20, as the guide says.",
+  "fit.w23": "Guides often make a foot a little longer than the head is high.",
+  "fit.w24": "Three times 5 is 15.",
+  "fit.w25": "33 is a little more than 30.",
+  "fit.w26": "It should end near the hairline.",
+  "fit.w27": "The guide makes a foot a little longer than the head is high. 38 is nearly twice as long.",
+  "fit.w28": "Three times 5 is 15, and 24 is far more.",
+  "fit.w29": "6 is twice as long as 3.",
+  "fit.w30": "The palm is only about half of the hand.",
+  "hand.i1": "How long is the hand in the guide? Tap one. Then tap the check mark.",
+  "hand.i1.why": "The hand covers the face from chin to hairline.",
+  "hand.i2": "How long is the hand in the guide? Tap one. Then tap the check mark.",
+  "hand.i2.why": "The hand covers the face from chin to hairline.",
+  "hand.i3": "About how long is the middle finger, from its knuckle? Tap one. Then tap the check mark.",
+  "hand.i3.why": "Seen from the back, finger and back of the hand are about equally long: half of 16 is 8.",
+  "hand.i4": "About how long is the middle finger, from its knuckle? Tap one. Then tap the check mark.",
+  "hand.i4.why": "Seen from the back, finger and back of the hand are about equally long: half of 12 is 6.",
+  "hand.i5": "Which length fits a foot best? Tap one. Then tap the check mark.",
+  "hand.i5.why": "Many guides make a foot a little longer than the head is high.",
+  "hand.i6": "What would change that? Tap one. Then tap the check mark.",
+  "hand.i6.why": "Knuckles and tips lie on curves. Look at your own hand on the table.",
+  "hand.i7": "Which order avoids this? Tap one. Then tap the check mark.",
+  "hand.i7.why": "The big shape settles size and place. Small things come last.",
+  "hand.i8": "Where does it belong? Tap one. Then tap the check mark.",
+  "hand.i8.why": "The thumb starts much lower than the fingers.",
+  "hand.i9": "Which two steps should change places? Tap one. Then tap the check mark.",
+  "hand.i9.why": "Nails need fingers to sit on.",
+  "hand.i10": "Why? Tap one. Then tap the check mark.",
+  "hand.i10.why": "From the back you see the finger from its knuckle on. In the palm the skin hides that part.",
+  "hand.i11": "Which one is it usually? Tap one. Then tap the check mark.",
+  "hand.i11.why": "The outer ankle bone reaches lower than the inner one.",
+  "hand.i12": "What shape helps? Tap one. Then tap the check mark.",
+  "hand.i12.why": "The foot is high at the ankle and thin at the toes.",
+  "hand.i13": "What is wrong? Tap one. Then tap the check mark.",
+  "hand.i13.why": "The finger half is folded in, so the shape gets much shorter.",
+  "hand.i14": "What does this rule overlook? Tap one. Then tap the check mark.",
+  "hand.i14.why": "Feet differ. Draw the foot you see.",
+  "hand.i15": "Can this be right? Tap one. Then tap the check mark.",
+  "hand.i15.why": "The guide is for a hand as far away as the face.",
+  "hand.i16": "Why? Tap one. Then tap the check mark.",
+  "hand.i16.why": "Half the thickness of the pencil is added all round.",
+  "hand.i17": "What do many viewers miss? Tap one. Then tap the check mark.",
+  "hand.i17.why": "A small child’s fingers are short and soft, and the knuckles hardly show.",
+  "hand.i18": "What is too short? Tap one. Then tap the check mark.",
+  "hand.i18.why": "Finger and back of the hand share the length about equally.",
+  "hand.i19": "How do you draw it? Tap one. Then tap the check mark.",
+  "hand.i19.why": "You draw this hand, not a rule. No hand is wrong.",
+  "hand.i20": "What comes next? Tap one. Then tap the check mark.",
+  "hand.i20.why": "The sole is the biggest part that is left. Laces and letters lie on top.",
+  "hand.i21": "How do you check fast? Tap one. Then tap the check mark.",
+  "hand.i21.why": "Mark the hand on the strip, then hold it against chin and hairline.",
+  "hand.i22": "What do they show? Tap one. Then tap the check mark.",
+  "hand.i22.why": "13 is nearly 14, so the habit of drawing small gets weaker.",
+  "hand.i23": "What do you conclude about B? Tap one. Then tap the check mark.",
+  "hand.i23.why": "A difference from the guide can be planned. You can measure it, but not call it wrong.",
+  "hand.i24": "What do we really see of the wedge from the front? Tap one. Then tap the check mark.",
+  "hand.i24.why": "From the front the length of the foot points at us and looks short."
+ }
+}

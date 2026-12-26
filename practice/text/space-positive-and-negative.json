@@ -1,0 +1,148 @@
+{
+ "title": "Positive and negative space",
+ "intro": "You are learning to see the empty part of a picture as an area with a size and a shape.",
+ "errors": {
+  "takes-the-other-part": {
+   "means": "You may have given one part when the other was asked for.",
+   "next": "Add both and see whether they make the whole sheet."
+  },
+  "forgets-the-hole": {
+   "means": "The hole lies inside the outline, so it is easy to count as thing.",
+   "next": "Put a finger there and ask: do I touch the thing?"
+  },
+  "counts-things-twice": {
+   "means": "Overlap is easy to miss.",
+   "next": "Find the part that is covered by both."
+  },
+  "shape-for-amount": {
+   "means": "A moved thing can make a page look emptier or fuller.",
+   "next": "Ask whether any thing has grown or shrunk."
+  },
+  "empty-means-white": {
+   "means": "The name “white space” suggests that empty space is white.",
+   "next": "Look only for the places where no thing is."
+  }
+ },
+ "tasks": {
+  "sheet-minus-things": {
+   "title": "Sheet minus things",
+   "about": "This checks that you can work out how large the negative space is."
+  },
+  "what-did-the-change-do": {
+   "title": "What did the change do?",
+   "about": "This checks that you can tell whether the empty part grows, shrinks or stays."
+  },
+  "same-area-three-places": {
+   "title": "Same area, three places",
+   "materials": "paper, pencil and ruler",
+   "setup": "Paper shape: {x}.\nSheet: 5 by 8 inches.",
+   "say": "Tear or cut the shape from dark paper, or fill it in with pencil. Lay it on the sheet in the middle, then in a corner, then along one edge, without hanging over. Each time, trace the empty part with a finger. Is it a ring, an L, a U or something else?\nHow many square inches are empty? Work it out once. Where would you write one word, and exactly where? Describe your favorite to someone on the phone, so they can lay it too.",
+   "watch": [
+    {
+     "see": "If the corner version seems to have more empty space:",
+     "means": "One large empty piece can look like more than a ring.",
+     "next": "Count again: the sheet and the shape are the same."
+    },
+    {
+     "see": "If the shape hangs over the edge:",
+     "means": "Less of the sheet is covered then.",
+     "next": "Move it back, or work out the new sum."
+    },
+    {
+     "see": "When your caller lays it wrong:",
+     "means": "Left, right or a distance was missing.",
+     "next": "Give two distances from two edges."
+    }
+   ]
+  },
+  "cut-one-get-two": {
+   "title": "Cut one, get two",
+   "materials": "paper in two shades and a pencil; tear the paper or use blunt scissors",
+   "setup": "Shape: {x}.",
+   "say": "Draw the shape large on dark paper. Tear or cut it out in one piece and keep the sheet with the hole. Lay both side by side on pale paper: the thing on the left, its gap on the right.\nWhere is the edge of each? Find one sentence that is true of both, and one true of only one. What happened to any inner hole? Explain why you cannot change one without the other.",
+   "watch": [
+    {
+     "see": "If the inner hole fell out and got lost:",
+     "means": "It is empty space in the thing and a loose piece of the other sheet.",
+     "next": "Lay it into the right-hand picture and see what it does."
+    },
+    {
+     "see": "If the right-hand picture looks like a mistake to you:",
+     "means": "You may be seeing only the piece that was cut out.",
+     "next": "Read it as a picture and ask what it shows."
+    },
+    {
+     "see": "When one edge is ragged:",
+     "means": "The other is ragged too, in the same places.",
+     "next": "Take that as proof that they share it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sum.i1": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i1.why": "10 × 8 = 80; 5 × 4 = 20; 80 − 20 = 60.",
+  "sum.i2": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i2.why": "12 × 10 = 120; 6 × 5 = 30; 120 − 30 = 90.",
+  "sum.i3": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i3.why": "8 × 11 = 88; 4 × 6 = 24; 88 − 24 = 64.",
+  "sum.i4": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i4.why": "20 × 15 = 300; 10 × 9 = 90; 300 − 90 = 210.",
+  "sum.i5": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i5.why": "9 × 6 = 54; 6 × 3 = 18; 54 − 18 = 36.",
+  "sum.i6": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i6.why": "The shapes cover 40 + 30 − 10 = 60; 100 − 60 = 40.",
+  "sum.i7": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i7.why": "The shapes cover 40 + 30 − 6 = 64; 120 − 64 = 56.",
+  "sum.i8": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i8.why": "The shapes cover 30 + 25 − 5 = 50; 80 − 50 = 30.",
+  "sum.i9": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i9.why": "The shapes cover 50 + 44 − 14 = 80; 144 − 80 = 64.",
+  "sum.i10": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i10.why": "The frame itself covers 40 − 16 = 24; the rest is 100 − 24 = 76, window included.",
+  "sum.i11": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i11.why": "The frame itself covers 64 − 16 = 48; the rest is 144 − 48 = 96, window included.",
+  "sum.i12": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i12.why": "The frame itself covers 50 − 10 = 40; the rest is 120 − 40 = 80, window included.",
+  "sum.i13": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i13.why": "The frame itself covers 36 − 4 = 32; the rest is 80 − 32 = 48, window included.",
+  "sum.i14": "What changes in the negative space? Tap one. Then tap the check mark.",
+  "sum.i14.why": "The square covers as much as before; the empty part is now an L and no longer a ring.",
+  "sum.i15": "What happens to the area that the coin covers? Tap one. Then tap the check mark.",
+  "sum.i15.why": "Twice as wide and twice as high make four times the area, so the negative space shrinks by three coins.",
+  "sum.i16": "What color is the negative space? Tap one. Then tap the check mark.",
+  "sum.i16.why": "The bird is the thing; the blue is all around it.",
+  "sum.i17": "To what does the hole belong? Tap one. Then tap the check mark.",
+  "sum.i17.why": "Through the hole you see the plate, not the donut.",
+  "sum.i18": "What is it? Tap one. Then tap the check mark.",
+  "sum.i18.why": "No ink is there, so it belongs to the empty part.",
+  "sum.i19": "Which one has more negative space? Tap one. Then tap the check mark.",
+  "sum.i19.why": "Same sheet, same covered area, so the rest is the same; it is only cut up differently.",
+  "sum.i20": "When is this true? Tap one. Then tap the check mark.",
+  "sum.i20.why": "A small thing on a tiny sheet can leave less than a large thing on a huge one.",
+  "sum.i21": "What draws the edge of the vase? Tap one. Then tap the check mark.",
+  "sum.i21.why": "Both share one edge; it can be read from either side.",
+  "sum.i22": "What is wrong with that? Tap one. Then tap the check mark.",
+  "sum.i22.why": "Every spot without ink counts, also the narrow ones.",
+  "sum.i23": "What happens to the amount of negative space? Tap one. Then tap the check mark.",
+  "sum.i23.why": "The gap is new, but the same area has been given up elsewhere; the shapes cover as much as before.",
+  "sum.i24": "What has Kai done? Tap one. Then tap the check mark.",
+  "sum.i24.why": "The things take 35 percent; the empty part is the other 65.",
+  "sum.i25": "Which sentence helps? Tap one. Then tap the check mark.",
+  "sum.i25.why": "It says where the empty part is, how much it is and what it is made of.",
+  "chg": "What happens to the amount of negative space? Tap one. Then tap the check mark.",
+  "chg.g": "The things now cover less of the sheet, or the sheet has grown, so more is left over.",
+  "chg.s": "The things now cover more of the sheet, or the sheet is smaller, so less is left over.",
+  "chg.k": "Sheet and covered area are as before; at most the shape of the empty part has changed.",
+  "sum.i26": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i26.why": "10 × 6 = 60; 8 × 5 = 40; 60 − 40 = 20.",
+  "sum.i27": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i27.why": "The shapes cover 40 + 30 − 5 = 65; 90 − 65 = 25.",
+  "sum.i28": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i28.why": "70 − 50 = 20. The card covers more than it leaves.",
+  "sum.i29": "How large is the negative space? Tap one. Then tap the check mark.",
+  "sum.i29.why": "The frame itself covers 70 − 20 = 50; the rest is 80 − 50 = 30, window included.",
+  "sum.i30": "Where is the negative space? Tap one. Then tap the check mark.",
+  "sum.i30.why": "Negative space is where no thing is. Its color does not matter."
+ }
+}

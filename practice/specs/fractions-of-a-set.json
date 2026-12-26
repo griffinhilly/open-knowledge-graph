@@ -46,7 +46,7 @@
    "next": "deal the things out into that many piles"
   },
   "divides-by-the-top": {
-   "looks": "says 2/3 of 14 comes out because 14 can be halved",
+   "looks": "says that it comes out though it does not",
    "suggests": "may use the top number for the split",
    "next": "ask: how many equal groups does the fraction want?"
   },

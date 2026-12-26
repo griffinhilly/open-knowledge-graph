@@ -7,7 +7,7 @@
    "next": "Ask whether it only annoys you or lets somebody in."
   },
   "takes-new-for-safe": {
-   "means": "You may be taking a new feature for a safety fix.",
+   "means": "You may be taking a new feature for a safety fix, or the reverse.",
    "next": "Ask what somebody could have done before."
   },
   "wrong-group": {

@@ -19,53 +19,89 @@ status: validated
 # Texture: Types and Qualities
 
 ## Core Idea
-Texture refers to the visual or tactile quality of a surface—the way it looks and feels. Textures can be actual (physically felt) or implied (visually suggested through marks or patterns). Textures range from smooth and refined to rough and organic, from regular geometric patterns to irregular, spontaneous variations. Texture adds visual richness, suggests materiality and age, creates visual interest through variety, and can contrast with smoother areas to create emphasis.
+Every surface has a texture, also a smooth one. Actual texture can be felt. Implied texture is only shown to the eye, as in a photo of bark. A texture is regular if it repeats by a rule, and irregular if it does not. The two questions are independent, so you can meet four kinds.
+
+## How It's Best Learned
+
+1. Draw a table with two rows, “felt” and “shown,” and two columns, “rule” and “no rule.”
+2. In each of the four fields, write two things that you know.
+3. Test the doubtful ones. Touch only clean, cool, dry things. For all others, only look along the surface from the side.
+4. Lay a crumpled scrap and a drawn tangle on a sheet. Turn the sheet near a window. Real shadows move, and drawn ones stay.
+
+If you are stuck, answer one question at a time. First ask: what would my finger find on this very thing? Only then ask whether it follows a rule.
+
+## Common Misconceptions
+
+- “Smooth things have no texture.” Smooth is a texture too.
+- “A photo of bark is rough.” The bark is rough, but the photo is shiny paper.
+- “Regular means made by machines.” Snake scales are regular, and a hand-thrown wall is not.
+- “The eye always goes to the smooth place.” It may go to whatever differs from its surroundings.
 
 ## Questions
 
 ```yaml
-- question: "A pencil drawing depicts a woolen sweater. The paper surface is smooth throughout, but the artist has used clusters of short, curved lines to suggest the sweater's softness and bulk. This is an example of:"
+- question: "A plastic floor shows wood grain and feels like glass. Which two textures does it have?"
   type: multiple-choice
   options:
-    - "Actual texture, because the pencil marks create a physically raised surface"
-    - "Implied texture, because the marks create a visual suggestion of a tactile quality that is not physically present"
-    - "Regular texture, because the marks are applied in a consistent repeating pattern"
-    - "Negative texture, because the marks describe the absence of a smooth surface"
+    - "Wooden to the finger, smooth to the eye"
+    - "Smooth to the finger, wooden to the eye"
+    - "Wooden to both of them"
+    - "None at all, since it is plastic"
   answer: 1
-  explanation: "Implied texture exists only visually — it uses marks, patterns, and value variation to trigger tactile associations in the viewer's mind without any corresponding physical surface quality. The paper is uniformly smooth; the 'texture' of the sweater is a perceptual effect. Most drawing and painting relies on implied texture, which is why learning which mark patterns trigger which tactile associations is a core skill."
+  explanation: "The finger finds the actual texture; the eye is shown another one, which is only implied."
 
-- question: "A portrait painter renders the face with smooth, carefully blended transitions but applies thick, rough brushstrokes throughout the background. What is the most likely compositional purpose of this choice?"
+- question: "A wall is smooth, except for one rough patch. A second wall is rough, except for one smooth patch. Where may the eye go?"
   type: multiple-choice
   options:
-    - "To save time by using a looser technique where precision is less critical"
-    - "To create contrast between the textured background and smooth face, directing the viewer's eye toward the face"
-    - "To show that the background is less important than the figure in terms of realism"
-    - "To demonstrate technical range across different painting methods"
-  answer: 1
-  explanation: "Contrast between textured and smooth areas creates visual tension at their boundary, and the eye tends to settle on the smoother, more refined area — perceiving it as more deliberate and important. This compositional strategy focuses attention on the face without explicit markers. Portrait painters have used this technique for centuries precisely because it works below the level of conscious analysis."
+    - "To the smooth part, on both walls"
+    - "To the rough part, on both walls"
+    - "To the patch, on both walls"
+    - "To the middle, on both walls"
+  answer: 2
+  explanation: "What differs from its surroundings can stand out; neither rough nor smooth wins by itself."
 
-- question: "Implied texture exists only visually — it is created through marks and value variation on a physically smooth surface, not through any physical surface quality."
-  type: true-false
-  answer: true
-  explanation: "This is the defining characteristic of implied texture: the surface itself is physically smooth (graphite on paper, digital pixels on a screen), but the arrangement of marks activates tactile associations in the viewer's mind. The crossover between seeing and feeling is what makes implied texture such a powerful tool — the brain processes visual texture cues as if they carried haptic information."
-
-- question: "A composition with uniform texture applied consistently across its entire surface creates strong visual emphasis and naturally guides the viewer's eye to a focal point."
+- question: "A photo of a gravel path is an actual, irregular texture."
   type: true-false
   answer: false
-  explanation: "Uniform texture across a composition actually reduces emphasis — the eye has no variation to lock onto, so attention distributes evenly across the surface (an all-over pattern effect). Emphasis and focal points emerge from contrast: a smooth area against a textured one, or a fine texture against a coarse one. Without variation, there is no contrast, and without contrast, there is no direction."
+  explanation: "The gravel is irregular, but the photo only shows it; a finger finds smooth paper."
 
-- question: "Why does contrast between textured and smooth areas function as a tool for directing the viewer's attention in a composition?"
+- question: "A texture can be rough and regular at the same time."
+  type: true-false
+  answer: true
+  explanation: "A metal file has rough teeth in even rows."
+
+- question: "You are not allowed to touch a painting. How can you find out whether its rough paint is real or only shown? Name two ways."
   type: short-answer
-  answer: "The eye is drawn to visual difference. Where a textured area meets a smooth one, a boundary of heightened contrast is created, and attention naturally moves toward the smoother, more refined zone — which registers as more deliberate. Artists exploit this by placing the area they want the viewer to focus on (a face, a highlight, a key object) in the smooth zone and surrounding it with textured areas that push attention inward."
-  explanation: "This principle applies across media: painting, drawing, photography, and graphic design all use the texture-smoothness contrast to manage attention. It works because contrast is fundamentally what the visual system is tuned to detect — edges, differences, and boundaries. Controlling texture is one way to control where those boundaries are and what they frame."
+  answer: "Look along the surface from the side: real ridges stick out; watch the small shadows while you or the light move: those of real ridges change, painted ones stay."
+  explanation: "The subject does not help: rough bark can be painted perfectly flat."
 ```
 
 ## Explainer
 
-Among the seven visual elements you have already surveyed, texture is the one most directly connected to our sense of touch. Even when we are only looking at a surface — a photograph of bark, a painting of velvet, a digital rendering of stone — our brain activates tactile associations. We "feel" the roughness or smoothness through our eyes alone. This crossover between seeing and feeling makes texture an unusually powerful tool for creating visceral, immediate responses in visual work.
+Every surface has a texture. To describe it, ask two questions.
 
-The first distinction to grasp is between **actual texture** and **implied texture**. Actual texture is physically present: the raised brushstrokes in an impasto oil painting, the bumpy surface of handmade paper, the ridges in a letterpress print. You can close your eyes and feel it. Implied texture exists only visually — an artist uses marks, patterns, and value variation to suggest a surface quality that is not physically there. A pencil drawing of a woolen sweater has the same smooth graphite surface everywhere, but clusters of short, curving lines imply the softness and bulk of knitted fabric. Most visual work relies primarily on implied texture, and mastering it means learning which mark patterns trigger which tactile associations in a viewer's mind.
+**First: what would a finger find?** If the surface can really be felt, that is **actual** texture. If it is only shown to the eye, it is **implied** texture. A photo of bark shows roughness, but the paper is smooth.
 
-Textures can be further classified by their character. **Regular textures** repeat a consistent pattern — think of brickwork, woven fabric, or a tiled floor. They feel ordered, manufactured, and controlled. **Irregular textures** are unpredictable — cracked earth, lichen on stone, the grain of split wood. They feel natural, organic, and often more visually interesting because the eye cannot predict the next variation. Most compelling compositions mix both: the regular texture of a building contrasted against the irregular texture of surrounding foliage, or the smooth skin of a figure set against a roughly textured background.
+**Second: does it repeat by a rule?** A weave or a row of bricks does, so it is **regular**. Bark or cracked mud does not, so it is **irregular**.
 
-Texture's most important compositional role is creating **contrast and emphasis**. A heavily textured area next to a smooth area draws the eye to the boundary between them. This is why portrait painters often render faces with smooth, careful blending but leave backgrounds loose and textured — the contrast focuses attention on the face. Conversely, a uniformly textured surface can create a sense of all-over pattern that de-emphasizes any single area. Learning to control texture — where to add it, where to withhold it, and how much variation to introduce — gives you a tool for directing attention and enriching the visual experience of any composition, whether realistic or abstract.
+The two questions are independent. Together they give four kinds.
+
+- Actual and regular: pleated paper.
+- Actual and irregular: bark.
+- Implied and regular: a photo of a brick wall.
+- Implied and irregular: a photo of moss.
+
+Smooth counts too. Glass, paper and silk are all smooth, yet a fingertip can tell them apart.
+
+**A worked example.** A plastic countertop looks like granite.
+
+1. Use your finger. It feels smooth, so its actual texture is smooth.
+2. Use your eyes. You see speckled stone, so granite is implied.
+3. Look for a rule. Among the speckles, you find none.
+4. Look farther along. The same patch comes back every two feet. The print repeats, so it is regular on a large scale.
+
+One work can have both kinds. Thick paint can also show bark. You feel the ridges, and you see a tree.
+
+You can test without touching, which matters in a museum. Look along the surface from the side, where real ridges stick out. Or watch the small shadows while the light moves. Those of real bumps change, and drawn ones stay.
+
+Texture also affects where you look. A place that differs from its surroundings may stand out, whether it is rough or smooth. An even texture over a whole page has no first place. That can be the plan, as in wrapping paper, where no spot should win.

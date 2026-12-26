@@ -1,0 +1,201 @@
+{
+ "title": "Do warm colors come forward?",
+ "intro": "You are learning to test the claim that warm colors seem nearer. Then you can say what a result shows, and no more.",
+ "errors": {
+  "misses-the-second-difference": {
+   "means": "The two colors may draw all your attention.",
+   "next": "List everything that is not the same in both."
+  },
+  "trusts-the-rule": {
+   "means": "The rule is repeated in many books, so you may answer from it.",
+   "next": "Ask what was really shown here."
+  },
+  "too-few-cases": {
+   "means": "You may not have thought of chance yet.",
+   "next": "Ask whether coin tosses could give this."
+  },
+  "says-more-than-was-seen": {
+   "means": "A short loud sentence is tempting.",
+   "next": "Add who, which colors and on what ground."
+  },
+  "sees-a-fault-where-there-is-none": {
+   "means": "You may have learned to doubt everything.",
+   "next": "Name the thing that differs, and accept the test if you find none."
+  },
+  "for": {
+   "means": "You may have read only which color won.",
+   "next": "Check the size, the ground and the count."
+  },
+  "against": {
+   "means": "One exception may look to you like the end of the claim.",
+   "next": "Ask whether the test was fair and how many saw it."
+  },
+  "open": {
+   "means": "You may be careful beyond need.",
+   "next": "Remember: if only the hue differs and the count is clear, it decides."
+  }
+ },
+ "tasks": {
+  "what-spoils-the-test": {
+   "title": "What spoils the test?",
+   "about": "This checks that you can find what makes a test unfair and what a result allows."
+  },
+  "for-against-or-open": {
+   "title": "For, against or open?",
+   "about": "This checks that you can say what a result does to a claim."
+  },
+  "ten-looks-at-two-patches": {
+   "title": "Ten looks at two patches",
+   "materials": "one orange and one blue paper that look equally dark with your eyes nearly shut; paper for the grounds; blunt scissors; a coin",
+   "setup": "Run a small test of your own. Your grounds: {g}.",
+   "say": "Cut two squares of one size. Write down all that must stay the same. Toss a coin before each look: heads, orange goes left. Ask each viewer only: “Which one looks nearer, or neither?” Five viewers or more are good. Alone, look ten times on ten occasions and be honest. Count for each ground. Write one sentence with who, what and on which ground. Note this: {h}.",
+   "watch": [
+    {
+     "see": "If the count is nearly even:",
+     "means": "With few looks that says little.",
+     "next": "Write “cannot tell yet”."
+    },
+    {
+     "see": "If one square is clearly lighter:",
+     "means": "Then you test lightness.",
+     "next": "Make a pencil patch of each value beside them and swap the paper."
+    },
+    {
+     "see": "If a viewer sees no hue difference or no depth:",
+     "means": "That is a result too.",
+     "next": "Count it as “neither”."
+    },
+    {
+     "see": "If your result differs from the book:",
+     "means": "Grounds, papers and people differ.",
+     "next": "Describe yours exactly, without bending it."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand.",
+   "values": {
+    "try whether a little less contrast changes anything": "try whether a little less contrast changes anything",
+    "a busy page has clues of its own": "a busy page has clues of its own",
+    "a study from 2006 found the warm order on dark grounds and lost it on light ones": "a study from 2006 found the warm order on dark grounds and lost it on light ones"
+   }
+  },
+  "quieter-and-truer": {
+   "title": "Quieter and truer",
+   "materials": "paper and pencil",
+   "setup": "Here is a loud sentence: {c}",
+   "say": "Underline each word that claims too much. Write what you would have to measure to check it, and what must stay equal. Now write the sentence again so that you could defend it: who, what, where and how often. Keep it short enough for a wall label. Read both to a partner, or aloud to yourself. What did it lose, and what did it gain?",
+   "watch": [
+    {
+     "see": "If your new sentence says nothing any more:",
+     "means": "Careful is not empty.",
+     "next": "Keep one clear finding in it."
+    },
+    {
+     "see": "If “maybe” stands in each line:",
+     "means": "One honest “often” does more.",
+     "next": "Cross out all but one."
+    },
+    {
+     "see": "If you use “jump”, “grow” and “near” as one thing:",
+     "means": "Each needs its own test.",
+     "next": "Choose one and define it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fair.i1": "What else differs, so that the test is unfair? Tap one. Then tap the check mark.",
+  "fair.i1.why": "Big things look nearer whatever their color.",
+  "fair.i2": "The hue is not the only change. What spoils it? Tap one. Then tap the check mark.",
+  "fair.i2.why": "On black the pale disk stands out far more strongly.",
+  "fair.i3": "Find the other thing that is not equal. Tap one. Then tap the check mark.",
+  "fair.i3.why": "Whatever covers something is seen in front, in any color.",
+  "fair.i4": "Which second difference spoils this test? Tap one. Then tap the check mark.",
+  "fair.i4.why": "Blur alone can push something back.",
+  "fair.i5": "What else differs, so that the test is unfair? Tap one. Then tap the check mark.",
+  "fair.i5.why": "Nobody can tell whether the hue did it or the strength of the color.",
+  "fair.i6": "The hue is not the only change. What spoils it? Tap one. Then tap the check mark.",
+  "fair.i6.why": "On open ground, things lower down are read as nearer.",
+  "fair.i7": "What makes this test unfair? Tap one. Then tap the check mark.",
+  "fair.i7.why": "A question like that pushes people toward yes.",
+  "fair.i8": "Which second difference spoils this test? Tap one. Then tap the check mark.",
+  "fair.i8.why": "People may just favor the left or the first one.",
+  "fair.i9": "What else differs, so that the test is unfair? Tap one. Then tap the check mark.",
+  "fair.i9.why": "Two grounds make two different contrasts.",
+  "fair.i10": "The hue is not the only change. What spoils it? Tap one. Then tap the check mark.",
+  "fair.i10.why": "A face pulls the eye in any color.",
+  "fair.i11": "Find the other thing that is not equal. Tap one. Then tap the check mark.",
+  "fair.i11.why": "The photo shows a scene full of other clues to depth.",
+  "fair.i12": "Which second difference spoils this test? Tap one. Then tap the check mark.",
+  "fair.i12.why": "The two cards really are at different distances.",
+  "fair.i13": "What else differs, so that the test is unfair? Tap one. Then tap the check mark.",
+  "fair.i13.why": "An outline adds contrast at the edge.",
+  "fair.i14": "The hue is not the only change. What spoils it? Tap one. Then tap the check mark.",
+  "fair.i14.why": "Movement draws the eye at once.",
+  "fair.i15": "Find the other thing that is not equal. Tap one. Then tap the check mark.",
+  "fair.i15.why": "A shadow makes a thing seem to float in front of the page.",
+  "fair.i16": "Does anything here spoil the test? Tap one. Then tap the check mark.",
+  "fair.i16.why": "Everything named was kept equal or left to chance.",
+  "fair.i17": "What may you write? Tap one. Then tap the check mark.",
+  "fair.i17.why": "One answer tells about one person.",
+  "fair.i18": "What may you write? Tap one. Then tap the check mark.",
+  "fair.i18.why": "The sentence keeps to what was shown: flat patches on black.",
+  "fair.i19": "What does that show? Tap one. Then tap the check mark.",
+  "fair.i19.why": "Only the ground had changed, and the effect went away.",
+  "fair.i20": "What fits best? Tap one. Then tap the check mark.",
+  "fair.i20.why": "A shaded teapot has shape, light and shadow to judge by.",
+  "fair.i21": "What is a fair summary? Tap one. Then tap the check mark.",
+  "fair.i21.why": "It is about how things look to people, and people differ here.",
+  "fair.i22": "What is the trouble? Tap one. Then tap the check mark.",
+  "fair.i22.why": "Haze explains blue hills. It does not explain a blue cup on a table.",
+  "fair.i23": "What is in front? Tap one. Then tap the check mark.",
+  "fair.i23.why": "Covering beats color.",
+  "fair.i24": "Does the warm sky jump in front of the trees? Tap one. Then tap the check mark.",
+  "fair.i24.why": "The trees cut into the sky, so they are read as nearer.",
+  "fair.i25": "What may you conclude? Tap one. Then tap the check mark.",
+  "fair.i25.why": "If nobody saw any difference and all guessed, 6 to 4 or closer would still happen very often.",
+  "fair.i26": "What may you conclude? Tap one. Then tap the check mark.",
+  "fair.i26.why": "Pure guessing would hardly ever give 74 to 26, and yet a quarter saw it otherwise.",
+  "fair.i27": "Which words fit? Tap one. Then tap the check mark.",
+  "fair.i27.why": "To be noticed and to look near are two things.",
+  "fair.i28": "Which one word should go? Tap one. Then tap the check mark.",
+  "fair.i28.why": "The test covered some patches, some grounds and some people.",
+  "fair.i29": "What do you keep equal? Tap one. Then tap the check mark.",
+  "fair.i29.why": "Each of these can bring something forward without any help from the hue.",
+  "fair.i30": "What is the risk? Tap one. Then tap the check mark.",
+  "fair.i30.why": "Expecting an answer makes it more likely.",
+  "verdict": "Claim: “Warm patches look nearer.” What does this made-up result do to it? Tap one. Then tap the check mark.",
+  "verdict.f": "It speaks for the claim.",
+  "verdict.a": "It speaks against it.",
+  "verdict.o": "It cannot decide.",
+  "verdict.w1": "Only the hue differs, and the count is clear.",
+  "verdict.w2": "Three quarters is far more than guessing gives.",
+  "verdict.w3": "Six pairs agree, and nothing else differs.",
+  "verdict.w4": "Yellow-green is the warmer one of this pair.",
+  "verdict.w5": "The side cannot be the reason.",
+  "verdict.w6": "A fair result that repeats is stronger.",
+  "verdict.w7": "The gray copies show that lightness is equal.",
+  "verdict.w8": "They had to help the blue one forward.",
+  "verdict.w9": "Two groups agree in a fair test.",
+  "verdict.w10": "It holds here; it need not hold on other grounds.",
+  "verdict.w11": "In this fair test the cool one wins clearly.",
+  "verdict.w12": "With so many people, an even split means no effect here.",
+  "verdict.w13": "The order is turned round in every pair.",
+  "verdict.w14": "Many people, many pairs, no difference.",
+  "verdict.w15": "A clear count for the cool side.",
+  "verdict.w16": "Three even results in a row speak against an effect here.",
+  "verdict.w17": "Violet is the cooler one and wins clearly.",
+  "verdict.w18": "The warm one needed help.",
+  "verdict.w19": "Two clear results point the other way.",
+  "verdict.w20": "Nine out of ten see no difference.",
+  "verdict.w21": "Size may have done it.",
+  "verdict.w22": "Three answers are too few.",
+  "verdict.w23": "The grounds differ too.",
+  "verdict.w24": "No comparison, no count, one person.",
+  "verdict.w25": "Light against dark may have done it.",
+  "verdict.w26": "The question already says that red is in front.",
+  "verdict.w27": "Covering decides, whatever the colors.",
+  "verdict.w28": "Guessing often gives such a count.",
+  "verdict.w29": "You cannot check what was done.",
+  "verdict.w30": "Perhaps the first one is favored."
+ }
+}

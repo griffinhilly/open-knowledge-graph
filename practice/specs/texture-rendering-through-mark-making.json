@@ -1,0 +1,772 @@
+{
+ "topic": "texture-rendering-through-mark-making",
+ "learner": "self",
+ "understand": {
+  "idea": "you do not copy each hair or grain; many marks together make the eye think of a surface",
+  "names": "hatching: lines side by side; cross-hatching: a second set of lines across the first; stippling: dots; scumbling with a pencil: loose loops and scribbles",
+  "levers": "you can change size, spacing, direction, pressure and shape of the marks; change one and see what it does",
+  "direction": "marks can follow the grain, the hair or the form",
+  "light": "marks also carry light and dark; leave out many marks in the light, the eye fills them in",
+  "smooth": "smooth things need few marks, slow changes and sharp bright spots; blending is allowed there",
+  "match": "several kinds of marks can work for one surface; test by asking what others see"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a mark by its description"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says what changes when one property of the marks changes, and which claim goes too far"
+  },
+  "patch": {
+   "claim": "produce",
+   "does": "makes three patches that a viewer can match to real surfaces"
+  },
+  "light": {
+   "claim": "transfer",
+   "does": "lets texture fade in the light"
+  }
+ },
+ "errors": {
+  "mixes-the-marks": {
+   "looks": "mixes up the kinds of marks",
+   "suggests": "the names are close",
+   "next": "ask: dots or lines? one set or two? straight or in loops?"
+  },
+  "changes-another-thing": {
+   "looks": "names a property that did not change",
+   "suggests": "several things change together in most drawings",
+   "next": "compare size, spacing, direction and pressure one by one"
+  },
+  "draws-every-detail": {
+   "looks": "wants every hair or grain drawn",
+   "suggests": "more detail seems more real",
+   "next": "half close your eyes: what is left?"
+  },
+  "one-mark-one-thing": {
+   "looks": "ties one mark to one surface as a law",
+   "suggests": "lists in books look like laws",
+   "next": "find a second mark that works too"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-mark",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "groups": {
+     "h": "hatching",
+     "c": "cross-hatching",
+     "d": "stippling",
+     "s": "scumbling: loose scribble"
+    },
+    "items": [
+     {
+      "t": "Twenty short strokes, all slanting the same way, none touching.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rain drawn as straight lines side by side.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Bent lines that follow the round of a jar, one beside the other.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Wood grain made only from long lines next to each other.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Lines close together on the left, farther and farther apart on the right.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Every line starts dark and ends pale, and all run downhill.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A comb dipped in ink is pulled once across the paper.",
+      "g": "h",
+      "e": {
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Lines slant to the right. On top of them others slant to the left.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Small diamonds of white are left between the strokes.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A shadow got darker when lines were laid over lines at an angle.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The pattern looks like a wire fence.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Upright lines first, then level ones over the same place.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Three sets of lines, each in another direction, in the darkest corner.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Bent lines run round an apple, and others run from stalk to bottom over them.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-marks",
+       "d": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The pen goes up and down like a sewing machine and never slides.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Sand made from specks, more of them where it is dark.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Under a magnifier you see only separate points.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The darkest place has the most points, and none is longer than wide.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It took an hour, tap by tap, with the tip of a felt pen.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The gray fades out where the points thin out.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A printed old portrait whose cheeks consist of tiny round specks.",
+      "g": "d",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "s": "mixes-the-marks"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The pencil never leaves the paper and curls like loose wool.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Small loops over loops, some open, some closed.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A bush made from one long, wandering line.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Tiny circles, round and round, with no gap left and no direction to be seen.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The hand moves as if it were cleaning a window with a pencil.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The marks look like steel wool.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A sheep’s coat from knotted curls, no two alike.",
+      "g": "s",
+      "e": {
+       "h": "mixes-the-marks",
+       "c": "mixes-the-marks",
+       "d": "mixes-the-marks"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-one-thing",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Patch A: dots 1 mm apart. Patch B: the same dots 4 mm apart.",
+      "a": "the spacing",
+      "no": {
+       "the size of the dots": "changes-another-thing",
+       "the shape of the dots": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Patch A: short strokes all to the right. Patch B: the same strokes in all directions.",
+      "a": "the direction",
+      "no": {
+       "the number of strokes": "changes-another-thing",
+       "the pressure": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Patch A: thin lines. Patch B: lines at the same places, pressed hard.",
+      "a": "the pressure",
+      "no": {
+       "the spacing": "changes-another-thing",
+       "the direction": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You draw every hair of a dog, all equally dark. It looks like wire.",
+      "a": "leave hairs out where light falls",
+      "no": {
+       "draw still more hairs, all of them dark": "draws-every-detail",
+       "outline each hair twice": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Stippling is for stone, hatching is for wood.”",
+      "a": "a wooden board drawn in dots",
+      "no": {
+       "a gray stone drawn in dots": "one-mark-one-thing",
+       "a board drawn in lines": "one-mark-one-thing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Blending has no place in a drawing of textures.”",
+      "a": "a polished spoon",
+      "no": {
+       "a doormat": "one-mark-one-thing",
+       "a pine cone": "one-mark-one-thing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Fur on a cat’s back. Your strokes run from tail to head. The real hair lies from head to tail.",
+      "a": "The fur looks brushed the wrong way.",
+      "no": {
+       "The cat looks farther away than before.": "changes-another-thing",
+       "The fur looks like metal.": "one-mark-one-thing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A brick wall. You have five minutes.",
+      "a": "a few bricks in detail, the rest hinted",
+      "no": {
+       "each brick with all its grains and cracks": "draws-every-detail",
+       "one outline round the whole wall": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two viewers say “grass”, two say “fur” about your patch. It was meant to be fur.",
+      "a": "show how it bends round a body",
+      "no": {
+       "draw the same patch darker": "changes-another-thing",
+       "add more of the same strokes to the patch": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You make a patch rougher without adding one mark.",
+      "a": "uneven pressure",
+      "no": {
+       "a bigger frame round it": "changes-another-thing",
+       "more white paper beside it": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Glass and wool, drawn next to each other.",
+      "a": "on the glass",
+      "no": {
+       "on the wool": "one-mark-one-thing",
+       "on both alike": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An orange: you put dots all over it, evenly. It looks flat, like a spotted disk.",
+      "a": "denser dots on the shaded side",
+      "no": {
+       "a dark line round each dot": "draws-every-detail",
+       "dots of one more color": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "From close by you see lines. From five steps you see gray cloth.",
+      "a": "Judge a texture from the viewer’s place.",
+      "no": {
+       "Lines are wrong for cloth.": "one-mark-one-thing",
+       "Every thread has to be drawn.": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You rub over your bark with a finger to finish it. It gets smooth.",
+      "a": "the gaps between the marks",
+      "no": {
+       "the direction in which the tree grows": "changes-another-thing",
+       "the outline of the trunk": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Trial: patch 1 with short strokes, patch 2 with long ones and more pressure. Patch 2 looks heavier.",
+      "a": "Two things changed at once.",
+      "no": {
+       "Strokes never change the look.": "one-mark-one-thing",
+       "Patch 1 has too few details.": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A rope: straight lines all along it make it look like a pipe.",
+      "a": "slanting strokes that repeat",
+      "no": {
+       "straight lines, closer together": "changes-another-thing",
+       "each fiber, one by one": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want a stone step to look worn in the middle.",
+      "a": "get fewer and softer",
+      "no": {
+       "get more and sharper": "changes-another-thing",
+       "stay the same all along": "one-mark-one-thing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A tree far away and a tree close by, same kind.",
+      "a": "far: a few loose marks",
+      "no": {
+       "far: smaller, but every leaf": "draws-every-detail",
+       "far: the same leaves in gray": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dots of one size, more and more of them toward the left.",
+      "a": "toward the left",
+      "no": {
+       "toward the right": "changes-another-thing",
+       "nowhere, the dots are alike": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sweater in the shade is a net of lines, in the light only three stitches are drawn.",
+      "a": "No, the light parts are hinted at.",
+      "no": {
+       "Yes, each stitch has to be there in the light.": "draws-every-detail",
+       "Yes, light parts need more lines.": "changes-another-thing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You drew satin with many crossing lines. Viewers say burlap.",
+      "a": "fewer lines and a slow change of gray",
+      "no": {
+       "thicker lines in the same net": "changes-another-thing",
+       "a dot in each gap of the net": "draws-every-detail"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Water drops on a leaf. The leaf has its veins drawn.",
+      "a": "one small white spot with a sharp rim",
+      "no": {
+       "veins drawn darker inside the drop of water": "changes-another-thing",
+       "many dots inside the drop": "one-mark-one-thing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Your three patches are named by a partner: gravel, gravel, gravel. You meant gravel, bread and moss.",
+      "a": "what differs between the three",
+      "no": {
+       "the darkness of all three patches": "changes-another-thing",
+       "the names of the three": "one-mark-one-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-patches-no-names",
+   "can": "patch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a piece of bark from the ground, a towel, a spoon"
+     },
+     {
+      "a": "a slice of bread, a wool sock, a glass jar"
+     },
+     {
+      "a": "a stone, a leaf, a cardboard box"
+     }
+    ]
+   },
+   "materials": "three things you may touch, pencil, paper, scissors with blunt tips, scrap paper",
+   "setup": "lay out: {a}",
+   "ask": "rule three squares as wide as three fingers; no outlines of the things, only their surface | look first: which way do the marks run? are they long, short, round, in rows? how sharp are the bright spots? | fill each square with its own kind of marks | write the name on the back, cut the squares out and mix them | a partner lays each patch beside the thing it belongs to; alone: do it yourself tomorrow, from three steps away | count: how many out of three? | take the patch that was hardest to place, and change one thing: spacing, direction, pressure or size | test again",
+   "watch": [
+    {
+     "see": "two patches look alike",
+     "means": "they share direction and spacing",
+     "next": "change only the direction of one"
+    },
+    {
+     "see": "the spoon is full of marks",
+     "means": "smooth things need few",
+     "next": "leave big white places and one sharp dark line"
+    },
+    {
+     "see": "all three are placed right",
+     "means": "the marks carry enough",
+     "next": "make the next set half as large, with half the marks"
+    },
+    {
+     "see": "a name is guessed that you did not mean",
+     "means": "marks can fit two things",
+     "next": "ask which mark led there"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | blunt scissors, sitting down; leave glass whole and on the table, and do not touch broken glass"
+  },
+  {
+   "id": "let-the-light-rub-it-out",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a rolled towel",
+      "r": "rows of small loops"
+     },
+     {
+      "b": "a ball of wool or string",
+      "r": "strokes that follow the threads"
+     },
+     {
+      "b": "a potato",
+      "r": "dots and short scratches"
+     }
+    ]
+   },
+   "materials": "the thing or a memory of it, pencil, paper, a lamp or a window",
+   "setup": "draw {b}; light from one side",
+   "ask": "draw the shape lightly | half close your eyes: where can you still see the texture? mark that zone; it is often between the bright and the dark side | put your marks there: {r} | toward the light leave out every second mark, then most of them | in the shadow let them run together into one dark | count the marks in a coin-sized circle in the light, in the middle and in the shadow: do the numbers differ? | cover the middle zone with your hand; how much of the texture is left?",
+   "watch": [
+    {
+     "see": "the marks are equally dense everywhere",
+     "means": "that shows a flat pattern",
+     "next": "take marks out on the light side with the eraser"
+    },
+    {
+     "see": "the light side looks empty and unfinished",
+     "means": "there is no hint left",
+     "next": "put back three marks near the rim"
+    },
+    {
+     "see": "the outline does all the work",
+     "means": "the texture stops at a line",
+     "next": "let a few marks break the outline"
+    },
+    {
+     "see": "it takes very long",
+     "means": "perhaps every detail is drawn",
+     "next": "set a limit: 60 marks for the whole thing"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "feeling real surfaces and rubbing them": "texture-in-art",
+  "hatching to make grays": "hatching-and-cross-hatching",
+  "which mark suits a surface best": "several work; card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hatching (from memory, please check)",
+  "https://en.wikipedia.org/wiki/Stippling (from memory, please check)",
+  "own plan of trials"
+ ],
+ "lines": {
+  "mark": "Which kind of mark is described?",
+  "mark.h": "Lines lie side by side and do not cross.",
+  "mark.c": "A second set of lines crosses the first.",
+  "mark.d": "The gray is made from separate dots.",
+  "mark.s": "The line curls and wanders without a fixed direction.",
+  "mark.w1": "One direction, one set: hatching.",
+  "mark.w2": "The lines run alongside each other and never cross.",
+  "mark.w3": "Hatching may bend. The lines still do not cross.",
+  "mark.w4": "Lines beside lines, no crossing.",
+  "mark.w5": "The gaps change, but it is still one set of lines.",
+  "mark.w6": "Pressure changes along each line. The set stays one.",
+  "mark.w7": "One pull gives one set of lines side by side.",
+  "mark.w8": "Two sets cross, and that makes a net.",
+  "mark.w9": "Diamonds appear where two sets of lines cross.",
+  "mark.w10": "The new set runs across the old one.",
+  "mark.w11": "A wire fence is two sets of slanting lines.",
+  "mark.w12": "Upright and level lines cross.",
+  "mark.w13": "More than two sets still count as cross-hatching.",
+  "mark.w14": "Bent lines can cross as well.",
+  "mark.w15": "A pen that does not slide leaves dots.",
+  "mark.w16": "Specks are dots, and their number makes the gray.",
+  "mark.w17": "Separate points, no lines.",
+  "mark.w18": "A mark that is no longer than it is wide is a dot.",
+  "mark.w19": "Taps leave dots.",
+  "mark.w20": "Points that thin out make a lighter gray.",
+  "mark.w21": "Tiny round specks are dots.",
+  "mark.w22": "Curling without a direction is scribbling.",
+  "mark.w23": "Loops that lie over one another at random: scumbling.",
+  "mark.w24": "One wandering line, no order.",
+  "mark.w25": "Little circles at random make an even, cloudy gray.",
+  "mark.w26": "Round, loose movement: scumbling.",
+  "mark.w27": "Steel wool is a tangle of curls.",
+  "mark.w28": "Curls without order.",
+  "change.i1": "What changed?",
+  "change.i1.why": "Same dots, wider gaps. B looks lighter.",
+  "change.i2": "What changed?",
+  "change.i2.why": "B can look like stubble or felt, A more like combed hair.",
+  "change.i3": "What changed?",
+  "change.i3.why": "The lines stand where they stood. They are only darker and wider.",
+  "change.i4": "What do you try first?",
+  "change.i4.why": "In the light the eye fills in what is missing.",
+  "change.i5": "Which case breaks this rule?",
+  "change.i5.why": "Dots that lie in long rows can show grain too. The rule is a tip.",
+  "change.i6": "Which case breaks this rule?",
+  "change.i6.why": "Smooth metal has slow changes of gray beside sharp bright spots.",
+  "change.i7": "What will viewers notice?",
+  "change.i7.why": "Direction tells how hair lies.",
+  "change.i8": "Which plan gives the most for the time?",
+  "change.i8.why": "The eye goes on with a pattern that has been started.",
+  "change.i9": "What would help?",
+  "change.i9.why": "The strokes fit both. The form below tells them apart.",
+  "change.i10": "Which change can do that?",
+  "change.i10.why": "Strokes that jump from pale to dark look rougher than even ones.",
+  "change.i11": "Where do you expect the sharper bright spots?",
+  "change.i11.why": "Smooth, shiny things mirror the light in small sharp spots. Wool scatters it.",
+  "change.i12": "What is missing?",
+  "change.i12.why": "Marks have to show texture and light at once.",
+  "change.i13": "What does that tell you?",
+  "change.i13.why": "Marks melt together with distance.",
+  "change.i14": "What did the rubbing take away?",
+  "change.i14.why": "Dark marks beside white gaps made it rough.",
+  "change.i15": "Why can you not say what did it?",
+  "change.i15.why": "Length and pressure both changed. Change one at a time.",
+  "change.i16": "What change makes it look twisted?",
+  "change.i16.why": "The strands wind round, so slanting marks that repeat tell the twist.",
+  "change.i17": "What can the marks do there?",
+  "change.i17.why": "A worn place is smoother than its surroundings.",
+  "change.i18": "How do the leaves differ in a drawing?",
+  "change.i18.why": "From far away the single leaf cannot be seen.",
+  "change.i19": "Which way does the patch get darker?",
+  "change.i19.why": "More dots leave less white.",
+  "change.i20": "Did the artist forget the rest?",
+  "change.i20.why": "A few marks are enough for the eye to go on.",
+  "change.i21": "What would look smoother?",
+  "change.i21.why": "A visible net looks like coarse threads.",
+  "change.i22": "What makes the drop look wet?",
+  "change.i22.why": "A drop is smooth and shows the light as a small sharp spot.",
+  "change.i23": "What do you change first?",
+  "change.i23.why": "Look for one difference each: sharp stones, round holes, soft tufts."
+ }
+}

@@ -26,53 +26,69 @@ status: validated
 # Visual Weight and Balance Perception
 
 ## Core Idea
-Visual weight refers to how much visual 'pull' an element has—how much it commands attention. Large, dark, saturated, or textured elements feel heavy; small, light, desaturated, or smooth elements feel light. Balance doesn't require equal weight on both sides; a large element on one side can be balanced by several small elements on the other.
+Some parts of a picture seem heavier. Often they are large, vivid, detailed or unlike their ground. Several small parts can hold one large one. You find out how heavy something seems by asking people, not by measuring. Change only one thing at a time, or you will not know what did it.
 
 ## Questions
 
 ```yaml
-- question: "A designer places a small, vivid red circle on the right side of a layout. On the left is a large, light-gray rectangle three times its size. The designer is surprised that the composition still feels weighted toward the right. What best explains this?"
+- question: "You want to know whether darkness makes a shape seem heavier. Which pair is fair?"
   type: multiple-choice
   options:
-    - "Size is always the dominant factor, so the large gray rectangle must be outweighing the circle"
-    - "Saturation and darkness can give a small element more visual pull than a much larger but muted element"
-    - "Elements on the right side of a layout always feel heavier due to reading direction"
-    - "Visual weight depends only on the number of elements, not their properties"
+    - "A large dark star and a small pale star"
+    - "A dark star and a pale star of the same size"
+    - "A dark star and a dark moon"
+    - "A dark star alone and a pale star in a crowd"
   answer: 1
-  explanation: "Visual weight is not synonymous with size. A small, highly saturated, dark element can feel heavier than a large muted one because saturation, darkness, and color intensity all contribute to how much attention an element commands. The vivid red circle draws the eye more forcefully than the large but tonally quiet gray rectangle. Understanding that multiple properties contribute — and that they interact — is the key skill in visual weight perception."
+  explanation: "Only the tone differs. Large and small stars differ in size too. A star and a moon differ in shape. A lone star and one in a crowd differ in their neighbors."
 
-- question: "A layout has a large dark photograph on the left that makes the composition feel unbalanced. Which of the following would most effectively rebalance it without adding a symmetrical copy of the photo?"
+- question: "11 of 20 people choose the red shape, 9 the gray one. What do you write?"
   type: multiple-choice
   options:
-    - "Remove all other elements from the right side to reduce visual competition"
-    - "Place a single tiny element in the exact center of the layout"
-    - "Add a cluster of smaller, higher-contrast elements on the right whose combined visual weight matches the photograph"
-    - "Mirror the photograph on the right side at reduced opacity"
+    - "Red shapes are heavier"
+    - "Nine people were wrong"
+    - "No clear winner"
+    - "Gray shapes are never heavy"
   answer: 2
-  explanation: "Asymmetrical balance works like a seesaw: a lighter object placed farther from the fulcrum can balance a heavier one near the center. Multiple small, high-contrast elements can collectively carry as much visual weight as one large dark element. This is the practical skill: distributing unlike elements so their combined pull feels equal. Option D would work, but it converts the layout to near-symmetry, not asymmetric balance."
+  explanation: "Such a small lead can easily come by chance. Nobody is wrong about how a shape strikes them."
 
-- question: "An isolated element surrounded by empty space feels lighter because there is less surrounding visual noise to compete with."
+- question: "An element with empty space around it always seems lighter, because nothing is near it."
   type: true-false
   answer: false
-  explanation: "Isolation increases visual weight, not decreases it. Empty space around an element acts as a frame that concentrates the viewer's attention on it — the element stands out more, not less. A single shape in open space draws the eye more forcefully than the same shape crowded among other elements. This is counterintuitive but important: 'emptiness' around an element amplifies its pull rather than diminishing it."
+  explanation: "Usually it is the other way round: many people notice a lone shape more. “Always” would need more than a rule of thumb."
 
-- question: "Visual weight can be adjusted by modifying properties other than size, including darkness, saturation, texture, and isolation."
+- question: "If you change size and tone at the same time, you cannot tell which of them made the difference."
   type: true-false
   answer: true
-  explanation: "This is the core practical insight of visual weight: size is the most obvious contributor but far from the only one. A small dark element can outweigh a large light one; a saturated element outweighs a muted one of the same size; a textured or detailed element holds the eye longer than a smooth one; an isolated element feels heavier than one surrounded by others. Because weight has multiple contributing factors, you have multiple levers to pull when rebalancing a composition."
+  explanation: "Both could be the reason, or both together. Test them one after the other."
 
-- question: "Why is symmetrical balance considered automatic while asymmetrical balance requires active perceptual judgment?"
+- question: "Why do we ask people about visual weight, instead of weighing or measuring the picture?"
   type: short-answer
-  answer: "Symmetrical balance mirrors the layout, so every element on one side has a counterpart on the other — the weights cancel automatically by construction. Asymmetrical balance requires the designer to judge whether unlike elements (a large dark photo vs. several small vivid shapes) feel equivalent in their total pull on the viewer's attention. That judgment depends on understanding how size, darkness, saturation, isolation, and position each contribute to visual weight and how they can offset each other — a perception that must be trained and actively applied."
-  explanation: "The practical technique — squinting until details blur and only broad tonal masses remain — helps externalize this judgment. If one side would 'tip' the imaginary fulcrum, something needs adjustment. The point is that asymmetrical balance is a deliberate choice, not an accident of throwing elements on a page."
+  answer: "Visual weight is how strongly a part seems to pull. That happens in viewers, so only they can tell."
+  explanation: "Researchers have tried to calculate it from the center of the dark and light areas. The simple form of that idea did not predict what people chose."
 ```
 
 ## Explainer
 
-You already understand that compositions can be symmetrical or asymmetrical, and that contrast directs the viewer's eye. Visual weight is the mechanism that makes both of those principles work. Every element in a composition exerts a kind of gravitational pull on the viewer's attention, and the total distribution of that pull across the composition is what creates the sensation of balance — or imbalance.
+One person says, “The red dot is heavier!” Another says, “No, the gray square!” Who is right? Neither shape can be weighed.
 
-Several properties contribute to an element's **visual weight**. Size is the most obvious: larger elements feel heavier. But darkness matters too — a small black square can feel heavier than a large light-gray rectangle. **Saturation** adds weight; a vivid red circle commands more attention than a muted beige one of the same size. Texture and detail increase weight because the eye lingers on complexity. Isolation increases weight — a single element surrounded by empty space draws more attention than one crowded among others. Even position matters: elements near the edge or bottom of a composition feel heavier than elements near the center or top, because our visual system is calibrated by gravity and expects weight to settle downward.
+**Visual weight** is how strongly a part seems to pull. A **rule of thumb** is a rough guide that often helps: size, contrast, color, detail and room can add weight.
 
-The practical skill is learning to **balance unlike elements against each other**. Symmetrical balance is straightforward — mirror the layout and the weights cancel automatically. But asymmetrical balance is far more versatile and dynamic. Imagine a seesaw: a heavy object close to the fulcrum can be balanced by a lighter object farther from the center. The same logic applies visually. A large, dark photograph on the left side of a layout might be balanced by a cluster of small, bright text elements and a vivid accent color on the right. The weights are different in kind, but they feel equivalent in pull.
+A **fair pair** is two pictures with one difference only. Then ask a **neutral** question, one that does not push toward an answer. Swap sides between viewers and write down the numbers.
 
-To train this perception, squint at a composition until the details blur and only the broad tonal shapes remain. Does one side of the composition feel like it would "tip" if the page were a physical surface? If so, you have an imbalance. You can fix it by adjusting any of the weight-contributing properties: make an element larger or smaller, darker or lighter, more or less saturated, more or less isolated. The goal is not perfect equilibrium in every case — sometimes deliberate imbalance creates tension and energy — but you should always be choosing the balance point intentionally rather than arriving at it by accident.
+Here is a worked example with invented numbers.
+
+1. Draw two equal circles, black and pale gray, on white paper.
+2. Ask 20 people which one seems heavier.
+3. Say that 17 choose black.
+4. Write, “17 of these 20 people called the black circle heavier on white.”
+5. Now draw the same circles on black paper. Say that 15 of 20 choose the pale one.
+6. You learned that the difference from the ground counts.
+7. You learned nothing yet about other shapes or other people.
+
+Rudolf Arnheim, a thinker about art, said that pictures balance like objects. McManus and others tested one form of this. People did not prefer photos balanced exactly at the middle. So treat a rule of thumb as a rough guide, not a law.
+
+Artists often squint until only large light and dark shapes remain. This helps them see the big shapes. A tilt can also be wanted.
+
+**A thing to try.** Draw the same leaf twice and make one much darker. Bet which people will call heavier. Ask five people you know the same neutral question, swapping sides. Write the result with the number of people, and what it does not show. If stuck, cross out all that both drawings share. If more than one thing is left, the pair is not fair.
+
+You may hear “One clear vote proves a rule.” It speaks for these people and these pictures. “An even result is a failed test” is wrong too: neither side won. And what people say about where their eyes went is what they remember noticing.

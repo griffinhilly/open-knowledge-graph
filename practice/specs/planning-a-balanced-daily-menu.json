@@ -46,13 +46,18 @@
   },
   "plans-for-nobody": {
    "looks": "forgets time, money, kitchen or liking",
-   "suggests": "paper is patient",
-   "next": "walk through the day by the clock"
+   "suggests": "may be mixing up what suits the day with what suits the person",
+   "next": "ask: would it change for another eater, or on another day?"
   },
   "swaps-at-random": {
    "looks": "swaps a food for one that does another job",
    "suggests": "any swap seems fine",
    "next": "ask what the first food was there for"
+  },
+  "misses-the-added-food": {
+   "looks": "misses that a food group was added",
+   "suggests": "may think of the cook or the guest first, but here a food was added",
+   "next": "ask which food group was not on the plate before"
   }
  },
  "tasks": [
@@ -310,8 +315,8 @@
       "t": "Plain noodles get peas and grated carrots.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r1"
      },
@@ -319,8 +324,8 @@
       "t": "An orange goes beside the cheese sandwich.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r2"
      },
@@ -328,8 +333,8 @@
       "t": "Beans go into the vegetable soup.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r3"
      },
@@ -337,8 +342,8 @@
       "t": "The salad gets bread on the side.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r4"
      },
@@ -346,8 +351,8 @@
       "t": "Yogurt goes on the fruit.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r5"
      },
@@ -355,8 +360,8 @@
       "t": "Spinach goes into the omelet.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r6"
      },
@@ -364,8 +369,8 @@
       "t": "Rice gets lentils on top.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r7"
      },
@@ -373,8 +378,8 @@
       "t": "Crackers get hummus and cucumber.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r8"
      },
@@ -382,8 +387,8 @@
       "t": "Berries go into the oatmeal.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r9"
      },
@@ -391,8 +396,8 @@
       "t": "The bean salad gets corn tortillas.",
       "g": "g",
       "e": {
-       "d": "plans-for-nobody",
-       "p": "plans-for-nobody"
+       "d": "misses-the-added-food",
+       "p": "misses-the-added-food"
       },
       "w": "r10"
      },

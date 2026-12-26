@@ -1,0 +1,182 @@
+{
+ "title": "The skeleton inside a figure drawing",
+ "intro": "You are learning the simple frame under a figure and how its joints move. Then your drawn poses can look possible.",
+ "errors": {
+  "hinge-for-ball": {
+   "means": "You may be letting a hinge turn in all directions, since elbow and shoulder often move together.",
+   "next": "Picture the upper arm held still. What can still move?"
+  },
+  "ball-for-hinge": {
+   "means": "You may be taking a wide swing for a bend, by looking only at the hand or foot.",
+   "next": "Ask whether the whole limb swung or folded."
+  },
+  "forgets-the-twist": {
+   "means": "You may be overlooking that the forearm turns, because the turn looks like a wrist movement.",
+   "next": "Think of turning a key: the elbow stays and the thumb goes over."
+  },
+  "bends-a-bone": {
+   "means": "You may be bending a limb where there is no joint.",
+   "next": "Mark the joints first, then draw straight bones between them."
+  },
+  "takes-average-for-law": {
+   "means": "You may be taking a head count for a law.",
+   "next": "Say “about”, for a drawn adult."
+  },
+  "counts-heads-wrong": {
+   "means": "You may be miscounting head lengths, perhaps leaving out the head itself.",
+   "next": "Write “height divided by heads” and work it out."
+  }
+ },
+ "tasks": {
+  "which-joint-does-it": {
+   "title": "Which joint does it?",
+   "about": "This checks that you can tell hinge, ball and forearm movements apart."
+  },
+  "can-this-pose-be": {
+   "title": "Can this pose be?",
+   "about": "This checks that you can judge a drawn pose and work with head lengths."
+  },
+  "a-skeleton-of-paper": {
+   "title": "A skeleton of paper",
+   "materials": "stiff paper such as a cereal box, blunt scissors, pencil, a skeleton picture in a book, modeling clay or bits of tape for joints",
+   "setup": "The pose is {p}.",
+   "say": "1. Cut an egg head, a large rib egg and a bucket pelvis. Add arm strips, longer leg strips and foot wedges.\n2. Lay them like the picture. The gap is the spine.\n3. How many heads tall is it? Drawn adults are about seven and a half.\n4. Pose it, moving only at joints.\n5. Think: {c}\n6. Check for bent strips and unequal arms.\n7. Draw round it and add clothes.\n8. Can a partner, or you tomorrow, name the pose?",
+   "watch": [
+    {
+     "see": "If the pose works only when a strip bends:",
+     "means": "Bones are stiff.",
+     "next": "Move the joint above or below it."
+    },
+    {
+     "see": "If the arms are of different length:",
+     "means": "A bone does not grow with the pose.",
+     "next": "Lay one strip on the other and trim."
+    },
+    {
+     "see": "If the trunk moves as one block:",
+     "means": "The spine was forgotten.",
+     "next": "Tilt ribs and pelvis against each other."
+    },
+    {
+     "see": "If nobody can name the pose:",
+     "means": "Too little is folded or swung.",
+     "next": "Exaggerate one joint and try again."
+    }
+   ],
+   "safety": "Sit down to cut with blunt scissors. Use no knife or loose blade. No metal pins are needed.\nKeep small pieces away from a child under 3 or one who mouths things."
+  },
+  "the-frame-under-the-coat": {
+   "title": "The frame under the coat",
+   "materials": "a printed picture of a clothed figure from a book, magazine or museum page, thin paper, pencil",
+   "setup": "Choose {f}. Use no photo of anybody you know.",
+   "say": "1. Lay thin paper on the picture, or copy it large and light.\n2. Cross where elbow, knee, shoulder and hip must be. Use bumps and folds.\n3. Join the crosses. Add an egg for ribs and a bucket for the pelvis.\n4. Remove the picture. Does the frame show the pose?\n5. Measure both thighs. If unequal, which points toward you or away?\n6. Name two sure crosses and one guess. Say why.\n7. Draw the same frame in new clothes.",
+   "watch": [
+    {
+     "see": "If a cross sits where the sleeve is widest:",
+     "means": "Cloth hangs away from the bone.",
+     "next": "Look for the place where the sleeve folds."
+    },
+    {
+     "see": "If one thigh is much shorter:",
+     "means": "It may point at you.",
+     "next": "Look at the size of the knee, since near things look larger."
+    },
+    {
+     "see": "If the hips sit at the belt:",
+     "means": "A belt is clothes, and the leg joints lie lower.",
+     "next": "See where the leg folds when somebody sits."
+    },
+    {
+     "see": "If the talk turns to how the person’s body looks:",
+     "means": "This card is about the frame only.",
+     "next": "Go back to crosses and lines."
+    }
+   ],
+   "safety": "Use clothed figures and skeleton pictures only. Nobody measures or comments on another person’s face or body.\nYou need no photos of real people. There is no ideal: averages are only a place to start."
+  }
+ },
+ "lines": {
+  "joint": "Which kind of joint does most of this movement? Tap one. Then tap the check mark.",
+  "joint.h": "The limb folds in the middle and opens again.",
+  "joint.b": "The whole limb swings from its upper end.",
+  "joint.t": "The elbow stays, and the hand turns over.",
+  "joint.w1": "With the upper arm still, only the elbow can fold.",
+  "joint.w2": "The thigh rests on the seat, and the knee folds.",
+  "joint.w3": "The two outer joints of a finger only fold and stretch.",
+  "joint.w4": "The thighs rest on the wall. The knees fold and stretch.",
+  "joint.w5": "Folding and opening the arm happens at the elbow.",
+  "joint.w6": "The lower leg folds back at the knee.",
+  "joint.w7": "The last finger joint folds in one direction.",
+  "joint.w8": "The elbow stays in place and folds.",
+  "joint.w9": "Thigh still, shin moving: that is the knee opening.",
+  "joint.w10": "Each finger folds at its joints.",
+  "joint.w11": "A circle in the air needs a joint that turns every way: the shoulder.",
+  "joint.w12": "Three directions with a straight leg: only the hip can do that.",
+  "joint.w13": "The arm does not fold. It swings at the shoulder.",
+  "joint.w14": "The knees point outward because the thighs turned in the hips.",
+  "joint.w15": "The whole arm goes round at the shoulder.",
+  "joint.w16": "The leg moves out to the side, and that is the hip.",
+  "joint.w17": "Both arms move out at the shoulders.",
+  "joint.w18": "A stiff leg can move sideways only at the hip.",
+  "joint.w19": "The upper arm goes back, and that is the shoulder.",
+  "joint.w20": "The straight leg travels round the hip.",
+  "joint.w21": "The hand turns over although elbow and shoulder rest.",
+  "joint.w22": "Palm up and palm down come from the two forearm bones.",
+  "joint.w23": "The turn runs through the forearm.",
+  "joint.w24": "The cup tips because the forearm turns.",
+  "joint.w25": "The hand turns round the line of the forearm.",
+  "joint.w26": "The hand rolls over, and the elbow stays.",
+  "joint.w27": "The wrist shows first its back, then its front.",
+  "joint.w28": "The hand tips left and right as the forearm turns to and fro.",
+  "joint.w29": "The arm rests. Only the turn in the forearm is left.",
+  "joint.w30": "With the elbow at your side the thumb goes round by the forearm.",
+  "pose.i1": "What is wrong? Tap one. Then tap the check mark.",
+  "pose.i1.why": "Between elbow and wrist run two straight bones.",
+  "pose.i2": "Which idea was forgotten? Tap one. Then tap the check mark.",
+  "pose.i2.why": "The lower leg folds back. Sideways swings come from the hip.",
+  "pose.i3": "How high is the head? Tap one. Then tap the check mark.",
+  "pose.i3.why": "60 divided by 7 1/2 is 8.",
+  "pose.i4": "How high do you draw the head? Tap one. Then tap the check mark.",
+  "pose.i4.why": "30 divided by 7 1/2 is 4.",
+  "pose.i5": "How tall is the whole figure? Tap one. Then tap the check mark.",
+  "pose.i5.why": "3 times 7 is 21. The head itself is one of the seven.",
+  "pose.i6": "How high is the head? Tap one. Then tap the check mark.",
+  "pose.i6.why": "25 divided by 5 is 5.",
+  "pose.i7": "How much taller is the adult in the drawing? Tap one. Then tap the check mark.",
+  "pose.i7.why": "28 minus 20 is 8.",
+  "pose.i8": "What is wrong with this sentence? Tap one. Then tap the check mark.",
+  "pose.i8.why": "Real people differ. The number only helps to start a drawing.",
+  "pose.i9": "What happens to the egg? Tap one. Then tap the check mark.",
+  "pose.i9.why": "The bending happens in the spine. The rib cage stays nearly stiff.",
+  "pose.i10": "What gets lost? Tap one. Then tap the check mark.",
+  "pose.i10.why": "The spine is a chain of many small bones that can curve.",
+  "pose.i11": "What do you use it for? Tap one. Then tap the check mark.",
+  "pose.i11.why": "Elbow tip and kneecap lie close under skin and cloth, so they mark the joints.",
+  "pose.i12": "Choose one. Tap one. Then tap the check mark.",
+  "pose.i12.why": "At the belly no bone lies close under the skin. It changes with every breath.",
+  "pose.i13": "What would look more real? Tap one. Then tap the check mark.",
+  "pose.i13.why": "The shoulder blade and collarbone move with the arm.",
+  "pose.i14": "How do you check? Tap one. Then tap the check mark.",
+  "pose.i14.why": "Bones do not change their length. Compare the same bone on both sides.",
+  "pose.i15": "Is this a mistake? Tap one. Then tap the check mark.",
+  "pose.i15.why": "The bone keeps its length, but we see it from the front.",
+  "pose.i16": "Which pose is impossible? Tap one. Then tap the check mark.",
+  "pose.i16.why": "Without an elbow the arm cannot fold.",
+  "pose.i17": "What can a real shoulder do that the puppet cannot? Tap one. Then tap the check mark.",
+  "pose.i17.why": "The puppet turns in one flat plane, a ball in a cup in many.",
+  "pose.i18": "What is missing between them? Tap one. Then tap the check mark.",
+  "pose.i18.why": "The legs hang on the pelvis, and the spine joins it to the ribs.",
+  "pose.i19": "Why is B safer? Tap one. Then tap the check mark.",
+  "pose.i19.why": "If a joint sits in the wrong place, you see it before the details are done.",
+  "pose.i20": "What is the best comment? Tap one. Then tap the check mark.",
+  "pose.i20.why": "Rules of the skeleton are for believable poses. A cartoon may want something else.",
+  "pose.i21": "What does this say about drawing? Tap one. Then tap the check mark.",
+  "pose.i21.why": "Joints set limits, but not the same ones for all.",
+  "pose.i22": "What do you follow? Tap one. Then tap the check mark.",
+  "pose.i22.why": "The pelvis is stiff, but it can tilt as a whole.",
+  "pose.i23": "What is the reason? Tap one. Then tap the check mark.",
+  "pose.i23.why": "In a growing body several bones join into one.",
+  "pose.i24": "How many heads tall is it now? Tap one. Then tap the check mark.",
+  "pose.i24.why": "40 divided by 8 is 5. That looks more like a small child."
+ }
+}

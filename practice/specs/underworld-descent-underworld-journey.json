@@ -1,0 +1,892 @@
+{
+ "topic": "underworld-descent-underworld-journey",
+ "learner": "self",
+ "jobs": {
+  "why-go-down": "recognize the reason for the journey",
+  "which-part": "name guide, guard, price and rule",
+  "a-rule-and-a-reason": "produce; design a rule that fits the world",
+  "why-did-he-turn": "argue about Orpheus with evidence"
+ },
+ "understand": {
+  "what": "in some old stories a living person goes down to the land of the dead and comes back",
+  "why": "they go to learn something, to bring somebody back, or to do a task or fetch a thing",
+  "parts": "such a journey often has a guide, a guard, a price and a rule; the breaking of the rule often decides the end",
+  "end": "most come back changed or with empty hands; the stories do not say that death can be undone",
+  "people": "how the dead are thought of differs from people to people; for many it is a matter of living faith"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "says why somebody goes to the land of the dead in a story"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "names guide, guard, price and rule in a scene"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "invents a rule for an underworld that fits its world and drives the plot"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "backs a reason for Orpheus’ look back with a text"
+  }
+ },
+ "errors": {
+  "picks-reason-l": {
+   "looks": "thinks it is for an answer",
+   "suggests": "ask what the traveler has in the end: a word, a person or a thing?",
+   "next": "look for a question"
+  },
+  "picks-reason-b": {
+   "looks": "thinks it is to bring somebody back",
+   "suggests": "perhaps the traveler only wants to speak with the person",
+   "next": "look for “come with me” or “give back”"
+  },
+  "picks-reason-t": {
+   "looks": "thinks it is a task",
+   "suggests": "ask who gave the order",
+   "next": "look for a thing that is to be carried up"
+  },
+  "picks-partof-g": {
+   "looks": "thinks it is a guide",
+   "suggests": "ask whether this figure helps or stops",
+   "next": "look for “this way”"
+  },
+  "picks-partof-w": {
+   "looks": "thinks it is a guard",
+   "suggests": "ask whether the traveler is stopped",
+   "next": "look for a gate, a dog, a “halt”"
+  },
+  "picks-partof-p": {
+   "looks": "thinks it is a price",
+   "suggests": "ask what the traveler no longer has afterward",
+   "next": "look for giving"
+  },
+  "picks-partof-r": {
+   "looks": "thinks it is a rule",
+   "suggests": "ask what happens if one does it wrong",
+   "next": "look for “do not” or “only if”"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-go-down",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "l": "to learn something",
+     "b": "to bring somebody back",
+     "t": "to do a task or fetch a thing"
+    },
+    "items": [
+     {
+      "t": "Odysseus asks the dead seer Tiresias how he can get home.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Aeneas looks for his father, who shows him what will become of his people.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Odin rides to the gate of Hel and asks a seeress why his son has bad dreams.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Väinämöinen goes to the land of the dead to look for the missing words for his boat.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In a made-up tale a judge goes down to ask who spoke the truth.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Grandmother, where did you hide the key?” That is all she wants to ask down there.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A made-up queen wants to hear from the first queen how one ends a war.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A singer goes down because nobody up here knows the third verse.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“What did you want to tell me on that evening?” The brother has walked seven days for this sentence.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The young doctor asks the old one below which herb it was.",
+      "g": "l",
+      "e": {
+       "b": "picks-reason-b",
+       "t": "picks-reason-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Orpheus plays before the king and queen of the dead until they give him Eurydice.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Hermod rides for nine nights to ask Hel to let Baldr go.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The god Dionysus goes down for his mother Semele and leads her up to the gods.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In a made-up tale a sister carries a lamp down so that her brother can see the way up.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“I am taking him with me,” says the old woman to the gatekeeper. “He has not finished his soup.”",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A made-up village sends its best talker: he is to ask the lord of the dead to give the teacher back.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The friend stands before the judge of the dead and asks him to set the other one free.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A boat with two seats goes down. On the way back both are to be taken.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "She calls his name through the gate until the echo learns it. “Come,” she says.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The three brothers hold a rope. The fourth is down there and is to tie it round himself.",
+      "g": "b",
+      "e": {
+       "l": "picks-reason-l",
+       "t": "picks-reason-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "King Eurystheus orders Heracles to bring up the dog Cerberus.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Venus sends Psyche down with a little box for the beauty of Proserpina.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In a made-up tale the king wants the ring that he was buried with in another life.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“Take this letter down and bring me the receipt,” says the sky god.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Theseus must give back a crown there that was only lent, a made-up tale says.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The smith’s fire has gone out. Only down there does one still burn. He takes a pot along.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "For her last test the pupil has to sweep the stairs of the dead.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "They have made a bet: he will bring up a stone from the black river.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The bell of the world above is cracked. Its twin hangs below. Two strong men set out.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“One apple from the garden of the silent,” it says on the list, between bread and nails.",
+      "g": "t",
+      "e": {
+       "l": "picks-reason-l",
+       "b": "picks-reason-b"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "partof",
+    "groups": {
+     "g": "a guide",
+     "w": "a guard",
+     "p": "a price",
+     "r": "a rule"
+    },
+    "items": [
+     {
+      "t": "The Sibyl, an old seer, walks ahead of Aeneas into the cave.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Hermes, with his staff, leads the souls along the dark road.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Circe tells Odysseus on which wind to sail and where the two rivers meet.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A white dog looks round at the fork: are you coming?",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“I have been here for a thousand years. Left at the poplar,” says the gardener of the dead.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "On the wall are arrows in chalk, and next to them stands the girl who drew them.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The blind singer takes her by the sleeve. “Down here I see better than you.”",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A tower speaks and tells Psyche which door she must take.",
+      "g": "g",
+      "e": {
+       "w": "picks-partof-w",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Three heads lift, three mouths growl: Cerberus lies across the entrance.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "At the bridge stands Modgud and asks the rider his name and his business.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Seven gates, and at each the gatekeeper calls: “Who are you?”",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The river has no ford and the reeds have eyes. They close behind each step back.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“The living to the other counter,” says the clerk without looking up.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two stone lions stand before the stairs. When she takes a step, so do they.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The iron gate has teeth. It snaps shut as soon as a living foot comes near.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The watchman lowers his spear across the path and does not say a word.",
+      "g": "w",
+      "e": {
+       "g": "picks-partof-g",
+       "p": "picks-partof-p",
+       "r": "picks-partof-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A coin for the ferryman.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Aeneas lays a golden branch at the queen’s door.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Odysseus pours out milk and honey, wine and water for the dead.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "At each gate Inanna must hand over one sign of her power, until none is left.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He may go in, but his voice stays with the gatekeeper.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“What will you give me for it?” “The memory of my first snow.”",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "She leaves her hair at the well, a whole braid. Only then does the rope come down.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "For every question she grows one year older. She asks three.",
+      "g": "p",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "r": "picks-partof-r"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Do not look round until you stand in the light.”",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Do not open the box,” Psyche is told.",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Eat nothing at their table, not even a crumb.”",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“You may stay until the candle is down, and no longer.”",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Speak to the first one, and to no one after that.”",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“Only if everything in the world weeps for him may he go,” says Hel.",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Say no name aloud here,” stands over the door in stone.",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“Go up backward, and count aloud.”",
+      "g": "r",
+      "e": {
+       "g": "picks-partof-g",
+       "w": "picks-partof-w",
+       "p": "picks-partof-p"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-and-a-reason",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a gray land below in which no bird sings and no bread is baked",
+      "g": "an old man who keeps a list of names",
+      "q": "what does the visitor take back that weighs nothing?"
+     },
+     {
+      "w": "a railroad station under the hills; trains only arrive",
+      "g": "a woman at the lost-and-found desk",
+      "q": "why does the visitor have to catch the only train up?"
+     },
+     {
+      "w": "a library in which every book is somebody’s life",
+      "g": "a librarian who whispers",
+      "q": "which page may the visitor read, and which not?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {w}",
+   "ask": "the one who meets the visitor: {g} | a made-up traveler comes with one question; write it down | invent a rule of the place and the reason for it | write 120 to 150 words in which the rule becomes hard to keep | the traveler goes home at the end | answer: {q}",
+   "watch": [
+    {
+     "see": "the rule could stand anywhere",
+     "means": "it is not yet a rule of this place",
+     "next": "ask what the place has to protect"
+    },
+    {
+     "see": "the traveler wants to stay",
+     "means": "then it is another story",
+     "next": "let somebody above call, and let the traveler hear it"
+    },
+    {
+     "see": "the place turns dark and cruel",
+     "means": "it need not be so; in many old stories the land is only gray and quiet",
+     "next": "leave the cruel things out and write what the traveler misses from above"
+    }
+   ],
+   "safety": "This story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life."
+  },
+  {
+   "id": "why-did-he-turn",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "Virgil: a sudden madness seizes the lover, and he stops, almost in the light, and looks back.",
+      "a": "love that cannot wait",
+      "b": "he forgets the rule"
+     },
+     {
+      "v": "Ovid: he is afraid that she may grow weak, and he longs to see her; so he turns his eyes.",
+      "a": "care for her",
+      "b": "he does not trust the promise"
+     },
+     {
+      "v": "A made-up version: he hears no steps behind him. He asks, and she may not answer.",
+      "a": "the silence is too much for him",
+      "b": "the rule was made so that one breaks it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Orpheus may lead Eurydice up if he does not look back. He looks back, and she is gone. One telling: {v}",
+   "ask": "one reading: {a} | another reading: {b} | find for each a word in this telling | choose the stronger one and give your reason in three sentences | write a sentence for somebody who sees it the other way | write what the story would lose if he did not turn",
+   "watch": [
+    {
+     "see": "you say that he was stupid",
+     "means": "then the story is over quickly",
+     "next": "ask what you would have to hear in order to turn round"
+    },
+    {
+     "see": "your reason is not in this telling",
+     "means": "perhaps it is from another one or from a film",
+     "next": "write from where you have it"
+    },
+    {
+     "see": "the story makes you sad",
+     "means": "it has made people sad for 2,000 years",
+     "next": "stop when you like, or go on with the last question"
+    }
+   ],
+   "safety": "This story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life."
+  }
+ ],
+ "left_out": {
+  "Persephone’s abduction and Izanagi and Izanami": "violence and decay; not for this age",
+  "Inanna’s death on the hook": "only the seven gates are told",
+  "descriptions of punishments and corpses": "not needed",
+  "the descent into hell in Christian faith and other living beliefs": "named as faith, not told as myth"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/1727 (Odyssey, book 11)",
+  "https://www.gutenberg.org/ebooks/228 (Aeneid, book 6)",
+  "https://en.wikipedia.org/wiki/Inanna (the descent)",
+  "https://en.wikipedia.org/wiki/Katabasis"
+ ],
+ "lines": {
+  "reason": "why does somebody go down to the land of the dead here?",
+  "reason.l": "an answer is wanted",
+  "reason.b": "a person who has died is to return",
+  "reason.t": "somebody has ordered it, or a thing is needed",
+  "reason.w1": "he wants advice for the voyage",
+  "reason.w2": "he comes back with a picture of the future",
+  "reason.w3": "he rides for an answer",
+  "reason.w4": "Words are something to know, not a thing to carry.",
+  "reason.w5": "only the dead witness knows",
+  "reason.w6": "one question, one answer",
+  "reason.w7": "she looks for counsel",
+  "reason.w8": "the verse is knowledge",
+  "reason.w9": "he wants to hear what was left unsaid",
+  "reason.w10": "she needs his knowledge",
+  "reason.w11": "he wants to lead her up",
+  "reason.w12": "the gods want Baldr back",
+  "reason.w13": "in this story it works",
+  "reason.w14": "the lamp is for his return",
+  "reason.w15": "she wants him back at her table",
+  "reason.w16": "the teacher should return",
+  "reason.w17": "he asks for his friend’s return",
+  "reason.w18": "the second seat is for the one who is missed",
+  "reason.w19": "she calls him to come with her",
+  "reason.w20": "they want to pull him up",
+  "reason.w21": "it is the last of his labors",
+  "reason.w22": "one of the four tasks",
+  "reason.w23": "a thing is to be fetched",
+  "reason.w24": "he is a messenger with an order",
+  "reason.w25": "the task is to return a thing",
+  "reason.w26": "he fetches fire",
+  "reason.w27": "the work is her test",
+  "reason.w28": "a stone, because of a bet",
+  "reason.w29": "they are after the bell",
+  "reason.w30": "a thing on a list of errands",
+  "partof": "which part of the journey does this scene show?",
+  "partof.g": "somebody shows or knows the way",
+  "partof.w": "somebody or something bars the way",
+  "partof.p": "something must be given",
+  "partof.r": "something must or must not be done",
+  "partof.w1": "she knows the way down",
+  "partof.w2": "he is the one who leads",
+  "partof.w3": "she describes the way",
+  "partof.w4": "it leads them on",
+  "partof.w5": "he knows the place",
+  "partof.w6": "she has marked the road",
+  "partof.w7": "he takes over the lead",
+  "partof.w8": "it gives her the directions",
+  "partof.w9": "the dog lets nobody pass",
+  "partof.w10": "she keeps the bridge",
+  "partof.w11": "he bars every gate",
+  "partof.w12": "the river itself bars the way",
+  "partof.w13": "he will not let the living in",
+  "partof.w14": "they block the stairs",
+  "partof.w15": "the gate keeps the living out",
+  "partof.w16": "he stops the traveler",
+  "partof.w17": "the crossing must be paid for",
+  "partof.w18": "it is the gift that she claims",
+  "partof.w19": "he gives before he may ask",
+  "partof.w20": "she pays gate by gate",
+  "partof.w21": "he gives his voice",
+  "partof.w22": "a memory is the payment",
+  "partof.w23": "the braid is given",
+  "partof.w24": "she pays with years",
+  "partof.w25": "Orpheus gets this condition",
+  "partof.w26": "something is forbidden to her",
+  "partof.w27": "a “do not” for the visit",
+  "partof.w28": "time is limited by a condition",
+  "partof.w29": "it lays down with whom one may speak",
+  "partof.w30": "the return hangs on a condition",
+  "partof.w31": "a law over the door",
+  "partof.w32": "it says how one has to go"
+ }
+}

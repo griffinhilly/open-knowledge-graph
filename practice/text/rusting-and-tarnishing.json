@@ -45,6 +45,10 @@
   "does-not-use-the-text": {
    "means": "Your child may be guessing.",
    "next": "Read again and ask, \"Where are iron, oxygen and water here?\""
+  },
+  "not-a-metal": {
+   "means": "Your child may think that everything old gets such a coat.",
+   "next": "Ask, \"Is it a metal at all?\""
   }
  },
  "tasks": {

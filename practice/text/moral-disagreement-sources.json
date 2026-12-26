@@ -3,7 +3,7 @@
  "intro": "You are learning to find where two people part. It may be the facts, a word, or what matters more.",
  "errors": {
   "facts-overlooked": {
-   "means": "You may think that every moral dispute is about values.",
+   "means": "You may think that every moral dispute is about values or words.",
    "next": "Ask: is there something that they could look up, count or test?"
   },
   "word-overlooked": {
@@ -25,6 +25,10 @@
   "news-that-does-not-bear": {
    "means": "Any news on the subject may look important.",
    "next": "Ask: which sentence of the two does this news make true or false?"
+  },
+  "words-end-it-all": {
+   "means": "You may think that a dispute ends once the words are clear.",
+   "next": "Ask: suppose they agreed on all the words. Would they still differ?"
   }
  },
  "tasks": {

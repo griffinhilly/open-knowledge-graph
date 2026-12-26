@@ -3,7 +3,7 @@
  "intro": "You are learning how four sciences study the sea together, and why the sea matters for the weather.",
  "errors": {
   "says-physics": {
-   "means": "You may take anything that moves for physics.",
+   "means": "You may take anything that moves or can be measured for physics.",
    "next": "Ask whether the question is about how water moves or warms."
   },
   "says-chemistry": {
@@ -15,7 +15,7 @@
    "next": "Ask whether it is about living things themselves."
   },
   "says-geology": {
-   "means": "You may take anything deep down for geology.",
+   "means": "You may take anything deep down, or any stone or metal, for geology.",
    "next": "Ask whether it is about the sea floor."
   },
   "skips-a-link": {

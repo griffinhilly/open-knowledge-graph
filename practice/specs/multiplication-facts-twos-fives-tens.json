@@ -46,8 +46,8 @@
   },
   "goes-by-the-first-digit": {
    "looks": "puts 52 with the 5s because it begins with 5",
-   "suggests": "may look at the first digit",
-   "next": "count by 5s to 50 and one further: 55, not 52"
+   "suggests": "may put a number with the 5s because it begins with 5, such as 52, or with the 2s because it begins with 2 or 4. They may look at the first digit",
+   "next": "cover the first digit and look at the last one"
   },
   "forgets-a-table": {
    "looks": "puts a number that ends in 0 into one table only",

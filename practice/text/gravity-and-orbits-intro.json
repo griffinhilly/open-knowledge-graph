@@ -33,6 +33,10 @@
   "picks-an-odd-reason": {
    "means": "The answer you chose does not follow from the text.",
    "next": "Read the text again and point to the words that decide."
+  },
+  "overlooks-what-changes": {
+   "means": "You may have missed that the distance grows or that mass is lost.",
+   "next": "Ask what changes: the distance, a mass or neither."
   }
  },
  "tasks": {

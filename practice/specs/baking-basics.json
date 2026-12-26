@@ -1,0 +1,845 @@
+{
+ "topic": "baking-basics",
+ "learner": "self",
+ "understand": {
+  "gas": "yeast, or baking soda with something sour, or baking powder makes gas; steam and beaten egg lift too",
+  "net": "wheat flour and water build a net, gluten, that holds the gas; kneading and time make it stronger",
+  "tender": "fat, sugar and little stirring keep it tender",
+  "set": "heat sets the walls; opened too early, a cake sinks",
+  "measure": "cups of flour differ, a scale gives the same amount again",
+  "raw": "raw flour and raw egg can carry germs: no tasting of dough or batter",
+  "oven": "the oven is a grown-up’s work: turning on, putting in, taking out"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells what each thing does in a dough"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads from a bake what happened and names one change"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "compares two recipes and predicts the crumb"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "plans who does what on a baking day"
+  }
+ },
+ "errors": {
+  "more-means-better": {
+   "looks": "expects more of a good thing to help",
+   "suggests": "one spoon helped, so three help more",
+   "next": "ask: what is too much of it like?"
+  },
+  "wrong-helper": {
+   "looks": "gives the job to another ingredient",
+   "suggests": "white powders look alike",
+   "next": "ask: who makes gas, who holds it, who keeps it soft?"
+  },
+  "heat-misread": {
+   "looks": "blames the dough for what the oven did",
+   "suggests": "nobody sees into the oven",
+   "next": "ask: pale, dark, sunken: outside or inside?"
+  },
+  "knead-everything": {
+   "looks": "treats every dough like bread",
+   "suggests": "kneading is the best-known step",
+   "next": "ask: should it be chewy or tender?"
+  },
+  "counts-wrong": {
+   "looks": "slips in amounts or time",
+   "suggests": "parts of cups are awkward",
+   "next": "write one line for each thing"
+  },
+  "raw-is-harmless": {
+   "looks": "tastes or shares raw dough",
+   "suggests": "it is sweet and smells good",
+   "next": "say which raw foods are in it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-what",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "g": "to make gas, so that it rises",
+     "n": "to hold it up",
+     "t": "to keep it soft and tender",
+     "b": "to give taste, color or bite"
+    },
+    "items": [
+     {
+      "t": "yeast in a pizza dough",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "baking powder in a banana cake",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "baking soda with yogurt in a flatbread",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "sourdough starter in a loaf",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "baking soda with vinegar in a cake without egg",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "yeast in cinnamon buns",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "baking powder in corn muffins",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "wheat flour, kneaded with water, in a loaf",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "eggs in a sponge cake, once they set",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "bread flour in bagels",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "psyllium in a gluten-free loaf",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "flour and water, folded and rested, in a flat loaf",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "egg in a cake made of ground almonds",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "gluten in pita bread",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "butter in shortbread",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "oil in focaccia dough",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "sugar in a soft cake, which holds on to water",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "lard in a tortilla",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "butter in brioche",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "yogurt and oil in naan",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "shortening in biscuits",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "raisins in a scone",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "sesame seeds on top of a loaf",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "cocoa in brownies",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "orange peel in a cake",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "caraway in rye bread",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "chocolate chips in cookies",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "egg wash that makes a shiny crust",
+      "g": "b",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "t": "wrong-helper"
+      }
+     },
+     {
+      "t": "baking powder in steamed buns",
+      "g": "g",
+      "e": {
+       "n": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "cream in scones",
+      "g": "t",
+      "e": {
+       "g": "wrong-helper",
+       "n": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     },
+     {
+      "t": "strong wheat flour in pretzels",
+      "g": "n",
+      "e": {
+       "g": "wrong-helper",
+       "t": "wrong-helper",
+       "b": "wrong-helper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-cake",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Muffins: baking soda tripled. They taste like soap and sank.",
+      "a": "the bubbles got too big and burst",
+      "no": {
+       "the soda made the batter too heavy": "wrong-helper",
+       "the oven was too kind to them": "heat-misread"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Dark outside, liquid inside.",
+      "a": "too hot",
+      "no": {
+       "too cold": "heat-misread",
+       "too small": "heat-misread"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Pale, flat cookies that ran into each other.",
+      "a": "chill the dough and leave gaps",
+      "no": {
+       "add twice the butter to it": "more-means-better",
+       "knead the dough for ten minutes": "knead-everything"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The cake rose, then sank when the door was opened after ten minutes.",
+      "a": "cool air came in before it had set",
+      "no": {
+       "the baking powder ran away": "wrong-helper",
+       "the pan was made of metal": "heat-misread"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bread is dense as a brick. The yeast packet was four years old.",
+      "a": "the yeast was dead",
+      "no": {
+       "the flour had too much gluten": "wrong-helper",
+       "the loaf had too much sugar": "wrong-helper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Muffins are tough and have tunnels. The batter was stirred for five minutes.",
+      "a": "stir only until no flour is dry",
+      "no": {
+       "stir for ten minutes, not five": "knead-everything",
+       "use bread flour, it is stronger": "knead-everything"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Bread tears when it is pulled thin, after one minute of kneading.",
+      "a": "more kneading or a longer rest",
+      "no": {
+       "more flour and a hotter oven": "more-means-better",
+       "a lot less water in the dough": "wrong-helper"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Baker A scoops the flour: 5 ounces. Baker B spoons it lightly: 4¼ ounces. Both say “1 cup”.",
+      "a": "a scale gives the same amount twice",
+      "no": {
+       "baker A has the better cup": "counts-wrong",
+       "a cup is always 5 ounces": "counts-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Recipe: 2 cups of flour. Your cups weigh 5 ounces, the writer’s 4¼.",
+      "a": "1½ ounces",
+      "no": {
+       "¾ ounce": "counts-wrong",
+       "3 ounces": "counts-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Cookies for 24: ¾ cup of sugar. You need 36.",
+      "a": "1⅛ cups",
+      "no": {
+       "1½ cups": "counts-wrong",
+       "¼ cup": "counts-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cake recipe asks for baking soda and has buttermilk in it. Baker C uses plain milk.",
+      "a": "something sour",
+      "no": {
+       "something sweet": "wrong-helper",
+       "something fat": "wrong-helper"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Salt was left out of the bread.",
+      "a": "it tastes flat and rises fast",
+      "no": {
+       "it does not rise at all": "wrong-helper",
+       "it stays white and raw inside": "heat-misread"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“More yeast, better bread.”",
+      "a": "it rises fast and tastes of yeast",
+      "no": {
+       "it doubles the size, no harm": "more-means-better",
+       "it makes the loaf sweeter": "wrong-helper"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The dough has doubled. It was forgotten for another three hours in a warm room.",
+      "a": "it falls together",
+      "no": {
+       "it triples and then stays up": "more-means-better",
+       "it bakes itself": "heat-misread"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cook licks the spoon with cookie dough.",
+      "a": "raw flour and raw egg",
+      "no": {
+       "too much sugar at once": "raw-is-harmless",
+       "only the egg, flour is safe": "raw-is-harmless"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Egg-free dough. “So a taste is fine.”",
+      "a": "no, raw flour is raw food",
+      "no": {
+       "yes, the egg was the only risk": "raw-is-harmless",
+       "yes, flour is dry and dead": "raw-is-harmless"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The toothpick comes out wet with batter.",
+      "a": "bakes on and tests again",
+      "no": {
+       "takes it out, it sets on the table": "heat-misread",
+       "makes the oven much hotter": "heat-misread"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cake cools in the pan for ten minutes.",
+      "a": "it is still soft and breaks",
+      "no": {
+       "it needs more baking powder now": "wrong-helper",
+       "it would start to rise again": "heat-misread"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two trays in one oven: the upper cookies are brown, the lower pale.",
+      "a": "swap them halfway",
+      "no": {
+       "double the baking soda below": "wrong-helper",
+       "bake both twice as long": "heat-misread"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A flatbread has flour, water and salt, no yeast. It still puffs up.",
+      "a": "steam from its own water",
+      "no": {
+       "gas out of the salt": "wrong-helper",
+       "air that was in the flour bag": "wrong-helper"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Shortbread should crumble.",
+      "a": "handle it little and keep it cold",
+      "no": {
+       "knead it until it is stretchy": "knead-everything",
+       "add water until it is soft": "wrong-helper"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A gluten-free loaf is flat.",
+      "a": "something that holds the gas",
+      "no": {
+       "something that is sour": "wrong-helper",
+       "a longer time of kneading": "knead-everything"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A recipe in grams: 500 flour, 325 water. A baker wants half.",
+      "a": "162.5 grams, so about 163",
+      "no": {
+       "325 grams, water stays as it is": "counts-wrong",
+       "275 grams": "counts-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "It says bake 25 to 30 minutes.",
+      "a": "look at 25, then every few minutes",
+      "no": {
+       "take it out at 25 without a look": "heat-misread",
+       "leave it for 35, to be safe": "more-means-better"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A baker weighs 240 grams of flour for 2 cups. The next recipe asks for 3 cups.",
+      "a": "360 grams",
+      "no": {
+       "480 grams": "counts-wrong",
+       "243 grams": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bread dough stands in a cool room. After an hour it has hardly grown.",
+      "a": "gives it more time",
+      "no": {
+       "adds three more packets of yeast": "more-means-better",
+       "bakes it now, the oven will fix it": "heat-misread"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One batch of muffins: all is stirred until no flour is dry, but small lumps are left.",
+      "a": "into the pan; small lumps bake out",
+      "no": {
+       "stir on until it is as smooth as cream": "knead-everything",
+       "knead it on the table": "knead-everything"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Baking powder and baking soda look alike. A recipe has water, flour, sugar and nothing sour.",
+      "a": "baking powder, it brings its own acid",
+      "no": {
+       "baking soda, it is the stronger of the two": "wrong-helper",
+       "neither, only yeast can raise things": "wrong-helper"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A pie crust came out hard. The butter was melted, and the dough was kneaded for long.",
+      "a": "cold butter, little handling",
+      "no": {
+       "more kneading, so that the butter spreads": "knead-everything",
+       "twice the water": "more-means-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Flour was all over the table while the dough was shaped.",
+      "a": "hands and table are washed with soap",
+      "no": {
+       "nothing, since flour is clean and dry": "raw-is-harmless",
+       "a dry brush, and then the salad is cut": "raw-is-harmless"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dough-detective",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "A: 3 cups flour, 1 cup water, 1 tsp yeast, kneaded 10 min; B: 2 cups flour, 1 cup butter, ½ cup sugar, hardly mixed",
+      "key": "A chewy bread with big holes; B crumbly shortbread; net against fat"
+     },
+     {
+      "pair": "A: muffins of 2 cups flour, 1 cup milk, 1 egg, ¼ cup oil, 1 tbsp baking powder, stirred 15 turns; B: the same batter, stirred 5 minutes",
+      "key": "A tender with a round top; B tough with tunnels; stirring builds the net"
+     },
+     {
+      "pair": "A: 1 cup buttermilk and ½ tsp baking soda; B: 1 cup milk and ½ tsp baking soda",
+      "key": "A light; B flat, a little soapy; soda needs something sour"
+     },
+     {
+      "pair": "A: sponge with 4 beaten eggs, no baking powder; B: the same eggs, not beaten",
+      "key": "A high and airy; B flat and rubbery; beaten egg carries air"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "two recipes | {pair}",
+   "ask": "underline what makes gas, circle what holds it, wave under what makes tender | draw each one cut open: size of the holes, height | write three words for the bite of each | compare: {key} | invent a third one that lies between them",
+   "watch": [
+    {
+     "see": "If you judged by the longer list",
+     "means": "The amounts and the handling matter more.",
+     "next": "Look at fat, water and minutes of mixing."
+    },
+    {
+     "see": "If your two drawings look alike",
+     "means": "Something makes them differ.",
+     "next": "Name the one thing that changed."
+    },
+    {
+     "see": "If you explained the holes with gas and net",
+     "means": "That is the heart of baking.",
+     "next": "Explain a pancake in the same way."
+    },
+    {
+     "see": "If nothing on your page makes gas",
+     "means": "Look for steam or beaten egg.",
+     "next": "Flat things rise too, a little."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "bake-day-plan",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bake": "12 corn muffins with a neighbor, ready at 4:00; mix 10 min, bake 20 min, cool 10 min; oven heats 15 min",
+      "key": "oven on at 3:15; mix from 3:20; in at 3:30; out at 3:50"
+     },
+     {
+      "bake": "flatbreads for 6 with Grandfather, ready at 6:30; mix 10 min, rest 30 min, pan 20 min",
+      "key": "mix at 5:30; rest from 5:40; pan from 6:10"
+     },
+     {
+      "bake": "an apple crumble with an aunt, ready at 7:00; cut and mix 20 min, bake 40 min, cool 15 min; oven heats 15 min",
+      "key": "start at 5:45; oven on at 5:50; in at 6:05; out at 6:45"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the plan: {bake}",
+   "ask": "write the times backward from the end | two colors: the grown-up turns on the oven, puts in and takes out trays, cuts, stands at the pan; you measure, sift, mix, shape, call the time | write what to ask: who is allergic to wheat, egg, milk or nuts? | compare: {key} | what will you do while it cools?",
+   "watch": [
+    {
+     "see": "If your color is beside the oven door",
+     "means": "Hot metal and steam burn at once.",
+     "next": "Give that step to the grown-up."
+    },
+    {
+     "see": "If the oven has no line of its own",
+     "means": "It needs 10 to 15 minutes to get hot.",
+     "next": "Add it."
+    },
+    {
+     "see": "If you planned to taste the batter",
+     "means": "Raw flour and egg can carry germs.",
+     "next": "Write: taste when it has cooled."
+    },
+    {
+     "see": "If you thought of allergies before the shopping",
+     "means": "Nobody is left out.",
+     "next": "Write the swap beside the thing."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "baking alone": "oven and hot metal",
+  "percentages of bakers, Maillard": "college words",
+  "high altitude": "no tested source"
+ },
+ "lines": {
+  "who": "what is it mostly there for in this one?",
+  "who.g": "gas bubbles grow in the heat and lift the dough",
+  "who.n": "its net or its set egg keeps the bubbles in place",
+  "who.t": "fat and sugar get in the way of the net and hold water",
+  "who.b": "the bread or cake would stand without it",
+  "who.w1": "it makes a gel that holds the gas as gluten would",
+  "who.w2": "almonds have no gluten; the egg holds it up",
+  "who.w3": "taste and color; the egg and flour hold them up",
+  "cak.i1": "why did they sink?",
+  "cak.i1.why": "too much gas breaks the walls before they set",
+  "cak.i2": "what was the oven?",
+  "cak.i2.why": "the crust was done long before heat reached the middle",
+  "cak.i3": "which change is best?",
+  "cak.i3.why": "cold fat melts later, so the edge sets first",
+  "cak.i4": "what happened?",
+  "cak.i4.why": "look through the window until the last few minutes",
+  "cak.i5": "what is likely?",
+  "cak.i5.why": "yeast is alive; in warm water with sugar it should foam in about 10 minutes",
+  "cak.i6": "what is the change?",
+  "cak.i6.why": "stirring builds a net of gluten; bread wants it, muffins do not",
+  "cak.i7": "what does it need?",
+  "cak.i7.why": "the net grows by kneading, and by time as well",
+  "cak.i8": "what follows?",
+  "cak.i8.why": "flour packs together; cups of it differ",
+  "cak.i9": "how much flour is too much?",
+  "cak.i9.why": "2 × ¾ = 1½ ounces more than the writer used",
+  "cak.i10": "how much sugar?",
+  "cak.i10.why": "36 ÷ 24 = 1½, and 1½ × ¾ = 1⅛",
+  "cak.i11": "what is missing?",
+  "cak.i11.why": "soda gives gas only with an acid: buttermilk, yogurt, lemon, vinegar",
+  "cak.i12": "what will you notice?",
+  "cak.i12.why": "salt gives taste and slows the yeast",
+  "cak.i13": "what does a double amount do?",
+  "cak.i13.why": "slow dough has more taste",
+  "cak.i14": "what may happen?",
+  "cak.i14.why": "the net gets tired and lets the gas go",
+  "cak.i15": "what is the trouble?",
+  "cak.i15.why": "both can carry germs; doughs sold for eating raw say so on the label",
+  "cak.i16": "is it?",
+  "cak.i16.why": "heat in the oven makes it safe",
+  "cak.i17": "what does the grown-up do?",
+  "cak.i17.why": "with a few dry crumbs on the pick it is done",
+  "cak.i18": "why not turn it out at once?",
+  "cak.i18.why": "a grown-up turns it out when it holds together; the pan is still hot",
+  "cak.i19": "what helps?",
+  "cak.i19.why": "a grown-up swaps them; or one tray after the other",
+  "cak.i20": "what lifts it?",
+  "cak.i20.why": "in a very hot pan the water turns to steam between two skins",
+  "cak.i21": "what do you do with the dough?",
+  "cak.i21.why": "little water and much fat: hardly any net",
+  "cak.i22": "what was missing?",
+  "cak.i22.why": "psyllium or egg can do it; kneading builds no net without gluten",
+  "cak.i23": "how much water?",
+  "cak.i23.why": "both numbers are halved",
+  "cak.i24": "what does the baker do?",
+  "cak.i24.why": "ovens differ; the cake shows when it is done",
+  "cak.i25": "How many grams is that?",
+  "cak.i25.why": "240 ÷ 2 = 120 for one cup, and 3 × 120 = 360.",
+  "cak.i26": "What does the baker do?",
+  "cak.i26.why": "Yeast works slowly when it is cool. The size of the dough counts, not the clock.",
+  "cak.i27": "What now?",
+  "cak.i27.why": "The lumps take up water in the oven. More stirring would make the muffins tough.",
+  "cak.i28": "Which one can raise it alone?",
+  "cak.i28.why": "Baking powder holds soda and a dry acid. Water and heat wake them.",
+  "cak.i29": "Which change helps?",
+  "cak.i29.why": "Cold bits of fat keep the layers apart. Kneading builds a tough net.",
+  "cak.i30": "What comes after it?",
+  "cak.i30.why": "Raw flour can carry germs, so it is cleaned up like any raw food."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://extension.illinois.edu/food/recipe-substitutions",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "gluten, yeast, ounces for a cup of flour (4¼ to 5), faults of cakes: baking books, from memory",
+  "https://www.fda.gov (raw flour; from practice/SAFETY-FACTS.md, not opened here)"
+ ]
+}

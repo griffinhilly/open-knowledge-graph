@@ -1,0 +1,183 @@
+{
+ "title": "The all-knowing narrator",
+ "intro": "You are learning to see what a narrator who knows everything can tell, and what you then know that the characters do not.",
+ "errors": {
+  "mind-for-jump": {
+   "means": "One sentence may name a person and a place, so the two can blur.",
+   "next": "Ask whether it says what somebody thinks, or what nobody there could see."
+  },
+  "comment-for-mind": {
+   "means": "No character may be named as the one who thinks it.",
+   "next": "Ask whether a character says this, or the voice that tells."
+  },
+  "mind-for-comment": {
+   "means": "It is told in the narrator’s words, so it may have sounded like an opinion.",
+   "next": "Look for somebody who is named as thinking or feeling it."
+  },
+  "jump-for-comment": {
+   "means": "It is said by the narrator alone, so it may have sounded like an opinion.",
+   "next": "Ask whether it is something that happens, or what somebody holds of it."
+  },
+  "one-knows-it": {
+   "means": "You may have seen only half of the gap.",
+   "next": "Go through the text for each of the two and ask what that one knows."
+  },
+  "not-told": {
+   "means": "It might be so in another story.",
+   "next": "Point to where the text says it."
+  }
+ },
+ "tasks": {
+  "which-power-is-used": {
+   "title": "Which power is used?",
+   "about": "This checks that you can tell which power the narrator uses in a sentence."
+  },
+  "what-neither-of-them-knows": {
+   "title": "What neither of them knows",
+   "about": "This checks that you can find what you know and two characters do not."
+  },
+  "one-mind-or-all": {
+   "title": "One mind or all?",
+   "materials": "paper and pencil",
+   "setup": "A passage that stays in one mind:\n{t}",
+   "say": "Rewrite it so that the narrator knows everything. One thing you could let us know: {o}.\nMark each sentence that nobody in the scene could say.\nWhat is won and lost? One view: {k}.\nNow let the narrator tell it all only at the very end. What changes?\nWrite one sentence that is the narrator’s own opinion.\nWhen does a film show you something the hero does not see?",
+   "watch": [
+    {
+     "see": "If you add only one more head:",
+     "means": "That can be enough.",
+     "next": "Add one thing that nobody there can see."
+    },
+    {
+     "see": "If you tell everything in the first line:",
+     "means": "Then nothing is left to wait for.",
+     "next": "Move it to where it would be most exciting."
+    },
+    {
+     "see": "If you explain everybody’s feelings one by one:",
+     "means": "It soon reads like a list.",
+     "next": "Keep the two thoughts that clash."
+    },
+    {
+     "see": "If you say that the first version was better:",
+     "means": "That can be so, since both are good tools.",
+     "next": "Say what it can do that the second cannot."
+    }
+   ]
+  },
+  "we-know-they-do-not": {
+   "title": "We know, they do not",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The situation:\n{s}\nA possible moment:\n{e}",
+   "say": "Tell it in ten sentences as a narrator who knows everything.\nLook into at least two minds.\nTell one thing that nobody there can see.\nThe characters never learn it. How do you end all the same?\nGive the narrator one small opinion, in one place only.\nA partner says where they wanted to call out to the characters. Alone, mark that sentence yourself.",
+   "watch": [
+    {
+     "see": "If your characters find out in the end:",
+     "means": "That is the easy way out.",
+     "next": "Stop one second before."
+    },
+    {
+     "see": "If your reader finds out only at the end too:",
+     "means": "That makes a surprise, but here we want to know early.",
+     "next": "Move the secret into the third sentence."
+    },
+    {
+     "see": "If your narrator sounds like one of them:",
+     "means": "The voice may stand a little farther away.",
+     "next": "Begin one sentence with “Neither of them knew ...”."
+    },
+    {
+     "see": "If it is funny and sad at once:",
+     "means": "That often happens when we know more than they do.",
+     "next": "Leave it so."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "power": "What does the all-knowing narrator do in this sentence? Tap one. Then tap the check mark.",
+  "power.w1": "Counting behind a smile happens in her mind.",
+  "power.m": "Looks into somebody’s mind.",
+  "power.w2": "It is a wish, and nobody else can see it.",
+  "power.w3": "We learn what five heads believe.",
+  "power.w4": "It tells what the horse feels about it.",
+  "power.w5": "The wish is not spoken; the narrator knows it.",
+  "power.w6": "We look into two heads, one after the other.",
+  "power.w7": "A memory is something within him.",
+  "power.w8": "That she does not dare is known only to her.",
+  "power.w9": "The narrator knows both thoughts, and that they are alike.",
+  "power.w10": "Regret is within him.",
+  "power.w11": "This is how the baby sees it.",
+  "power.w12": "The narrator is in two places at once.",
+  "power.j": "Tells what happens elsewhere, or at another time.",
+  "power.w13": "It is news from a place that they cannot see yet.",
+  "power.w14": "The narrator looks far ahead.",
+  "power.w15": "The guests cannot see what happens outside.",
+  "power.w16": "The one who is waiting cannot know this.",
+  "power.w17": "The narrator looks back to a time when nobody was there.",
+  "power.w18": "It tells what is still ahead.",
+  "power.w19": "It happens on the other side of the shut door.",
+  "power.w20": "The narrator can see both banks.",
+  "power.w21": "“Unseen by anyone”: only the narrator tells it.",
+  "power.w22": "This is the coin’s future.",
+  "power.w23": "No character thinks this; the voice that tells says it to us.",
+  "power.c": "Gives an opinion or speaks to the reader.",
+  "power.w24": "The narrator speaks to the reader.",
+  "power.w25": "“To put it kindly” is the narrator’s own judgment.",
+  "power.w26": "The narrator talks with the one who reads.",
+  "power.w27": "It is a general opinion, and it belongs to nobody in the story.",
+  "power.w28": "The praise comes from the narrator, with a wink.",
+  "power.w29": "This “I” is no character; it is the voice that tells.",
+  "power.w30": "The narrator pities him, in his own words.",
+  "power.w31": "The narrator speaks about the telling itself.",
+  "power.w32": "The narrator turns to the readers.",
+  "power.w33": "It is a joking judgment about the town, and nobody there makes it.",
+  "gap.i1": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i1.why": "Both think that it is in the flour. The mouse took it while they slept.",
+  "gap.i2": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Each suspects the other. Only the narrator tells where it came from.",
+  "gap.i3": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Each knows her own tears, but not those of the other.",
+  "gap.i4": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i4.why": "He wanted to be rid of it, and she wanted the frame. The older picture is known only to the narrator.",
+  "gap.i5": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i5.why": "Neither thinks of the knife that draws the needle aside.",
+  "gap.i6": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i6.why": "She thinks that the cat is outside, and he does not think of it. We know about the hat.",
+  "gap.i7": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Each knows his own thought, not that the other had it, too.",
+  "gap.i8": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i8.why": "He does not know about the kitten, and she does not know about him.",
+  "gap.i9": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i9.why": "They hope and are afraid. Only the narrator tells where the cloud is going.",
+  "gap.i10": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i10.why": "Both drive to the same house, so he is her husband and she is his wife. Each believes that the other one stayed at home.",
+  "gap.i11": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i11.why": "He thinks that she forgot it, and she does not know that he helped.",
+  "gap.i12": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Pim knows that he bought it, but neither knows where the old one is.",
+  "gap.i13": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i13.why": "Each knows of the letters he or she sent, not of those that never came.",
+  "gap.i14": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Each knows only what is in his or her own album. Together they would have both.",
+  "gap.i15": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i15.why": "He knows where the ladder is, but not that she is up there. She knows that she is there, but not that it has gone.",
+  "gap.i16": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i16.why": "He does not know that he was right, and she does not know that she had the wrong sheet.",
+  "gap.i17": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i17.why": "He believes that it is empty, and she has seen neither him nor his flag.",
+  "gap.i18": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Nell knows that they are not in her bag, but neither knows that both are without them.",
+  "gap.i19": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i19.why": "The one believes that he played, the other that he heard it.",
+  "gap.i20": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Each knows about one cake and one way. We see both.",
+  "gap.i21": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i21.why": "He is mistaken, and Kim believes him. The narrator goes back farther than both.",
+  "gap.i22": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i22.why": "Both take it for the real one.",
+  "gap.i23": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i23.why": "Each knows only his or her own way of counting. The narrator tells both.",
+  "gap.i24": "What do you know that neither of the two knows? Tap one. Then tap the check mark.",
+  "gap.i24.why": "Each takes the other for an enemy. Only the narrator, and we, know about the office."
+ }
+}

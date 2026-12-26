@@ -29,6 +29,10 @@
   "hears-all-one": {
    "means": "A people may be named, perhaps far back in the sentence.",
    "next": "Ask who exactly is meant."
+  },
+  "overlooks-the-present": {
+   "means": "The sentence speaks of today. Something else may be wrong with it.",
+   "next": "Ask whether the sentence speaks of one people or of all."
   }
  },
  "tasks": {

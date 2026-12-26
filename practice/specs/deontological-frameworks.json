@@ -1,0 +1,765 @@
+{
+ "topic": "deontological-frameworks",
+ "learner": "self",
+ "understand": {
+  "core": "deontology: some acts are required or forbidden because of what they are, not only because of what comes of them; results count within these limits",
+  "test one": "Kant's first test: take the rule behind your plan; could everybody have it? if the plan works only because others do not do the same, it is not allowed",
+  "not the same": "the test does not ask whether the world would be less pleasant; it asks whether the plan could still work and whether you could will it for all",
+  "test two": "Kant's second test: never treat a person merely as a tool; to be served by somebody who agrees and knows what is going on is fine",
+  "other grounds": "rights, rules that nobody could reasonably reject, or God's commands",
+  "objections": "duties collide; it can seem to put clean hands above people's good; the rule behind a plan can be worded in many ways",
+  "twin": "duties-and-obligations-foundations has the kinds of duty; moral-constraints-vs-promotion has the shape “not even to prevent more of the same”; this page has the tests"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "tells Kant's two tests from a look at results"
+  },
+  "means": {
+   "claim": "explain",
+   "does": "tells merely used, fairly involved, and not used"
+  },
+  "steps": {
+   "claim": "transfer",
+   "does": "carries a plan through both tests"
+  },
+  "object": {
+   "claim": "produce",
+   "does": "answers an objection as a deontologist"
+  }
+ },
+ "errors": {
+  "results-for-rule": {
+   "looks": "mixes up “it would not work if all did it” and “it would be bad if all did it”",
+   "suggests": "may hear “what if everybody did that?” and think of damage",
+   "next": "ask: does the plan itself break down, or is the outcome only sad?"
+  },
+  "mixes-up-the-tests": {
+   "looks": "mixes up the two tests",
+   "suggests": "may see that both speak of respect",
+   "next": "ask: is it about a rule for all, or about what is done to one person?"
+  },
+  "served-is-not-used": {
+   "looks": "takes every service for use as a mere tool, or overlooks a trick",
+   "suggests": "may look at who gains and not at who knows and agrees",
+   "next": "ask: does the person know what is going on, and could the person say no?"
+  },
+  "results-for-a-person": {
+   "looks": "what is done to a person and what comes of it can stand side by side in one story",
+   "suggests": "what is done to a person and what comes of it can stand side by side in one story",
+   "next": "ask: would the complaint stay if nothing bad came of it?"
+  },
+  "touched-is-not-used": {
+   "looks": "somebody can gain or lose by a plan and still have no part in it",
+   "suggests": "somebody can gain or lose by a plan and still have no part in it",
+   "next": "ask: does anybody’s plan need this person?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-test-is-used",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "u": "could everybody act on this rule? (universal law)",
+     "h": "is somebody treated merely as a tool? (humanity)",
+     "c": "what would come of it? (results, no duty test)"
+    },
+    "items": [
+     {
+      "t": "If all made promises that they do not mean to keep, nobody would believe a promise. So my false promise could not even work.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "He jumps the line. But there is a line only because the people in it do not do the same.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "“I may, but nobody else may.” That cannot be a law.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "A lie works because people expect the truth. Let everyone lie, and no one is fooled any more.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "Riding without a ticket lives on those who buy one. Let all ride like that, and there is no train to ride.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "Could I will a world in which nobody ever helps, although I too will need help some day? I could not.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "Copying from a neighbor only makes sense if the neighbor has not copied as well.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "What is the rule behind my plan? “Borrow when you need it, and never give it back.” With this for all there would be no lending.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "If all the others break the silence too, her trick is gone. She can only want it for herself.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "They cheat at cards. Make that a law for all, and there is no game left to win.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "He would like everybody to keep to the rule except himself. That gives him away.",
+      "g": "u",
+      "e": {
+       "h": "mixes-up-the-tests",
+       "c": "results-for-rule"
+      }
+     },
+     {
+      "t": "“Come to my party,” we say, and then it is a sale. Our guests are the fish, and the party is the hook.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "You cannot sign for her as if she were a pen in your hand.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "“We need somebody to laugh at tonight, so let us invite Paul.” Paul is not a toy.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Go ahead and ask him for his name on the poster. But do not print it behind his back, as if he had no say.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Nobody says what the test is really about. The people in it are moved like pawns.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "To flatter someone so that he hands over the key is to work him like a lever.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Each person has goals of his own. Whoever overlooks that treats a somebody like a something.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "I may ask you to help me. I may not trick you into it.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "You kept her waiting as a spare, in case the others said no, and you let her think that she was the first choice.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "A human being has worth and not a price, says Kant.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "They let the new boy carry the blame, because he was handy. That is what one does with a bucket.",
+      "g": "h",
+      "e": {
+       "u": "mixes-up-the-tests",
+       "c": "results-for-a-person"
+      }
+     },
+     {
+      "t": "If everybody left litter here, the beach would be ugly and the crabs would die.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "He told one lie, and it cost him ten friends. It was not worth it.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Three were glad about it, and one was sorry. The total was good, so it was right.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "When many skip the vote, the plans get worse, and we all pay for it.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "He was right to keep his promise. Otherwise the feast would have fallen through, and forty guests would have stayed hungry.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "The rule only costs us time. Without it there is no harm to anybody, so I see no problem.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Suppose that all drove to work: we would stand in traffic and breathe smoke. Take the bus.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "The trick saved him an hour and upset nobody. A good trick, then.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "Say sorry, and the mood at table will be better all week. Last time she let it go, and nobody enjoyed the food.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "If all of us water the lawn at noon, the town will have to pay for twice as much water. Water yours at night.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     },
+     {
+      "t": "More people will be helped by the second plan, and only one will be annoyed. That settles it.",
+      "g": "c",
+      "e": {
+       "u": "results-for-rule",
+       "h": "results-for-a-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "only-used-or-fairly-involved",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "m": "merely as a tool",
+     "f": "useful to somebody, and respected",
+     "n": "not used at all"
+    },
+    "items": [
+     {
+      "t": "Rolf tells LENA that he likes her, so that she will do his homework.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The shop makes the APPRENTICE put his own name under a false bill. He finds out too late.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "“Tell the guard that you are lost,” they say to the LITTLE BROTHER. They do not tell him that they want to slip past.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The magician picks TESS from the audience for a joke at her expense. He had promised her that it would be about cards.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "To win the bet they let UNCLE BO believe for a week that he had won a car.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The paper prints a made-up story about a WIDOW, because it sells.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Jan borrows a “lucky coin” from OMAR and has already sold it.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "A film crew blocks the BAKER'S door until he agrees to be in the picture.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The mayor has her SECRETARY say on camera what she does not believe, and threatens her with the sack.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "They ask MIA to join the club, and all they want is her swimming pool. Nobody tells her.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The salesman befriends the LONELY MAN for exactly as long as it takes him to sign.",
+      "g": "m",
+      "e": {
+       "f": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Ada pays the PLUMBER. He mends her sink and is content with the price.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "“Can you hold the ladder for me?” “Sure,” says TOM.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The team needs a goalkeeper, and it needs one badly. NIA knows that and enjoys it.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The student practices haircuts on her COUSIN, who wanted a cheap one and knows the risk.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "For the study PAUL answers forty questions. He has read what it is about and may stop at any time.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Kai asks his GRANDMOTHER for her recipe, because he wants to win the contest. She laughs and gives it to him.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The painter needs a face for her portrait class. EMRE sits still for an hour and gets twenty dollars.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Both chess players use the OTHER ONE to get better. That is the deal.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The TAXI DRIVER brings Mr. Bell to the station and earns her living by it.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "“I would like to talk to your aunt about a job. Would you introduce me?” INES knows why he asks, and does it.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The TRANSLATOR lends the guest her voice for a day. Both know the terms.",
+      "g": "f",
+      "e": {
+       "m": "served-is-not-used",
+       "n": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Two bakers open in one street. OLD BAKER HANS sells fewer rolls now, and nobody lied to anyone.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Lee runs faster. PIA comes second.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "By chance the band sings a song that makes a STRANGER in the back row cry.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Finn takes the last free seat on the train. MR. ODA, who gets in later, has to stand.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The Lopez family paints its house yellow. A NEIGHBOR across the street does not like yellow.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Uma turns down the invitation, because she is tired. The HOST is sorry.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The town moves the bus stop for the sake of the school. MRS. KERN now walks five minutes more.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "On her own land Rosa plants a tree. In ten years it will give the PASSERS-BY some shade.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "The committee chose the other poem by the rules. IVO had hoped.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "Leo studies all night and gets the best mark. His FRIEND now looks weaker next to him.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     },
+     {
+      "t": "It rains, and Sara puts up her umbrella. The MAN behind her sees less of the stage.",
+      "g": "n",
+      "e": {
+       "m": "touched-is-not-used",
+       "f": "touched-is-not-used"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-through-two-tests",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ben needs ten dollars. He plans to promise that he will pay it back on Friday, although he knows that he cannot.",
+      "x": "for all: nobody would lend on such words; the person: the lender is tricked; mended: “I cannot say when. Would you lend it all the same?”"
+     },
+     {
+      "p": "Mara wants to leave a surprise cake on her friend's desk and says that she has to fetch a book.",
+      "x": "for all: surprises among friends still work, for all expect some; the person: would the friend agree if she knew? most would; Kant himself was very strict about lies, so it is a hard case; mended: say nothing at all"
+     },
+     {
+      "p": "Theo wants to sit in the front row and tells the usher that he is the singer's brother.",
+      "x": "for all: ushers would believe nobody; the person: the usher is fooled; mended: ask whether a seat is still free"
+     },
+     {
+      "p": "A class wants to raise money and puts a price on each photo with the school dog.",
+      "x": "for all: fine; the persons: all know what they pay for; what about the dog? Kant spoke of persons, and others ask here too"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a plan: {p}",
+   "ask": "step 1: write the rule behind the plan: “When I ..., I will ..., in order to ...” | step 2, for all: imagine that everybody has this rule. does the plan still work? could you will it, also when you are the other person? | step 3, the person: who is involved? do they know what is going on? could they say no? | step 4: which test speaks against it, or neither? | some thoughts: {x} | mend the plan so that it passes both",
+   "watch": [
+    {
+     "see": "your rule has a name or a date in it",
+     "means": "then it is no rule for all",
+     "next": "replace the name by “somebody” and the date by “when”"
+    },
+    {
+     "see": "you wrote what bad things would happen",
+     "means": "that is the view that looks at results",
+     "next": "ask only: could the plan still do its job?"
+    },
+    {
+     "see": "the rule can be worded in two ways, and only one passes",
+     "means": "that is a known difficulty",
+     "next": "take the wording that says honestly why you do it"
+    },
+    {
+     "see": "both tests are silent",
+     "means": "then the plan is allowed, as far as they go",
+     "next": "check the other person once more"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-an-objection",
+   "can": "object",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "Two duties can collide, and then it leaves you alone.",
+      "x": "strict duties say “do not,” and one can keep many of those at once; or, with W. D. Ross: weigh the duties in the case"
+     },
+     {
+      "o": "It cares more about clean hands than about how people fare.",
+      "x": "helping is a duty too; and whoever must not be used is a person, not a rule; the limits are there for people"
+     },
+     {
+      "o": "One can word the rule so that everything passes: “I may lie on Tuesdays in a green hat.”",
+      "x": "the rule must say why you do it, and the hat is not the reason"
+     },
+     {
+      "o": "Sometimes very much is at stake. Then “never” is madness.",
+      "x": "some say that the limit holds whatever happens; others say that it gives way when enough is at stake; the critic must say where the bargaining stops"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an objection to an ethics of duty: {o}",
+   "ask": "give the objection its best example, a small one | answer as a deontologist | possible answers: {x} | does the answer change the view or only explain it? | what is left over? write it as a question | then ask the critic one question back",
+   "watch": [
+    {
+     "see": "you answer with results only",
+     "means": "then a consequentialist is speaking",
+     "next": "name a duty, a right or a person"
+    },
+    {
+     "see": "your example is about life and death",
+     "means": "small ones show the same more calmly",
+     "next": "try a wallet, a promise or a line"
+    },
+    {
+     "see": "the answer gives something up",
+     "means": "many deontologists have done so",
+     "next": "say what is still left of the view"
+    },
+    {
+     "see": "you end with a new question",
+     "means": "good ones last for years",
+     "next": "write it down as clearly as you can"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "trolleys, organs, innocent people punished": "the old page's cases; replaced by false promises and tricks",
+  "whether deontology is right": "never scored",
+  "where duties come from in daily life": "duties-and-obligations-foundations",
+  "break it once to prevent five": "moral-constraints-vs-promotion",
+  "Kant's own case of the lie to a murderer": "left out"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://plato.stanford.edu/entries/kant-moral/",
+  "https://plato.stanford.edu/entries/william-david-ross/",
+  "https://plato.stanford.edu/entries/rights/"
+ ],
+ "lines": {
+  "test": "which test does the speaker use?",
+  "test.u": "the plan only works as long as others do not do the same, or the speaker could not will it for all",
+  "test.h": "it looks at whether a person is tricked, forced or treated like a thing",
+  "test.c": "it counts gains and losses; that is how a consequentialist argues",
+  "means": "how is the person in CAPITALS treated?",
+  "means.m": "the person is tricked, forced or passed over, so that somebody else gets what he wants",
+  "means.f": "the person serves somebody's goal, knows it and agrees",
+  "means.n": "the person is only touched by what others do, or not at all; nobody's plan needs him or her"
+ }
+}

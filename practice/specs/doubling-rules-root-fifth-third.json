@@ -63,6 +63,11 @@
    "looks": "calls two lines parallel that are not",
    "suggests": "may think any move in the same direction counts",
    "next": "measure the gap before and after"
+  },
+  "overlooks-the-direction": {
+   "looks": "calls lines parallel that stay or move apart or together",
+   "suggests": "may look at the notes and not at the motion",
+   "next": "ask of each voice: does it go up, go down or stay?"
   }
  },
  "tasks": [
@@ -1086,8 +1091,8 @@
       "t": "Tenor E3 – A2, soprano D5 – E5",
       "g": "n",
       "e": {
-       "o": "sees-parallels-everywhere",
-       "f": "sees-parallels-everywhere"
+       "o": "overlooks-the-direction",
+       "f": "overlooks-the-direction"
       },
       "w": "w22"
      },
@@ -1104,8 +1109,8 @@
       "t": "First chord: E5 over E3. Next chord: E5 over E3.",
       "g": "n",
       "e": {
-       "o": "sees-parallels-everywhere",
-       "f": "sees-parallels-everywhere"
+       "o": "overlooks-the-direction",
+       "f": "overlooks-the-direction"
       },
       "w": "w24"
      },
@@ -1140,8 +1145,8 @@
       "t": "Soprano: B4, then B4. Bass: B3, then B3.",
       "g": "n",
       "e": {
-       "o": "sees-parallels-everywhere",
-       "f": "sees-parallels-everywhere"
+       "o": "overlooks-the-direction",
+       "f": "overlooks-the-direction"
       },
       "w": "w28"
      },
@@ -1158,8 +1163,8 @@
       "t": "Upper voice A4 to G4, lower voice C3 to G3",
       "g": "n",
       "e": {
-       "o": "sees-parallels-everywhere",
-       "f": "sees-parallels-everywhere"
+       "o": "overlooks-the-direction",
+       "f": "overlooks-the-direction"
       },
       "w": "w30"
      },
@@ -1176,8 +1181,8 @@
       "t": "Tenor C4 – C4, soprano G4 – G4",
       "g": "n",
       "e": {
-       "o": "sees-parallels-everywhere",
-       "f": "sees-parallels-everywhere"
+       "o": "overlooks-the-direction",
+       "f": "overlooks-the-direction"
       },
       "w": "w32"
      }

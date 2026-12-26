@@ -1,0 +1,158 @@
+{
+ "title": "Fairy tales and folklore",
+ "intro": "You are learning to tell kinds of old tales apart and to spot the building blocks that many of them share.",
+ "errors": {
+  "magic-overlooked": {
+   "means": "Magic told in passing is easy to miss.",
+   "next": "Look for something impossible that nobody wonders about."
+  },
+  "place-overlooked": {
+   "means": "The wonder may have pulled your eye from the named place or time.",
+   "next": "Ask whether it is told as something that happened there."
+  },
+  "lesson-overlooked": {
+   "means": "The animals or the magic may have hidden what the tale leads to.",
+   "next": "Ask what the last sentence is for."
+  },
+  "animals-mean-fable": {
+   "means": "A talking animal may have made you think of a fable.",
+   "next": "Ask whether it is short and ends in a lesson."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two building blocks that often turn up together may be hard to keep apart.",
+   "next": "Ask what exactly is demanded, forbidden or given."
+  },
+  "does-not-know-it-yet": {
+   "means": "The names may still be new to you.",
+   "next": "Say what happens in your own words, then look for the name."
+  }
+ },
+ "tasks": {
+  "which-kind-of-old-tale": {
+   "title": "Which kind of old tale?",
+   "about": "This checks that you can tell a fairy tale, a legend and a fable apart."
+  },
+  "which-motif-is-it": {
+   "title": "Which motif is it?",
+   "about": "This checks that you can name a building block in a short scene from a tale."
+  },
+  "two-tellings": {
+   "title": "Two tellings",
+   "materials": "paper and pencil",
+   "setup": "The tale:\n{t}\nTelling 1:\n{a}\nTelling 2:\n{b}",
+   "say": "Write two columns: what stays the same and what is different.\nWhat does the change do? Who acts more, who is braver, what is the reward for?\nWhich telling was printed first? A tale may have been told aloud long before that.\nSomebody says: {c} What do you answer? One answer: {n}.\nWhich parts can you change before it is no longer this tale?\nA version from your home counts as one more telling.",
+   "watch": [
+    {
+     "see": "If you call one of the two the right one:",
+     "means": "Many of us know one version best.",
+     "next": "Ask who told it to whom, and when."
+    },
+    {
+     "see": "If you call a change a mistake:",
+     "means": "Tellers change tales on purpose, for their listeners.",
+     "next": "Ask what this listener wanted to hear."
+    },
+    {
+     "see": "If you find a third version:",
+     "means": "That is very likely, since there are dozens.",
+     "next": "Add a third column."
+    },
+    {
+     "see": "If everything is allowed to change:",
+     "means": "Then the tale has lost its core.",
+     "next": "Take out one block after another until nobody would know the tale."
+    }
+   ]
+  },
+  "pass-it-on": {
+   "title": "Pass it on",
+   "materials": "nothing, or a phone or recorder if you like",
+   "setup": "The hero:\n{w}\nThe building blocks:\n{m}",
+   "say": "Do not write. Tell it aloud, as people did for centuries.\nStart with “Once upon a time” or an opening of your own.\nNobody in your tale is surprised by the magic.\nTell it a second time. What did you change without meaning to?\nTell it to a partner, who tells it back or passes it on. What stays, what gets lost, what is new?\nAlone, record it. Listen the next day, then tell it again without the recording.",
+   "watch": [
+    {
+     "see": "If your second telling is shorter:",
+     "means": "Tellers drop what does not matter.",
+     "next": "Name what you never dropped, since that is the core."
+    },
+    {
+     "see": "If your second telling has new parts:",
+     "means": "This is how versions come about.",
+     "next": "Keep the part that you like to tell more."
+    },
+    {
+     "see": "If somebody in your tale says, “That is impossible!”:",
+     "means": "Then it moves toward fantasy or a joke.",
+     "next": "Let the hero simply go along."
+    },
+    {
+     "see": "If your tale is cruel in one place:",
+     "means": "Old tales can be hard.",
+     "next": "Decide how much your listener needs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Which kind of tale has these features? Tap one. Then tap the check mark.",
+  "kind.w1": "A shadow that sews and talks, and the son simply sets off. Which king, and where, is not said.",
+  "kind.f": "Fairy tale: magic, at no place in particular.",
+  "kind.w2": "Beyond seven rivers is nowhere on a map, and a daughter who is a pike is magic.",
+  "kind.w3": "A folded horse in a nut, a third brother, and no place named.",
+  "kind.w4": "The cat talks, but there is no lesson at the end; magic helps the boy to his castle.",
+  "kind.w5": "A name that can be sold: magic, and nobody in the tale is surprised.",
+  "kind.w6": "A mouth that disappears is a spell; it is some prince or other, in no named land.",
+  "kind.w7": "The bear talks, yet no lesson follows; a house of glass and a ban belong to a fairy tale.",
+  "kind.w8": "To marry the wind is impossible here, and quite normal in the tale.",
+  "kind.w9": "Morning behind a cellar door is magic, and no place is named.",
+  "kind.w10": "A comb becomes a forest: magic, and it happens anywhere and nowhere.",
+  "kind.w11": "A place, a year, even a mark that can be shown: it is told as something that happened.",
+  "kind.l": "Legend: told as if it had happened, at a named place.",
+  "kind.w12": "A named man, a named place, and people who swear to it.",
+  "kind.w13": "It explains a real place, and the grandfather “knew” it.",
+  "kind.w14": "The name of the place serves as the proof.",
+  "kind.w15": "The inn and the stair can be visited; so it is told.",
+  "kind.w16": "A town, an event and a rope to look at: it is told as true.",
+  "kind.w17": "There is a giant in it, but the farmers point to a certain stone at a certain place.",
+  "kind.w18": "It names a witness and a place, and it wants to be believed.",
+  "kind.w19": "There is a wonder in it, told of a named man at a named river.",
+  "kind.w20": "Place, date, custom: it is told as the reason for something that people really do.",
+  "kind.w21": "Three short sentences, and the last one says what to learn from them.",
+  "kind.b": "Fable: short, built to show a lesson.",
+  "kind.w22": "All of it is built for the last sentence.",
+  "kind.w23": "One scene, one mistake, one lesson.",
+  "kind.w24": "It is short, and the last sentence draws the lesson.",
+  "kind.w25": "The scene serves the lesson at the end.",
+  "kind.w26": "The mouse is in it only to show what the last sentence says.",
+  "kind.w27": "Water speaks, but all of it leads to the lesson.",
+  "kind.w28": "A small scene that is told for its last sentence.",
+  "kind.w29": "It is short and pointed, and the lesson comes at the end.",
+  "kind.w30": "The candle acts so that the lesson can be seen.",
+  "motif": "Which motif do you see in this scene? Tap one. Then tap the check mark.",
+  "motif.why": "Say what happens in one sentence, then compare it with the name.",
+  "motif.p1": "Nobody can bring such a sound; it is asked in order to be impossible.",
+  "motif.p2": "No one can count them in one night.",
+  "motif.p3": "Water cannot be woven; that is why it is demanded.",
+  "motif.p4": "One room is not allowed, so we know that somebody will look in.",
+  "motif.p5": "Looking back is not allowed.",
+  "motif.p6": "One tree is not allowed.",
+  "motif.p7": "Two fail, and the third does it in another way.",
+  "motif.p8": "Twice it fails; the third night is different.",
+  "motif.p9": "Two doors stay shut, and the third one opens.",
+  "motif.p10": "The beggar is really the king.",
+  "motif.p11": "The poor hen turns out to be strong.",
+  "motif.p12": "She seems deaf and weak, and she knows everything.",
+  "motif.p13": "The wolf pays back the help.",
+  "motif.p14": "The ants return the favor.",
+  "motif.p15": "The fish was spared, and it helps in turn.",
+  "motif.p16": "A person becomes an animal.",
+  "motif.p17": "She is a tree by day and a woman by night.",
+  "motif.p18": "He turns into a donkey.",
+  "motif.p19": "He says yes before he knows what he has promised.",
+  "motif.p20": "The price comes to light too late.",
+  "motif.p21": "What he has sold, he learns only afterward.",
+  "motif.p22": "The two halves fit, so it is the lost son.",
+  "motif.p23": "Only the daughter can do it, so it is she.",
+  "motif.p24": "The scar shows who is the right one."
+ }
+}

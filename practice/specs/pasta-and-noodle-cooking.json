@@ -60,6 +60,11 @@
    "looks": "thinks a wilder boil is hotter",
    "suggests": "it looks hotter",
    "next": "boiling water stays at one heat; more fire makes more steam"
+  },
+  "mixes-up-the-three-jobs": {
+   "looks": "mixes up what the step is good for",
+   "suggests": "may know that it helps, but not what it helps with",
+   "next": "ask what would go wrong without it: a clump, a bare noodle or a soft one?"
   }
  },
  "tasks": [
@@ -85,8 +90,8 @@
       "t": "Stirring in the first two minutes.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r1"
      },
@@ -94,8 +99,8 @@
       "t": "Dropping in the spaghetti spread out like a fan.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r2"
      },
@@ -103,8 +108,8 @@
       "t": "Shaking loose flour off fresh noodles.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r3"
      },
@@ -112,8 +117,8 @@
       "t": "Pulling a nest of dry noodles apart with a fork in the water.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r4"
      },
@@ -121,8 +126,8 @@
       "t": "Taking a pot with room for all of it.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r5"
      },
@@ -130,8 +135,8 @@
       "t": "Waiting for a real boil before the pasta goes in.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r6"
      },
@@ -139,8 +144,8 @@
       "t": "Loosening cold cooked noodles with a little sauce.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r7"
      },
@@ -148,8 +153,8 @@
       "t": "Laying lasagna sheets in one by one.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r8"
      },
@@ -157,8 +162,8 @@
       "t": "Lifting the pasta from the bottom with the spoon.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r9"
      },
@@ -166,8 +171,8 @@
       "t": "Not letting drained noodles stand in a dry heap.",
       "g": "a",
       "e": {
-       "b": "pours-it-all-away",
-       "c": "cooks-it-twice"
+       "b": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r10"
      },
@@ -175,8 +180,8 @@
       "t": "Keeping a cup of the cloudy water.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r11"
      },
@@ -184,8 +189,8 @@
       "t": "Tossing the pasta in the hot sauce for a minute.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r12"
      },
@@ -193,8 +198,8 @@
       "t": "Not rinsing hot pasta.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r13"
      },
@@ -211,8 +216,8 @@
       "t": "Choosing ridged tubes for a chunky sauce.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r15"
      },
@@ -220,8 +225,8 @@
       "t": "Adding a splash of pasta water to oil and cheese.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r16"
      },
@@ -229,8 +234,8 @@
       "t": "Letting a thin sauce cook down before the pasta comes.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r17"
      },
@@ -238,8 +243,8 @@
       "t": "Serving it at once, while it is wet and hot.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r18"
      },
@@ -247,8 +252,8 @@
       "t": "Moving the pasta into the sauce while it still drips.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r19"
      },
@@ -256,8 +261,8 @@
       "t": "Grating the cheese finely.",
       "g": "b",
       "e": {
-       "a": "oil-against-sticking",
-       "c": "cooks-it-twice"
+       "a": "mixes-up-the-three-jobs",
+       "c": "mixes-up-the-three-jobs"
       },
       "w": "r20"
      },
@@ -265,8 +270,8 @@
       "t": "Tasting a cooled piece two minutes before the time.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r21"
      },
@@ -274,8 +279,8 @@
       "t": "Taking it out early when it will finish in the sauce.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r22"
      },
@@ -283,8 +288,8 @@
       "t": "A cold rinse for a noodle salad.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r23"
      },
@@ -292,8 +297,8 @@
       "t": "Pouring the water off as soon as it is done.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r24"
      },
@@ -301,8 +306,8 @@
       "t": "Setting a timer when the pasta goes in.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r25"
      },
@@ -310,8 +315,8 @@
       "t": "Having the strainer in the sink before the timer rings.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r26"
      },
@@ -319,8 +324,8 @@
       "t": "Soaking thin rice noodles in place of boiling them.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r27"
      },
@@ -328,8 +333,8 @@
       "t": "Cooking the noodles for tomorrow’s bake a little less.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r28"
      },
@@ -337,8 +342,8 @@
       "t": "Adding noodles to the soup just before it is eaten.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r29"
      },
@@ -346,8 +351,8 @@
       "t": "Cooking thin angel hair for less time than thick rigatoni.",
       "g": "c",
       "e": {
-       "a": "oil-against-sticking",
-       "b": "pours-it-all-away"
+       "a": "mixes-up-the-three-jobs",
+       "b": "mixes-up-the-three-jobs"
       },
       "w": "r30"
      }

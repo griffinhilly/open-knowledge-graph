@@ -537,7 +537,7 @@
       "t": "It comes once, after two rounds, with notes not used before.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -546,7 +546,7 @@
       "t": "In an AABA song it is the B.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -555,7 +555,7 @@
       "t": "You hear this melody a single time, and then the known parts return.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -564,7 +564,7 @@
       "t": "New chords, new tune, eight bars, never again.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -573,7 +573,7 @@
       "t": "It leads away from everything before and back to the last chorus.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -582,7 +582,7 @@
       "t": "It is called “middle eight”.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       },
@@ -592,7 +592,7 @@
       "t": "Take it out, and every other tune in the song still appears at least twice.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }
@@ -601,7 +601,7 @@
       "t": "After it, nothing in the song is new any more, and nothing was like it before.",
       "g": "b",
       "e": {
-       "v": "takes-any-late-part-for-a-bridge",
+       "v": "mixes-up-the-sections",
        "c": "mixes-up-the-sections",
        "q": "mixes-up-the-sections"
       }

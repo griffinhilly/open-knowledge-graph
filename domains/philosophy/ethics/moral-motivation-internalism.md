@@ -24,41 +24,74 @@ status: validated
 # Moral Motivation and Internalism
 
 ## Core Idea
-Moral internalism is the thesis that genuine moral judgments necessarily motivate action: if you truly believe 'I ought to help this person,' you are motivated (barred by weakness of will) to help. Externalism denies this: you might recognize an obligation and yet feel no motivation to meet it. This debate concerns whether morality can move us.
+You think, “I ought to help”, and most of the time you feel a pull to do it. Does that pull belong to the judgment, or is it something extra? Internalism says that it belongs to it: without any pull, you did not really judge so. Externalism says that the two can come apart, so somebody can truly see what is right and not be moved. Both agree that a pull can be too weak to win.
 
 ## How It's Best Learned
-Consider whether it's possible to sincerely believe something is morally wrong and yet have no inclination whatsoever to avoid it. Notice that the answer seems to depend on what you mean by 'sincerely believe' and how weakness of will functions.
+You can do this alone or with any partner.
+
+1. Think of a small duty in a made-up story, such as returning an umbrella.
+2. Tell the story three times: with a pull that wins, with a pull that loses, and with no pull at all.
+3. Look at the third one. Ask the internalist: did this person really judge so? Ask the externalist: why not?
+4. Write the best sentence for each side.
+5. Look for a sign in the story that would decide it.
+
+If you are stuck, cover the end of the story. What the person did does not show what she thought. Look for a sigh, a second thought or regret.
 
 ## Common Misconceptions
-- Assuming internalism requires moral facts to be instrumental (they could be intrinsically motivating). - Thinking externalism means morality is optional or merely advisory (an externalist can still say morality is authoritative; motivation just doesn't follow analytically from judgment). - Conflating judgment that 'everyone ought to help' with motivating oneself to help (first-person present-tense judgments seem more directly motivating).
+- “He did not do it, so he does not think it right.” The pull may have been there and lost.
+- “Externalists say that duties do not matter.” They speak about what moves people, not about what binds them.
+- “Internalists say that people always do what they find right.” They only say that there is always some pull.
+- “Whoever does right was moved by the thought of right.” It may have been a reward.
 
 ## Explainer
 
-You already understand that **normativity** is about what one *ought* to do — that moral claims don't merely describe the world but prescribe action. The internalism debate asks a pointed follow-up question: does sincerely grasping a moral "ought" automatically engage your will, or can you truly accept an obligation and remain completely cold to it?
+Ada has borrowed a book. She says, “I ought to give it back.” Here are three endings.
 
-**Internalism** says the connection is analytic — part of what it means to make a genuine moral judgment is to be motivated, at least to some degree. The classic test case: imagine someone who says "I genuinely believe torturing innocent people for fun is wrong," yet feels absolutely no pull to avoid it — not even weakness of will, not even a nagging sense of conflict, just pure indifference. The internalist says this is conceptually incoherent. If there's no motivational residue whatsoever, the person doesn't really hold the moral judgment; they're perhaps parroting words or making a descriptive claim without endorsement. Motivation is a criterion of sincerity.
+1. She gets up and brings it back.
+2. She feels bad, but the rain and the couch win.
+3. She means what she says, and nothing in her stirs, not even a little.
 
-**Externalism** denies this necessary connection. A person might fully believe "I ought to keep my promise" yet feel zero motivation to do so — perhaps because they're deeply depressed, or because they're a sociopath, or simply because their desires point entirely elsewhere. The externalist notes that moral facts and motivating desires are distinct kinds of things. You can recognize a moral truth the way you recognize a mathematical truth — as correct — without that recognition moving you. External pressures like social approval, punishment, or self-interest might then do the motivating work separately.
+The second ending has a name: **weakness of will**. There is a pull, and it loses. **Motivation** means what moves you to act. Everybody accepts that this happens.
 
-The debate matters for **moral psychology** and for theories of moral language. If internalism is true, then discovering that someone is utterly unmoved by moral considerations is evidence they don't actually hold those moral beliefs — and moral education is fundamentally about reshaping what one cares about, not just what one knows. If externalism is true, it's possible to be fully morally informed and still be a pure amoralist — someone who accepts all the moral verdicts and acts on none of them. Note also that internalism comes in strong and weak forms: *strong internalism* requires motivation always; *weak internalism* requires it only in ideally rational or psychologically healthy agents, with weakness of will as an allowed exception.
+The third ending is the puzzle. Philosophers call such a person an **amoralist**: she judges and is never moved.
 
-A key distinction often introduced here is between **judgment internalism** (about the relation between moral belief and motivation) and **reasons internalism** (about whether moral reasons must connect to existing desires). These often travel together but are separable. Humean views — that all motivation traces to desires — tend to push toward externalism about moral judgment, since you might judge something obligatory without having a desire that tracks that judgment. Anti-Humean views — that reason itself can be motivating — support internalism, since recognizing a genuine reason could be sufficient for motivation regardless of pre-existing desires.
+**Internalists** say that this cannot be. Some pull is inside every sincere moral judgment. **Sincere** means that you really mean it. In the third ending, Ada only repeats what others call right.
+
+Their strong point is this. When you change your mind about what is right, your wishes usually turn at once. That looks like a close tie.
+
+**Externalists** say that it can be. Seeing what is right is one thing, and caring about it is another. Most people care, so we hardly notice the difference.
+
+Their strong point is this. After a hard week, somebody can still know what is right and find no wish to do it.
+
+Now go through the third ending step by step.
+
+1. **What does she say?** “I ought to.”
+2. **Does she mean it?** The story says yes.
+3. **Is there any pull?** The story says no.
+
+The internalist denies the second step. The externalist accepts all three. Now you see exactly where they part.
+
+Many internalists hold a milder view: the pull must be there if the person is rested and thinks clearly.
+
+Neither side says that duties do not count. What makes duties binding is a different question.
+
+Which side is right is still open.
 
 ## Questions
 
 ```yaml
-- question: "According to moral internalism, what follows if a person genuinely believes 'I ought to keep this promise' but feels no motivation at all to do so?"
+- question: "Mia says “I ought to return it,” and nothing in her stirs, not even faintly. What does an internalist conclude?"
   type: multiple-choice
   options:
-    - "The person is acting irrationally but still holds a genuine moral belief"
-    - "The person does not sincerely hold the moral belief, on the internalist view"
-    - "The person has a genuine moral belief but weakness of will is overriding it"
-    - "The person is an externalist about morality"
-  answer: 1
-  explanation: "Internalism holds that genuine moral judgment necessarily produces motivation (barring weakness of will). If there is *no* motivational residue whatsoever — not even a suppressed pull — the internalist concludes the person is not sincerely making the moral judgment. They may be parroting words, making a non-committal descriptive claim, or engaging in moral talk without moral endorsement. Weakness of will is an exception internalists usually allow — it requires that some motivation exists but is overpowered by competing desires."
+    - "She has a weak will, as many people do now and then."
+    - "She has no duty at all to return anything to anybody."
+    - "She does not really judge that she ought to."
+    - "She judges so, but that makes her a thoroughly bad person."
+  answer: 2
+  explanation: "For an internalist some pull belongs to every sincere judgment. A weak will would mean that a pull is there and loses. Whether she has the duty is another question. To call her bad for judging and not caring fits an externalist better."
 
-- question: "An externalist about moral motivation would say that recognizing a moral obligation is sufficient by itself to motivate action."
+- question: "An externalist says that whoever sees a duty is thereby moved to do it."
   type: true-false
   answer: false
-  explanation: "This is the internalist claim, not the externalist one. Externalism holds that recognizing a moral obligation and being motivated to act on it are two separate things. Motivation requires a further element — typically a desire or other conative state — that is not guaranteed by moral recognition alone. You can, on the externalist view, be a fully informed moral judge who remains entirely unmoved."
+  explanation: "That is what an internalist says. For the externalist something more is needed, such as caring about doing right."
 ```

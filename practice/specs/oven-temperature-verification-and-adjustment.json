@@ -30,8 +30,8 @@
  "errors": {
   "turns-it-the-wrong-way": {
    "looks": "corrects in the wrong direction",
-   "suggests": "may add when it should be less",
-   "next": "say: too hot, so the dial goes down"
+   "suggests": "may have turned the correction round",
+   "next": "tell yourself: too hot, so the dial goes down; too cool, so it goes up"
   },
   "goes-by-one-reading": {
    "looks": "trusts one number",
@@ -57,6 +57,11 @@
    "looks": "puts it in another group, with no clear pattern",
    "suggests": "may be guessing, or the groups are not clear yet",
    "next": "take two items together and say the reason aloud for each"
+  },
+  "blames-the-oven-for-the-cook": {
+   "looks": "blames the oven for what the cook did",
+   "suggests": "may look at the oven first when something goes wrong",
+   "next": "ask yourself: what was done differently this time?"
   }
  },
  "tasks": [
@@ -547,8 +552,8 @@
       "t": "The tray went in at the beep, long before the thermometer reached 350°F.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       },
       "w": "w1"
      },
@@ -556,24 +561,24 @@
       "t": "Somebody opened the door six times to look.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "Two frozen casseroles at once; last week it was one, thawed.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "The dark pan burned the bottom; the light pan did not.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       },
       "w": "w2"
      },
@@ -581,8 +586,8 @@
       "t": "A sheet of foil covered the whole rack, and the top stayed raw.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       },
       "w": "w3"
      },
@@ -590,16 +595,16 @@
       "t": "Twice the batter in the same pan: raw in the middle.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "The recipe said 180 degrees; it meant Celsius, and the dial shows Fahrenheit.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       },
       "w": "w4"
      },
@@ -607,32 +612,32 @@
       "t": "The trays stood so close that air could not pass between them.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "The cake was taken out after 20 minutes; the recipe says 40.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "Only today it is pale: the broiler setting was on, not bake.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      },
      {
       "t": "The fan was on, though the recipe says to lower the heat with a fan.",
       "g": "k",
       "e": {
-       "d": "blames-the-oven-for-spots",
-       "p": "blames-the-oven-for-spots"
+       "d": "blames-the-oven-for-the-cook",
+       "p": "blames-the-oven-for-the-cook"
       }
      }
     ]

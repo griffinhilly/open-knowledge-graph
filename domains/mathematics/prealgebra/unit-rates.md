@@ -19,43 +19,72 @@ status: validated
 # Unit Rates
 
 ## Core Idea
-A unit rate is a ratio that compares a quantity to one unit of another quantity. If you drive 150 miles in 3 hours, the unit rate is 50 miles per hour — you divide 150 by 3 to find how much per one hour. Unit rates make comparison easy: which is the better deal, $4.50 for 3 pounds or $7.20 for 5 pounds? Compute the price per pound to compare. Unit rates are the precursor to the concept of slope in algebra (rise per one unit of run) and appear constantly in science, economics, and daily decision-making.
+A unit rate says how much of one thing goes with exactly one of another.
+For 150 miles in 3 hours, 150 ÷ 3 = 50 miles for one hour, or 50 miles per hour.
+The word after “per” names the one, and you divide by it.
+With the same “one” you can compare: 1.50 dollars with 1.44 dollars per pound.
+Always write the unit.
 
 ## How It's Best Learned
-Start with price comparisons (unit pricing at a grocery store) — students find these immediately practical. Practice dividing to find "per one" quantities. Emphasize labeling units throughout (miles per hour, dollars per pound). Connect to division as the operation that finds "how much per one."
+1. Take an offer: 3 pounds for 4.50 dollars. Ask, “For one of what?”
+2. Find the price of one pound: 4.50 ÷ 3 = 1.50 dollars per pound.
+3. Turn it around. How much do you get for one dollar? Work out 3 ÷ 4.50, about 0.67 pounds. Both are right, and they answer two questions.
+4. Compare with 5 pounds for 7.20 dollars, which is 1.44 dollars per pound.
+5. Do the same with a speed: 90 kilometers in 45 minutes. First change 45 minutes to 3/4 of an hour.
+6. Write the unit every time.
+
+If you are stuck, draw two rows, pounds above dollars, and go down to one.
 
 ## Common Misconceptions
-- Students sometimes divide in the wrong order (dividing the single unit by the quantity instead of the other way around).
-- Forgetting to include units, which makes the rate meaningless.
-- Confusing a rate with a ratio — all rates are ratios, but not all ratios are rates (rates involve different units).
+- “6 pens for 9 dollars: 6 ÷ 9 = 0.67, so a pen costs 0.67 dollars.” That is pens for one dollar. A pen costs 9 ÷ 6 = 1.50.
+- “The bigger pack is always cheaper.” Work out the price of one.
+- “The speed is 50.” Say 50 what: here, miles per hour.
+- “50 miles per hour means 50 at every moment.” It is the mean over the whole trip.
+- “The larger rate is the better one.” A larger price is worse, but a larger speed is faster.
 
 ## Questions
 
 ```yaml
-- question: "A car travels 240 miles on 8 gallons of gas. What is the unit rate?"
+- question: "A car goes 240 miles on 8 gallons. How far does it go on one gallon?"
   type: multiple-choice
-  options: ["8 miles per gallon", "30 miles per gallon", "240 miles per gallon", "32 miles per gallon"]
+  options: ["8 miles", "30 miles", "232 miles", "1,920 miles"]
   answer: 1
-  explanation: "Divide the total distance by the total gallons: 240 ÷ 8 = 30 miles per gallon. 'Per gallon' means 'per one gallon,' which is what we get when we divide to find the amount for a single unit."
+  explanation: "Divide the miles by the gallons: 240 ÷ 8 = 30. The answer 232 comes from subtracting, and 1,920 from multiplying. On one gallon it must go less far than on eight."
 
-- question: "A unit rate and a ratio are the same thing."
+- question: "3 pounds of apples cost 4.50 dollars. So 3 ÷ 4.50 gives the price of one pound."
   type: true-false
   answer: false
-  explanation: "All unit rates are ratios, but not all ratios are unit rates (or even rates). A ratio can compare any two quantities with the same units (like 3 red marbles to 5 blue marbles). A rate compares quantities with different units (like miles and hours). A unit rate is specifically a rate where the second quantity equals 1 (like 60 miles per 1 hour)."
+  explanation: "That gives the pounds for one dollar, about 0.67. The price of one pound is 4.50 ÷ 3 = 1.50 dollars. You divide by the amount that should become one."
 
-- question: "How is a unit rate connected to the concept of slope in algebra?"
+- question: "3 pounds cost 6 dollars. What does the unit rate of 2 dollars per pound tell you, and what do 5 pounds cost?"
   type: short-answer
-  answer: "Slope measures the unit rate of change — how much y changes per one unit increase in x. For example, a slope of 3 means the output increases by 3 for every 1-unit increase in the input, which is a unit rate."
-  explanation: "Slope is defined as rise/run, or the change in y per change in x. When run = 1, rise equals the slope — exactly a unit rate. This is why understanding unit rates as 'per one unit' directly prepares students for slope, where we always ask 'how much change per one step?'"
+  answer: "It tells you that one pound costs 2 dollars. So 5 pounds cost 5 × 2 = 10 dollars."
+  explanation: "First find the price of one pound: 6 ÷ 3 = 2 dollars. Then take that price 5 times."
 ```
 
 ## Explainer
 
-A unit rate answers one specific question: how much per *one*? If you buy 3 pounds of apples for $4.50, the unit rate is $1.50 per pound — you divided $4.50 by 3 to find the price for exactly one pound. The word "unit" is the giveaway: you are finding the amount for a single unit of the second quantity.
+Which juice is the better buy? One shop sells 4 bottles for one price, and another sells 6 for another. You cannot tell by looking at the totals.
 
-Unit rates are powerful because they make comparisons easy. Suppose Store A sells juice for $3.60 for 4 bottles, and Store B sells it for $5.25 for 6 bottles. You cannot compare these directly. But divide both: Store A charges $0.90/bottle, Store B charges $0.875/bottle. Now the comparison is instant. This is why grocery stores post unit prices on shelf labels — the calculation is done for you.
+A **unit rate** says how much goes with exactly one. The word “per” means “for each one”. Dollars per bottle tells the price of one bottle. The amount that should become one is the amount you divide by.
 
-The operation that produces a unit rate is always division: divide the numerator quantity by the denominator quantity to find "how much per one." Pay careful attention to which quantity you divide by. If you want miles per hour, divide miles by hours. If you accidentally divide hours by miles, you get hours per mile — a valid rate, but not the one you wanted. Labeling your units at every step prevents this error.
+Here is a worked example. Shop A sells 4 bottles for 3.60 dollars. Shop B sells 6 bottles for 5.10 dollars. Where is a bottle cheaper?
 
-Unit rates are the algebraic concept of slope in disguise. Slope asks: how much does y change per one unit increase in x? A slope of 50 means "50 miles per 1 hour," or "50 dollars per 1 item" — it is a unit rate on a graph. When you reach slope in algebra, you will already understand the core idea: find the "per one" ratio between two changing quantities. Everything you learn here transfers directly.
+Find the price of one bottle in shop A:
+3.60 ÷ 4 = 0.90
+Then in shop B:
+5.10 ÷ 6 = 0.85
+So shop B is cheaper, by 5 cents a bottle.
+
+Check it the other way. How many bottles do you get for one dollar? In shop A it is about 1.11, and in shop B about 1.18. You get more for a dollar in B, so both ways agree.
+
+Every pair of amounts has two unit rates, such as dollars per bottle and bottles per dollar. Pick the one that answers your question.
+
+Mind the units first. To get kilometers per hour from a trip of 45 minutes, change 45 minutes to 3/4 of an hour.
+
+A unit rate over a trip is a mean. If a car goes 200 miles in 4 hours, its speed was 50 miles per hour on the whole. It may have stopped for lunch and driven faster later.
+
+Later you will draw unit rates on graphs. There the unit rate shows how steep the line is. A steeper line means more for each one.
+
+Whenever you see two offers, ask what one costs. Whenever you see a speed, ask one hour or one minute of what. Then you can compare them.
 

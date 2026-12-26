@@ -72,6 +72,11 @@
    "looks": "picks a plan although both come out the same, or calls a tie where there is none",
    "suggests": "may stop before both sides are worked out",
    "next": "write down one number for each plan"
+  },
+  "overlooks-the-result": {
+   "looks": "does not see that the reason speaks of results",
+   "suggests": "may have missed that the reason points to what came of it, or may come",
+   "next": "ask: what does the speaker say will come of it, or did come of it?"
   }
  },
  "tasks": [
@@ -98,7 +103,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -106,7 +111,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -131,7 +136,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -139,7 +144,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -147,7 +152,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -155,7 +160,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -163,7 +168,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -171,7 +176,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -179,7 +184,7 @@
       "g": "r",
       "e": {
        "f": "result-taken-for-forecast",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -196,7 +201,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -204,7 +209,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -212,7 +217,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -220,7 +225,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -228,7 +233,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -236,7 +241,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -244,7 +249,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -252,7 +257,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -260,7 +265,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -268,7 +273,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {
@@ -285,7 +290,7 @@
       "g": "f",
       "e": {
        "r": "forecast-taken-for-result",
-       "n": "result-taken-for-rule"
+       "n": "overlooks-the-result"
       }
      },
      {

@@ -23,61 +23,92 @@ status: validated
 # Pasta Water as Sauce Component
 
 ## Core Idea
-Pasta cooking water contains starch that binds oil and sauce together, creating a cohesive coating on noodles instead of a separated, greasy dish. Reserving and using this water is a professional technique for light yet flavorful pasta dishes that cling properly.
+Noodles lose starch while they boil, and the water turns cloudy. A splash of that water loosens a thick sauce and helps oil and water stay together. So a grown-up dips out a mug of it before the pasta is drained. It goes in by the splash, not by the cup. A thin sauce does not need it.
 
 ## How It's Best Learned
-Toss hot pasta with oil and sauce, using pasta water in one batch and skipping it in another. Observe the difference in how the sauce coats and adheres to the pasta.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Look at the water of a pasta pot when it is cold. Why is it cloudy?
+2. Shake cold water with oil, then cold pasta water with oil. Time how long the drops stay.
+3. Sort five sauces: a splash or none?
+4. Write the plan for a pasta dinner with minutes and names.
+5. At dinner, from the table, call out one minute before the end: “Keep a mug of water!”
+6. A grown-up dips, drains and mixes. You say when the sauce looks right.
+
+If you are stuck, ask: is the sauce too thick, or is its oil running away?
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- Pasta water is just a cooking byproduct (the starch in it is valuable for sauce binding)
-- Cold pasta water works the same as hot (temperature affects how starch interacts with oil and sauce)
-- You need lots of pasta water to make sauce (even 1/4 cup of starchy water significantly improves sauce adhesion)
+- “Oil in the water stops sticking.” It floats, and later the sauce slides off.
+- “Cloudy water is dirty.” The cloud is starch.
+- “Always rinse pasta.” Only for cold dishes, since rinsing takes the starch away.
+- “The more pasta water, the better.” A splash binds, but a cup makes soup.
+- “It works for everyone.” Water from wheat pasta carries wheat.
 
 ## Questions
 
 ```yaml
-- question: "Why does adding pasta water to a pan sauce create a creamier, more cohesive coating on pasta — rather than just thinning the sauce like plain water would?"
+- question: "What makes pasta water cloudy?"
   type: multiple-choice
   options:
-    - "The salt in pasta water seasons the sauce more evenly than adding salt directly"
-    - "The starch molecules in pasta water act as emulsifiers, binding the oil and water components of the sauce into a cohesive emulsion"
-    - "The hot temperature of pasta water activates flavor compounds in the sauce that cold water cannot"
-    - "Pasta water is slightly acidic, which helps the sauce adhere to the noodle surface"
+    - "salt that has not melted"
+    - "starch from the noodles"
+    - "oil from the wheat"
+    - "air from the boiling"
   answer: 1
-  explanation: "The key function is emulsification. Oil and water naturally separate, causing sauces to look greasy and pool at the bottom of the dish. Starch molecules released from the pasta surface (amylose and amylopectin) are amphiphilic — they can bind both oil and water. When starchy pasta water is added to a sauce containing fat, these molecules coat oil droplets and suspend them in the liquid, creating a unified, creamy sauce that clings to every noodle. Plain water has no starch and cannot do this."
+  explanation: "Tiny grains of starch come off the noodles. They thicken the water a little and help a sauce to cling."
 
-- question: "A cook finishes their pasta but realizes they forgot to reserve pasta water. They use cooled pasta water from yesterday's batch stored in the fridge. Which outcome is most likely?"
+- question: "Which sauce does not need a splash of pasta water?"
   type: multiple-choice
   options:
-    - "The cold pasta water will work just as well since the starch content is the same"
-    - "The cold pasta water will be less effective because starch retrogrades when cooled, making it less reactive as an emulsifier"
-    - "The cold pasta water will work better because cooled starch is more concentrated"
-    - "It makes no difference — the sauce's temperature will quickly activate the starch"
-  answer: 1
-  explanation: "Temperature matters because starch undergoes retrogradation when cooled — the molecules re-crystallize and become less dispersed, reducing their emulsifying power. Hot pasta water fresh from the pot has fully dispersed, reactive starch molecules that can immediately interact with fat molecules in the sauce. The technique specifically calls for adding water while everything is hot and finishing with vigorous tossing to form the emulsion before the starch loses its dispersed state."
+    - "pesto that sits in clumps"
+    - "a stiff cheese sauce"
+    - "garlic oil in a puddle"
+    - "tomato sauce like soup"
+  answer: 3
+  explanation: "It has too much water already. The other three are too thick, or their oil runs apart."
 
-- question: "Pasta water is a useful sauce ingredient primarily because of the salt dissolved in it, which seasons the sauce more precisely than adding salt separately."
+- question: "A spoon of oil in the pot makes sauce cling better."
   type: true-false
   answer: false
-  explanation: "False. While pasta water is salted, salt is not why professional cooks reserve it. The valuable component is the dissolved starch released from the pasta surface during cooking. This starch acts as an emulsifier, binding the sauce's oil and water into a cohesive coating. The technique works specifically because of starch chemistry. Salt is a secondary benefit, not the reason the technique exists."
+  explanation: "Oil floats on the water. At draining it coats the noodles, and the sauce slides off."
 
-- question: "You need to add at least a full cup of pasta water to most dishes for the starch to have a meaningful emulsifying effect on the sauce."
+- question: "Water from wheat pasta is fine in the sauce of a guest who may not eat wheat."
   type: true-false
   answer: false
-  explanation: "False. Even a small amount of pasta water — as little as 1/4 cup — can significantly improve sauce adhesion and creaminess. The starch concentration in well-cooked pasta water is high enough that small quantities provide meaningful emulsification. Adding too much can actually thin the sauce excessively. The technique calls for small incremental additions while tossing the pasta, adjusting consistency as needed."
+  explanation: "The water carries wheat starch and a little wheat protein. That guest needs another pot and a clean colander."
 
-- question: "What chemical role do starch molecules play when pasta water is added to a sauce containing fat, and why does vigorous tossing help the process?"
+- question: "A sauce for 4 takes half a cup of pasta water. How much does a grown-up keep for 10, and how does it go in?"
   type: short-answer
-  answer: "Starch molecules (amylose and amylopectin) are amphiphilic — they have structural regions that can bond to both oil and water. When added to a sauce containing fat, they coat oil droplets and suspend them uniformly throughout the water-based liquid, forming an emulsion. Vigorous tossing provides mechanical agitation that forces starch molecules into contact with fat droplets and breaks those droplets into smaller sizes, creating a stable, fine-grained emulsion — the characteristic creamy sauce that clings to every noodle."
-  explanation: "This is the same principle behind mayonnaise (egg yolk lecithin as emulsifier). Classic Roman pasta dishes — carbonara, cacio e pepe — use no cream, relying entirely on pasta water starch plus egg or cheese proteins to create creaminess through emulsification. Understanding the mechanism demystifies these recipes: they work because of deliberate emulsion formation, not culinary magic. Temperature and agitation are both essential to forming and maintaining the emulsion."
+  answer: "1¼ cups, because 10 is two and a half times 4. It goes in splash by splash."
+  explanation: "Too much at once turns the sauce to soup."
 ```
 
 ## Explainer
 
-When pasta cooks in boiling water, starch granules on the noodle surface absorb water and rupture, releasing **amylose** and **amylopectin** — the two molecular components of starch — into the cooking water. By the time your pasta is al dente, the water is a cloudy, slightly viscous liquid loaded with these dissolved starch molecules. This is the ingredient professional pasta cooks treat as liquid gold.
+Two bowls hold spaghetti with garlic and oil. In one, the oil lies at the bottom. In the other, every noodle shines. It is the same food, with one splash of difference.
 
-The key problem pasta water solves is **emulsification**. Oil and water don't naturally mix — oil beads up and slides off noodles. But starch molecules are amphiphilic in the right conditions: parts of their structure can bind to oil, and parts can bind to water. When you add starchy pasta water to a pan sauce containing olive oil or butter, the starch molecules act as **emulsifiers**, coating the oil droplets and suspending them in the water-based sauce. The result is a cohesive, creamy sauce that clings to every noodle rather than pooling at the bottom of the bowl.
+That splash is pasta water. While noodles boil, starch comes off them. Starch is what makes the water cloudy.
 
-Temperature matters because starch behaves differently when hot versus cold. Hot pasta water keeps the starch molecules dispersed and reactive — they can interact with the fat molecules in the sauce immediately. Cold pasta water has starch that has partially retrograded (re-crystallized), making it less effective as an emulsifier. This is why the technique calls for adding pasta water to the pan while everything is still hot, and finishing the pasta by tossing it vigorously in the sauce — the agitation helps the emulsion form.
+The starch swells and thickens the water. Thick water keeps small drops of oil from running together. So oil and water stay mixed and cling to the noodles.
 
-From your sauce-making knowledge, you know that a good sauce must coat the back of a spoon rather than running off like water. Pasta water is your consistency adjustment tool: add more for a looser, silkier sauce; use less (or reduce longer) for a thicker, more concentrated coating. The classic Roman pasta dishes — cacio e pepe, carbonara, cacio e uova — use no cream, relying entirely on pasta water starch plus egg or cheese proteins to create their characteristic creaminess. Once you understand the mechanism, these simple recipes stop seeming like magic and start looking like precision emulsion chemistry.
+**One example.** You plan spaghetti for 4, and the box says 10 minutes.
+
+- At minute 9, you call from the table.
+- The grown-up dips out a mug of water and drains the pot.
+- The noodles go into the pan with a splash.
+- The grown-up stirs for a minute.
+- If it looks dry, one more splash goes in.
+
+Less water in the pot means more starch in each spoonful. It also means more salt, so take care with olives, anchovies or salty cheese. Cheese goes in after the pan is off the high heat.
+
+Some food needs no splash: thin sauces, soups and cold noodle salads. Soba and rice noodles for cold dishes are rinsed on purpose.
+
+It goes in by the splash, because a cup turns a sauce into soup. A sauce for 4 may take half a cup. For 10, a grown-up keeps 1¼ cups and still adds it little by little.
+
+Two habits work against you. Oil in the pot floats, coats the noodles at draining and makes the sauce slide off. Rinsing takes the starch off the noodles.
+
+Once the pot is drained into the sink, that water is gone. So the call from the table matters. It reminds the cook to dip out the mug first.
+
+Someone with celiac disease cannot have wheat. That person's noodles need another pot, and water from wheat pasta stays out of their sauce.

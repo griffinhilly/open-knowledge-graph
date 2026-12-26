@@ -1,0 +1,173 @@
+{
+ "title": "Segments and distance",
+ "intro": "You are learning how long a segment is, on a line and across the plane.",
+ "errors": {
+  "takes-between-for-the-middle": {
+   "means": "The word “between” means anywhere on the segment, not only the middle.",
+   "next": "Check that nothing says both parts are equal."
+  },
+  "adds-where-it-should-subtract": {
+   "means": "The part lies inside the whole, so it cannot be added to it.",
+   "next": "Draw the segment and write the lengths on it."
+  },
+  "gives-x-and-not-the-length": {
+   "means": "The value of x is only a step, and a length was asked.",
+   "next": "Put x back in."
+  },
+  "forgets-to-square": {
+   "means": "The squares belong inside the root.",
+   "next": "Square each step, add, then take the root."
+  },
+  "roots-each-part": {
+   "means": "A root of each square alone just gives back the steps.",
+   "next": "Add first and take the root at the end."
+  },
+  "forgets-the-line": {
+   "means": "The rule AB + BC = AC needs B on the segment.",
+   "next": "Draw the three points."
+  },
+  "takes-the-coordinate-for-the-length": {
+   "means": "A place on the line is not the same as a length from another point.",
+   "next": "Count the steps from A."
+  },
+  "goes-by-the-order-of-the-letters": {
+   "means": "Letters are only names, not places.",
+   "next": "Mark all three points on a line."
+  },
+  "thinks-zero-is-no-distance": {
+   "means": "Zero steps is a distance too.",
+   "next": "Work out |a − a|."
+  },
+  "thinks-negative-is-less-long": {
+   "means": "A length counts steps, wherever they are on the line.",
+   "next": "Count the steps."
+  },
+  "goes-by-the-look": {
+   "means": "Where the segments lie does not matter, only how long they are.",
+   "next": "Lay a strip of paper along each one."
+  },
+  "loses-the-minus": {
+   "means": "One difference is negative here.",
+   "next": "Ask what happens to the sign when you square."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Try the other direction, or the other sign."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "along-the-line": {
+   "title": "Along the line",
+   "about": "This checks that you can find distances on a number line."
+  },
+  "across-the-plane": {
+   "title": "Across the plane",
+   "about": "This checks that you can find distances between two points."
+  },
+  "parts-of-a-segment": {
+   "title": "Parts of a segment",
+   "about": "This checks that you can use parts and distances and find slips."
+  },
+  "measure-and-reckon": {
+   "title": "Measure and reckon",
+   "materials": "squared paper, a pencil, a strip of paper and a ruler if you like",
+   "setup": "Draw axes with one box as one step.\nMark A{a} and C{c}.",
+   "say": "1. Count the steps across and up from A to C. Work out the distance: {d}.\n2. Mark box lengths on the strip and measure along AC. Does it fit?\n3. Mark B{b}. Work out AB and BC and add: {s}.\n4. Is B on segment AC? Tell from the numbers alone: {v}.\n5. Move B clearly off the line, twice. How does AB + BC compare with AC?\n6. Say in one sentence when AB + BC = AC, and why going over B is never shorter.",
+   "watch": [
+    {
+     "see": "If your strip counts boxes along the slant:",
+     "means": "A slant through a box is longer than its side.",
+     "next": "Mark the side of one box on the strip and use that."
+    },
+    {
+     "see": "If your distance is longer than across plus up:",
+     "means": "Something was squared and the root is missing.",
+     "next": "Compare with the way along the grid, which is never shorter."
+    },
+    {
+     "see": "If you call B between because it sits mid-sheet:",
+     "means": "The word “between” has a stricter meaning here.",
+     "next": "Add the two parts and compare."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "seg.i1": "How long is BC? Tap one. Then tap the check mark.",
+  "seg.i1.why": "Since AB + BC = AC, you take BC = 11 − 4.",
+  "seg.i2": "How long is AC? Tap one. Then tap the check mark.",
+  "seg.i2.why": "Both parts together make the whole.",
+  "seg.i3": "How long is BC? Tap one. Then tap the check mark.",
+  "seg.i3.why": "From x + 2 + 2x = 17 you get x = 5, so BC is 2 × 5.",
+  "seg.i4": "How long is AB? Tap one. Then tap the check mark.",
+  "seg.i4.why": "From 4x + 4 = 24 you get x = 5, so AB is 3 × 5.",
+  "seg.i5": "How long is AB? Tap one. Then tap the check mark.",
+  "seg.i5.why": "Count 4 steps to zero and 9 beyond.",
+  "seg.i6": "How long is AB? Tap one. Then tap the check mark.",
+  "seg.i6.why": "The distance is |−11 − (−3)| = 8.",
+  "seg.i7": "Where can B be? Tap one. Then tap the check mark.",
+  "seg.i7.why": "Go 8 steps to the right or 8 steps to the left of 3.",
+  "seg.i8": "Which point lies between the other two? Tap one. Then tap the check mark.",
+  "seg.i8.why": "The number 5 lies between 2 and 10, whatever the letters say.",
+  "seg.i9": "What follows? Tap one. Then tap the check mark.",
+  "seg.i9.why": "The way over B is just as long as the direct way, so there is no detour.",
+  "seg.i10": "What follows? Tap one. Then tap the check mark.",
+  "seg.i10.why": "No two of the lengths add up to the third.",
+  "seg.i11": "Which point is between the others? Tap one. Then tap the check mark.",
+  "seg.i11.why": "Since 5 + 7 = 12, you get BA + AC = BC.",
+  "seg.i12": "How far is it in a straight line from (1, 2) to (4, 6)? Tap one. Then tap the check mark.",
+  "seg.i12.why": "Go 3 across and 4 up: 9 + 16 = 25, with root 5.",
+  "seg.i13": "How far is it in a straight line from (−2, 1) to (4, 9)? Tap one. Then tap the check mark.",
+  "seg.i13.why": "Go 6 across and 8 up: 36 + 64 = 100.",
+  "seg.i14": "How far is it in a straight line from (−3, −4) to (0, 0)? Tap one. Then tap the check mark.",
+  "seg.i14.why": "The steps are 3 across and 4 up.",
+  "seg.i15": "How far is it in a straight line from (2, −5) to (2, 6)? Tap one. Then tap the check mark.",
+  "seg.i15.why": "The first numbers are equal, so only up counts: 5 + 6.",
+  "seg.i16": "Between which whole numbers is the distance from (0, 0) to (2, 3)? Tap one. Then tap the check mark.",
+  "seg.i16.why": "First 4 + 9 = 13, and the root of 13 lies between 3 and 4.",
+  "seg.i17": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "seg.i17.why": "Add first: 25 + 144 = 169, and the root is 13.",
+  "seg.i18": "What went wrong? Tap one. Then tap the check mark.",
+  "seg.i18.why": "Across is 7 − 1 = 6, up is 9 − 1 = 8: the distance is 10.",
+  "seg.i19": "Why do both get the same distance? Tap one. Then tap the check mark.",
+  "seg.i19.why": "The difference is squared, and its sign disappears.",
+  "seg.i20": "How far is a point from itself? Tap one. Then tap the check mark.",
+  "seg.i20.why": "Since |a − a| = 0, a distance is zero or more.",
+  "seg.i21": "What can the distance from A to C be? Tap one. Then tap the check mark.",
+  "seg.i21.why": "It is 50 with B between, 10 with C between, otherwise in between.",
+  "seg.i22": "How far is it from the first to the last? Tap one. Then tap the check mark.",
+  "seg.i22.why": "Take 58 − 12 = 46, or add 19 + 27.",
+  "seg.i23": "How long is the free part? Tap one. Then tap the check mark.",
+  "seg.i23.why": "Take 36 − 14 − 9 = 13.",
+  "seg.i24": "How long is RS? Tap one. Then tap the check mark.",
+  "seg.i24.why": "Take 12 − 3 − 4 = 5.",
+  "seg.i25": "Which one is longer? Tap one. Then tap the check mark.",
+  "seg.i25.why": "Both are 7 long.",
+  "seg.i26": "What do you know about the segments? Tap one. Then tap the check mark.",
+  "seg.i26.why": "They are called congruent. Where they lie does not matter.",
+  "seg.i27": "Which point is 5 away from (0, 0)? Tap one. Then tap the check mark.",
+  "seg.i27.why": "First 16 + 9 = 25, and the root is 5.",
+  "seg.i28": "Where is C? Tap one. Then tap the check mark.",
+  "seg.i28.why": "From A you go 4 steps toward B, and −6 + 4 = −2.",
+  "seg.i29": "How many steps up is it? Tap one. Then tap the check mark.",
+  "seg.i29.why": "The squares fit: 9 + 16 = 25, and the root of 16 is 4.",
+  "seg.i30": "Which points show that she is wrong? Tap one. Then tap the check mark.",
+  "seg.i30.why": "Here AB and BC are both 5, but B does not lie on the segment AC."
+ }
+}

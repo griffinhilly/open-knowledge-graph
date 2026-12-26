@@ -1,0 +1,776 @@
+{
+ "topic": "grid-systems-and-layout",
+ "learner": "self",
+ "understand": {
+  "parts": "a grid is a set of guide lines: margins at the edges, columns, gutters between the columns; some have rows too",
+  "sum": "page width = two margins + all columns + all gutters; there is one gutter fewer than columns",
+  "span": "a part that spans several columns also takes the gutters between them",
+  "kinds": "one column for long reading; several columns for parallel or short texts; columns and rows (modules) for many pieces of different size",
+  "break": "something that leaves the grid is seen as meant only if the rest keeps to it",
+  "phone": "on a narrow screen columns go under one another; the order must still make sense",
+  "history": "handwritten books were ruled by plan long before; designers in Switzerland made the flexible grid well known after World War II"
+ },
+ "can": {
+  "col": {
+   "claim": "explain",
+   "does": "works out columns and spans, and chooses a grid for a content"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "names the part of a grid from what it does"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "builds a grid by folding and lays out the same content twice"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "uncovers the grid of a printed page"
+  }
+ },
+ "errors": {
+  "forgets-the-gutters": {
+   "looks": "leaves the gutters out",
+   "suggests": "they are empty, so they are overlooked",
+   "next": "draw the page as a strip and write a number in every piece"
+  },
+  "counts-one-gutter-too-many": {
+   "looks": "takes as many gutters as columns",
+   "suggests": "counts posts for gaps",
+   "next": "three fingers: how many gaps?"
+  },
+  "forgets-the-margins": {
+   "looks": "leaves one or both margins out",
+   "suggests": "the sum starts at the first column",
+   "next": "begin at the edge of the paper"
+  },
+  "span-without-gaps": {
+   "looks": "adds columns and not the gutters between them",
+   "suggests": "a wide picture covers the gutter too",
+   "next": "lay a strip over two columns: what does it cover?"
+  },
+  "grid-as-cage": {
+   "looks": "thinks that everything must have one size, or that a grid forbids exceptions",
+   "suggests": "the lines look strict",
+   "next": "how many columns may one picture take?"
+  },
+  "wrong-kind-for-the-job": {
+   "looks": "chooses a grid that does not fit the content",
+   "suggests": "may choose by looks",
+   "next": "how many pieces are there, and does one read them in a row?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-the-columns-fit",
+   "can": "col",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "col",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A page is 100 wide, with a margin of 5 on each side. It has 3 columns and gutters of 3.",
+      "a": "28",
+      "no": {
+       "30": "forgets-the-gutters",
+       "31.3": "forgets-the-margins"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A page is 120 wide, with a margin of 6 on each side. It has 4 columns and gutters of 4.",
+      "a": "24",
+      "no": {
+       "27": "forgets-the-gutters",
+       "23": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A page is 90 wide, with a margin of 7 on each side. It has 2 columns and gutters of 6.",
+      "a": "35",
+      "no": {
+       "38": "forgets-the-gutters",
+       "42": "forgets-the-margins"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A page is 200 wide, with a margin of 13 on each side. It has 3 columns and gutters of 6.",
+      "a": "54",
+      "no": {
+       "58": "forgets-the-gutters",
+       "52": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A page is 84 wide, with a margin of 6 on each side. It has 4 columns and gutters of 4.",
+      "a": "15",
+      "no": {
+       "18": "forgets-the-gutters",
+       "14": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page is 164 wide, with a margin of 10 on each side. It has 4 columns and gutters of 8.",
+      "a": "30",
+      "no": {
+       "36": "forgets-the-gutters",
+       "28": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A page is 76 wide, with a margin of 5 on each side. It has 3 columns and gutters of 3.",
+      "a": "20",
+      "no": {
+       "22": "forgets-the-gutters",
+       "19": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Columns are 20 wide, gutters 4. A photo spans 2 columns.",
+      "a": "44",
+      "no": {
+       "40": "span-without-gaps",
+       "36": "span-without-gaps"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Columns are 15 wide, gutters 5. A photo spans 3 columns.",
+      "a": "55",
+      "no": {
+       "45": "span-without-gaps",
+       "60": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Columns are 12 wide, gutters 2. A photo spans 4 columns.",
+      "a": "54",
+      "no": {
+       "48": "span-without-gaps",
+       "50": "span-without-gaps"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Columns are 30 wide, gutters 6. A photo spans 2 columns.",
+      "a": "66",
+      "no": {
+       "60": "span-without-gaps",
+       "54": "span-without-gaps"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Columns are 18 wide, gutters 3. A photo spans 3 columns.",
+      "a": "60",
+      "no": {
+       "54": "span-without-gaps",
+       "57": "span-without-gaps"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Columns are 10 wide, gutters 4. A photo spans 5 columns.",
+      "a": "66",
+      "no": {
+       "50": "span-without-gaps",
+       "54": "span-without-gaps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A 12-column grid.",
+      "a": "It can be cut into 2, 3, 4 and 6 parts.",
+      "no": {
+       "It gives the most beautiful pages.": "grid-as-cage",
+       "It leaves no room for gutters at all.": "forgets-the-gutters"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A long story without pictures.",
+      "a": "one column",
+      "no": {
+       "six narrow columns": "wrong-kind-for-the-job",
+       "columns and rows, twenty modules": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A page with 14 photos, 6 captions, 2 boxes and a table, all of different size.",
+      "a": "columns and rows",
+      "no": {
+       "one wide column": "wrong-kind-for-the-job",
+       "no grid at all": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A leaflet with the same text in Spanish, English and Vietnamese.",
+      "a": "three columns side by side",
+      "no": {
+       "one column, sentences mixed": "wrong-kind-for-the-job",
+       "one module for each word": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On one page, every photo is placed a little off the lines. One of them was meant to surprise.",
+      "a": "no: there is no order that it breaks",
+      "no": {
+       "yes: surprise works on every page": "grid-as-cage",
+       "yes: photos are always noticed": "grid-as-cage"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two columns stand side by side without a gutter.",
+      "a": "read on across into the other column",
+      "no": {
+       "read faster, as no room is wasted": "forgets-the-gutters",
+       "read each column from the bottom": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a phone the three columns “Problem”, “Test”, “Result” go under one another. The result comes out on top.",
+      "a": "the order in which the columns stack",
+      "no": {
+       "the width of the three columns": "grid-as-cage",
+       "the gutter between the columns": "forgets-the-gutters"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Nina: “In a grid all pictures must be equally wide.”",
+      "a": "A picture may span several columns.",
+      "no": {
+       "Pictures never belong in a grid.": "grid-as-cage",
+       "All pictures must be one column high.": "grid-as-cage"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Sam works out: page 100, 4 columns, so each is 25.",
+      "a": "margins and gutters",
+      "no": {
+       "the number of pages": "forgets-the-margins",
+       "the height of the page": "forgets-the-margins"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page has 5 columns.",
+      "a": "4",
+      "no": {
+       "5": "counts-one-gutter-too-many",
+       "6": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Grids were invented in Switzerland in the 1950s.”",
+      "a": "Planned pages are much older.",
+      "no": {
+       "They were invented by computers.": "grid-as-cage",
+       "Nobody used them before 1980.": "grid-as-cage"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page is 130 wide, with a margin of 8 on each side. It has 3 columns and gutters of 6.",
+      "a": "34",
+      "no": {
+       "38": "forgets-the-gutters",
+       "32": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A page is 110 wide, with a margin of 9 on each side. It has 4 columns and gutters of 4.",
+      "a": "20",
+      "no": {
+       "23": "forgets-the-gutters",
+       "24.5": "forgets-the-margins"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Columns are 25 wide, gutters 3. A photo spans 3 columns.",
+      "a": "81",
+      "no": {
+       "75": "span-without-gaps",
+       "84": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page has 3 gutters.",
+      "a": "4",
+      "no": {
+       "3": "counts-one-gutter-too-many",
+       "2": "counts-one-gutter-too-many"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A grid has four columns. The main story takes three of them, a list takes one.",
+      "a": "no: both keep to its lines",
+      "no": {
+       "yes: all parts must be equally wide": "grid-as-cage",
+       "yes: a story may take one column only": "grid-as-cage"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shop page shows twenty goods, each with a photo, a name and a price.",
+      "a": "columns and rows",
+      "no": {
+       "one column as wide as the page": "wrong-kind-for-the-job",
+       "six columns without any rows": "wrong-kind-for-the-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "margin-gutter-column",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "m": "the margin",
+     "g": "the gutter",
+     "c": "the column"
+    },
+    "items": [
+     {
+      "t": "The thumb holds the page here without covering a word.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "It runs all around the content.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "If it is missing, the printer may cut off letters.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "A teacher writes notes here, beside the whole text.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "It is what you see first from the left edge of the paper.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "In a bound book it is wider on the inner side, so that no word sinks into the fold.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "It separates the page’s content from the table it lies on.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "The page has two of them, left and right, however many texts stand side by side.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "Holes for a binder are punched here.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "The outermost strip that stays free.",
+      "g": "m",
+      "e": {
+       "g": "forgets-the-margins",
+       "c": "forgets-the-margins"
+      }
+     },
+     {
+      "t": "It stops the reader from sliding into the neighbor’s line.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "There are three of them when four texts stand side by side.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "A photo that takes two fields covers it.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "It is free, but it is not at the edge.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "Between the Spanish and the English text.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "A one-column page has none of it.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "It keeps two neighbors apart, as an alley keeps two houses.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "Make it wider than a space between words, or the lines run together.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "It lies between two texts and is as high as they are.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "The sum for four texts needs it three times.",
+      "g": "g",
+      "e": {
+       "m": "forgets-the-gutters",
+       "c": "forgets-the-gutters"
+      }
+     },
+     {
+      "t": "The text runs down in it, line under line.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "Its width decides how many letters fit on a line.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "A newspaper page has five or six of them, all filled.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "A headline may stretch over three of them.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "On a phone they go under one another.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "Each language gets one of its own.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "If it is too narrow, words are cut at almost every line.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "It holds something; the strips beside it do not.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "A timetable has one for each day.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     },
+     {
+      "t": "Twelve of them can be joined into halves, thirds or quarters.",
+      "g": "c",
+      "e": {
+       "m": "wrong-kind-for-the-job",
+       "g": "wrong-kind-for-the-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-a-grid",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a list of five animals with a drawing and two facts each"
+     },
+     {
+      "c": "the news of your street: one long story, three short ones, one picture"
+     },
+     {
+      "c": "a program for an evening: six acts with time, name and one line"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "content: {c}",
+   "ask": "write the content on slips, a block for each piece; pictures as empty boxes | fold a sheet into four columns and three rows; unfold it: the creases are your grid | lay the slips along the creases; large pieces may take two or more fields | sketch it | now fold a second sheet into two columns and do it again | which version makes it easier to find one certain fact? let somebody try it with a watch, or try it yourself tomorrow | last: write down the order in which the pieces would stand on a narrow phone",
+   "watch": [
+    {
+     "see": "every piece takes one field",
+     "means": "the grid was taken for a set of boxes",
+     "next": "let the main piece take four fields"
+    },
+    {
+     "see": "the edges do not meet",
+     "means": "laid by eye",
+     "next": "push the slips to a crease, at least on one side"
+    },
+    {
+     "see": "the text runs over the crease between two columns",
+     "means": "creases are lines and have no width",
+     "next": "mark a finger’s width beside each crease as a gutter"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-hidden-lines",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a page of a newspaper"
+     },
+     {
+      "x": "a page of a magazine with many pictures"
+     },
+     {
+      "x": "a page of a catalog or a leaflet with prices"
+     }
+    ]
+   },
+   "materials": "a printed page, thin paper, ruler, pencil",
+   "setup": "page: {x}",
+   "ask": "lay a ruler along the left edge of a text and look what else begins there | draw all such upright lines on thin paper, then the level ones | measure margins, columns, gutters; does your sum give the width of the page? | which thing leaves the grid? is it meant? | describe the grid in one sentence, for someone on the phone, so that they can draw it: how many columns, how wide, what spans",
+   "watch": [
+    {
+     "see": "there are more lines than columns",
+     "means": "things that span or are set in have edges too",
+     "next": "keep the lines that occur three times or more"
+    },
+    {
+     "see": "the sum is short",
+     "means": "a gutter or a margin was left out",
+     "next": "write the numbers in a row from edge to edge"
+    },
+    {
+     "see": "no grid can be found",
+     "means": "some pages have none, or a loose one",
+     "next": "say how you know: which edges do not meet?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "gaps that group": "whitespace-and-breathing-room",
+  "line length": "typography-fundamentals",
+  "ratios for columns": "golden-ratio-in-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Grid_(graphic_design)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html"
+ ],
+ "lines": {
+  "col.i1": "How wide is each column?",
+  "col.i1.why": "100 − 10 (margins) − 6 (gutters) = 84; divided by 3: 28.",
+  "col.i2": "How wide is each column?",
+  "col.i2.why": "120 − 12 (margins) − 12 (gutters) = 96; divided by 4: 24.",
+  "col.i3": "How wide is each column?",
+  "col.i3.why": "90 − 14 (margins) − 6 (gutters) = 70; divided by 2: 35.",
+  "col.i4": "How wide is each column?",
+  "col.i4.why": "200 − 26 (margins) − 12 (gutters) = 162; divided by 3: 54.",
+  "col.i5": "How wide is each column?",
+  "col.i5.why": "84 − 12 (margins) − 12 (gutters) = 60; divided by 4: 15.",
+  "col.i6": "How wide is each column?",
+  "col.i6.why": "164 − 20 (margins) − 24 (gutters) = 120; divided by 4: 30.",
+  "col.i7": "How wide is each column?",
+  "col.i7.why": "76 − 10 (margins) − 6 (gutters) = 60; divided by 3: 20.",
+  "col.i8": "How wide is the photo?",
+  "col.i8.why": "2 × 20 = 40, and the photo also covers 1 gutter: + 4.",
+  "col.i9": "How wide is the photo?",
+  "col.i9.why": "3 × 15 = 45, and the photo also covers 2 gutters: + 10.",
+  "col.i10": "How wide is the photo?",
+  "col.i10.why": "4 × 12 = 48, and the photo also covers 3 gutters: + 6.",
+  "col.i11": "How wide is the photo?",
+  "col.i11.why": "2 × 30 = 60, and the photo also covers 1 gutter: + 6.",
+  "col.i12": "How wide is the photo?",
+  "col.i12.why": "3 × 18 = 54, and the photo also covers 2 gutters: + 6.",
+  "col.i13": "How wide is the photo?",
+  "col.i13.why": "5 × 10 = 50, and the photo also covers 4 gutters: + 16.",
+  "col.i14": "Why do many designers like the number 12?",
+  "col.i14.why": "The same page can hold halves, thirds and quarters without a new grid.",
+  "col.i15": "Which grid fits best?",
+  "col.i15.why": "It is read in one go from start to end; nothing stands beside it.",
+  "col.i16": "Which grid fits best?",
+  "col.i16.why": "With modules, a large photo can take four fields and a caption one, and all edges still meet.",
+  "col.i17": "Which grid fits best?",
+  "col.i17.why": "Three parallel texts stay together, and each reader follows one column.",
+  "col.i18": "Will readers notice the one?",
+  "col.i18.why": "An exception needs a rule around it.",
+  "col.i19": "What will readers do?",
+  "col.i19.why": "Nothing stops the eye at the end of the line.",
+  "col.i20": "What must be mended?",
+  "col.i20.why": "Under one another they are read from top to bottom, so the order must be right there too; and for listeners.",
+  "col.i21": "What is wrong?",
+  "col.i21.why": "The grid fixes the edges, not the number of columns each thing takes.",
+  "col.i22": "What has Sam left out?",
+  "col.i22.why": "With 25 each, the columns touch one another and the edges of the paper.",
+  "col.i23": "How many gutters are there?",
+  "col.i23.why": "Gutters lie between columns: one fewer. The outer strips are margins.",
+  "col.i24": "What does the history say?",
+  "col.i24.why": "Handwritten and early printed books were laid out by plan; after World War II, designers there made the flexible grid well known.",
+  "part": "which part of the grid is it?",
+  "part.m": "It lies between the content and the edge of the page.",
+  "part.g": "It is the empty strip between two neighbors inside the page.",
+  "part.c": "It is a field from top to bottom that holds content.",
+  "col.i25": "How wide is each column?",
+  "col.i25.why": "130 − 16 (margins) − 12 (gutters) = 102; divided by 3: 34.",
+  "col.i26": "How wide is each column?",
+  "col.i26.why": "110 − 18 (margins) − 12 (gutters) = 80; divided by 4: 20.",
+  "col.i27": "How wide is the photo?",
+  "col.i27.why": "3 × 25 = 75, and the photo also covers 2 gutters: + 6.",
+  "col.i28": "How many columns does it have?",
+  "col.i28.why": "Gutters lie between columns, so there is one column more than gutters.",
+  "col.i29": "Does this break the grid?",
+  "col.i29.why": "A part may span several columns, as long as its edges lie on the lines.",
+  "col.i30": "Which grid fits best?",
+  "col.i30.why": "Many pieces of the same kind can be compared when they meet in both directions."
+ }
+}

@@ -22,55 +22,94 @@ status: validated
 # Impartial vs Partial Agency
 
 ## Core Idea
-Impartial moral theories require treating like interests equally regardless of whose interests they are; partial theories permit or require special concern for family, friends, or communities. Impartiality is often seen as essential to morality's universality; partiality reflects personal relationships and projects that seem morally important. This debate shapes which reasons count as moral reasons and how to resolve conflicts between general duty and special allegiance.
+May you do more for your friends and family than for strangers? Impartial views say that everybody’s good has the same weight, whoever they are to you. Partial views say that ties such as friendship or family give you reasons of their own. Some join the two: it is best for all if each of us takes special care of a few. Partial is not the same as selfish, since a friend acts for the friend.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Take a day of a made-up person. List whom she helps and why.
+2. Cross out the word “my” in each reason. Does the reason still work?
+3. Mark which reasons come from a tie, which hold for anybody, and which are only for her own gain.
+4. Find one moment in which closeness must not count, such as grading or judging a match.
+5. Argue once for equal weight and once for special care.
+6. Try the bridge between them: is special care good for everybody?
+
+If you are stuck, ask who would feel cheated.
+
+## Common Misconceptions
+
+- “Partial means selfish.” Selfish is for me. Partial is for my friend or my family.
+- “Impartial means cold.” Its holders care about people whom others forget.
+- “Whoever is partial does not care about strangers.” Special care has degrees and limits.
+- “A good person is always impartial.” That is one view, and others see loyalty as a part of being good.
+- “The debate is about what people do.” It is about what they should do.
 
 ## Questions
 
 ```yaml
-- question: "A man must choose between saving his drowning wife and saving a drowning stranger when he can only save one. He stops to calculate whether he has any impartial justification for preferring his wife before diving in. Bernard Williams would say this behavior:"
+- question: "Ina visits her sick friend “because it raises the total of happiness.” What would a defender of special ties say?"
   type: multiple-choice
   options:
-    - "Demonstrates admirable moral rigor — important decisions warrant careful deliberation"
-    - "Is correct for deontological ethics, which requires rule-following even in personal situations"
-    - "Contains 'one thought too many' — consulting moral theory before acting for a loved one undermines the very relationship that justifies acting for her"
-    - "Is a reasonable response to genuine moral uncertainty about the limits of partiality"
-  answer: 2
-  explanation: "Williams' point is that requiring impartial calculation before acting from love corrupts what love actually is. A man who must first justify his wife's priority in terms acceptable to moral theory doesn't have the relationship we call marriage — he has something more like a cost-benefit analysis that happens to favor her. The 'one thought too many' phrase captures this: the relationship itself is the reason, and inserting a prior calculative step undermines rather than validates it."
-
-- question: "Which of the following best illustrates an 'agent-relative' reason as opposed to an 'agent-neutral' reason?"
-  type: multiple-choice
-  options:
-    - "I should reduce suffering wherever it occurs, regardless of who is suffering"
-    - "I should keep this promise because it is my promise — not merely because promise-keeping in general produces good outcomes"
-    - "All rational agents are bound by the same moral duties regardless of their personal relationships"
-    - "The welfare of strangers counts exactly as much as my family's welfare, since suffering is bad wherever it occurs"
+    - "She should have visited more people on that day."
+    - "Her friend himself should be the reason."
+    - "She should first have asked a judge about it."
+    - "She should have stayed at home and let him rest."
   answer: 1
-  explanation: "An agent-relative reason essentially involves the identity of the agent — 'my promise,' 'my child,' 'my project.' The reason is not generalizable as a bearer-neutral principle; it applies specifically to me because of who I am in relation to this person or obligation. Options A, C, and D are all agent-neutral: they apply equally to any rational agent regardless of their particular relationships or history. Option B's key word is 'my' — the reason derives from the fact that it is this agent's specific promise."
+  explanation: "For this side the friend is reason enough. Whoever needs a further reason has not quite understood friendship. Ina's own reason is an impartial one."
 
-- question: "Bernard Williams argued that impartiality, taken to its logical conclusion, can corrupt the very goods it is meant to protect — such as loving relationships — by requiring that they be externally justified."
+- question: "Which reason comes from a special tie?"
+  type: multiple-choice
+  options:
+    - "Pain is bad, wherever it is."
+    - "He has the greatest need."
+    - "She once stood by me."
+    - "All ten have the same claim."
+  answer: 2
+  explanation: "Only this one depends on who she is to the speaker. The others would hold for anybody."
+
+- question: "Some thinkers hold that friendship is lost if it always needs a reason from outside."
   type: true-false
   answer: true
-  explanation: "This is the substance of Williams' 'one thought too many' objection. Goods like friendship, love, and loyalty are constituted by the willingness to act for that person's sake without needing external justification. A friendship where you help a friend because helping friends maximizes utility is not genuine friendship — the friend has become a vehicle for an impartial aim. The demand for justification from outside the relationship undermines the relationship itself."
+  explanation: "On this view, a friend who helps only for the world’s good has not helped you as a friend."
 
-- question: "Partiality toward family and friends is a moral defect that, according to most contemporary ethicists, should be corrected by expanding concern to include all people equally."
+- question: "Being partial is the same as being selfish."
   type: true-false
   answer: false
-  explanation: "Most contemporary ethicists do not accept pure impartiality as the standard. The Aristotelian tradition treats appropriate care for one's particular relationships as a virtue — partiality in the right degree toward the right people is part of what a good life involves. Contemporary approaches recognize 'agent-relative reasons' as genuine moral reasons alongside agent-neutral ones. The question is not whether partiality is ever legitimate (it is), but where its limits lie and when it crosses into self-serving bias."
+  explanation: "A selfish act is for oneself. A partial one is for a friend, a child or a team, and it may cost the giver a lot."
 
-- question: "What did Bernard Williams mean by 'one thought too many,' and why does this phrase pose a challenge to purely impartialist moral theories?"
+- question: "A referee may not favor her son in the match, but may cook for him that evening. Why might both be right?"
   type: short-answer
-  answer: "Williams used this phrase to describe a situation where a person pauses to consult an impartial moral framework before acting on a special relationship — for instance, calculating whether it is morally justified to save one's wife before diving in. The 'extra thought' (the impartial calculation) is not just unnecessary but corrosive: a person who needs impartial theory to authorize their love for their wife doesn't have the relationship we call love. The challenge to impartialism is that if it demands justification from outside the relationship for every agent-relative action, it destroys the very goods — love, friendship, loyalty — that make life worth living."
-  explanation: "Williams is not arguing against impartiality as a constraint (e.g., don't harm innocents) but against it as a total framework that must approve every motivation. Some reasons — rooted in who you are to other people — are prior to and independent of impartial calculation, and they lose their meaning when subjected to that test."
+  answer: "As a referee she owes both teams the same. As a mother she gives her own time, and nobody is cheated."
+  explanation: "Many people accept closeness as a reason in some roles and not in others. The hard cases lie between."
 ```
 
 ## Explainer
 
-From your study of normative ethics, you know the main theoretical families: consequentialism evaluates acts by their outcomes for overall welfare; deontology identifies duties and rights that constrain action regardless of consequences; virtue ethics asks what a person of good character would do. The debate between impartial and partial agency cuts across all these frameworks as a structural question: must a moral agent treat everyone's interests equally, or do special relationships generate legitimate grounds for preferential treatment? This is not a peripheral dispute — it concerns what morality fundamentally demands and whether its demands are livable.
+Mr. Adu is the referee in a match, and his daughter plays in it. In the evening he cooks her favorite dish, and not the favorite dish of the other girls.
 
-**Impartiality** is built into the architecture of classical utilitarianism. When Jeremy Bentham and John Stuart Mill insist that each person counts for one and no more than one, they make the agent's position morally irrelevant: the utilitarian calculus does not privilege your family's welfare over strangers'. Peter Singer's effective altruism is the contemporary version of this demand — if you can prevent something very bad from happening at relatively little cost to yourself, distance and personal connection are morally irrelevant. The appeal is its consistency with the basic moral idea that suffering matters regardless of who experiences it. If pain is bad, it is bad wherever it occurs; moral partiality seems to introduce arbitrary discrimination based on mere proximity or genetic accident.
+On the field he must be **impartial**: he gives everybody the same weight. At the stove he is **partial**: he does more for one person, because she is his daughter.
 
-Bernard Williams mounted the most influential challenge to this view. His critique is not that impartiality is demanding — he accepts that morality makes demands — but that **impartiality corrupts the goods it is supposed to protect**. Williams imagines a man who must choose between saving his wife and saving a stranger when only one can be rescued. A utilitarian framework might say that, all else equal, no preference is justified — or might require the agent to calculate before acting. Williams objects that requiring this calculation constitutes "one thought too many": a man who must consult a moral theory before deciding to save his wife doesn't really have the relationship we call a loving marriage. The very act of treating a special relationship as one that needs external moral justification undermines what makes it valuable. Some things are — and should be — done for reasons that precede and bypass the impartial standpoint.
+How far should each go? That is an old debate.
 
-The **positive case for partiality** is not merely that it feels natural, but that special relationships are constitutive of a good life in ways that cannot be reduced to impartial goods. Friendship is not merely a feeling of warmth toward someone; it involves acting for that person's sake in ways you would not act for strangers. Parents who love their children are not simply people who happen to make their children happy — they are people who give weight to their children's interests as their children's interests, not as bearer-neutral welfare units. Virtue ethics handles this well: caring appropriately for one's particular relationships is a virtue, and it requires partiality. The Aristotelian picture of friendship (*philia*) as a component of the good life makes partiality central to flourishing, not a concession to self-interest.
+In China, more than two thousand years ago, the followers of Mozi asked for care that includes all alike. Where each looks only to their own people, they said, quarrels and wars begin.
 
-The resolution most contemporary ethicists pursue is not a single-theory victory but a structured pluralism. **Agent-relative** reasons — reasons that essentially involve the identity of the agent (my child, my promise, my project) — are recognized as real moral reasons alongside agent-neutral ones. A deontological framework can permit or even require special attention to those to whom you stand in particular relations, while also specifying agent-neutral constraints (don't harm innocents, keep promises) that apply impartially. The practical question then becomes: when do agent-relative reasons override agent-neutral ones? How much partiality is too much? When does reasonable special concern become self-serving bias? These questions do not resolve cleanly, but the framework of impartial versus partial reasons gives you the vocabulary to state them precisely and evaluate competing answers.
+The Confucian thinker Mencius answered that care rightly begins at home and grows outward from there. Whoever treats their own father like any stranger has lost something.
+
+Impartial thinkers today add that pain is bad wherever it is. That somebody lives far away is no reason to forget them.
+
+Their critics have an answer. A friend who helps you only because it is best for the world is not quite a friend.
+
+Now try a case. You have one free Saturday. A cousin is moving, and a shelter far off needs hands.
+
+1. **Equal weight:** where does your day do the most good?
+2. **The tie:** she is your cousin, and she has counted on you.
+3. **The bridge:** if everybody helped their own cousins, would all people get help? Not those who have nobody. So perhaps some Saturdays belong to them.
+
+A third way joins the two sides. It is a **two-step view**: first count everybody alike, and then see that it is best if each person cares mainly for a few.
+
+Do not mix up partial and selfish. Mr. Adu cooks for her, not for himself.
+
+And do not mix up care and favoritism, which means giving your own people an unfair gain. If he gave her team a goal, the other team would be cheated.
+
+Where the line runs in the middle is still argued.

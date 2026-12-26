@@ -1,0 +1,158 @@
+{
+ "title": "The coordinate plane",
+ "intro": "You are learning to name any point with two numbers, on all four sides of zero.",
+ "errors": {
+  "loses-the-minus": {
+   "means": "Left of the y-axis the first number is negative, below the x-axis the second.",
+   "next": "Check which side of each axis the point is on."
+  },
+  "takes-the-wrong-sign": {
+   "means": "The numbers are right, but a sign points the wrong way.",
+   "next": "Say right or left, then up or down, before you write."
+  },
+  "puts-an-axis-point-in-a-quadrant": {
+   "means": "A point with a zero lies on an axis, in no quadrant.",
+   "next": "Remember that the quadrants begin beside the axes."
+  },
+  "mixes-up-the-axes": {
+   "means": "The zero shows the direction in which you do not move.",
+   "next": "Find which number is zero and stay put that way."
+  },
+  "adds-against-the-direction": {
+   "means": "Whether zero lies between decides if you add or subtract.",
+   "next": "Count the steps to zero, then the steps beyond."
+  },
+  "moves-the-wrong-corner": {
+   "means": "Two corners share one of their numbers, and that number stays.",
+   "next": "Corners above each other share x; side by side they share y."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every point.",
+   "next": "Try a point in another quadrant."
+  },
+  "counts-the-marks": {
+   "means": "The steps between the marks count, and the start is not a step.",
+   "next": "Say “zero” while you stand still."
+  },
+  "thinks-order-does-not-matter": {
+   "means": "The points (a, b) and (b, a) differ unless a equals b.",
+   "next": "Mark both points and compare."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Try the other direction, or the other sign."
+  }
+ },
+ "tasks": {
+  "where-is-the-point": {
+   "title": "Where is it?",
+   "about": "This checks that you can read and find points."
+  },
+  "which-quadrant": {
+   "title": "Which quadrant?",
+   "about": "This checks that you can name the quadrant from the signs."
+  },
+  "corners-axes-and-claims": {
+   "title": "Corners and claims",
+   "about": "This checks that you can use points on maps and shapes and test claims."
+  },
+  "draw-and-dictate": {
+   "title": "Draw and dictate",
+   "materials": "squared paper, a pencil and a second sheet",
+   "setup": "Draw two axes crossing in the middle, 8 steps each way, with numbers on both.\nToday’s shape is {s}.",
+   "say": "1. Join these points in order: {p}.\n2. Which quadrants does the shape touch? Check: {q}.\n3. Which corners lie on an axis, told from the numbers alone? Check: {a}.\n4. How long is the line from {x}? Work it out, then count: {l}.\n5. Draw your own shape, 5 to 8 corners, at least one in each quadrant. Write only the pairs.\n6. A partner draws it from the pairs. Alone, redraw it tomorrow. Compare.",
+   "watch": [
+    {
+     "see": "If the shape is tipped over or mirrored:",
+     "means": "Right and up got swapped somewhere.",
+     "next": "Say “right or left” at the first number and “up or down” at the second."
+    },
+    {
+     "see": "If one corner is far off:",
+     "means": "A minus sign may be lost there.",
+     "next": "Check which side of each axis that corner is on."
+    },
+    {
+     "see": "If your length is one too many:",
+     "means": "The marks were counted, not the steps.",
+     "next": "Start counting at zero on the first corner."
+    },
+    {
+     "see": "If your second drawing is in another place on the sheet:",
+     "means": "The shape is right, but the crossing point moved.",
+     "next": "Write (0, 0) where the axes cross before anything else."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grid.i1": "Where is the fourth corner? Tap one. Then tap the check mark.",
+  "grid.i1.why": "It lies below (−3, 2) and level with (4, −5).",
+  "grid.i2": "Where is the fourth corner? Tap one. Then tap the check mark.",
+  "grid.i2.why": "It lies below (3, 3) and level with (−1, −1).",
+  "grid.i3": "How far apart are the points (−6, 4) and (3, 4)? Tap one. Then tap the check mark.",
+  "grid.i3.why": "They share a row: 6 steps to the y-axis and 3 beyond it.",
+  "grid.i4": "How far apart are the points (2, −7) and (2, −3)? Tap one. Then tap the check mark.",
+  "grid.i4.why": "They share a column below the x-axis, so 7 − 3 = 4.",
+  "grid.i5": "How far apart are the points (−5, −2) and (−5, 6)? Tap one. Then tap the check mark.",
+  "grid.i5.why": "They share a column: 2 steps up to the x-axis and 6 beyond.",
+  "grid.i6": "How far apart are the points (−9, 1) and (−4, 1)? Tap one. Then tap the check mark.",
+  "grid.i6.why": "They share a row left of the y-axis, so 9 − 4 = 5.",
+  "grid.i7": "Where is the point (0, −5)? Tap one. Then tap the check mark.",
+  "grid.i7.why": "With no step right or left, going 5 down keeps you on the y-axis.",
+  "grid.i8": "Where is the point (−7, 0)? Tap one. Then tap the check mark.",
+  "grid.i8.why": "Going 7 left with no step up or down keeps you on the x-axis.",
+  "grid.i9": "Which point lies on the y-axis? Tap one. Then tap the check mark.",
+  "grid.i9.why": "On the y-axis the first number is zero.",
+  "grid.i10": "What went wrong? Tap one. Then tap the check mark.",
+  "grid.i10.why": "The first number tells right or left, so go 4 left and then 7 up.",
+  "grid.i11": "Where does he land? Tap one. Then tap the check mark.",
+  "grid.i11.why": "Going up makes the second number positive, so he should go 2 down.",
+  "grid.i12": "Where is it? Tap one. Then tap the check mark.",
+  "grid.i12.why": "Negative x means left, positive y means up. This is quadrant 2.",
+  "grid.i13": "In which quadrant is it? Tap one. Then tap the check mark.",
+  "grid.i13.why": "Left and down together is quadrant 3.",
+  "grid.i14": "Where can the point be? Tap one. Then tap the check mark.",
+  "grid.i14.why": "Plus times plus is positive, and minus times minus as well.",
+  "grid.i15": "Where can the point be? Tap one. Then tap the check mark.",
+  "grid.i15.why": "Equal numbers have equal signs: (2, 2) or (−2, −2).",
+  "grid.i16": "Which point shows that she is wrong? Tap one. Then tap the check mark.",
+  "grid.i16.why": "When both numbers are equal, turning them around changes nothing.",
+  "grid.i17": "Where are you now? Tap one. Then tap the check mark.",
+  "grid.i17.why": "Work out 2 − 5 = −3 and −1 + 4 = 3.",
+  "grid.i18": "Where did you start? Tap one. Then tap the check mark.",
+  "grid.i18.why": "Go back the other way: 3 to the left and 6 up.",
+  "grid.i19": "How do you walk from the school to the pool? Tap one. Then tap the check mark.",
+  "grid.i19.why": "The first number stays, so you go straight up: from −2 to 5.",
+  "grid.i20": "In which direction from the library is the bakery? Tap one. Then tap the check mark.",
+  "grid.i20.why": "Only the first number changes, from 4 to −4: that is to the left.",
+  "grid.i21": "Which point can it be? Tap one. Then tap the check mark.",
+  "grid.i21.why": "Steps from the x-axis go up or down, so they belong to y.",
+  "grid.i22": "What is the answer? Tap one. Then tap the check mark.",
+  "grid.i22.why": "The points are (5, 3), (−5, 3), (−5, −3) and (5, −3).",
+  "grid.i23": "Where does it go? Tap one. Then tap the check mark.",
+  "grid.i23.why": "For example, (5, −1) becomes (−5, 1).",
+  "grid.i24": "How long is the side on the x-axis? Tap one. Then tap the check mark.",
+  "grid.i24.why": "From −2 to 4 there are 2 steps to zero and 4 beyond.",
+  "grid.i25": "What is its area? Tap one. Then tap the check mark.",
+  "grid.i25.why": "It is 6 wide and 4 high.",
+  "grid.i26": "Which point lies inside it? Tap one. Then tap the check mark.",
+  "grid.i26.why": "Inside, x lies between −4 and 2, and y between −1 and 3.",
+  "grid.i27": "What is true? Tap one. Then tap the check mark.",
+  "grid.i27.why": "The second number tells how high: 2 is more than −3.",
+  "grid.i28": "Which point lies lowest? Tap one. Then tap the check mark.",
+  "grid.i28.why": "Low and high belong to the second number. The least of them is −4.",
+  "grid.i29": "What do all its points have in common? Tap one. Then tap the check mark.",
+  "grid.i29.why": "The line is level, so every point on it is 4 steps up.",
+  "grid.i30": "Where is the twin? Tap one. Then tap the check mark.",
+  "grid.i30.why": "The y-axis is upright, so right and left trade places. The height stays.",
+  "grid.i31": "Which one does not belong? Tap one. Then tap the check mark.",
+  "grid.i31.why": "A zero puts the point on an axis, and an axis is in no quadrant.",
+  "grid.i32": "Which point meets (−3, 4)? Tap one. Then tap the check mark.",
+  "grid.i32.why": "The x-axis is level. The point goes from 4 above to 4 below."
+ }
+}

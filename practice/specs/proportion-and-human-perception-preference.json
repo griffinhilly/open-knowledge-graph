@@ -1,0 +1,789 @@
+{
+ "topic": "proportion-and-human-perception-preference",
+ "learner": "self",
+ "understand": {
+  "two": "two questions are often mixed: what is this proportion? (measure) and who likes it? (ask people)",
+  "fair": "a fair test: many people, not told what you hope for; the same area for all shapes; the order mixed; several shapes on both sides of your favorite",
+  "count": "a result belongs to the people asked and the shapes shown; the most chosen shape need not be chosen by most people",
+  "middle": "people often pick the middle of a row of sizes; so shift the row and see whether the favorite shifts too",
+  "learned": "part of what looks right is habit: paper, screens and rooms differ from place to place; in many Japanese houses the floor mat, about twice as long as wide, is a unit for rooms"
+ },
+ "can": {
+  "read": {
+   "claim": "explain",
+   "does": "reads results of preference tests and finds what is unfair"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a measured fact, a count of opinions and a personal liking apart"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "plans, runs and reports a small preference test"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "explains to somebody why a proportion that looks wrong may follow another plan"
+  }
+ },
+ "errors": {
+  "more-than-it-says": {
+   "looks": "takes the result further than the test went",
+   "suggests": "may read “people” for “these people”",
+   "next": "finish the sentence: of the ... people asked, ... chose ..."
+  },
+  "most-chosen-is-most": {
+   "looks": "takes the largest group for more than half",
+   "suggests": "the two are easy to mix",
+   "next": "add up all the others"
+  },
+  "misses-the-unfair-part": {
+   "looks": "does not see what else could have made the result",
+   "suggests": "the numbers look solid",
+   "next": "ask: what was different besides the shape?"
+  },
+  "taste-as-fact": {
+   "looks": "takes a liking as a property of the thing",
+   "suggests": "we say “it is beautiful”, not “I like it”",
+   "next": "who says it? would a stranger have to agree?"
+  },
+  "nothing-can-be-known": {
+   "looks": "says that such things cannot be studied",
+   "suggests": "likings differ, but counts of them are facts",
+   "next": "what could you count?"
+  },
+  "one-place-for-all": {
+   "looks": "takes one place’s custom as the rule for all",
+   "suggests": "what we grew up with looks natural",
+   "next": "name one place or time where it was done another way"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-test-show",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "100 people each chose the shape they liked best. square: 18, 2 by 3: 34, 1 by 2: 30, 1 by 3: 18.",
+      "a": "“2 by 3” leads, with 34 percent of all the votes.",
+      "no": {
+       "More than half of them chose “2 by 3”.": "most-chosen-is-most",
+       "People in general like “2 by 3” best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "40 people each chose the shape they liked best. A: 11, B: 16, C: 9, D: 4.",
+      "a": "“B” leads, with 40 percent.",
+      "no": {
+       "More than half of them chose “B”.": "most-chosen-is-most",
+       "People in general like “B” best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "60 people each chose the shape they liked best. narrow: 9, medium: 21, wide: 14, very wide: 16.",
+      "a": "“medium” leads, with 35 percent of all the votes.",
+      "no": {
+       "More than half of them chose “medium”.": "most-chosen-is-most",
+       "People in general like “medium” best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "60 people each chose the shape they liked best. thirds: 22, halves: 16, quarters: 15, fifths: 7.",
+      "a": "“thirds” leads, with 37 percent of all the votes.",
+      "no": {
+       "More than half of them chose “thirds”.": "most-chosen-is-most",
+       "People in general like “thirds” best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "80 people each chose the shape they liked best. 3 by 4: 14, 2 by 3: 19, 9 by 16: 24, 1 by 1: 23.",
+      "a": "“9 by 16” leads, with 30 percent.",
+      "no": {
+       "More than half of them chose “9 by 16”.": "most-chosen-is-most",
+       "People in general like “9 by 16” best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rectangles with the ratios 1.0, 1.2, 1.4, 1.6, 1.8 were shown: the favorite was 1.4. Then 1.4, 1.6, 1.8, 2.0, 2.2 were shown: the favorite was 1.8.",
+      "a": "People tended to pick the middle one of the row.",
+      "no": {
+       "The best ratio of all must be 1.4.": "more-than-it-says",
+       "The second group had the poorer taste.": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rectangles with the ratios 1.2, 1.4, 1.6, 1.8, 2.0 were shown: the favorite was 1.6. Then 1.6, 1.8, 2.0, 2.2, 2.4 were shown: the favorite was 2.0.",
+      "a": "People tended to pick the middle one of the row.",
+      "no": {
+       "The best ratio of all must be 1.6.": "more-than-it-says",
+       "The second group had the poorer taste.": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rectangles with the ratios 1, 2, 3, 4, 5 were shown: the favorite was 3. Then 3, 4, 5, 6, 7 were shown: the favorite was 5.",
+      "a": "People tended to pick the middle.",
+      "no": {
+       "The best ratio of all must be 3.": "more-than-it-says",
+       "The second group had the poorer taste.": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a test, larger rectangles were also the longer ones. People chose the longer ones.",
+      "a": "They may have liked large ones.",
+      "no": {
+       "They were asked one by one, alone.": "misses-the-unfair-part",
+       "Rectangles cannot be compared.": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ana asks: “Don’t you think the golden one is nicest?” 9 of 10 say yes.",
+      "a": "The question already tells them the answer.",
+      "no": {
+       "Ten people are never enough.": "misses-the-unfair-part",
+       "Nothing: 9 of 10 is a clear result.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Omar shows the square first every time. The square wins.",
+      "a": "mix the order again for each person",
+      "no": {
+       "show the square twice": "misses-the-unfair-part",
+       "leave the square out": "misses-the-unfair-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Eight paintings made of level, upright or slanting lines were turned and rated. Turned so that the lines ran level and upright, they were liked better.",
+      "a": "how these paintings were rated",
+      "no": {
+       "that slanting lines are always ugly": "taste-as-fact",
+       "that nobody likes slanting lines": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A builder in Kyoto plans a room by the number of floor mats. A visitor says: “Those are the wrong proportions.”",
+      "a": "It follows another system.",
+      "no": {
+       "All rooms must use the ratio 1.618.": "one-place-for-all",
+       "Proportions cannot be measured.": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Letter paper is 8.5 by 11 inches. In most countries sheets are A4: narrower and longer.",
+      "a": "It depends on what I am used to.",
+      "no": {
+       "Letter, for it has the right shape for hands.": "one-place-for-all",
+       "A4, for it is the natural shape.": "one-place-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Screens were 4 to 3 for years. Then 16 to 9 became usual.",
+      "a": "What looks normal can shift.",
+      "no": {
+       "People’s eyes have become wider.": "taste-as-fact",
+       "4 to 3 was a mistake all along.": "one-place-for-all"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "Which of these six do most of us choose?",
+      "no": {
+       "Which of these six is truly the most beautiful?": "taste-as-fact",
+       "Which of these six should everybody like?": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Test one: 20 friends of the designer. Test two: 20 people from the street who do not know her.",
+      "a": "the second: they owe her nothing",
+      "no": {
+       "the first: they know her work best": "misses-the-unfair-part",
+       "neither: nobody can count taste": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A study asked students of one university. A web page writes: “Humans prefer it.”",
+      "a": "“These students” became “humans”.",
+      "no": {
+       "They should have asked experts instead.": "misses-the-unfair-part",
+       "Nothing: students are humans.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "100 people chose among 5 shapes. Each shape got 20 votes, give or take 3.",
+      "a": "There is no clear favorite.",
+      "no": {
+       "The shape with 23 votes wins.": "more-than-it-says",
+       "The test has failed.": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A shoe shop: “Our sign has perfect proportions, so it is easy to read.”",
+      "a": "a test with people who read it",
+      "no": {
+       "the exact ratio to three decimals": "taste-as-fact",
+       "the name of the designer": "misses-the-unfair-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two groups rate the same poster. One is told: “It uses a famous ratio.” That group likes it better.",
+      "a": "the words said about it",
+      "no": {
+       "the ratio in the poster itself": "misses-the-unfair-part",
+       "the better eyes of the group": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "one person who likes a square better than that",
+      "no": {
+       "one more person who likes 2 by 3 best": "more-than-it-says",
+       "a museum that shows a 2 by 3 picture": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kim: “Taste differs, so nobody can say anything about it.”",
+      "a": "How much it differs can still be counted.",
+      "no": {
+       "Taste does not differ at all.": "one-place-for-all",
+       "Only experts have a taste of their own.": "taste-as-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A door is made 80 inches high in one country and higher in another, where people are taller on average.",
+      "a": "use: people have to fit through it",
+      "no": {
+       "beauty: the ratio pleases the eye": "taste-as-fact",
+       "nothing: such numbers are chance": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "50 people each chose the shape they liked best. square: 28, oblong: 22.",
+      "a": "More than half of them chose the square.",
+      "no": {
+       "The square leads, but with less than half.": "most-chosen-is-most",
+       "People in general like the square best.": "more-than-it-says"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Of 80 people asked, 20 chose the tall door.",
+      "a": "25 percent",
+      "no": {
+       "20 percent": "more-than-it-says",
+       "60 percent": "most-chosen-is-most"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The five shapes in a test are printed in five colors. The red one wins.",
+      "a": "The color may have helped.",
+      "no": {
+       "Five shapes are too few to choose from.": "misses-the-unfair-part",
+       "Nothing: all could see the shapes.": "misses-the-unfair-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Sentence one: “This frame is 3 to 4.” Sentence two: “This frame is the finest of all.”",
+      "a": "the first",
+      "no": {
+       "the second": "taste-as-fact",
+       "neither of them": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A shop sells mostly frames of 2 by 3. The owner says: “So people like 2 by 3 best.”",
+      "a": "Most frames in the shop may be 2 by 3.",
+      "no": {
+       "Only 2 by 3 is a proper shape for a frame.": "one-place-for-all",
+       "What people like can never be counted.": "nothing-can-be-known"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A class repeats its test after a month. In the first test shape A won, in the second shape B.",
+      "a": "“First A won, then B.”",
+      "no": {
+       "“B is better, for it won last.”": "taste-as-fact",
+       "“So counting is of no use.”": "nothing-can-be-known"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-count-or-taste",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "m": "measured on the thing",
+     "c": "counted among people",
+     "t": "one person’s liking"
+    },
+    "items": [
+     {
+      "t": "The poster is half as wide as it is high.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The window has a ratio of 3 to 4.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The mat is twice as long as it is wide.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The two columns are equally wide.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "This screen is wider than the old one.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The flag is 1.5 times as long as high.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The headline takes one fifth of the page.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The two rectangles have the same area.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The card has the shape of a square.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The gap on the left is larger than the one on the right.",
+      "g": "m",
+      "e": {
+       "c": "taste-as-fact",
+       "t": "taste-as-fact"
+      }
+     },
+     {
+      "t": "31 of 50 visitors picked the wider frame.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "Fewer students chose the square than the oblong.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "In both groups the middle shape got the most votes.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "Nobody in the class picked the longest one.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "The new door sign was read correctly by 18 of 20.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "Half of those asked had no favorite.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "Older visitors chose the large print more often.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "The votes were spread evenly over six shapes.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "Two of three testers changed their choice the next day.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "In that survey, more readers preferred the narrow column.",
+      "g": "c",
+      "e": {
+       "m": "more-than-it-says",
+       "t": "more-than-it-says"
+      }
+     },
+     {
+      "t": "The wide frame is lovely.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "Square photos look dull.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "This door has the perfect shape.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "A long, thin poster is elegant.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "That flag is too long for my eye.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The new screen looks odd.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "Nothing beats a tall, narrow window.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The golden cut feels right.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "Such a low ceiling is cozy.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     },
+     {
+      "t": "This margin is ugly.",
+      "g": "t",
+      "e": {
+       "m": "taste-as-fact",
+       "c": "taste-as-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "run-a-fair-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "rectangles",
+      "r": "1 to 1, 1 to 1.25, 1 to 1.5, 1 to 1.75, 1 to 2"
+     },
+     {
+      "x": "pages cut by one line",
+      "r": "the line at 50, 55, 60, 65 and 70 percent of the height"
+     },
+     {
+      "x": "flags with one upright stripe at the left",
+      "r": "the stripe takes 10, 15, 20, 25 and 30 percent of the width"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "draw five {x}, each on its own slip: {r}",
+   "ask": "make them fair: same color, same line, and about the same size | number them on the back | ask at least five people, one at a time: Which do you like best? say nothing else | shuffle before each person | write down number and order | then test again with a row that starts where the first ended: does the favorite move? | report in three sentences: who was asked, what was counted, what you cannot say",
+   "watch": [
+    {
+     "see": "the favorite sits in the middle of both rows",
+     "means": "people often avoid the ends",
+     "next": "write that into the report; it is the most interesting part"
+    },
+    {
+     "see": "there is no favorite",
+     "means": "that is a result, not a failure",
+     "next": "write: no clear favorite among ... people"
+    },
+    {
+     "see": "the report says “people like”",
+     "means": "it goes further than the test",
+     "next": "write: “... of the ... people I asked”"
+    },
+    {
+     "see": "you have nobody to ask",
+     "means": "then test yourself on five different days, and shuffle each time",
+     "next": "did you choose the same one every day?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-rulers",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "letter paper, 8.5 by 11 inches",
+      "b": "A4 paper, 210 by 297 millimeters",
+      "why": "A4 keeps its shape when it is halved; letter paper does not"
+     },
+     {
+      "a": "a screen of 4 to 3",
+      "b": "a screen of 16 to 9",
+      "why": "the wide one shows more at the sides, the other more in height for the same width"
+     },
+     {
+      "a": "a room planned in feet",
+      "b": "a room planned in floor mats, each about twice as long as wide",
+      "why": "with mats, the room is a whole number of units"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "one side: {a} | other side: {b} | a fact that helps: {why}",
+   "ask": "draw both shapes at the same height | write what each is good for: two lines each | a person who grew up with the first says that the second is wrong; write your answer in three sentences, without saying that yours is better | then change sides and answer again",
+   "watch": [
+    {
+     "see": "one side gets only bad points",
+     "means": "the habit of the writer shows",
+     "next": "find two good points for the other before you go on"
+    },
+    {
+     "see": "the answer says “it is all taste”",
+     "means": "that skips the reasons",
+     "next": "use the helpful fact: what does the shape do?"
+    },
+    {
+     "see": "the drawings have the same width and not the same height",
+     "means": "also a fair way, if you say so",
+     "next": "compare the areas then: which is larger?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the golden ratio is": "golden-ratio-in-design",
+  "faces and bodies": "left out on purpose: no ideal body, no scores for looks",
+  "which proportion is best": "nobody can score it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Golden_ratio",
+  "https://www.uv.es/revispsi/articulos2.16/5Vico.pdf",
+  "https://pubmed.ncbi.nlm.nih.gov/8848362/ (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/1020768/ (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/11145089/ (summary only)",
+  "https://en.wikipedia.org/wiki/Tatami"
+ ],
+ "lines": {
+  "read.i1": "Which sentence is true?",
+  "read.i1.why": "34 of 100 is 34 percent; 66 people chose something else.",
+  "read.i2": "Which sentence is true?",
+  "read.i2.why": "16 of 40 is 40 percent; 24 people chose something else.",
+  "read.i3": "Which sentence is true?",
+  "read.i3.why": "21 of 60 is 35 percent; 39 people chose something else.",
+  "read.i4": "Which sentence is true?",
+  "read.i4.why": "22 of 60 is about 37 percent; 38 people chose something else.",
+  "read.i5": "Which sentence is true?",
+  "read.i5.why": "24 of 80 is 30 percent; 56 people chose something else.",
+  "read.i6": "What do the two tests suggest?",
+  "read.i6.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i7": "What do the two tests suggest?",
+  "read.i7.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i8": "What do the two tests suggest?",
+  "read.i8.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i9": "Why is that no proof that people like long shapes?",
+  "read.i9.why": "Size and shape changed together; make all areas equal, and only the shape differs.",
+  "read.i10": "What is wrong with the test?",
+  "read.i10.why": "A question that leans one way gets answers that lean with it. Ask: Which one do you like best?",
+  "read.i11": "What should he change?",
+  "read.i11.why": "The first place may help; when each shape comes first equally often, that help is shared.",
+  "read.i12": "What does this study show?",
+  "read.i12.why": "It is about eight paintings and the people asked; an average hides those who chose otherwise.",
+  "read.i13": "What is the best answer?",
+  "read.i13.why": "A mat about twice as long as wide is the unit there; the rooms can be measured, and they follow a plan.",
+  "read.i14": "Which one looks “normal” to you?",
+  "read.i14.why": "Both are standards that people set; the one we meet daily looks normal.",
+  "read.i15": "What does the change suggest?",
+  "read.i15.why": "The old shape was normal in its time; habit moved with the devices.",
+  "read.i16": "Which question can a count of votes settle?",
+  "read.i16.why": "Votes tell what people choose, not what they ought to like.",
+  "read.i17": "Which test tells her more?",
+  "read.i17.why": "Friends may guess what she hopes for; strangers who fit her readers are better.",
+  "read.i18": "What went wrong on the way?",
+  "read.i18.why": "The result belongs to the people asked until others have been asked too.",
+  "read.i19": "What is the honest report?",
+  "read.i19.why": "If all shapes were liked equally, small differences like these would turn up by chance; “no winner” is a result.",
+  "read.i20": "What would you ask for?",
+  "read.i20.why": "Easy to read can be tested: who can read it, from how far?",
+  "read.i21": "What may have helped the poster?",
+  "read.i21.why": "Both groups saw the same ratio; only the words differed.",
+  "read.i22": "Which result would speak against “everybody likes 2 by 3 best”?",
+  "read.i22.why": "A sentence about everybody falls with a single counterexample.",
+  "read.i23": "What is wrong with that?",
+  "read.i23.why": "Ask a hundred people and you have facts about likings, even when they disagree.",
+  "read.i24": "What sets this proportion?",
+  "read.i24.why": "Many proportions come from hands, steps and bodies in use, before anybody asks about beauty.",
+  "kind": "what kind of sentence is this?",
+  "kind.m": "You need a ruler, not people.",
+  "kind.c": "It reports how many people chose or did something.",
+  "kind.t": "It says what the speaker likes; another person may answer otherwise.",
+  "read.i25": "Which sentence is true?",
+  "read.i25.why": "28 of 50 is 56 percent of the people asked. About others it says nothing.",
+  "read.i26": "How large is this share?",
+  "read.i26.why": "20 ÷ 80 = 0.25. And 60 is the number of those who chose something else.",
+  "read.i27": "What is unfair in this test?",
+  "read.i27.why": "Shape and color changed together, so nobody knows which of the two was liked.",
+  "read.i28": "Which one can be checked with a ruler?",
+  "read.i28.why": "A proportion is measured on the thing. “The finest” tells what the speaker likes.",
+  "read.i29": "What else could be the reason?",
+  "read.i29.why": "People can only buy what is there. A fair test offers all shapes equally.",
+  "read.i30": "What is the honest report?",
+  "read.i30.why": "Both counts are facts about two days. Together they show that the favorite can change."
+ }
+}

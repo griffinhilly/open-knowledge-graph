@@ -37,12 +37,12 @@
   },
   "carries-on": {
    "looks": "goes on cooking where the burner should be off",
-   "suggests": "the food is nearly done",
+   "suggests": "may want to go on with the cooking where the burner should be off",
    "next": "ask: what could happen in the next minute?"
   },
   "overreacts": {
    "looks": "turns off where all is well",
-   "suggests": "hissing sounds dangerous",
+   "suggests": "a hiss or a dark edge may look dangerous, so you may have done more than was needed",
    "next": "ask: does it smoke? is somebody there?"
   },
   "water-on-oil": {
@@ -59,6 +59,11 @@
    "looks": "lets a young person fight the fire or move the pan",
    "suggests": "one wants to help",
    "next": "the first job is to get out and shout"
+  },
+  "waits-for-a-worse-sign": {
+   "looks": "goes on where the heat should go down",
+   "suggests": "it still looks harmless, so you may go on as before",
+   "next": "ask what it will look like in another minute"
   }
  },
  "tasks": [
@@ -174,7 +179,7 @@
       "t": "The garlic turns brown after ten seconds.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r11"
@@ -183,7 +188,7 @@
       "t": "The pancake is dark outside and wet inside.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r12"
@@ -192,7 +197,7 @@
       "t": "The hiss turns into loud spitting; no smoke.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r13"
@@ -201,7 +206,7 @@
       "t": "The butter turns from golden to brown very fast; no smoke yet.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r14"
@@ -210,7 +215,7 @@
       "t": "The onion tips go black while the rest is white.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r15"
@@ -219,7 +224,7 @@
       "t": "The cheese sandwich browns, and the cheese is still hard.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r16"
@@ -228,7 +233,7 @@
       "t": "The eggs turn brown and rubbery at the edge.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r17"
@@ -237,7 +242,7 @@
       "t": "The sauce in the pan jumps out in thick drops.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r18"
@@ -246,7 +251,7 @@
       "t": "The spices darken quickly, but do not smoke.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r19"
@@ -255,7 +260,7 @@
       "t": "The edges of the fish curl and get hard in seconds.",
       "g": "l",
       "e": {
-       "g": "carries-on",
+       "g": "waits-for-a-worse-sign",
        "o": "overreacts"
       },
       "w": "r20"

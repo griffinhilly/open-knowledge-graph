@@ -1,0 +1,757 @@
+{
+ "topic": "impasto-thick-paint-application",
+ "learner": "self",
+ "understand": {
+  "what": "impasto is paint laid on so thickly that the marks of brush or knife stand up; the word comes from Italian and is linked to kneading and paste",
+  "real": "the ridges are real: light from the side makes bright and dark sides on them, and these change when the lamp or the viewer moves",
+  "painted": "a painted highlight stays the same when the lamp moves",
+  "where": "thick beside thin stands out; thick everywhere can work too, but then something else has to lead the eye",
+  "dry": "thick paint dries from the outside in; a thin film may be dry in minutes or hours, a thick one needs days or much longer",
+  "crack": "thick or fast shrinking layers can crack; in oil paint layers with more oil go on top",
+  "stop": "one stroke, then leave it; going back flattens the ridges"
+ },
+ "can": {
+  "real": {
+   "claim": "recognize",
+   "does": "tells real relief from painted light and from flat color"
+  },
+  "lamp": {
+   "claim": "explain",
+   "does": "foretells light and drying of ridges, and finds the claim that goes too far"
+  },
+  "relief": {
+   "claim": "produce",
+   "does": "builds a paper relief and moves the lamp"
+  },
+  "accent": {
+   "claim": "transfer",
+   "does": "puts one raised accent into a flat picture"
+  }
+ },
+ "errors": {
+  "takes-picture-for-relief": {
+   "looks": "takes painted light for real ridges",
+   "suggests": "a well painted highlight fools the eye",
+   "next": "ask: what happens if the lamp moves?"
+  },
+  "takes-relief-for-picture": {
+   "looks": "takes real ridges for painted light",
+   "suggests": "a photo makes both look alike",
+   "next": "ask: would a ruler laid across it rock?"
+  },
+  "wrong-side-lit": {
+   "looks": "puts the light on the side away from the lamp",
+   "suggests": "may mix up ridge and hollow",
+   "next": "draw an arrow from the lamp to the ridge"
+  },
+  "skin-is-dry": {
+   "looks": "thinks that a dry skin means dry all through",
+   "suggests": "the outside feels hard first",
+   "next": "think of pudding with a skin"
+  },
+  "more-is-better": {
+   "looks": "takes more thick paint for better in every case",
+   "suggests": "thick paint looks bold",
+   "next": "ask: beside what does it stand out?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ridge-or-painted-light",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "relief",
+    "groups": {
+     "r": "raised: real ridges",
+     "p": "flat, but painted to look raised",
+     "f": "flat, and it looks flat"
+    },
+    "items": [
+     {
+      "t": "A ruler laid across the picture rocks on the strokes.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The shine on a wave jumps to its other side when the lamp is moved.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Seen from the edge of the canvas, the petals stick out like little shelves.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The furrows of the brush hairs are still there, deep enough to hold dust.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A palette knife left a slab with a sharp border as thick as a coin.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Strips of paper stand up on a card and throw shadows to the right, away from the lamp.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A drop of glue has dried into a hard hill on a drawing.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On the sun in the picture lies a lump of yellow that casts a shadow in the evening.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In raking light, close to the wall, the sky shows ridges that you missed at noon.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A crumpled sheet has been glued under the paint, and its creases stand out.",
+      "g": "r",
+      "e": {
+       "p": "takes-relief-for-picture",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A painted button has a white spot and a dark rim. A ruler lies flat on it.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A pencil drawing of a crater looks deep. The paper is smooth.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The white dot on the painted cherry stays on the left when you carry the lamp to the right.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "On a poster of a thick oil painting you see every furrow. The poster is smooth.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A wall painting shows carved stone. Your eye sees grooves, but the wall is even.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A comic shows a nail with a gray shadow beside it.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "On a screen you see a photo of rough bark.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Smooth wrapping paper is printed with folds that are not there.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A drawn cube seems to stand out of the page. Turned to the window, its dark side stays dark.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A thin glaze makes the painted cloth look deep. The surface feels like a plate.",
+      "g": "p",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "f": "takes-relief-for-picture"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A sheet printed with one even blue.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A stop sign with white letters on red.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A thin wash of green, dried without a trace of the brush.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A stencil of a leaf in one gray, on smooth paper.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A flag with three stripes of poster paint, brushed out evenly.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Black letters in a newspaper.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A map on which each country has one color.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A leaf shape printed in one plain green on smooth card.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A checkerboard printed on card.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A ruler drawn with black marks on a white strip.",
+      "g": "f",
+      "e": {
+       "r": "takes-picture-for-relief",
+       "p": "takes-relief-for-picture"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-lamp",
+   "can": "lamp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lamp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A ridge runs up and down on the canvas. The lamp stands on the left.",
+      "a": "the left one",
+      "no": {
+       "the right one": "wrong-side-lit",
+       "both alike": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A ridge runs up and down. The lamp moves from the left of it to the right.",
+      "a": "The bright side changes over.",
+      "no": {
+       "The ridge gets thicker.": "more-is-better",
+       "Nothing, paint is paint.": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A lamp hangs far away and shines straight at the picture from the front.",
+      "a": "weaker than in light from the side",
+      "no": {
+       "stronger than in light from the side": "wrong-side-lit",
+       "as if they were painted black": "takes-picture-for-relief"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You photograph a thick painting once and look at the photo with a lamp moving round it.",
+      "a": "No, the photo froze them.",
+      "no": {
+       "Yes, since the ridges are real.": "takes-picture-for-relief",
+       "Yes, but only the dark ones.": "takes-picture-for-relief"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A thick blob of acrylic feels hard after a day.",
+      "a": "It may still be soft and wet.",
+      "no": {
+       "It is dry, for the skin is dry.": "skin-is-dry",
+       "It is wetter than on day one.": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You stack two pictures with fresh thick paint, face to face. The surface feels dry.",
+      "a": "The skins stick, and ridges get squashed.",
+      "no": {
+       "Nothing, dry paint cannot stick.": "skin-is-dry",
+       "The ridges grow higher.": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A dry layer of oil paint lies over a thick, fresh one.",
+      "a": "The top may crack.",
+      "no": {
+       "The top gets thicker.": "more-is-better",
+       "Both dry in one night.": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A whole canvas is covered in ridges, all alike. The maker wanted one star to stand out.",
+      "a": "smooth paint round the star",
+      "no": {
+       "still thicker ridges everywhere": "more-is-better",
+       "a brighter lamp for the room": "wrong-side-lit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Thick paint everywhere is a mistake.”",
+      "a": "It can be a choice, if something else leads the eye.",
+      "no": {
+       "It is always a mistake, in every picture.": "more-is-better",
+       "It is always better than thin paint.": "more-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You set a thick stroke. It looks fresh. You brush over it three more times.",
+      "a": "the ridges of the first stroke",
+      "no": {
+       "the color of the canvas": "takes-relief-for-picture",
+       "the drying time": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A ridge is 2 mm high. In the evening sun it throws a shadow 6 mm long. At noon the shadow is 1 mm.",
+      "a": "the height of the sun",
+      "no": {
+       "the height of the ridge": "takes-picture-for-relief",
+       "the color of the paint": "wrong-side-lit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ridge A is 1 mm high, ridge B is 3 mm. Same lamp, same place.",
+      "a": "B, three times as long",
+      "no": {
+       "A, three times as long": "wrong-side-lit",
+       "both the same": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You have no paint. Which model shows best what a lamp does to ridges?",
+      "a": "folded paper strips on a card",
+      "no": {
+       "gray pencil lines on a card": "takes-picture-for-relief",
+       "a photo of ridges on a screen": "takes-picture-for-relief"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A picture shall show glittering water. You have little thick white.",
+      "a": "on a few crests in light",
+      "no": {
+       "evenly over all the water": "more-is-better",
+       "under the dark parts": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A museum guard says: “Please do not touch, even though the paint is 100 years old.”",
+      "a": "Skin leaves oil, and ridges can break.",
+      "no": {
+       "The paint is still wet on top.": "skin-is-dry",
+       "The ridges are only painted.": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Old thick paint shows fine cracks only in the thickest places.",
+      "a": "Thickness made a difference there.",
+      "no": {
+       "Thin paint is always wet.": "skin-is-dry",
+       "The cracks were painted on.": "takes-relief-for-picture"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The same red, once as a flat coat, once in ridges. The ridged one looks darker in places.",
+      "a": "from small shadows in the furrows",
+      "no": {
+       "from a darker red in the tube": "takes-relief-for-picture",
+       "from paint that is not dry": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want high ridges, and your paint is as runny as cream.",
+      "a": "The ridges sink back.",
+      "no": {
+       "The color fades.": "takes-relief-for-picture",
+       "The lamp melts them.": "wrong-side-lit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Thin parts dry at 3 o’clock. The thick star was laid on at the same time.",
+      "a": "the star needs days more",
+      "no": {
+       "the star is dry at 3 too": "skin-is-dry",
+       "the star dries first": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A painter scrapes a thick stroke off while it is wet. A trace is left.",
+      "a": "Soft paint comes off easily.",
+      "no": {
+       "Dry paint comes off more easily.": "skin-is-dry",
+       "Wet ridges cast no shadows.": "wrong-side-lit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a dim room with one lamp far to the left, all ridges have bright left sides. One “ridge” has a bright right side.",
+      "a": "a painted one",
+      "no": {
+       "a very high one": "more-is-better",
+       "a wet one": "skin-is-dry"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Which test tells real relief from painted relief without touching?",
+      "a": "moving a flashlight round it",
+      "no": {
+       "looking at a photo of it": "takes-picture-for-relief",
+       "counting its colors": "takes-relief-for-picture"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-relief-under-a-lamp",
+   "can": "relief",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "waves on a lake"
+     },
+     {
+      "p": "a plowed field"
+     },
+     {
+      "p": "the rays of a sun"
+     }
+    ]
+   },
+   "materials": "stiff card, strips of scrap paper, white school glue, blunt scissors, a flashlight or a cool LED lamp, pencil",
+   "setup": "build without paint: {p}",
+   "ask": "fold strips lengthwise so that they stand up like small roofs; make low ones and high ones | glue them on the card in the direction of the waves, furrows or rays; leave half of the card bare | beside them draw one more ridge that is only shaded with pencil, light from the left | darken the room; hold the lamp low at the left, then at the right, then in front | before each: say which sides will be bright | which ridge does not follow the lamp? | measure the shadow of a high and a low ridge from the same lamp place; how many times as long is the longer one? | write two sentences: real relief ...; painted relief ...",
+   "watch": [
+    {
+     "see": "no shadows are to be seen",
+     "means": "the lamp is too high or too much light comes from elsewhere",
+     "next": "hold it almost level with the card"
+    },
+    {
+     "see": "the drawn ridge fools you from one side",
+     "means": "its light fits this lamp place",
+     "next": "move the lamp across"
+    },
+    {
+     "see": "the strips lie flat",
+     "means": "the glue has soaked them",
+     "next": "use less glue and wait ten minutes"
+    },
+    {
+     "see": "the longest shadow belongs to a low strip",
+     "means": "the lamp was closer or lower there",
+     "next": "keep the lamp still and compare again"
+    }
+   ],
+   "safety": "flashlight or cool LED lamp, never into eyes; no candles; clear the floor before you darken the room | white school glue only, no hot glue and no super glue | blunt scissors, sitting down"
+  },
+  {
+   "id": "one-raised-accent",
+   "can": "accent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a night sky with one star",
+      "a": "the star"
+     },
+     {
+      "s": "a hill with a lit window",
+      "a": "the window"
+     },
+     {
+      "s": "a lake with one glittering wave",
+      "a": "the crest of the wave"
+     }
+    ]
+   },
+   "materials": "a small stiff card; with paint: acrylic, a stiff brush, a strip of cardboard as a spatula; without paint: colored pencil and torn paper glued in layers",
+   "setup": "the picture: {s}; only one thing is raised: {a}",
+   "ask": "color the whole card thinly and evenly; let it dry | take plenty of thick paint on the cardboard strip and set {a} with one or two moves; without paint glue on five layers of torn paper, each a little smaller | stop; do not go over it | hold the card in light from the side: does the accent throw a shadow? | cover the accent with your thumb: what does the picture lose? | write the time on the back; look after 1 hour, 1 day, 3 days: is it hard? do not press on it | make a second card on which everything is raised; compare in the same light",
+   "watch": [
+    {
+     "see": "the accent has sunk",
+     "means": "the paint was too runny",
+     "next": "let it stand a little in the open, or use paper layers"
+    },
+    {
+     "see": "the marks are smooth",
+     "means": "it was brushed over",
+     "next": "set one stroke and lift the strip away"
+    },
+    {
+     "see": "the paint cracks while it dries",
+     "means": "it was very thick, or it dried too fast",
+     "next": "build it up in two layers, the second when the first is dry"
+    },
+    {
+     "see": "the second card says more to you",
+     "means": "that is your choice as a painter",
+     "next": "say what leads the eye there"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no knife: a strip of cardboard does it; no gels or other additives to mix in"
+  }
+ ],
+ "left_out": {
+  "oil layers in full": "oil-and-acrylic-painting-fundamentals",
+  "prices, famous names": "not needed",
+  "touching paintings in a museum": "never; skin leaves oil and paint breaks off"
+ },
+ "sources": [
+  "https://tate.org.uk/art/art-terms/impasto (summary only)",
+  "https://eclecticlight.co/2015/02/01/fat-over-lean-understanding-oil-paint/",
+  "https://goldenartistcolors.com/justpaint/suggested-drying-times-between-acrylic-layers/ (summary only)",
+  "https://www.acmiart.org/materials-safety"
+ ],
+ "lines": {
+  "relief": "Is this raised (real ridges), painted to look raised, or simply flat?",
+  "relief.r": "It stands up from the surface, and the lamp in the room makes its light and shade.",
+  "relief.p": "Light and shade are painted, so they stay when the lamp moves.",
+  "relief.f": "There is neither relief nor painted shade.",
+  "relief.w1": "Only something that stands up can make a ruler rock.",
+  "relief.w2": "Light that moves with the lamp falls on a real ridge.",
+  "relief.w3": "From the side you see how far the paint stands up.",
+  "relief.w4": "Dust can lie only in real furrows.",
+  "relief.w5": "As thick as a coin is far from flat.",
+  "relief.w6": "The strips stand up, so they throw real shadows.",
+  "relief.w7": "The hill rises above the paper.",
+  "relief.w8": "Only a real lump casts a shadow that depends on the time of day.",
+  "relief.w9": "Light from the side makes real ridges visible.",
+  "relief.w10": "Creases that stand out are relief.",
+  "relief.w11": "The ruler lies flat, so the button only looks round.",
+  "relief.w12": "The gray makes the depth, and the paper has none.",
+  "relief.w13": "A painted highlight does not follow the lamp.",
+  "relief.w14": "The print shows a picture of ridges.",
+  "relief.w15": "Painted light and shade fool the eye.",
+  "relief.w16": "The shadow is ink, just as the nail is.",
+  "relief.w17": "The screen is smooth glass. The roughness was in front of the camera.",
+  "relief.w18": "Printed shade looks like folds.",
+  "relief.w19": "Its shade does not change with the window.",
+  "relief.w20": "Smooth as a plate means no relief.",
+  "relief.w21": "One even color shows neither ridges nor shade.",
+  "relief.w22": "Two flat colors, no light and shade.",
+  "relief.w23": "No furrows and no painted shade.",
+  "relief.w24": "One gray gives only a shape.",
+  "relief.w25": "Evenly brushed paint leaves no ridges, and stripes show no shade.",
+  "relief.w26": "Letters are flat signs.",
+  "relief.w27": "Colors without shade look flat.",
+  "relief.w28": "Print on smooth card is flat, and one color shows no shade.",
+  "relief.w29": "Even squares, no light and shade.",
+  "relief.w30": "Marks tell lengths, not relief.",
+  "lamp.i1": "Which side of the ridge is bright?",
+  "lamp.i1.why": "The left side faces the lamp. The right side lies in shade.",
+  "lamp.i2": "What changes?",
+  "lamp.i2.why": "Real ridges answer to the lamp in the room.",
+  "lamp.i3": "How do the ridges look?",
+  "lamp.i3.why": "From the front all sides get about the same light, and few shadows fall.",
+  "lamp.i4": "Do the shadows on the photo move?",
+  "lamp.i4.why": "The photo is flat. It keeps the light of one moment.",
+  "lamp.i5": "What is true inside?",
+  "lamp.i5.why": "The skin dries first and slows down the rest.",
+  "lamp.i6": "What can happen?",
+  "lamp.i6.why": "Under the skin the paint is still soft.",
+  "lamp.i7": "What may happen over the months?",
+  "lamp.i7.why": "The lower layer still shrinks and pulls at the hard one above it.",
+  "lamp.i8": "What would help?",
+  "lamp.i8.why": "Thick stands out beside thin.",
+  "lamp.i9": "What is fair to say?",
+  "lamp.i9.why": "Some painters cover whole canvases thickly and let color or direction lead.",
+  "lamp.i10": "What gets lost?",
+  "lamp.i10.why": "Each pass presses the soft ridges flat and mixes the colors.",
+  "lamp.i11": "What has changed?",
+  "lamp.i11.why": "A low sun makes long shadows. The ridge stayed at 2 mm.",
+  "lamp.i12": "Which one throws the longer shadow?",
+  "lamp.i12.why": "With the same slant of light the shadow grows with the height.",
+  "lamp.i13": "Choose one.",
+  "lamp.i13.why": "Folded strips stand up and throw real shadows.",
+  "lamp.i14": "Where does it do most?",
+  "lamp.i14.why": "A few raised spots stand out from the flat rest.",
+  "lamp.i15": "Why?",
+  "lamp.i15.why": "High ridges are easy to break, and fingers leave dirt and oil.",
+  "lamp.i16": "What does that suggest?",
+  "lamp.i16.why": "A thick layer shrinks more as it dries, so it cracks more easily.",
+  "lamp.i17": "Where does the dark come from?",
+  "lamp.i17.why": "The color is the same. The furrows get less light.",
+  "lamp.i18": "What is the trouble?",
+  "lamp.i18.why": "Only paint that is stiff like butter keeps the marks.",
+  "lamp.i19": "What do you write on your plan?",
+  "lamp.i19.why": "Thick paint needs far longer, and a dry skin tells little.",
+  "lamp.i20": "What is good about doing it now?",
+  "lamp.i20.why": "As long as it is soft, it can be lifted off.",
+  "lamp.i21": "What may it be?",
+  "lamp.i21.why": "Real ridges follow the lamp. This one has its light painted on.",
+  "lamp.i22": "Choose one.",
+  "lamp.i22.why": "On real relief the shadows wander, on painted relief they stay."
+ }
+}

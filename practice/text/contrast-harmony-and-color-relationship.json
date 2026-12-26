@@ -1,0 +1,193 @@
+{
+ "title": "Links and breaks in color",
+ "intro": "You are learning to name what the colors in a picture share and where they differ. Then you can build a link and a break on purpose.",
+ "errors": {
+  "takes-a-difference-for-a-link": {
+   "means": "Three properties at once are a lot to watch.",
+   "next": "Write the three colors as a table with three columns."
+  },
+  "treats-liking-as-a-rule": {
+   "means": "Liking and linking are both often called harmony.",
+   "next": "Ask whether you can point at what they share."
+  },
+  "forgets-the-amount": {
+   "means": "You may be looking at the list of colors only.",
+   "next": "Draw how much area each one takes."
+  },
+  "thinks-of-hue-only": {
+   "means": "Hue has the names, so it comes to mind first.",
+   "next": "Ask about lightness and strength as well."
+  },
+  "either-or": {
+   "means": "The words may sound like opposites to you.",
+   "next": "Find one link and one break in the same picture."
+  },
+  "says-hue": {
+   "means": "Color names sound like hue, so you may choose it.",
+   "next": "Ask whether it would still be there in a gray copy."
+  },
+  "says-light": {
+   "means": "You may be taking strong for light.",
+   "next": "Squint and see whether one goes darker."
+  },
+  "says-strength": {
+   "means": "You may be taking dark for dull.",
+   "next": "Ask how far each one is from plain gray."
+  }
+ },
+ "tasks": {
+  "what-holds-them-together": {
+   "title": "What holds them together?",
+   "about": "This checks that you can name what the colors of a palette share and where they differ."
+  },
+  "what-kind-of-contrast": {
+   "title": "Which contrast is it?",
+   "about": "This checks that you can say which kind of contrast is described."
+  },
+  "three-that-share-one-that-breaks": {
+   "title": "Six that share, one that breaks",
+   "materials": "scraps from magazines, packages or cloth; blunt scissors, glue; pencil",
+   "setup": "The link: {l}. The break: {b}.",
+   "say": "Find six scraps that share the link. Lay them so that they cover most of a small sheet. Add one single scrap that breaks it. Write under it: “They share … This one differs in …” Now make the breaking scrap double size, then half. When does it still work as a break? Test lightness with your eyes nearly shut. If you see some hues alike, check them with a partner or with the names.",
+   "watch": [
+    {
+     "see": "If the six share two things:",
+     "means": "That is fine, because the link is only stronger.",
+     "next": "Name both."
+    },
+    {
+     "see": "If the break differs in everything:",
+     "means": "Then you cannot say what does it.",
+     "next": "Find one that differs in one thing only."
+    },
+    {
+     "see": "If the break gets lost:",
+     "means": "The six differ too much among themselves.",
+     "next": "Make them more alike before you make it louder."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand."
+  },
+  "no-nice-no-ugly": {
+   "title": "No nice, no ugly",
+   "materials": "{p}; paper and pencil",
+   "setup": "Describe the colors of {p} to someone who cannot see it.",
+   "say": "Do not use these words: nice, ugly, beautiful, matching, clashing. Say what most of the colors share. Say which one breaks the link, in what, and how much room it takes. Say what the break points at. Only now, in one last sentence, say whether you like it. Give the text to a partner, who makes a sketch from it with color names, or do that yourself tomorrow.",
+   "watch": [
+    {
+     "see": "If a forbidden word slips in:",
+     "means": "It stands for something you saw.",
+     "next": "Ask: what exactly did I see?"
+    },
+    {
+     "see": "If you list hues only:",
+     "means": "Color names come first.",
+     "next": "Add light or dark, vivid or dull."
+    },
+    {
+     "see": "If the sketch puts the break in the wrong place:",
+     "means": "The text forgot where and how big.",
+     "next": "Add place and size."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "link.i1": "What do all three share? Tap one. Then tap the check mark.",
+  "link.i1.why": "All three are orange, while the other two properties change.",
+  "link.i2": "Which link holds these three together? Tap one. Then tap the check mark.",
+  "link.i2.why": "The word “light” fits each one. The rest differs.",
+  "link.i3": "Name the thing that all three have in common. Tap one. Then tap the check mark.",
+  "link.i3.why": "Each of them is vivid. That is the link.",
+  "link.i4": "Where is the link among these three colors? Tap one. Then tap the check mark.",
+  "link.i4.why": "Only one word holds for all three: violet.",
+  "link.i5": "What stays the same from color to color? Tap one. Then tap the check mark.",
+  "link.i5.why": "Dark is what they share; the other two things vary.",
+  "link.i6": "What do all three share? Tap one. Then tap the check mark.",
+  "link.i6.why": "All three are vivid, while the other two properties change.",
+  "link.i7": "Which link holds these three together? Tap one. Then tap the check mark.",
+  "link.i7.why": "The word “red” fits each one. The rest differs.",
+  "link.i8": "Name the thing that all three have in common. Tap one. Then tap the check mark.",
+  "link.i8.why": "Each of them is middle-light. That is the link.",
+  "link.i9": "Where is the link among these three colors? Tap one. Then tap the check mark.",
+  "link.i9.why": "Only one word holds for all three: dull.",
+  "link.i10": "What stays the same from color to color? Tap one. Then tap the check mark.",
+  "link.i10.why": "Violet is what they share; the other two things vary.",
+  "link.i11": "What do all three share? Tap one. Then tap the check mark.",
+  "link.i11.why": "All three are light, while the other two properties change.",
+  "link.i12": "Which link holds these three together? Tap one. Then tap the check mark.",
+  "link.i12.why": "The word “dull” fits each one. The rest differs.",
+  "link.i13": "Name the thing that all three have in common. Tap one. Then tap the check mark.",
+  "link.i13.why": "Each of them is blue. That is the link.",
+  "link.i14": "Where is the link among these three colors? Tap one. Then tap the check mark.",
+  "link.i14.why": "Only one word holds for all three: light.",
+  "link.i15": "What stays the same from color to color? Tap one. Then tap the check mark.",
+  "link.i15.why": "Vivid is what they share; the other two things vary.",
+  "link.i16": "What do all three share? Tap one. Then tap the check mark.",
+  "link.i16.why": "All three are middle-light, while the other two properties change.",
+  "link.i17": "Which link holds these three together? Tap one. Then tap the check mark.",
+  "link.i17.why": "The word “dull” fits each one. The rest differs.",
+  "link.i18": "Name the thing that all three have in common. Tap one. Then tap the check mark.",
+  "link.i18.why": "Each of them is red. That is the link.",
+  "link.i19": "What is the largest difference between them? Tap one. Then tap the check mark.",
+  "link.i19.why": "Both are blue; one is light and one is dark.",
+  "link.i20": "What is the difference? Tap one. Then tap the check mark.",
+  "link.i20.why": "Hue and lightness are the same.",
+  "link.i21": "What is the difference? Tap one. Then tap the check mark.",
+  "link.i21.why": "They lie across from each other on the painter’s wheel, and the rest is equal.",
+  "link.i22": "What is the difference? Tap one. Then tap the check mark.",
+  "link.i22.why": "Neither has a hue or any strength of color.",
+  "link.i23": "What do the browns do for the turquoise? Tap one. Then tap the check mark.",
+  "link.i23.why": "Among many that are alike, the few that differ are easy to find.",
+  "link.i24": "What happens to the turquoise? Tap one. Then tap the check mark.",
+  "link.i24.why": "If everything differs, no single one is special.",
+  "link.i25": "Which one fits? Tap one. Then tap the check mark.",
+  "link.i25.why": "Three share a hue family, and one leaves it.",
+  "link.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "link.i26.why": "One holds things together, the other sets something apart.",
+  "link.i27": "Why ask two questions? Tap one. Then tap the check mark.",
+  "link.i27.why": "A pair can fit together well and still leave you cold.",
+  "link.i28": "What may you say? Tap one. Then tap the check mark.",
+  "link.i28.why": "An average says nothing certain about you or a single picture.",
+  "link.i29": "Can both be right? Tap one. Then tap the check mark.",
+  "link.i29.why": "The link can be shown, for example one shared hue. The liking is yours.",
+  "link.i30": "What can you change? Tap one. Then tap the check mark.",
+  "link.i30.why": "Hue is only one of the differences. Strength and lightness can be brought closer.",
+  "link.i31": "Which contrast can you add without a new hue? Tap one. Then tap the check mark.",
+  "link.i31.why": "Lighter and darker blues are still blues.",
+  "kind": "In what do the two differ most? Tap one. Then tap the check mark.",
+  "kind.h": "In hue.",
+  "kind.l": "In light and dark.",
+  "kind.s": "In vivid and dull.",
+  "kind.w1": "Lightness and strength are the same.",
+  "kind.w2": "Only the place on the wheel differs.",
+  "kind.w3": "Both are pale; one is red, one green.",
+  "kind.w4": "Only the family of color differs.",
+  "kind.w5": "Both are light and vivid.",
+  "kind.w6": "The gray copy shows equal lightness.",
+  "kind.w7": "Strength and lightness match.",
+  "kind.w8": "Paleness is shared.",
+  "kind.w9": "Only the hint of hue tells them apart.",
+  "kind.w10": "Glare and lightness are shared.",
+  "kind.w11": "Both are blue; one is light, one dark.",
+  "kind.w12": "Neither has a hue.",
+  "kind.w13": "The same paint, much light and little light.",
+  "kind.w14": "Both are dull oranges, far apart in lightness.",
+  "kind.w15": "Both are reds.",
+  "kind.w16": "It could not be stronger in light and dark.",
+  "kind.w17": "Both green, one much lighter.",
+  "kind.w18": "Two browns, light and dark.",
+  "kind.w19": "Both lack hue.",
+  "kind.w20": "The hue stays.",
+  "kind.w21": "Fading took the strength, not the family.",
+  "kind.w22": "Both are yellow-greens; olive is grayish.",
+  "kind.w23": "One shouts, one is nearly gray.",
+  "kind.w24": "The stone is nearer to gray.",
+  "kind.w25": "Mustard is a dull yellow.",
+  "kind.w26": "One is far from gray, one close to it.",
+  "kind.w27": "The gray takes strength away and leaves the lightness.",
+  "kind.w28": "The slider pulls all hues toward gray.",
+  "kind.w29": "Dust lays gray over the color.",
+  "kind.w30": "Drying has made it grayish."
+ }
+}

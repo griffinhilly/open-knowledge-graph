@@ -41,6 +41,14 @@
   "meat-anywhere": {
    "means": "The pack is wrapped, so your child may think it can go anywhere.",
    "next": "Ask, \"Where does it go if the pack leaks?\""
+  },
+  "every-cold-place-is-alike": {
+   "means": "Your child may think that every cold place is the same.",
+   "next": "Say, \"The drawer is for whole vegetables. It keeps them damp.\""
+  },
+  "other-guess": {
+   "means": "This may be a guess.",
+   "next": "Read the question again together. Ask, \"Where is the cold air, and what does it do?\""
   }
  },
  "tasks": {

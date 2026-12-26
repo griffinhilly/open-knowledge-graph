@@ -1,0 +1,204 @@
+{
+ "title": "Letters in logic",
+ "intro": "You are learning to let a letter stand for a whole statement, so that you can see the form of an argument.",
+ "errors": {
+  "takes-a-letter-for-a-thing": {
+   "means": "In logic a letter stands for a whole statement, not a thing or a number.",
+   "next": "Try saying “it is true that” before it."
+  },
+  "changes-the-meaning": {
+   "means": "Each letter keeps one statement.",
+   "next": "Read the key again."
+  },
+  "loses-the-not": {
+   "means": "A small “not” was dropped or added.",
+   "next": "Read the form back in words."
+  },
+  "turns-the-if-around": {
+   "means": "The condition comes after the word “if”.",
+   "next": "Find which statement brings about the other."
+  },
+  "goes-by-the-topic": {
+   "means": "The form is what stays when the topic is gone.",
+   "next": "Put a letter in place of each sentence."
+  },
+  "mixes-and-with-or": {
+   "means": "The word “and” claims both, but “or” claims at least one.",
+   "next": "Ask whether both must be true."
+  },
+  "misses-the-second-line": {
+   "means": "Many forms share the first line.",
+   "next": "Check whether the second line says P, Q or a “not”."
+  },
+  "goes-by-the-word-not": {
+   "means": "A “not” can belong to the statement P itself.",
+   "next": "Say P word for word."
+  },
+  "takes-a-question-for-a-statement": {
+   "means": "Questions and orders are not true or false.",
+   "next": "Ask whether someone could answer “that is false”."
+  },
+  "mixes-if-and-and": {
+   "means": "The word “and” claims both parts, while “if” claims neither.",
+   "next": "Check whether it says that the first part is so."
+  },
+  "mixes-if-and-or": {
+   "means": "The first line has another form.",
+   "next": "Find the small word that joins the two parts."
+  },
+  "brings-in-something-else": {
+   "means": "The words “not P” only say that P is false.",
+   "next": "Ask whether there could be a third way."
+  },
+  "thinks-the-letter-has-a-meaning": {
+   "means": "A letter is only a label, chosen freely.",
+   "next": "Change all the letters and see that the form stays."
+  },
+  "thinks-a-statement-can-be-half-true": {
+   "means": "In this logic a statement is true or false, with nothing between.",
+   "next": "Make the statement more exact."
+  },
+  "mixes-valid-and-true": {
+   "means": "The form only carries truth on from the premises.",
+   "next": "Ask what happens if a premise is false."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "reads-only-if-as-if": {
+   "means": "“Only if” names something that is needed. It does not say that it is enough.",
+   "next": "Ask whether somebody with a ticket may ride for certain."
+  }
+ },
+ "tasks": {
+  "which-form": {
+   "title": "Which form?",
+   "about": "This checks that you can see the form under the words."
+  },
+  "letters-and-words": {
+   "title": "Letters and words",
+   "about": "This checks that you can change sentences into letters and back."
+  },
+  "same-bones-new-skin": {
+   "title": "Same bones",
+   "materials": "paper and a pencil",
+   "setup": "The argument:\n{a}",
+   "say": "1. Underline each whole statement and give it a letter. Check your key: {k}.\n2. Write the argument with letters only: {f}.\n3. Cover the first text. Fill the form with your own story about something else.\n4. Must the conclusion be true if the premises are? Judge the form: {v}.\n5. Tomorrow, read just the form. Can you guess the first story? Why not?\n6. What do the letters win, and what do they lose?",
+   "watch": [
+    {
+     "see": "If your key holds single words such as “ice”:",
+     "means": "A single word is not true or false.",
+     "next": "Make a whole sentence of it."
+    },
+    {
+     "see": "If “not” is in your key and written again in the form:",
+     "means": "Then it counts twice.",
+     "next": "Keep the key without “not” if you can."
+    },
+    {
+     "see": "If your new story changes the second line:",
+     "means": "Then it has another form.",
+     "next": "Point at each letter and read the story along."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "let.i1": "Which one can the letter P stand for in logic? Tap one. Then tap the check mark.",
+  "let.i1.why": "The letter P stands for something that is true or false.",
+  "let.i2": "Which one can the letter Q stand for in logic? Tap one. Then tap the check mark.",
+  "let.i2.why": "The statement is false, and that is allowed.",
+  "let.i3": "What does “If P, then Q” say? Tap one. Then tap the check mark.",
+  "let.i3.why": "Put each statement in the place of its letter.",
+  "let.i4": "How do you write “We swim, but the sun does not shine”? Tap one. Then tap the check mark.",
+  "let.i4.why": "The word “but” claims both parts, like “and”.",
+  "let.i5": "How do you write “I wear a hat if it is cold”? Tap one. Then tap the check mark.",
+  "let.i5.why": "The condition comes after “if”, wherever it stands in the sentence.",
+  "let.i6": "How do you write “You may ride only if you have a ticket”? Tap one. Then tap the check mark.",
+  "let.i6.why": "Whoever may ride has a ticket. A ticket alone may not be enough.",
+  "let.i7": "How do you write “Neither of them plays”? Tap one. Then tap the check mark.",
+  "let.i7.why": "Both are denied.",
+  "let.i8": "How do you write “At least one of them plays”? Tap one. Then tap the check mark.",
+  "let.i8.why": "In logic “or” allows both.",
+  "let.i9": "P means “the door is not locked”. What does “not P” say? Tap one. Then tap the check mark.",
+  "let.i9.why": "The two nots cancel. A door can be unlocked and still shut.",
+  "let.i10": "Which one is “not P”? Tap one. Then tap the check mark.",
+  "let.i10.why": "The statement “not P” is true on all six other days.",
+  "let.i11": "What is “not P”? Tap one. Then tap the check mark.",
+  "let.i11.why": "A whole number that is not even is odd.",
+  "let.i12": "What is wrong with this key? Tap one. Then tap the check mark.",
+  "let.i12.why": "Take a second letter for the second statement.",
+  "let.i13": "What does P stand for in line 4? Tap one. Then tap the check mark.",
+  "let.i13.why": "A letter keeps its statement to the end.",
+  "let.i14": "What changes? Tap one. Then tap the check mark.",
+  "let.i14.why": "The letters are only labels.",
+  "let.i15": "What can a letter in logic be? Tap one. Then tap the check mark.",
+  "let.i15.why": "It stands for a statement, and that has one of two values.",
+  "let.i16": "You want to use “The box is heavy.” as P. What must be fixed first? Tap one. Then tap the check mark.",
+  "let.i16.why": "Say, for example, “over 40 pounds”. Then it is true or false.",
+  "let.i17": "What do both have in common? Tap one. Then tap the check mark.",
+  "let.i17.why": "The topics differ, the form is the same.",
+  "let.i18": "Which story has the form “If P, then Q. P. So Q.”? Tap one. Then tap the check mark.",
+  "let.i18.why": "The second line must repeat the part after “if”.",
+  "let.i19": "Which story has the form “P or Q. Not P. So Q.”? Tap one. Then tap the check mark.",
+  "let.i19.why": "One of two is left.",
+  "let.i20": "Why is that so useful? Tap one. Then tap the check mark.",
+  "let.i20.why": "The form is the same for every topic. True premises then always give a true conclusion.",
+  "let.i21": "Which one is true? Tap one. Then tap the check mark.",
+  "let.i21.why": "The word “or” needs at least one true part.",
+  "let.i22": "Which one is true? Tap one. Then tap the check mark.",
+  "let.i22.why": "Here “not P” is true, and Q is true.",
+  "let.i23": "“If the car is out of gas, it stops. The car does not stop.” P: the car is out of gas. Q: the car stops. What does the second sentence say? Tap one. Then tap the check mark.",
+  "let.i23.why": "It denies the second part of the rule.",
+  "let.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "let.i24.why": "“The road is not white” denies Q, so it is “not Q”.",
+  "let.i25": "Why can it be better to use two letters? Tap one. Then tap the check mark.",
+  "let.i25.why": "“Ana sings, but Ben does not” cannot be written with that one letter.",
+  "form": "Which form does it have? Tap one. Then tap the check mark.",
+  "form.r1": "Here P is “it rains”. The second line says P.",
+  "form.r2": "The second line says the first part of the rule.",
+  "form.r3": "The second line says that the first part is true for 14.",
+  "form.r4": "Here P is “the battery is empty”, and it is given.",
+  "form.r5": "The second line says P.",
+  "form.r6": "Here P is “it does not snow”. The “not” belongs to P, and the second line says P.",
+  "form.r7": "Here P is “the shop is closed”.",
+  "form.r8": "The first part is given.",
+  "form.r9": "The second line says P.",
+  "form.r10": "Here P is “the milk is sour”.",
+  "form.r11": "The second line says Q, the second part of the rule.",
+  "form.r12": "Here Q is “she stays home”. The argument goes from Q back to P.",
+  "form.r13": "The second line says Q.",
+  "form.r14": "From the second part back to the first.",
+  "form.r15": "Here Q is “you smile”.",
+  "form.r16": "The second line says Q, and the end shows how badly this form can go.",
+  "form.r17": "From Q back to P.",
+  "form.r18": "Here P is “there is no wind”. The second line says Q.",
+  "form.r19": "Here Q is “he runs”.",
+  "form.r20": "The second line says Q, and the conclusion says P.",
+  "form.r21": "The second line says “not Q”.",
+  "form.r22": "Not Q, so not P.",
+  "form.r23": "The second part is denied.",
+  "form.r24": "Here Q is “the door is open”, and it is denied.",
+  "form.r25": "Not Q, so not P.",
+  "form.r26": "The second line denies Q.",
+  "form.r27": "Not Q, so not P.",
+  "form.r28": "The second part is denied.",
+  "form.r29": "Here Q is “the river rises”.",
+  "form.r30": "Not Q, so not P.",
+  "let.i26": "How do you write “If the shop is not open, the light is not on”? Tap one. Then tap the check mark.",
+  "let.i26.why": "Each statement gets its own “not”. The condition stays after “if”.",
+  "let.i27": "Which story has this form? Tap one. Then tap the check mark.",
+  "let.i27.why": "First both are claimed, and then one of them alone.",
+  "let.i28": "When is “P or Q” false? Tap one. Then tap the check mark.",
+  "let.i28.why": "One singer is enough to make it true. In logic, two are fine as well.",
+  "let.i29": "What is “not P”? Tap one. Then tap the check mark.",
+  "let.i29.why": "The statement “not P” says that P is false, and that is so.",
+  "let.i30": "What does “P and not Q” say? Tap one. Then tap the check mark.",
+  "let.i30.why": "The “not” belongs to Q only, and “but” joins like “and”."
+ }
+}

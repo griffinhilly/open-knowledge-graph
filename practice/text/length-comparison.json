@@ -25,6 +25,10 @@
   "goes-by-the-bend": {
    "means": "Your child may think that bending changes the length.",
    "next": "Lay a string straight, curl it, and straighten it again. Ask, \"Did it get longer or shorter?\""
+  },
+  "thick-seems-short": {
+   "means": "Your child may think that a thin thing is longer than a thick one.",
+   "next": "Compare a fat short crayon with a long thin straw."
   }
  },
  "tasks": {

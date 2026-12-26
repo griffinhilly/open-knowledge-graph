@@ -18,53 +18,77 @@ status: validated
 # Balance: Symmetrical, Asymmetrical, and Radial
 
 ## Core Idea
-Visual balance refers to the distribution of visual weight in a composition—the sense that elements are evenly distributed rather than top-heavy, lopsided, or chaotic. Symmetrical balance (identical elements mirrored across a centerline) creates stability, formality, and predictability. Asymmetrical balance (different but equally weighted elements) creates more dynamic, interesting, and complex compositions. Radial balance (elements radiating from a center point) creates movement, focus, and natural organization.
+A picture can keep its balance by three plans. In a symmetrical plan, two sides mirror each other. In a radial plan, like parts stand around one middle. In an asymmetrical plan, the sides differ, and the whole still seems steady. You can test the first two by folding and turning, but the third you have to judge.
 
 ## Questions
 
 ```yaml
-- question: "A designer places a large, neutral gray rectangle on the left side of a layout and wants to create asymmetrical balance. Which element on the right side would best achieve this?"
+- question: "You fold a drawing down the middle and every line meets its twin. A quarter turn changes the picture. Which plan is it?"
   type: multiple-choice
   options:
-    - "An equally large gray rectangle of the same value and size"
-    - "A smaller, highly saturated red circle"
-    - "An empty white space equal in area to the rectangle"
-    - "A thin horizontal line spanning the full width of the layout"
+    - "Radial"
+    - "Symmetrical"
+    - "Asymmetrical"
+    - "None that has a name"
   answer: 1
-  explanation: "Asymmetrical balance achieves equilibrium through contrast, not mirroring. A large neutral shape can be balanced by a much smaller but visually intense element — like a seesaw where a light child sits far from the fulcrum to balance a heavy adult. A small, saturated red circle carries disproportionate visual weight because color intensity and contrast with the surroundings command attention. Option A describes symmetrical balance, not asymmetrical."
+  explanation: "The fold works, so the two sides mirror each other. Radial fails, because the turn changes the picture. Asymmetrical would mean that the fold fails."
 
-- question: "Which type of balance would be most appropriate for a formal institutional logo intended to convey stability, authority, and timelessness?"
+- question: "A round plate shows three fish along one edge. The rest is bare. Why is this not a radial plan?"
   type: multiple-choice
   options:
-    - "Asymmetrical balance, because it creates dynamic energy that signals confidence"
-    - "Radial balance, because it naturally draws the eye to the center of the mark"
-    - "Symmetrical balance, because it creates ordered predictability and a sense of gravity"
-    - "A blend of all three types to show the institution's complexity"
+    - "A plate is a thing and not a picture"
+    - "Radial plans need at least five fish"
+    - "Nothing is repeated around the middle"
+    - "Animals cannot be part of a radial plan"
   answer: 2
-  explanation: "Symmetrical balance communicates stability, formality, and authority — which is why it dominates classical architecture, legal emblems, and governmental seals. The mirror-image structure conveys that nothing is out of place; the composition has settled into a resolved, dignified state. Asymmetrical balance, by contrast, creates dynamism and energy. Radial balance creates movement. For conveying institutional gravity, symmetry's predictability is a feature, not a limitation."
+  explanation: "The outline is round, but the plan is what the parts do. Radial means like parts all around one middle. Neither the number nor the kind of thing matters."
 
-- question: "In asymmetrical balance, a small, intensely colored element can carry the same visual weight as a large, neutral-toned shape."
+- question: "An asymmetrical picture can still look balanced."
   type: true-false
   answer: true
-  explanation: "Visual weight is not determined by physical size alone. Color intensity, value contrast, detail complexity, and position all contribute. A bright red dot against a gray background draws the eye powerfully despite its small size, because the color contrast commands attention disproportionate to its area. This is what makes asymmetrical balance nuanced: you must evaluate how much visual attention each element demands, not just how much space it occupies."
+  explanation: "Asymmetrical only says that the sides are different. Many people see a large pale shape and a small dark one as holding each other."
 
-- question: "Symmetrical balance is generally considered the more sophisticated of the three balance types because it requires more compositional skill to achieve effectively."
+- question: "A picture with three things on the left and three on the right is always symmetrical."
   type: true-false
   answer: false
-  explanation: "Symmetrical balance is actually the most straightforward to achieve — mirror elements across an axis, and balance is automatic. The challenge is keeping it from becoming monotonous, since the viewer's eye has no reason to explore when both halves deliver identical information. Asymmetrical balance is generally more demanding because it requires the designer to judge visual weight across incomparable elements (a dark shape versus a textured area versus a bright accent) and find equilibrium without the shortcut of mirroring."
+  explanation: "The number is not enough. Each part needs a twin of the same kind, at the same height and the same distance from the line."
 
-- question: "Explain why asymmetrical balance can be more visually engaging than symmetrical balance, even though both achieve compositional equilibrium."
+- question: "How do you find out whether a pattern is symmetrical, radial or neither?"
   type: short-answer
-  answer: "Symmetrical balance resolves itself immediately — the eye sees that both sides are identical and has no further work to do. Asymmetrical balance achieves equilibrium through contrast between different elements, which means the viewer must discover how the balance is maintained: why does that small dark shape offset that large light form? This process of visual discovery keeps the viewer engaged longer. The dynamic tension between elements of different sizes, colors, and values creates a sense of energy that symmetry, by definition, resolves before it can build."
-  explanation: "This is why most contemporary design and editorial layouts rely on asymmetrical balance — it creates the visual interest needed to hold a viewer's attention. Symmetrical balance is powerful when the goal is formality or gravitas, but for compositions that need to feel alive and invite exploration, asymmetry achieves equilibrium through a more interesting route."
+  answer: "Fold it on a line through the middle and see whether the halves meet. Then turn it around its middle and see whether it looks the same before a full turn is over."
+  explanation: "If only the fold works, it is symmetrical. If like parts repeat around a middle, it is radial, even if it folds too. If both fail, it is asymmetrical."
 ```
 
 ## Explainer
 
-From your study of the seven design principles, you know that balance is one of the fundamental forces governing how a composition feels. Now it is time to understand the three distinct strategies for achieving it. Think of a composition as a visual seesaw: every element has **visual weight** — determined by its size, color intensity, value contrast, detail complexity, and position — and the composition feels balanced when those weights are distributed so the whole image does not seem to tip in one direction.
+Think of a gate with two matching halves, a wheel, and a desk with a lamp at one end. They show three plans.
 
-**Symmetrical balance** is the most straightforward approach. Mirror identical or near-identical elements across a vertical, horizontal, or diagonal axis, and the composition automatically feels stable and ordered. Think of a classical building facade, a butterfly's wings, or a formal wedding invitation. The effect is calm, dignified, and authoritative. The trade-off is that perfect symmetry can feel static or predictable — the viewer's eye has no reason to explore because each side delivers the same information. Symmetrical balance is powerful when you want formality, gravity, or timelessness, but it requires deliberate effort to keep it from becoming monotonous.
+**Balance** is how the parts of a picture seem to hold each other. People often speak of **visual weight**, meaning how strongly a part seems to pull. The word comes from the seesaw. It is a way of speaking, and nothing is really weighed.
 
-**Asymmetrical balance** achieves equilibrium through contrast rather than mirroring. A large, light-colored shape on one side might be balanced by a small, dark, highly detailed element on the other — like a heavy adult and a light child on a seesaw, where the child sits farther from the fulcrum. This is where visual weight becomes nuanced: a bright red dot can balance a large gray rectangle because color intensity carries disproportionate weight. Asymmetrical compositions feel more dynamic, energetic, and engaging because the viewer's eye must work to discover how the balance is achieved. Most contemporary design and editorial layouts rely on asymmetrical balance for this reason.
+In a **symmetrical** plan, a line divides the picture. That line is called the **axis**. Each part has a twin on the other side, at the same distance. The front of the Taj Mahal is a famous example.
 
-**Radial balance** arranges elements around a central point, like spokes on a wheel or petals on a flower. The center becomes the natural focal point, and the radiating elements create a sense of movement and energy flowing outward or inward. You see radial balance in rose windows, mandalas, clock faces, and ripples in water. It combines the orderliness of symmetry with a rotational dynamism that keeps the eye circling. In practice, many compositions blend these three types — a largely asymmetrical layout might use a radially balanced element as its focal point, or a symmetrical composition might introduce slight asymmetries to add life. The key is recognizing which type of balance you are using and whether it serves the emotional intention of the piece.
+In a **radial** plan, like parts stand around one middle. Think of a wheel, a daisy or a round window. Many radial things can also be folded.
+
+In an **asymmetrical** plan, the two sides differ. A garden in Kyoto has fifteen stones in five uneven groups. Asymmetrical does not mean lopsided.
+
+Here is a worked example. D is a dark square and L is a light one. The five rows are:
+
+- DLLLD
+- LDLDL
+- LLDLL
+- LDLDL
+- DLLLD
+
+The dark squares make a cross from corner to corner.
+
+1. Read each row from both ends. It is the same both ways, so the pattern folds.
+2. Give it a quarter turn. You get the same cross again. Like parts stand around one middle, so the plan is radial.
+3. Now make the second square dark. Row one reads DDLLD. Both tests fail.
+
+Is the changed pattern still balanced? That is a question for people.
+
+No plan is better than another.
+
+You may hear “Not symmetrical means not balanced.” A large pale shape and a small dark one can seem to hold each other. You may also hear “Round means radial.” A round plate with three fish on one edge is not radial.
+
+**A thing to try.** Trace a leaf, a key and a jar lid. Fold each drawing, then turn it. Write “folds”, “turns”, “both” or “neither”. If you get stuck with a pattern, compare only its first row, from both ends.

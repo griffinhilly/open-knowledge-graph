@@ -37,6 +37,10 @@
   "goes-beyond-the-text": {
    "means": "You claimed more than the text says. You may have added something from memory.",
    "next": "Point to the words that show it."
+  },
+  "unpaid-family-work": {
+   "means": "No pay is named, so you may not count it as a job. Fifteen hours or more a week in a family business count.",
+   "next": "Ask whose business it is, and for how many hours."
   }
  },
  "tasks": {

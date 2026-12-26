@@ -1,0 +1,799 @@
+{
+ "topic": "virtue-and-character-ethics",
+ "learner": "self",
+ "understand": {
+  "view": "virtue ethics starts with the question what kind of person to be; an act is judged by what a person of good character would do",
+  "whole virtue": "the right act, for the right reason, with the right feeling, and with a good eye for the case; one of these can be missing",
+  "wisdom": "practical wisdom (phronesis): seeing what this case asks for; without it honesty can turn harsh and courage rash",
+  "practice": "Aristotle: we become just by doing just acts",
+  "life": "virtues belong to a life that goes well as a whole (eudaimonia, flourishing); not the same as feeling good",
+  "where": "Aristotle in Greece, Confucius and Mencius in China; in Akan thought, too, character stands at the center",
+  "objections": "it does not tell me what to do now; people of good character may differ; whoever is lucky in upbringing has it easier",
+  "twin": "virtue-and-character-foundations has the right measure and the settled trait; this page has the parts of a full virtue, practical wisdom and the whole life"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "finds the part of a full virtue that is missing"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "tells questions about a deed, about a person and about a whole life"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "finds words or acts in which two virtues are served"
+  },
+  "reply": {
+   "claim": "produce",
+   "does": "answers an objection to virtue ethics and says what remains"
+  }
+ },
+ "errors": {
+  "takes-another-part": {
+   "looks": "names another part",
+   "suggests": "may see that something is not quite right and not what",
+   "next": "go through four questions: what did she do? why? with what feeling? did she see the case rightly?"
+  },
+  "feeling-for-reason": {
+   "looks": "mixes up the reason and the feeling",
+   "suggests": "may take a wrong motive for a lack of joy",
+   "next": "ask: what does the person want to get, and how does it feel to the person?"
+  },
+  "deed-for-person": {
+   "looks": "mixes up a question about a deed and one about a person",
+   "suggests": "may go by the topic",
+   "next": "ask: would the answer be “do this” or “be like this”?"
+  },
+  "moment-for-life": {
+   "looks": "mixes up one stretch and the whole of a life",
+   "suggests": "may take a good life for a pleasant evening",
+   "next": "ask: how long a time does the question look at?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-missing",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "a": "the act: it is not done",
+     "r": "the right reason",
+     "f": "the right feeling",
+     "w": "the eye for the case (practical wisdom)"
+    },
+    "items": [
+     {
+      "t": "All week Nils feels for the new boy and thinks how lonely he must be. All week he walks past him.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "“Somebody should help her with those bags, poor woman,” sighs Greta, and the door closes behind the poor woman.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Tariq is truly thankful to his teacher. He has never told him, though he has seen him daily.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "She knows that the team treats Lou unfairly. It makes her sad. She keeps it to herself.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Ben loves the idea of sharing. The box under his bed is still full, and his cousins still have none.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "At the meeting Mrs. Ortiz was full of good will for the flooded village. Her hands stayed in her lap when they asked who would drive.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "With a warm heart he watches the old man search for his glasses. He watches quite a long time.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "“I meant to visit you, I really did,” says Aunt Flo. It is the ninth time.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Jona wants to tell his friend the truth, for his friend's sake. Today again he talks about the weather.",
+      "g": "a",
+      "e": {
+       "r": "takes-another-part",
+       "f": "takes-another-part",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Udo gives a great deal, and only when there is a camera.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "The shopkeeper is honest with children, because their mothers talk.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "She holds the door for the boss with a bright smile. For the cleaner she has never held it.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Rex saves the cat from the tree. He had heard of the reward.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Every Sunday Clara visits the old neighbor and enjoys it. What draws her is the house that he may leave to her.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "He spoke up for the weaker team, bold and loud. He wanted the reporter to write it down.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "The mayor plants a tree with a cheerful face. It is a week before the election, and he has never planted another.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Ivo helps the twins with their homework so that they owe him something.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Pam returns the purse at once and gladly. She had seen that somebody was watching.",
+      "g": "r",
+      "e": {
+       "a": "takes-another-part",
+       "f": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "For his sister's sake Karl shares the last piece, and he grudges her each bite.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Because it is right, Mona visits the sick man. She counts the minutes and is glad to be out again.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Olaf tells the truth, since others should be able to trust him. He would so much rather have lied.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "She lets the slower ones play too, out of fairness. It irritates her the whole hour.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "To thank them is only right, thinks Leo. He thanks them, and inside he is annoyed that he has to.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "“They need it more than I do,” says Ruth, and hands over the tent. It hurts her for weeks.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "He forgives his brother because he thinks that one should. He is still boiling.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Hilde keeps her promise for the sake of her friend, sighing at every step.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Out of real respect for the guests he listens to the end, with his teeth clenched.",
+      "g": "f",
+      "e": {
+       "a": "takes-another-part",
+       "r": "feeling-for-reason",
+       "w": "takes-another-part"
+      }
+     },
+     {
+      "t": "Kind Emma brings the shy boy a cake in front of the whole school, with a song. He wants to sink into the ground.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "“I must be honest,” thinks Arno, and tells his friend all that is wrong with the speech, one minute before she goes on stage.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "Brave and glad to help, Finn jumps after the hat, into a river that he does not know.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "From pure generosity she gives the baby's family a drum.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "Out of loyalty Jan covers for his friend, and so the friend never learns that something is wrong.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "With all his heart the doctor wants to be open. He says it all to the frightened man in one breath and in long words.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "Patient as ever, Lin waits politely for a gap in the talk, while the pot boils over.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "To be fair, he gives the giant and the child coats of exactly the same size.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     },
+     {
+      "t": "She loves to help, and she finishes the puzzle for the girl, who had wanted to find the last piece herself.",
+      "g": "w",
+      "e": {
+       "a": "takes-another-part",
+       "r": "takes-another-part",
+       "f": "takes-another-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "deed-person-or-life",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ask",
+    "groups": {
+     "d": "one deed",
+     "p": "a kind of person (character)",
+     "l": "a whole life that goes well (flourishing)"
+    },
+    "items": [
+     {
+      "t": "Was it right to tell Max about the surprise?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Does this paper need my name today, or should I say no?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "May one pick an apple that hangs over the fence?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "What do I owe him for the broken cup?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Did the captain do wrong when she left the harbor?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Which of the two invitations must I turn down?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "How do we split today's bill without being unfair to Lea?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Is this the moment to speak up, or would it make things worse?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Ought they to have opened the letter?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Can I leave now, or did my “yes” mean until the end?",
+      "g": "d",
+      "e": {
+       "p": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Whom would I like to be like?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "How does somebody become patient?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Is she just, or has she only followed the rules when it suited her?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "What strikes a truthful man that a liar overlooks?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Am I getting braver or only louder?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Which habits make a good friend?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Can one learn to be generous, and if so, how?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "When things go badly, what kind of teammate is he for the others?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "How would somebody with a cool head and a warm heart see this?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "Does this way of joking make me kinder or harder?",
+      "g": "p",
+      "e": {
+       "d": "deed-for-person",
+       "l": "moment-for-life"
+      }
+     },
+     {
+      "t": "When I am eighty, what should I be glad to have done with my days?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "Can someone be rich and healthy and still have missed what matters?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "What does a human being need, from childhood to old age, to thrive?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "Did it go well for her, taking all her years together?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "Is a time full of fun already a life well lived?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "How do work, friends and quiet hours fit together over the years?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "Would you call him fortunate, now that his story has ended?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "What is all of this for in the end: the learning, the saving, the striving?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "Could a person flourish without friends, year in, year out?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     },
+     {
+      "t": "A tree thrives when it grows, stands firm and bears fruit. What does it mean for one of us to thrive?",
+      "g": "l",
+      "e": {
+       "d": "moment-for-life",
+       "p": "moment-for-life"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-virtues-one-sentence",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Honesty and kindness. A friend asks how you liked her poem, and you found it weak.",
+      "x": "“The line with the gate stayed with me. I got lost in the middle. Shall we look at it together?”"
+     },
+     {
+      "c": "Courage and care. Your team climbs on a shaky wall and calls for you.",
+      "x": "to say no aloud takes courage too: “I am not going up there, and I would like you to come down.”"
+     },
+     {
+      "c": "Fairness and mercy. Tim was late for the third time, and the rule says that he sits out. He looks worn out.",
+      "x": "the rule holds, and somebody asks him what is going on and whether he needs help"
+     },
+     {
+      "c": "Loyalty and truthfulness. A friend wants you to say that he was at your house.",
+      "x": "“I will not say that. But I will come with you when you explain it.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two virtues pull at you: {c}",
+   "ask": "say what each virtue asks for | write what somebody would say who has only the first, then somebody who has only the second | then find words or an act that serve both | one way: {x} | what did you have to notice about this person and this moment to find it? that is practical wisdom",
+   "watch": [
+    {
+     "see": "your sentence is kind and leaves out the truth",
+     "means": "one of the two has won",
+     "next": "add the fact in five words"
+    },
+    {
+     "see": "your sentence is true and stings",
+     "means": "the other one has won",
+     "next": "say first what you honestly liked, or ask what the person wants to know"
+    },
+    {
+     "see": "you would choose other words for another person",
+     "means": "that is the very point",
+     "next": "say which fact about the person changes the words"
+    },
+    {
+     "see": "there is no way to serve both",
+     "means": "that can happen",
+     "next": "choose, and say what you are sorry about"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-would-you-answer",
+   "can": "reply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "It does not tell me what to do. “Be wise” is no help on a Tuesday morning.",
+      "x": "words such as honest, cruel or fair do say something: do what is honest; and rules need a good eye as well"
+     },
+     {
+      "o": "Good people disagree. Which one should I follow?",
+      "x": "maybe there is more than one good way; they agree on much that they would never do; two doctors differ too"
+     },
+     {
+      "o": "If I ask all day whether I am virtuous, I think only of myself.",
+      "x": "whoever is kind thinks of the other person; the question about oneself is for quiet hours"
+     },
+     {
+      "o": "Some grow up with good examples and some do not. It is unfair to judge people by that.",
+      "x": "Aristotle did think that upbringing matters much; one can start late; and to say what is good is not yet to look down on somebody"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an objection to virtue ethics: {o}",
+   "ask": "make the objection stronger with an example of your own | answer as somebody who holds the view | some thoughts: {x} | say what is left over | then turn it round: does a view that goes by rules or by results have the same problem?",
+   "watch": [
+    {
+     "see": "your example is about somebody bad",
+     "means": "the objection is about hard cases for good people",
+     "next": "choose two people who both mean well"
+    },
+    {
+     "see": "your answer only repeats “be good”",
+     "means": "the critic will say: you see?",
+     "next": "name the virtue and what it would notice here"
+    },
+    {
+     "see": "rules have the same trouble",
+     "means": "often true",
+     "next": "say whether that helps the view or only shares the problem"
+    },
+    {
+     "see": "something is left over",
+     "means": "that is honest",
+     "next": "put it as a question"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "too little and too much": "virtue-and-character-foundations",
+  "whether virtue ethics is right": "never scored",
+  "one lie that saves somebody": "not needed",
+  "the learner's own character": "never asked for as proof"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-virtue/",
+  "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "https://plato.stanford.edu/entries/confucius/",
+  "https://plato.stanford.edu/entries/african-ethics/",
+  "https://plato.stanford.edu/entries/moral-character/"
+ ],
+ "lines": {
+  "part": "virtue ethics looks at four things. Which one is missing here?",
+  "part.a": "the wish is good, and nothing is done",
+  "part.r": "the act is right, and the person does it for a gain or for show",
+  "part.f": "the act and the reason are right, and the person does it with an inner groan",
+  "part.w": "the person means well and acts, and overlooks what this case needs",
+  "ask": "what does the question look at?",
+  "ask.d": "the answer would say what to do here, or whether one act was right",
+  "ask.p": "the answer would name a trait, or how one comes to have it",
+  "ask.l": "the answer would look back over many years, or at all that a good life needs"
+ }
+}

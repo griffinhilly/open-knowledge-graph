@@ -56,6 +56,11 @@
    "looks": "changes several things at once",
    "suggests": "one is in a hurry",
    "next": "ask: which one of them did it?"
+  },
+  "blames-the-site": {
+   "looks": "blames the website though other sites or devices tell otherwise",
+   "suggests": "may blame the website before comparing",
+   "next": "ask whether other sites open, and on which devices"
   }
  },
  "tasks": [
@@ -82,7 +87,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -90,7 +95,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w2"
      },
@@ -99,7 +104,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w3"
      },
@@ -108,7 +113,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w4"
      },
@@ -117,7 +122,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w5"
      },
@@ -126,7 +131,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -134,7 +139,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -142,7 +147,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w8"
      },
@@ -151,7 +156,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -159,7 +164,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -167,7 +172,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w11"
      },
@@ -176,7 +181,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       }
      },
      {
@@ -184,7 +189,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w13"
      },
@@ -193,7 +198,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w14"
      },
@@ -202,7 +207,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w15"
      },
@@ -211,7 +216,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "w16"
      },
@@ -287,7 +292,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "x1"
      },
@@ -296,7 +301,7 @@
       "g": "d",
       "e": {
        "n": "blames-the-line",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "x2"
      },
@@ -305,7 +310,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "x3"
      },
@@ -314,7 +319,7 @@
       "g": "n",
       "e": {
        "d": "blames-the-device",
-       "s": "misses-the-single-site"
+       "s": "blames-the-site"
       },
       "w": "x4"
      },

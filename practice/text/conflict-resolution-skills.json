@@ -1,0 +1,125 @@
+{
+ "title": "Solving conflicts",
+ "intro": "You are learning to find the reason behind a demand. You also learn when talking is the wrong tool.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "takes-the-demand-for-the-reason": {
+   "means": "You mixed up a demand and the reason behind it. A demand can sound like a need.",
+   "next": "Ask what they would have, if they got it."
+  },
+  "overhears-the-attack": {
+   "means": "You may have missed that the sentence is about the person. It may be said quietly.",
+   "next": "Ask if it is about a thing, or about what somebody is."
+  },
+  "takes-half-for-both": {
+   "means": "You mixed up halves and an end that serves both. Half sounds fair.",
+   "next": "Ask if each gave something up."
+  },
+  "overlooks-the-loser": {
+   "means": "You may have missed that one side came away with nothing, since the quarrel is over.",
+   "next": "Ask each of them what they have now."
+  }
+ },
+ "tasks": {
+  "demand-reason-or-attack": {
+   "title": "Demand, reason, or attack?",
+   "about": "This checks that you can tell a demand, the reason behind it and an attack apart."
+  },
+  "which-end-is-it": {
+   "title": "Which end is it?",
+   "about": "This checks that you can tell how a conflict has ended."
+  },
+  "what-is-behind-it": {
+   "title": "What is behind it?",
+   "materials": "paper and pencil",
+   "setup": "Two invented people. One says:\n{a}\nThe other says:\n{b}",
+   "say": "Say the matter in one sentence that both would sign, with no blame in it.\nWrite two questions that could bring out the reason behind each demand.\nPossible reasons:\n{w}\nCollect six ideas. Strike out none yet, not even silly ones.\nSome ideas:\n{i}\nChoose one. Write how long to try it, and when to look again.\nWhat if one of them does not want to say the reason?",
+   "watch": [
+    {
+     "see": "If one of your ideas meets both reasons.",
+     "means": "That is more than a compromise.",
+     "next": "Check whether anybody loses something that they have not said yet."
+    },
+    {
+     "see": "If all your ideas are halves.",
+     "means": "Halves are quick to find.",
+     "next": "Go back to the reasons, not to the demands."
+    },
+    {
+     "see": "If your sentence says who began.",
+     "means": "Then only one of them will sign it.",
+     "next": "Begin with “It is about ...”"
+    },
+    {
+     "see": "If one of them could be you.",
+     "means": "Then it is hard to see the other reason.",
+     "next": "Write their side as if you were their lawyer. Not if somebody hurts or threatens you: then tell a grown-up you trust."
+    }
+   ],
+   "safety": "These quarrels are invented.",
+   "values": {
+    "one sister is afraid in the dark; the other wakes up from every bit of light": "One sister is afraid in the dark. The other wakes up from every bit of light.",
+    "a small lamp behind the shelf; a sleep mask; light until one is asleep; move the beds": "A small lamp behind the shelf. A sleep mask. Light until one is asleep. Move the beds.",
+    "one has a knee that hurts; the other gets sick on buses": "One has a knee that hurts. The other gets sick on buses.",
+    "one is afraid that it gets boring; the other had the idea for the whole story": "One is afraid that it gets boring. The other had the idea for the whole story.",
+    "plan it together, one writes, the other revises; two endings; the idea is named on the title page": "Plan it together, then one writes and the other revises. Write two endings. Name whose idea it was on the title page.",
+    "one needs quiet for homework; the other wants a door that can be shut": "One needs quiet for homework. The other wants a door that can be shut.",
+    "times on the door; a curtain; a quiet corner elsewhere; swap after half a year": "Times on the door. A curtain. A quiet corner elsewhere. Swap after half a year.",
+    "ask somebody for a ride; sit in front; meet there; choose a nearer place": "Ask somebody for a ride. Sit in front. Meet there. Choose a nearer place."
+   }
+  },
+  "is-talking-the-right-tool": {
+   "title": "Is talking the tool?",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{c}",
+   "say": "Can both say what they think without being afraid afterward?\nIs somebody being hurt, threatened or shut out?\nChoose: talk, talk with a third person, or first protection.\nOne answer:\n{a}\nWhich detail decided it for you? Change it, so that the answer flips.\nLast, find or invent a case that breaks the sentence “There are always two sides to a quarrel.”",
+   "watch": [
+    {
+     "see": "If you look at first whether both are free.",
+     "means": "That comes before every method.",
+     "next": "Write a sentence with which one can break off a talk."
+    },
+    {
+     "see": "If you want them all to make peace.",
+     "means": "That is a kind wish, and in some cases it helps the stronger one.",
+     "next": "Ask who has to be afraid after the talk."
+    },
+    {
+     "see": "If you say “Both are to blame.”",
+     "means": "In a quarrel that can be true, but not when somebody is hit or shut out.",
+     "next": "Name only what each one did."
+    },
+    {
+     "see": "If one of the cases is like yours.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These cases are invented. Nobody goes alone to talk with somebody who hurts or threatens them.",
+   "values": {
+    "talk: both are free to speak; one could write first: “Shall we talk at noon?”": "Talk, since both are free to speak. One could write first: “Shall we talk at noon?”",
+    "no talk between them: that is bullying; it is not a quarrel between equals; a grown-up has to stop it, and Ella need not sit with them": "No talk between them, because that is bullying. It is not a quarrel between equals. A grown-up has to stop it, and Ella need not sit with them.",
+    "first the hitting has to stop, and a grown-up sees to it; about the computer they can talk later": "First the hitting has to stop, and a grown-up sees to it. They can talk about the computer later.",
+    "no: it is not Sam’s fault, and he has nothing to solve; a grown-up outside has to know today; Childhelp 1-800-422-4453, call day or night, or text GO": "No. It is not Sam’s fault, and he has nothing to solve. A grown-up outside has to know today. Childhelp is 1-800-422-4453: call day or night, or text GO.",
+    "a talk with a third person who takes no side; both write down times and reasons": "A talk with a third person who takes no side. Both write down times and reasons."
+   }
+  }
+ },
+ "lines": {
+  "layer": "This sentence is from an invented quarrel. What is it? Tap one. Then tap the check mark.",
+  "layer.p": "It names one particular solution.",
+  "layer.i": "It says what somebody needs or is afraid of. That can be met in several ways.",
+  "layer.a": "It says what somebody is, and brings no solution closer.",
+  "end": "An invented conflict has ended like this. Which end is it? Tap one. Then tap the check mark.",
+  "end.b": "The reasons of both are met. Nobody had to give up what mattered to them.",
+  "end.h": "Each gets a part and gives up a part.",
+  "end.o": "One side decides, by strength, by giving in or by a rule.",
+  "end.s": "There is no solution so far. That can be a wise break, or the matter comes back.",
+  "end.w1": "One side decides, by strength, by giving in or by a rule. Quiet is not the same as solved.",
+  "end.w2": "One side decides, by strength, by giving in or by a rule. A coin is a fair way, and still only one has it.",
+  "end.w3": "One side decides, by strength, by giving in or by a rule. Here that is right: health counts for more than a wish."
+ }
+}

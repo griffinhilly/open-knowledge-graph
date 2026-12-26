@@ -56,6 +56,11 @@
    "looks": "sorts by the kind of file instead of by the topic",
    "suggests": "then the parts of one project lie in three places",
    "next": "ask: what will you need together?"
+  },
+  "overlooks-what-is-gone": {
+   "looks": "wants to look first though the loss is clear",
+   "suggests": "may have missed that the clue already tells what is gone",
+   "next": "ask what is left afterward, and whether it holds everything that was there"
   }
  },
  "tasks": [
@@ -280,7 +285,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w23"
      },
@@ -289,7 +294,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w24"
      },
@@ -298,7 +303,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w25"
      },
@@ -307,7 +312,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w26"
      },
@@ -316,7 +321,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w27"
      },
@@ -325,7 +330,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w28"
      },
@@ -334,7 +339,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w29"
      },
@@ -343,7 +348,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w30"
      },
@@ -352,7 +357,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w31"
      },
@@ -361,7 +366,7 @@
       "g": "l",
       "e": {
        "h": "deletes-too-fast",
-       "c": "deletes-too-fast"
+       "c": "overlooks-what-is-gone"
       },
       "w": "w32"
      }

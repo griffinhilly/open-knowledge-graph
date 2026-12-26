@@ -1,0 +1,931 @@
+{
+ "topic": "aesop-fables-animal-morality",
+ "learner": "self",
+ "jobs": {
+  "what-decides-it": "read what the plot rewards",
+  "fits-breaks-or-beside": "counterexample to a claim about all fables",
+  "animal-or-human": "produce; a new use: check a type against zoology",
+  "wolf-in-court": "argue; who may tell the story"
+ },
+ "understand": {
+  "who": "Aesop is said to have been an enslaved man in Greece about 2,600 years ago; no text of his own survives, and we do not know whether he lived",
+  "pile": "the fables under his name were collected later, by many hands, in Greek and Latin; new ones were added for centuries",
+  "type": "an animal in a fable stands for a way of behaving; that is not zoology",
+  "differ": "the fables do not teach one single rule: in some the clever one wins, in some the strong one, in some patience or kindness",
+  "claim": "“in Aesop the good always win” can be tested by looking for one fable that breaks it"
+ },
+ "can": {
+  "power": {
+   "claim": "recognize",
+   "does": "says what settles a fable: cleverness, strength, patient work or kindness"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a sentence about all fables with one case"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "checks the type against the real animal and explains what the type is good for"
+  },
+  "plead": {
+   "claim": "explain",
+   "does": "tells the same plot from the other side and tests what stays true"
+  }
+ },
+ "errors": {
+  "picks-decides-c": {
+   "looks": "thinks that cleverness decides",
+   "suggests": "look for a plan or a trick",
+   "next": "ask: would it end the same way without the idea?"
+  },
+  "picks-decides-s": {
+   "looks": "thinks that strength decides",
+   "suggests": "ask whether the stronger one really gets his way",
+   "next": "look at who has the last word"
+  },
+  "picks-decides-p": {
+   "looks": "thinks that patience decides",
+   "suggests": "look for time: is something done early or again and again?",
+   "next": "write what was done before the danger came"
+  },
+  "picks-decides-k": {
+   "looks": "thinks that kindness decides",
+   "suggests": "look for a good deed earlier in the story",
+   "next": "ask who owes something to whom"
+  },
+  "picks-test-f": {
+   "looks": "thinks it fits",
+   "suggests": "hold the end of the plot against the claim",
+   "next": "say the claim again with the names of these animals"
+  },
+  "picks-test-x": {
+   "looks": "thinks it breaks the claim",
+   "suggests": "ask whether the claim speaks about this kind of case at all",
+   "next": "find the exact word that the plot contradicts"
+  },
+  "picks-test-o": {
+   "looks": "thinks it has nothing to do with the claim",
+   "suggests": "look again: is the animal or the matter of the claim in the plot?",
+   "next": "underline the claim’s subject and search for it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-decides-it",
+   "can": "power",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "decides",
+    "groups": {
+     "c": "cleverness",
+     "s": "strength",
+     "p": "patient work or planning ahead",
+     "k": "kindness given back"
+    },
+    "items": [
+     {
+      "t": "A fox praises a crow’s voice. She opens her beak to sing, and the cheese drops.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A fox sits in a well. He tells a goat how good the water is; she jumps in, and he climbs out over her back.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A crow drops stones into a jar until the water rises high enough to drink.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "An old lion lies in his cave as if sick. The fox stays outside: he sees tracks going in and none coming out.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A bat is caught by a weasel who hates birds. “I am a mouse,” says the bat, and is let go.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A kid is caught by a wolf and begs him to play the pipe first. The music calls the dogs.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A cock in a tree tells the fox that dogs are coming to hear about the great peace. The fox runs.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Lisa cannot reach the top shelf in the shop. She pulls the packet down with the hook of her umbrella.",
+      "g": "c",
+      "e": {
+       "s": "picks-decides-s",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A wolf finds one reason after another why the lamb has done him wrong. Each is false. He eats it all the same.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The lion hunts with other animals. He divides the prey into parts, and gives a reason why every part is his.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A nightingale begs a hawk to let her go. He holds on: a small bird now is better than a big one later.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two pots float down a river, one of clay and one of brass. If they touch, only one of them breaks.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Frogs watch two bulls fight. “Whoever loses will come to our marsh and tread on us,” says one.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The smaller team has the permit for the good field on paper. The bigger team simply stays on it every Friday. The smaller one plays elsewhere.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A hawk seizes a pigeon on the roof. The others scold him loudly. He eats it all the same.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The hares ask in the meeting for equal rights for all. “Where are your teeth?” ask the lions.",
+      "g": "s",
+      "e": {
+       "c": "picks-decides-c",
+       "p": "picks-decides-p",
+       "k": "picks-decides-k"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The ants dry their grain in winter. A hungry grasshopper asks for some; he sang all summer.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A hare lies down to sleep in the middle of a race. The tortoise walks on.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A boar sharpens his teeth although no hunter is near. “In danger there will be no time for it,” he says.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A dying farmer tells his sons of a treasure in the vineyard. They dig everywhere and find none, but the vines have never borne so well.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A swallow warns the birds to pick up the flax seeds before nets are made of them. They laugh, and later the nets come.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Every evening Tomas learns ten words. In June he can read the letter from his cousin without help.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Every autumn a squirrel buries nuts in a hundred places. In January it digs under the snow and eats.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Grandmother gives the small tree one bucket of water a day. Twenty years later the whole class sits in its shade.",
+      "g": "p",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "k": "picks-decides-k"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A lion lets a mouse go. Later she gnaws through the net that holds him.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A dove drops a leaf to an ant in the stream. Later the ant bites the hunter who aims at the dove.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Androcles pulls a thorn out of a lion’s paw. In the arena the same lion will not touch him.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A peasant frees an eagle from a trap. The eagle later pulls him away from a wall that is about to fall.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Mrs. Adeyemi lent the new family her pump. When her cellar is under water, six of them stand at the door.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Nora walked her neighbor’s dog while he was ill. When she breaks her leg, he carries her books to school every day.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A traveler shares his last water with a stray dog. At night the dog barks when thieves come near.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The class once shared its lunch with visitors whose bus had broken down. Today the visitors share theirs.",
+      "g": "k",
+      "e": {
+       "c": "picks-decides-c",
+       "s": "picks-decides-s",
+       "p": "picks-decides-p"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fits-breaks-or-beside",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "f": "it fits the claim",
+     "x": "it breaks the claim",
+     "o": "it does not touch the claim"
+    },
+    "items": [
+     {
+      "t": "“In Aesop the good always win.”\nThe wolf eats the lamb that has done nothing.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“In Aesop the fox always wins.”\nThe cock in the tree frightens the fox away.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The fox always gets what he wants.”\nHe cannot reach the grapes and calls them sour.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Every fable has only animals in it.”\nA farmer’s sons dig up a vineyard.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The weak can never help the strong.”\nA mouse gnaws the lion’s net.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The lion is always proud and strong.”\nAn old lion lies in his cave and is too weak to hunt.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Whoever is fast wins the race.”\nThe hare sleeps, and the tortoise arrives first.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“In a fable talking always saves you.”\nThe nightingale begs, and the hawk holds on.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“All birds are foolish in Aesop.”\nA crow raises the water in a jar with stones.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Every fable praises hard work.”\nA fox gets a cheese by saying a few kind words.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Trees and plants never speak in fables.”\nThe oak boasts to the reed before the storm.",
+      "g": "x",
+      "e": {
+       "f": "picks-test-f",
+       "o": "picks-test-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The fox is often clever in Aesop.”\nThe fox sees that all the tracks go into the cave and none come out.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Flattery can cost you something.”\nThe crow sings and loses her cheese.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“A small animal can matter.”\nA gnat stings the lion’s nose until he gives up.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Some fables show injustice as it is.”\nThe wolf invents reasons and eats the lamb.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Greed can destroy what you have.”\nA man kills the goose that lays golden eggs.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Whoever lies is not believed later.”\nThe shepherd boy calls “Wolf!” for fun. When the wolf comes, nobody runs.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“An animal can stand for a boaster.”\nA donkey puts on a lion’s skin and brays.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Two who stand together are safer.”\nThree bulls graze side by side, and the lion waits until they quarrel.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“A clever plan needs somebody to carry it out.”\nThe mice want a bell on the cat. Nobody offers to hang it there.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“What you copy may not suit you.”\nA donkey jumps on his master’s lap like the little dog and is driven out.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Bending can be safer than standing stiff.”\nThe storm fells the oak; the reed bends and stays.",
+      "g": "f",
+      "e": {
+       "x": "picks-test-x",
+       "o": "picks-test-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“The fox is always sly.”\nThe tortoise wins the race against the hare.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The lion is always the king.”\nA dog drops his meat to catch its picture in the water.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Wolves always lose in the end.”\nA crow raises the water with stones.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“People in fables are cruel to animals.”\nThe frogs watch two bulls fight.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“In a race the slow one wins.”\nThe town mouse shows the country mouse her table.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“Birds of prey never let go.”\nThe ants dry their grain in the sun.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Donkeys in Aesop are foolish.”\nThe north wind and the sun compete for a traveler’s cloak.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“A trap is always broken by a friend.”\nA fox calls the grapes sour.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Old animals are wise.”\nTwo pots float down a river.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“Every wolf is a liar.”\nA jackdaw puts on peacock feathers.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“Whoever lends gets his thing back.”\nThe oak falls in the storm and the reed stays.",
+      "g": "o",
+      "e": {
+       "f": "picks-test-f",
+       "x": "picks-test-x"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "animal-or-human",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the ant who works while others sing",
+      "z": "in many species part of the workers in a nest do little for long stretches of time, and in winter many ants rest",
+      "w": "“Be like the ant”"
+     },
+     {
+      "a": "the sly fox",
+      "z": "a fox learns fast and hides food; it does not plan to cheat anybody, for that is a human idea",
+      "w": "“She is as sly as a fox”"
+     },
+     {
+      "a": "the proud lion, king of the forest",
+      "z": "most lions live on grassland; lionesses do most of the group’s hunting",
+      "w": "“He took the lion’s share”"
+     },
+     {
+      "a": "the foolish donkey",
+      "z": "a donkey that will not walk toward something dangerous is being careful, not stupid",
+      "w": "“Don’t be a donkey”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the type: {a} | the real animal: {z}",
+   "ask": "write what the type stands for, in three words | write what is not true of the real animal | say what a fable gains by the type | say who could be hurt by it, if people take it for a fact | look at the saying {w}: does it speak of an animal or of people? | invent another animal for the same behavior and say why it fits",
+   "watch": [
+    {
+     "see": "you call the fable “wrong”",
+     "means": "you are reading it as a report about animals",
+     "next": "ask what it says about people"
+    },
+    {
+     "see": "your new animal is a type too",
+     "means": "this is hard to avoid in ten lines",
+     "next": "write what your type leaves out"
+    },
+    {
+     "see": "you put a person or a group in the animal’s place",
+     "means": "here a type can become a prejudice",
+     "next": "describe one deed instead of a kind of people"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "wolf-in-court",
+   "can": "plead",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "The ants dry their grain in winter. The grasshopper asks for food. “What did you do all summer?” “I sang.” “Then dance in winter,” they say.",
+      "o": "the grasshopper",
+      "q": "what did his singing give to others?"
+     },
+     {
+      "p": "A lion divides the prey: one part because he is king, one because he is strongest, one because he helped, and whoever touches the last will be sorry.",
+      "o": "the donkey who hunted with him",
+      "q": "why did nobody object?"
+     },
+     {
+      "p": "The hare sleeps, the tortoise walks on and wins.",
+      "o": "the hare",
+      "q": "does one race show who is better?"
+     },
+     {
+      "p": "The mice decide to hang a bell on the cat. An old mouse asks who will do it.",
+      "o": "the young mouse who had the idea",
+      "q": "is a plan worthless if nobody dares?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the fable, in short: {p}",
+   "ask": "let {o} speak, in 100 to 120 words | change no event; only look at them from the other side | let the speech answer: {q} | write the moral that this speaker would print | set the old moral beside it and say which event each one leans on",
+   "watch": [
+    {
+     "see": "your speaker changes what happened",
+     "means": "then it is another fable",
+     "next": "keep the events and change what they mean"
+    },
+    {
+     "see": "your speaker is only sorry for himself",
+     "means": "a plea needs a reason",
+     "next": "add one fact that the others have left out"
+    },
+    {
+     "see": "both morals seem right",
+     "means": "a plot can carry more than one",
+     "next": "write for whom each would be useful"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which moral fits which plot": "fable-moral-instruction has it",
+  "writing a fable": "also there",
+  "the fables that make fun of women or of enslaved people": "they exist; the lesson says so in one line"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+  "https://en.wikipedia.org/wiki/Aesop",
+  "https://www.gutenberg.org/ebooks/11339 (Vernon Jones, 1912)",
+  "https://www.gutenberg.org/ebooks/21 (Townsend)"
+ ],
+ "lines": {
+  "decides": "what decides how this story ends?",
+  "decides.c": "somebody gets there by an idea or a trick",
+  "decides.s": "the stronger one gets his way, right or wrong",
+  "decides.p": "steady effort or early care pays",
+  "decides.k": "a good deed returns to the one who did it",
+  "decides.w1": "flattery is his tool",
+  "decides.w2": "he gets out by a trick, not by force",
+  "decides.w3": "she has an idea that beaks alone could not replace",
+  "decides.w4": "reading the tracks saves him",
+  "decides.w5": "the right word at the right time",
+  "decides.w6": "the last wish was a plan",
+  "decides.w7": "he beats the fox with the fox’s own weapon",
+  "decides.w8": "she uses an idea instead of a jump",
+  "decides.w9": "the reasons do not matter; his power does",
+  "decides.w10": "nobody dares to object",
+  "decides.w11": "she is in his claws; words do not help",
+  "decides.w12": "the harder one has nothing to fear",
+  "decides.w13": "the heavy ones decide what happens to the small",
+  "decides.w14": "right without power gets them nothing here",
+  "decides.w15": "Scolding does not stop his claws.",
+  "decides.w16": "the lions answer with their strength",
+  "decides.w17": "the work was done long before the cold came",
+  "decides.w18": "she never stops, and that is enough",
+  "decides.w19": "he prepares in good time",
+  "decides.w20": "the digging itself was the treasure",
+  "decides.w21": "early care would have saved them",
+  "decides.w22": "small steps, many times",
+  "decides.w23": "the hundred small stores were made in time",
+  "decides.w24": "one bucket a day, for years",
+  "decides.w25": "the good deed comes back",
+  "decides.w26": "each saves the other",
+  "decides.w27": "the lion remembers",
+  "decides.w28": "the freed bird pays back",
+  "decides.w29": "the loan is answered by help",
+  "decides.w30": "she cared for him, and he is there for her",
+  "decides.w31": "the shared water comes back as a warning",
+  "decides.w32": "the shared lunch comes back",
+  "test": "what does the fable do to the claim?",
+  "test.f": "the plot does what the claim says",
+  "test.x": "one case like this is enough against “always”, “never” or “all”",
+  "test.o": "the claim speaks of something that is not in this fable",
+  "test.w1": "the lamb is innocent and loses",
+  "test.w2": "here the fox is the one who is tricked",
+  "test.w3": "he goes away without grapes",
+  "test.w4": "there are only people in this one",
+  "test.w5": "the small one saves the big one",
+  "test.w6": "this lion is weak",
+  "test.w7": "the fast one loses",
+  "test.w8": "her words change nothing",
+  "test.w9": "this bird has the best idea of all",
+  "test.w10": "the fox does no work for it",
+  "test.w11": "here an oak talks",
+  "test.w12": "he thinks before he walks in",
+  "test.w13": "praise is what robs her",
+  "test.w14": "the smallest one wins this fight",
+  "test.w15": "nobody punishes him",
+  "test.w16": "he wants all at once and ends with none",
+  "test.w17": "he tells the truth too late",
+  "test.w18": "his voice gives him away",
+  "test.w19": "he can attack only when they are apart",
+  "test.w20": "the plan ends with this question",
+  "test.w21": "what is sweet in one is trouble in the other",
+  "test.w22": "the bending plant is left",
+  "test.w23": "no fox comes into it",
+  "test.w24": "there is no lion here",
+  "test.w25": "the fable has no wolf",
+  "test.w26": "no person takes part",
+  "test.w27": "nobody races",
+  "test.w28": "there are only ants and a grasshopper",
+  "test.w29": "no donkey far or near",
+  "test.w30": "there is no trap in it",
+  "test.w31": "the pots have no age",
+  "test.w32": "no wolf comes in this fable",
+  "test.w33": "nothing is lent"
+ }
+}

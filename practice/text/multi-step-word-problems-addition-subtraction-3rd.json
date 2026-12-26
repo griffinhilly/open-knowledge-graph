@@ -49,6 +49,10 @@
   "wrong-group": {
    "means": "The child may be guessing, or may not know yet what the question means.",
    "next": "Say in your own words what the question asks, then try one easy number."
+  },
+  "wants-more-than-it-needs": {
+   "means": "The child may be put off by an extra number, or may expect more to be told.",
+   "next": "Ask, \"What is the question? Which numbers do you need for it?\""
   }
  },
  "tasks": {

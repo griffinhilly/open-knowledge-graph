@@ -15,7 +15,7 @@
    "next": "Ask who or what does that. Is it named inside the phrase?"
   },
   "takes-the-subject-for-an-extra": {
-   "means": "An “-ing” word at the front can look like an extra.",
+   "means": "An “-ing” word can look like an extra, at the front or at the end.",
    "next": "Leave the phrase out. Is a sentence left?"
   },
   "two-sentences-one-comma": {

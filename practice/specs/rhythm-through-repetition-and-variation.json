@@ -1,0 +1,1112 @@
+{
+ "topic": "rhythm-through-repetition-and-variation",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: three kinds of rhythm and their rules: regular, alternating, progressive; find the one place that breaks the rule",
+  "regular": "same thing, same gap",
+  "alternating": "two or more things, or two gaps, take turns in a fixed order",
+  "progressive": "something changes by steps in one direction: larger, wider apart, darker",
+  "predict": "if you can say what comes next, you have found the rule",
+  "break": "one break in a clear rule is an accent; many breaks leave no rule"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names the kind of rhythm of a row"
+  },
+  "break": {
+   "claim": "recognize",
+   "does": "finds the one term that breaks a rule of steps or turns"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "turns one motif into three rhythms"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "finds and notates a rhythm in the world"
+  }
+ },
+ "errors": {
+  "takes-turns-for-steps": {
+   "looks": "takes things that go up and down for steady steps",
+   "suggests": "may look at the first two only",
+   "next": "does it always go in one direction?"
+  },
+  "takes-steps-for-turns": {
+   "looks": "takes steps for turns",
+   "suggests": "may see only that things differ",
+   "next": "does anything come back?"
+  },
+  "hears-no-rule": {
+   "looks": "finds no rule where there is one",
+   "suggests": "may need more of the row",
+   "next": "say the row aloud: one, gap of one ..."
+  },
+  "finds-a-rule-in-a-jumble": {
+   "looks": "finds a rule in a jumble",
+   "suggests": "two that fit are quickly a rule for us",
+   "next": "test your rule on every place"
+  },
+  "takes-the-neighbor": {
+   "looks": "takes the place next to the break",
+   "suggests": "one wrong term spoils two steps",
+   "next": "which one must change so that all steps fit?"
+  },
+  "takes-the-largest": {
+   "looks": "takes the largest or the last term",
+   "suggests": "it is easy to notice",
+   "next": "check the step, not the size"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "finds turns or steps in an even row",
+   "suggests": "every shape and every gap here is the same.",
+   "next": "Compare the first gap with the last one."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-rhythm",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "r": "regular",
+     "a": "alternating",
+     "p": "progressive",
+     "n": "no fixed rule"
+    },
+    "items": [
+     {
+      "t": "● · · ● · · ● · · ●\nIn words: circle, gap 2, circle, gap 2, circle, gap 2, circle",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "■ · ■ · · · ■ · ■ · · · ■ · ■\nIn words: square, gap 1, square, gap 3, square, gap 1, square, gap 3, square, gap 1, square",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "★ · ★ · · ★ · · · ★ · · · · ★\nIn words: star, gap 1, star, gap 2, star, gap 3, star, gap 4, star",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "▲ · · ▲ · · · · ▲ · · · ▲ · · · · ▲ · ▲\nIn words: triangle, gap 2, triangle, gap 4, triangle, gap 3, triangle, gap 4, triangle, gap 1, triangle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "★ · · ★ · · ★ · · ★ · · ★\nIn words: star, gap 2, star, gap 2, star, gap 2, star, gap 2, star",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "● · ▲ · ▲ · ● · ▲ · ▲ · ●\nIn words: circle, gap 1, triangle, gap 1, triangle, gap 1, circle, gap 1, triangle, gap 1, triangle, gap 1, circle",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "■ · ■ · · · ■ · · · · · ■ · · · · · · · ■\nIn words: square, gap 1, square, gap 3, square, gap 5, square, gap 7, square",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "▲ · · · · ▲ · · ▲ · ▲ · · ▲ · · · · · ▲\nIn words: triangle, gap 4, triangle, gap 2, triangle, gap 1, triangle, gap 2, triangle, gap 5, triangle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "▲ · ▲ · ▲ · ▲ · ▲ · ▲\nIn words: triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "■ · · ■ · · ★ · · ■ · · ■ · · ★ · · ■ · · ■\nIn words: square, gap 2, square, gap 2, star, gap 2, square, gap 2, square, gap 2, star, gap 2, square, gap 2, square",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "▲ · · · · ▲ · · · ▲ · · ▲ · ▲\nIn words: triangle, gap 4, triangle, gap 3, triangle, gap 2, triangle, gap 1, triangle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "★ · · ★ · · ★ · · · ★ · ★ · · · · · ★\nIn words: star, gap 2, star, gap 2, star, gap 3, star, gap 1, star, gap 5, star",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "■ · · ■ · · ■ · · ■ · · ■ · · ■\nIn words: square, gap 2, square, gap 2, square, gap 2, square, gap 2, square, gap 2, square",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "■ · · ▲ · · ■ · · ▲ · · ■ · · ▲\nIn words: square, gap 2, triangle, gap 2, square, gap 2, triangle, gap 2, square, gap 2, triangle",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "▲ · ▲ · · · ▲ · · · · · ▲ · · · · · · · ▲\nIn words: triangle, gap 1, triangle, gap 3, triangle, gap 5, triangle, gap 7, triangle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "▲ · · ▲ · · · · ▲ · · · · · ▲ · ▲ · · · · · ▲\nIn words: triangle, gap 2, triangle, gap 4, triangle, gap 5, triangle, gap 1, triangle, gap 5, triangle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "▲ · · ▲ · · ▲ · · ▲ · · ▲ · · ▲\nIn words: triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "★ · · ★ · · ● · · ★ · · ★ · · ● · · ★ · · ★\nIn words: star, gap 2, star, gap 2, circle, gap 2, star, gap 2, star, gap 2, circle, gap 2, star, gap 2, star",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "▲ · · · · · · · · ▲ · · · · ▲ · · ▲ · ▲\nIn words: triangle, gap 8, triangle, gap 4, triangle, gap 2, triangle, gap 1, triangle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "★ · · · ★ · · · · · ★ · ★ · · · · · ★ · · ★\nIn words: star, gap 3, star, gap 5, star, gap 1, star, gap 5, star, gap 2, star",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "★ · · · · ★ · · · · ★ · · · · ★\nIn words: star, gap 4, star, gap 4, star, gap 4, star",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "★ · ● · ● · ★ · ● · ● · ★\nIn words: star, gap 1, circle, gap 1, circle, gap 1, star, gap 1, circle, gap 1, circle, gap 1, star",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "● · ● · · · ● · · · · · ● · · · · · · · ●\nIn words: circle, gap 1, circle, gap 3, circle, gap 5, circle, gap 7, circle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "▲ · · ▲ · · ▲ · ▲ · · · ▲ · · · ▲\nIn words: triangle, gap 2, triangle, gap 2, triangle, gap 1, triangle, gap 3, triangle, gap 3, triangle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "▲ · · · · ▲ · · · · ▲ · · · · ▲\nIn words: triangle, gap 4, triangle, gap 4, triangle, gap 4, triangle",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "▲ · · ■ · · ▲ · · ■ · · ▲ · · ■\nIn words: triangle, gap 2, square, gap 2, triangle, gap 2, square, gap 2, triangle, gap 2, square",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "● · ● · · ● · · · ● · · · · ●\nIn words: circle, gap 1, circle, gap 2, circle, gap 3, circle, gap 4, circle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "● · ● · · · ● · · ● · · · · ● · · · · ●\nIn words: circle, gap 1, circle, gap 3, circle, gap 2, circle, gap 4, circle, gap 4, circle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "★ · · · ★ · · · ★ · · · ★\nIn words: star, gap 3, star, gap 3, star, gap 3, star",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "★ · · ★ · · ■ · · ★ · · ★ · · ■ · · ★ · · ★\nIn words: star, gap 2, star, gap 2, square, gap 2, star, gap 2, star, gap 2, square, gap 2, star, gap 2, star",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "● · · · · · · · ● · · · · · ● · · · ● · ●\nIn words: circle, gap 7, circle, gap 5, circle, gap 3, circle, gap 1, circle",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "● · · ● · · · ● · · · ● · · · · · ● · · · · ●\nIn words: circle, gap 2, circle, gap 3, circle, gap 3, circle, gap 5, circle, gap 4, circle",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "■ · ■ · ■ · ■ · ■\nIn words: square, gap 1, square, gap 1, square, gap 1, square, gap 1, square",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "▲ · ★ · ▲ · ★ · ▲ · ★\nIn words: triangle, gap 1, star, gap 1, triangle, gap 1, star, gap 1, triangle, gap 1, star",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "★ · · · · ★ · · · ★ · · ★ · ★\nIn words: star, gap 4, star, gap 3, star, gap 2, star, gap 1, star",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "★ · · · · · ★ · · · ★ · · ★ · · · ★ · ★\nIn words: star, gap 5, star, gap 3, star, gap 2, star, gap 3, star, gap 1, star",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "■ · · · ■ · · · ■ · · · ■ · · · ■ · · · ■\nIn words: square, gap 3, square, gap 3, square, gap 3, square, gap 3, square, gap 3, square",
+      "g": "r",
+      "e": {
+       "a": "sees-a-change-that-is-not-there",
+       "p": "sees-a-change-that-is-not-there",
+       "n": "hears-no-rule"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "■ · ■ · · · · ■ · ■ · · · · ■ · ■\nIn words: square, gap 1, square, gap 4, square, gap 1, square, gap 4, square, gap 1, square",
+      "g": "a",
+      "e": {
+       "r": "hears-no-rule",
+       "p": "takes-turns-for-steps",
+       "n": "hears-no-rule"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "■ · ■ · · ■ · · · · ■ · · · · · · · · ■\nIn words: square, gap 1, square, gap 2, square, gap 4, square, gap 8, square",
+      "g": "p",
+      "e": {
+       "r": "hears-no-rule",
+       "a": "takes-steps-for-turns",
+       "n": "hears-no-rule"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "★ · · · · ★ · · · · · ★ · · · ★ · ★ · · · · ★\nIn words: star, gap 4, star, gap 5, star, gap 3, star, gap 1, star, gap 4, star",
+      "g": "n",
+      "e": {
+       "r": "finds-a-rule-in-a-jumble",
+       "a": "finds-a-rule-in-a-jumble",
+       "p": "finds-a-rule-in-a-jumble"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-breaks-the-rule",
+   "can": "break",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "break",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Heights of posts: 3, 3, 7, 9, 11, 13",
+      "a": "the second one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lengths of strokes: 45, 42, 39, 36, 32, 30",
+      "a": "the fifth one",
+      "no": {
+       "the sixth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lengths of strokes: 14, 7, 14, 7, 14, 6",
+      "a": "the sixth one",
+      "no": {
+       "the fifth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gaps between trees: 9, 2, 4, 8, 2, 4, 9, 2, 4",
+      "a": "the fourth one",
+      "no": {
+       "the fifth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Widths of stripes: 8, 10, 11, 14, 16, 18",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Widths of waves: 40, 34, 28, 22, 15, 10",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Widths of stripes: 14, 11, 14, 10, 14, 11",
+      "a": "the fourth one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Gaps between trees: 3, 9, 11, 2, 9, 11, 3, 9, 11",
+      "a": "the fourth one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lengths of strokes: 1, 9, 13, 19, 25, 31",
+      "a": "the second one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Heights of arches: 58, 55, 54, 52, 50, 48",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-largest",
+       "the third one": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Widths of stripes: 11, 14, 11, 12, 11, 14",
+      "a": "the fourth one",
+      "no": {
+       "the fifth one": "takes-the-neighbor",
+       "the second one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Heights of posts: 3, 3, 8, 3, 3, 8, 1, 3, 8",
+      "a": "the seventh one",
+      "no": {
+       "the eighth one": "takes-the-neighbor",
+       "the third one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Widths of waves: 2, 5, 8, 11, 15, 17",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Widths of stripes: 47, 45, 43, 41, 41, 37",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Widths of stripes: 12, 6, 13, 6, 12, 6",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Widths of stripes: 11, 5, 8, 11, 5, 6, 11, 5, 6",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Heights of arches: 1, 4, 9, 13, 17, 21",
+      "a": "the second one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lengths of strokes: 56, 51, 47, 41, 36, 31",
+      "a": "the third one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Heights of arches: 7, 16, 7, 14, 7, 14",
+      "a": "the second one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the fourth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Gaps between trees: 9, 9, 10, 11, 9, 10, 9, 9, 10",
+      "a": "the fourth one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Heights of arches: 9, 14, 20, 24, 29, 34",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Widths of stripes: 44, 42, 40, 38, 38, 34",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Gaps between beads: 9, 5, 9, 5, 7, 5",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Lengths of strokes: 11, 11, 9, 11, 11, 10, 11, 11, 10",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Gaps between trees: 2, 7, 13, 17, 22, 27",
+      "a": "the third one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Widths of stripes: 30, 25, 22, 18, 14, 10",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-largest",
+       "the third one": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Gaps between trees: 11, 4, 10, 4, 10, 4",
+      "a": "the first one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the third one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Sizes of circles: 5, 5, 6, 5, 5, 6, 5, 5, 7",
+      "a": "the ninth one",
+      "no": {
+       "the eighth one": "takes-the-neighbor",
+       "the third one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Widths of stripes: 4, 8, 8, 10, 12, 14",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Heights of posts: 35, 31, 25, 20, 15, 10",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-largest",
+       "the third one": "takes-the-neighbor"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Lengths of strokes: 4, 11, 4, 11, 4, 12",
+      "a": "the sixth one",
+      "no": {
+       "the fifth one": "takes-the-neighbor",
+       "the second one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Gaps between beads: 7, 6, 10, 6, 6, 10, 6, 6, 10",
+      "a": "the first one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the third one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Widths of stripes: 2, 7, 10, 14, 18, 22",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Lengths of strokes: 48, 45, 42, 38, 36, 33",
+      "a": "the fourth one",
+      "no": {
+       "the third one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Lengths of strokes: 9, 3, 9, 3, 10, 3",
+      "a": "the fifth one",
+      "no": {
+       "the sixth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Gaps between beads: 11, 10, 5, 11, 10, 5, 11, 10, 6",
+      "a": "the ninth one",
+      "no": {
+       "the eighth one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Heights of arches: 3, 6, 9, 11, 15, 18",
+      "a": "the fourth one",
+      "no": {
+       "the fifth one": "takes-the-neighbor",
+       "the sixth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Heights of posts: 45, 42, 37, 36, 33, 30",
+      "a": "the third one",
+      "no": {
+       "the second one": "takes-the-neighbor",
+       "the first one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Gaps between beads: 5, 8, 5, 6, 5, 6",
+      "a": "the second one",
+      "no": {
+       "the first one": "takes-the-neighbor",
+       "the fourth one": "takes-the-largest"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Gaps between trees: 3, 3, 9, 3, 2, 9, 3, 3, 9",
+      "a": "the fifth one",
+      "no": {
+       "the fourth one": "takes-the-neighbor",
+       "the third one": "takes-the-largest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-motif-three-rhythms",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a wave",
+      "c": "its height",
+      "d": "waves on paper for a cover"
+     },
+     {
+      "m": "a triangle",
+      "c": "the gap",
+      "d": "the border of a scarf"
+     },
+     {
+      "m": "a leaf",
+      "c": "its size",
+      "d": "a strip around a cup"
+     },
+     {
+      "m": "a footprint",
+      "c": "the gap",
+      "d": "a path across a page"
+     }
+    ]
+   },
+   "materials": "three strips of paper, pencil, ruler",
+   "setup": "your motif: {m}. Use: {d}.",
+   "ask": "strip one, regular: same size, same gap | strip two, alternating: two forms or two gaps take turns; write the order, such as big, big, small | strip three, progressive: {c} changes by equal steps; write the numbers first | tap the strips with a finger or clap them: one clap for each motif, a wait for each gap | break one strip on purpose in one place: does the tapping stumble? | which strip would you choose for {d}? give a reason and ask for another opinion | without sight: lay the strips with coins or beads and read them with a finger",
+   "watch": [
+    {
+     "see": "strip three grows by unequal steps",
+     "means": "the eye guesses badly at steps",
+     "next": "mark the places with a ruler before you draw"
+    },
+    {
+     "see": "strip two sounds like strip one",
+     "means": "the two forms are too alike",
+     "next": "make the difference larger"
+    },
+    {
+     "see": "the break sounds like a mistake",
+     "means": "one break at the end or in the middle can work as an accent",
+     "next": "move it to the last place and tap again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-down-a-real-rhythm",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "windows of a house front",
+      "h": "wide, wide, narrow"
+     },
+     {
+      "o": "a fence, a railing or a row of trees",
+      "h": "post, gap, gap, post"
+     },
+     {
+      "o": "the edge of a cloth, a plate or a carpet",
+      "h": "leaf, dot, leaf, dot"
+     },
+     {
+      "o": "a shelf in a shop or at home",
+      "h": "tall, short, short"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "find a row in the real world: {o}",
+   "ask": "look or feel along it from one end to the other | write it in words or letters, for example: {h} | which kind is it: regular, alternating, progressive, or without a rule? | what comes after the last one? say it before you check | look for a break: a missing post, a new window; was it planned? you may not be able to know | send your notes to somebody, or put them away; can they draw the row from the notes alone? compare with the real one",
+   "watch": [
+    {
+     "see": "the row fits no kind",
+     "means": "many real rows are mixed",
+     "next": "write what stays and what changes, and leave the name open"
+    },
+    {
+     "see": "two rhythms run at once",
+     "means": "good looking: posts and boards can each have their own",
+     "next": "write them in two lines, one above the other"
+    },
+    {
+     "see": "the drawing from your notes differs",
+     "means": "something is missing in the notes, most often the gaps",
+     "next": "write numbers for the gaps"
+    }
+   ],
+   "safety": "look from a safe place, never from the roadway"
+  }
+ ],
+ "left_out": {
+  "pattern against rhythm": "pattern-and-rhythm-distinction-integration",
+  "pace over pages": "rhythm-and-visual-pacing",
+  "strokes": "rhythm-through-brushwork-and-gestural-mark",
+  "flowing and random rhythm": "some books add them; told, not scored",
+  "whether a regular row is dull": "taste"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://mcgill.ca/web-services/resources/toolkits/digital-design-toolkit/design-principles/rhythm (summary only)"
+ ],
+ "lines": {
+  "kind": "Each dot in the row is one step of empty space. Which rhythm is it?",
+  "kind.r": "Same shape, same gap.",
+  "kind.a": "Two shapes or two gaps take turns in a fixed order.",
+  "kind.p": "The gap changes in one direction, step by step.",
+  "kind.n": "Nothing stays, takes turns or changes steadily.",
+  "kind.w1": "One shape, and a gap of 2 each time.",
+  "kind.w2": "The shape stays; the gaps 1 and 3 take turns.",
+  "kind.w3": "Each gap is 1 wider than the one before.",
+  "kind.w4": "The gaps are 2, 4, 3, 4, 1: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w5": "One shape, and a gap of 2 each time.",
+  "kind.w6": "One circle, two triangles, again and again.",
+  "kind.w7": "Each gap is 2 wider than the one before.",
+  "kind.w8": "The gaps are 4, 2, 1, 2, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w9": "One shape, and a gap of 1 each time.",
+  "kind.w10": "Two squares and one star, again and again.",
+  "kind.w11": "Each gap is 1 narrower than the one before.",
+  "kind.w12": "The gaps are 2, 2, 3, 1, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w13": "One shape, and a gap of 2 each time.",
+  "kind.w14": "Square and triangle take turns.",
+  "kind.w15": "Each gap is 2 wider than the one before.",
+  "kind.w16": "The gaps are 2, 4, 5, 1, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w17": "One shape, and a gap of 2 each time.",
+  "kind.w18": "Two stars and one circle, again and again.",
+  "kind.w19": "Each gap is half as wide as the one before.",
+  "kind.w20": "The gaps are 3, 5, 1, 5, 2: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w21": "One shape, and a gap of 4 each time.",
+  "kind.w22": "One star, two circles, again and again.",
+  "kind.w23": "Each gap is 2 wider than the one before.",
+  "kind.w24": "The gaps are 2, 2, 1, 3, 3: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w25": "One shape, and a gap of 4 each time.",
+  "kind.w26": "Triangle and square take turns.",
+  "kind.w27": "Each gap is 1 wider than the one before.",
+  "kind.w28": "The gaps are 1, 3, 2, 4, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w29": "One shape, and a gap of 3 each time.",
+  "kind.w30": "Two stars and one square, again and again.",
+  "kind.w31": "Each gap is 2 narrower than the one before.",
+  "kind.w32": "The gaps are 2, 3, 3, 5, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w33": "One shape, and a gap of 1 each time.",
+  "kind.w34": "Triangle and star take turns.",
+  "kind.w35": "Each gap is 1 narrower than the one before.",
+  "kind.w36": "The gaps are 5, 3, 2, 3, 1: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w37": "One shape, and a gap of 3 each time.",
+  "kind.w38": "The shape stays; the gaps 1 and 4 take turns.",
+  "kind.w39": "Each gap is twice as wide as the one before.",
+  "kind.w40": "The gaps are 4, 5, 3, 1, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "break.i1": "All but one follow a rule. Which one breaks it?",
+  "break.i1.why": "The rule is: each one is 2 more than the last. In the second place there should be 5.",
+  "break.i2": "All but one follow a rule. Which one breaks it?",
+  "break.i2.why": "The rule is: each one is 3 less than the last. In the fifth place there should be 33.",
+  "break.i3": "All but one follow a rule. Which one breaks it?",
+  "break.i3.why": "The rule is: 14 and 7 take turns. In the sixth place there should be 7.",
+  "break.i4": "All but one follow a rule. Which one breaks it?",
+  "break.i4.why": "The rule is: 9, 2, 4 comes back. In the fourth place there should be 9.",
+  "break.i5": "All but one follow a rule. Which one breaks it?",
+  "break.i5.why": "The rule is: each one is 2 more than the last. In the third place there should be 12.",
+  "break.i6": "All but one follow a rule. Which one breaks it?",
+  "break.i6.why": "The rule is: each one is 6 less than the last. In the fifth place there should be 16.",
+  "break.i7": "All but one follow a rule. Which one breaks it?",
+  "break.i7.why": "The rule is: 14 and 11 take turns. In the fourth place there should be 11.",
+  "break.i8": "All but one follow a rule. Which one breaks it?",
+  "break.i8.why": "The rule is: 3, 9, 11 comes back. In the fourth place there should be 3.",
+  "break.i9": "All but one follow a rule. Which one breaks it?",
+  "break.i9.why": "The rule is: each one is 6 more than the last. In the second place there should be 7.",
+  "break.i10": "All but one follow a rule. Which one breaks it?",
+  "break.i10.why": "The rule is: each one is 2 less than the last. In the second place there should be 56.",
+  "break.i11": "All but one follow a rule. Which one breaks it?",
+  "break.i11.why": "The rule is: 11 and 14 take turns. In the fourth place there should be 14.",
+  "break.i12": "All but one follow a rule. Which one breaks it?",
+  "break.i12.why": "The rule is: 3, 3, 8 comes back. In the seventh place there should be 3.",
+  "break.i13": "All but one follow a rule. Which one breaks it?",
+  "break.i13.why": "The rule is: each one is 3 more than the last. In the fifth place there should be 14.",
+  "break.i14": "All but one follow a rule. Which one breaks it?",
+  "break.i14.why": "The rule is: each one is 2 less than the last. In the fifth place there should be 39.",
+  "break.i15": "All but one follow a rule. Which one breaks it?",
+  "break.i15.why": "The rule is: 12 and 6 take turns. In the third place there should be 12.",
+  "break.i16": "All but one follow a rule. Which one breaks it?",
+  "break.i16.why": "The rule is: 11, 5, 6 comes back. In the third place there should be 6.",
+  "break.i17": "All but one follow a rule. Which one breaks it?",
+  "break.i17.why": "The rule is: each one is 4 more than the last. In the second place there should be 5.",
+  "break.i18": "All but one follow a rule. Which one breaks it?",
+  "break.i18.why": "The rule is: each one is 5 less than the last. In the third place there should be 46.",
+  "break.i19": "All but one follow a rule. Which one breaks it?",
+  "break.i19.why": "The rule is: 7 and 14 take turns. In the second place there should be 14.",
+  "break.i20": "All but one follow a rule. Which one breaks it?",
+  "break.i20.why": "The rule is: 9, 9, 10 comes back. In the fourth place there should be 9.",
+  "break.i21": "All but one follow a rule. Which one breaks it?",
+  "break.i21.why": "The rule is: each one is 5 more than the last. In the third place there should be 19.",
+  "break.i22": "All but one follow a rule. Which one breaks it?",
+  "break.i22.why": "The rule is: each one is 2 less than the last. In the fifth place there should be 36.",
+  "break.i23": "All but one follow a rule. Which one breaks it?",
+  "break.i23.why": "The rule is: 9 and 5 take turns. In the fifth place there should be 9.",
+  "break.i24": "All but one follow a rule. Which one breaks it?",
+  "break.i24.why": "The rule is: 11, 11, 10 comes back. In the third place there should be 10.",
+  "break.i25": "All but one follow a rule. Which one breaks it?",
+  "break.i25.why": "The rule is: each one is 5 more than the last. In the third place there should be 12.",
+  "break.i26": "All but one follow a rule. Which one breaks it?",
+  "break.i26.why": "The rule is: each one is 4 less than the last. In the second place there should be 26.",
+  "break.i27": "All but one follow a rule. Which one breaks it?",
+  "break.i27.why": "The rule is: 10 and 4 take turns. In the first place there should be 10.",
+  "break.i28": "All but one follow a rule. Which one breaks it?",
+  "break.i28.why": "The rule is: 5, 5, 6 comes back. In the ninth place there should be 6.",
+  "break.i29": "All but one follow a rule. Which one breaks it?",
+  "break.i29.why": "The rule is: each one is 2 more than the last. In the second place there should be 6.",
+  "break.i30": "All but one follow a rule. Which one breaks it?",
+  "break.i30.why": "The rule is: each one is 5 less than the last. In the second place there should be 30.",
+  "break.i31": "All but one follow a rule. Which one breaks it?",
+  "break.i31.why": "The rule is: 4 and 11 take turns. In the sixth place there should be 11.",
+  "break.i32": "All but one follow a rule. Which one breaks it?",
+  "break.i32.why": "The rule is: 6, 6, 10 comes back. In the first place there should be 6.",
+  "break.i33": "All but one follow a rule. Which one breaks it?",
+  "break.i33.why": "The rule is: each one is 4 more than the last. In the second place there should be 6.",
+  "break.i34": "All but one follow a rule. Which one breaks it?",
+  "break.i34.why": "The rule is: each one is 3 less than the last. In the fourth place there should be 39.",
+  "break.i35": "All but one follow a rule. Which one breaks it?",
+  "break.i35.why": "The rule is: 9 and 3 take turns. In the fifth place there should be 9.",
+  "break.i36": "All but one follow a rule. Which one breaks it?",
+  "break.i36.why": "The rule is: 11, 10, 5 comes back. In the ninth place there should be 5.",
+  "break.i37": "All but one follow a rule. Which one breaks it?",
+  "break.i37.why": "The rule is: each one is 3 more than the last. In the fourth place there should be 12.",
+  "break.i38": "All but one follow a rule. Which one breaks it?",
+  "break.i38.why": "The rule is: each one is 3 less than the last. In the third place there should be 39.",
+  "break.i39": "All but one follow a rule. Which one breaks it?",
+  "break.i39.why": "The rule is: 5 and 6 take turns. In the second place there should be 6.",
+  "break.i40": "All but one follow a rule. Which one breaks it?",
+  "break.i40.why": "The rule is: 3, 3, 9 comes back. In the fifth place there should be 3."
+ }
+}

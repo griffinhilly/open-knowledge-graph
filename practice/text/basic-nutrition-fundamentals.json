@@ -25,6 +25,14 @@
   "one-story-as-proof": {
    "means": "One person’s story may have stuck and felt like proof.",
    "next": "Ask how many people were compared, and with whom."
+  },
+  "distrusts-every-food-claim": {
+   "means": "You may have learned to distrust claims about food. This one can be checked.",
+   "next": "Ask how somebody could check it."
+  },
+  "hears-an-ad-in-strong-words": {
+   "means": "Strong words can sound like an ad. This one praises or blames.",
+   "next": "Ask whether it sells something, or judges a food or a person."
   }
  },
  "tasks": {

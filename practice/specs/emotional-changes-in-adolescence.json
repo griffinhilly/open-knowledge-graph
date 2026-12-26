@@ -1,0 +1,787 @@
+{
+ "topic": "emotional-changes-in-adolescence",
+ "learner": "self",
+ "understand": {
+  "many": "feelings in these years come from several things together: body, sleep, people, school, what one lives through; hormones are only one part",
+  "brain": "the brain keeps maturing into the mid to late twenties; the front part, for planning and weighing, is among the last",
+  "people": "friends and what they think become more important; that can lead to risks and to good things",
+  "swing": "a study followed 474 Dutch young people from 13 to 18: moods changed most from day to day at the start and became steadier; worry was the exception",
+  "differ": "it is not the same for all: some have strong ups and downs, many do not; both are ordinary",
+  "sleep": "in the teen years sleepiness comes later in the evening; too little sleep makes attention and self-control harder",
+  "real": "a feeling is not “just hormones”: it often has a reason that counts",
+  "help": "weeks of low mood, or feelings that keep you from school, sleep, food or friends: tell a grown-up and a doctor; you need not wait that long"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "finds the reason that a text gives for a feeling"
+  },
+  "when": {
+   "claim": "transfer",
+   "does": "tells an ordinary up and down from a reason to get help soon or now"
+  },
+  "swing": {
+   "claim": "explain",
+   "does": "works out how much moods change from day to day and what an average hides"
+  },
+  "picture": {
+   "claim": "explain",
+   "does": "tests a popular saying about teenagers against facts"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "blames-the-hormones": {
+   "looks": "puts it down to hormones or growing up, though the text names another reason",
+   "suggests": "one hears it often",
+   "next": "look for the reason in the sentence itself"
+  },
+  "overlooks-the-body": {
+   "looks": "overlooks sleep, hunger or illness",
+   "suggests": "the body is easily forgotten",
+   "next": "ask: what did this body have or lack that day?"
+  },
+  "shrugs-it-off": {
+   "looks": "takes something serious for an ordinary mood",
+   "suggests": "may have heard: they are all like that",
+   "next": "ask: how long, and what does it keep the person from?"
+  },
+  "waits-with-an-emergency": {
+   "looks": "puts off what cannot wait",
+   "suggests": "may be afraid of making too much of it",
+   "next": "with thoughts of dying, wounds or danger: help now"
+  },
+  "worries-too-soon": {
+   "looks": "takes an ordinary up and down for something serious",
+   "suggests": "asking is never wrong",
+   "next": "ask: did it pass, and is life going on?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-reason-is-named",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cause",
+    "groups": {
+     "b": "the body: sleep, food, illness, hormones",
+     "p": "something between people",
+     "t": "a thought about it"
+    },
+    "items": [
+     {
+      "t": "After four hours of sleep Mina snaps at everybody.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "Since the fever Dario has been tearful.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "Before her period Ines feels low, and two days later it is gone.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "He has skipped lunch, and now the fly on the wall makes him furious.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "The new medicine makes her restless, says the doctor.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "After an hour in the sun without water he is grumpy.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "Her tooth has been hurting since morning, and she cannot bear noise.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "After the long flight he laughs and cries at the same time.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "Too much cola in the evening: his heart races, and he lies awake.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "With hay fever Mina cannot concentrate and gets impatient.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "His hormones are changing in puberty; the doctor names this as one reason for his moods.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "She has been ill for weeks and is tired of everything.",
+      "g": "b",
+      "e": {
+       "p": "overlooks-the-body",
+       "t": "overlooks-the-body"
+      }
+     },
+     {
+      "t": "Dario’s best friend has moved away. He cries every evening.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "Ines was laughed at in the chat, and she trembles with anger.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "Mina’s parents are separating. She is sad and cross with both.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "He was chosen by the others as captain, and he beams all day.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "Nobody saved her a seat. Her throat gets tight.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "His grandmother has died, and he feels empty.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "She is in love, and he has smiled at her.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "His father shouts every evening. He is afraid.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The teacher praised her in front of all, and she glows.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "They have shut him out of the group. He is furious.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "Her brother has come home after a year. She cannot stop laughing.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "A stranger called something after her. She is still scared.",
+      "g": "p",
+      "e": {
+       "b": "blames-the-hormones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Everybody will stare at me,” thinks Mina, and her stomach hurts.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "Dario pictures how the test goes wrong, and gets hot.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“Perhaps I will be chosen!” Ines cannot sit still.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "She compares herself with a film star and feels small.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“I should be able to do this by now.” He is ashamed.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "He thinks of the long summer and hums.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“What if nobody comes to my party?” She feels sick.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“I did it on my own!” He is bursting with pride.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "She goes over the mistake once more, and blushes though she is alone.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“It is unfair,” he thinks when he reads the rule, and gets angry.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "“They are surely talking about me,” she thinks, and wants to go home.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     },
+     {
+      "t": "He remembers his dog and has to smile.",
+      "g": "t",
+      "e": {
+       "b": "blames-the-hormones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ordinary-soon-or-now",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "when",
+    "groups": {
+     "o": "an ordinary up and down",
+     "s": "get help this week",
+     "n": "get help now"
+    },
+    "items": [
+     {
+      "t": "Joel is furious at noon and laughs again at four.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Before the match Esra feels sick with nerves; after it all is well.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Tim cries at the end of a film.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Nele wants to be alone for an afternoon.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Since Monday Joel has had a crush, and he forgets half of everything.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Esra is cross with her mother because of the curfew.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Tim was ashamed of a slip of the tongue. The next day he tells it as a joke.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Nele is sad for some days after moving, and she goes to dance class.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Joel is bored on Sunday and grumbles.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Esra cannot fall asleep the night before the trip.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      }
+     },
+     {
+      "t": "Tim hardly has ups and downs and wonders if that is normal.",
+      "g": "o",
+      "e": {
+       "s": "worries-too-soon",
+       "n": "worries-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "For three weeks nothing has given Joel any joy.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Esra has not met her friends for a month and does not know why.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Tim wakes at four every night and broods.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Nele has not been to school for days, out of fear.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Joel eats almost nothing, since he feels ashamed of his body.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Esra gets so angry that she often breaks things, and is afraid of herself.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Tim drinks alcohol in order to feel less.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Nele washes her hands until they bleed, and cannot stop.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Joel has had nightmares every night for a month and dreads going to bed.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Esra has been grieving for months and gets nothing done.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tim gets fits of fear in the bus and has given up riding it.",
+      "g": "s",
+      "e": {
+       "o": "shrugs-it-off"
+      }
+     },
+     {
+      "t": "Nele writes: “Tomorrow I will not be here any more.”",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Joel has cut himself on purpose.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Esra thinks of ending her life.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Tim has taken too many tablets.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Nele hears a voice telling her to hurt herself.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Joel has run away from home because he is hit, and it is night.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Esra gives away her favorite things and says goodbye.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Tim writes to a friend: “I cannot bear it one more minute.”",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Nele says that she does not want to live and has a plan.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Joel is so confused that he does not know where he is.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Somebody threatens Esra with a knife.",
+      "g": "n",
+      "e": {
+       "o": "shrugs-it-off",
+       "s": "waits-with-an-emergency"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-average-different-weeks",
+   "can": "swing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "5 6 5 4 5 6 4",
+      "b": "8 2 9 1 8 3 4",
+      "r": "average 5 in both; changes A: 7 in all, about 1.2 a day; B: 34 in all, about 5.7 a day"
+     },
+     {
+      "a": "6 6 5 6 7 6 6",
+      "b": "9 4 8 3 9 2 7",
+      "r": "average 6 in both; changes A: 4 in all, about 0.7 a day; B: 32 in all, about 5.3 a day"
+     },
+     {
+      "a": "4 3 4 5 4 4 4",
+      "b": "1 7 2 6 1 8 3",
+      "r": "average 4 in both; changes A: 4 in all, about 0.7 a day; B: 32 in all, about 5.3 a day"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "two invented people note their mood for seven days, 0 very low, 10 very good | A: {a} | B: {b}",
+   "ask": "guess first: who has the better week? | work out the average of each | now write down the change from each day to the next, without a sign; there are six; add them and divide by six | compare: {r} | draw both as lines | write one sentence that is true for both, and one that is true only for B | in a study the changes became smaller on average between 13 and 18: what does that say about one single person? | last: what can no number here tell you?",
+   "watch": [
+    {
+     "see": "you say: “The average is the same and the week is quite different”",
+     "means": "that is why researchers count the changes too",
+     "next": "invent a third week with the same average"
+    },
+    {
+     "see": "you think that B is ill",
+     "means": "numbers alone do not show that",
+     "next": "ask what happened on the low days, and whether life goes on"
+    },
+    {
+     "see": "you divided by seven",
+     "means": "there are seven days and only six steps between them",
+     "next": "draw the days as posts and count the gaps"
+    },
+    {
+     "see": "you know weeks like B’s",
+     "means": "many people do; for most they get fewer",
+     "next": "if it is hard to bear or goes on for weeks: tell a grown-up you trust; ask a doctor or counselor"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented numbers; nobody has to write down their own mood"
+  },
+  {
+   "id": "what-does-the-picture-leave-out",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“A teenager’s brain is an engine without brakes.”",
+      "f": "the front part of the brain goes on maturing into the twenties; but it works already: people of 13 plan, wait and weigh every day",
+      "g": "“The brakes are there; they are still being tuned”"
+     },
+     {
+      "c": "“It is just the hormones.”",
+      "f": "hormones are one part; sleep, people, school and what happens are others; reviews call the proof for hormones as the cause weak",
+      "g": "“Hormones may turn the volume up; the song comes from life”"
+     },
+     {
+      "c": "“All teenagers are moody.”",
+      "f": "in one study most became steadier from 13 to 18, about one in eight swung more for a while; many never have big storms",
+      "g": "“Some have storms, many do not, and for most it calms down”"
+     },
+     {
+      "c": "“That will pass, wait and see.”",
+      "f": "ordinary moods do; some illnesses, such as depression, often begin in these years, and help early does good",
+      "g": "“If it lasts for weeks or keeps you from living: ask”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a saying: {c}",
+   "ask": "what is right about it? | what does it leave out? | facts: {f} | whom does the saying help, and whom does it hurt? | make a better picture for it | one way: {g} | last: how would you answer somebody who says this to you when you are really sad?",
+   "watch": [
+    {
+     "see": "your picture has both sides in it",
+     "means": "then it is a tool and no label",
+     "next": "look for the place where your picture fails too"
+    },
+    {
+     "see": "you throw the saying out altogether",
+     "means": "there is mostly a true part in it",
+     "next": "write the true part in one sentence"
+    },
+    {
+     "see": "somebody has answered your trouble with such a saying",
+     "means": "that hurts, and your trouble is real all the same",
+     "next": "tell somebody else, and begin with: “It has gone on for weeks”"
+    },
+    {
+     "see": "your fear or sadness comes from somebody who hurts you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "writing a diary of one’s own feelings": "self-reflection-and-journaling has it, of one’s own free will",
+  "bodily changes": "puberty-basics has them"
+ },
+ "sources": [
+  "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know",
+  "https://www.nimh.nih.gov/health/topics/child-and-adolescent-mental-health",
+  "https://www.psypost.org/most-teen-mood-swings-decline-with-age/",
+  "https://research.tilburguniversity.edu/en/publications/most-fare-well-but-some-do-not-distinct-profiles-of-mood-variabil/ (summary only: 88 and 12 percent)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4539143 (summary only, with other reviews: evidence on hormones weak)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "cause": "an invented person has a strong feeling. which reason does the text give?",
+  "cause.b": "the text names something in the body",
+  "cause.p": "the text names something that others did, or that happened with them",
+  "cause.t": "the text names what the person thinks or expects",
+  "cause.w1": "the text names something that others did, or that happened with them | that is not a mood; it has to stop; tell a grown-up you trust",
+  "cause.w2": "the text names something that others did, or that happened with them | it is not her fault, and she can tell a grown-up",
+  "when": "an invented young person. what fits?",
+  "when.o": "it passes, and life goes on; talking about it is still allowed",
+  "when.s": "it goes on for long or keeps the person from something; tell a grown-up you trust and ask a doctor, nurse or counselor",
+  "when.n": "it cannot wait: 911 if there is danger; call or text 988 in the US, day or night; go to a grown-up at once",
+  "when.w1": "it passes, and life goes on; talking about it is still allowed | it is; not everybody has storms",
+  "when.w2": "it goes on for long or keeps the person from something; tell a grown-up you trust and ask a doctor, nurse or counselor | a doctor should know that soon; if he faints or is very weak: now",
+  "when.w3": "it goes on for long or keeps the person from something; tell a grown-up you trust and ask a doctor, nurse or counselor | grief has no deadline; help makes it easier to carry",
+  "when.w4": "it cannot wait: 911 if there is danger; call or text 988 in the US, day or night; go to a grown-up at once | 911 or Poison Help 1-800-222-1222 at once, also if he feels fine",
+  "when.w5": "it cannot wait: 911 if there is danger; call or text 988 in the US, day or night; go to a grown-up at once | 911; it is not his fault",
+  "when.w6": "it cannot wait: 911 if there is danger; call or text 988 in the US, day or night; go to a grown-up at once | you need not judge how serious it is; tell a grown-up now"
+ }
+}

@@ -13,6 +13,14 @@
   "misses-the-mirror": {
    "means": "Your child may be going too fast.",
    "next": "Say, \"Fold it in your mind. Which part lands on which?\""
+  },
+  "looks-for-sides-only": {
+   "means": "Your child may be looking for two sides only.",
+   "next": "Put a finger on the middle and ask, \"What happens when you go around it?\""
+  },
+  "takes-the-gap-for-a-middle": {
+   "means": "Your child may take the space between the things for a middle point.",
+   "next": "Ask, \"Do the parts go all the way around, or do they stand on two sides?\""
   }
  },
  "tasks": {

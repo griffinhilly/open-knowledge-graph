@@ -37,6 +37,14 @@
   "does-not-see-none": {
    "means": "Your child may have lost the word \"none\".",
    "next": "Count how many fit. Zero is what \"none\" says."
+  },
+  "expects-an-exception": {
+   "means": "Your child may expect a trick, or may have lost the word \"all\".",
+   "next": "Check them one by one. Ask, \"Is there one that does not fit?\""
+  },
+  "at-least-one-is-new": {
+   "means": "Your child may not know yet what \"at least one\" asks for.",
+   "next": "Look for a single one. Ask, \"Is there one?\""
   }
  },
  "tasks": {

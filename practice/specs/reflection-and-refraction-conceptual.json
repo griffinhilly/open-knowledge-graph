@@ -68,6 +68,11 @@
    "looks": "chooses straight on",
    "suggests": "may miss the slant or the change of speed",
    "next": "is it at a slant, and are the two speeds different?"
+  },
+  "bends-without-cause": {
+   "looks": "bends a path that goes straight on",
+   "suggests": "may think that a new material always bends the path",
+   "next": "ask two things: does it meet at a slant, and do the speeds differ? It bends only if both are so"
   }
  },
  "tasks": [
@@ -469,8 +474,8 @@
       "t": "light from air (300) falls straight down on water (225)",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r17"
      },
@@ -478,8 +483,8 @@
       "t": "light at a slant from water (225) into a clear jelly, also 225",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r18"
      },
@@ -487,8 +492,8 @@
       "t": "sea waves come from deep water head-on to an edge where it gets shallow",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r19"
      },
@@ -496,8 +501,8 @@
       "t": "an angle of incidence of 0°, whatever the two materials are",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r20"
      },
@@ -505,8 +510,8 @@
       "t": "a wave of 6 m/s meets, at a slant, a part where it also goes 6 m/s",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r21"
      },
@@ -514,8 +519,8 @@
       "t": "a glass rod in an oil in which light is just as fast; the ray comes at a slant",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r22"
      },
@@ -523,8 +528,8 @@
       "t": "light runs at a slant to the walls inside one and the same block of glass",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r23"
      },
@@ -532,8 +537,8 @@
       "t": "you look straight down along a straw that stands upright in water",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r24"
      },
@@ -577,8 +582,8 @@
       "t": "a wave drops from 5 m/s to 3 m/s at an edge that it meets head-on",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r29"
      },
@@ -586,8 +591,8 @@
       "t": "light from glass (200) straight out through the pane into air (300), along the normal",
       "g": "s",
       "e": {
-       "t": "bends-too-far-in",
-       "a": "bends-too-far-out"
+       "t": "bends-without-cause",
+       "a": "bends-without-cause"
       },
       "w": "r30"
      }

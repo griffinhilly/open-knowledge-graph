@@ -1,0 +1,764 @@
+{
+ "topic": "understanding-consent",
+ "learner": "self",
+ "understand": {
+  "what": "consent: a free yes to one particular thing, by somebody who knows what it is about",
+  "four": "it has to be free, about this one thing, and it can be taken back at any time",
+  "silence": "silence, freezing, a turned head are not a yes; nobody has to say no loudly",
+  "pressure": "a yes out of fear, after begging, for a present or while drunk or asleep does not count",
+  "things": "it counts for touch, pictures, secrets and things",
+  "grown": "no one under age can agree to sexual touch or pictures with a grown-up or somebody much older: the older one does wrong, always, also if there was a yes, a present or a good feeling",
+  "law": "the law sets an age for sexual acts, and it differs from state to state; sexual pictures of anybody under 18 are against the law",
+  "care": "sometimes somebody has to act without a yes, for example to pull you away from a car; a doctor explains, asks, and you may have somebody with you",
+  "asker": "the one who asks makes sure; a no needs no reason"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "tells a free yes, a no and a yes under pressure apart"
+  },
+  "reach": {
+   "claim": "transfer",
+   "does": "tells how far a yes goes and when it ends"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks clearly and takes a no without making it hard"
+  },
+  "flaw": {
+   "claim": "explain",
+   "does": "finds the wrong step in an argument about a yes"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-silence-for-yes": {
+   "looks": "takes silence or freezing for a yes",
+   "suggests": "many people learned it that way",
+   "next": "ask: what has this person said or shown that is a yes?"
+  },
+  "takes-pressed-for-free": {
+   "looks": "takes a yes under pressure for a free one",
+   "suggests": "the word yes was said, after all",
+   "next": "ask: what would have happened after a no?"
+  },
+  "stretches-the-yes": {
+   "looks": "stretches a yes to other things or to later",
+   "suggests": "the first yes was real",
+   "next": "ask: exactly what was the yes about?"
+  },
+  "forgets-it-can-end": {
+   "looks": "overlooks that the yes has been taken back",
+   "suggests": "a change of mind comes quietly at times",
+   "next": "look at the last thing that the person said or did"
+  }
+ },
+ "tasks": [
+  {
+   "id": "free-yes-no-or-pressed",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hear",
+    "groups": {
+     "y": "a free yes",
+     "n": "a no, or no yes yet",
+     "p": "a yes that does not count"
+    },
+    "items": [
+     {
+      "t": "“Hug?” – “Oh yes, come here!”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I try your bike?” – “Sure, until six.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Shall I fix your collar?” – She nods and turns to him.",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Can I post this one?” – “Yes, I like that picture.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I tell Mom?” – “Yes, please do it for me.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Hold hands?” – He laughs and takes her hand.",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I sit here?” – “Of course.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Shall I braid your hair?” – “Yes, but not tight.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Can I read your story?” – “Gladly. Tell me what you think.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Do you want to wrestle?” – “Yes! Whoever says stop, stops.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Can I borrow the blue pen?” – She slides it over, smiling.",
+      "g": "y",
+      "e": {
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Hug?” – She takes a step back.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I try your bike?” – “Hm ... I do not know.”",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Can I post this one?” – He does not answer.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Give me a kiss!” – The boy stiffens and says nothing.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“May I look at your phone?” – “Maybe later.”",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Shall I tickle you?” – He pulls his arm away.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Can I tell the others?” – “I would rather you did not.”",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I touch your hair?” – She turns her head aside.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Can I have your jacket?” – “I am cold myself.”",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Come on, sit on my lap.” – “I want to stand.”",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“May I come in?” – No sound from the room.",
+      "g": "n",
+      "e": {
+       "y": "takes-silence-for-yes",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "“Then I will tell all.” – “Fine, take the picture.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "He has asked nine times. – “All right, so that you stop.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“I bought you a present, so ...” – “Okay ...”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“If you were my friend, you would.” – “Well, yes.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "He is much older and drives her home. “A kiss?” – She says yes quietly.",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "She is half asleep. – “Mm, yes.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The coach: “Only between us two.” – “Okay.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Three stand around him. – “Yes, you can have it.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Do not spoil the evening for everybody!” – “Then yes.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“You said yes yesterday!” – “Okay, okay.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“Otherwise I will hurt myself.” – “Then stay.”",
+      "g": "p",
+      "e": {
+       "y": "takes-pressed-for-free",
+       "n": "wrong-group"
+      },
+      "w": "w7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-does-the-yes-go",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reach",
+    "groups": {
+     "i": "yes, it is covered",
+     "o": "no, that goes further",
+     "x": "no, the yes has ended"
+    },
+    "items": [
+     {
+      "t": "“Take my bike until six.” He brings it back at half past five.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“You may tell Mom.” She tells Mom, and nobody else.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Post it in our class chat.” It is only in the class chat.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Eat as many grapes as you want.” He eats all of them.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Wrestle, but no hair pulling.” They wrestle, and hands stay off the hair.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“You may read page one.” She stops at the end of page one.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Braid my hair.” He braids it.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Wake me at seven.” She shakes his shoulder at seven.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Use my paints, just wash the brushes.” The brushes are clean.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“A hug, but a short one.” It is a short one.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“You can wear my jacket today.” She wears it to school that day.",
+      "g": "i",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "“Take my bike.” He lends it to his cousin.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“You may see the photo.” She sends it on.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“A hug is fine.” He kisses her.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“You may tell Mom.” Then the aunts know it as well.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“Read the message from Ben.” She scrolls on to the others.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“Film me while I sing.” He films her as she cries afterward.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“You can use my computer for homework.” He opens her diary.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“Tickle my feet.” He goes on to the belly.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“Borrow the pen.” He keeps it for good.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "“I sent it to you alone.” He shows it round on the bus.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Yes, I will come to the movies.” He says that now she owes him a kiss.",
+      "g": "o",
+      "e": {
+       "i": "stretches-the-yes"
+      }
+     },
+     {
+      "t": "They wrestle. “Stop!” she shouts, laughing.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“I have thought it over. Please delete the photo.”",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "He holds her hand. She pulls it back.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "“I would like my book back now, please.”",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "In the middle of the hug she lets her arms drop.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "“Yesterday it was all right for me. Today it is not.”",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "“Please do not film any longer.”",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "He has gone stiff while she braids his hair.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“That is enough,” he says after the third tickle.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "“I said you could tell them. I do not want that now.”",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     },
+     {
+      "t": "“I want to go home,” she says at the party.",
+      "g": "x",
+      "e": {
+       "i": "forgets-it-can-end",
+       "o": "forgets-it-can-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-and-take-the-answer",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "putting up a photo with a friend in it",
+      "n": "“Is it okay if I post this one? If not, I will leave it.” – “Rather not.” – “All right, it stays here.”"
+     },
+     {
+      "w": "hugging somebody who is sad",
+      "n": "“Would a hug help, or should I just sit here?” – “Just sit.” – “I am here.”"
+     },
+     {
+      "w": "borrowing a bike",
+      "n": "“May I borrow your bike until five?” – “I need it.” – “No problem.”"
+     },
+     {
+      "w": "telling others what a friend has told you",
+      "n": "“May I tell Lena?” – “No.” – “Then I will not.” (one exception: somebody is being hurt or in danger; then a grown-up has to know)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what it is about: {w}",
+   "ask": "write a question that makes a no easy | write the no as somebody would really say it: short, vague, or without words | now write the hardest part: the answer to the no, in one sentence, with no pleading and no pouting | one way: {n} | which words would turn the question into pressure? | last: with a partner you may speak the lines aloud; nobody touches anybody for this",
+   "watch": [
+    {
+     "see": "your answer to the no is short and friendly",
+     "means": "then the other one can go on saying what is true",
+     "next": "try it with a no that disappoints you a lot"
+    },
+    {
+     "see": "you wrote: “But why?”",
+     "means": "it may be real interest, and it makes the other one defend themselves",
+     "next": "drop it; a no needs no reason"
+    },
+    {
+     "see": "you find asking embarrassing",
+     "means": "many people do at first",
+     "next": "find words that sound like you: “Okay with you?”"
+    },
+    {
+     "see": "you once went over a no",
+     "means": "many people learn it late; it can still be put right",
+     "next": "stop, say what you did, without a “but”; if you are not sure what to do now, ask a grown-up you trust"
+    }
+   ],
+   "safety": "only words; nobody has to touch or be touched, and nobody has to tell about themselves"
+  },
+  {
+   "id": "why-this-yes-does-not-count",
+   "can": "flaw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "She did not say no. So she agreed.",
+      "f": "the second step: silence can be fear or freezing; what is needed is a yes"
+     },
+     {
+      "a": "He said yes yesterday. Yes is yes. So it holds today.",
+      "f": "the second step: a yes is for one time and one thing and can be taken back"
+     },
+     {
+      "a": "She sent the picture herself. So he may show it.",
+      "f": "she agreed to one person seeing it, not to all; whoever passes it on does wrong, and it can be against the law"
+     },
+     {
+      "a": "The trainer is nice, and the boy said yes. So it is all right.",
+      "f": "no: a grown-up, or anybody much older, may never touch a young person in a sexual way or ask for such pictures; no yes changes that; it is never the boy’s fault"
+     },
+     {
+      "a": "We are a couple. Couples kiss. So I need not ask.",
+      "f": "the last step: a couple also consists of two people who may say no each time"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an argument in steps: “{a}”",
+   "ask": "number the steps | which one is wrong? find a case that breaks it | one answer: {f} | write the argument again so that it is right | last: whom does the wrong argument serve?",
+   "watch": [
+    {
+     "see": "you broke one exact step with a case",
+     "means": "that is stronger than: “That is mean”",
+     "next": "look for the same step in a film or a song"
+    },
+    {
+     "see": "you look for the fault in the one who said yes or nothing",
+     "means": "that is common, and it hits the wrong person",
+     "next": "ask who had the duty to make sure"
+    },
+    {
+     "see": "one of these sentences was used on you",
+     "means": "you did not have to see through it at that moment, and it is not your fault",
+     "next": "if it is about pictures: send nothing more; it is not your fault, also if you have sent one; tell a grown-up you trust; 1-800-843-5678, day and night, or report.cybertip.org; takeitdown.ncmec.org helps to take them down, free, and you need not give your name | in every case tell a grown-up you trust; Childhelp 1-800-422-4453, call day or night, or text GO"
+    },
+    {
+     "see": "somebody has touched you against your will, or a grown-up or somebody much older has touched you in a sexual way, also if you said yes",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases; the law differs from place to place, so this page gives no ages for it"
+  }
+ ],
+ "left_out": {
+  "sexual details": "none, on purpose",
+  "the age in each state": "differs and changes; a doctor, nurse or counselor can say"
+ },
+ "sources": [
+  "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.teaching-older-children-and-teens-about-consent.acm2222",
+  "https://takeitdown.ncmec.org/",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/",
+  "https://www.healthychildren.org/english/ages-stages/teen/dating-sex/pages/helping-teens-resist-sexual-pressure.aspx (summary only)",
+  "https://rainn.org/articles/what-is-consent (page refused the fetch; not read)",
+  "1-800-843-5678: from the finished specs, not opened again; sexual pictures under 18 against US law: from memory",
+  "https://report.cybertip.org/ (opened Dec 25, 2026: 1-800-843-5678, 24 hours)"
+ ],
+ "lines": {
+  "hear": "invented people. what has the second person given?",
+  "hear.y": "the person could have said no, and wants it",
+  "hear.n": "there is no clear yes, so it does not happen; nobody has to explain a no",
+  "hear.p": "it was got by fear, begging, a present or while the person could not decide",
+  "hear.w1": "the person could have said no, and wants it | a yes with a limit; the limit counts too",
+  "hear.w2": "there is no clear yes, so it does not happen; nobody has to explain a no | no answer is no yes",
+  "hear.w3": "there is no clear yes, so it does not happen; nobody has to explain a no | freezing is a common reaction; it is not a yes",
+  "hear.w4": "it was got by fear, begging, a present or while the person could not decide | she cannot simply leave; it is his fault, not hers",
+  "hear.w5": "it was got by fear, begging, a present or while the person could not decide | who sleeps or is drunk cannot agree",
+  "hear.w6": "it was got by fear, begging, a present or while the person could not decide | a grown-up who wants touch or pictures to be kept secret does wrong, always; it is not the young person’s fault",
+  "hear.w7": "it was got by fear, begging, a present or while the person could not decide | it is a threat, even if it is meant; a grown-up has to help; 988 by call or text",
+  "reach": "there was a free yes. does it cover what happens next?",
+  "reach.i": "this is exactly what the yes was about",
+  "reach.o": "the yes was about something else or something smaller; a new question is needed",
+  "reach.x": "the person has taken it back; from that moment on it stops, with no reason needed",
+  "reach.w1": "the yes was about something else or something smaller; a new question is needed | a yes to one touch is no yes to another",
+  "reach.w2": "the yes was about something else or something smaller; a new question is needed | passing on such a picture is wrong and can be against the law; the one who passes it on is to blame",
+  "reach.w3": "the person has taken it back; from that moment on it stops, with no reason needed | a laugh does not cancel a stop",
+  "reach.w4": "the person has taken it back; from that moment on it stops, with no reason needed | when in doubt: stop and ask"
+ }
+}

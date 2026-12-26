@@ -29,6 +29,10 @@
   "wrong-group": {
    "means": "The child may be guessing, or may not know yet what the question means.",
    "next": "Say in your own words what the question asks, then try one easy number."
+  },
+  "sees-a-bad-reason-but-not-why": {
+   "means": "The child may see that the reason is bad, but not why.",
+   "next": "Ask first, \"Is it true of this one?\" Then go through the others."
   }
  },
  "tasks": {

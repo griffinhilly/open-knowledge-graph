@@ -23,8 +23,8 @@
    "next": "Write both as plain numbers."
   },
   "does-not-trade-ten-for-one": {
-   "means": "Your child goes by how many pieces there are, or by the first word. Your child may not trade ten tens for a hundred.",
-   "next": "Ask, \"How many tens make one hundred?\""
+   "means": "Your child may not trade ten ones for a ten, or ten tens for a hundred.",
+   "next": "Ask, \"How many ones make a ten? How many tens make a hundred?\""
   }
  },
  "tasks": {

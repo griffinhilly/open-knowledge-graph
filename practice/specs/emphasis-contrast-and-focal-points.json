@@ -1,0 +1,901 @@
+{
+ "topic": "emphasis-contrast-and-focal-points",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: working on a drawing or painting: raise the focus or quiet the rest, and see whether the lead grows",
+  "lead": "what counts is the lead: contrast at the focus minus the strongest contrast elsewhere",
+  "tools": "edges sharp or soft, detail many or few, tone steps large or small, color strong or dull",
+  "sacrifice": "finishing every part equally takes the lead away; holding back is work, not laziness",
+  "choice": "some pictures want no focus: a pattern, a crowd, a field of marks",
+  "measure": "to check, squint, look from far off, or ask"
+ },
+ "can": {
+  "lead": {
+   "claim": "recognize",
+   "does": "works out whether the lead of the focus grew"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "says whether a change lifts the focus, quiets the rest or gains nothing"
+  },
+  "hold": {
+   "claim": "produce",
+   "does": "draws one thing in two ways with different focus"
+  },
+  "rescue": {
+   "claim": "transfer",
+   "does": "finds three ways to rescue an evenly finished drawing"
+  }
+ },
+ "errors": {
+  "looks-at-the-focus-only": {
+   "looks": "looks only at the focus",
+   "suggests": "forgets that its rivals may have changed too",
+   "next": "work out both differences, then subtract"
+  },
+  "mixes-up-growing-and-shrinking": {
+   "looks": "has the change, but in the wrong direction",
+   "suggests": "may subtract the other way round",
+   "next": "lead = focus minus rival"
+  },
+  "sees-a-change-that-cancels": {
+   "looks": "sees a change although both moved equally",
+   "suggests": "may stop after one number",
+   "next": "did the rival move by the same amount?"
+  },
+  "mixes-up-the-two-ways": {
+   "looks": "mixes up lifting the focus and quieting the rest",
+   "suggests": "both help, but in different places",
+   "next": "where did the pencil or eraser touch the paper?"
+  },
+  "thinks-all-work-helps": {
+   "looks": "thinks that any extra work helps the focus",
+   "suggests": "more work feels like progress",
+   "next": "did the rest get stronger too?"
+  },
+  "overlooks-a-gain": {
+   "looks": "does not see that the focus gained",
+   "suggests": "the focus itself may be unchanged",
+   "next": "compare the focus with its strongest rival, before and after"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-lead-grow",
+   "can": "lead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lead",
+    "groups": {
+     "g": "it grew",
+     "w": "it shrank",
+     "s": "it stayed the same"
+    },
+    "items": [
+     {
+      "t": "Before: focus 8 beside 0, elsewhere at most 8 beside 1\nAfter: focus 9 beside 2, elsewhere at most 1 beside 4",
+      "g": "g",
+      "e": {
+       "w": "looks-at-the-focus-only",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Before: focus 0 beside 8, elsewhere at most 5 beside 6\nAfter: focus 1 beside 6, elsewhere at most 5 beside 8",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Before: focus 0 beside 7, elsewhere at most 8 beside 3\nAfter: focus 8 beside 4, elsewhere at most 0 beside 2",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Before: focus 5 beside 2, elsewhere at most 5 beside 6\nAfter: focus 7 beside 1, elsewhere at most 5 beside 6",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Before: focus 2 beside 9, elsewhere at most 7 beside 4\nAfter: focus 1 beside 9, elsewhere at most 8 beside 0",
+      "g": "w",
+      "e": {
+       "g": "looks-at-the-focus-only",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Before: focus 0 beside 3, elsewhere at most 9 beside 7\nAfter: focus 0 beside 8, elsewhere at most 2 beside 9",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Before: focus 8 beside 3, elsewhere at most 3 beside 7\nAfter: focus 0 beside 7, elsewhere at most 3 beside 7",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Before: focus 1 beside 9, elsewhere at most 1 beside 8\nAfter: focus 2 beside 3, elsewhere at most 6 beside 5",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Before: focus 9 beside 2, elsewhere at most 7 beside 5\nAfter: focus 0 beside 8, elsewhere at most 0 beside 3",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Before: focus 5 beside 8, elsewhere at most 3 beside 4\nAfter: focus 2 beside 8, elsewhere at most 2 beside 5",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Before: focus 1 beside 9, elsewhere at most 2 beside 0\nAfter: focus 1 beside 4, elsewhere at most 1 beside 2",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Before: focus 5 beside 0, elsewhere at most 2 beside 5\nAfter: focus 4 beside 1, elsewhere at most 0 beside 1",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Before: focus 1 beside 8, elsewhere at most 8 beside 2\nAfter: focus 3 beside 8, elsewhere at most 5 beside 4",
+      "g": "g",
+      "e": {
+       "w": "looks-at-the-focus-only",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Before: focus 1 beside 9, elsewhere at most 8 beside 2\nAfter: focus 6 beside 1, elsewhere at most 7 beside 3",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Before: focus 6 beside 2, elsewhere at most 0 beside 2\nAfter: focus 3 beside 0, elsewhere at most 3 beside 2",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Before: focus 2 beside 7, elsewhere at most 3 beside 0\nAfter: focus 8 beside 0, elsewhere at most 7 beside 2",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Before: focus 2 beside 8, elsewhere at most 4 beside 0\nAfter: focus 0 beside 7, elsewhere at most 0 beside 7",
+      "g": "w",
+      "e": {
+       "g": "looks-at-the-focus-only",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Before: focus 6 beside 0, elsewhere at most 2 beside 7\nAfter: focus 8 beside 4, elsewhere at most 3 beside 0",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Before: focus 8 beside 0, elsewhere at most 4 beside 8\nAfter: focus 8 beside 0, elsewhere at most 6 beside 7",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Before: focus 1 beside 7, elsewhere at most 6 beside 1\nAfter: focus 4 beside 2, elsewhere at most 8 beside 6",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Before: focus 9 beside 6, elsewhere at most 2 beside 4\nAfter: focus 1 beside 9, elsewhere at most 9 beside 2",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Before: focus 0 beside 5, elsewhere at most 3 beside 1\nAfter: focus 0 beside 5, elsewhere at most 1 beside 0",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Before: focus 7 beside 1, elsewhere at most 0 beside 1\nAfter: focus 8 beside 5, elsewhere at most 0 beside 1",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Before: focus 7 beside 2, elsewhere at most 4 beside 5\nAfter: focus 3 beside 9, elsewhere at most 3 beside 5",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Before: focus 1 beside 6, elsewhere at most 9 beside 8\nAfter: focus 7 beside 0, elsewhere at most 0 beside 2",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Before: focus 9 beside 4, elsewhere at most 1 beside 2\nAfter: focus 9 beside 4, elsewhere at most 5 beside 8",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Before: focus 7 beside 3, elsewhere at most 5 beside 2\nAfter: focus 0 beside 6, elsewhere at most 7 beside 2",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Before: focus 2 beside 9, elsewhere at most 3 beside 9\nAfter: focus 2 beside 9, elsewhere at most 3 beside 2",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Before: focus 9 beside 4, elsewhere at most 8 beside 5\nAfter: focus 8 beside 6, elsewhere at most 6 beside 7",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Before: focus 6 beside 0, elsewhere at most 3 beside 8\nAfter: focus 1 beside 9, elsewhere at most 7 beside 0",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Before: focus 5 beside 8, elsewhere at most 0 beside 2\nAfter: focus 8 beside 3, elsewhere at most 0 beside 2",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Before: focus 3 beside 8, elsewhere at most 4 beside 2\nAfter: focus 6 beside 3, elsewhere at most 4 beside 2",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Before: focus 9 beside 1, elsewhere at most 2 beside 9\nAfter: focus 4 beside 2, elsewhere at most 6 beside 5",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Before: focus 0 beside 3, elsewhere at most 7 beside 6\nAfter: focus 8 beside 0, elsewhere at most 7 beside 6",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Before: focus 0 beside 5, elsewhere at most 8 beside 9\nAfter: focus 0 beside 5, elsewhere at most 4 beside 1",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Before: focus 9 beside 6, elsewhere at most 8 beside 7\nAfter: focus 8 beside 2, elsewhere at most 6 beside 2",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Before: focus 1 beside 9, elsewhere at most 2 beside 6\nAfter: focus 1 beside 9, elsewhere at most 5 beside 6",
+      "g": "g",
+      "e": {
+       "w": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Before: focus 3 beside 7, elsewhere at most 7 beside 9\nAfter: focus 3 beside 5, elsewhere at most 7 beside 9",
+      "g": "w",
+      "e": {
+       "g": "mixes-up-growing-and-shrinking",
+       "s": "looks-at-the-focus-only"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Before: focus 8 beside 3, elsewhere at most 6 beside 3\nAfter: focus 5 beside 1, elsewhere at most 3 beside 5",
+      "g": "s",
+      "e": {
+       "g": "sees-a-change-that-cancels",
+       "w": "sees-a-change-that-cancels"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift-quiet-or-no-gain",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "act",
+    "groups": {
+     "u": "It lifts the focus itself",
+     "q": "It quiets the rest",
+     "z": "It gains nothing"
+    },
+    "items": [
+     {
+      "t": "Focus: the bird. You darken the sky right behind its white head.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a lit window. You make the wall right around it darker.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the eyes. You leave a tiny white spark in each dark pupil.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a boat. You sharpen its outline with a pointed pencil.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the old hands. You draw the creases there, and only there.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: an apple. You mix a fresher red for it, nothing else.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a gate. You lay thick paint on its bars; the wall stays thin.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the drum. You outline it in ink; the pencil lines around stay.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: one leaf. You draw its veins and leave the other leaves plain.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a lamp. You leave the paper pure white at the flame and add a black wick.",
+      "g": "u",
+      "e": {
+       "q": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the face. You rub the folds of the coat into one soft gray.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the well. You paint a thin veil over the busy houses.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the cat. You rub the black folds of the curtain down to gray.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a rider. You let the far trees run together into one shape.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the cup. You mix some gray into the loud tablecloth.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the dancer. You leave the crowd as a few loose strokes.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the tower. You soften the hard edges of the clouds with a brush.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a letter on the desk. You drop the pattern of the wallpaper.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: a fox. You make the birch trunks grayer, so that they no longer glare.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the bridge. You bring the light and dark of the water closer together.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the bowl. You paint over a bright label in the corner.",
+      "g": "q",
+      "e": {
+       "u": "mixes-up-the-two-ways",
+       "z": "overlooks-a-gain"
+      }
+     },
+     {
+      "t": "Focus: the singer. You go over every line of the drawing with ink.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Focus: a hut. You add tiny leaves to every tree.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Focus: the child. You press harder in all shadows.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      }
+     },
+     {
+      "t": "Focus: a pear. You polish the shine on the jug beside it.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Focus: the horse. You sharpen horse and fence in the same way.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Focus: the moon. You copy the drawing onto larger paper.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      }
+     },
+     {
+      "t": "Focus: a mask. You put a dark frame around the whole sheet.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Focus: the ferry. You draw each wave with a bright edge.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      }
+     },
+     {
+      "t": "Focus: the teapot. You make all colors one step duller.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Focus: the door. You give the roof tiles stronger shadows.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      }
+     },
+     {
+      "t": "Focus: a hand. You draw rings and lace on the sleeve next to it, in dark ink.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Focus: the swan. You erase the swan and the reeds by the same amount.",
+      "g": "z",
+      "e": {
+       "u": "thinks-all-work-helps",
+       "q": "thinks-all-work-helps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-things-other-focus",
+   "can": "hold",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "a cup, a key and an apple or a ball",
+      "a": "the key",
+      "b": "the handle of the cup"
+     },
+     {
+      "z": "a shoe, a book and a pencil",
+      "a": "the laces",
+      "b": "the corner of the book"
+     },
+     {
+      "z": "your own hand and a spoon",
+      "a": "the thumbnail",
+      "b": "the edge of the spoon"
+     },
+     {
+      "z": "a plant, its pot and a glass",
+      "a": "one leaf",
+      "b": "the rim of the glass"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, soft pencil, eraser; set the things up: {z}",
+   "setup": "the things: {z}. Focus on sheet one: {a}. On sheet two: {b}.",
+   "ask": "draw both sheets lightly, with the same outlines | sheet one: at {a} use your darkest dark right beside the white paper, sharp edges and fine detail | everywhere else: no black, no pure white edge, soft lines, few details | sheet two: the same rule, but for {b} | set both upright, step back, and squint: does another part lead? | how many minutes did you give to the focus, how many to the rest? | ask somebody what they notice, or look again tomorrow | without sight: do the same in words: ten exact details for one thing, three for all the others together",
+   "watch": [
+    {
+     "see": "the rest is finished as finely as the focus",
+     "means": "it is hard to stop when it goes well",
+     "next": "rub one part soft again and look what happens"
+    },
+    {
+     "see": "the focus is dark, but not beside something light",
+     "means": "dark in dark has no contrast",
+     "next": "leave a strip of white paper right next to it"
+    },
+    {
+     "see": "the rest looks unfinished",
+     "means": "soft and loose can be a choice",
+     "next": "keep its large shapes right, leave out the small ones"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rescue-an-even-drawing",
+   "can": "rescue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a room where chair, lamp, carpet and dog are all drawn with the same care",
+      "f": "the dog"
+     },
+     {
+      "d": "a street where every window and every stone has its outline",
+      "f": "the open door"
+     },
+     {
+      "d": "a portrait where face, hair, collar and wall have the same tones",
+      "f": "the mouth"
+     },
+     {
+      "d": "a tree where each leaf is drawn",
+      "f": "one bird in it"
+     }
+    ]
+   },
+   "materials": "paper, pencil, eraser; if you like, an old drawing of your own",
+   "setup": "the drawing: {d}. The focus should be {f}.",
+   "ask": "sketch it small, or take a copy of an old drawing that has the same trouble | rescue one: touch only {f} | rescue two: do not touch {f}, touch only the rest | rescue three: some of both | which one kept more of what you liked? which one took less work? | write the rule that all three follow, with the words difference and rest | then a question: name a picture that should have no focus at all, and say why",
+   "watch": [
+    {
+     "see": "rescue one is not enough",
+     "means": "the rivals are too strong already",
+     "next": "quiet the strongest rival first"
+    },
+    {
+     "see": "you do not want to rub out good work",
+     "means": "nobody does",
+     "next": "try it on a copy, or lay thin paper over that part"
+    },
+    {
+     "see": "no picture without focus comes to mind",
+     "means": "think of patterns, crowds, rain, starry skies",
+     "next": "ask what would be lost if one drop were the star"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ranks on a page": "emphasis-focal-point-and-hierarchy",
+  "the odd one out": "contrast-and-focal-emphasis",
+  "where in the frame": "compositional-blocking-and-thumbnails",
+  "that value beats every other tool": "taken off the page: often taught, no source found that ranks them"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7963460/fullTextXML",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ],
+ "lines": {
+  "lead": "Tones from 0 white to 9 black. Contrast is the difference of the two tones. Lead means contrast at the focus minus the strongest contrast elsewhere. What happened to the lead?",
+  "lead.g": "The focus is now farther ahead of the rest.",
+  "lead.w": "The rest has come closer to the focus.",
+  "lead.s": "Both changed by the same amount.",
+  "lead.w1": "Before: 8 minus 7, a lead of 1. After: 7 minus 3, a lead of 4.",
+  "lead.w2": "Before: 8 minus 1, a lead of 7. After: 5 minus 3, a lead of 2.",
+  "lead.w3": "Before: 7 minus 5, a lead of 2. After: 4 minus 2, a lead of 2.",
+  "lead.w4": "Before: 3 minus 1, a lead of 2. After: 6 minus 1, a lead of 5.",
+  "lead.w5": "Before: 7 minus 3, a lead of 4. After: 8 minus 8, a lead of 0.",
+  "lead.w6": "Before: 3 minus 2, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w7": "Before: 5 minus 4, a lead of 1. After: 7 minus 4, a lead of 3.",
+  "lead.w8": "Before: 8 minus 7, a lead of 1. After: 1 minus 1, a lead of 0.",
+  "lead.w9": "Before: 7 minus 2, a lead of 5. After: 8 minus 3, a lead of 5.",
+  "lead.w10": "Before: 3 minus 1, a lead of 2. After: 6 minus 3, a lead of 3.",
+  "lead.w11": "Before: 8 minus 2, a lead of 6. After: 3 minus 1, a lead of 2.",
+  "lead.w12": "Before: 5 minus 3, a lead of 2. After: 3 minus 1, a lead of 2.",
+  "lead.w13": "Before: 7 minus 6, a lead of 1. After: 5 minus 1, a lead of 4.",
+  "lead.w14": "Before: 8 minus 6, a lead of 2. After: 5 minus 4, a lead of 1.",
+  "lead.w15": "Before: 4 minus 2, a lead of 2. After: 3 minus 1, a lead of 2.",
+  "lead.w16": "Before: 5 minus 3, a lead of 2. After: 8 minus 5, a lead of 3.",
+  "lead.w17": "Before: 6 minus 4, a lead of 2. After: 7 minus 7, a lead of 0.",
+  "lead.w18": "Before: 6 minus 5, a lead of 1. After: 4 minus 3, a lead of 1.",
+  "lead.w19": "Before: 8 minus 4, a lead of 4. After: 8 minus 1, a lead of 7.",
+  "lead.w20": "Before: 6 minus 5, a lead of 1. After: 2 minus 2, a lead of 0.",
+  "lead.w21": "Before: 3 minus 2, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w22": "Before: 5 minus 2, a lead of 3. After: 5 minus 1, a lead of 4.",
+  "lead.w23": "Before: 6 minus 1, a lead of 5. After: 3 minus 1, a lead of 2.",
+  "lead.w24": "Before: 5 minus 1, a lead of 4. After: 6 minus 2, a lead of 4.",
+  "lead.w25": "Before: 5 minus 1, a lead of 4. After: 7 minus 2, a lead of 5.",
+  "lead.w26": "Before: 5 minus 1, a lead of 4. After: 5 minus 3, a lead of 2.",
+  "lead.w27": "Before: 4 minus 3, a lead of 1. After: 6 minus 5, a lead of 1.",
+  "lead.w28": "Before: 7 minus 6, a lead of 1. After: 7 minus 1, a lead of 6.",
+  "lead.w29": "Before: 5 minus 3, a lead of 2. After: 2 minus 1, a lead of 1.",
+  "lead.w30": "Before: 6 minus 5, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w31": "Before: 3 minus 2, a lead of 1. After: 5 minus 2, a lead of 3.",
+  "lead.w32": "Before: 5 minus 2, a lead of 3. After: 3 minus 2, a lead of 1.",
+  "lead.w33": "Before: 8 minus 7, a lead of 1. After: 2 minus 1, a lead of 1.",
+  "lead.w34": "Before: 3 minus 1, a lead of 2. After: 8 minus 1, a lead of 7.",
+  "lead.w35": "Before: 5 minus 1, a lead of 4. After: 5 minus 3, a lead of 2.",
+  "lead.w36": "Before: 3 minus 1, a lead of 2. After: 6 minus 4, a lead of 2.",
+  "lead.w37": "Before: 8 minus 4, a lead of 4. After: 8 minus 1, a lead of 7.",
+  "lead.w38": "Before: 4 minus 2, a lead of 2. After: 2 minus 2, a lead of 0.",
+  "lead.w39": "Before: 5 minus 3, a lead of 2. After: 4 minus 2, a lead of 2.",
+  "act": "The focus is named. What does the change do for it?",
+  "act.u": "The work happens at the focus: more contrast, sharper edges or stronger color there.",
+  "act.q": "The focus is untouched, but its rivals become weaker.",
+  "act.z": "The focus gets no lead: all parts changed alike, or a rival grew.",
+  "act.w22": "All lines gained alike, so the singer gains no lead.",
+  "act.w23": "More detail in the trees makes rivals for the hut.",
+  "act.w25": "You worked on a rival.",
+  "act.w26": "The fence keeps up with the horse.",
+  "act.w28": "The frame surrounds everything, not only the mask.",
+  "act.w30": "The rest got quieter, but the teapot did too.",
+  "act.w32": "The sleeve now competes with the hand."
+ }
+}

@@ -45,7 +45,7 @@
   },
   "misses-the-link": {
    "looks": "does not see that the words tell about the subject",
-   "suggests": "may take each noun after a verb as an object",
+   "suggests": "may be taking each word after a verb for an object, or for something that tells about one",
    "next": "put “is” in the place of the verb: is it still true?"
   },
   "sense-without-pattern": {

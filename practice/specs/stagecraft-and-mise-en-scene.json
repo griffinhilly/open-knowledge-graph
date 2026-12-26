@@ -1,0 +1,980 @@
+{
+ "topic": "stagecraft-and-mise-en-scene",
+ "learner": "self",
+ "understand": {
+  "what": "stagecraft is everything besides the words that brings a play onto the stage: set and props, light, sound, costume, and blocking",
+  "mise": "mise-en-scène (say: meez-ahn-sen) is French, roughly “putting on stage”: how everything we see is arranged at one moment",
+  "blocking": "blocking is where the actors stand and how they move",
+  "sides": "stage left and stage right are meant from the actor’s view, facing the audience; upstage is away from the audience, downstage is close to it",
+  "sense": "a sign gets its meaning from the play and from comparison: blue light can be night, cold or a party; what counts is what changes",
+  "bare": "an empty stage is a choice, too"
+ },
+ "can": {
+  "element": {
+   "claim": "recognize",
+   "does": "says by which means a stage effect is made"
+  },
+  "aim": {
+   "claim": "explain",
+   "does": "picks the one change that makes an aim visible without words"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "places figures on a small stage and tells what each position does"
+  },
+  "stage": {
+   "claim": "produce",
+   "does": "stages one line in two ways and says what each means"
+  }
+ },
+ "errors": {
+  "light-or-sound": {
+   "looks": "mixes up light and sound with things on the stage",
+   "suggests": "they surround the scene",
+   "next": "could you touch it, or does it come from a lamp or a loudspeaker?"
+  },
+  "worn-or-carried": {
+   "looks": "mixes up costume and props",
+   "suggests": "both belong to one person",
+   "next": "is it worn, or is it used?"
+  },
+  "thing-or-move": {
+   "looks": "looks at the thing, though the point is where people stand or how they move",
+   "suggests": "the thing is named",
+   "next": "what has changed: the object, or the distance?"
+  },
+  "not-the-aim": {
+   "looks": "picks a change that can be seen but has nothing to do with the aim",
+   "suggests": "any change looks like staging",
+   "next": "what will the audience think when it sees this?"
+  },
+  "shows-the-opposite": {
+   "looks": "picks a change that shows the opposite of the aim",
+   "suggests": "the right means, but the wrong direction",
+   "next": "say aloud what we now see of these two people"
+  }
+ },
+ "jobs": [
+  "counterexample: quiz question 2 (one color, two meanings)",
+  "find the error: quiz question 2",
+  "new use: card small-stage, last step"
+ ],
+ "left_out": {
+  "asides, soliloquies and other agreements": "the page on theatrical conventions",
+  "reading and writing the directions in the script": "the page on stage directions"
+ },
+ "sources": [
+  "https://www.nps.gov/wotr/learn/education/language-of-the-theater.htm",
+  "https://en.wikipedia.org/wiki/Mise-en-sc%C3%A8ne",
+  "https://www.americantheatre.org/2019/01/22/nothing-but-time-when-godot-came-to-san-quentin/"
+ ],
+ "lines": {
+  "means": "by which means is this done?",
+  "means.w1": "Lamps are turned down.",
+  "means.l": "light",
+  "means.w2": "A lamp throws the pattern.",
+  "means.w3": "The stripe comes from a lamp.",
+  "means.w4": "A low lamp in front of him makes the shadow big.",
+  "means.w5": "The color comes from the lamps.",
+  "means.w6": "The lamps over the seats go on.",
+  "means.w7": "It is a follow spot, a lamp that is turned with her.",
+  "means.w8": "The lamps are behind the actors.",
+  "means.w9": "The gulls are played in.",
+  "means.s": "sound",
+  "means.w10": "We only hear them.",
+  "means.w11": "The ticking is heard.",
+  "means.w12": "The notes are a sign for the ear.",
+  "means.w13": "The echo is added by the sound desk.",
+  "means.w14": "We hear it and do not see it.",
+  "means.w15": "What we notice is that a noise is gone.",
+  "means.w16": "It comes from the loudspeaker.",
+  "means.w17": "It is about what they wear.",
+  "means.c": "costume",
+  "means.w18": "The robe is worn.",
+  "means.w19": "The patches are on her clothes.",
+  "means.w20": "Shoes belong to the costume.",
+  "means.w21": "We learn something from how he wears it.",
+  "means.w22": "The cap is worn.",
+  "means.w23": "The gloves are part of what he wears.",
+  "means.w24": "The cuffs are on his shirt.",
+  "means.w25": "The table is part of the set.",
+  "means.p": "set or props",
+  "means.w26": "Pictures on a wall belong to the set.",
+  "means.w27": "The letter is a prop.",
+  "means.w28": "That is how the set is built.",
+  "means.w29": "The ladder is part of the set.",
+  "means.w30": "The cup is a prop.",
+  "means.w31": "The door is built like this.",
+  "means.w32": "The suitcase and the sand are props.",
+  "means.w33": "What counts is how far apart they are.",
+  "means.b": "blocking: where the actors are",
+  "means.w34": "She moves toward somebody.",
+  "means.w35": "It is about who stands and who sits.",
+  "means.w36": "What counts is how he is turned.",
+  "means.w37": "It is about where people stand.",
+  "means.w38": "Her path shows something.",
+  "means.w39": "Downstage means close to the audience. It is about positions.",
+  "means.w40": "It is a movement of the actors.",
+  "aim.i1": "which one change shows this best, without a word?",
+  "aim.i1.why": "Whoever watches hands expects a trick. To fall asleep beside somebody shows trust.",
+  "aim.i2": "which one change shows this best, without a word?",
+  "aim.i2.why": "Light that wanders tells of time. Steaming coffee says that hardly any time has gone by.",
+  "aim.i3": "which one change shows this best, without a word?",
+  "aim.i3.why": "Wrong doors show that she does not know the house.",
+  "aim.i4": "which one change shows this best, without a word?",
+  "aim.i4.why": "The pale squares show that something was there and is gone.",
+  "aim.i5": "which one change shows this best, without a word?",
+  "aim.i5.why": "The others wait for him: that shows his power.",
+  "aim.i6": "which one change shows this best, without a word?",
+  "aim.i6.why": "Wind and darkness come before a storm.",
+  "aim.i7": "which one change shows this best, without a word?",
+  "aim.i7.why": "The gap between her and the groups shows it.",
+  "aim.i8": "which one change shows this best, without a word?",
+  "aim.i8.why": "Something impossible that nobody wonders about: that is how dreams are.",
+  "aim.i9": "which one change shows this best, without a word?",
+  "aim.i9.why": "What was left lying around tells of the hurry.",
+  "aim.i10": "which one change shows this best, without a word?",
+  "aim.i10.why": "They do something together again. A line would divide them.",
+  "aim.i11": "which one change shows this best, without a word?",
+  "aim.i11.why": "He covers the drawer with his body.",
+  "aim.i12": "which one change shows this best, without a word?",
+  "aim.i12.why": "The same slow beat for all makes them look like parts of a machine.",
+  "aim.i13": "which one change shows this best, without a word?",
+  "aim.i13.why": "The second place is for her.",
+  "aim.i14": "which one change shows this best, without a word?",
+  "aim.i14.why": "With giant chairs even a grown-up actor looks small.",
+  "aim.i15": "which one change shows this best, without a word?",
+  "aim.i15.why": "They shut themselves in, and we see it.",
+  "aim.i16": "which one change shows this best, without a word?",
+  "aim.i16.why": "The same height, side by side: neither is above the other.",
+  "aim.i17": "which one change shows this best, without a word?",
+  "aim.i17.why": "Whoever gives up the key does not mean to come back.",
+  "aim.i18": "which one change shows this best, without a word?",
+  "aim.i18.why": "Even the king has only cardboard.",
+  "aim.i19": "which one change shows this best, without a word?",
+  "aim.i19.why": "The dark between the two pools of light stands for the distance.",
+  "aim.i20": "which one change shows this best, without a word?",
+  "aim.i20.why": "The change in the walk shows that something is going on in it.",
+  "aim.i21": "which one change shows this best, without a word?",
+  "aim.i21.why": "The closed file says: I need to hear no more.",
+  "aim.i22": "which one change shows this best, without a word?",
+  "aim.i22.why": "Sheets and a dead plant show that nobody has been looking after the place.",
+  "aim.i23": "which one change shows this best, without a word?",
+  "aim.i23.why": "We compare from scene to scene, and the gap grows.",
+  "aim.i24": "which one change shows this best, without a word?",
+  "aim.i24.why": "Nobody can read long like this, so it must be a show."
+ },
+ "tasks": [
+  {
+   "id": "by-which-means",
+   "can": "element",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "l": "light",
+     "s": "sound",
+     "c": "costume",
+     "p": "set or props",
+     "b": "blocking: where the actors are"
+    },
+    "items": [
+     {
+      "t": "The corners of the room go dark until only one face is left.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A pattern of leaves lies on the floor, though there is no tree.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It is morning: a warm stripe slowly climbs the wall.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "His shadow on the wall is four times as big as he is.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "For the memory scenes everything turns pale blue.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Suddenly the whole hall is bright, and the audience can see itself.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A narrow beam follows the thief wherever she goes.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "We see only outlines, because it is bright behind them and dark in front.",
+      "g": "l",
+      "e": {
+       "s": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "We know that it is a harbor, because we hear gulls.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Footsteps overhead, though there is no upper floor.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A clock ticks, a little faster in each scene.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The same three notes each time somebody tells a lie.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Every voice has an echo, as if they stood in a cave.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The party next door is only a dull thump through the wall.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The birds fall silent just before the stranger comes.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Applause from a recording, while the hall is quiet.",
+      "g": "s",
+      "e": {
+       "l": "light-or-sound",
+       "c": "light-or-sound",
+       "p": "light-or-sound",
+       "b": "light-or-sound"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "All of them are in gray, and only the newcomer wears yellow.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The king’s robe is so long that he keeps tripping over it.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "In each act she has one patch more on her sleeve.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The two enemies wear the same shoes.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "His jacket is buttoned up wrong from the first scene on.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "When she puts on the uniform cap, she is the boss.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The ghost is known by his white gloves.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The rich uncle’s cuffs are worn through.",
+      "g": "c",
+      "e": {
+       "l": "worn-or-carried",
+       "s": "worn-or-carried",
+       "p": "worn-or-carried",
+       "b": "worn-or-carried"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The table is far too big for the two people.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "All the pictures on the wall hang with their faces turned to it.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A letter lies on the floor through the whole play, and nobody picks it up.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The house is only a frame of sticks: one can see through all the walls.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "There is no furniture except a ladder that lies on its side.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "She drinks from a cup without a bottom.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The door is so low that everyone would have to bow.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The suitcase turns out to be full of sand.",
+      "g": "p",
+      "e": {
+       "l": "light-or-sound",
+       "s": "light-or-sound",
+       "c": "worn-or-carried",
+       "b": "thing-or-move"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The brothers talk across the whole width of the stage.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "With each sentence the lawyer comes one step nearer.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Everyone is sitting. Only the mother remains standing.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "He speaks with his back to us.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "The crowd forms a circle, and there is a gap in it.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "She always walks around him in a wide curve.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "The servant is alone downstage, close to us, and the lords are far behind him.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "All of them look up at the same moment.",
+      "g": "b",
+      "e": {
+       "l": "thing-or-move",
+       "s": "thing-or-move",
+       "c": "thing-or-move",
+       "p": "thing-or-move"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-change-shows-it",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "aim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Aim: these two do not trust each other.",
+      "a": "Each keeps an eye on the other one’s hands.",
+      "no": {
+       "Both of them wear brown shoes.": "not-the-aim",
+       "Each falls asleep on the other one’s shoulder.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Aim: hours have passed.",
+      "a": "The light has moved across the room.",
+      "no": {
+       "A dog barks outside.": "not-the-aim",
+       "The coffee is still steaming in the cup.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Aim: she is new here.",
+      "a": "She opens the wrong door, and then another one.",
+      "no": {
+       "She is wearing a green scarf.": "not-the-aim",
+       "She finds the light switch in the dark.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Aim: the family was once rich.",
+      "a": "Pale squares on the wall, where pictures used to hang.",
+      "no": {
+       "A bowl of apples on the table.": "not-the-aim",
+       "A brand-new piano that still has its big red ribbon on it.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Aim: he has the say here.",
+      "a": "Nobody sits down until he sits.",
+      "no": {
+       "He has a cold.": "not-the-aim",
+       "He looks for a chair, and nobody makes room.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Aim: a storm is coming.",
+      "a": "The curtains begin to move, and it gets darker.",
+      "no": {
+       "Somebody is peeling an orange.": "not-the-aim",
+       "The sun comes out, and the birds begin to sing again.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Aim: she is lonely at this party.",
+      "a": "The groups close up, and she stands outside them.",
+      "no": {
+       "The music is a waltz.": "not-the-aim",
+       "They pull her into the middle of the circle and dance with her.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Aim: this is a dream.",
+      "a": "The clock runs backward, and nobody is surprised.",
+      "no": {
+       "It is a quarter past four.": "not-the-aim",
+       "The alarm rings, and he gets up and brushes his teeth.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Aim: they were in a hurry when they left the house.",
+      "a": "A half-eaten breakfast, and one shoe.",
+      "no": {
+       "A calendar with a picture of a lake.": "not-the-aim",
+       "Folded napkins, and a note for the mail carrier.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Aim: the brothers have made up.",
+      "a": "They carry the table together.",
+      "no": {
+       "They both have brown hair.": "not-the-aim",
+       "They draw a chalk line through the room.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Aim: he is hiding something from her.",
+      "a": "He puts himself in front of the drawer when she comes in.",
+      "no": {
+       "He whistles a well-known song.": "not-the-aim",
+       "He turns all of his pockets inside out so that she can look.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Aim: the office wears people out.",
+      "a": "Everyone moves in the same slow beat.",
+      "no": {
+       "The office is on the third floor.": "not-the-aim",
+       "They hum and swap jokes from desk to desk.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Aim: the old man still expects his wife to come back.",
+      "a": "Each evening he sets two places.",
+      "no": {
+       "He has a gray beard.": "not-the-aim",
+       "He gives her chair away.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Aim: we see the scene through the eyes of a small child.",
+      "a": "The chairs are twice as high as usual.",
+      "no": {
+       "There is a window on the left.": "not-the-aim",
+       "The grown-ups have to look up at the child.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Aim: the town is afraid of the visitor.",
+      "a": "One shutter after another closes as she walks by.",
+      "no": {
+       "She carries a brown bag.": "not-the-aim",
+       "They come out, wave, and hang flags in all of the windows.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Aim: the teacher and the student are equals now.",
+      "a": "They sit side by side on the edge of the stage.",
+      "no": {
+       "The room has a globe.": "not-the-aim",
+       "The student sits on the floor, and the teacher on a desk.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Aim: she has decided to leave.",
+      "a": "She puts her key on the table.",
+      "no": {
+       "She drinks a glass of water.": "not-the-aim",
+       "She unpacks her suitcase.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Aim: this kingdom is a poor one.",
+      "a": "The crown is made of cardboard, and so is the throne.",
+      "no": {
+       "The king is left-handed.": "not-the-aim",
+       "Six servants carry the train of his long robe of silk.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Aim: the two rooms are far away from each other.",
+      "a": "They phone, each in a separate pool of light, dark between them.",
+      "no": {
+       "Both rooms have a chair and a lamp.": "not-the-aim",
+       "One hands the other a cup without getting up.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Aim: the robot begins to feel something.",
+      "a": "Its stiff walk gets soft when the music plays.",
+      "no": {
+       "It has a number on its back.": "not-the-aim",
+       "It walks past the crying child in its usual beat.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Aim: the judge has made up her mind before the hearing.",
+      "a": "She closes the file before anyone has spoken.",
+      "no": {
+       "She wears glasses.": "not-the-aim",
+       "She writes down each word and asks again.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Aim: nobody has lived here for years.",
+      "a": "White sheets over the furniture, and a dead plant.",
+      "no": {
+       "A blue door.": "not-the-aim",
+       "A pot of soup, bubbling on the stove in the kitchen, for two.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Aim: the friends are growing apart.",
+      "a": "In each scene their chairs stand a little farther from each other.",
+      "no": {
+       "In each scene there is another day on the calendar.": "not-the-aim",
+       "In each scene they move their two chairs a little closer together.": "shows-the-opposite"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Aim: he only pretends to read.",
+      "a": "He holds the newspaper upside down.",
+      "no": {
+       "He sits near the window.": "not-the-aim",
+       "He underlines a sentence and turns the page.": "shows-the-opposite"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-stage",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a queen, a messenger, a guard",
+      "a": "the queen has power over the others",
+      "b": "the messenger knows something that makes him stronger"
+     },
+     {
+      "f": "a coach, a player, a substitute",
+      "a": "the substitute is being overlooked",
+      "b": "the substitute is the main character"
+     },
+     {
+      "f": "a mother, a son, a neighbor",
+      "a": "mother and son stick together",
+      "b": "the neighbor has come between them"
+     },
+     {
+      "f": "an old singer, a young singer, a waiter",
+      "a": "the old singer is the star",
+      "b": "the star has changed, and only the waiter has noticed it"
+     }
+    ]
+   },
+   "materials": "a sheet of paper as a stage; three small things as figures; a flashlight if you like",
+   "setup": "mark the edge where the audience sits: this is downstage; the far edge is upstage | stage left is on the left of an actor who faces the audience | the figures: {f}",
+   "ask": "place the three so that one can see: {a} | tell where each of them stands in stage words, for example “upstage left” | now move only one figure, so that one can see: {b} | look at it from the seats, with your eyes at the edge of the table: is anybody hidden? | change one more thing: light, or a thing on the stage; what does it add? | use it elsewhere: how do people place themselves in a photo of a team, or at a long table?",
+   "watch": [
+    {
+     "see": "left and right are swapped",
+     "means": "seen from the seats",
+     "next": "turn the sheet round, and stand where the actor stands"
+    },
+    {
+     "see": "“In the middle means powerful, always”",
+     "means": "often, but not always: somebody in the middle can also be surrounded",
+     "next": "what do the others do?"
+    },
+    {
+     "see": "all three are in one row",
+     "means": "nobody stands out",
+     "next": "who may stand closer, and who may turn away?"
+    },
+    {
+     "see": "the figures get speech bubbles",
+     "means": "the placing should do it",
+     "next": "take away the words, and look again"
+    }
+   ],
+   "safety": "point the flashlight at the paper, not at eyes"
+  },
+  {
+   "id": "one-line-two-stagings",
+   "can": "stage",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“You can come in now.”",
+      "o": "a room"
+     },
+     {
+      "l": "“There is one left.”",
+      "o": "a kitchen"
+     },
+     {
+      "l": "“So this is where you live.”",
+      "o": "a place that you choose"
+     },
+     {
+      "l": "“I kept it for you.”",
+      "o": "an attic: a carpet and boxes are enough"
+     }
+    ]
+   },
+   "materials": "paper and pencil; or a corner of a room, a lamp that is there anyway, and clothes",
+   "setup": "the line: {l} | the place: {o}",
+   "ask": "decide on two meanings that the line can have | plan the first staging: where they stand, one thing on stage, light, one sound, one piece of clothing | plan the second for the other meaning; change at least three of the five | draw both as seen from the seats, with a few words beside them | show the drawings without saying the meaning; what does a partner think that it is? alone: cover your notes, and look at the drawings again tomorrow | which one change did the most? take it away and see",
+   "watch": [
+    {
+     "see": "the meaning is given by a new line",
+     "means": "the staging should carry it",
+     "next": "keep the line, and change the distance"
+    },
+    {
+     "see": "“Red means love”",
+     "means": "in one play perhaps; in another it means stop",
+     "next": "how does this audience learn what red means here?"
+    },
+    {
+     "see": "everything changes at once",
+     "means": "then nobody knows what did it",
+     "next": "put the changes back, one at a time"
+    },
+    {
+     "see": "the stage is empty",
+     "means": "this can be a good choice",
+     "next": "what does the emptiness say here?"
+    }
+   ],
+   "safety": "plan and play without flames, blades, climbing or anything that looks like a real weapon"
+  }
+ ]
+}

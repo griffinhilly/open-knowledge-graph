@@ -21,61 +21,92 @@ status: validated
 # Ought Implies Can
 
 ## Core Idea
-The principle 'ought implies can' holds that one cannot have a moral obligation to do something impossible. If you ought to do X, then it must be possible for you to do X. This principle constrains the scope of legitimate moral demands and connects obligation to human capacities. It rules out obligations to achieve the impossible but raises questions about the relevant sense of 'can' and whether all moral principles respect this constraint.
+“Ought implies can” means that if you ought to do something, then you can do it. So nobody has a duty to do what is really impossible for them. It does not say that you must do whatever you can. And hard is not the same as impossible. Many thinkers accept the principle. Some doubt it, because a debt seems to stay even when the money is gone.
 
 ## How It's Best Learned
-Test the principle: Can someone be obligated to run a four-minute mile? To achieve perfect virtue instantly? To love someone on demand? Where does 'can' fail to support the obligation?
+You can do this alone or with any partner.
+
+1. Collect three sentences with “I can’t” from a story or from daily life.
+2. Ask of each: is it ability, chance, knowledge, or only effort?
+3. For a real “cannot”, look back: did an earlier step lead there?
+4. Look ahead: what can still be done?
+5. Turn the principle round on purpose (“You can, so you must”) and find a case that breaks it.
+6. Look for a case in which the duty seems to stay although the person cannot.
+
+If you are stuck, imagine a great prize for doing it now. If the person could win it, it was only hard.
 
 ## Common Misconceptions
-Assuming 'can' means metaphysical possibility when it might mean practical or psychological possibility. Thinking the principle applies equally to all obligations. Overlooking that constraints on ability might themselves be subject to moral evaluation.
+- “You can do it, so you ought to.” That is the principle turned round.
+- “It is hard for me, so I need not.” Hard is not impossible.
+- “I cannot do it now, so I have done nothing wrong.” Perhaps an earlier step was yours.
+- “If the duty is gone, nothing is left to do.” You can say so in time or do a part.
+- “Everybody accepts the principle.” Some thinkers doubt it.
 
 ## Questions
 
 ```yaml
-- question: "A driver becomes intoxicated and is then physically unable to safely drive a friend to the hospital in an emergency. Does 'ought implies can' fully excuse the driver from moral responsibility for not driving?"
+- question: "Cleo promised a speech. She played all night and now cannot stay awake. What fits best?"
   type: multiple-choice
   options:
-    - "Yes — if the driver cannot safely drive at that moment, no obligation to drive exists"
-    - "No — the driver had a prior obligation not to become incapacitated; current inability does not fully erase the moral responsibility traced back to that earlier choice"
-    - "Yes — moral obligations apply only at the exact moment of action, not to earlier decisions that led to incapacity"
-    - "No — 'ought implies can' does not apply to medical emergencies"
+    - "She can speak, since she promised to."
+    - "She may be at fault for the night before."
+    - "She did nothing wrong, since she cannot speak."
+    - "She must speak, or the principle is false."
   answer: 1
-  explanation: "This is the 'tracing' problem in moral responsibility theory. Ought implies can may apply to the moment of action (the driver cannot now safely drive), but a prior obligation — not to become incapacitated in the first place — remains intact. The incapacity was produced by the driver's own earlier choices, which were avoidable. Moral responsibility traces back to those earlier choices, preventing the current inability from providing a full excuse. Inability genuinely excuses only when it was not itself brought about by negligence."
+  explanation: "She really cannot now. But staying up was in her hands, and she knew the date. The principle speaks about now and leaves the earlier step open."
 
-- question: "A moral teacher says 'You ought to love your enemies.' A critic invokes 'ought implies can' to challenge this. What is the critic's strongest philosophical objection?"
+- question: "Which sentence is the principle “ought implies can”?"
   type: multiple-choice
   options:
-    - "The claim is too vague to qualify as a moral principle"
-    - "Genuine love may not be psychologically possible on command — emotions are not fully under voluntary control — making the obligation potentially incoherent under ought-implies-can"
-    - "The claim has no empirical support from psychology or behavioral science"
-    - "Love is a private matter and therefore outside the scope of moral obligation entirely"
-  answer: 1
-  explanation: "The critic's move is to identify the relevant sense of 'can.' Physical possibility is clearly satisfied — one can perform loving behaviors. But psychological possibility is tighter: one cannot simply command oneself to feel a particular emotion. If love is a genuine feeling rather than a set of behaviors, and if genuine feelings cannot be voluntarily produced, then 'ought to love' may demand something psychologically impossible. The principle's scope depends critically on which sense of 'can' is operative."
+    - "Whoever can help must help."
+    - "Whoever cannot help is to blame."
+    - "Whoever must help can help."
+    - "Whoever helps was able to do so."
+  answer: 2
+  explanation: "It goes from the duty to the ability. “Whoever can help must help” turns it round. “Whoever helps was able to” is true but says nothing about duty."
 
-- question: "The principle 'ought implies can' rules out moral obligations to perform literally impossible actions, because one cannot be blameworthy for failing to do what is impossible."
+- question: "According to the principle, nobody ought to be in two places at once."
   type: true-false
   answer: true
-  explanation: "This is the core content of the principle. Moral blame requires that the agent could have done otherwise — the action must have been within their power. No one is morally obligated to stop an asteroid with their bare hands; the impossibility removes it from the domain of obligation entirely. The principle constrains legitimate moral demands to what agents are actually capable of performing. This is why it is particularly important for theories of moral responsibility."
+  explanation: "It is impossible, and by this principle the impossible is no duty."
 
-- question: "All major ethical frameworks — including Kantian ethics and consequentialism — agree that 'ought implies can' must constrain every moral obligation."
+- question: "“She has no duty to sing, so she cannot sing” follows from the principle."
   type: true-false
   answer: false
-  explanation: "Consequentialists sometimes resist the principle. The claim 'we ought to minimize suffering' can function as a moral ideal even when perfect compliance is unachievable — the ought here expresses a direction of striving, not a binding duty that requires full capacity. Kant invoked the principle to limit the categorical imperative; consequentialists may use 'ought' more loosely. Whether ought-implies-can must constrain every moral obligation, or only some types, is itself a contested question in normative ethics."
+  explanation: "The principle goes from “cannot” to “no duty,” not back. She may sing very well."
 
-- question: "Why does the concept of 'can' in 'ought implies can' require philosophical analysis? Give an example where the relevant sense of 'can' is ambiguous and matters for the conclusion."
+- question: "The word “can” has more than one meaning. Show with an example why that matters for “ought implies can.”"
   type: short-answer
-  answer: "The word 'can' admits several interpretations: metaphysical possibility (could occur in some possible world), practical possibility (the agent has real-world means and opportunity), and psychological possibility (the agent is capable given their actual mental states). Which sense is meant changes the scope of the principle dramatically. Example: 'You ought to achieve perfect impartiality.' Metaphysically possible? Perhaps. Practically possible for a normal human being? Probably not. If psychological possibility is the standard, a morality demanding perfect impartiality may impose obligations beyond human capacity, and ought-implies-can would then challenge the validity of that demand."
-  explanation: "The philosophical work is in specifying the threshold. Too weak a threshold (metaphysical possibility) makes the principle nearly toothless — almost anything is metaphysically possible. Too strong a threshold (e.g., requiring that the agent find it easy or comfortable) would let agents avoid obligations by cultivating inability. The most philosophically interesting and contested cases live between these extremes: psychological limitations like addiction, emotional compulsion, or deeply ingrained bias."
+  answer: "“I can't speak French” may mean today or ever. I have no duty to interpret for a guest today, but I could promise to learn it by next year."
+  explanation: "Ability, chance and knowledge are different. Before you use the principle, say which “can” you mean."
 ```
 
 ## Explainer
 
-From your study of normative ethics, you know that moral claims come in different strengths: some are obligations, others are ideals or supererogatory acts. **Ought implies can** is a constraint on what can count as a genuine obligation in the first place. The principle states: if you morally ought to do X, then you must be capable of doing X. Obligations without capacity are incoherent — you cannot be blamed for failing to do the impossible.
+Bo should be at the rehearsal at five. A storm has closed the train line. Must Bo be there?
 
-The principle's force becomes clear through examples. No one has an obligation to stop an asteroid from striking Earth with their bare hands, even if the stakes are catastrophic. The impossibility of the action removes it from the domain of obligation entirely. But notice how quickly the interesting cases emerge: Can you have an obligation to feel grief? To believe something on command? To achieve perfect impartiality? These test whether the relevant "can" is physical, psychological, or normative.
+Most people say no. Behind this stands a short **principle**, a basic rule, linked with the philosopher Immanuel Kant: **ought implies can**. If you ought to do something, you can do it. Turned into a test, it says that if you really cannot, it is not your duty.
 
-The key philosophical challenge is specifying what kind of **possibility** the principle requires. Metaphysical possibility is the weakest threshold — something is possible if it could occur in some possible world. Practical possibility is tighter — the agent has the real-world means and opportunity. Psychological possibility is tighter still — the agent is capable of performing the action given their actual mental states. A moralist who says "you ought to love your enemy" may be invoking a psychological demand; a critic who invokes ought-implies-can is questioning whether love can be commanded at all.
+Be careful with the direction. You can stand on one leg, but nobody says that you must. “Can” does not give you a duty.
 
-A further complication: some constraints on ability are themselves morally evaluable. If someone becomes incapable of performing an obligation due to their own prior negligence — say, a driver who becomes intoxicated and thereby cannot safely drive someone to the hospital — their incapacity does not fully excuse them. The principle may apply to the moment of action while leaving intact a prior obligation not to become incapacitated. This "tracing" move is important for moral responsibility theory, which is exactly where this principle builds toward.
+Be careful with the word “cannot” too.
 
-Finally, it is worth noting that not every ethical framework respects ought-implies-can equally. Kant invoked it to argue that the categorical imperative cannot demand the literally impossible. Consequentialists sometimes resist it, holding that the "ought" in "we ought to minimize suffering" can survive even when full compliance is unachievable — functioning as an ideal rather than a binding duty. The principle's scope, then, is itself a contested question in normative ethics.
+- **Ability:** I cannot read Finnish.
+- **Opportunity**, which means the chance or the means: the pool is locked.
+- **Knowledge:** nobody told me.
+
+But “I can’t get up at six” mostly means that I do not want to. Hard is not impossible.
+
+Now try a case. Cleo promised a speech, played a game all night, and cannot keep her eyes open.
+
+1. **Now:** she really cannot speak well. So by the principle, she has no duty to speak now.
+2. **Before:** she knew the date, and the night was in her hands. She ought to have gone to bed, and that she could do. So she may be to blame for the earlier step.
+3. **After:** she can say what happened and ask for another day. That she can do, and so it may be her duty.
+
+Compare Bo. Nobody could foresee the storm, so nothing earlier counts against Bo. What is left is to call the others.
+
+Not everybody accepts the principle. One doubt is that a man who has lost all his money still seems to owe what he borrowed. Defenders answer that he ought to pay when he can, and until then he owes a word and a plan.
+
+Another doubt is that “Be fair, always” seems to guide us although nobody manages it. Defenders answer that it is an **ideal**, a goal to walk toward, and that the duty is to try.
+
+So whenever you hear “I can’t”, ask two things. Which “can”? And what about before and after?

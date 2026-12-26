@@ -25,6 +25,10 @@
   "sees-parallels-everywhere": {
    "means": "You may think that any move in the same direction counts.",
    "next": "Measure the gap before and after."
+  },
+  "overlooks-the-direction": {
+   "means": "You may have missed that the two voices do not move in the same direction, or do not move at all.",
+   "next": "Ask of each voice: does it go up, go down or stay?"
   }
  },
  "tasks": {

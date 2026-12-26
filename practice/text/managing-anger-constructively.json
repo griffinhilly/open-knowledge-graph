@@ -1,0 +1,128 @@
+{
+ "title": "Managing anger",
+ "intro": "You are learning what anger tells you, what calms the body, and how to deal with the cause.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "thinks-letting-out-helps": {
+   "means": "You may think that hitting, shouting or going over it lets anger out. Many say so, and it can feel good for a moment.",
+   "next": "Ask if the body is quieter after it, or busier."
+  },
+  "forgets-the-cause": {
+   "means": "You took calming down for solving the problem, or the other way round. Both are needed, one after the other.",
+   "next": "Ask if this changes what made the person angry."
+  },
+  "mixes-the-links": {
+   "means": "You mixed up the links of the chain. They follow each other within a second.",
+   "next": "Ask if it happened outside, in the body, in the head, or if the person did it."
+  }
+ },
+ "tasks": {
+  "down-up-or-at-the-cause": {
+   "title": "Down, up, or the cause?",
+   "about": "This checks that you can tell what calms the body, what keeps anger going and what deals with the cause."
+  },
+  "links-of-the-chain": {
+   "title": "Links of the chain",
+   "about": "This checks that you can tell event, body signal, thought and act apart."
+  },
+  "from-a-shout-to-a-request": {
+   "title": "From shout to request",
+   "materials": "paper and pencil",
+   "setup": "An invented message, not sent yet:\n{m}\nWhat happened: {e}.",
+   "say": "Underline what a reader would defend themselves against.\nWrite it new in three pieces: what happened, what it did to me, and what I ask for.\nOne way:\n{w}\nIs the anger still in it? It may be, since strong and clear is not the same as cruel.\nWhen should it go out: now, in an hour, tomorrow? Say why.\nIn which case is a message to this person the wrong way?",
+   "watch": [
+    {
+     "see": "If your request can be answered with yes or no.",
+     "means": "Then something can change.",
+     "next": "Add a day or a time."
+    },
+    {
+     "see": "If it has become so polite that nobody sees what is wrong.",
+     "means": "Anger may be seen.",
+     "next": "Put the strongest true sentence back in."
+    },
+    {
+     "see": "If you kept “always” or “never.”",
+     "means": "The other one will look for the one exception.",
+     "next": "Write how often it was this month."
+    },
+    {
+     "see": "If you say “With this person that does not work.”",
+     "means": "You may be right, since words need somebody who listens.",
+     "next": "Go to somebody else who can act. You need not try again first."
+    },
+    {
+     "see": "If the person you are angry with hurts you or frightens you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These messages are invented, so send nothing from this card. Nobody has to talk calmly with somebody who hurts them."
+  },
+  "what-is-the-anger-about": {
+   "title": "What is it about?",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{s}",
+   "say": "What does the anger point to: a wrong, a mistake, or a body that has run out?\nWhich detail tells you?\nWhat helps first, and what helps with the cause?\nOne answer:\n{a}\nThen turn it round: what would be lost if this person had never been angry?\nLast, find or invent a case that breaks the rule “Anger is bad.”",
+   "watch": [
+    {
+     "see": "If you say what the anger is good for in one of the cases.",
+     "means": "That is why nobody should try to get rid of it altogether.",
+     "next": "Find an example from history: people who were angry about an unfair law."
+    },
+    {
+     "see": "If you tell all four to calm down.",
+     "means": "For Nadia that would mean “put up with it.”",
+     "next": "Ask who has to change something in her case."
+    },
+    {
+     "see": "If you know the empty tank.",
+     "means": "Most people do.",
+     "next": "Note what your tank needs first: sleep, food, quiet, somebody to talk to."
+    },
+    {
+     "see": "If your anger often ends with hitting, breaking things or being afraid of yourself.",
+     "means": "It can be treated, and asking for help is no shame.",
+     "next": "Tell a grown-up you trust, and ask a doctor or school counselor."
+    },
+    {
+     "see": "If one of the cases is like yours.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "These cases are invented.",
+   "values": {
+    "it rests on a mistake; the feeling was real, the reason was not; asking clears it up": "It rests on a mistake. The feeling was real, but the reason was not. Asking clears it up.",
+    "it points to something unfair; the anger can be used: count, write it down, ask for a plan, find others": "It points to something unfair. The anger can be used: count, write it down, ask for a plan, find others.",
+    "the tank is empty; food and rest first; he can say sorry, and need not hate himself for it": "The tank is empty, so food and rest come first. He can say sorry, and need not hate himself for it.",
+    "her anger is right; it is not she who has to calm down first; a grown-up outside has to know today": "Her anger is right. It is not she who has to calm down first. A grown-up outside has to know today."
+   }
+  }
+ },
+ "lines": {
+  "effect": "An invented person is angry and does this. What does it do, for most people? Tap one. Then tap the check mark.",
+  "effect.d": "Slow and quiet things lower the alarm in the body. That makes thinking possible again.",
+  "effect.u": "It keeps the body busy or feeds the thoughts. Studies did not find that letting it out makes anger smaller.",
+  "effect.c": "It changes something about what made the person angry.",
+  "effect.w1": "The pillow is not hurt, but the body practices and the thought stays. Studies did not find that letting it out makes anger smaller.",
+  "effect.w2": "It keeps the body busy or feeds the thoughts. Studies did not find that letting it out makes anger smaller. In the studies, jogging tended to raise anger. It is good for other things.",
+  "effect.w3": "It changes something about what made the person angry. The cause is gone, since it was a misunderstanding.",
+  "effect.w4": "It changes something about what made the person angry. Anger is right here, and somebody else has to stop it.",
+  "chain": "This is one link from the story of an invented person who gets angry. Which link is it? Tap one. Then tap the check mark.",
+  "chain.e": "It happens outside the person, and a camera would show it.",
+  "chain.b": "The body gets ready, and nobody chooses that.",
+  "chain.t": "The person gives the event a meaning, and it can be right or wrong.",
+  "chain.a": "The person does something. Here there is a choice, though it can be hard to find.",
+  "chain.w1": "The body gets ready, and nobody chooses that. It happens by itself, while hitting would be an act.",
+  "chain.w2": "The person gives the event a meaning, and it can be right or wrong. A thought can also cool things down."
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "title": "Gesture and reading order",
+ "intro": "You are learning to find the main direction of a thing, and to make a page whose order a reader can follow.",
+ "errors": {
+  "takes-one-fault-for-another": {
+   "means": "The faults feel alike, because in each one you are lost.",
+   "next": "Ask where you started and where you did not know how to go on."
+  },
+  "mends-the-look-only": {
+   "means": "Color and size are the first tools that come to mind.",
+   "next": "Read the parts aloud in the order you see and ask whether it is right now."
+  },
+  "own-habit-for-all": {
+   "means": "You may be using the direction of the language you learned.",
+   "next": "Ask where a reader of Arabic or Hebrew begins."
+  },
+  "forgets-the-listener": {
+   "means": "We often test with our eyes only.",
+   "next": "Read the parts aloud in the order of the file."
+  },
+  "mood-for-direction": {
+   "means": "The word “gesture” can sound like feeling.",
+   "next": "Draw one stroke and ask where it starts and ends."
+  }
+ },
+ "tasks": {
+  "which-fault-is-it": {
+   "title": "Which fault is it?",
+   "about": "This checks that you can tell which fault stops a reader."
+  },
+  "mend-the-order": {
+   "title": "Mend the order",
+   "about": "This checks that you can judge and repair the order of a page."
+  },
+  "one-stroke": {
+   "title": "One stroke",
+   "materials": "pencil and paper",
+   "setup": "Three things: {x}.",
+   "say": "Draw each thing as one single stroke. Then add as few lines as you need until you can tell each apart. Cover the drawings and leave the strokes. Can a partner, or you tomorrow, match them?\nDescribe each stroke for somebody who cannot see it: where it starts, how it bends and where it ends.",
+   "watch": [
+    {
+     "see": "If your strokes are outlines:",
+     "means": "The line runs around the thing and not through it.",
+     "next": "Start at the foot and go to the hand or the top."
+    },
+    {
+     "see": "If two strokes look alike:",
+     "means": "The main direction does not tell them apart.",
+     "next": "Make one steeper or more bent than in life."
+    },
+    {
+     "see": "If your words say sad or strong:",
+     "means": "That is an effect and not a direction.",
+     "next": "Say three facts: start, bend and end."
+    }
+   ]
+  },
+  "cut-up-instructions": {
+   "title": "Cut-up instructions",
+   "materials": "paper and pencil; tear the slips, so you need no scissors",
+   "setup": "Instructions: {x}.\nNumber of steps: {n}.",
+   "say": "Write each step on its own slip. Lay them on a sheet so that the order is clear without numbers: gaps, one column, a clear start. A partner puts a finger on them in the order they seem to go. Alone, sketch the sheet and look again after a day.\nThen plant a fault: two starts, a dead end or a jump. See whether it is found and mend it. Last, read the slips aloud from top to bottom without showing them. Does it still work?",
+   "watch": [
+    {
+     "see": "If the finger goes across and not down:",
+     "means": "The gap across is smaller than the gap down.",
+     "next": "Move the columns apart, or use one column."
+    },
+    {
+     "see": "If a step says “like this”:",
+     "means": "The drawing carries the step alone.",
+     "next": "Say in words what the hands do."
+    },
+    {
+     "see": "If the planted fault is not found:",
+     "means": "The reader may have guessed the order from the words.",
+     "next": "Note that clear words can save a poor layout."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fault": "What stops the reader here? Tap one. Then tap the check mark.",
+  "fault.two": "Two parts ask to be read first, and nothing tells which one is.",
+  "fault.dead": "The reader has finished a part and is not told where the next one is.",
+  "fault.jump": "Two parts that need each other lie far apart, with other things between them.",
+  "mend.i1": "What does somebody hear whose program reads the page aloud? Tap one. Then tap the check mark.",
+  "mend.i1.why": "The voice follows the order in the file, not the look.",
+  "mend.i2": "What is the trouble for a listener? Tap one. Then tap the check mark.",
+  "mend.i2.why": "The eye joins a row; the ear hears all the names and only then the numbers.",
+  "mend.i3": "Where does the first panel of the page stand? Tap one. Then tap the check mark.",
+  "mend.i3.why": "Such books run from right to left.",
+  "mend.i4": "What should be changed for the Hebrew side? Tap one. Then tap the check mark.",
+  "mend.i4.why": "Hebrew runs from right to left, so step 1 belongs on the right; numbers help both groups.",
+  "mend.i5": "What mends it best? Tap one. Then tap the check mark.",
+  "mend.i5.why": "The rows were closer than the columns, so readers went across; the gap has to say: go down first.",
+  "mend.i6": "What gives the page one start? Tap one. Then tap the check mark.",
+  "mend.i6.why": "Only a difference between the two makes a first and a second.",
+  "mend.i7": "What is the smallest repair? Tap one. Then tap the check mark.",
+  "mend.i7.why": "The reader only lacks the way to the next part.",
+  "mend.i8": "What is this stroke called in drawing? Tap one. Then tap the check mark.",
+  "mend.i8.why": "The outline runs around the figure; the gesture runs through it.",
+  "mend.i9": "What differs? Tap one. Then tap the check mark.",
+  "mend.i9.why": "One stroke through the first is upright, through the second it slants.",
+  "mend.i10": "Is the way back a fault? Tap one. Then tap the check mark.",
+  "mend.i10.why": "A loop with a condition is clear; a loop without one would be a trap.",
+  "mend.i11": "What will readers think? Tap one. Then tap the check mark.",
+  "mend.i11.why": "The same words again look like a loop; if a second person is meant, say so.",
+  "mend.i12": "Toward what does the bicycle ride, for a reader of Arabic? Tap one. Then tap the check mark.",
+  "mend.i12.why": "Lines start at the right there, so what looks like “forward” to an English reader goes backward.",
+  "mend.i13": "Which example breaks the sentence? Tap one. Then tap the check mark.",
+  "mend.i13.why": "Hebrew starts at the upper right; the other two fit the sentence.",
+  "mend.i14": "What is the likely reason? Tap one. Then tap the check mark.",
+  "mend.i14.why": "In a language that runs to the right, on is right and back is left.",
+  "mend.i15": "Where can a reader go wrong? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Nothing says which word belongs to which; put each pair on one line.",
+  "mend.i16": "What kind of trouble is that? Tap one. Then tap the check mark.",
+  "mend.i16.why": "The order is clear, but a piece of it is missing.",
+  "mend.i17": "What does this test show? Tap one. Then tap the check mark.",
+  "mend.i17.why": "It shows what a listener gets; what viewers do needs another test.",
+  "mend.i18": "What does a blind visitor learn? Tap one. Then tap the check mark.",
+  "mend.i18.why": "The rule is only in the picture; it has to stand in the words too.",
+  "mend.i19": "What has happened? Tap one. Then tap the check mark.",
+  "mend.i19.why": "“Above” points to something that now stands below.",
+  "mend.i20": "Which order may a reader of English take by mistake? Tap one. Then tap the check mark.",
+  "mend.i20.why": "After 2 one may go down to the next row on the left and find the tall panel last.",
+  "mend.i21": "Why does that not help? Tap one. Then tap the check mark.",
+  "mend.i21.why": "A round table has no upper edge; numbers would work from every seat.",
+  "mend.i22": "For whom do the numbers help? Tap one. Then tap the check mark.",
+  "mend.i22.why": "A number says the order without a direction, and it can be spoken.",
+  "mend.i23": "What may be the reason? Tap one. Then tap the check mark.",
+  "mend.i23.why": "Order cannot repair words that the reader does not understand.",
+  "mend.i24": "What does the frame change? Tap one. Then tap the check mark.",
+  "mend.i24.why": "The reader now stops at a pretty place and still does not know where to go.",
+  "mend.i25": "Which fault is that? Tap one. Then tap the check mark.",
+  "mend.i25.why": "Step 3 belongs beside step 2, and now other steps stand between them.",
+  "mend.i26": "Which words at the foot of the front mend this? Tap one. Then tap the check mark.",
+  "mend.i26.why": "The reader lacks the way on. Only these words say where the next part is.",
+  "mend.i27": "Which words describe the gesture? Tap one. Then tap the check mark.",
+  "mend.i27.why": "Gesture is the main direction, as if one stroke ran through the figure. A line around it is the outline.",
+  "mend.i28": "Which column will its readers expect to come first? Tap one. Then tap the check mark.",
+  "mend.i28.why": "Hebrew runs from right to left, so a page begins at the upper right.",
+  "mend.i29": "Who gets the wrong order? Tap one. Then tap the check mark.",
+  "mend.i29.why": "A program that reads aloud follows the order in the file.",
+  "mend.i30": "What is true now? Tap one. Then tap the check mark.",
+  "mend.i30.why": "Both titles changed in the same way, so nothing tells which one is first."
+ }
+}

@@ -40,6 +40,11 @@
    "looks": "waits, or finishes something else first",
    "suggests": "may not know how fast this gets worse",
    "next": "ask: what is happening during each minute you wait?"
+  },
+  "overlooks-a-small-fault": {
+   "looks": "leaves a small fault for the calendar",
+   "suggests": "may think that a small fault is no fault",
+   "next": "ask: what could happen if nobody repairs it this month?"
   }
  },
  "lines": {
@@ -128,7 +133,7 @@
       "t": "a faucet drips once a second",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -136,7 +141,7 @@
       "t": "a crack has opened in the caulk by the tub",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -144,7 +149,7 @@
       "t": "the toilet keeps running after a flush",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -152,7 +157,7 @@
       "t": "a door handle is loose",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -160,7 +165,7 @@
       "t": "a window screen has a tear",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -168,7 +173,7 @@
       "t": "one roof shingle lies in the yard",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },
@@ -176,7 +181,7 @@
       "t": "the sink drains slowly",
       "g": "soon",
       "e": {
-       "plan": "waits-too-long",
+       "plan": "overlooks-a-small-fault",
        "now": "too-careful"
       }
      },

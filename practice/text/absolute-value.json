@@ -1,0 +1,161 @@
+{
+ "title": "Absolute value",
+ "intro": "You are learning what the two bars mean. They ask how far a number is from zero.",
+ "errors": {
+  "makes-each-part-positive": {
+   "means": "Dropping every minus sign works only for one number on its own.",
+   "next": "Work out the inside of the bars first."
+  },
+  "keeps-the-minus": {
+   "means": "A distance is never negative, and the bars ask for a distance.",
+   "next": "Ask how far the number is from zero."
+  },
+  "takes-the-opposite": {
+   "means": "Turning the sign gives the right answer for negative numbers only.",
+   "next": "Count the steps from zero to 6, and then to −6."
+  },
+  "ignores-the-minus-outside": {
+   "means": "A minus sign in front of the bars is not inside them.",
+   "next": "Work out the bars, then put the minus in front."
+  },
+  "thinks-minus-x-is-negative": {
+   "means": "The letter x may stand for a negative number, and then −x is positive.",
+   "next": "Put in x = −3 and work out −x."
+  },
+  "adds-the-differences": {
+   "means": "Too much and too little both count, so they must not cancel.",
+   "next": "Take each distance first, then add."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Try the other direction, or the other sign."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from the one above it, or repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every case.",
+   "next": "Try a case that looks quite different."
+  }
+ },
+ "tasks": {
+  "how-far": {
+   "title": "How far?",
+   "about": "This checks that you can find distances from zero and between points."
+  },
+  "bars-first": {
+   "title": "Bars first",
+   "about": "This checks that you can work out expressions with bars."
+  },
+  "near-or-far-from-zero": {
+   "title": "Near or far",
+   "about": "This checks that you can compare distances from zero."
+  },
+  "bars-in-stories-and-rules": {
+   "title": "Stories and rules",
+   "about": "This checks that you can use bars, test rules and find slips."
+  },
+  "there-and-back": {
+   "title": "There and back",
+   "materials": "paper, a pencil and a small thing to move",
+   "setup": "Draw a line from −10 to 10 with equal steps.\nToday’s numbers are {a} and {b}.",
+   "say": "1. Count the steps from {a} to {b}, then back.\n2. Write both ways as a subtraction and work them out:\n{w}\n3. What do the bars do to the two answers? Check: {d}.\n4. Say why this holds for every pair. Start with “The way there ...”.\n5. Add each number’s distance from zero. When does that give the distance between them? Check: {c}.\n6. Find both numbers 4 steps from {b}: {e}. Write that question with bars and x.",
+   "watch": [
+    {
+     "see": "If your reason is only an example:",
+     "means": "One pair does not speak for all pairs.",
+     "next": "Leave out the numbers and ask if walking back is longer."
+    },
+    {
+     "see": "If a minus sign got lost in a subtraction:",
+     "means": "Taking away a negative number trips many people.",
+     "next": "Count on the line and compare."
+    },
+    {
+     "see": "If you said that the bars just drop the minus:",
+     "means": "That works for one number such as −8, not for a sum inside.",
+     "next": "Try that rule on 3 − 8, then count."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bars.i1": "What is |3 − 8|? Tap one. Then tap the check mark.",
+  "bars.i1.why": "First 3 − 8 = −5, and −5 is 5 steps from zero.",
+  "bars.i2": "What is |−4 + 9|? Tap one. Then tap the check mark.",
+  "bars.i2.why": "Inside, −4 + 9 = 5, which is already 5 steps from zero.",
+  "bars.i3": "What is −|−6|? Tap one. Then tap the check mark.",
+  "bars.i3.why": "Here |−6| is 6, and the minus in front stays.",
+  "bars.i4": "What is |2| − |−7|? Tap one. Then tap the check mark.",
+  "bars.i4.why": "You get 2 − 7 = −5, because the bars close before the middle minus sign.",
+  "bars.i5": "What is |x + 2|? Tap one. Then tap the check mark.",
+  "bars.i5.why": "Inside, −6 + 2 = −4, and −4 is 4 steps from zero.",
+  "bars.i6": "Which numbers have the absolute value 9? Tap one. Then tap the check mark.",
+  "bars.i6.why": "Both lie 9 steps from zero.",
+  "bars.i7": "Which number can x be? Tap one. Then tap the check mark.",
+  "bars.i7.why": "A distance is never negative.",
+  "bars.i8": "How many numbers fit? Tap one. Then tap the check mark.",
+  "bars.i8.why": "Only zero itself is 0 steps from zero.",
+  "bars.i9": "Which x shows that she is wrong? Tap one. Then tap the check mark.",
+  "bars.i9.why": "With x = −4, the number −x is 4, and |−4| is 4.",
+  "bars.i10": "For which number is he right? Tap one. Then tap the check mark.",
+  "bars.i10.why": "The opposite of −8 is 8, and |−8| = 8. For 8 the opposite is −8, but |8| = 8.",
+  "bars.i11": "Which one is no good? Tap one. Then tap the check mark.",
+  "bars.i11.why": "The distance |39.4 − 40| is 0.6, which is more than 0.5.",
+  "bars.i12": "Which expression tells how far off it is? Tap one. Then tap the check mark.",
+  "bars.i12.why": "The words “how far off” ask for a distance, here 8.",
+  "bars.i13": "Who was closest? Tap one. Then tap the check mark.",
+  "bars.i13.why": "The distances are 6, 7 and 7.",
+  "bars.i14": "How large is the usual error, the mean of the distances? Tap one. Then tap the check mark.",
+  "bars.i14.why": "The distances give 2 + 3 + 1 + 2 = 8, and 8 ÷ 4 = 2.",
+  "bars.i15": "How far up is it from the town to the top? Tap one. Then tap the check mark.",
+  "bars.i15.why": "The distance is |30 − (−12)| = 42.",
+  "bars.i16": "Which one is the distance between −3 and 7? Tap one. Then tap the check mark.",
+  "bars.i16.why": "Subtract to get −3 − 7 = −10, so they are 10 apart.",
+  "bars.i17": "What is true? Tap one. Then tap the check mark.",
+  "bars.i17.why": "The way from a to b is as long as the way from b to a.",
+  "bars.i18": "Which pair shows that she is wrong? Tap one. Then tap the check mark.",
+  "bars.i18.why": "Here |5 − 2| = 3, but |5| + |−2| = 7.",
+  "bars.i19": "How many numbers fit? Tap one. Then tap the check mark.",
+  "bars.i19.why": "The fitting integers are −2, −1, 0, 1 and 2.",
+  "bars.i20": "Which number fits? Tap one. Then tap the check mark.",
+  "bars.i20.why": "The number −6 is 6 steps from zero, while −4 is exactly 4, not more.",
+  "bars.i21": "Which numbers fit? Tap one. Then tap the check mark.",
+  "bars.i21.why": "Each x lies 2 steps from 5, on one side or the other.",
+  "bars.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bars.i22.why": "The value of |−5| is 5, so the answer is 6.",
+  "bars.i23": "What went wrong in line 2? Tap one. Then tap the check mark.",
+  "bars.i23.why": "Inside first gives 2 − 10 = −8, and |−8| = 8.",
+  "bars.i24": "What do you know? Tap one. Then tap the check mark.",
+  "bars.i24.why": "They are equally far from zero, on different sides.",
+  "bars.i25": "Must a be greater than b? Tap one. Then tap the check mark.",
+  "bars.i25.why": "Here |−9| = 9 is more than 2, but −9 is less than 2.",
+  "bars.i26": "Which expression gives the meters between them? Tap one. Then tap the check mark.",
+  "bars.i26.why": "Between them lie |−18 − (−31)| = 13 meters.",
+  "bars.i27": "What do you know about x and y? Tap one. Then tap the check mark.",
+  "bars.i27.why": "Two distances add up to nothing only if both are nothing.",
+  "bars.i28": "On which day was it farther off its time? Tap one. Then tap the check mark.",
+  "bars.i28.why": "The distances from on time are 4 minutes and 6 minutes.",
+  "bars.i29": "Which one is not equal to the others: |−7|, |7|, −|7|, |3 − 10|? Tap one. Then tap the check mark.",
+  "bars.i29.why": "The minus stands in front of the bars, so it stays: −7.",
+  "bars.i30": "Which one is always equal to |x|? Tap one. Then tap the check mark.",
+  "bars.i30.why": "When x is −5, then −x is 5, which equals |x|."
+ }
+}

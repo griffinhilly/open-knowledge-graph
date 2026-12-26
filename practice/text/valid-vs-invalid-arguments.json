@@ -1,0 +1,200 @@
+{
+ "title": "Valid arguments",
+ "intro": "You are learning to ask whether a conclusion follows, which is another question from whether it is true.",
+ "errors": {
+  "turns-the-if-around": {
+   "means": "The words “if A, then B” do not say “if B, then A”.",
+   "next": "Ask whether B could come about another way."
+  },
+  "denies-the-first-part": {
+   "means": "The rule says nothing about what happens without A.",
+   "next": "Ask whether B could happen all the same."
+  },
+  "goes-from-some-to-all": {
+   "means": "The words “some” and “most” do not say which ones.",
+   "next": "Ask whether this one could be one of the others."
+  },
+  "goes-by-the-true-conclusion": {
+   "means": "A true sentence can stand after premises that do not lead to it.",
+   "next": "Ask whether the premises alone force it."
+  },
+  "goes-by-the-false-premise": {
+   "means": "Validity asks only what would follow if the premises were true.",
+   "next": "Pretend they are true and see what follows."
+  },
+  "takes-a-shared-trait-for-the-same-kind": {
+   "means": "Sharing a trait does not make two things the same kind.",
+   "next": "Ask who else has this trait."
+  },
+  "does-not-trust-a-valid-form": {
+   "means": "This argument does hold.",
+   "next": "Take the premises as given and look for a way out."
+  },
+  "mixes-valid-and-sound": {
+   "means": "Sound also asks for true premises.",
+   "next": "Ask two questions: does it follow, and are the premises true?"
+  },
+  "goes-too-far": {
+   "means": "One false premise is enough, so not all must be false.",
+   "next": "Ask whether the other premises could be true."
+  },
+  "throws-out-the-conclusion": {
+   "means": "A bad reason can stand beside a true sentence.",
+   "next": "Ask whether it could be true for another reason."
+  },
+  "shows-a-case-that-fits": {
+   "means": "A case where everything is true breaks nothing.",
+   "next": "Find one where the conclusion is false."
+  },
+  "breaks-a-premise-instead": {
+   "means": "With a false premise, the argument was not tested.",
+   "next": "Keep every premise true."
+  },
+  "brings-in-outside-knowledge": {
+   "means": "Only what the premises say counts here.",
+   "next": "Read the premises alone."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the words in, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every case.",
+   "next": "Try a case that looks quite different."
+  }
+ },
+ "tasks": {
+  "does-it-follow": {
+   "title": "Does it follow?",
+   "about": "This checks that you can tell valid arguments from others."
+  },
+  "valid-true-sound": {
+   "title": "Valid, true, sound",
+   "about": "This checks that you can use these words and test arguments."
+  },
+  "break-it-if-you-can": {
+   "title": "Break it",
+   "materials": "paper and a pencil",
+   "setup": "Two arguments.\nFirst: {a}\nSecond: {b}",
+   "say": "1. Guess which one is valid.\n2. Try to break both. Tell a story where all premises are true and the conclusion is false.\n3. For which one does it work? Check: {s}.\n4. Say why no such story exists for the other: {w}.\n5. Are the premises true in the real world? Is one argument sound?\n6. Make a new pair with the same two forms, about something else.",
+   "watch": [
+    {
+     "see": "If your story makes a premise false:",
+     "means": "Then it does not break the argument.",
+     "next": "Say each premise aloud and check it in your story."
+    },
+    {
+     "see": "If you reject the valid one because a premise is silly or false:",
+     "means": "That is about sound, not about valid.",
+     "next": "Ask what would follow if it were true."
+    },
+    {
+     "see": "If your new pair uses the same words but another form:",
+     "means": "The form is what stays when the words change.",
+     "next": "Write both with A and B in place of the words."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "logic.i1": "What does “valid” mean? Tap one. Then tap the check mark.",
+  "logic.i1.why": "Valid speaks only of the connection.",
+  "logic.i2": "What does “sound” mean? Tap one. Then tap the check mark.",
+  "logic.i2.why": "Both must hold: it follows, and the premises are true.",
+  "logic.i3": "What kind of argument is it? Tap one. Then tap the check mark.",
+  "logic.i3.why": "It follows, but the first premise is false.",
+  "logic.i4": "What kind of argument is it? Tap one. Then tap the check mark.",
+  "logic.i4.why": "It follows, and both premises are true.",
+  "logic.i5": "What do you know about its conclusion? Tap one. Then tap the check mark.",
+  "logic.i5.why": "True premises and a valid step lead to a true conclusion.",
+  "logic.i6": "What follows? Tap one. Then tap the check mark.",
+  "logic.i6.why": "With all premises true, the conclusion would be true.",
+  "logic.i7": "What do you know about its conclusion? Tap one. Then tap the check mark.",
+  "logic.i7.why": "Only the reason given is not enough. The sentence may still be true.",
+  "logic.i8": "Which case breaks the argument? Tap one. Then tap the check mark.",
+  "logic.i8.why": "Both premises are true there, and the conclusion is false.",
+  "logic.i9": "Which case breaks the argument? Tap one. Then tap the check mark.",
+  "logic.i9.why": "The rule still holds, the dog barks, and the bell is silent.",
+  "logic.i10": "Which case breaks the argument? Tap one. Then tap the check mark.",
+  "logic.i10.why": "Both premises stay true, and the conclusion is false.",
+  "logic.i11": "Which case breaks the argument? Tap one. Then tap the check mark.",
+  "logic.i11.why": "The rich dreamers need not be poets.",
+  "logic.i12": "All oaks are trees. This plant is ... So this plant is a tree. Which words make it valid? Tap one. Then tap the check mark.",
+  "logic.i12.why": "What is true of all oaks is true of this one.",
+  "logic.i13": "If it snows, school is closed. ... So school is closed. Which premise makes it valid? Tap one. Then tap the check mark.",
+  "logic.i13.why": "The first part of the rule must be given.",
+  "logic.i14": "If it snows, school is closed. ... So it does not snow. Which premise makes it valid? Tap one. Then tap the check mark.",
+  "logic.i14.why": "If it snowed, school would be closed.",
+  "logic.i15": "Which conclusion must be true? Tap one. Then tap the check mark.",
+  "logic.i15.why": "Jo is one of all swimmers.",
+  "logic.i16": "Which conclusion must be true? Tap one. Then tap the check mark.",
+  "logic.i16.why": "The old ones are down there. The others can be anywhere.",
+  "logic.i17": "Which conclusion must be true? Tap one. Then tap the check mark.",
+  "logic.i17.why": "One of two is left. How Finn got it is not said.",
+  "logic.i18": "What follows? Tap one. Then tap the check mark.",
+  "logic.i18.why": "Every rectangle has four right angles.",
+  "logic.i19": "What about the second? Tap one. Then tap the check mark.",
+  "logic.i19.why": "If the form alone makes the first one valid, it does so for every topic.",
+  "logic.i20": "Is this form valid? Tap one. Then tap the check mark.",
+  "logic.i20.why": "An A is a B, and a B is never a C. Try dogs, mammals and fish.",
+  "logic.i21": "Which words show that this form is not valid? Tap one. Then tap the check mark.",
+  "logic.i21.why": "All cats are animals, all dogs are animals, but no cat is a dog.",
+  "logic.i22": "What is missing? Tap one. Then tap the check mark.",
+  "logic.i22.why": "It would need “Nobody of 12 knows anything about music”, and that is false.",
+  "logic.i23": "Which argument shows that she is wrong? Tap one. Then tap the check mark.",
+  "logic.i23.why": "The conclusion is true, but it does not follow from cats.",
+  "logic.i24": "Which argument shows that Ira is wrong? Tap one. Then tap the check mark.",
+  "logic.i24.why": "The first premise is false, and it follows all the same.",
+  "logic.i25": "Where is the slip? Tap one. Then tap the check mark.",
+  "logic.i25.why": "I may stay at home for another reason, such as a holiday.",
+  "logic.i26": "What does it show? Tap one. Then tap the check mark.",
+  "logic.i26.why": "Valid leaves no such case at all.",
+  "logic.i27": "What do you know? Tap one. Then tap the check mark.",
+  "logic.i27.why": "Two tries are not all cases. A reason must cover all of them.",
+  "arg": "Must the conclusion be true, if the premises are true? Tap one. Then tap the check mark.",
+  "arg.r1": "Rex is one of the dogs, and all of them are mammals.",
+  "arg.r2": "If all fish sang, a trout would sing too. The first premise is false, but the argument holds.",
+  "arg.r3": "The rule and its first part are both given.",
+  "arg.r4": "With rain it would be called off. It is not, so there is no rain.",
+  "arg.r5": "What no reptile has, no snake has, because snakes are reptiles.",
+  "arg.r6": "Two places are given, and one is ruled out.",
+  "arg.r7": "Ana is taller than somebody who is taller than Cleo.",
+  "arg.r8": "Both premises are false, but if they were true, the conclusion would be too.",
+  "arg.r9": "A member would have paid.",
+  "arg.r10": "The first part is true of 70.",
+  "arg.r11": "The connection is right. Only the first premise is false.",
+  "arg.r12": "The ducks in the park are birds that can swim.",
+  "arg.r13": "In the choir Mia would have to be 10 or older.",
+  "arg.r14": "A lamp that is on would mean that there is power.",
+  "arg.r15": "Tomorrow is the day after today.",
+  "arg.r16": "Rex could be a cat.",
+  "arg.r17": "Somebody may have used a hose.",
+  "arg.r18": "Snow may have melted there.",
+  "arg.r19": "“Some” does not say which ones.",
+  "arg.r20": "Kim can be one of the others.",
+  "arg.r21": "The conclusion is true, but the red plants could all be tulips.",
+  "arg.r22": "Both are taller than Ben. Between the two of them nothing is said.",
+  "arg.r23": "Perhaps he got a better instrument or a good teacher.",
+  "arg.r24": "Many others sleep a lot too.",
+  "arg.r25": "A parrot has no fur either.",
+  "arg.r26": "All three are true, but nothing in the premises speaks of Rome.",
+  "arg.r27": "The number 35 shows it, as it is divisible by 5 but ends in 5.",
+  "arg.r28": "Feathers tell nothing about food.",
+  "arg.r29": "That may be likely, but it need not happen.",
+  "arg.r30": "Someone may be cleaning in there.",
+  "logic.i28": "Which conclusion must be true? Tap one. Then tap the check mark.",
+  "logic.i28.why": "If it were a spider, it could not be an insect.",
+  "logic.i29": "What do you know about it? Tap one. Then tap the check mark.",
+  "logic.i29.why": "True sentences can stand side by side without one following from the others.",
+  "logic.i30": "What is true now? Tap one. Then tap the check mark.",
+  "logic.i30.why": "The old premises already force the conclusion. One more cannot undo that."
+ }
+}

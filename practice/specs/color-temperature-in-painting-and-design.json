@@ -1,0 +1,844 @@
+{
+ "topic": "color-temperature-in-painting-and-design",
+ "learner": "self",
+ "understand": {
+  "word": "warm and cool are words for a look: nearer to orange is warmer, nearer to blue is cooler; no heat is meant",
+  "compare": "always a comparison: warmer than what?",
+  "rule": "our rule for the game: count steps on the painter’s wheel of twelve from orange; books differ about blues, so there you name the lean",
+  "amount": "a plan names the side that covers most (dominant) and the small part that differs (accent)",
+  "lamps": "lamps are marked in kelvin (K): low numbers look orange, high numbers bluish; the numbers run against the painters’ words",
+  "twin": "this page: naming and planning warm and cool; whether warm comes forward is tested on color-temperature-spatial-effects; all clues to depth together are on color-temperature-spatial-perception-depth"
+ },
+ "can": {
+  "compare": {
+   "claim": "transfer",
+   "does": "puts colors in order by the wheel rule and says beside what they are warm"
+  },
+  "lean": {
+   "claim": "recognize",
+   "does": "tells which way a named color leans"
+  },
+  "strip": {
+   "claim": "produce",
+   "does": "builds a row from warm to cool out of found colors and defends each place"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans one scene twice with another dominant side"
+  }
+ },
+ "errors": {
+  "goes-the-other-way": {
+   "looks": "takes the other end of the scale",
+   "suggests": "may have lost which way it runs",
+   "next": "ask: nearer to orange or nearer to blue?"
+  },
+  "goes-by-the-family-name": {
+   "looks": "goes by the family name of the color",
+   "suggests": "may treat a family as one point",
+   "next": "ask which neighbor on the wheel it leans to"
+  },
+  "takes-the-word-for-heat": {
+   "looks": "takes the word for real heat",
+   "suggests": "the word is borrowed from fire and ice",
+   "next": "ask: would a thermometer notice?"
+  },
+  "no-comparison": {
+   "looks": "calls a color warm or cool once and for all",
+   "suggests": "may have learned a list",
+   "next": "ask: warmer than what?"
+  },
+  "forgets-the-amount": {
+   "looks": "overlooks how much of a color there is",
+   "suggests": "may go by strength",
+   "next": "count the squares"
+  },
+  "turns-kelvin-round": {
+   "looks": "turns the numbers on lamps round",
+   "suggests": "the scale and the everyday words run in opposite ways",
+   "next": "remember: a candle has a low number"
+  },
+  "leans-warm": {
+   "looks": "says that it leans to the warm side",
+   "suggests": "may go by the family name",
+   "next": "ask: is there more orange or more blue in it than in its plain neighbor?"
+  },
+  "leans-cool": {
+   "looks": "says that it leans to the cool side",
+   "suggests": "may go by the family name",
+   "next": "ask: which color would you add to get it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "warmer-than-what",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "warm",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three patches lie side by side: blue-violet, yellow-green, red.",
+      "a": "red",
+      "no": {
+       "yellow-green": "goes-by-the-family-name",
+       "blue-violet": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You may use one of these: yellow, red-orange, violet.",
+      "a": "violet",
+      "no": {
+       "red-orange": "goes-the-other-way",
+       "yellow": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Three balls of wool in a basket: green, red-orange, blue-green.",
+      "a": "red-orange",
+      "no": {
+       "green": "goes-the-other-way",
+       "blue-green": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A paint box has three pans left: yellow, blue-green, red-orange.",
+      "a": "blue-green",
+      "no": {
+       "red-orange": "goes-the-other-way",
+       "yellow": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Someone offers you three pencils: yellow, violet, blue-green.",
+      "a": "yellow",
+      "no": {
+       "violet": "goes-the-other-way",
+       "blue-green": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A ticket comes in three colors: blue-green, red-orange, green.",
+      "a": "blue-green",
+      "no": {
+       "red-orange": "goes-the-other-way",
+       "green": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Three flags hang in a row: red-orange, orange, green.",
+      "a": "orange",
+      "no": {
+       "red-orange": "goes-by-the-family-name",
+       "green": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The list of tiles says: violet, blue-violet, yellow.",
+      "a": "blue-violet",
+      "no": {
+       "yellow": "goes-the-other-way",
+       "violet": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three patches lie side by side: blue, green, yellow-green.",
+      "a": "yellow-green",
+      "no": {
+       "green": "goes-by-the-family-name",
+       "blue": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You may use one of these: blue, yellow-orange, yellow.",
+      "a": "blue",
+      "no": {
+       "yellow-orange": "goes-the-other-way",
+       "yellow": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Three balls of wool in a basket: yellow, red-violet, green.",
+      "a": "yellow",
+      "no": {
+       "red-violet": "goes-by-the-family-name",
+       "green": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A paint box has three pans left: red, orange, red-orange.",
+      "a": "red",
+      "no": {
+       "orange": "goes-the-other-way",
+       "red-orange": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Someone offers you three pencils: yellow-orange, violet, red.",
+      "a": "yellow-orange",
+      "no": {
+       "red": "goes-by-the-family-name",
+       "violet": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A ticket comes in three colors: green, yellow, red-violet.",
+      "a": "green",
+      "no": {
+       "yellow": "goes-the-other-way",
+       "red-violet": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Three flags hang in a row: red-orange, red-violet, blue-violet.",
+      "a": "red-orange",
+      "no": {
+       "red-violet": "goes-the-other-way",
+       "blue-violet": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The list of tiles says: blue-violet, yellow-green, yellow.",
+      "a": "blue-violet",
+      "no": {
+       "yellow": "goes-the-other-way",
+       "yellow-green": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Yellow-green lies beside orange. Another piece of it lies beside blue.",
+      "a": "beside blue",
+      "no": {
+       "beside orange": "goes-the-other-way",
+       "nowhere: green is cool": "no-comparison"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Violet lies beside blue. Another piece of it lies beside red.",
+      "a": "beside red",
+      "no": {
+       "beside blue": "goes-the-other-way",
+       "everywhere: violet is cool": "no-comparison"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two reds: one leans toward orange, one leans toward violet.",
+      "a": "the one that leans toward orange",
+      "no": {
+       "the one that leans toward violet": "goes-the-other-way",
+       "neither: red is red": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two yellows: one leans toward green, one toward orange.",
+      "a": "the one that leans toward green",
+      "no": {
+       "the one that leans toward orange": "goes-the-other-way",
+       "neither: yellow is warm": "goes-by-the-family-name"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two grays: one has a drop of blue in it, one has a drop of orange.",
+      "a": "the one with orange",
+      "no": {
+       "the one with blue": "goes-the-other-way",
+       "neither: gray has no hue": "no-comparison"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two books. One calls greenish blue the warmer blue, the other calls violet blue the warmer blue.",
+      "a": "Say which way it leans.",
+      "no": {
+       "Learn the first book by heart.": "no-comparison",
+       "Measure the blues with a thermometer.": "takes-the-word-for-heat"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bulb is marked 2700 K, another one 6500 K.",
+      "a": "the one with 2700 K",
+      "no": {
+       "the one with 6500 K": "turns-kelvin-round",
+       "both: K tells only the brightness": "turns-kelvin-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A photo app has a slider from 2500 K to 9000 K for the color of a lamp.",
+      "a": "toward 9000",
+      "no": {
+       "toward 2500": "turns-kelvin-round",
+       "the middle, then stop": "turns-kelvin-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An orange wall and a blue wall stand in one room. Nothing heats them.",
+      "a": "about the same on both",
+      "no": {
+       "more on the orange wall": "takes-the-word-for-heat",
+       "less than zero on the blue wall": "takes-the-word-for-heat"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A picture has 20 squares: 16 are blues and greens, 4 are oranges.",
+      "a": "cool",
+      "no": {
+       "warm, since orange is stronger": "forgets-the-amount",
+       "neither, since both are there": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A picture has 24 squares: 12 warm and 12 cool ones, all mixed up.",
+      "a": "none",
+      "no": {
+       "the warm one": "forgets-the-amount",
+       "the one at the top": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A picture is all cool, with one small orange boat.",
+      "a": "the accent",
+      "no": {
+       "the dominant color": "forgets-the-amount",
+       "the background": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The plan says: mostly warm, one cool accent.",
+      "a": "brick, sand, rust, one blue cup",
+      "no": {
+       "sea, ice, mint, one orange cup": "goes-the-other-way",
+       "brick, sky, sand, sea in equal parts": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A white cup stands in orange lamp light by a window with blue dusk.",
+      "a": "the side toward the window",
+      "no": {
+       "the side toward the lamp": "goes-the-other-way",
+       "none: the cup is white": "no-comparison"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“Beige is a warm color.” It lies on an orange cloth.",
+      "a": "cooler than the cloth",
+      "no": {
+       "warmer than the cloth": "goes-the-other-way",
+       "warm, as the name says": "no-comparison"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "You change a scene from noon to evening lamp light, everything else stays.",
+      "a": "Lean each color a little toward orange.",
+      "no": {
+       "Paint each thing in pure orange.": "forgets-the-amount",
+       "Lean each color a little toward blue.": "goes-the-other-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-does-it-lean",
+   "can": "lean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "lean",
+    "groups": {
+     "w": "to the warm side",
+     "c": "to the cool side"
+    },
+    "items": [
+     {
+      "t": "a green with yellow added",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a red with a little orange",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a violet with more red in it",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a yellow with a trace of red: egg yolk",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a gray with a pinch of rust",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a white with a drop of yellow: cream",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a brown with extra orange: caramel",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a photo taken by candlelight",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a pink that goes toward salmon",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a gray-green with straw yellow in it",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a white wall in the last light of the day",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "black ink with a brownish cast",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a green like a ripe olive",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "paper that has yellowed with age",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a violet like a ripe plum with a red side",
+      "g": "w",
+      "e": {
+       "c": "leans-cool"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a green with blue added",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a red with a little violet",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "a yellow with a trace of green: lemon",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "a gray with a drop of blue: slate",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a violet with more blue in it",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a pink that goes toward lilac",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a white with a drop of blue",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "a snow shadow under a blue sky",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a brown with some blue stirred in",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a photo taken in deep shade on a clear day",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "a green like mint or sea glass",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "black ink with a bluish cast",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a white shirt under a lamp of 6500 K instead of 2700 K",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a red like raspberry, beside a red like tomato",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a gray like wet stone at dusk under a clear sky",
+      "g": "c",
+      "e": {
+       "w": "leans-warm"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-family-in-a-row",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "eight greens",
+      "e": "moss, mint, olive, lime"
+     },
+     {
+      "f": "eight grays or beiges",
+      "e": "cement, oat, ash, slate"
+     },
+     {
+      "f": "eight reds and pinks",
+      "e": "tomato, raspberry, salmon, rose"
+     }
+    ]
+   },
+   "materials": "found colors: magazines, packages, paint cards, cloth; blunt scissors, glue, paper; or colored pencils",
+   "setup": "collect {f} from paper and packages ({e})",
+   "ask": "lay them in a row from the warmest to the coolest | defend each place in half a sentence: it leans toward ... | give each one a name that tells the lean | take one from the middle and lay it at each end: how does its look change? | mark with a question mark any pair where two honest people could disagree | hues hard to tell apart? sort by the names a partner gives you, or by a list of words, and explain the order",
+   "watch": [
+    {
+     "see": "sorted from light to dark",
+     "means": "lightness got in first",
+     "next": "pick two of the same lightness and compare only the lean"
+    },
+    {
+     "see": "two pieces can stand either way",
+     "means": "some neighbors are too close",
+     "next": "leave the question mark; that is an answer"
+    },
+    {
+     "see": "calls all greens cool",
+     "means": "a family is wide",
+     "next": "lay the most yellow one beside the bluest one"
+    },
+    {
+     "see": "the piece from the middle seems to change",
+     "means": "its neighbor changed, not the piece",
+     "next": "write: cooler than ..., warmer than ..."
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "turn-the-scene-round",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a kitchen at breakfast"
+     },
+     {
+      "s": "a bus stop in the rain"
+     },
+     {
+      "s": "a boat in a harbor"
+     },
+     {
+      "s": "a street at night with one shop"
+     }
+    ]
+   },
+   "materials": "paper; colored pencils, or only a pencil and written color names",
+   "setup": "plan {s} twice, as a small sketch with four or five large areas",
+   "ask": "sketch 1: warm colors cover most of it, one small thing is cool | sketch 2: cool colors cover most of it, one small thing is warm | write in every area which color it is and which way it leans; that is enough if you have no colors | say for each sketch where the light comes from: lamp, low sun, gray sky | write what the accent is for; pretty is no reason",
+   "watch": [
+    {
+     "see": "both sides are equally large",
+     "means": "then nothing dominates",
+     "next": "turn two areas over to one side"
+    },
+    {
+     "see": "the accent is spread everywhere",
+     "means": "it has become a second main color",
+     "next": "keep it in one place"
+    },
+    {
+     "see": "all things are pure orange in sketch 1",
+     "means": "lamp light only leans colors",
+     "next": "let the green thing stay green, with some yellow in it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "mood words such as calming": "color-psychology-and-association",
+  "does warm come forward": "color-temperature-spatial-effects",
+  "first steps, warm word or real heat": "color-temperature"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Color_temperature"
+ ],
+ "lines": {
+  "warm.i1": "By the wheel rule, which one is the warmest here?",
+  "warm.i1.why": "Count the steps on the twelve-part wheel. From orange it is 2 steps to red, to yellow-green 3, to blue-violet 5.",
+  "warm.i2": "By the wheel rule, which one is the coolest here?",
+  "warm.i2.why": "Count the steps on the twelve-part wheel. From orange it is 4 steps to violet, to red-orange 1, to yellow 2.",
+  "warm.i3": "By the wheel rule, which one is the warmest here?",
+  "warm.i3.why": "Count the steps on the twelve-part wheel. From orange it is 1 step to red-orange, to green 4, to blue-green 5.",
+  "warm.i4": "By the wheel rule, which one is the coolest here?",
+  "warm.i4.why": "Count the steps on the twelve-part wheel. From orange it is 5 steps to blue-green, to red-orange 1, to yellow 2.",
+  "warm.i5": "By the wheel rule, which one is the warmest here?",
+  "warm.i5.why": "Count the steps on the twelve-part wheel. From orange it is 2 steps to yellow, to violet 4, to blue-green 5.",
+  "warm.i6": "By the wheel rule, which one is the coolest here?",
+  "warm.i6.why": "Count the steps on the twelve-part wheel. From orange it is 5 steps to blue-green, to red-orange 1, to green 4.",
+  "warm.i7": "By the wheel rule, which one is the warmest here?",
+  "warm.i7.why": "Count the steps on the twelve-part wheel. From orange it is no step to orange, to red-orange 1, to green 4.",
+  "warm.i8": "By the wheel rule, which one is the coolest here?",
+  "warm.i8.why": "Count the steps on the twelve-part wheel. From orange it is 5 steps to blue-violet, to yellow 2, to violet 4.",
+  "warm.i9": "By the wheel rule, which one is the warmest here?",
+  "warm.i9.why": "Count the steps on the twelve-part wheel. From orange it is 3 steps to yellow-green, to green 4, to blue 6.",
+  "warm.i10": "By the wheel rule, which one is the coolest here?",
+  "warm.i10.why": "Count the steps on the twelve-part wheel. From orange it is 6 steps to blue, to yellow-orange 1, to yellow 2.",
+  "warm.i11": "By the wheel rule, which one is the warmest here?",
+  "warm.i11.why": "Count the steps on the twelve-part wheel. From orange it is 2 steps to yellow, to red-violet 3, to green 4.",
+  "warm.i12": "By the wheel rule, which one is the coolest here?",
+  "warm.i12.why": "Count the steps on the twelve-part wheel. From orange it is 2 steps to red, to orange 0, to red-orange 1.",
+  "warm.i13": "By the wheel rule, which one is the warmest here?",
+  "warm.i13.why": "Count the steps on the twelve-part wheel. From orange it is 1 step to yellow-orange, to red 2, to violet 4.",
+  "warm.i14": "By the wheel rule, which one is the coolest here?",
+  "warm.i14.why": "Count the steps on the twelve-part wheel. From orange it is 4 steps to green, to yellow 2, to red-violet 3.",
+  "warm.i15": "By the wheel rule, which one is the warmest here?",
+  "warm.i15.why": "Count the steps on the twelve-part wheel. From orange it is 1 step to red-orange, to red-violet 3, to blue-violet 5.",
+  "warm.i16": "By the wheel rule, which one is the coolest here?",
+  "warm.i16.why": "Count the steps on the twelve-part wheel. From orange it is 5 steps to blue-violet, to yellow 2, to yellow-green 3.",
+  "warm.i17": "Where is it the warmer one of the two?",
+  "warm.i17.why": "Orange is warmer than yellow-green, and blue is cooler. The neighbor decides.",
+  "warm.i18": "Where is it the cooler one of the two?",
+  "warm.i18.why": "Violet stands between red and blue on the wheel.",
+  "warm.i19": "Which one is warmer?",
+  "warm.i19.why": "Inside one family the lean decides.",
+  "warm.i20": "Which one is cooler?",
+  "warm.i20.why": "Green lies nearer to blue than orange does.",
+  "warm.i21": "Which one is warmer?",
+  "warm.i21.why": "A trace of orange is enough to lean a gray to the warm side.",
+  "warm.i22": "What do you do?",
+  "warm.i22.why": "Painters do not agree on blues. “Leans toward green” is clear to everybody.",
+  "warm.i23": "Which one gives the more orange light?",
+  "warm.i23.why": "The K scale runs the other way from the painters’ words: low numbers are orange, high numbers bluish.",
+  "warm.i24": "You want the lamp to look bluish. Where to?",
+  "warm.i24.why": "High K means bluish light.",
+  "warm.i25": "What would a thermometer show?",
+  "warm.i25.why": "Warm and cool are words for a look.",
+  "warm.i26": "Which temperature dominates?",
+  "warm.i26.why": "Dominant means that it covers the most.",
+  "warm.i27": "Which temperature dominates?",
+  "warm.i27.why": "Equal amounts, equally spread, so no side covers more.",
+  "warm.i28": "What is the boat in this plan?",
+  "warm.i28.why": "A small part that differs from everything around it is called an accent.",
+  "warm.i29": "Which list fits?",
+  "warm.i29.why": "Three warm colors cover most of it, and one cool thing stands alone.",
+  "warm.i30": "Which side of the cup looks cooler?",
+  "warm.i30.why": "Each side sends back the light that reaches it.",
+  "warm.i31": "How does it look there?",
+  "warm.i31.why": "Beige is a dull orange or yellow. The strong orange beside it is warmer.",
+  "warm.i32": "Which step fits?",
+  "warm.i32.why": "Lamp light tints all things but does not wipe out their own colors.",
+  "lean": "compared with the plain color, which way was this one pushed?",
+  "lean.w": "to the warm side",
+  "lean.c": "to the cool side",
+  "lean.w1": "Yellow pulls green toward orange on the wheel.",
+  "lean.w2": "Orange is the warm end itself.",
+  "lean.w3": "Red lies nearer to orange than violet does.",
+  "lean.w4": "Red moves yellow toward orange.",
+  "lean.w5": "Rust is a dull orange.",
+  "lean.w6": "The drop leans the white toward yellow.",
+  "lean.w7": "More orange, so nearer to the warm end.",
+  "lean.w8": "Candlelight is orange, so all colors shift that way.",
+  "lean.w9": "Salmon has some orange in it.",
+  "lean.w10": "Straw yellow pulls it away from blue.",
+  "lean.w11": "Low sunlight is more orange than noon light.",
+  "lean.w12": "Brown is a dark orange.",
+  "lean.w13": "Olive green holds much yellow.",
+  "lean.w14": "Its white has moved toward yellow.",
+  "lean.w15": "The red side lies nearer to orange.",
+  "lean.w16": "Blue is the cool end itself.",
+  "lean.w17": "Violet lies nearer to blue than red does.",
+  "lean.w18": "Green lies nearer to blue than yellow does.",
+  "lean.w19": "The drop leans the gray toward blue.",
+  "lean.w20": "It moves toward the blue end.",
+  "lean.w21": "Lilac has some blue in it.",
+  "lean.w22": "Even a trace of blue leans the white.",
+  "lean.w23": "The shadow is lit mostly by the blue sky.",
+  "lean.w24": "Blue pulls the brown away from orange.",
+  "lean.w25": "Blue skylight reaches the shade, direct sun does not.",
+  "lean.w26": "Both lean toward blue.",
+  "lean.w27": "The cast is blue.",
+  "lean.w28": "A higher K number means more bluish light.",
+  "lean.w29": "Raspberry red has a trace of violet.",
+  "lean.w30": "Dusk light from the sky is bluish."
+ }
+}

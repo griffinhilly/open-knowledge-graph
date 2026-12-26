@@ -37,6 +37,10 @@
   "misses-the-tie": {
    "means": "You may be stopping before both sides are worked out.",
    "next": "Write down one number for each plan."
+  },
+  "overlooks-the-result": {
+   "means": "You may have missed that the reason points to what came of it, or may come.",
+   "next": "Ask: what does the speaker say will come of it, or did come of it?"
   }
  },
  "tasks": {

@@ -1,0 +1,752 @@
+{
+ "topic": "water-and-reflections-in-landscape",
+ "learner": "self",
+ "understand": {
+  "below": "in calm water the mirror picture of a point lies straight below it, as far below the waterline as the point is above it",
+  "equal": "a post that stands upright in the water has a mirror picture of the same length",
+  "back": "a thing that stands back from the edge is partly cut off in the mirror picture, first its foot; the bank hides it",
+  "lower": "the mirror picture shows the thing as if seen from lower down: more of the underside of a bridge or boat",
+  "angle": "look steeply down: you see into the water; look across at a low angle: you see mostly mirror",
+  "tone": "reflections are a little calmer in light and dark: light things usually look darker, dark things sometimes a bit lighter than above",
+  "ripples": "small waves break the picture into strips and stretch it downward",
+  "safe": "drawing water is done from photos, films, a bowl or from a safe place with a grown-up; nobody goes alone to open water"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "says whether mirror, view through or broken strips lead in a scene"
+  },
+  "length": {
+   "claim": "explain",
+   "does": "works out and checks reflections by measuring, and finds false claims"
+  },
+  "mirror": {
+   "claim": "produce",
+   "does": "tests a pencil on a dark shiny surface and draws what is seen"
+  },
+  "wind": {
+   "claim": "transfer",
+   "does": "draws the same scene in calm water and in ripples"
+  }
+ },
+ "errors": {
+  "copies-upside-down": {
+   "looks": "takes the reflection for a turned copy of the view",
+   "suggests": "that is almost true far away",
+   "next": "from where does the mirror look? from below"
+  },
+  "wrong-length": {
+   "looks": "gets the length or place wrong",
+   "suggests": "may measure from the wrong line",
+   "next": "measure from the waterline, up and down"
+  },
+  "always-darker": {
+   "looks": "says that reflections are always darker or always equal",
+   "suggests": "many books say it so",
+   "next": "compare one light and one dark thing"
+  },
+  "forgets-the-angle": {
+   "looks": "overlooks from where one looks",
+   "suggests": "the water is the same",
+   "next": "do you look down or across?"
+  },
+  "forgets-the-wind": {
+   "looks": "overlooks ripples",
+   "suggests": "calm water is easier to draw",
+   "next": "look for long bright or dark strips"
+  },
+  "alone-at-the-water": {
+   "looks": "goes to open water alone",
+   "suggests": "it looks close and calm",
+   "next": "photo, film, bowl; or a grown-up beside you"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mirror-window-or-strips",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "m": "a clear mirror picture",
+     "w": "through it, down to the bottom",
+     "s": "broken strips of color"
+    },
+    "items": [
+     {
+      "t": "A lake at dawn without a breath of wind. You look across to the far shore.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A smooth puddle, seen from ten steps away, with a red house behind it.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Black, calm water in a harbor basin, masts on the other side.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "From a bench you look over a glassy pond toward the willows opposite.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Still water in a wide ditch, far in front of you, under a bright sky.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The far half of a calm pond, while you stand well back from the shore.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A flooded meadow in the evening, not a ripple, trees at its far rim.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A photo taken just above a quiet pool, with mountains at the back.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A smooth black puddle under a street lamp, seen far ahead at night.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Calm canal, the row of houses on the other bank.",
+      "g": "m",
+      "e": {
+       "w": "forgets-the-angle",
+       "s": "forgets-the-wind"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A glass bowl of water with pebbles. You look straight down.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A clear, shallow stream from a bridge, right below you, the water quite smooth.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A white bathtub full of clean water, seen from above.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A bucket of clear water with a key in it, right at your feet.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A photo from a drone, straight down on a calm, clear bay with light sand.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A calm swimming pool from a high window right above it. You can count the tiles.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A bird bath with two inches of clean, still water. You lean over it.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A clear puddle on light stones, with your eyes right above it.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "An aquarium without a lid, seen from the top, the pump switched off.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A film shows a calm rock pool from straight above, with crabs on its floor.",
+      "g": "w",
+      "e": {
+       "m": "forgets-the-wind",
+       "s": "forgets-the-wind"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A breeze moves over the lake. The white boat on it has a long, wobbling double.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A duck swims through the mirror picture of a tree.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The evening sun makes a long glittering path on the sea.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Rain begins to fall on a pond full of reflected trees.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Street lamps stand like long shaky columns in the river.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A ferry has passed, and the harbor lights dance.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Wind drives small waves over the lake, and the red barn on the far side turns into red dashes.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A fountain splashes into the basin in which the palace is mirrored.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A stone has just been thrown into the still pool with the moon in it.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A river runs quickly over stones, and the green of the trees flickers on it.",
+      "g": "s",
+      "e": {
+       "m": "forgets-the-wind",
+       "w": "forgets-the-angle"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-below",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "low",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A post stands upright in calm water. In your drawing 4 cm of it are above the waterline.",
+      "a": "4 cm",
+      "no": {
+       "2 cm": "wrong-length",
+       "8 cm": "wrong-length"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A post stands upright in calm water. A lamp hangs on it, 3 cm above the waterline in the drawing.",
+      "a": "3 cm below the line",
+      "no": {
+       "1 1/2 cm below the line": "wrong-length",
+       "6 cm below the line": "wrong-length"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In a photo a mast is 7 cm above the waterline. Its double reaches 7 cm down. The water is calm.",
+      "a": "14 cm",
+      "no": {
+       "7 cm": "wrong-length",
+       "3 1/2 cm": "wrong-length"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A post in calm water leans to the right.",
+      "a": "also to the right",
+      "no": {
+       "to the left": "copies-upside-down",
+       "it stands upright": "copies-upside-down"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A house stands far behind the shore, on a low bank.",
+      "a": "its lowest part",
+      "no": {
+       "its roof and chimney": "wrong-length",
+       "its left side": "copies-upside-down"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You look over calm water at a bridge.",
+      "a": "the underside of the bridge",
+      "no": {
+       "the road on the bridge": "copies-upside-down",
+       "the sky above the bridge only": "copies-upside-down"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A drawing of a boat was turned round and pasted under itself. Something looks wrong.",
+      "a": "The mirror shows the boat from lower down.",
+      "no": {
+       "The mirror swaps the left and right side of it.": "copies-upside-down",
+       "The mirror makes the boat longer.": "wrong-length"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On the lake: a white boat (gray 1) and a dark wood (gray 9).",
+      "a": "boat 2, wood 8",
+      "no": {
+       "boat 0, wood 10": "always-darker",
+       "boat 1, wood 1": "always-darker"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Reflections are always darker than the thing.”",
+      "a": "a black hull in water that mirrors sky haze",
+      "no": {
+       "a white wall in a calm lake": "always-darker",
+       "a yellow lamp in a dark river": "always-darker"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Near your feet you see stones under water. Farther out you see only sky in it.",
+      "a": "the angle at which you look",
+      "no": {
+       "the depth, and nothing else": "forgets-the-angle",
+       "the wind, and nothing else": "forgets-the-wind"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pupils draw a pond as one even mirror, also right at the front.",
+      "a": "let the bottom show there",
+      "no": {
+       "make the mirror clearer there": "forgets-the-angle",
+       "add waves only at the far shore": "forgets-the-wind"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wind comes up. The mirrored tower turns into strips.",
+      "a": "longer, downward",
+      "no": {
+       "shorter, and upward": "wrong-length",
+       "only wider": "wrong-length"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You want to draw a pond from nature. No grown-up is free today.",
+      "a": "use a photo or a film",
+      "no": {
+       "go, but stay on the bank": "alone-at-the-water",
+       "go, but only for ten minutes": "alone-at-the-water"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You put a pencil upright on a switched-off phone that lies flat. You see its double.",
+      "a": "calm water",
+      "no": {
+       "ripples": "forgets-the-wind",
+       "the bottom of the lake": "forgets-the-angle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The pencil stands 2 cm behind the phone, not on it. You look from low down.",
+      "a": "its upper part only",
+      "no": {
+       "the whole pencil": "wrong-length",
+       "its lower part only": "wrong-length"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sky at the top is dark blue, near the horizon pale. The lake is calm.",
+      "a": "from the pale low sky",
+      "no": {
+       "from the dark sky overhead": "forgets-the-angle",
+       "from the ground of the lake": "forgets-the-angle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A tree on the bank is 6 cm high in the drawing. A pupil draws 3 cm for its double, “because water swallows half”. The tree stands right at the edge.",
+      "a": "It should be about 6 cm.",
+      "no": {
+       "The double should be 3 cm.": "wrong-length",
+       "The double should be 12 cm.": "wrong-length"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You draw each ripple on the whole lake. It looks like a net.",
+      "a": "few strokes, wide in front, thin at the back",
+      "no": {
+       "more strokes at the back": "forgets-the-wind",
+       "strokes from top to bottom": "forgets-the-wind"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The surface of the lake looks as if it stood upright like a wall.",
+      "a": "level strokes that get closer toward the back",
+      "no": {
+       "upright strokes all over": "forgets-the-angle",
+       "a dark line round the lake": "forgets-the-angle"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A swan is mirrored. In your drawing its double sits 1 cm to the right of it.",
+      "a": "move it straight below the swan",
+      "no": {
+       "move it a little farther to the right": "copies-upside-down",
+       "turn its head the other way": "copies-upside-down"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You compare a photo: barn 5 cm above the line, its double 4 cm. The barn stands back from the shore.",
+      "a": "No, the bank hides part of it.",
+      "no": {
+       "Yes, both must be 5 cm.": "wrong-length",
+       "Yes, the double must be longer.": "wrong-length"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-lake-on-the-table",
+   "can": "mirror",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a pencil that stands upright"
+     },
+     {
+      "t": "a pencil that leans to the right"
+     },
+     {
+      "t": "a small box with its front at the edge"
+     },
+     {
+      "t": "a small box two fingers behind the edge"
+     }
+    ]
+   },
+   "materials": "a phone or tablet that is switched off, or a dark, shiny plate; pencil (hold it upright with one hand, or stick it in a lump of modeling clay), small box, ruler, paper",
+   "setup": "your lake is the dark screen, flat on the table; at it stands: {t}",
+   "ask": "bring your eyes low, a little above the table; look across, not down | draw what you see above the line, then what you see below it | measure in your drawing: tip to line, line to mirrored tip | move your head up slowly: what happens to the mirror picture? when does the shine give way to your own view into the plate? | find one thing that you see in the mirror but not directly, such as the underside of a pencil held level above the plate | now cover the mirror picture in your drawing; construct it: from three points go straight down, equally far; compare | write one rule for things at the edge and one for things behind it",
+   "watch": [
+    {
+     "see": "the double is shorter in the drawing than in the measurement",
+     "means": "many people draw it so",
+     "next": "go down from the line as far as you went up"
+    },
+    {
+     "see": "the double leans the other way",
+     "means": "it was turned round, not mirrored",
+     "next": "mirror the tip straight down, then join it to the foot"
+    },
+    {
+     "see": "you see no double",
+     "means": "you look down too steeply, or the room is too bright",
+     "next": "lower your eyes, turn away from the window"
+    },
+    {
+     "see": "the numbers differ by a few millimeters",
+     "means": "your head has moved",
+     "next": "rest your chin on your fist and measure again"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | no water near the phone or tablet; no glass mirror needed"
+  },
+  {
+   "id": "calm-then-wind",
+   "can": "wind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a post with a lamp, a dark wood behind"
+     },
+     {
+      "s": "a white house at the edge, a red boat"
+     },
+     {
+      "s": "two trees, one upright, one leaning"
+     }
+    ]
+   },
+   "materials": "paper folded across the middle, pencil, eraser; a photo of a lake if you have one",
+   "setup": "the scene stands above the fold: {s}; the fold is the waterline",
+   "ask": "draw the scene above the fold, simple shapes, three grays | below it construct the mirror picture for calm water: go straight down, equally far | change the grays a little: light things one step darker, dark things one step lighter | trace the sheet for a second version: wind; cut the mirror picture into level strips with the eraser, shift some a little left or right, and let the shape run on farther down | strokes in front wide apart, at the back close together | turn both sheets upside down: in which one is it hard to say what is up? | write three words for the change: broken, longer, ... | check with a photo from a book: which of your rules do you find there?",
+   "watch": [
+    {
+     "see": "the double in the wind has vanished",
+     "means": "too much was erased",
+     "next": "leave the colors, break only the shape"
+    },
+    {
+     "see": "the strips slant",
+     "means": "then the lake tilts",
+     "next": "rule them level with the fold"
+    },
+    {
+     "see": "both versions have the same grays above and below",
+     "means": "water seldom gives back all the light",
+     "next": "move each gray one step toward the middle"
+    },
+    {
+     "see": "you want to look at a real lake",
+     "means": "a good idea, with a grown-up beside you",
+     "next": "from a bench or path, never alone at the edge"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | draw from a photo, a film or your head; open water only with a grown-up beside you, well back from the edge"
+  }
+ ],
+ "left_out": {
+  "sea waves in detail": "not here",
+  "painting far things paler": "atmospheric perspective pages",
+  "formula of the reflecting share": "physics"
+ },
+ "sources": [
+  "https://eclecticlight.co/2026/02/25/on-reflection-optics/",
+  "https://gurneyjourney.blogspot.com/2007/12/water-reflections-part-1.html",
+  "https://watercolourworkout.substack.com/p/two-for-one (summary only: dark things often look lighter in the water, light ones darker)",
+  "https://en.wikipedia.org/wiki/Fresnel_equations (from memory, please check: reflection grows as the look gets flatter)"
+ ],
+ "lines": {
+  "kind": "What will you mostly see on the water?",
+  "kind.m": "Smooth water and a low, flat look give a mirror.",
+  "kind.w": "A steep look into clear, shallow water passes the surface.",
+  "kind.s": "Ripples tilt the surface in many directions.",
+  "kind.w1": "No wind, flat look: a mirror.",
+  "kind.w2": "From far away you look at the puddle very flatly.",
+  "kind.w3": "Calm water and a low look show the masts upside down.",
+  "kind.w4": "Glassy means no ripples, and you look across.",
+  "kind.w5": "Far in front means a flat look, so it shows the sky.",
+  "kind.w6": "The farther the water, the flatter your look.",
+  "kind.w7": "However shallow it is, the flat look makes a mirror.",
+  "kind.w8": "The camera is low, so it looks across the water.",
+  "kind.w9": "A smooth puddle mirrors the lamp when you look flatly.",
+  "kind.w10": "Nothing moves the water, and you look across it.",
+  "kind.w11": "Straight down is the steepest look of all.",
+  "kind.w12": "You look down from above, and the bottom is near.",
+  "kind.w13": "Steep look, clean water, light bottom.",
+  "kind.w14": "You look down into it and see the key.",
+  "kind.w15": "The camera looks straight down.",
+  "kind.w16": "You can count the tiles only if you see through the surface.",
+  "kind.w17": "You lean over it, so your look is steep.",
+  "kind.w18": "From above you see the stones.",
+  "kind.w19": "No pump, no ripples, and a look from the top.",
+  "kind.w20": "You see the crabs because the look is steep and the water clear.",
+  "kind.w21": "The wobbling double is made of strips.",
+  "kind.w22": "The waves behind the duck tear the tree apart.",
+  "kind.w23": "Every little wave shows a glint of its own.",
+  "kind.w24": "Each drop makes rings that break the picture.",
+  "kind.w25": "Small waves stretch each lamp downward.",
+  "kind.w26": "Its waves tilt the surface again and again.",
+  "kind.w27": "The red is still there, but in dashes.",
+  "kind.w28": "The splashing keeps the whole basin moving.",
+  "kind.w29": "The rings cut the moon into slices.",
+  "kind.w30": "Fast water is never smooth.",
+  "low.i1": "How long is its mirror picture?",
+  "low.i1.why": "Each point lies as far below the line as it stands above it.",
+  "low.i2": "Where is the lamp in the mirror picture?",
+  "low.i2.why": "Same distance, straight down from the line.",
+  "low.i3": "How far apart are the two tips?",
+  "low.i3.why": "7 up and 7 down make 14.",
+  "low.i4": "To which side does its mirror picture lean?",
+  "low.i4.why": "Every point is mirrored straight down, so right stays right.",
+  "low.i5": "Which part of it is missing first in the reflection?",
+  "low.i5.why": "The bank hides the foot of the house from the water.",
+  "low.i6": "What does the mirror picture show more of than you see directly?",
+  "low.i6.why": "The mirror sees the bridge from below.",
+  "low.i7": "Why?",
+  "low.i7.why": "From below you see more of the hull and less of the inside.",
+  "low.i8": "Which pair is likely for the water?",
+  "low.i8.why": "Light things usually get a bit darker. Dark ones can get a bit lighter.",
+  "low.i9": "Which case can break this rule?",
+  "low.i9.why": "Dark things can look a little lighter in the water, since other light comes from it too.",
+  "low.i10": "What has changed?",
+  "low.i10.why": "Steep look: into the water. Flat look: mirror.",
+  "low.i11": "What would make the front more true?",
+  "low.i11.why": "In front we look down steeply.",
+  "low.i12": "In which direction does the whole shape grow?",
+  "low.i12.why": "Small tilted waves show parts of the tower also lower down.",
+  "low.i13": "What do you do?",
+  "low.i13.why": "Banks can be slippery or break off. Open water needs a grown-up beside you.",
+  "low.i14": "What is the phone in this model?",
+  "low.i14.why": "A dark, smooth surface mirrors like calm water.",
+  "low.i15": "What do you see in the phone?",
+  "low.i15.why": "The foot of the pencil finds no mirror. That is how a bank cuts things off.",
+  "low.i16": "Where does the far part of the lake get its color?",
+  "low.i16.why": "A flat look is mirrored up at a flat angle, toward the horizon.",
+  "low.i17": "What is true?",
+  "low.i17.why": "Water makes it a bit duller, but not shorter.",
+  "low.i18": "What helps?",
+  "low.i18.why": "Far ripples lie close together and look like thin lines.",
+  "low.i19": "What could lay it flat?",
+  "low.i19.why": "Level strokes say: this lies flat.",
+  "low.i20": "What do you correct?",
+  "low.i20.why": "Swan and double lie on one upright line.",
+  "low.i21": "Is the photo wrong?",
+  "low.i21.why": "Equal lengths hold for things that rise straight out of the water."
+ }
+}

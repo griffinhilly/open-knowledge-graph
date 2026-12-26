@@ -1,0 +1,839 @@
+{
+ "topic": "food-waste-reduction",
+ "learner": "self",
+ "understand": {
+  "order": "first buy what is needed, then keep it well, then use it all, then pass it on, then compost",
+  "safe": "food that is not safe is thrown out, not saved, not given away; never taste to find out",
+  "signs": "limp, bent or past best by is not the same as spoiled",
+  "numbers": "UN: 1.05 billion tonnes wasted in 2022, 60% of it in homes, 19% of the food on offer to people; about 13% is lost before the shop",
+  "cause": "waste comes from packs, plans, dates and work hours more than from bad people",
+  "parts": "stems, tops and rinds can be food; rhubarb leaves and green potatoes are not"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "orders ideas by the step at which they save food"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "decides between rescue and trash, and reads numbers"
+  },
+  "cook": {
+   "claim": "produce",
+   "does": "plans a meal from what has to go first"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds a cause without blame and one change for it"
+  }
+ },
+ "errors": {
+  "saves-the-unsafe": {
+   "looks": "wants to rescue food that is no longer safe",
+   "suggests": "throwing away feels like the bigger wrong",
+   "next": "ask first: safe? then: how do we use it?"
+  },
+  "throws-away-the-good": {
+   "looks": "throws out food that only looks tired",
+   "suggests": "it does not look like the picture",
+   "next": "name what exactly is wrong with it"
+  },
+  "blames-people": {
+   "looks": "explains waste by lazy or careless people",
+   "suggests": "it is a quick answer",
+   "next": "ask: what in the plan, the pack or the day led to it?"
+  },
+  "misreads-the-numbers": {
+   "looks": "draws from a number what it does not say",
+   "suggests": "big numbers impress",
+   "next": "ask: a part of what? in which year? counted how?"
+  },
+  "late-help-only": {
+   "looks": "thinks first of compost and trash",
+   "suggests": "these come last, so they are seen",
+   "next": "go one step back: what would have kept it from being left over?"
+  },
+  "counts-wrong": {
+   "looks": "slips in the sum",
+   "suggests": "parts and wholes change places",
+   "next": "write what is one whole"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-help",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "b": "before buying",
+     "k": "at home, while it is fresh",
+     "u": "in the kitchen: use it all",
+     "g": "after that: pass it on or compost"
+    },
+    "items": [
+     {
+      "t": "Look into the refrigerator, then write the list.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Buy three loose carrots, not the five-pound bag.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Plan two dinners that share one head of cabbage.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Ask who is home for dinner this week.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Skip “buy two, get one free” when one is enough.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Buy for six dinners, since the seventh is made of leftovers.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Pick the small milk, since the big one was never finished.",
+      "g": "b",
+      "e": {
+       "k": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Move yesterday’s food to the front of the shelf.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Freeze half the loaf on the first day.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Write the day on the box of leftovers.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Keep apples away from the lettuce.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Stand parsley in a glass of water.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Set the refrigerator to 40°F (4°C) or below.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Freeze half the bananas before they turn black.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Wash berries only when somebody eats them.",
+      "g": "k",
+      "e": {
+       "b": "late-help-only",
+       "u": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Broccoli stems go into the soup.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Dry bread becomes crumbs or bread soup.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Cooked rice from yesterday, kept cold, turns into fried rice.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Carrot tops are ground into pesto.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Soft tomatoes end in a sauce.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Radish leaves go into the pan with garlic.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Beans from last night fill today’s tacos.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Wilted spinach goes into a curry.",
+      "g": "u",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "g": "late-help-only"
+      }
+     },
+     {
+      "t": "Unopened cans go to the food pantry.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "Coffee grounds and onion skins go on the compost heap.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "A school puts whole, unpeeled fruit on a share table.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "The bakery gives its evening bread to a shelter.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "Neighbors take the extra zucchini from the garden.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "Eggshells go into the bin for garden soil.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     },
+     {
+      "t": "Stale oats go to someone who keeps hens and asked for them.",
+      "g": "g",
+      "e": {
+       "b": "late-help-only",
+       "k": "late-help-only",
+       "u": "late-help-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rescue-or-not",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "res",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Pasta salad stood in the sun from noon to three.",
+      "a": "the trash",
+      "no": {
+       "a second dinner": "saves-the-unsafe",
+       "the food pantry": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Carrots are bent and have two legs.",
+      "a": "anything a carrot does",
+      "no": {
+       "animal food only": "throws-away-the-good",
+       "compost only": "throws-away-the-good"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lettuce is limp but not slimy.",
+      "a": "half an hour in ice water",
+      "no": {
+       "a day on the counter": "saves-the-unsafe",
+       "a hot rinse": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Families who waste food just do not care.”",
+      "a": "what made it hard to use in time?",
+      "no": {
+       "who is the worst of them?": "blames-people",
+       "why are they so lazy?": "blames-people"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The UN counted 1.05 billion tonnes of wasted food in 2022. Homes made 60%.",
+      "a": "about 0.63 billion tonnes",
+      "no": {
+       "about 0.42 billion tonnes": "counts-wrong",
+       "about 1.65 billion tonnes": "counts-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“19% of food for shoppers is wasted. 13% is lost before the shop.”",
+      "a": "no, they are parts of different wholes",
+      "no": {
+       "yes, since 19 and 13 make exactly 32": "misreads-the-numbers",
+       "yes, but only for the rich countries": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A headline from 2011: “One third of all food is wasted.”",
+      "a": "whether there is a newer count",
+      "no": {
+       "whether people are more careless now": "blames-people",
+       "whether a third is really a lot": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A home wastes $9 of food a week.",
+      "a": "$468",
+      "no": {
+       "$61": "counts-wrong",
+       "$520": "counts-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A bag of 10 oranges costs $5, loose ones are 60 cents. A family eats 6.",
+      "a": "loose: $3.60",
+      "no": {
+       "the bag: 50 cents each": "counts-wrong",
+       "both cost the same": "counts-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A restaurant serves huge plates. Much comes back.",
+      "a": "smaller plates, seconds for free",
+      "no": {
+       "a second and bigger trash can": "late-help-only",
+       "a sign on the wall: “Shame on you”": "blames-people"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A school throws away much milk. Lunch lasts 12 minutes.",
+      "a": "too little time to drink it",
+      "no": {
+       "children never like milk": "blames-people",
+       "the milk is too white": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Chicken from Sunday, today is Friday. “Throwing it out is a sin.”",
+      "a": "day five is too late; freeze it earlier",
+      "no": {
+       "heat it for very long, then it is fine": "saves-the-unsafe",
+       "taste a little of it first, then decide": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Potato salad is left after a party, 90 minutes out, 72°F.",
+      "a": "yes, into the cold right now",
+      "no": {
+       "no, anything left out is lost": "throws-away-the-good",
+       "yes, tomorrow morning": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cook peels off thick broccoli skin and throws the stem away.",
+      "a": "a good part of what was paid for",
+      "no": {
+       "nothing, the stems are poisonous": "throws-away-the-good",
+       "only something for hens to pick at": "throws-away-the-good"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rhubarb leaves are left over.",
+      "a": "no, they are poisonous",
+      "no": {
+       "yes, all leaves can be eaten": "saves-the-unsafe",
+       "yes, if they are boiled": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Green potato peel, a cook wants chips from it.",
+      "a": "no, it can make you ill",
+      "no": {
+       "yes, then nothing goes to waste": "saves-the-unsafe",
+       "yes, if they are very crisp": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Compost makes waste all right.”",
+      "a": "growing it took water and work",
+      "no": {
+       "compost is bad for most garden soil": "late-help-only",
+       "compost is only something for farms": "late-help-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A family of four plans 7 dinners and always eats out on Friday.",
+      "a": "plan 6, one of them from leftovers",
+      "no": {
+       "buy a second refrigerator": "late-help-only",
+       "cook 7 and compost one": "late-help-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A food pantry gets a bag with open cereal and a cooked casserole.",
+      "a": "please, only closed packs",
+      "no": {
+       "thank you, all food helps": "saves-the-unsafe",
+       "people in need are not picky": "blames-people"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A week’s list: 2 heads of lettuce bought, 1 thrown out, three weeks in a row.",
+      "a": "buy one",
+      "no": {
+       "eat lettuce faster": "blames-people",
+       "buy three, one will be good": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two causes: “we forgot it” 8 times, “too much cooked” 3 times.",
+      "a": "with a shelf where it is seen",
+      "no": {
+       "with smaller pots for every meal": "misreads-the-numbers",
+       "with a compost bin by the door": "late-help-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone eats until it hurts, so that nothing is thrown away.",
+      "a": "a box in the cold is kinder",
+      "no": {
+       "that is how to save food": "blames-people",
+       "then cook nothing at all": "blames-people"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bread: 20 slices, 5 end in the trash each week.",
+      "a": "a quarter",
+      "no": {
+       "a fifth": "counts-wrong",
+       "a third": "counts-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Cheese rind, hard and clean, from a block of Parmesan.",
+      "a": "simmer it in a soup",
+      "no": {
+       "eat it as a snack": "throws-away-the-good",
+       "keep it on a warm shelf": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A family of three buys a five-pound bag of onions and uses one pound before the rest sprouts.",
+      "a": "four fifths",
+      "no": {
+       "one fifth": "counts-wrong",
+       "one half": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Milk is one day past its best-by date. It was cold all the time.",
+      "a": "how long it tastes best",
+      "no": {
+       "that it is poison from today": "throws-away-the-good",
+       "that it may stand on the counter now": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Friends stay longer. Lasagna has been on the table for an hour and a half, at 70°F.",
+      "a": "now",
+      "no": {
+       "tomorrow, when it has cooled": "saves-the-unsafe",
+       "after it has stood for three hours": "saves-the-unsafe"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two families: one throws out much bread, one throws out much lettuce.",
+      "a": "no, each looks for its own cause",
+      "no": {
+       "yes, both should start a compost heap": "late-help-only",
+       "yes, both should stop buying fresh food": "throws-away-the-good"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A shop sells crooked cucumbers for half the price.",
+      "a": "only the shape",
+      "no": {
+       "they are old and will spoil today": "throws-away-the-good",
+       "they are meant for animals": "throws-away-the-good"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A home wasted 12 pounds of food in May and 9 pounds in June.",
+      "a": "by a quarter",
+      "no": {
+       "by a third": "counts-wrong",
+       "by three quarters": "counts-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-front-of-the-shelf",
+   "can": "cook",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "left": "cooked rice from yesterday (kept cold), half a cabbage, two eggs, a limp carrot",
+      "ideas": "fried rice; cabbage pancakes; rice soup with egg"
+     },
+     {
+      "left": "dry bread, soft tomatoes, a heel of cheese, an onion",
+      "ideas": "bread soup; baked bread with tomato; bread dumplings"
+     },
+     {
+      "left": "cooked lentils from yesterday, wilted spinach, plain yogurt, a lemon",
+      "ideas": "lentil soup; lentil cakes with yogurt; warm lentil salad"
+     },
+     {
+      "left": "ripe bananas, oats, a little milk, a handful of raisins",
+      "ideas": "banana oat cookies; oatmeal; frozen banana cream"
+     },
+     {
+      "left": "cooked chicken from yesterday (kept cold), tortillas, a pepper, canned corn",
+      "ideas": "tacos; chicken corn soup; baked tortillas"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "this has to go first: {left}",
+   "ask": "invent a meal that uses all of it and at most two things more | write what a grown-up does at the stove or with a knife, and what you do | what if someone is allergic to egg, milk or wheat? | some ideas: {ideas} | give your dish a name that would sell it",
+   "watch": [
+    {
+     "see": "If you need five more things",
+     "means": "Then you are shopping, not saving.",
+     "next": "Leave out all but two."
+    },
+    {
+     "see": "If the leftovers stood in the warm",
+     "means": "Then they are not saved, they are thrown out.",
+     "next": "Write how long each was out."
+    },
+    {
+     "see": "If your dish has a name from your family",
+     "means": "That is how many good dishes began.",
+     "next": "Ask at home for one more."
+    },
+    {
+     "see": "If cooked food in it is warmed again",
+     "means": "It has to be steaming hot all through: 165°F (74°C).",
+     "next": "Write that beside the grown-up’s step."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "find-the-cause",
+   "can": "cause",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "the Okafors bought spinach on Saturday; on Thursday it was slime; it was behind the juice",
+      "key": "cause: nobody saw it; change: a box at the front for what has to go first"
+     },
+     {
+      "story": "Marta’s mother works nights; the planned dinners stay raw in the refrigerator",
+      "key": "cause: the plan does not fit the shifts; change: two dinners that keep, or are frozen on day one"
+     },
+     {
+      "story": "at the Lins’ party half the noodles were left, and they stood out until midnight",
+      "key": "cause: too much cooked, and no clock; change: ask who comes, put half in the cold at once"
+     },
+     {
+      "story": "Grandpa throws out all cans on their best-by day",
+      "key": "cause: the date is taken for danger; change: explain what best by means"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the story: {story}",
+   "ask": "write what happened, without saying that someone is bad | ask why, three times in a row | name one small change that costs little | how would they notice after two weeks that it works? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your cause is the word lazy or careless",
+     "means": "It explains nothing and hurts.",
+     "next": "Ask what made it hard."
+    },
+    {
+     "see": "If your change is compost",
+     "means": "That comes after the waste.",
+     "next": "Go one step back."
+    },
+    {
+     "see": "If your change costs nothing",
+     "means": "People will try it.",
+     "next": "Say who does it and on which day."
+    },
+    {
+     "see": "If you thought of your own home",
+     "means": "Every home wastes something.",
+     "next": "Offer one idea, do not hold a trial."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "counting one’s own trash or plates": "watching what people at home eat and leave can hurt; stories are used",
+  "one third of all food": "old number; replaced",
+  "climate numbers": "not checked, so left out"
+ },
+ "lines": {
+  "step": "at which step does this idea save food?",
+  "step.b": "less comes into the house that nobody needs",
+  "step.k": "it lasts longer or is seen in time",
+  "step.u": "parts and leftovers turn into a meal",
+  "step.g": "people come first, then animals, then soil",
+  "res.i1": "what is the right end for it?",
+  "res.i1.why": "more than 2 hours in the warm, 1 hour if it is hotter than 90°F; giving it away would only pass on the risk",
+  "res.i2": "what are they good for?",
+  "res.i2.why": "shape has nothing to do with taste",
+  "res.i3": "what may help?",
+  "res.i3.why": "the leaves take up water again; slimy ones go on the compost",
+  "res.i4": "what is a better question?",
+  "res.i4.why": "big packs, late shifts, unclear dates and changed plans are common causes",
+  "res.i5": "how much is that?",
+  "res.i5.why": "60% of 1.05 is 0.63; the rest came from shops, restaurants and canteens",
+  "res.i6": "may you add them to 32%?",
+  "res.i6.why": "one number starts at the harvest, the other at the shop",
+  "res.i7": "what do you check first?",
+  "res.i7.why": "newer reports count loss and waste apart, with better data",
+  "res.i8": "how much is it in 52 weeks?",
+  "res.i8.why": "52 × 9 = 468",
+  "res.i9": "which is cheaper for what they eat?",
+  "res.i9.why": "the bag costs $5 for 6 eaten oranges, unless the other four are used",
+  "res.i10": "what changes most?",
+  "res.i10.why": "the reason was the size, not the guests",
+  "res.i11": "what might be a cause?",
+  "res.i11.why": "in some schools longer lunch breaks lowered waste; ask before you judge",
+  "res.i12": "what do you answer?",
+  "res.i12.why": "3 to 4 days in the cold is the limit; saving starts sooner",
+  "res.i13": "can it be saved?",
+  "res.i13.why": "2 hours have not passed; it is 1 hour if it is hotter than 90°F",
+  "res.i14": "what is lost?",
+  "res.i14.why": "peeled by a grown-up, the stem is sweet and crisp",
+  "res.i15": "may they go into a soup?",
+  "res.i15.why": "not every part of a plant is food; ask before you try a new part",
+  "res.i16": "good idea?",
+  "res.i16.why": "green and sprouted potatoes go to the compost",
+  "res.i17": "where is the gap?",
+  "res.i17.why": "compost saves a little at the end; eating it saves all of it",
+  "res.i18": "what is the simplest fix?",
+  "res.i18.why": "the plan did not fit the week",
+  "res.i19": "what will it say?",
+  "res.i19.why": "people who use a pantry deserve safe food like everyone else",
+  "res.i20": "what is the lesson?",
+  "res.i20.why": "a pattern of three weeks says more than a good intention",
+  "res.i21": "where do you start?",
+  "res.i21.why": "the bigger cause first",
+  "res.i22": "what would you tell them?",
+  "res.i22.why": "nobody has to be a trash can; stop when you are full and keep the rest",
+  "res.i23": "what part is that?",
+  "res.i23.why": "5 of 20 is ¼",
+  "res.i24": "what do cooks do with it?",
+  "res.i24.why": "it gives taste and is lifted out at the end; wax or paper rinds go to the trash",
+  "res.i25": "How much of the bag was wasted?",
+  "res.i25.why": "5 − 1 = 4 pounds, and 4 of 5 pounds are four fifths.",
+  "res.i26": "What does the date tell?",
+  "res.i26.why": "The date speaks of quality. The cold and the time since opening count for safety.",
+  "res.i27": "What is the best moment to put it away?",
+  "res.i27.why": "The limit is 2 hours, and 1 hour if it is hotter than 90°F. Half an hour is left.",
+  "res.i28": "Should both make the same change?",
+  "res.i28.why": "Bread can be frozen, lettuce cannot. The change has to fit the food and the cause.",
+  "res.i29": "What is different about them?",
+  "res.i29.why": "Many crooked vegetables never reach a shop. Eating them saves good food.",
+  "res.i30": "By which part did the waste go down?",
+  "res.i30.why": "12 − 9 = 3, and 3 of 12 is ¼. You compare with the first number."
+ },
+ "sources": [
+  "https://news.un.org/en/story/2024/03/1148036",
+  "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "https://www.fda.gov/food/consumers/how-cut-food-waste-and-maintain-food-safety",
+  "https://www.fda.gov/media/74435/download (storage chart, read)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "13% lost before the shop: FAO, quoted on the UN page",
+  "rhubarb leaves, broccoli stems, cheese rind, longer school lunches: general knowledge, from memory"
+ ]
+}

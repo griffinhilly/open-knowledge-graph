@@ -21,6 +21,10 @@
   "misses-the-call": {
    "means": "Something is wanted from the viewer, and you may have read it as information.",
    "next": "Look for the verb, such as “buy”, “tap”, “share” or “vote”."
+  },
+  "takes-a-fact-for-a-feeling": {
+   "means": "It may touch you or sound like praise, but one can check it.",
+   "next": "Ask: could you count it, measure it or look it up?"
   }
  },
  "tasks": {

@@ -22,53 +22,72 @@ status: validated
 # Rhythm and Visual Pacing
 
 ## Core Idea
-Rhythm in design is the repetition of visual elements at regular or varied intervals, creating a sense of movement and flow. Regular rhythm (repeating at equal intervals) feels predictable and calm; varied rhythm feels dynamic and interesting. Rhythm guides the viewer's eye through a design and controls the pace at which information is consumed.
+Pacing is rhythm over a sequence of pages, panels, screens or rooms. You can plan it by how much stands on each part: steady, building up, one pause, or full and empty in turns. A film sets the time, but with a book or a scroll the viewer does. So a page can invite you to stay, but it cannot make you.
 
 ## Questions
 
 ```yaml
-- question: "A website homepage begins with a dense grid of 20 product thumbnails, then transitions to a single large hero image with generous whitespace. What design principle is at work?"
+- question: "The panels on eight comic pages: 7, 6, 7, 1, 7, 6, 7, 7. Which plan is it?"
   type: multiple-choice
   options:
-    - "The designer ran out of content and filled space with a hero image"
-    - "Intentional pacing modulation — the dense section creates momentum and fast pace, while the open section slows the viewer and creates emphasis"
-    - "Alternating rhythm between photography and product listings"
-    - "Regular rhythm maintained consistently across all page sections"
-  answer: 1
-  explanation: "This is a deliberate pacing decision: dense grids create a fast visual pace as the eye moves quickly across many elements, while a single large image with whitespace slows the pace and signals importance. The contrast between the two sections makes the hero image feel more impactful than if it appeared in a uniformly spaced layout. Pacing is controlled by varying density, spacing, and element size — not by maintaining uniform rhythm throughout."
+    - "Full and empty, taking turns"
+    - "Building up toward the end"
+    - "Steady, with one pause"
+    - "Thinning out toward the end"
+  answer: 2
+  explanation: "One page has a single panel, all others six or seven. Turns would need a nearly empty page every second time."
 
-- question: "A designer creates a page where all elements are evenly spaced and consistently sized from top to bottom. A colleague says 'this page has perfect rhythm.' What is missing from this assessment?"
+- question: "Who sets the time when you look at a picture story on paper?"
   type: multiple-choice
   options:
-    - "Nothing — regular, consistent rhythm is the hallmark of well-designed layouts"
-    - "Variation — regular rhythm alone creates predictability that can become monotonous, causing the viewer's eye to glaze over"
-    - "The page needs more elements before rhythm can be assessed"
-    - "Rhythm requires music or motion; static pages can only have balance and alignment"
+    - "The person who drew it"
+    - "The reader"
+    - "The number of pages"
+    - "The paper"
   answer: 1
-  explanation: "Regular rhythm — equal spacing, identical elements — produces calm and orderly scanning, but without variation it can become monotonous. The eye registers the pattern and stops actively engaging with the content. Effective designs modulate rhythm deliberately: establishing regularity to create expectation, then breaking it to recapture attention or create emphasis. Perfect regularity throughout a layout is often a symptom of no pacing decisions having been made."
+  explanation: "The artist chooses the order and the amount on each page. How long you stay, you decide. In a cinema the film decides."
 
-- question: "Tighter spacing and smaller elements create a slower visual pace because the viewer has more detail to process in each section."
+- question: "A crowded page is always looked at for a shorter time than an empty one."
   type: true-false
   answer: false
-  explanation: "The opposite is true: tight spacing and small elements create a *faster* visual pace. The eye moves quickly when elements are close together and compact, scanning many items in a short time. Wide spacing, large elements, and generous whitespace slow the pace by giving the viewer more visual 'breathing room' and encouraging lingering. This is the direct parallel to pacing in storytelling: dense, rapid beats accelerate tempo; spacious scenes decelerate it."
+  explanation: "There may be more to find on it, so it can take longer, although each thing gets less time. If you want to know, time some readers."
 
-- question: "Progressive rhythm — where a design element gradually changes in size, color, or spacing — can create a sense of directed movement through a composition."
+- question: "In a progressive plan the amount on each page changes in one direction."
   type: true-false
   answer: true
-  explanation: "Progressive rhythm introduces gradual change (icons that grow, spacing that widens, colors that shift temperature) that gives the eye a trajectory to follow. Unlike regular rhythm, which creates a steady beat, progressive rhythm creates a sense of acceleration or deceleration — a visual vector that pulls the viewer through the composition in a specific direction. This makes it especially useful for guiding attention toward a focal point or creating a sense of unfolding sequence."
+  explanation: "For example 1, 2, 4, 6, 9. It can build up toward an ending or thin out toward it."
 
-- question: "How does a designer use pacing to direct emphasis toward a specific part of a composition, and what is the underlying mechanism that makes this work?"
+- question: "How can an artist invite readers of a comic to pause at one moment?"
   type: short-answer
-  answer: "A designer creates emphasis through contrast in pacing: a densely rhythmic section builds visual momentum and a sense of informational busyness, and then transitioning to open, slow-paced space around a key element makes that element feel isolated and important. The mechanism is perceptual contrast — the eye is calibrated to the prevailing pace, so a sudden change in density or spacing registers as significant. Just as silence in music draws attention after a busy passage, whitespace and large-scale elements command attention after a dense grid. The surrounding rhythm makes the break from it meaningful."
-  explanation: "Emphasis through pacing works because meaning is relative and contextual — the same element at the same size feels different depending on what surrounds it. Designers who understand this use density and space as active compositional tools, not just as neutral arrangements of content."
+  answer: "For example with one large picture or a nearly empty page after several full ones."
+  explanation: "It is an invitation: it breaks the plan of the pages before. Some readers will turn the page at once."
 ```
 
 ## Explainer
 
-Think of rhythm in design the same way you think of rhythm in music: a pattern of beats that creates expectation and momentum. In visual design, the "beats" are repeated elements — a row of evenly spaced icons, a series of cards with consistent margins, alternating bands of color on a page. When these elements recur at predictable intervals, the viewer's eye falls into a scanning pattern, moving through the composition with a sense of flow rather than stopping and restarting at each new element.
+One friend rushes through a story. Another knows when to be silent. How can pages do that?
 
-**Regular rhythm** uses equal intervals and identical (or near-identical) elements. A navigation bar with evenly spaced menu items, a grid of product thumbnails, or a series of paragraphs separated by consistent spacing all create regular rhythm. The effect is calm, orderly, and easy to scan. The viewer knows what to expect next, which reduces cognitive effort. But too much regularity becomes monotonous — the eye glazes over because nothing breaks the pattern to recapture attention.
+A **sequence** is a set of parts in order, such as pages, panels, screens or rooms. **Pacing** is the rhythm over that sequence. You can plan it by the amount on each part.
 
-**Progressive rhythm** changes an element gradually — icons that grow larger, colors that shift from cool to warm, spacing that widens as you move down a page. This creates a sense of acceleration or deceleration, pulling the viewer through the composition with a feeling of directed movement. **Alternating rhythm** switches between two or more elements (bold/light, image/text, dark/light background sections), creating a back-and-forth pulse that keeps the eye engaged without becoming chaotic.
+- Steady: 5, 5, 5, 5
+- Building up: 2, 4, 6, 8
+- One pause: 5, 5, 1, 5
+- Taking turns: 6, 1, 6, 1
 
-**Pacing** is the speed at which the viewer moves through the design, and it's controlled by the density and spacing of rhythmic elements. Tight spacing and small elements create a fast pace — the eye moves quickly, taking in many items. Wide spacing, large elements, and open areas slow the pace, encouraging the viewer to linger. Effective designs modulate pacing intentionally: a dense grid of thumbnails might lead into a single hero image with generous whitespace, creating a moment of visual rest that emphasizes the featured content. The principle is the same as in storytelling — vary the tempo to maintain interest and direct emphasis where it matters most.
+A plan can also thin out, as in 8, 6, 4, 2.
+
+Here is a worked example. A comic of eight pages tells of a night walk. A **panel** is one framed picture.
+
+1. The panels per page are 5, 5, 6, 5, 5, 6, 5, 5. This is steady.
+2. The light goes out on page 5.
+3. One new plan is 5, 5, 6, 6, 1, 6, 5, 5. It has one pause.
+4. Another is 2, 3, 4, 6, 8, 9, 1, 2. It builds up, then turns nearly empty.
+5. Which one fits? Ask two readers what they expected on page 6.
+
+Who holds the clock? A film sets its own time. With a book, you do. A Chinese handscroll is rolled open from right to left, about a shoulder’s width at a time. You roll it up behind you, so you set the speed. In exhibition rooms you choose how long to stay. A storyteller with picture cards decides live.
+
+Crowded does not simply mean fast. Each small thing may get little time while the whole page gets much. Time some readers to find out. A pause can mean fear, peace or the end. The story decides.
+
+You may hear “Small and close means fast,” or “An even rhythm is a failure.” Neither holds in every story.
+
+**A thing to try.** Count what stands on each page of a picture book or comic. Draw the numbers as bars and name the plan. If you get stuck, circle the largest and smallest number and see what happens there.

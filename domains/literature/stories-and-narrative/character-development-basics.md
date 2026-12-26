@@ -22,61 +22,91 @@ status: draft
 # Character Development and Change
 
 ## Core Idea
-Character development is how a character changes over the course of a story. This change typically results from the character's experiences, conflicts, and realizations. By the end of the story, a developing character may have different beliefs, goals, skills, or understanding than they had at the start.
+Some characters are different at the end of a story from what they were at the beginning. Character development means a change within: in what they believe, want or think is right. A new home, a new skill or good luck alone is not enough. To see it, compare what they do early and late in a similar situation. The change can be for the better or the worse, and some characters stay as they are.
 
 ## How It's Best Learned
-Trace a character's beliefs and goals at the beginning, middle, and end of a story. What events or realizations cause them to change? What do they understand differently? A character who learns nothing is static; one who transforms shows dynamic development.
+You can do this alone or with any partner.
+
+1. Choose one character.
+2. Read the first pages. Write down what this person wants and believes.
+3. Do the same for the last pages.
+4. Find two similar situations, one early and one late.
+5. Compare them. What does the character do differently?
+6. Ask whether the difference is within the character or only around the character.
+7. Look for the moment in between, when the character understood or decided something.
+
+If you are stuck, put the early character into the last scene. What would happen? If the early character would act the same way, look again for what has changed, or say that nothing has.
 
 ## Common Misconceptions
-- Thinking character development always means a character becomes better or happier; characters can develop in negative directions.
-- Confusing plot events with development; development is internal change caused by events, not the events themselves.
-- Assuming all characters must develop; some stories feature static characters on purpose.
+- “She became rich, so she developed.” Money is a change around her. Ask what she wants and believes now.
+- “Development means becoming better.” A character can also change for the worse.
+- “The event is the change.” The same event can make one person bitter and another one kind.
+- “A character who stays the same is badly made.” Some stories need one who does not bend.
+- “The narrator says so, so it is true.” Look for a deed that shows it.
 
 ## Questions
 
 ```yaml
-- question: A character begins a story as selfish and dismissive toward others. Through events, the character learns compassion and begins helping people in need. By the end, they have changed. Is this character development, and why?
+- question: "Which of these is a change within the character?"
   type: multiple-choice
   options:
-  - No, character development only happens when a character becomes worse, not better
-  - Yes, character development is internal change resulting from experience. This character's beliefs and values have shifted from selfish to compassionate
-  - No, because the character didn't achieve any major goal in the plot
-  - Only if the character explicitly states they have changed
-  answer: 1
-  explanation: Character development is measurable internal change—different beliefs, understanding, or values at the end than at the beginning. The direction of change (positive or negative) doesn't matter. What matters is that experience has transformed the character.
+  - "Ben moves from his village to a big city."
+  - "Ben learns to ride a horse."
+  - "Ben no longer thinks that he must always win."
+  - "Ben gets a prize for his poem."
+  answer: 2
+  explanation: "A belief has changed. The city, the riding and the prize are changes around him; they might lead to one within."
 
-- question: A character faces danger, betrayal, and loss throughout a story. Yet they refuse to change their core beliefs, refuse to adapt, and maintain the same outlook they had at the start. What does this choice demonstrate?
+- question: "Vesna is afraid of what people think. A flood comes, and she loses her house. In the new house she asks every day, “What will people say?” What is true?"
   type: multiple-choice
   options:
-  - This shows excellent character development because the character stayed true to themselves
-  - This shows static characterization—the character experienced events but did not undergo internal transformation. This may be intentional (showing resilience or stubbornness) or unintentional
-  - Character development and static characters are the same thing
-  - Character development has nothing to do with what happens to a character
-  answer: 1
-  explanation: Static characters experience events but don't change internally. They maintain the same beliefs and goals. This is distinct from dynamic (developing) characters who are transformed by what happens to them. Static characters can be effective in stories—they can reveal change in others or embody stability.
+  - "She has not changed within."
+  - "She has developed, because she went through a flood."
+  - "She has developed, because she has a new house."
+  - "She has become braver."
+  answer: 0
+  explanation: "Her question is the old one. A great event does not change anybody by itself."
 
-- question: 'True or False: Plot events automatically cause character development.'
+- question: "The same event can change two characters in opposite ways."
+  type: true-false
+  answer: true
+  explanation: "What counts is what each of them makes of it. After a betrayal one trusts nobody, and the other chooses friends with more care."
+
+- question: "Character development always makes a character a better person."
   type: true-false
   answer: false
-  explanation: Plot events are the catalyst or trigger, but development requires the character to respond, learn, and change internally. A character can experience plot events without developing. Development is what the character does with those experiences, not the events themselves.
+  explanation: "It means a change within. A trusting person who becomes suspicious has changed as well."
 
-- question: 'True or False: A character who becomes stronger, braver, or more skilled has necessarily developed.'
-  type: true-false
-  answer: false
-  explanation: Skill growth or physical change is not the same as character development. A character might become a better fighter without developing—without changing their beliefs, values, or understanding. Development is internal psychological or emotional change, not just improvement in ability.
-
-- question: At the start of a story, a character believes 'I can only trust myself.' By the middle, they're forced to work with others but are suspicious. By the end, after learning that some people are trustworthy, they form deep friendships and realize that isolation was protecting them from pain but also from connection. Explain how this is character development and what caused it.
+- question: "“Early on, Rune hides when the doorbell rings. At the end the bell rings, and he is already at the door.” What has changed in him, and how do you know?"
   type: short-answer
-  answer: This is character development because the character's core belief has transformed. They began believing only in self-reliance and ended believing in trust and connection. What caused this was not just the event of working with others, but the character's realization that this new perspective offers something valuable they were missing. The change came from experience plus understanding.
-  explanation: This tests understanding that development requires both external events and internal realization. The character had to experience working with others AND understand the value of connection for true development. Development is the synthesis of experience and insight.
+  answer: "He is no longer afraid of visitors; he may even look forward to them. The bell is the same, but now he goes to the door."
+  explanation: "Two like situations and two different deeds show the change. The story does not have to say it."
 ```
 
 ## Explainer
 
-Character development is one of the most satisfying aspects of storytelling. Readers connect with characters who change because change mirrors real human growth. We all face experiences that reshape our understanding of ourselves and the world; stories that capture this transformation feel authentic and meaningful.
+Think of a film. Put the first scene and the last one side by side. What does the hero do differently?
 
-Development begins with a character's starting point. Who is this person at the beginning? What do they believe about themselves, others, and how the world works? What goals do they pursue? These are the baseline against which all change is measured. Then, as the story progresses, the character faces conflicts, makes choices, and learns from consequences. Each encounter with resistance or revelation nudges them toward new understanding.
+Character development is a change within a character over a story. A new job, a scar or a prize are changes around the character. A new belief, wish or sense of right is a change within.
 
-The mechanism of development is experience-plus-reflection. Plot events happen TO characters, but development happens THROUGH them. A character might survive a betrayal (plot event) and become either more distrustful or more forgiving—the event itself doesn't determine the outcome. What matters is what the character does with the pain: how they interpret it, what they learn, what they choose to believe afterward. This is why two characters in the same circumstance can develop in opposite directions.
+Readers have two school words for this. A character who changes within is called dynamic. One who stays the same is called static. Neither kind is better than the other.
 
-Importantly, development can be positive (learning compassion, gaining confidence, overcoming fear) or negative (becoming bitter, paranoid, or cruel). Both are development. What distinguishes development from these other possibilities is change—the character at the end is genuinely different from the character at the beginning. Some characters don't develop, and that's intentional: they stand firm, teach through their consistency, or reveal how some people resist change. But characters who grow remain the emotional heart of most stories because their transformation mirrors the reader's own potential for change.
+Here is an example. “On the first page Edith throws the letters from her brother away unopened. On the last page there is a letter in her hand. She sits down on the stairs, still in her coat, and reads.”
+
+Step 1 is to look early. Edith does not want to hear from him.
+
+Step 2 is to look late. She cannot even wait to take off her coat.
+
+Step 3 is to check that the situations are similar. In both, a letter comes.
+
+Step 4 is to compare the deeds. Once she threw the letter away, and now she reads it.
+
+Step 5 is to decide. Something within her is different.
+
+What happened in between? A story may tell it or leave it out. Perhaps Edith found an old photo. The photo itself does not change her. What she thinks when she sees it does.
+
+Test the difference. Suppose Edith had only moved house, and threw the letters away there. That would be a change around her, not within.
+
+A change can also go the other way. Somebody who trusted everyone may become suspicious.
+
+Do not simply take the narrator’s word for a change. The narrator is the voice that tells the story. “She was a new person” is only a claim. The stairs and the coat show it.

@@ -22,48 +22,75 @@ status: validated
 # Subsets and Supersets
 
 ## Core Idea
-Set A is a subset of set B (written A ⊆ B) if every element of A is also an element of B. Equivalently, B is a superset of A (B ⊇ A). If A is a subset of B but A ≠ B (meaning B has at least one element not in A), then A is a proper subset of B (written A ⊂ B). Every set is a subset of itself, and the empty set is a subset of every set. Subset relationships formalize the idea of one category being entirely contained within another — like how all squares are rectangles, but not all rectangles are squares.
+A is a subset of B, written A ⊆ B, if every element of A is also in B.
+For example, {1, 2} ⊆ {1, 2, 3}, and then B is a superset of A: B ⊇ A.
+Every set is a subset of itself, and ∅, the empty set, is a subset of every set.
+A proper subset leaves out at least one element of B.
+Many books write A ⊂ B for it, and some use ⊂ for any subset.
 
 ## How It's Best Learned
-Use Venn diagrams to visualize containment: draw A inside B. Start with concrete numerical sets: {1, 2} ⊆ {1, 2, 3, 4} because both elements of A appear in B. Then use categorical examples: the set of squares is a subset of the set of rectangles, which is a subset of the set of quadrilaterals. Practice checking subset claims by testing each element. Introduce the empty set as a subset of everything — it has no elements, so the condition "every element of ∅ is in B" is vacuously true.
+1. Write A = {1, 2} and B = {1, 2, 3, 4}. Go through A one element at a time. Is each one in B?
+2. Change A to {1, 7}. Which element breaks it?
+3. Draw one closed curve inside the other.
+4. Now use words: squares, rectangles and four-sided figures.
+5. Test with ∅. Is there an element in it that is not in B? No, so ∅ ⊆ B.
+6. Write all the subsets of {a, b}. There are four.
+
+If you are stuck, say “every ... is also ...” aloud.
 
 ## Common Misconceptions
-- Confusing "element of" (∈) with "subset of" (⊆). 3 ∈ {1, 2, 3} but 3 ⊄ {1, 2, 3} — an element is not the same as a set. However, {3} ⊆ {1, 2, 3}.
-- Not understanding why ∅ ⊆ A for every set A. The condition "every element of ∅ is in A" is vacuously true because ∅ has no elements to check.
-- Thinking A ⊆ B means A is "smaller" than B. Size is not the criterion — containment is. If A = B, then A ⊆ B even though they are the same size.
+- “3 ⊆ {1, 2, 3}.” Here 3 is an element: 3 ∈ {1, 2, 3}. The set {3} is a subset.
+- “∅ is no subset, there is nothing in it.” Then nothing can be missing.
+- “A smaller set is a subset.” The set {9} is smaller than {1, 2}, but 9 is not in it.
+- “A set is no subset of itself.” No element is missing, so A ⊆ A.
+- “They share an element, so one is a subset.” Every element must be there.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is true?"
+- question: "Which one is true?"
   type: multiple-choice
   options:
     - "{1, 2} ⊆ {1, 3, 5}"
-    - "{2, 4} ⊆ {1, 2, 3, 4, 5}"
+    - "{2, 4} ⊆ {2, 3, 4}"
     - "5 ⊆ {1, 2, 3, 4, 5}"
     - "{1, 2, 3} ⊆ {1, 2}"
   answer: 1
-  explanation: "{2, 4} ⊆ {1, 2, 3, 4, 5} because both 2 and 4 appear in the larger set. Option A fails because 2 is in {1, 2} but not in {1, 3, 5}. Option C is a type error: 5 is an element, not a set, so the ⊆ symbol does not apply (you would write 5 ∈ {1,2,3,4,5}). Option D fails because 3 is in {1, 2, 3} but not in {1, 2}."
+  explanation: "Both 2 and 4 are in the larger set. In {1, 3, 5} the number 2 is missing. The number 5 is an element, so write 5 ∈ or {5} ⊆. The set {1, 2} lacks the 3."
 
 - question: "The empty set is a subset of every set."
   type: true-false
   answer: true
-  explanation: "To say ∅ ⊆ A, you must show that every element of ∅ is in A. Since ∅ has no elements, there are no elements to check — the condition is satisfied vacuously. This is the same logic as vacuous truth in conditional statements: 'If x ∈ ∅, then x ∈ A' is true because the hypothesis is never satisfied."
+  explanation: "To show the opposite, you would need an element of ∅ that is missing in the other set. The empty set has no elements, so there is none."
 
 - question: "Is {1, 2, 3} a proper subset of {1, 2, 3}? Explain why or why not."
   type: short-answer
-  answer: "No. {1, 2, 3} is a subset of {1, 2, 3} (every element of the first is in the second), but not a proper subset because the sets are equal. A proper subset requires A ⊆ B and A ≠ B — meaning B must contain at least one element not in A."
-  explanation: "Every set is a subset of itself (A ⊆ A always), but no set is a proper subset of itself (A ⊂ A is always false). The distinction between ⊆ (allows equality) and ⊂ (excludes equality) parallels the distinction between ≤ and < for numbers."
+  answer: "No. The two sets are equal. Every set is a subset of itself, but a proper subset must leave out at least one element. Here nothing is left out."
+  explanation: "A subset may be equal to the set, but a proper subset may not. It is like numbers: 3 ≤ 3 is true, and 3 < 3 is false."
 ```
 
 ## Explainer
 
-The subset relationship captures the idea of one collection being entirely contained within another. When you say "all squares are rectangles," you are saying that the set of squares is a subset of the set of rectangles — every square is a rectangle, so every element of the first set is an element of the second.
+Every square is a rectangle. So the set of all squares lies inside the set of all rectangles.
 
-The notation A ⊆ B means "A is a subset of B," which formally means: for every element x, if x ∈ A, then x ∈ B. To verify a subset claim, you check each element of A and confirm it appears in B. If even one element of A is missing from B, then A is not a subset of B. For example, {2, 4, 6} ⊆ {1, 2, 3, 4, 5, 6} because 2, 4, and 6 all appear in the larger set. But {2, 4, 7} ⊄ {1, 2, 3, 4, 5, 6} because 7 is missing.
+A **set** is a collection of things, called its **elements**. You write them in braces, such as {1, 2, 3}. A set A is a **subset** of B if every element of A is also in B. You write A ⊆ B. To test it, go through A one element at a time.
 
-A proper subset (A ⊂ B) adds one condition: A must be a subset of B, and A must not equal B. This means B contains everything A contains, plus at least one additional element. {1, 2} ⊂ {1, 2, 3} because {1, 2} is a subset and 3 is in B but not in A. This parallels the < vs ≤ distinction for numbers: ⊂ is strict containment (like <), while ⊆ allows equality (like ≤).
+Two signs are easy to mix up. The sign ∈ says that a thing is an element of a set. The sign ⊆ stands between two sets. So 3 ∈ {1, 2, 3} and {3} ⊆ {1, 2, 3}.
 
-Two special cases are important. First, every set is a subset of itself: A ⊆ A is always true because every element of A is trivially in A. This is the "≤" case — a number is always less than or equal to itself. Second, the empty set is a subset of every set: ∅ ⊆ A for any A. This follows from vacuous truth — the statement "every element of ∅ is in A" is true because there are no elements in ∅ to check. If this feels strange, think of it as passing a test with zero questions: you cannot get any wrong.
+Here is a worked example. Let A = {2, 4, 7} and B = {1, 2, 3, 4, 5, 6}. Is A ⊆ B?
 
-The superset relationship is just the reverse perspective: if A ⊆ B, then B ⊇ A (B is a superset of A). It is the same relationship viewed from the other direction. When building set-theoretic arguments, you will often prove A = B by showing A ⊆ B and B ⊆ A — the two-way containment proves the sets are identical. This strategy connects directly to the biconditional logic you learned earlier: proving A = B requires both directions, just as proving "P if and only if Q" requires both the forward and reverse conditionals.
+Go through A:
+2 is in B
+4 is in B
+7 is not in B
+One missing element is enough. So A is not a subset of B.
+
+Now take the 7 away. Then {2, 4} ⊆ B. It is also a **proper subset**, because B has more elements than these two.
+
+There are two special cases. Every set is a subset of itself, so A ⊆ A. The empty set ∅ is a subset of every set. It is like a test with no questions: no answer can be wrong.
+
+The signs work a bit like ≤ and < with numbers. A subset may be equal to the set, but a proper subset may not. Books differ in how they use ⊂, so check what yours means.
+
+Seen from B, the same link has another name. B is a **superset** of A, written B ⊇ A.
+
+Finally, if A ⊆ B and B ⊆ A, then neither has anything extra. So A = B.

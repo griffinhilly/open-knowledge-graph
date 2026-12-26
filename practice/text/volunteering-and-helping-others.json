@@ -7,7 +7,7 @@
    "next": "Ask, \"Does this person get money for it?\""
   },
   "must-overlooked": {
-   "means": "No money is named, so your child may miss that somebody has to do it.",
+   "means": "Nobody is paid, so your child may miss that somebody has to do it.",
    "next": "Ask, \"Could this person say no?\""
   },
   "free-will-overlooked": {
@@ -29,6 +29,14 @@
   "for-the-thanks": {
    "means": "Being thanked is nice.",
    "next": "Ask, \"And if nobody saw it?\""
+  },
+  "a-job-is-a-must": {
+   "means": "A job has duties, so your child may think that the person has to do it.",
+   "next": "Ask, \"Does the person get money for it?\""
+  },
+  "looks-like-a-job": {
+   "means": "It is work or has to do with money, so your child may think that it is paid.",
+   "next": "Ask, \"Does the person get money, or must they do it?\""
   }
  },
  "tasks": {

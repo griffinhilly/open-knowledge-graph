@@ -41,6 +41,10 @@
   "picks-an-odd-reason": {
    "means": "The answer you chose does not follow from the text.",
    "next": "Read the text again and point to the words that decide."
+  },
+  "thinks-a-few-are-left": {
+   "means": "You may think that a few are still alive somewhere.",
+   "next": "Ask whether anybody has seen a living one since."
   }
  },
  "tasks": {

@@ -1,0 +1,122 @@
+{
+ "title": "Rules that results cannot buy",
+ "intro": "You are learning deontology, the view that some acts are required or forbidden because of what they are.",
+ "errors": {
+  "results-for-rule": {
+   "means": "“It would not work” and “it would be bad” can sound alike.",
+   "next": "Ask: does the plan itself break down, or is the outcome only sad?"
+  },
+  "mixes-up-the-tests": {
+   "means": "Both tests speak of respect for people.",
+   "next": "Ask: is it about a rule for all, or about what is done to one person?"
+  },
+  "served-is-not-used": {
+   "means": "You may be looking at who gains, not at who knows and agrees.",
+   "next": "Ask: does the person know what is going on, and could the person say no?"
+  },
+  "results-for-a-person": {
+   "means": "What is done to a person and what comes of it can stand side by side in one story.",
+   "next": "Ask: would the complaint stay if nothing bad came of it?"
+  },
+  "touched-is-not-used": {
+   "means": "Somebody can gain or lose by a plan and still have no part in it.",
+   "next": "Ask: does anybody’s plan need this person?"
+  }
+ },
+ "tasks": {
+  "which-test-is-used": {
+   "title": "Which test?",
+   "about": "This checks whether you can tell Kant’s two tests from a look at results."
+  },
+  "only-used-or-fairly-involved": {
+   "title": "Merely used?",
+   "about": "This checks whether you can tell being used as a mere tool from being useful and respected."
+  },
+  "a-plan-through-two-tests": {
+   "title": "Two tests for a plan",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A plan:\n{p}",
+   "say": "Write the rule behind it: “When I ..., I will ..., in order to ...”\nTest one: give this rule to everybody. Does the plan still work? Could you want it as the other person?\nTest two: do the others know what is going on? Could they say no?\nWhich test speaks against it? Some thoughts:\n{x}\nMend the plan.",
+   "watch": [
+    {
+     "see": "If your rule has a name or a date in it:",
+     "means": "Then it is not a rule for all.",
+     "next": "Replace the name with “somebody” and the date with “when”."
+    },
+    {
+     "see": "If you wrote what bad things would happen:",
+     "means": "That is the view that looks at results.",
+     "next": "Ask only: could the plan still do its job?"
+    },
+    {
+     "see": "If the rule can be put in two ways, and only one passes:",
+     "means": "That is a known difficulty.",
+     "next": "Take the wording that says honestly why you do it."
+    },
+    {
+     "see": "If both tests are silent:",
+     "means": "Then the plan is allowed, as far as these tests go.",
+     "next": "Check once more what the other person knows."
+    }
+   ],
+   "values": {
+    "Ben needs ten dollars. He plans to promise that he will pay it back on Friday, although he knows that he cannot.": "Ben needs ten dollars. He plans to promise that he will pay it back on Friday, although he knows that he cannot.",
+    "Mara wants to leave a surprise cake on her friend's desk and says that she has to fetch a book.": "Mara wants to leave a surprise cake on her friend’s desk and says that she has to fetch a book.",
+    "Theo wants to sit in the front row and tells the usher that he is the singer's brother.": "Theo wants to sit in the front row and tells the usher that he is the singer’s brother.",
+    "A class wants to raise money and puts a price on each photo with the school dog.": "A class wants to raise money and puts a price on each photo with the school dog.",
+    "for all: nobody would lend on such words; the person: the lender is tricked; mended: “I cannot say when. Would you lend it all the same?”": "For all: nobody would lend on such words. The person: the lender is tricked. Mended: “I cannot say when. Would you lend it all the same?”",
+    "for all: surprises among friends still work, for all expect some; the person: would the friend agree if she knew? most would; Kant himself was very strict about lies, so it is a hard case; mended: say nothing at all": "For all: surprises among friends still work, for all expect some. The person: would the friend agree if she knew? Most would. Kant was very strict about lies, so this is a hard case. Mended: say nothing at all.",
+    "for all: ushers would believe nobody; the person: the usher is fooled; mended: ask whether a seat is still free": "For all: ushers would believe nobody. The person: the usher is fooled. Mended: ask whether a seat is still free.",
+    "for all: fine; the persons: all know what they pay for; what about the dog? Kant spoke of persons, and others ask here too": "For all: fine. The persons: all know what they pay for. What about the dog? Kant spoke of persons, and others ask here too."
+   }
+  },
+  "is-that-an-objection": {
+   "title": "Answer for duty",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An objection to an ethics of duty:\n“{o}”",
+   "say": "Give the objection a small example that makes it bite.\nThen answer as a deontologist would. Possible answers:\n{x}\nDoes the answer change the view, or only explain it?\nWhat is left over? Write it as a question.\nThen ask the critic one question back.",
+   "watch": [
+    {
+     "see": "If you answer with results only:",
+     "means": "Then a consequentialist is speaking.",
+     "next": "Name a duty, a right or a person."
+    },
+    {
+     "see": "If your example is about life and death:",
+     "means": "Small cases show the same thing more calmly.",
+     "next": "Try a wallet, a promise or a line."
+    },
+    {
+     "see": "If your answer gives something up:",
+     "means": "Many deontologists have done so.",
+     "next": "Say what is still left of the view."
+    },
+    {
+     "see": "If you end with a new question:",
+     "means": "Good questions can last for years.",
+     "next": "Write it down as clearly as you can."
+    }
+   ],
+   "values": {
+    "Two duties can collide, and then it leaves you alone.": "Two duties can collide, and then it leaves you alone.",
+    "It cares more about clean hands than about how people fare.": "It cares more about clean hands than about how people fare.",
+    "One can word the rule so that everything passes: “I may lie on Tuesdays in a green hat.”": "One can word the rule so that everything passes: “I may lie on Tuesdays in a green hat.”",
+    "Sometimes very much is at stake. Then “never” is madness.": "Sometimes very much is at stake. Then “never” is madness.",
+    "strict duties say “do not,” and one can keep many of those at once; or, with W. D. Ross: weigh the duties in the case": "Strict duties say “do not”, and one can keep many of those at once. Or, with W. D. Ross: weigh the duties in the case.",
+    "helping is a duty too; and whoever must not be used is a person, not a rule; the limits are there for people": "Helping is a duty too. And whoever must not be used is a person, not a rule. The limits are there for people.",
+    "the rule must say why you do it, and the hat is not the reason": "The rule must say why you do it, and the hat is not the reason.",
+    "some say that the limit holds whatever happens; others say that it gives way when enough is at stake; the critic must say where the bargaining stops": "Some say that the limit holds whatever happens. Others say that it gives way when enough is at stake. The critic must say where the bargaining stops."
+   }
+  }
+ },
+ "lines": {
+  "test": "Which test does the speaker use? Tap one. Then tap the check mark.",
+  "test.u": "The speaker asks whether everybody could act on the plan, and finds a problem.",
+  "test.h": "The speaker asks whether a person is tricked, forced or treated like a thing.",
+  "test.c": "The speaker counts gains and losses, which is how a consequentialist argues.",
+  "means": "How is the person in CAPITALS treated? Tap one. Then tap the check mark.",
+  "means.m": "The person is tricked, forced or passed over, so that somebody else gains.",
+  "means.f": "The person serves somebody’s goal, knows it and agrees.",
+  "means.n": "The person is only touched by what others do, and no plan needs that person."
+ }
+}

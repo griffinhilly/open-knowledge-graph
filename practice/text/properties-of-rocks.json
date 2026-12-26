@@ -21,6 +21,14 @@
   "mixes-shine-and-feel": {
    "means": "Smooth things often shine, so the two may seem like one.",
    "next": "Have your child close their eyes and touch it. Ask, \"Which of the two can you still tell?\""
+  },
+  "looks-instead-of-scratching": {
+   "means": "Your child may think of how a stone looks, not of what scratches it.",
+   "next": "Ask, \"Do you look at it, or do you scratch it?\""
+  },
+  "crystals-mean-glitter": {
+   "means": "Crystals often glitter, so your child may think of shine.",
+   "next": "Ask, \"Does it tell how big the grains are, or how they shine?\""
   }
  },
  "tasks": {

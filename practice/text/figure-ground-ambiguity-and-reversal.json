@@ -1,0 +1,151 @@
+{
+ "title": "Pictures that flip",
+ "intro": "You are learning why one edge can give two readings, how to build such a picture, and where it helps or harms.",
+ "errors": {
+  "one-side-only": {
+   "means": "You may have fixed one side as background.",
+   "next": "Color the other side in your mind and read again."
+  },
+  "sees-a-flip-everywhere": {
+   "means": "You may be taking each gap for a picture.",
+   "next": "Ask: could a stranger name it without help?"
+  },
+  "overlooks-the-gap": {
+   "means": "You may think that two things in one picture are enough.",
+   "next": "Follow the edge with a finger. Is the other shape on its other side?"
+  },
+  "blames-the-ink": {
+   "means": "You may be mixing what is on the paper with what is seen.",
+   "next": "Photograph it or trace it twice and compare."
+  },
+  "flip-is-a-mistake": {
+   "means": "You may be thinking of signs only.",
+   "next": "Name a place where two readings are welcome."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  }
+ },
+ "tasks": {
+  "what-lies-on-both-sides": {
+   "title": "What lies on both sides?",
+   "about": "This checks that you can tell whether an edge bounds a nameable thing on one side or on both."
+  },
+  "why-does-it-flip": {
+   "title": "Why does it flip?",
+   "about": "This checks that you can explain a flip, tip it and judge where it helps."
+  },
+  "one-line-two-things": {
+   "title": "One line, two things",
+   "materials": "paper, a soft pencil and a ruler for the frame",
+   "setup": "Draw a frame as wide as your hand. Your pair, or one of your own: {p}.",
+   "say": "Draw one single line through the frame that could be the edge of both. Shade one side and add nothing else.\nTurn the sheet and half shut your eyes. Does each side have a name?\nMend the line where one side is weak, not by adding details.\nAsk somebody: what do you see? Wait. And now?\nAlone, look again tomorrow and note what came first.\nLast, add one mark that makes one side win.",
+   "watch": [
+    {
+     "see": "If only one side has a name:",
+     "means": "That is the usual first result.",
+     "next": "Change the line itself with a nose, a bend or a tip."
+    },
+    {
+     "see": "If your viewer needs a hint:",
+     "means": "The second side is weaker.",
+     "next": "Give it more room or shade the other side."
+    },
+    {
+     "see": "If both are named at once:",
+     "means": "Your viewer is then fast at changing.",
+     "next": "Ask which one is in front right now."
+    },
+    {
+     "see": "If the shaded side always wins:",
+     "means": "Dark on white paper is strong.",
+     "next": "Shade the other side instead and compare."
+    }
+   ]
+  },
+  "where-two-readings-belong": {
+   "title": "Where double readings fit",
+   "materials": "paper and pencil",
+   "setup": "Two jobs: {j}.",
+   "say": "For each job, would a second, hidden reading help or harm? Write who looks, for how long, and what happens if they misread.\nSketch the version you would choose.\nNow argue the other side for one of them, so well that you nearly change your mind.\nWrite a test in two questions that any designer could use before hiding something.",
+   "watch": [
+    {
+     "see": "If you decide harm or help by taste:",
+     "means": "Time and danger matter more here.",
+     "next": "Ask what happens if the reader has one second."
+    },
+    {
+     "see": "If you say “never” for every sign:",
+     "means": "Some signs can carry it, such as one at a party or a playground.",
+     "next": "Name one where it does no harm."
+    },
+    {
+     "see": "If your hidden thing changes the message:",
+     "means": "The first reading then fails.",
+     "next": "Hide something that says the same."
+    },
+    {
+     "see": "If your two questions are about beauty:",
+     "means": "A test needs an answer that can be checked.",
+     "next": "Begin with: does everybody read the first message?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "both": "Follow the edge between dark and light. On which sides does it draw a thing with a name? Tap one. Then tap the check mark.",
+  "both.t": "The same line is the outline of two things, so the picture can flip.",
+  "both.o": "The other side is only what is left over.",
+  "both.n": "Each thing has an outline of its own, with space between them.",
+  "both.w1": "The light part has the same edge, but nobody would give it a name of its own.",
+  "flip.i1": "You look at the vase and suddenly see two faces. What has changed on the paper? Tap one. Then tap the check mark.",
+  "flip.i1.why": "The ink is the same; you now read the edge as belonging to the other side.",
+  "flip.i2": "In a picture of a vase between two faces, you see the vase. To which side does the edge belong at this moment? Tap one. Then tap the check mark.",
+  "flip.i2.why": "The side that is seen as the thing gets the edge; the other side seems to go on behind it.",
+  "flip.i3": "Mei says: “I know that both are there.” Omar says: “I see both as things at the same moment.” Which one fits what most people report? Tap one. Then tap the check mark.",
+  "flip.i3.why": "You can know both, but the two readings take turns; only one is held at a time.",
+  "flip.i4": "You want the vase to win. Which change helps? Tap one. Then tap the check mark.",
+  "flip.i4.why": "Flowers make the vase side richer as a thing; eyes would help the faces.",
+  "flip.i5": "You want the faces to win. Which change helps? Tap one. Then tap the check mark.",
+  "flip.i5.why": "Marks that belong to a face make that side easy to name.",
+  "flip.i6": "Your first try does not flip: everybody sees only a dark cup. What is the likeliest reason? Tap one. Then tap the check mark.",
+  "flip.i6.why": "The rest of the page is only what is left over; its edge must draw something too.",
+  "flip.i7": "Which first step suits a flip best? Tap one. Then tap the check mark.",
+  "flip.i7.why": "The shared edge is the heart of it.",
+  "flip.i8": "Which of these pairs is easiest to join with one shared edge? Tap one. Then tap the check mark.",
+  "flip.i8.why": "One line must be a good outline for both.",
+  "flip.i9": "Where is a double reading a danger? Tap one. Then tap the check mark.",
+  "flip.i9.why": "Somebody in a hurry must read the sign in one way, at once.",
+  "flip.i10": "A delivery company has a logo with an arrow hidden between two letters. Many people never notice it. Is the logo a failure? Tap one. Then tap the check mark.",
+  "flip.i10.why": "The first reading works without the second; the arrow is an extra.",
+  "flip.i11": "Which claim about flips is right? Tap one. Then tap the check mark.",
+  "flip.i11.why": "The turns come partly by themselves and at different speed for different people.",
+  "flip.i12": "Leo sees the faces first, Ana the vase. What follows? Tap one. Then tap the check mark.",
+  "flip.i12.why": "The picture supports two readings, and either may come first.",
+  "flip.i13": "A drawing of a cube without shading also flips: now one corner is in front, now another. What is different from the vase? Tap one. Then tap the check mark.",
+  "flip.i13.why": "In the cube picture you see a cube both times; in the vase picture you see another thing.",
+  "flip.i14": "What is the shared edge in this picture? Tap one. Then tap the check mark.",
+  "flip.i14.why": "This one line is the outline of the towers and of the drops.",
+  "flip.i15": "Which change would destroy the flip of the vase picture for sure? Tap one. Then tap the check mark.",
+  "flip.i15.why": "Then each has its own edge, and there is space between them; color and size do not touch the shared edge.",
+  "flip.i16": "A poster shows a dark tree on yellow. Between its branches people discover a bird. In which order should the designer test it? Tap one. Then tap the check mark.",
+  "flip.i16.why": "The first reading has to carry the message, the second is a gift.",
+  "flip.i17": "A viewer cannot see the picture. Which description lets this person understand the flip? Tap one. Then tap the check mark.",
+  "flip.i17.why": "The description names the edge and both of its readings.",
+  "flip.i18": "Which test shows that both sides are equally strong? Tap one. Then tap the check mark.",
+  "flip.i18.why": "If one side always comes first, it is the stronger one.",
+  "flip.i19": "Which fact shows that this rule is too strict? Tap one. Then tap the check mark.",
+  "flip.i19.why": "One example that works with two readings is enough to break the rule.",
+  "flip.i20": "How can you mend a flip that nobody notices because the dark side always wins? Tap one. Then tap the check mark.",
+  "flip.i20.why": "A tiny leftover is hardly read as a thing of its own; more room makes it stronger.",
+  "flip.i21": "The vase picture is printed with light and dark exchanged. Can it still flip? Tap one. Then tap the check mark.",
+  "flip.i21.why": "The shared edge is the same; versions with a dark vase exist as well.",
+  "flip.i22": "You see the two faces. What does the part between them look like at this moment? Tap one. Then tap the check mark.",
+  "flip.i22.why": "While the faces are the things, the part between them seems to go on behind.",
+  "flip.i23": "A dark fish swims on plain white. Somebody says: “The white is a second thing.” What is missing? Tap one. Then tap the check mark.",
+  "flip.i23.why": "The white has an edge too, but it draws nothing that a stranger could name.",
+  "flip.i24": "A sign on a door can be read as “push” or as “pull”. What should be done? Tap one. Then tap the check mark.",
+  "flip.i24.why": "A person at a door must know at once what to do."
+ }
+}

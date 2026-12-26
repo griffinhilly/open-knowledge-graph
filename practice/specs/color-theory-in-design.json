@@ -1,0 +1,812 @@
+{
+ "topic": "color-theory-in-design",
+ "learner": "self",
+ "understand": {
+  "job": "in design a color has a job: to be read, to mark, to group, to be recognized; ask for the job first",
+  "ratio": "the contrast ratio compares the lightness of text and ground: from 1 to 1 (none) to 21 to 1 (black on white); a common web standard (WCAG, level AA) asks at least 4.5 for small text and 3 for large text and for signs you need",
+  "alone": "color must not carry a message alone: add a word, a shape or a pattern; some people cannot tell red from green, and a print may be black and white",
+  "few": "a few colors, each with one job, are easier to learn than many",
+  "media": "screens mix light (RGB), printers mix ink (CMYK); some screen colors cannot be printed, so test a print",
+  "code": "a hex code such as #1F3A5F gives red, green and blue in pairs of signs",
+  "twin": "this page: color with a job, and how to check it; how colors mix is on mixing-colors-additive-and-subtractive; meanings are on color-psychology-and-association"
+ },
+ "can": {
+  "ratio": {
+   "claim": "transfer",
+   "does": "decides with the ratio and the use whether a pair is strong enough"
+  },
+  "alone": {
+   "claim": "recognize",
+   "does": "finds messages that hang on color alone"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "redraws a sign so that it works without color"
+  },
+  "jobs": {
+   "claim": "produce",
+   "does": "makes a small palette in which each color has one job"
+  }
+ },
+ "errors": {
+  "too-strict": {
+   "looks": "rejects a pair that is strong enough",
+   "suggests": "may want black on white each time",
+   "next": "compare the ratio with the limit"
+  },
+  "forgets-that-large-needs-less": {
+   "looks": "uses the limit for small text on large text or signs",
+   "suggests": "may know one number only",
+   "next": "large text and signs need 3, small text needs 4.5"
+  },
+  "uses-the-rule-for-large": {
+   "looks": "lets small text pass with 3",
+   "suggests": "mixed up the two limits",
+   "next": "small letters have thin lines, so they need more"
+  },
+  "trusts-the-hue": {
+   "looks": "lets a weak pair pass",
+   "suggests": "two different hues feel like enough",
+   "next": "look at the ratio, not at the names"
+  },
+  "color-only-is-enough": {
+   "looks": "says that it works without color",
+   "suggests": "may see the colors so well that nothing seems missing",
+   "next": "imagine a black-and-white print: what is left?"
+  },
+  "misses-the-second-sign": {
+   "looks": "says that color carries it alone",
+   "suggests": "may have overlooked the word, shape or place",
+   "next": "look for a second way to tell"
+  }
+ },
+ "tasks": [
+  {
+   "id": "strong-enough-to-read",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ratio",
+    "groups": {
+     "y": "It passes.",
+     "n": "It is too weak."
+    },
+    "items": [
+     {
+      "t": "blue on white, ratio 6.3 to 1: a price in small print, 12 px",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a menu word, 14 px: dark gray on white, 7.0 to 1",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "ratio 4.5 to 1 for the body text of a web page, 16 px, gray on white",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "dark violet on pale yellow for a heading, 32 px high; the checker says 12.2 to 1",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a menu word, 14 px, in brown on cream. Measured: 8.3 to 1",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "5.9 to 1 is the ratio of gray on black, used for a bold headline, 24 px",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "you see a menu word, 14 px, white on navy, with a ratio of 11.5 to 1",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "white on green gives 4.2 to 1. Use: a bold headline, 24 px",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a designer picks white on orange (3.2 to 1) for a bold headline, 24 px",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a heading, 32 px high: black on yellow, 15.0 to 1",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "ratio 5.7 to 1 for an arrow button without words, red on white",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "white on sky blue for a bold headline, 24 px; the checker says 3.3 to 1",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a menu word, 14 px, in blue on white. Measured: 6.3 to 1",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "7.0 to 1 is the ratio of dark gray on white, used for a price in small print, 12 px",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "you see a bold headline, 24 px, gray on white, with a ratio of 4.5 to 1",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "dark violet on pale yellow gives 12.2 to 1. Use: a menu word, 14 px",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a designer picks brown on cream (8.3 to 1) for a price in small print, 12 px",
+      "g": "y",
+      "e": {
+       "n": "too-strict"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "gray on black, ratio 5.9 to 1: an arrow button without words",
+      "g": "y",
+      "e": {
+       "n": "forgets-that-large-needs-less"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "ratio 4.2 to 1 for the body text of a web page, 16 px, white on green",
+      "g": "n",
+      "e": {
+       "y": "uses-the-rule-for-large"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "pink on white for an arrow button without words; the checker says 2.6 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the body text of a web page, 16 px, in yellow on white. Measured: 1.4 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "1.6 to 1 is the ratio of dark blue on black, used for a menu word, 14 px",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "you see a heading, 32 px high, red on green, with a ratio of 1.1 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "white on orange gives 3.2 to 1. Use: the body text of a web page, 16 px",
+      "g": "n",
+      "e": {
+       "y": "uses-the-rule-for-large"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a designer picks white on sky blue (3.3 to 1) for the body text of a web page, 16 px",
+      "g": "n",
+      "e": {
+       "y": "uses-the-rule-for-large"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "light gray on white, ratio 2.3 to 1: an arrow button without words",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "a price in small print, 12 px: gray on white, 3.9 to 1",
+      "g": "n",
+      "e": {
+       "y": "uses-the-rule-for-large"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "pink on white for the body text of a web page, 16 px; the checker says 2.6 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "an arrow button without words, in yellow on white. Measured: 1.4 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "1.6 to 1 is the ratio of dark blue on black, used for a heading, 32 px high",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "you see a price in small print, 12 px, red on green, with a ratio of 1.1 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "light gray on white gives 2.3 to 1. Use: a bold headline, 24 px",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "a designer picks gray on white (3.9 to 1) for a menu word, 14 px",
+      "g": "n",
+      "e": {
+       "y": "uses-the-rule-for-large"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "pink on white, ratio 2.6 to 1: a bold headline, 24 px",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "a bold headline, 24 px: yellow on white, 1.4 to 1",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "ratio 1.6 to 1 for a price in small print, 12 px, dark blue on black",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-hue"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-color-away",
+   "can": "alone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "alone",
+    "groups": {
+     "y": "Yes, something else tells it too.",
+     "n": "No, only the color tells it."
+    },
+    "items": [
+     {
+      "t": "A red eight-sided sign says STOP.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Wrong fields in a form get a red frame and the words “Please fill in”.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "On a transit map each line has a color and a number.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "An upright traffic light: red is at the top, green at the bottom.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In a bar chart each bar has its name under it.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Links in a text are blue and underlined.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Hot and cold taps: a red and a blue dot, and the letters H and C.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Teams wear red and white shirts, and the red ones have broad stripes.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A pie chart: each piece has its own pattern and a label.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A battery sign is green when full; the bar inside is also long.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A done task turns green and gets a check mark.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Recycling bins have colors and a picture of what goes in.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A graph has a solid blue line and a dotted red line, both with names.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A calendar marks holidays in red and writes the holiday’s name.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Game pieces: red disks and yellow stars.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-second-sign"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Fields in red must be filled in.” Nothing else marks them.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A lamp on a charger glows red while it works and green when it is done.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A line graph with five lines, told apart by color in the key.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A map shows safe paths in green and closed ones in red, all as plain lines.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A pie chart: six pieces, and a list of names beside colored dots.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Links are dark blue in black text, with no line under them.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Click the green button.” There are three buttons of one shape, without words.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A seating plan: taken seats are red, free ones green, all are equal squares.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A quiz shows your answer in green if right and in red if wrong, and nothing else.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Two teams wear plain shirts, dark red and dark green.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A weather map shows heat by hue only, with no numbers and no steps in lightness.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Keys with colored caps, all of one shape. The red one is for the cellar.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A timetable prints weekend trains in orange and all others in blue, in the same type.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A game says: collect the blue drops, avoid the violet ones. All drops are alike.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A label on a jar: pink means strawberry, orange means peach. No words.",
+      "g": "n",
+      "e": {
+       "y": "color-only-is-enough"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-sign",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a plan of a school where free rooms are green and taken rooms are red"
+     },
+     {
+      "s": "a chart of three teams with a red, a green and a brown line"
+     },
+     {
+      "s": "a box of three switches: the red one is for the light in the hall"
+     },
+     {
+      "s": "a list of jobs where done ones turn green"
+     }
+    ]
+   },
+   "materials": "paper and pencil; no colors are needed",
+   "setup": "a sign that hangs on color alone: {s}",
+   "ask": "sketch it as it is, in gray only: what gets lost? | add a second sign: a word, a letter, a shape, a pattern or a place | sketch it again | ask a partner to use it with no hint, or use it yourself after an hour | count how many things you added; can one do the job alone? | now you may give the color back as an extra",
+   "watch": [
+    {
+     "see": "the new sign needs a long key",
+     "means": "a key costs time",
+     "next": "write the word right where it is needed"
+    },
+    {
+     "see": "two patterns look alike",
+     "means": "small patterns blur",
+     "next": "use plain shapes: circle, triangle, square"
+    },
+    {
+     "see": "takes the color away for good",
+     "means": "color still helps those who see it",
+     "next": "keep both"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "five-jobs-four-colors",
+   "can": "jobs",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a school play"
+     },
+     {
+      "w": "a small library"
+     },
+     {
+      "w": "a map of a park"
+     },
+     {
+      "w": "a cookbook for beginners"
+     }
+    ]
+   },
+   "materials": "paper and pencil; colored pencils or just color names",
+   "setup": "a small color plan for {w}",
+   "ask": "write the jobs first: ground, text, headings, one thing to press or find, warnings | give each job a color; at most four colors, black and white included | write beside each: is it light or dark? text and ground must be far apart | test it in pencil gray: does the thing to find still stand out? | write one rule others must keep, for example: the red is only for warnings | show the plan to a partner and let them color one page by your rules",
+   "watch": [
+    {
+     "see": "five colors, no jobs",
+     "means": "it is a list of favorites",
+     "next": "cross out each color without a job"
+    },
+    {
+     "see": "text and ground are both middle gray",
+     "means": "two hues felt like enough",
+     "next": "make one of them much darker"
+    },
+    {
+     "see": "the warning color is used for decoration as well",
+     "means": "then it no longer warns",
+     "next": "keep it for one job"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why light adds and ink takes away": "mixing-colors-additive-and-subtractive",
+  "schemes on the wheel": "color-relationships",
+  "what red or blue mean": "color-psychology-and-association"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+  "https://en.wikipedia.org/wiki/CMYK_color_model"
+ ],
+ "lines": {
+  "ratio": "the web standard asks for 4.5 to 1 for small text, and 3 to 1 for large text (24 px, or bold from 18.5 px) and for signs you need. does this pass?",
+  "ratio.y": "It passes.",
+  "ratio.n": "It is too weak.",
+  "ratio.w1": "6.3 is at least 4.5, the least for small text.",
+  "ratio.w2": "7.0 is at least 4.5, the least for small text.",
+  "ratio.w3": "4.5 is at least 4.5, the least for small text.",
+  "ratio.w4": "12.2 is at least 3, the least for large text.",
+  "ratio.w5": "8.3 is at least 4.5, the least for small text.",
+  "ratio.w6": "5.9 is at least 3, the least for large text.",
+  "ratio.w7": "11.5 is at least 4.5, the least for small text.",
+  "ratio.w8": "4.2 is at least 3, the least for large text.",
+  "ratio.w9": "3.2 is at least 3, the least for large text.",
+  "ratio.w10": "15.0 is at least 3, the least for large text.",
+  "ratio.w11": "5.7 is at least 3, the least for a sign that you must understand.",
+  "ratio.w12": "3.3 is at least 3, the least for large text.",
+  "ratio.w13": "6.3 is at least 4.5, the least for small text.",
+  "ratio.w14": "7.0 is at least 4.5, the least for small text.",
+  "ratio.w15": "4.5 is at least 3, the least for large text.",
+  "ratio.w16": "12.2 is at least 4.5, the least for small text.",
+  "ratio.w17": "8.3 is at least 4.5, the least for small text.",
+  "ratio.w18": "5.9 is at least 3, the least for a sign that you must understand.",
+  "ratio.w19": "4.2 is less than 4.5, the least for small text.",
+  "ratio.w20": "2.6 is less than 3, the least for a sign that you must understand.",
+  "ratio.w21": "1.4 is less than 4.5, the least for small text.",
+  "ratio.w22": "1.6 is less than 4.5, the least for small text.",
+  "ratio.w23": "1.1 is less than 3, the least for large text.",
+  "ratio.w24": "3.2 is less than 4.5, the least for small text.",
+  "ratio.w25": "3.3 is less than 4.5, the least for small text.",
+  "ratio.w26": "2.3 is less than 3, the least for a sign that you must understand.",
+  "ratio.w27": "3.9 is less than 4.5, the least for small text.",
+  "ratio.w28": "2.6 is less than 4.5, the least for small text.",
+  "ratio.w29": "1.4 is less than 3, the least for a sign that you must understand.",
+  "ratio.w30": "1.6 is less than 3, the least for large text.",
+  "ratio.w31": "1.1 is less than 4.5, the least for small text.",
+  "ratio.w32": "2.3 is less than 3, the least for large text.",
+  "ratio.w33": "3.9 is less than 4.5, the least for small text.",
+  "ratio.w34": "2.6 is less than 3, the least for large text.",
+  "ratio.w35": "1.4 is less than 3, the least for large text.",
+  "ratio.w36": "1.6 is less than 4.5, the least for small text.",
+  "alone": "imagine this in black and white. can everybody still get the message?",
+  "alone.y": "Yes, something else tells it too.",
+  "alone.n": "No, only the color tells it.",
+  "alone.w1": "Word and shape stay.",
+  "alone.w2": "The words stay.",
+  "alone.w3": "The number stays.",
+  "alone.w4": "The place tells it too.",
+  "alone.w5": "The names stay.",
+  "alone.w6": "The line under the words stays.",
+  "alone.w7": "The letters stay.",
+  "alone.w8": "The stripes stay.",
+  "alone.w9": "Pattern and label stay.",
+  "alone.w10": "The length stays.",
+  "alone.w11": "The check mark stays.",
+  "alone.w12": "The pictures stay.",
+  "alone.w13": "Line style and names stay.",
+  "alone.w14": "The name stays.",
+  "alone.w15": "The shapes differ.",
+  "alone.w16": "Without color all fields look alike.",
+  "alone.w17": "One lamp, one place, only the color changes.",
+  "alone.w18": "Without color the key is of no use.",
+  "alone.w19": "All paths would look alike.",
+  "alone.w20": "The dots lose their link to the pieces.",
+  "alone.w21": "They would look like plain words.",
+  "alone.w22": "Nobody could tell which one is green.",
+  "alone.w23": "Taken and free would look the same.",
+  "alone.w24": "Right and wrong would look the same.",
+  "alone.w25": "In gray the shirts are nearly equal.",
+  "alone.w26": "Equal grays hide the differences.",
+  "alone.w27": "The red cap is the only clue.",
+  "alone.w28": "In gray both look like plain print.",
+  "alone.w29": "Shape and size do not help.",
+  "alone.w30": "Both labels would be gray."
+ }
+}

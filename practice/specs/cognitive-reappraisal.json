@@ -1,0 +1,777 @@
+{
+ "topic": "cognitive-reappraisal",
+ "learner": "self",
+ "understand": {
+  "what": "reappraisal: looking at an event again and finding a reading that is truer or wider",
+  "true": "the new thought has to be true; painting it pretty is something else",
+  "moves": "three moves: look from further away; look for another cause; look for what can be used next",
+  "when": "a study: for trouble that cannot be changed, skill with it went with less depression; for trouble that could be changed, it went with more; one study, not a law",
+  "first": "so first ask: can it be changed? then change it",
+  "never": "never use it on harm: if somebody hurts you, the thought is not what has to change",
+  "grief": "grief, fear and anger may stay; a thought need not take them away",
+  "slow": "the first thought comes by itself, and nobody is to blame for it; the second takes practice"
+ },
+ "can": {
+  "fair": {
+   "claim": "recognize",
+   "does": "tells a fair second reading from a sweetened and a blackened one"
+  },
+  "move": {
+   "claim": "recognize",
+   "does": "finds the way in which a thought looks again"
+  },
+  "weigh": {
+   "claim": "produce",
+   "does": "tests a first thought against what is known and writes a fairer one"
+  },
+  "tool": {
+   "claim": "transfer",
+   "does": "decides whether to change the thing, the thought, or neither"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-pretty-for-true": {
+   "looks": "takes a sweetened thought for a fair one",
+   "suggests": "it sounds nicer",
+   "next": "ask: would somebody who saw it all sign this sentence?"
+  },
+  "takes-black-for-honest": {
+   "looks": "mixes up the honest reading and the darkest one",
+   "suggests": "dark thoughts often feel like truth, and honest ones can hurt",
+   "next": "look for the word that goes too far: always, all, never"
+  },
+  "mixes-the-moves": {
+   "looks": "mixes up the ways to look again",
+   "suggests": "several can fit together",
+   "next": "ask: does it change the distance, the cause, or the next step?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fair-pretty-or-black",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fair",
+    "groups": {
+     "r": "fair: it fits what is known",
+     "p": "painted pretty",
+     "b": "painted black"
+    },
+    "items": [
+     {
+      "t": "Failed the test: “I lacked two chapters. Those I can learn.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Not on the team: “It hurts. I can ask what was missing.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "A friend cancels: “I am sad about it, and she may have a reason.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Lost the match: “They were better today.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Stumbled in the talk: “One sentence went wrong, nine were fine.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "New school: “I know nobody yet. It has been three days.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Quarrel with a sister: “We both got loud.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Burned the cake: “Too hot, too long. Now I know the oven.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "The dog has died: “I miss him, and it will hurt for a while.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Teased on the bus: “That was mean of them. It says nothing about my worth.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "No reply since noon: “I do not know why yet.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Father has moved out: “I did not cause it, and I miss him.”",
+      "g": "r",
+      "e": {
+       "b": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Failed the test: “Tests are totally unimportant anyway.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Not on the team: “I am glad, really, I never wanted it.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "A friend cancels: “Being alone is always nicer.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Lost the match: “In truth we won.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Stumbled in the talk: “It was perfect.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "New school: “Everything is great from the first second!”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Quarrel with a sister: “Nothing happened at all.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Burned the cake: “Black is how it should be.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "The dog has died: “It is no big thing, he was only a dog.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Teased on the bus: “They meant it kindly, all of them.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Wallet stolen: “How good that I had too much money!”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      }
+     },
+     {
+      "t": "Father has moved out: “It makes no difference to me.”",
+      "g": "p",
+      "e": {
+       "r": "takes-pretty-for-true"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Failed the test: “I will never learn anything.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Not on the team: “I am bad at everything.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "A friend cancels: “Nobody can stand me.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Lost the match: “It is all my fault alone.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Stumbled in the talk: “They will laugh about it for years.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "New school: “I will be alone here until the end.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Quarrel with a sister: “Our family is finished.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Burned the cake: “I ruin everything I touch.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "The dog has died: “I will never be glad again.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Teased on the bus: “They are right about me.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "No reply since noon: “She hates me.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      }
+     },
+     {
+      "t": "Father has moved out: “If I had been better, he would be here.”",
+      "g": "b",
+      "e": {
+       "r": "takes-black-for-honest"
+      },
+      "w": "w4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-move-is-it",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "move",
+    "groups": {
+     "d": "looks from further away",
+     "o": "looks for another cause",
+     "n": "looks for what can be used next"
+    },
+    "items": [
+     {
+      "t": "“In a year this will be one of many Tuesdays.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“What would I say to a friend with the same trouble?”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“From the back row, one probably did not see it.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“My grandmother would laugh about it with me.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“It is one race in a long summer.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“If this were a film, how big would this scene be?”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Seen over the whole month, it has got better.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“How will I tell this story when I am old?”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“On a map of my life this is a small dot.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Seen from the moon, this quarrel is very small.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Somebody who has just come in would see two tired people.”",
+      "g": "d",
+      "e": {
+       "o": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Maybe her battery was empty.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“He was short with everybody today, not only with me.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“The task was new for all of us.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“I had slept four hours.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Perhaps she did not know that I was waiting.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“The room was so loud that nobody could hear me.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“It could be the medicine that makes him so tired.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“He may have learned another rule at his old club.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“The list was full before I came.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“It was a misprint in the task.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“She has a test today. That may be why she is quiet.”",
+      "g": "o",
+      "e": {
+       "d": "mixes-the-moves",
+       "n": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Next time I start with the second chapter.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“Now I know whom I can ask.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“I will write to him and hear what he says.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“The mistake shows me what to practice.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“I can try out for the theater group in spring.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“From now on I put the alarm across the room.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“With these notes I can help my brother later.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“I will set the oven lower.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“I will tell the teacher that I need the plan in writing.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“We could agree on a signal for next time.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "“This week I will train the turn, and only that.”",
+      "g": "n",
+      "e": {
+       "d": "mixes-the-moves",
+       "o": "mixes-the-moves"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-columns-for-a-thought",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "Elif waved across the yard. Her friend looked away.",
+      "t": "“She does not want me any more.”",
+      "k": "for it: she looked away. against it: they laughed together yesterday; the sun was in her face",
+      "r": "“I do not know if she saw me. I will ask.”"
+     },
+     {
+      "e": "Jonah got four of ten tasks right.",
+      "t": "“I am too stupid for this.”",
+      "k": "for it: six were wrong. against it: five of the six were of one kind that he missed when he was ill",
+      "r": "“One kind of task is missing. I will have it explained to me.”"
+     },
+     {
+      "e": "Priya forgot a line in the play. Two people giggled.",
+      "t": "“The whole evening was ruined.”",
+      "k": "for it: it was quiet for three seconds. against it: the play went on; there was long applause",
+      "r": "“Three seconds went wrong, and that was unpleasant.”"
+     },
+     {
+      "e": "Nico’s grandfather died. Nico laughed at a joke the next day.",
+      "t": "“I am a bad grandson.”",
+      "k": "for it: nothing. against it: people laugh and grieve on the same day",
+      "r": "“I miss him, and I may laugh.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what happened: {e} | the first thought: {t}",
+   "ask": "write two columns: what speaks for the thought, what speaks against it; only things that one could know | compare: {k} | write a new thought that takes in both columns | one way: {r} | test it: is it true? does it leave the bad part in? | last: what does the person do now, with the new thought?",
+   "watch": [
+    {
+     "see": "your new thought still has the bad part in it",
+     "means": "then one can believe it",
+     "next": "make it shorter"
+    },
+    {
+     "see": "you wrote: “All is fine”",
+     "means": "that would not hold for five minutes",
+     "next": "put back in what hurts"
+    },
+    {
+     "see": "the feeling stays though the thought is fairer",
+     "means": "feelings follow slowly, and some may stay",
+     "next": "give it time; you need not do it again"
+    },
+    {
+     "see": "your own first thoughts are often very dark, for days",
+     "means": "many people know that, and it can get better with help",
+     "next": "tell a grown-up you trust and ask a doctor or counselor"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people; your own thoughts stay with you unless you want to tell them"
+  },
+  {
+   "id": "right-tool-or-wrong-tool",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The trip has been canceled because of a storm.",
+      "a": "cannot be changed: look again at the thought, and be disappointed as well"
+     },
+     {
+      "c": "Tara gets the wrong bus time from the app every week and is late every week.",
+      "a": "can be changed: look up the plan; a nicer thought would only keep the trouble going"
+     },
+     {
+      "c": "Kaito’s older cousin hits him. Kaito thinks: “He is having a hard time, too.”",
+      "a": "wrong tool: this thought keeps him silent; the hitting has to stop; tell a grown-up today; Childhelp 1-800-422-4453, call day or night, or text GO"
+     },
+     {
+      "c": "Mira’s mother is in the hospital for a long time.",
+      "a": "she cannot change the illness; some things around it she can: visits, calls, who cooks; being sad needs no repair"
+     },
+     {
+      "c": "Somebody in the chat makes fun of Leon’s faith again and again.",
+      "a": "it can be stopped: keep the messages, tell a grown-up; telling himself “It is only words” does not end it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c}",
+   "ask": "can it be changed? by whom? | if yes: what would be the first step? | if no: which true thought makes it easier to carry? | one answer: {a} | what would go wrong if this person used the other tool? | last: “There are no bad things, only bad thoughts.” Find or invent a case that breaks this sentence",
+   "watch": [
+    {
+     "see": "you ask first what can be changed",
+     "means": "in a study, looking at things differently went with feeling better only where nothing could be changed",
+     "next": "find a case that is half and half"
+    },
+    {
+     "see": "you found a kind thought for Kaito’s case",
+     "means": "you wanted to help him; the thought helps the cousin",
+     "next": "ask who has to change something here"
+    },
+    {
+     "see": "you think that sadness has to go away",
+     "means": "it may stay",
+     "next": "write what does one good while one is sad"
+    },
+    {
+     "see": "you have told yourself that it is not so bad, and somebody is hurting you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases"
+  }
+ ],
+ "left_out": {
+  "where a step acts (situation, attention, thought, body)": "emotional-regulation-strategies has it",
+  "thoughts before a talk": "speaker-confidence-cognitive has them"
+ },
+ "sources": [
+  "https://www.psychologicalscience.org/news/releases/keeping-emotions-in-check-may-not-always-benefit-psychological-health.html",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "fair": "something happened to an invented person. how does the thought fit it?",
+  "fair.r": "it keeps the bad part and leaves room for the rest",
+  "fair.p": "it leaves out or denies what hurts",
+  "fair.b": "it says more than is known, or makes one thing into everything",
+  "fair.w1": "it leaves out or denies what hurts | making excuses for people who hurt is not a fair reading",
+  "fair.w2": "it leaves out or denies what hurts | it may be a way to get through the day; nobody has to say more",
+  "fair.w3": "it says more than is known, or makes one thing into everything | it feels like that; the feeling is real, the “never” cannot be known",
+  "fair.w4": "it says more than is known, or makes one thing into everything | no; that is a decision between grown-ups, and never the fault of a daughter or son",
+  "move": "an invented person looks at something again. what does the new thought do?",
+  "move.d": "it changes the distance, in time or by looking through other eyes",
+  "move.o": "it asks what else may have led to it",
+  "move.n": "it asks what to do or practice from here",
+  "fair.w5": "It says more than is known, or makes one thing into everything. Mean words say nothing about your worth. If it goes on, tell a grown-up you trust.",
+  "fair.w6": "It keeps the bad part and leaves room for the rest. If the teasing goes on, a grown-up has to stop it."
+ }
+}

@@ -7,7 +7,7 @@
    "next": "Compare the address with a manual, a book or someone you know."
   },
   "trusts-the-first-hit": {
-   "means": "You may be taking a search result for the maker.",
+   "means": "You may be taking a search result, or a copy that somebody offers, for the maker.",
    "next": "Ask whose address it is, since first places can be paid for."
   },
   "wrong-group": {

@@ -1,0 +1,149 @@
+{
+ "title": "Testing a visual path",
+ "intro": "You are learning to plan an order for a page, and to find out what viewers really did.",
+ "errors": {
+  "plan-for-result": {
+   "means": "The designer knows the page too well.",
+   "next": "Ask who was asked and what they did."
+  },
+  "one-count-for-another": {
+   "means": "Seen first, seen at all and seen in order sound alike.",
+   "next": "Say which question each number answers."
+  },
+  "some-for-all": {
+   "means": "You may have passed over those who did otherwise.",
+   "next": "Ask how many did not."
+  },
+  "letter-shapes-as-laws": {
+   "means": "Reading in a Z or an F is often taught as if it held everywhere.",
+   "next": "Ask on which kind of page it was found."
+  },
+  "asks-the-wrong-person": {
+   "means": "People who know the page are close at hand.",
+   "next": "Ask who has never seen it."
+  }
+ },
+ "tasks": {
+  "read-the-record": {
+   "title": "Read the record",
+   "about": "This checks that you can read what viewers did and judge a test."
+  },
+  "plan-result-or-rule": {
+   "title": "Plan, finding or claim?",
+   "about": "This checks that you can tell a plan, a finding and a claim that is too large apart."
+  },
+  "plan-it-and-ask": {
+   "title": "Plan it and ask",
+   "materials": "pencil and paper",
+   "setup": "Page: {x}.\nPlanned order: {o}.",
+   "say": "Draw the page in ten minutes. Show it for five seconds, turn it over and ask, “What did you see first? Next? What else?” Write what is said. Ask at least three people. Alone, look for five seconds after a day and write what stayed.\nCompare with your plan: the start, what was seen at all and the whole order. Change one thing and test with somebody new. Last, read the page aloud from top to bottom. Does the order make sense to a listener?",
+   "watch": [
+    {
+     "see": "If the start fits and the rest does not:",
+     "means": "That is common, and viewers in studies did the same.",
+     "next": "Make sure that each part can be understood alone."
+    },
+    {
+     "see": "If you changed two things at once:",
+     "means": "Now you cannot tell which one helped.",
+     "next": "Go back and change them one after the other."
+    },
+    {
+     "see": "If everybody names the order you hoped for:",
+     "means": "That may be good, or your question may have given it away.",
+     "next": "Read out the exact words you used."
+    }
+   ],
+   "safety": "Use made-up names and numbers on the page, not your own address or phone."
+  },
+  "trace-two-readers": {
+   "title": "Trace two readers",
+   "materials": "pencil and paper",
+   "setup": "Page: {x}.\nReader one: {q1}.\nReader two: {q2}.",
+   "say": "Give each reader their task, or do the two tasks yourself in two rounds. Each moves a finger along while looking. Draw both ways as lines on a small copy.\nWhere do they differ? Write two sentences: what in the page and what in the task made the difference? Add one more: what would have helped reader two?",
+   "watch": [
+    {
+     "see": "If the two ways are quite different:",
+     "means": "The task steers the eyes as well as the page.",
+     "next": "Try a third task on the same page."
+    },
+    {
+     "see": "If a finger moves line by line:",
+     "means": "The reader may be reading and not searching.",
+     "next": "Give a time limit of ten seconds."
+    },
+    {
+     "see": "If the thing cannot be found at all:",
+     "means": "That tells you about the page, not about the reader.",
+     "next": "Ask what word you would look for."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rec.i1": "How many people started with “Date”? Tap one. Then tap the check mark.",
+  "rec.i1.why": "Count the lists that begin with Date: 4 of 6.",
+  "rec.i2": "How many people had the whole planned order? Tap one. Then tap the check mark.",
+  "rec.i2.why": "All three places must fit the plan: 3 of 6.",
+  "rec.i3": "How many people started with “Title”? Tap one. Then tap the check mark.",
+  "rec.i3.why": "Count the lists that begin with Title: 3 of 8.",
+  "rec.i4": "How many people had the whole planned order? Tap one. Then tap the check mark.",
+  "rec.i4.why": "All three places must fit the plan: 3 of 8.",
+  "rec.i5": "How many people started with “Map”? Tap one. Then tap the check mark.",
+  "rec.i5.why": "Count the lists that begin with Map: 6 of 8.",
+  "rec.i6": "How many people had the whole planned order? Tap one. Then tap the check mark.",
+  "rec.i6.why": "All three places must fit the plan: 4 of 8.",
+  "rec.i7": "How many people started with “Offer”? Tap one. Then tap the check mark.",
+  "rec.i7.why": "Count the lists that begin with Offer: 7 of 10.",
+  "rec.i8": "How many people had the whole planned order? Tap one. Then tap the check mark.",
+  "rec.i8.why": "All three places must fit the plan: 1 of 10.",
+  "rec.i9": "What must change first, if people have to come on the right day? Tap one. Then tap the check mark.",
+  "rec.i9.why": "Eight of ten would not know when to come.",
+  "rec.i10": "What is this sentence so far? Tap one. Then tap the check mark.",
+  "rec.i10.why": "It says what is hoped for; a result needs viewers.",
+  "rec.i11": "Which sentence is true? Tap one. Then tap the check mark.",
+  "rec.i11.why": "8 of 20 began elsewhere.",
+  "rec.i12": "Which question should you ask? Tap one. Then tap the check mark.",
+  "rec.i12.why": "A claim about all readers needs a test; we found no such test for the Z.",
+  "rec.i13": "What can a designer do about it? Tap one. Then tap the check mark.",
+  "rec.i13.why": "The F appears when nothing helps the reader; headings and lists give better places to stop.",
+  "rec.i14": "What was found? Tap one. Then tap the check mark.",
+  "rec.i14.why": "Scanning follows the habit of reading.",
+  "rec.i15": "What is wrong with the question? Tap one. Then tap the check mark.",
+  "rec.i15.why": "Better: “What did you see first?”",
+  "rec.i16": "Why is that a weak test? Tap one. Then tap the check mark.",
+  "rec.i16.why": "Somebody who has seen the page grow cannot see it for the first time.",
+  "rec.i17": "How would you plan a safety poster, then? Tap one. Then tap the check mark.",
+  "rec.i17.why": "If the order cannot be relied on, no part may depend on another having been read.",
+  "rec.i18": "What else must be the same for a fair comparison? Tap one. Then tap the check mark.",
+  "rec.i18.why": "If B had more time or sharper readers, the number would not speak for the page.",
+  "rec.i19": "What is the best next step? Tap one. Then tap the check mark.",
+  "rec.i19.why": "Four of five is a clear hint; a new small test shows whether the repair worked.",
+  "rec.i20": "Which sentence is true? Tap one. Then tap the check mark.",
+  "rec.i20.why": "A first look and the way to the goal are two counts.",
+  "rec.i21": "What does this case show? Tap one. Then tap the check mark.",
+  "rec.i21.why": "A page has an order for the voice as well, and one case is enough to break “everyone”.",
+  "rec.i22": "Where should a sign stand that nobody may miss? Tap one. Then tap the check mark.",
+  "rec.i22.why": "On the left it would miss 20 of 50.",
+  "rec.i23": "What settles it? Tap one. Then tap the check mark.",
+  "rec.i23.why": "It is a question about viewers, so viewers must answer it.",
+  "rec.i24": "Whom does the result leave out? Tap one. Then tap the check mark.",
+  "rec.i24.why": "A result belongs to those who were asked; older and low-vision readers may do otherwise.",
+  "say": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "say.p": "Somebody says what readers are meant to do; nobody has tried it yet.",
+  "say.f": "People were watched or asked, and the sentence keeps to those people.",
+  "say.c": "It speaks of everybody or always, and one person who does otherwise would break it.",
+  "rec.i25": "How many people started with “Sun”? Tap one. Then tap the check mark.",
+  "rec.i25.why": "Count the lists that begin with Sun: 4 of 5.",
+  "rec.i26": "How many people had the whole planned order? Tap one. Then tap the check mark.",
+  "rec.i26.why": "All three places must fit the plan: 2 of 5.",
+  "rec.i27": "Which part was missed most often? Tap one. Then tap the check mark.",
+  "rec.i27.why": "Eight of 12 did not see the price, 3 missed the map and nobody the title.",
+  "rec.i28": "What is missing? Tap one. Then tap the check mark.",
+  "rec.i28.why": "An arrow shows what is hoped for. Only a test shows what people do.",
+  "rec.i29": "Which sentence keeps to the test? Tap one. Then tap the check mark.",
+  "rec.i29.why": "The result belongs to the four who were asked.",
+  "rec.i30": "Whom should you ask about B? Tap one. Then tap the check mark.",
+  "rec.i30.why": "Whoever has seen A knows what to look for and where."
+ }
+}

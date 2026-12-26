@@ -1,0 +1,166 @@
+{
+ "title": "Simple probability",
+ "intro": "You are learning to say how likely something is, with a number from 0 to 1.",
+ "errors": {
+  "thinks-two-outcomes-mean-half": {
+   "means": "Outcomes need not be equally likely, and there may be more than two.",
+   "next": "Count or compare how large the part for each one is."
+  },
+  "expects-it-to-even-out": {
+   "means": "A spinner has no memory of the last tries.",
+   "next": "Ask what has changed on the spinner since then."
+  },
+  "takes-chance-for-a-promise": {
+   "means": "A probability says what to expect over many tries, not what must happen.",
+   "next": "Ask whether it could turn out differently."
+  },
+  "takes-unlikely-for-impossible": {
+   "means": "Only 0 means impossible, and only 1 means certain.",
+   "next": "Look for one single case where it happens."
+  },
+  "goes-by-the-count-alone": {
+   "means": "A larger bag also holds more of the others.",
+   "next": "Work out the share of the whole."
+  },
+  "leaves-an-outcome-out": {
+   "means": "At least one outcome was left out.",
+   "next": "Write down every outcome in a fixed order, one by one."
+  },
+  "uses-the-number-asked-for": {
+   "means": "A “2” on a cube is one outcome, not two.",
+   "next": "Count how many outcomes fit."
+  },
+  "forgets-that-one-is-gone": {
+   "means": "Something was taken out, so the counts changed.",
+   "next": "Write the new counts first."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "counts-the-colors-only": {
+   "means": "You counted the kinds, not each single part, slip or marble.",
+   "next": "Count every single one, because each has the same chance."
+  },
+  "compares-with-the-rest": {
+   "means": "You compared the wanted ones with the others, not with all.",
+   "next": "Divide by the number of all outcomes, the wanted ones too."
+  },
+  "counts-the-border-too": {
+   "means": "The words “greater than 4” leave out the 4 itself.",
+   "next": "Say each face aloud and ask whether it fits."
+  }
+ },
+ "tasks": {
+  "one-from-the-bag": {
+   "title": "One from the bag",
+   "about": "This checks that you can find the probability of one draw."
+  },
+  "not-that-one": {
+   "title": "Not that one",
+   "about": "This checks that you can find the probability that something does not happen."
+  },
+  "fair-likely-or-certain": {
+   "title": "Fair, likely, certain",
+   "about": "This checks that you can judge claims about chance."
+  },
+  "spin-it": {
+   "title": "Spin it",
+   "materials": "paper, a pencil and a paper clip",
+   "setup": "Draw a large circle with these parts: {s}.\nPut a pencil point through the clip on the center and hold it upright. Flick the clip.",
+   "say": "1. Write the probability of {c} as a fraction and a percent: {p}.\n2. Guess how often it comes in 10 spins, and in 40.\n3. Spin 10 times and tally, then 30 more.\n4. Write both results as a share of the spins.\n5. Which lies closer to your probability? Is it always the larger count?\n6. Explain to someone who calls your spinner broken why results need not match.\n7. Change the spinner so that {c} has probability 1/2.",
+   "watch": [
+    {
+     "see": "If 10 spins land far from your guess:",
+     "means": "That is common with few tries.",
+     "next": "Add 30 more and compare shares, not counts."
+    },
+    {
+     "see": "If 40 spins are still quite far off:",
+     "means": "It can happen, or the parts are not equal or the clip sticks.",
+     "next": "Spin on a flat table and check the parts."
+    },
+    {
+     "see": "If you count {c} or not and say 1/2:",
+     "means": "There are two outcomes, but their parts are not equal.",
+     "next": "Check how much of the circle each one has."
+    },
+    {
+     "see": "If you redo a spin because it did not count:",
+     "means": "Leaving results out changes the share.",
+     "next": "Set the rule for a line between parts before you start."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "prob.i1": "What is the probability of green? Tap one. Then tap the check mark.",
+  "prob.i1.why": "Green fills 3 of the 8 equal parts.",
+  "prob.i2": "What is the probability of blue? Tap one. Then tap the check mark.",
+  "prob.i2.why": "The parts are not equally large, and blue has one fourth.",
+  "prob.i3": "What is the probability of an A? Tap one. Then tap the check mark.",
+  "prob.i3.why": "An A is on 3 of the 6 slips.",
+  "prob.i4": "What is the probability of a 2? Tap one. Then tap the check mark.",
+  "prob.i4.why": "Only one of the six faces shows a 2.",
+  "prob.i5": "What is the probability of a number greater than 4? Tap one. Then tap the check mark.",
+  "prob.i5.why": "The faces 5 and 6 fit, so that is 2 of 6.",
+  "prob.i6": "What is the probability of a number that can be divided by 5? Tap one. Then tap the check mark.",
+  "prob.i6.why": "The numbers 5, 10, 15 and 20 fit, so that is 4 of 20.",
+  "prob.i7": "What is the probability that it does not rain? Tap one. Then tap the check mark.",
+  "prob.i7.why": "Both probabilities together make 1.",
+  "prob.i8": "What follows? Tap one. Then tap the check mark.",
+  "prob.i8.why": "On about 1 of 10 such days it stays dry.",
+  "prob.i9": "What is the probability of tails on the next throw? Tap one. Then tap the check mark.",
+  "prob.i9.why": "The coin does not remember. Both sides are equally likely every time.",
+  "prob.i10": "How often does it stop on gold? Tap one. Then tap the check mark.",
+  "prob.i10.why": "The number 1/6 says what to expect over many spins.",
+  "prob.i11": "Which result would surprise you most? Tap one. Then tap the check mark.",
+  "prob.i11.why": "You expect about 100, and 92 and 108 are close to that.",
+  "prob.i12": "From which bag is red more likely? Tap one. Then tap the check mark.",
+  "prob.i12.why": "Bag A gives 3 of 6, which is 1/2, but bag B gives 1/3.",
+  "prob.i13": "From which bag is red more likely? Tap one. Then tap the check mark.",
+  "prob.i13.why": "Both 2 of 8 and 5 of 20 are 1/4.",
+  "prob.i14": "What is the probability that the next one is black? Tap one. Then tap the check mark.",
+  "prob.i14.why": "Now 3 black socks are among 9.",
+  "prob.i15": "Which list has all outcomes, each equally likely? Tap one. Then tap the check mark.",
+  "prob.i15.why": "The first coin and the second coin are two different coins, so HT and TH both count.",
+  "prob.i16": "What is the probability of two heads? Tap one. Then tap the check mark.",
+  "prob.i16.why": "One of the four outcomes HH, HT, TH and TT fits.",
+  "prob.i17": "Which number can be no probability? Tap one. Then tap the check mark.",
+  "prob.i17.why": "A probability lies from 0 to 1. More than certain does not exist.",
+  "prob.i18": "Which event has the probability 0? Tap one. Then tap the check mark.",
+  "prob.i18.why": "No face shows a 7. The other two are unlikely or rare, but possible.",
+  "prob.i19": "What is the probability for each student? Tap one. Then tap the check mark.",
+  "prob.i19.why": "One of 25 is the same as 4 of 100.",
+  "prob.i20": "How many pens are not blue? Tap one. Then tap the check mark.",
+  "prob.i20.why": "A fourth of 12 is 3 blue pens, so 9 are not blue.",
+  "prob.i21": "How many green ones are there? Tap one. Then tap the check mark.",
+  "prob.i21.why": "The 5 red ones are one third of 15, so 10 are green.",
+  "prob.i22": "How do you make red and blue equally likely? Tap one. Then tap the check mark.",
+  "prob.i22.why": "Then there are 6 red and 6 blue, each 6 of 12.",
+  "prob.i23": "What is the probability that it lands on its base? Tap one. Then tap the check mark.",
+  "prob.i23.why": "The three ways are not equally likely. Many throws give an estimate.",
+  "prob.i24": "What is a good estimate for the probability of the side? Tap one. Then tap the check mark.",
+  "prob.i24.why": "In 200 throws, 150 is 75 of every 100.",
+  "prob.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "prob.i25.why": "Counting outcomes only works when each has the same chance. In a hot place it is far smaller.",
+  "prob.i26": "What is P(green)? Tap one. Then tap the check mark.",
+  "prob.i26.why": "All three probabilities together make 1.",
+  "prob.i27": "What is the probability of a month with exactly 30 days? Tap one. Then tap the check mark.",
+  "prob.i27.why": "April, June, September and November give 4 of 12.",
+  "prob.i28": "What is the best answer? Tap one. Then tap the check mark.",
+  "prob.i28.why": "Missing yellow happens in about 6 of 100 such rounds.",
+  "prob.i29": "What is the probability of a number less than 7? Tap one. Then tap the check mark.",
+  "prob.i29.why": "All six faces fit, so it is certain: 6 of 6.",
+  "prob.i30": "How many parts are white? Tap one. Then tap the check mark.",
+  "prob.i30.why": "Red has 3 parts and blue has 5, which leaves 2 of the 10."
+ }
+}

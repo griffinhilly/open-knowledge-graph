@@ -1,0 +1,160 @@
+{
+ "title": "Ragnarök",
+ "intro": "You are learning how the Old Norse texts tell of the end of the gods’ world and a new beginning. You will keep what is told apart from what readers add.",
+ "errors": {
+  "picks-when-b": {
+   "means": "The armies may be fighting already, or the battle may be over.",
+   "next": "Look for a warning, a breaking or a gathering."
+  },
+  "picks-when-f": {
+   "means": "Nobody may be fighting here yet, or the fight may be over.",
+   "next": "Ask who is fighting whom. Look for fire and sea."
+  },
+  "picks-when-a": {
+   "means": "The old world may still be standing here.",
+   "next": "Look for grass, a new sun or a meeting."
+  },
+  "picks-shows-l": {
+   "means": "It may still be there in some form at the end.",
+   "next": "Look for a word that brings it back."
+  },
+  "picks-shows-g": {
+   "means": "Nothing may be left of it.",
+   "next": "Ask what is still there at the end."
+  },
+  "picks-shows-s": {
+   "means": "Nobody here may know the end beforehand.",
+   "next": "Look for “knows” or a clear warning."
+  }
+ },
+ "tasks": {
+  "before-battle-after": {
+   "title": "Before, battle or after?",
+   "about": "This checks that you can put an event into the right part of Ragnarök."
+  },
+  "lost-goes-on-or-stands-firm": {
+   "title": "Lost, going on or firm?",
+   "about": "This checks that you can say what a passage shows."
+  },
+  "how-does-it-end": {
+   "title": "How does it end?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim:\n{c}",
+   "say": "The text or a fact:\n“{a}”\nIs the claim supported, does it go too far or is it contradicted? Underline the word that decides it. Then compare:\n“{k}.”\nWrite a better sentence that names its source. What would you still like to know?",
+   "watch": [
+    {
+     "see": "If you decide by what sounds better:",
+     "means": "A fine idea can be missing in the text.",
+     "next": "Put your finger on the line."
+    },
+    {
+     "see": "If you wrote “the Vikings believed”:",
+     "means": "A book of the 13th century speaks for its writers first.",
+     "next": "Write “the poem says”."
+    },
+    {
+     "see": "If “argued about” annoys you:",
+     "means": "Here it is the honest state of things.",
+     "next": "Write one reason for each side."
+    }
+   ]
+  },
+  "the-day-before": {
+   "title": "The day before",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{p}.",
+   "say": "Write 120 to 150 words. Everybody knows how it will end, and nobody says so. Let one person do something well, although it will not change the end. Use these things: {t}. Stop before the end. Under your scene, write: what is the deed good for, if it saves nothing?",
+   "watch": [
+    {
+     "see": "If somebody saves everything at the last minute:",
+     "means": "Then it is another story.",
+     "next": "Let the end stand and look at the deed."
+    },
+    {
+     "see": "If they talk about the end all the time:",
+     "means": "The reader feels more when they do not.",
+     "next": "Let them talk about the apples or the rain."
+    },
+    {
+     "see": "If it became very sad:",
+     "means": "That may be. A small joke or a warm room is allowed too.",
+     "next": "Add one thing that people will keep."
+    }
+   ],
+   "safety": "This scene is about an ending. Choose a made-up place, not a loss of your own. If it makes you sad, stop, take another card, or talk with somebody you trust."
+  }
+ },
+ "lines": {
+  "when": "To which part of Ragnarök does this belong?",
+  "when.b": "The world comes apart, but the great battle has not begun.",
+  "when.f": "Gods and enemies meet, and the world burns and sinks.",
+  "when.a": "The earth is green again.",
+  "when.w1": "The great winter is the first sign.",
+  "when.w2": "The bonds between people break first.",
+  "when.w3": "In Snorri this comes before the armies meet.",
+  "when.w4": "He must be free before he can fight.",
+  "when.w5": "The horn calls to the battle.",
+  "when.w6": "They announce the day.",
+  "when.w7": "The shaking runs ahead of the fight.",
+  "when.w8": "He asks before he fights.",
+  "when.w9": "It is on its way.",
+  "when.w10": "They are not there yet.",
+  "when.w11": "The enemy is only arriving.",
+  "when.w12": "The first of the gods falls.",
+  "when.w13": "Its poison reaches him.",
+  "when.w14": "Two old enemies meet.",
+  "when.w15": "He meets the fire giant Surt.",
+  "when.w16": "He does it in the battle itself.",
+  "when.w17": "The fire follows the fight.",
+  "when.w18": "The fall is complete.",
+  "when.w19": "Another pair on the plain.",
+  "when.w20": "Both fights go on at once.",
+  "when.w21": "Sky and earth go down together.",
+  "when.w22": "All of them are in the fight.",
+  "when.w23": "The new beginning.",
+  "when.w24": "The seeress sees a quiet morning.",
+  "when.w25": "Something from the old days is still there.",
+  "when.w26": "The new earth gives by itself.",
+  "when.w27": "The two brothers live in peace.",
+  "when.w28": "From them come the new people.",
+  "when.w29": "There is light again.",
+  "when.w30": "The sons follow the father.",
+  "when.w31": "They remember what is over.",
+  "when.w32": "They live on dew after the end.",
+  "when.w33": "The seeress sees it near the end of the poem.",
+  "shows": "What does this passage show most clearly?",
+  "shows.l": "It does not come back.",
+  "shows.g": "A child, a trace or a new start.",
+  "shows.s": "The knowledge does not stop the deed.",
+  "shows.w1": "He is not among those who come back.",
+  "shows.w2": "Nobody builds it again.",
+  "shows.w3": "No text brings him back.",
+  "shows.w4": "Nothing is left of it.",
+  "shows.w5": "Nothing of it was saved.",
+  "shows.w6": "The sound is gone.",
+  "shows.w7": "No tree is left.",
+  "shows.w8": "Nobody could bring it back.",
+  "shows.w9": "The ice has gone.",
+  "shows.w10": "The words cannot be read again.",
+  "shows.w11": "The light has an heir.",
+  "shows.w12": "A new beginning in small.",
+  "shows.w13": "An old game goes on.",
+  "shows.w14": "The forest begins again.",
+  "shows.w15": "The art goes on in another shop.",
+  "shows.w16": "The stones have a second life.",
+  "shows.w17": "A trace stays in the game.",
+  "shows.w18": "Names go along.",
+  "shows.w19": "A new team grows out of the old one.",
+  "shows.w20": "One seed is enough.",
+  "shows.w21": "They know, and they do what can be done.",
+  "shows.w22": "The knowledge does not hold him back.",
+  "shows.w23": "She runs although she knows.",
+  "shows.w24": "He does his work to the end.",
+  "shows.w25": "The no is certain, and she speaks.",
+  "shows.w26": "He knows and does it for others.",
+  "shows.w27": "The end is clear, and she does not give up.",
+  "shows.w28": "He works as if it mattered, for it does to him.",
+  "shows.w29": "They know about the tide.",
+  "shows.w30": "Care does not depend on winning."
+ }
+}

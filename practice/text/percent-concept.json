@@ -1,0 +1,153 @@
+{
+ "title": "What percent means",
+ "intro": "You are learning that percent means out of 100, and that it always belongs to a whole.",
+ "errors": {
+  "puts-the-digits-side-by-side": {
+   "means": "A fraction is a division, not two digits set next to each other.",
+   "next": "Find how many hundredths are equal to it."
+  },
+  "takes-the-percent-for-the-amount": {
+   "means": "The percent equals the count only when the whole is 100.",
+   "next": "Ask what the percent is a percent of."
+  },
+  "forgets-the-whole": {
+   "means": "Each percent has a whole of its own.",
+   "next": "Write “of ...” after each percent."
+  },
+  "thinks-percent-ends-at-100": {
+   "means": "A part stops at 100 percent, but a growth can go beyond.",
+   "next": "Work out twice the whole as a percent."
+  },
+  "reads-half-a-percent-as-a-half": {
+   "means": "The number 0.5% is half of one hundredth.",
+   "next": "Find how many boxes out of 100 it is."
+  },
+  "compares-the-counts-only": {
+   "means": "The totals differ, so the counts alone do not compare.",
+   "next": "Work out how many it would be out of 100."
+  },
+  "subtracts-the-percent-as-a-number": {
+   "means": "The percent is not an amount that you can take off directly.",
+   "next": "Find the part first."
+  },
+  "goes-back-by-the-same-percent": {
+   "means": "The whole has changed, so the same percent is another amount.",
+   "next": "Start at 100, go to 120, then take 20% of 120."
+  },
+  "gives-the-part": {
+   "means": "You gave the amount taken off or added, but the new amount is asked.",
+   "next": "Put the part and the old amount together, or take it away."
+  },
+  "compares-with-the-other-part": {
+   "means": "The whole is everything, also the part you counted.",
+   "next": "Ask how many out of the whole group."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "percent-and-decimal": {
+   "title": "Percent and decimal",
+   "about": "This checks that you can move between percents, decimals and fractions."
+  },
+  "what-percent-is-it": {
+   "title": "What percent?",
+   "about": "This checks that you can find what percent a part is."
+  },
+  "percent-of-what": {
+   "title": "Percent of what?",
+   "about": "This checks that you can use percents and ask what the whole is."
+  },
+  "hundred-boxes": {
+   "title": "Hundred boxes",
+   "materials": "squared paper and two pencils of different colors",
+   "setup": "Draw a square of 10 by 10 boxes and a strip of {n} boxes. Each is one whole.",
+   "say": "1. Color {p}% of the square. How many boxes is that?\n2. Color {p}% of the strip. How many boxes now? Check: {m}.\n3. The percent matches. Why do the box counts differ?\n4. Write {p}% as a fraction and a decimal. Check: {f}.\n5. Color one more box in each. What percent is that box? Check: {g}.\n6. How would you show {b} of the strip? Check: {h}.\n7. Someone thinks {p}% always means {p} things. Finish for them: “It depends on ...”",
+   "watch": [
+    {
+     "see": "If you color {p} boxes in the strip too:",
+     "means": "The percent was taken as a count.",
+     "next": "Work out how many of 100 boxes one strip box stands for."
+    },
+    {
+     "see": "If your point stands in another place in the decimal:",
+     "means": "One box out of 100 is one hundredth, 0.01.",
+     "next": "Say the word “hundredths” aloud."
+    },
+    {
+     "see": "If more than 100% seems impossible:",
+     "means": "It is impossible for a part of one strip.",
+     "next": "Draw a second strip and compare it with the first as a percent."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pct.i1": "How many dollars are taken off? Tap one. Then tap the check mark.",
+  "pct.i1.why": "It is 30 out of every 100 dollars, and there are two hundreds.",
+  "pct.i2": "What does it cost now? Tap one. Then tap the check mark.",
+  "pct.i2.why": "First 10% of 20 is 2, and then 20 − 2 = 18.",
+  "pct.i3": "Which result is better? Tap one. Then tap the check mark.",
+  "pct.i3.why": "Here 17/20 is 85 out of 100, but 39/50 is only 78.",
+  "pct.i4": "Who got the higher percent right? Tap one. Then tap the check mark.",
+  "pct.i4.why": "Ava got 9/12 = 75%, and Ben got 16/20 = 80%.",
+  "pct.i5": "How high is it now? Tap one. Then tap the check mark.",
+  "pct.i5.why": "The whole 100% is 40 cm, and another 50% adds 20 cm.",
+  "pct.i6": "When does 150% make sense? Tap one. Then tap the check mark.",
+  "pct.i6.why": "A part of a whole ends at 100%. A comparison with an earlier amount does not.",
+  "pct.i7": "Which percent means one half of one hundredth? Tap one. Then tap the check mark.",
+  "pct.i7.why": "One hundredth is 1%, and half of that is 0.5%.",
+  "pct.i8": "Which one is the least? Tap one. Then tap the check mark.",
+  "pct.i8.why": "The number 0.9% is 0.009, while the other two are 0.09.",
+  "pct.i9": "A label says “Milk with 3% fat”. What does 3% mean here? Tap one. Then tap the check mark.",
+  "pct.i9.why": "The whole is the milk, and 3 of every 100 parts are fat.",
+  "pct.i10": "Which one is not equal to the others: 3/5, 0.6, 60%, 0.06? Tap one. Then tap the check mark.",
+  "pct.i10.why": "The first three are all 0.6, but 0.06 is only 6%.",
+  "pct.i11": "What is right? Tap one. Then tap the check mark.",
+  "pct.i11.why": "Divide 3 by 8 to get 0.375.",
+  "pct.i12": "How long will it last, if you use it as before? Tap one. Then tap the check mark.",
+  "pct.i12.why": "One fourth of 12 hours is 3 hours.",
+  "pct.i13": "What percent ride a bike? Tap one. Then tap the check mark.",
+  "pct.i13.why": "All together are 100%.",
+  "pct.i14": "What is the price now? Tap one. Then tap the check mark.",
+  "pct.i14.why": "Now 20% of 120 is 24, and 120 − 24 = 96.",
+  "pct.i15": "What do you pay? Tap one. Then tap the check mark.",
+  "pct.i15.why": "After the first step it costs 80 dollars, and 10% of 80 is 8.",
+  "pct.i16": "In which grade do more children sing? Tap one. Then tap the check mark.",
+  "pct.i16.why": "With 20 sixth graders that is 10, but 30% of 100 is 30.",
+  "pct.i17": "What percent is white? Tap one. Then tap the check mark.",
+  "pct.i17.why": "There are 100 − 7 = 93 white boxes out of 100.",
+  "pct.i18": "What percent is gray? Tap one. Then tap the check mark.",
+  "pct.i18.why": "Each box is 5 out of 100, and 7 × 5 = 35.",
+  "pct.i19": "Without a calculator, which number is close to 49% of 802? Tap one. Then tap the check mark.",
+  "pct.i19.why": "Since 49% is almost one half, take half of 802, about 400.",
+  "pct.i20": "Without a calculator, which number is close to 11% of 58? Tap one. Then tap the check mark.",
+  "pct.i20.why": "Take 10% of 58, which is 5.8.",
+  "pct.i21": "What percent are comics? Tap one. Then tap the check mark.",
+  "pct.i21.why": "The fraction 12/30 equals 4/10, which is 40 out of 100.",
+  "pct.i22": "By what percent did it grow? Tap one. Then tap the check mark.",
+  "pct.i22.why": "It grew by 5,000, and that is as much as there was before.",
+  "pct.i23": "How much is in the new one? Tap one. Then tap the check mark.",
+  "pct.i23.why": "The extra 20% of 500 is 100 grams.",
+  "pct.i24": "What is wrong? Tap one. Then tap the check mark.",
+  "pct.i24.why": "Children who like it are a part of all children. All of them would be 100%.",
+  "pct.i25": "What is 100% of it? Tap one. Then tap the check mark.",
+  "pct.i25.why": "If 80% is 40, then 10% is 5 and 100% is 50.",
+  "pct.i26": "What is 40% of it? Tap one. Then tap the check mark.",
+  "pct.i26.why": "Since 1% is 7, you need 40 × 7.",
+  "pct.i27": "What percent is that? Tap one. Then tap the check mark.",
+  "pct.i27.why": "Seven out of 700 is 1 out of 100.",
+  "pct.i28": "What percent of the trees are oaks? Tap one. Then tap the check mark.",
+  "pct.i28.why": "One out of 4 is 25 out of 100.",
+  "pct.i29": "Which sentence is right? Tap one. Then tap the check mark.",
+  "pct.i29.why": "The number 20 is twice 10.",
+  "pct.i30": "In which group is the percent higher? Tap one. Then tap the check mark.",
+  "pct.i30.why": "Both 3/4 and 6/8 are 75%."
+ }
+}

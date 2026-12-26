@@ -70,6 +70,11 @@
    "looks": "mixes up a story that goes round and one that ends",
    "suggests": "may have stopped before the end of the line",
    "next": "ask: what comes after the last word? does it begin again?"
+  },
+  "misses-the-new-start": {
+   "looks": "does not see the new young one at the end",
+   "suggests": "may not see yet that a new life at the end starts the circle again",
+   "next": "ask: what comes at the end? Is it a new one?"
   }
  },
  "lines": {
@@ -122,8 +127,8 @@
       "t": "egg, chick, hen, new egg",
       "g": "life",
       "e": {
-       "other": "misses-a-life-cycle",
-       "once": "misses-a-life-cycle"
+       "other": "misses-the-new-start",
+       "once": "misses-the-new-start"
       }
      },
      {
@@ -146,16 +151,16 @@
       "t": "cub, young bear, grown bear, new cub",
       "g": "life",
       "e": {
-       "other": "misses-a-life-cycle",
-       "once": "misses-a-life-cycle"
+       "other": "misses-the-new-start",
+       "once": "misses-the-new-start"
       }
      },
      {
       "t": "egg, tadpole, frog, new egg",
       "g": "life",
       "e": {
-       "other": "misses-a-life-cycle",
-       "once": "misses-a-life-cycle"
+       "other": "misses-the-new-start",
+       "once": "misses-the-new-start"
       }
      },
      {
@@ -243,7 +248,7 @@
       "t": "wood, fire, ash",
       "g": "once",
       "e": {
-       "life": "takes-any-circle-for-life",
+       "life": "does-not-check-the-end",
        "other": "does-not-check-the-end"
       }
      },
@@ -251,7 +256,7 @@
       "t": "flour, dough, bread, crumbs",
       "g": "once",
       "e": {
-       "life": "takes-any-circle-for-life",
+       "life": "does-not-check-the-end",
        "other": "does-not-check-the-end"
       }
      },
@@ -259,7 +264,7 @@
       "t": "new candle, short candle, no candle",
       "g": "once",
       "e": {
-       "life": "takes-any-circle-for-life",
+       "life": "does-not-check-the-end",
        "other": "does-not-check-the-end"
       }
      },
@@ -276,7 +281,7 @@
       "t": "new shirt, old shirt, rag",
       "g": "once",
       "e": {
-       "life": "takes-any-circle-for-life",
+       "life": "does-not-check-the-end",
        "other": "does-not-check-the-end"
       }
      },

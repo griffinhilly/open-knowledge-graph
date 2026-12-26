@@ -1,0 +1,198 @@
+{
+ "title": "Stagecraft",
+ "intro": "You are learning to see how set, light, sound, costume and where actors stand tell a story without words.",
+ "errors": {
+  "light-or-sound": {
+   "means": "Light, sound and things on stage all surround the scene.",
+   "next": "Ask whether you could touch it, or whether it comes from a lamp or loudspeaker."
+  },
+  "worn-or-carried": {
+   "means": "Costume and props both belong to a person.",
+   "next": "Ask whether it is worn or used."
+  },
+  "thing-or-move": {
+   "means": "The named thing may have drawn your eye from where people stand.",
+   "next": "Ask what has changed: the object or the distance."
+  },
+  "not-the-aim": {
+   "means": "Any change can look like staging.",
+   "next": "Ask what the audience will think when it sees this."
+  },
+  "shows-the-opposite": {
+   "means": "The means may be right but point the wrong way.",
+   "next": "Say aloud what you now see of these two people."
+  }
+ },
+ "tasks": {
+  "by-which-means": {
+   "title": "By which means?",
+   "about": "This checks that you can name the part of stagecraft that does the work."
+  },
+  "which-change-shows-it": {
+   "title": "Which change shows it?",
+   "about": "This checks that you can pick the change on stage that shows an idea without words."
+  },
+  "small-stage": {
+   "title": "Small stage",
+   "materials": "a sheet of paper as a stage, three small things as figures, a flashlight if you like",
+   "setup": "The figures:\n{f}\nFirst show:\n{a}\nThen show:\n{b}",
+   "say": "Mark the edge where the audience sits: downstage. The far edge is upstage.\nStage left is on the left of an actor facing the audience.\nPlace the three to show the first thing. Say where each stands, such as “upstage left”.\nMove only one figure to show the second.\nLook with your eyes at table level. Is anybody hidden?\nChange one more thing, light or an object. What does it add?\nHow do people place themselves in a team photo?",
+   "watch": [
+    {
+     "see": "If your left and right are swapped:",
+     "means": "You are seeing it from the seats.",
+     "next": "Turn the sheet round and stand where the actor stands."
+    },
+    {
+     "see": "If you say the middle always means power:",
+     "means": "Often, but not always, since someone in the middle can be surrounded.",
+     "next": "Look at what the others do."
+    },
+    {
+     "see": "If all three are in one row:",
+     "means": "Nobody stands out.",
+     "next": "Let one stand closer or turn away."
+    },
+    {
+     "see": "If the figures get speech bubbles:",
+     "means": "The placing should do the work.",
+     "next": "Take away the words and look again."
+    }
+   ],
+   "safety": "Point the flashlight at the paper, not at eyes."
+  },
+  "one-line-two-stagings": {
+   "title": "One line, two stagings",
+   "materials": "paper and pencil, or a corner of a room, a lamp that is there anyway and clothes",
+   "setup": "The line:\n{l}\nThe place:\n{o}",
+   "say": "Pick two meanings for the line.\nPlan a staging: places, one thing, light, one sound and one piece of clothing.\nPlan a second for the other meaning. Change at least three of the five.\nDraw both as seen from the seats, with a few notes.\nA partner guesses each meaning. Alone, cover your notes and look tomorrow.\nWhich change did most? Take it away and see.",
+   "watch": [
+    {
+     "see": "If you give the meaning with a new line:",
+     "means": "The staging should carry it.",
+     "next": "Keep the line and change the distance."
+    },
+    {
+     "see": "If you say that red means love:",
+     "means": "In one play perhaps, but in another it means stop.",
+     "next": "Ask how this audience learns what red means here."
+    },
+    {
+     "see": "If everything changes at once:",
+     "means": "Then nobody knows what did it.",
+     "next": "Put the changes back one at a time."
+    },
+    {
+     "see": "If your stage is empty:",
+     "means": "This can be a good choice.",
+     "next": "Say what the emptiness tells here."
+    }
+   ],
+   "safety": "Plan and play without flames, blades, climbing or anything that looks like a real weapon."
+  }
+ },
+ "lines": {
+  "means": "By which means is this done? Tap one. Then tap the check mark.",
+  "means.w1": "Lamps are turned down.",
+  "means.l": "Light.",
+  "means.w2": "A lamp throws the pattern.",
+  "means.w3": "The stripe comes from a lamp.",
+  "means.w4": "A low lamp in front of him makes the shadow big.",
+  "means.w5": "The color comes from the lamps.",
+  "means.w6": "The lamps over the seats go on.",
+  "means.w7": "It is a follow spot, a lamp that is turned with her.",
+  "means.w8": "The lamps are behind the actors.",
+  "means.w9": "The gulls are played in.",
+  "means.s": "Sound.",
+  "means.w10": "We only hear them.",
+  "means.w11": "The ticking is heard.",
+  "means.w12": "The notes are a sign for the ear.",
+  "means.w13": "The echo is added by the sound desk.",
+  "means.w14": "We hear it and do not see it.",
+  "means.w15": "What we notice is that a noise is gone.",
+  "means.w16": "It comes from the loudspeaker.",
+  "means.w17": "It is about what they wear.",
+  "means.c": "Costume.",
+  "means.w18": "The robe is worn.",
+  "means.w19": "The patches are on her clothes.",
+  "means.w20": "Shoes belong to the costume.",
+  "means.w21": "We learn something from how he wears it.",
+  "means.w22": "The cap is worn.",
+  "means.w23": "The gloves are part of what he wears.",
+  "means.w24": "The cuffs are on his shirt.",
+  "means.w25": "The table is part of the set.",
+  "means.p": "Set or props.",
+  "means.w26": "Pictures on a wall belong to the set.",
+  "means.w27": "The letter is a prop.",
+  "means.w28": "That is how the set is built.",
+  "means.w29": "The ladder is part of the set.",
+  "means.w30": "The cup is a prop.",
+  "means.w31": "The door is built like this.",
+  "means.w32": "The suitcase and the sand are props.",
+  "means.w33": "What counts is how far apart they are.",
+  "means.b": "Blocking: where the actors are.",
+  "means.w34": "She moves toward somebody.",
+  "means.w35": "It is about who stands and who sits.",
+  "means.w36": "What counts is how he is turned.",
+  "means.w37": "It is about where people stand.",
+  "means.w38": "Her path shows something.",
+  "means.w39": "Downstage means close to the audience. It is about positions.",
+  "means.w40": "It is a movement of the actors.",
+  "aim.i1": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i1.why": "Whoever watches hands expects a trick. To fall asleep beside somebody shows trust.",
+  "aim.i2": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i2.why": "Light that wanders tells of time. Steaming coffee says that hardly any time has gone by.",
+  "aim.i3": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i3.why": "Wrong doors show that she does not know the house.",
+  "aim.i4": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i4.why": "The pale squares show that something was there and is gone.",
+  "aim.i5": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i5.why": "The others wait for him: that shows his power.",
+  "aim.i6": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i6.why": "Wind and darkness come before a storm.",
+  "aim.i7": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i7.why": "The gap between her and the groups shows it.",
+  "aim.i8": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i8.why": "Something impossible that nobody wonders about: that is how dreams are.",
+  "aim.i9": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i9.why": "What was left lying around tells of the hurry.",
+  "aim.i10": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i10.why": "They do something together again. A line would divide them.",
+  "aim.i11": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i11.why": "He covers the drawer with his body.",
+  "aim.i12": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i12.why": "The same slow beat for all makes them look like parts of a machine.",
+  "aim.i13": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i13.why": "The second place is for her.",
+  "aim.i14": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i14.why": "With giant chairs even a grown-up actor looks small.",
+  "aim.i15": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i15.why": "They shut themselves in, and we see it.",
+  "aim.i16": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i16.why": "The same height, side by side: neither is above the other.",
+  "aim.i17": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i17.why": "Whoever gives up the key does not mean to come back.",
+  "aim.i18": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i18.why": "Even the king has only cardboard.",
+  "aim.i19": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i19.why": "The dark between the two pools of light stands for the distance.",
+  "aim.i20": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i20.why": "The change in the walk shows that something is going on in it.",
+  "aim.i21": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i21.why": "The closed file says: I need to hear no more.",
+  "aim.i22": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i22.why": "Sheets and a dead plant show that nobody has been looking after the place.",
+  "aim.i23": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i23.why": "We compare from scene to scene, and the gap grows.",
+  "aim.i24": "Which one change shows this best, without a word? Tap one. Then tap the check mark.",
+  "aim.i24.why": "Nobody can read long like this, so it must be a show."
+ },
+ "words": {
+  "A half-eaten breakfast, and one shoe.": "Half a breakfast, and one shoe.",
+  "Everyone moves in the same slow beat.": "Everyone moves in one slow beat.",
+  "She puts her key on the table.": "She leaves her key behind.",
+  "The chairs are twice as high as usual.": "The chairs are twice as tall.",
+  "He sits near the window.": "He sits quite close to the window.",
+  "A dog barks outside.": "A dog keeps barking outside the window."
+ }
+}

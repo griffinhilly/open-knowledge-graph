@@ -1,0 +1,173 @@
+{
+ "title": "Drawing folds in cloth",
+ "intro": "You are learning to find where folds begin and to give each fold a light side and a dark side.",
+ "errors": {
+  "overlooks-the-hold": {
+   "means": "You may not be looking for the place that holds the cloth, because the eye goes to the wrinkles.",
+   "next": "Follow a fold up to its beginning."
+  },
+  "mixes-pull-and-press": {
+   "means": "You may be mixing up pulling and pressing, since both make many lines.",
+   "next": "Remember: pull makes long straight lines, and pressing makes short zigzags."
+  },
+  "draws-every-wrinkle": {
+   "means": "You may be giving every wrinkle the same weight, as if more lines looked more real.",
+   "next": "Half close your eyes. Which three folds are left?"
+  },
+  "flat-dark-lines": {
+   "means": "You may be drawing folds as dark lines without light and shade.",
+   "next": "Think of a fold as a hill, and ask where the lamp is."
+  },
+  "one-cloth-for-all": {
+   "means": "You may be drawing every cloth alike.",
+   "next": "Ask how thick it is, how stiff, and whether it shines."
+  }
+ },
+ "tasks": {
+  "what-makes-the-fold": {
+   "title": "What makes the folds?",
+   "about": "This checks that you can tell hanging, sagging, pushed and loose cloth apart."
+  },
+  "read-the-cloth": {
+   "title": "Read the cloth",
+   "about": "This checks that you can predict folds and explain what they show."
+  },
+  "move-the-hook": {
+   "title": "Move the hold",
+   "materials": "a dish towel, a chair, a lamp or a window at one side, pencil, paper",
+   "setup": "First lay the towel {a}. Later lay it {b}.",
+   "say": "1. Look for half a minute. Mark each hold with an X on your paper.\n2. Draw only three big folds, from the X downward.\n3. Shade the light side, the dark side and the darkest valley.\n4. Compare the longest fold with the towel’s width at the hold.\n5. Before moving the towel, sketch thin lines of what you expect.\n6. Move it and compare. Which fold did you foretell?\n7. Correct in another color and count the changes.\n8. Add three small wrinkles only where they help.",
+   "watch": [
+    {
+     "see": "If the folds hang in the air:",
+     "means": "The hold is missing.",
+     "next": "Draw the X, then begin at the X."
+    },
+    {
+     "see": "If there are ten equally dark lines:",
+     "means": "Every wrinkle got a place.",
+     "next": "Go over three of them and lift the rest a little."
+    },
+    {
+     "see": "If the cloth looks flat:",
+     "means": "The lines have no light and shade.",
+     "next": "Put gray on the side away from the lamp."
+    },
+    {
+     "see": "If your forecast was quite wrong:",
+     "means": "That is what a forecast is for.",
+     "next": "Name what you overlooked: hold, pull or push."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nPut no cloth round a neck or over a face. Take the towel off the chair and floor after, so that nobody trips."
+  },
+  "what-is-under-there": {
+   "title": "What is under there?",
+   "materials": "a towel or pillowcase, things to hide, pencil, paper; or a book picture of a clothed figure in a robe",
+   "setup": "Under the cloth: {u}.",
+   "say": "1. Lay the cloth over it and press lightly here and there.\n2. First answer by looking: {q}\n3. Draw only the cloth, with big folds, light and dark.\n4. Number the holding points.\n5. Show somebody who has not seen it, or look tomorrow. What is under there? How many numbers point to it?\n6. Lift the cloth and draw the things with thin lines into your drawing. Do they fit?\n7. Change one fold so that something else could be underneath.",
+   "watch": [
+    {
+     "see": "If nobody can guess it:",
+     "means": "The cloth is too thick, or the holds are not clear.",
+     "next": "Make the cloth tight over one edge and draw this place more clearly."
+    },
+    {
+     "see": "If you drew the outline of the hidden thing:",
+     "means": "You drew what you know.",
+     "next": "Take it out and let the folds tell it."
+    },
+    {
+     "see": "If the things do not fit under the drawn cloth:",
+     "means": "A hold was put in the wrong place.",
+     "next": "Compare with your numbers."
+    },
+    {
+     "see": "If somebody guesses something else:",
+     "means": "Folds leave room for doubt.",
+     "next": "Ask which fold led there."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nNo person hides under the cloth, and nothing goes over a face. Use only light things that cannot break."
+  }
+ },
+ "lines": {
+  "fold": "What mainly makes these folds? Tap one. Then tap the check mark.",
+  "fold.o": "All folds start at the one place that holds the cloth.",
+  "fold.t": "The cloth is held at both ends and droops in between.",
+  "fold.p": "There is too much cloth in too little room, so it buckles.",
+  "fold.n": "The cloth has dropped and rests without a direction.",
+  "fold.w1": "The hook is the only hold.",
+  "fold.w2": "Two fingers hold it in one spot.",
+  "fold.w3": "The loop carries everything.",
+  "fold.w4": "With one corner fixed, all folds run from there.",
+  "fold.w5": "The string holds one point, and the cloth falls all round.",
+  "fold.w6": "One nail, one start for all folds.",
+  "fold.w7": "The end of the stick is the one support.",
+  "fold.w8": "Two pegs, and slack in between.",
+  "fold.w9": "Two pins, and slack in between.",
+  "fold.w10": "Both ends are tied and the middle droops.",
+  "fold.w11": "The two backs hold it, the middle hangs.",
+  "fold.w12": "It is fixed on both sides of the street.",
+  "fold.w13": "The two shoulders hold its ends.",
+  "fold.w14": "Four hands at two ends, slack in the middle.",
+  "fold.w15": "The shoe stops the cloth, and the rest piles up on it.",
+  "fold.w16": "On the inside of the bend there is too little room.",
+  "fold.w17": "The whole length is squeezed into a few inches.",
+  "fold.w18": "A wide curtain in a narrow place buckles.",
+  "fold.w19": "The wall stops it, and it rises in waves.",
+  "fold.w20": "Long sleeves in a short space make tight rings.",
+  "fold.w21": "Squeezing shortens it and gives zigzags.",
+  "fold.w22": "Nobody holds it, and it rests where it fell.",
+  "fold.w23": "It fell and lies there without any pull.",
+  "fold.w24": "Its end rests on the steps, and nothing pulls it.",
+  "fold.w25": "It fell and lies as it fell.",
+  "fold.w26": "It is no longer held by anything.",
+  "fold.w27": "Without poles it has no holding points.",
+  "fold.w28": "It lies free after the meal.",
+  "cloth.i1": "What appears between the hooks? Tap one. Then tap the check mark.",
+  "cloth.i1.why": "Two holds and slack cloth make curves.",
+  "cloth.i2": "What happens to the curves? Tap one. Then tap the check mark.",
+  "cloth.i2.why": "Pull takes the slack away.",
+  "cloth.i3": "What do you do first? Tap one. Then tap the check mark.",
+  "cloth.i3.why": "A few big folds tell the form. Equal lines hide it.",
+  "cloth.i4": "What does this tell you? Tap one. Then tap the check mark.",
+  "cloth.i4.why": "Where folds meet, something holds or pulls.",
+  "cloth.i5": "Which side is darker? Tap one. Then tap the check mark.",
+  "cloth.i5.why": "The right side turns away from the lamp.",
+  "cloth.i6": "Which gray do you expect at its bottom? Tap one. Then tap the check mark.",
+  "cloth.i6.why": "Little light gets down there.",
+  "cloth.i7": "Where may this light come from? Tap one. Then tap the check mark.",
+  "cloth.i7.why": "White cloth throws light over to its neighbor.",
+  "cloth.i8": "What can be true? Tap one. Then tap the check mark.",
+  "cloth.i8.why": "The hook is the same, so the cloth makes the difference.",
+  "cloth.i9": "What is missing? Tap one. Then tap the check mark.",
+  "cloth.i9.why": "Shiny cloth mirrors the lamp in small, sharp spots.",
+  "cloth.i10": "What makes this rule weak? Tap one. Then tap the check mark.",
+  "cloth.i10.why": "Weave and thickness count as well as the thread.",
+  "cloth.i11": "What are they most likely? Tap one. Then tap the check mark.",
+  "cloth.i11.why": "When somebody sits, the knees hold the cloth up and it falls from there.",
+  "cloth.i12": "Which two steps should change places? Tap one. Then tap the check mark.",
+  "cloth.i12.why": "Big folds carry the small ones, so they come first.",
+  "cloth.i13": "Where do you find the short zigzags? Tap one. Then tap the check mark.",
+  "cloth.i13.why": "Inside, the cloth is pushed together. Outside it is pulled tight.",
+  "cloth.i14": "Where is the cloth smooth and tight? Tap one. Then tap the check mark.",
+  "cloth.i14.why": "The elbow pushes from inside and stretches the cloth.",
+  "cloth.i15": "What is odd? Tap one. Then tap the check mark.",
+  "cloth.i15.why": "The folds have to begin at the band, their hold.",
+  "cloth.i16": "Which one shows sharp edges? Tap one. Then tap the check mark.",
+  "cloth.i16.why": "Cloth shows the form below: edges of the box, round of the ball.",
+  "cloth.i17": "What would look more like cloth? Tap one. Then tap the check mark.",
+  "cloth.i17.why": "Real cloth seldom repeats itself exactly.",
+  "cloth.i18": "What do you learn? Tap one. Then tap the check mark.",
+  "cloth.i18.why": "From the hook you see where each fold goes and how long it gets.",
+  "cloth.i19": "What pulls the cloth? Tap one. Then tap the check mark.",
+  "cloth.i19.why": "Without wind it would hang straight down.",
+  "cloth.i20": "What helps? Tap one. Then tap the check mark.",
+  "cloth.i20.why": "Thick wool bends in wide, round hills.",
+  "cloth.i21": "What changed? Tap one. Then tap the check mark.",
+  "cloth.i21.why": "Same rail, same light. Water changes how cloth falls.",
+  "cloth.i22": "What do you draw? Tap one. Then tap the check mark.",
+  "cloth.i22.why": "The big folds carry the movement. The pattern can be added later."
+ }
+}

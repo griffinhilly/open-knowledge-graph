@@ -51,6 +51,11 @@
    "looks": "thinks the list in the browser is the file itself",
    "suggests": "the list only remembers what was fetched",
    "next": "ask: what does it say when the file has been moved?"
+  },
+  "doubts-the-usual-place": {
+   "looks": "looks elsewhere though nobody chose another place",
+   "suggests": "may expect another place, though nobody has chosen one",
+   "next": "ask whether somebody changed the setting or moved the file"
   }
  },
  "tasks": [
@@ -76,7 +81,7 @@
       "t": "You pressed Download on the bus company’s page. The browser asked nothing and showed a check mark.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       }
      },
@@ -102,7 +107,7 @@
       "t": "Last week you saved a form; the browser said “form.pdf, done”.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w4"
@@ -138,7 +143,7 @@
       "t": "You fetched a sheet of music with a new browser. Nobody has changed its settings.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w8"
@@ -165,7 +170,7 @@
       "t": "You downloaded a font twice; the second one is called font (1).zip.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w11"
@@ -201,7 +206,7 @@
       "t": "You downloaded a bird call yesterday, then restarted the computer.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w15"
@@ -228,7 +233,7 @@
       "t": "You cleared the browser’s list of downloads. The files were from yesterday.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w18"
@@ -264,7 +269,7 @@
       "t": "You downloaded a map with the browser, then closed the page.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "w22"
@@ -291,7 +296,7 @@
       "t": "You downloaded a train plan with the browser, and it said “Download complete”. You never changed a setting.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "x1"
@@ -300,7 +305,7 @@
       "t": "You downloaded a form and printed it. You have not moved it.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "x2"
@@ -309,7 +314,7 @@
       "t": "A friend downloaded a game sheet on your laptop, with your browser, in the usual way.",
       "g": "d",
       "e": {
-       "o": "forgets-the-other-place",
+       "o": "doubts-the-usual-place",
        "n": "gives-up-too-early"
       },
       "w": "x3"

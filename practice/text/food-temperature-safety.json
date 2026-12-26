@@ -29,6 +29,18 @@
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",
    "next": "Take two items together and say the reason aloud for each."
+  },
+  "overlooks-the-warm-time": {
+   "means": "You may have missed that the food stood out of the cold.",
+   "next": "Add all the times out of the cold on one line."
+  },
+  "adds-the-time-wrong": {
+   "means": "You may have missed a stretch of time, or slipped in adding.",
+   "next": "Add all the times out of the cold on one line."
+  },
+  "overlooks-the-safe-temperature": {
+   "means": "You may have looked at the long time only. The food was cold or hot enough.",
+   "next": "Look at the temperature first: is it 40°F or colder, or 140°F or hotter?"
   }
  },
  "tasks": {

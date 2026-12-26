@@ -1,0 +1,864 @@
+{
+ "topic": "character-development-basics",
+ "learner": "self",
+ "understand": {
+  "what": "character development is a change within a character over the story: in what the character believes, wants, or thinks is right",
+  "outside": "a new job, a new town, a new skill, longer hair or good luck are changes around the character; they may go along with a change within, or not",
+  "shown": "you see it by comparing: how does the character act in a like situation, early and late?",
+  "cause": "events do not change anybody by themselves; it counts what the character makes of them",
+  "direction": "the change can be for the better or for the worse, or simply to something else",
+  "same": "some characters stay the same; the school words are dynamic (changes) and static (stays the same); static is not a fault",
+  "said": "“she had become a new person” only claims a change; a deed shows it"
+ },
+ "can": {
+  "inside": {
+   "claim": "recognize",
+   "does": "tells a change within from a change around the character and from no change"
+  },
+  "shows": {
+   "claim": "explain",
+   "does": "picks the detail at the end that shows a change from the beginning"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "finds the turning thought between an event and a change, and tests a claimed change"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes one situation twice, early and late, so that the change shows without being named"
+  }
+ },
+ "errors": {
+  "outer-for-inner": {
+   "looks": "takes a new job, place or skill for a change within",
+   "suggests": "the change is easy to see",
+   "next": "does the character now want or believe something else?"
+  },
+  "inner-overlooked": {
+   "looks": "overlooks a change of belief or wish",
+   "suggests": "nothing around the character looks different",
+   "next": "compare what the character wants before and after"
+  },
+  "change-where-none": {
+   "looks": "sees a change where the character acts as before",
+   "suggests": "may expect that everybody changes",
+   "next": "would the early character have done this too?"
+  },
+  "same-as-before": {
+   "looks": "picks a detail that fits the character at the beginning",
+   "suggests": "it is typical of the character, and so feels right",
+   "next": "is it new?"
+  },
+  "only-around": {
+   "looks": "picks a detail that shows a change around the character",
+   "suggests": "something is different, but not within",
+   "next": "what does it tell about belief or wish?"
+  }
+ },
+ "jobs": [
+  "counterexample: a stronger, richer or older character who is the same, in game inside-outside-or-same",
+  "find the error: card has-she-really-changed",
+  "new use: card has-she-really-changed, last step"
+ ],
+ "left_out": {
+  "what a character wants and why": "the page on motivation",
+  "one side or many sides": "the page on flat and round characters",
+  "names and uses of characters who do not change": "the page on static and dynamic change"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "inside": "what has changed between the beginning and the end?",
+  "inside.w1": "He was ashamed of drawing, and now he puts his name to it.",
+  "inside.c": "something within: a belief or a wish",
+  "inside.w2": "She no longer believes that all people steal.",
+  "inside.w3": "Something matters to him now that mattered less before.",
+  "inside.w4": "She used to believe him; now she wants proof.",
+  "inside.w5": "He now cares about what he used to look down on.",
+  "inside.w6": "He thinks now that he may keep something, too.",
+  "inside.w7": "She now thinks that the others may have something to say.",
+  "inside.w8": "He has lost his trust. A change for the worse is a change as well.",
+  "inside.w9": "She no longer wants to be her sister.",
+  "inside.w10": "He now judges for himself whether an order is right.",
+  "inside.w11": "She no longer looks down on tears.",
+  "inside.w12": "He has come to value what a young person thinks.",
+  "inside.w13": "Only the hair is different; she is as shy as before.",
+  "inside.o": "only something around the character",
+  "inside.w14": "His purse has changed, not his view.",
+  "inside.w15": "She has moved; her love is the old one.",
+  "inside.w16": "He has gained a skill and kept the bragging.",
+  "inside.w17": "The job is new, the blaming is not.",
+  "inside.w18": "She has more bread and the same open hand.",
+  "inside.w19": "The wall is new. The fear is still there.",
+  "inside.w20": "There are more guards, and just as little trust.",
+  "inside.w21": "He has a new home and the old habit.",
+  "inside.w22": "Fame has come to her; she still likes to be alone.",
+  "inside.w23": "He has grown up and found a job; the asking has stayed.",
+  "inside.w24": "Only the place is another one.",
+  "inside.w25": "He does and says just the same.",
+  "inside.n": "nothing: the character is as before",
+  "inside.w26": "She says and does just what she did at the beginning.",
+  "inside.w27": "In many series the detective stays just as he is.",
+  "inside.w28": "She speaks up to the teacher, just as she did at the start.",
+  "inside.w29": "The feather shows that it is the same old promise.",
+  "inside.w30": "Even in a hurry she does what she has always done.",
+  "inside.w31": "Neither he nor the laughter has changed.",
+  "inside.w32": "A year has gone by, and he is where he was.",
+  "inside.w33": "She cheats to the end.",
+  "inside.w34": "He meets fear just as he did at the start.",
+  "inside.w35": "Not even a four-leaf clover has changed her mind.",
+  "inside.w36": "It is the same argument, and they like it.",
+  "shows.i1": "which detail at the end shows a change within the character?",
+  "shows.i1.why": "He burns what used to matter most to him. The new notebook would only be a better one for the old habit.",
+  "shows.i2": "which detail at the end shows a change within the character?",
+  "shows.i2.why": "To ask for help is just what she would not have done.",
+  "shows.i3": "which detail at the end shows a change within the character?",
+  "shows.i3.why": "He loses and can laugh. The crown changes his place, not him.",
+  "shows.i4": "which detail at the end shows a change within the character?",
+  "shows.i4.why": "He admits something that makes him look small.",
+  "shows.i5": "which detail at the end shows a change within the character?",
+  "shows.i5.why": "She helps the game that she wanted to stop.",
+  "shows.i6": "which detail at the end shows a change within the character?",
+  "shows.i6.why": "For the first time she does not do what they do.",
+  "shows.i7": "which detail at the end shows a change within the character?",
+  "shows.i7.why": "He lets a person he loves go out on the sea.",
+  "shows.i8": "which detail at the end shows a change within the character?",
+  "shows.i8.why": "Quinn takes back a judgment. The money says nothing about what Quinn thinks.",
+  "shows.i9": "which detail at the end shows a change within the character?",
+  "shows.i9.why": "He asks about the person; that is new.",
+  "shows.i10": "which detail at the end shows a change within the character?",
+  "shows.i10.why": "Nine times: the early Arjun would have stopped after one.",
+  "shows.i11": "which detail at the end shows a change within the character?",
+  "shows.i11.why": "She wants to understand people from somewhere else.",
+  "shows.i12": "which detail at the end shows a change within the character?",
+  "shows.i12.why": "He gives up what he was proud of.",
+  "shows.i13": "which detail at the end shows a change within the character?",
+  "shows.i13.why": "She wants to understand it, not to laugh at it.",
+  "shows.i14": "which detail at the end shows a change within the character?",
+  "shows.i14.why": "Whoever plants a walnut tree is thinking of staying.",
+  "shows.i15": "which detail at the end shows a change within the character?",
+  "shows.i15.why": "He says aloud that he made a mistake.",
+  "shows.i16": "which detail at the end shows a change within the character?",
+  "shows.i16.why": "She lets everybody hear her mother.",
+  "shows.i17": "which detail at the end shows a change within the character?",
+  "shows.i17.why": "It asks for a reason, for the first time.",
+  "shows.i18": "which detail at the end shows a change within the character?",
+  "shows.i18.why": "This time his kindness has a price, and he pays it.",
+  "shows.i19": "which detail at the end shows a change within the character?",
+  "shows.i19.why": "He has grown hard. That is a change too, for the worse.",
+  "shows.i20": "which detail at the end shows a change within the character?",
+  "shows.i20.why": "She decides alone. To live elsewhere does not mean that yet, as the call home would show.",
+  "shows.i21": "which detail at the end shows a change within the character?",
+  "shows.i21.why": "He dares to be there without a joke.",
+  "shows.i22": "which detail at the end shows a change within the character?",
+  "shows.i22.why": "He keeps something old and takes trouble over it.",
+  "shows.i23": "which detail at the end shows a change within the character?",
+  "shows.i23.why": "She keeps something to herself.",
+  "shows.i24": "which detail at the end shows a change within the character?",
+  "shows.i24.why": "One man needs one chair. The second one is for somebody else."
+ },
+ "tasks": [
+  {
+   "id": "inside-outside-or-same",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inside",
+    "groups": {
+     "c": "something within: a belief or a wish",
+     "o": "only something around the character",
+     "n": "nothing: the character is as before"
+    },
+    "items": [
+     {
+      "t": "Beginning: Ravi hides his drawings, because “drawing is for babies”.\nEnd: He hangs one over his bed and signs it.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Beginning: Oma Lisbeth locks the gate twice. “People steal.”\nEnd: The gate stands open, with a bowl of plums beside it.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Beginning: Dmitri plays only to win.\nEnd: In the last game he shows the small boy the better move.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Beginning: Faye believes every word that her brother says.\nEnd: “Show me,” she says, and holds out her hand.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Beginning: The mayor calls the river “useless water”.\nEnd: He stands on the bridge and asks what the birds there are called.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Beginning: Kamal gives away whatever he is asked for.\nEnd: “No,” he says, “this one is mine,” and is surprised at himself.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Beginning: Alba tells everyone her opinion at once.\nEnd: She asks first, and listens to the end.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Beginning: Young Edvard trusts all people.\nEnd: He counts his money in front of his oldest friend.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Beginning: Miu wants to be like her famous sister.\nEnd: “I am the other one,” she says cheerfully when people mix them up.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Beginning: The guard does what he is told, and never asks.\nEnd: He reads the order, folds it up, and says, “Not this one.”",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Beginning: Pilar thinks that crying is weak.\nEnd: She sits down beside her crying father and says nothing about it.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Beginning: Old Jock says that the young cannot do anything.\nEnd: He asks his apprentice what she thinks.",
+      "g": "c",
+      "e": {
+       "o": "inner-overlooked",
+       "n": "inner-overlooked"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Beginning: Nele is a shy girl with a long braid.\nEnd: Her hair is short. She still looks at the floor when somebody speaks to her.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Beginning: Piotr dreams of being rich, and looks down on the poor.\nEnd: He is rich, and looks down on the poor.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Beginning: Amara loves the sea and lives in the mountains.\nEnd: She lives by the sea, and loves it.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Beginning: The knight hits the target once in ten shots, and brags about it.\nEnd: He hits it ten times in ten, and brags about it.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Beginning: Hugo is an apprentice who blames others for his mistakes.\nEnd: Hugo is the master. “Who has done this to me again?” he asks.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Beginning: Tessa shares her bread with everyone.\nEnd: She has a bakery now, and shares her bread with everyone.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Beginning: Karim is afraid of dogs.\nEnd: He has moved to a house with a high wall. “Finally no dogs,” he says.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Beginning: The queen trusts nobody and has one guard.\nEnd: She trusts nobody and has a hundred guards.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Beginning: Mr. Bloom complains about his small room.\nEnd: He has seven rooms, and complains about the stairs.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Beginning: Ling is alone and likes it that way.\nEnd: Her book has made her famous. She turns off the phone and is glad of the quiet.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Beginning: At nine Tomás asks “Why?” all day long.\nEnd: At thirty he is a scientist, and asks “Why?” all day long.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Beginning: The twins compete about everything, in the village.\nEnd: The twins compete about everything, in the capital.",
+      "g": "o",
+      "e": {
+       "c": "outer-for-inner",
+       "n": "outer-for-inner"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Beginning: Uncle Bert is late, and says that the clock is fast.\nEnd: Uncle Bert is late, and says that the clock is fast.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Beginning: “First the animals, then we,” says Hanne, and feeds the hens.\nEnd: She comes home tired and hungry. “First the animals, then we,” says Hanne, and feeds the hens.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Beginning: Sherwin solves the first case by looking at shoes.\nEnd: Sherwin solves the ninth case by looking at shoes.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Beginning: Zuri says what she thinks, even to the teacher.\nEnd: “That was not fair,” says Zuri to the teacher on the last page.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Beginning: The fox promises not to steal any more, and steals.\nEnd: The fox promises not to steal any more, with a feather in his mouth.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Beginning: Alma waves to every train.\nEnd: Alma is late for school. A train passes. Alma waves.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Beginning: Goran is laughed at because he is kind to beetles.\nEnd: They still laugh. He carries a beetle to the edge of the road.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Beginning: “I will start tomorrow,” says Lutz.\nEnd: A year has passed. “Tomorrow,” says Lutz.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Beginning: Grandma Soo beats everybody at cards, and hides it badly that she cheats.\nEnd: She wins the last round, and an ace falls out of her sleeve.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Beginning: The captain sings when he is afraid.\nEnd: The storm comes nearer, and he begins to sing.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Beginning: Wanda does not believe in luck.\nEnd: She finds a four-leaf clover. “Grass,” she says, and walks on.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Beginning: The two old friends argue about the right way to make tea.\nEnd: They sit at the window and argue about the right way to make tea.",
+      "g": "n",
+      "e": {
+       "c": "change-where-none",
+       "o": "change-where-none"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-detail-shows-the-change",
+   "can": "shows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shows",
+    "items": [
+     {
+      "id": "i1",
+      "show": "At the beginning Milan writes down what everybody owes him, to the cent.",
+      "a": "He lights the stove with the list of debts.",
+      "no": {
+       "He asks his best friend for the forty cents from Monday.": "same-as-before",
+       "He has a new notebook with a leather cover.": "only-around"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "At the beginning Salma says that she needs nobody.",
+      "a": "She calls at midnight and asks for help.",
+      "no": {
+       "She carries the wardrobe upstairs by herself.": "same-as-before",
+       "She has moved into a bigger house.": "only-around"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "At the beginning the prince cannot stand to lose.",
+      "a": "He laughs when the stable boy beats him.",
+      "no": {
+       "He throws the chessboard out of the window.": "same-as-before",
+       "He now wears the crown of his father.": "only-around"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At the beginning Teo tells lies to make himself look important.",
+      "a": "“I do not know that,” he says before the whole class.",
+      "no": {
+       "“I once met the president,” he tells the new boy in the yard.": "same-as-before",
+       "He goes to a different school now.": "only-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "At the beginning Mrs. Okoye forbids all noise in the yard.",
+      "a": "She throws the lost ball back to the children.",
+      "no": {
+       "She nails a second, larger sign to the wall by the gate.": "same-as-before",
+       "She has a new apartment on the other side.": "only-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "At the beginning Finja does whatever her friends do.",
+      "a": "She stays seated as all the others get up.",
+      "no": {
+       "She buys the same shoes as the others.": "same-as-before",
+       "She is now a head taller than her friends.": "only-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "At the beginning the old fisherman hates the sea that took his boat.",
+      "a": "He teaches his granddaughter to row.",
+      "no": {
+       "He keeps his back to the window.": "same-as-before",
+       "His beard has turned white.": "only-around"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "At the beginning Quinn is sure that all rich people are bad.",
+      "a": "“I was wrong about her,” Quinn says at the gate of the villa.",
+      "no": {
+       "“That is typical of them,” Quinn says as the big car drives past.": "same-as-before",
+       "Quinn has been left some money by an aunt.": "only-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "At the beginning Doctor Ferri treats the illness and never asks for the name.",
+      "a": "He sits down on the bed and asks who she is.",
+      "no": {
+       "He reads the chart without looking up.": "same-as-before",
+       "He now runs the whole hospital.": "only-around"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "At the beginning Arjun gives up as soon as something is hard.",
+      "a": "He unties the knot for the ninth time.",
+      "no": {
+       "He puts the kite back into the closet.": "same-as-before",
+       "He has won a new kite in the raffle.": "only-around"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "At the beginning Birgit thinks that her village is the whole world.",
+      "a": "She buys a dictionary and learns ten words a day.",
+      "no": {
+       "She tells the guest that the best bread in the world is made here.": "same-as-before",
+       "A new road now runs past her house.": "only-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At the beginning the hangman’s son is proud to take over his father’s job.",
+      "a": "He throws the black hood into the river.",
+      "no": {
+       "He polishes the silver buttons on the long black coat.": "same-as-before",
+       "He has grown into his father’s boots.": "only-around"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "At the beginning Leilani makes fun of whatever she does not understand.",
+      "a": "“Explain that to me again,” she says.",
+      "no": {
+       "She copies the way the stranger talks.": "same-as-before",
+       "She speaks before a much larger audience.": "only-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "At the beginning Tibor thinks only of the day when he will leave the farm.",
+      "a": "He plants a walnut tree, which takes years to bear nuts.",
+      "no": {
+       "He counts the weeks until he can go, with chalk on the barn door.": "same-as-before",
+       "He has got his own room under the roof.": "only-around"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "At the beginning the general believes that he is never wrong.",
+      "a": "“I led you the wrong way,” he tells the troops.",
+      "no": {
+       "“The map is wrong,” he tells the troops.": "same-as-before",
+       "He has one more star on his coat.": "only-around"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "At the beginning Noemi is ashamed of her mother’s accent.",
+      "a": "She takes her mother along to the school party.",
+      "no": {
+       "She answers the phone quickly, before her mother can get to it.": "same-as-before",
+       "She speaks three languages by now.": "only-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "At the beginning the robot does exactly what it is told.",
+      "a": "“Why?” it asks, and puts the shovel down.",
+      "no": {
+       "It digs until somebody says stop.": "same-as-before",
+       "It has two new arms made of steel.": "only-around"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "At the beginning Isak is kind to all, as long as it costs him nothing.",
+      "a": "He gives up his seat on the last boat.",
+      "no": {
+       "He wishes everybody a good trip.": "same-as-before",
+       "He is a well-known man on the coast now.": "only-around"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At the beginning Ximo loves every animal in the forest.",
+      "a": "He walks past the bird with the broken wing.",
+      "no": {
+       "He shares his bread with the hedgehog.": "same-as-before",
+       "He lives in a house at the edge of the city.": "only-around"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "At the beginning Priti asks her mother before she decides anything.",
+      "a": "She signs the letter and shows it to nobody.",
+      "no": {
+       "She calls home from the shop before she picks a coat.": "same-as-before",
+       "She lives in another town than her mother.": "only-around"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "At the beginning the clown believes that people like him only when he is funny.",
+      "a": "He takes off the red nose and stays for dinner.",
+      "no": {
+       "He tells three jokes in a row before he sits down to dinner.": "same-as-before",
+       "He has moved to a bigger circus.": "only-around"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "At the beginning Halvor thinks that whatever is old is trash.",
+      "a": "He repairs the lamp of his great-grandmother.",
+      "no": {
+       "He carries the old chairs to the dump before the guests come.": "same-as-before",
+       "He lives in a brand-new building.": "only-around"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "At the beginning Chiara tells every secret within an hour.",
+      "a": "“I cannot talk about it,” she says, and keeps to it.",
+      "no": {
+       "“But you did not get it from me,” she whispers to the neighbor.": "same-as-before",
+       "She has got a telephone of her own.": "only-around"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "At the beginning the hermit wants to see no human face.",
+      "a": "He builds a second chair.",
+      "no": {
+       "He walks around the village in a wide circle.": "same-as-before",
+       "His hut has a new roof.": "only-around"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "has-she-really-changed",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Malik always interrupts. He loses his voice for a week, and has to listen. When it comes back, he talks as much as before, but now and then he stops and says, “And you?”",
+      "c": "“He has changed because he lost his voice.”",
+      "w": "the lost voice is only the event; perhaps he heard for the first time what the others have to say",
+      "t": "“And you?” is new; the many words are old"
+     },
+     {
+      "s": "Stella wants to be the best at everything. She falls from first place to ninth. In the last chapter she has a new coach and stands in first place again.",
+      "c": "“She has developed: from ninth to first.”",
+      "w": "nothing tells us that she thinks differently",
+      "t": "the place changes, not Stella; one sentence about what the ninth place meant to her would be needed"
+     },
+     {
+      "s": "Joaquin trusts everyone. A friend sells his bicycle behind his back. From then on he locks his room, even when only his little sister is at home.",
+      "c": "“That is no development, because he has not become better.”",
+      "w": "he has decided that nobody can be trusted",
+      "t": "the lock is new; a change for the worse is a change"
+     },
+     {
+      "s": "Aunt Hattie says no to all that is new. At the end somebody writes: “She had become a completely different person.” Then she says, “A telephone does not come into my house.”",
+      "c": "“She has changed; it says so.”",
+      "w": "nothing, as far as the story shows",
+      "t": "the sentence claims a change, and her deed shows none"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | somebody says: {c}",
+   "ask": "write two columns: early, late; what does the character do in a like situation? | is the claim right? | look for the thought between the event and the change: what may the character have understood? one view: {w} | which detail proves it, or speaks against it? one view: {t} | could the same event have made somebody else into the opposite? tell it in two sentences | choose a character from a series or a book: is there one early and one late scene that you can put side by side?",
+   "watch": [
+    {
+     "see": "the event is given as the change",
+     "means": "cause and change get mixed up",
+     "next": "what does the character think or want now?"
+    },
+    {
+     "see": "a change has to be good",
+     "means": "many stories tell of change for the worse",
+     "next": "is it different? then it counts"
+    },
+    {
+     "see": "the narrator’s sentence is taken as proof",
+     "means": "it may be true, but it is only a claim",
+     "next": "which deed goes with it?"
+    },
+    {
+     "see": "“I see no change”, with a good reason",
+     "means": "it can be so; some characters stay as they are",
+     "next": "what does the story gain by that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-place-second-time",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "at the counter of a shop, when somebody pushes in",
+      "a": "says nothing, and is angry all day",
+      "b": "has learned that a sentence does not bite"
+     },
+     {
+      "p": "in front of a closed door behind which people are laughing",
+      "a": "is sure that they are laughing at him",
+      "b": "no longer thinks that everything is about him"
+     },
+     {
+      "p": "at the table, when the last piece of cake is left",
+      "a": "takes it quickly",
+      "b": "has once been the one who got nothing"
+     },
+     {
+      "p": "at a crossing, when an old lady asks the way",
+      "a": "helps everybody, always",
+      "b": "has been lied to once too often"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p} | early: the person {a} | in between: the person {b}",
+   "ask": "write the early scene in about eight sentences | then the late scene: the same place, a like situation, another way of acting | what happened in between stays out; at most one word may hint at it | neither scene says “he had changed” or “now she knew” | let one small thing stay the same, so that we recognize the person | a partner says what is different, and why it may be so; alone: read the two one after the other the next day",
+   "watch": [
+    {
+     "see": "the narrator explains the change",
+     "means": "then the scenes have nothing left to show",
+     "next": "cut that sentence"
+    },
+    {
+     "see": "the person is somebody else altogether",
+     "means": "too much has changed",
+     "next": "which habit, which word could stay?"
+    },
+    {
+     "see": "only the place or the clothes are different",
+     "means": "that is a change around the person",
+     "next": "what does the person decide differently?"
+    },
+    {
+     "see": "the change is for the worse",
+     "means": "that is as good a story",
+     "next": "keep it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

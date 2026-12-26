@@ -1,0 +1,191 @@
+{
+ "title": "Pans and heat",
+ "intro": "You are learning what pans are made of, how they hold heat and which one suits a job.",
+ "errors": {
+  "mixes-up-materials": {
+   "means": "Dirty pans can look alike, so materials may blur.",
+   "next": "Say for each: heavy or light, coated or bare."
+  },
+  "high-is-best": {
+   "means": "High heat may seem quicker.",
+   "next": "Ask yourself: thick or thin, wet or dry, coated or not?"
+  },
+  "nonstick-danger": {
+   "means": "A coated pan may seem like any other pan.",
+   "next": "Say the three rules: never empty, not on high, no metal."
+  },
+  "same-everywhere": {
+   "means": "The knob was turned, so all may seem well.",
+   "next": "Ask yourself: how heavy is the pan?"
+  },
+  "size-forgotten": {
+   "means": "You may not have looked at how much food and liquid there is.",
+   "next": "Draw the burner, the pan and the pieces."
+  },
+  "water-and-fire": {
+   "means": "Water cools things, so it may seem right for hot oil.",
+   "next": "Say what water does in hot oil: it spits and throws oil."
+  }
+ },
+ "tasks": {
+  "which-pan": {
+   "title": "Which pan?",
+   "about": "This checks that you can choose a pan for a job by what the pan can do."
+  },
+  "heat-sense": {
+   "title": "Heat sense",
+   "about": "This checks that you can explain how material, size and heat act together."
+  },
+  "pan-for-the-week": {
+   "title": "Pans for the week",
+   "materials": "Paper and a pencil",
+   "setup": "The home:\n{home}",
+   "say": "Choose at most three pans.\nWrite for each its material, size and two jobs.\nWrite one thing it must not be used for.\nWrite one rule for its care.\nCompare with this answer:\n{key}\nWhat would you say if somebody wanted to buy a set of twelve?",
+   "watch": [
+    {
+     "see": "If each pan has only one job:",
+     "means": "Then the shelf fills fast.",
+     "next": "Find a second job for each or leave it out."
+    },
+    {
+     "see": "If you chose by price or shine:",
+     "means": "Weight, base and handle decide.",
+     "next": "Ask who has to lift it."
+    },
+    {
+     "see": "If a coated pan is to brown steaks on high:",
+     "means": "It is not made for that.",
+     "next": "Swap it with bare metal."
+    },
+    {
+     "see": "If you thought of the person’s hands or of the bird:",
+     "means": "You chose for real people.",
+     "next": "Say your reason aloud."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "two people, one hot plate, a shelf as wide as a chair; they cook rice, eggs, lentils, vegetables": "Two people, one hot plate, a shelf as wide as a chair.\nThey cook rice, eggs, lentils, vegetables.",
+    "one deep pot with a lid, one 10-inch pan; the lid should fit both": "One deep pot with a lid, one 10-inch pan.\nThe lid should fit both.",
+    "a grandmother with weak wrists; pancakes, soup, fish": "A grandmother with weak wrists.\nPancakes, soup, fish.",
+    "light pans, two handles on the pot; coated pan on medium; no heavy iron": "Light pans, two handles on the pot.\nCoated pan on medium.\nNo heavy iron.",
+    "a family with a parrot; eggs, stir-fry, curry": "A family with a parrot.\nEggs, stir-fry, curry.",
+    "bare steel or iron; fumes from an overheated coating can kill birds": "Bare steel or iron.\nFumes from an overheated coating can kill birds.",
+    "a youth club, 30 guests, used pans from a charity shop; stew, pasta, flatbread": "A youth club, 30 guests, used pans from a charity shop.\nStew, pasta, flatbread.",
+    "two large pots, one heavy flat pan; check bases, handles and peeling coating": "Two large pots, one heavy flat pan.\nCheck bases, handles and peeling coating."
+   }
+  },
+  "heat-story": {
+   "title": "The story of the heat",
+   "materials": "Squared paper and a pencil",
+   "setup": "The pan:\n{pan}\nWhat happens:\n{events}",
+   "say": "Draw minutes along, and hot and cool upward. No numbers are needed.\nDraw the line and write at each bend why it bends.\nMark the moment when a cook has to act before the pan does.\nCompare with this answer:\n{key}\nDraw a second line for a pan half as heavy.",
+   "watch": [
+    {
+     "see": "If your line drops to cold at burner off:",
+     "means": "Metal keeps heat.",
+     "next": "Ask how heavy it is and let the line sink slowly."
+    },
+    {
+     "see": "If there is no dip when food goes in:",
+     "means": "Cold food takes heat from the pan.",
+     "next": "Add the dip, deep for thin pans."
+    },
+    {
+     "see": "If your two lines cross:",
+     "means": "That tells the whole story: quick up, quick down.",
+     "next": "Say which one you want for eggs."
+    },
+    {
+     "see": "If you want to try it at the stove:",
+     "means": "Hot pans are a grown-up’s job.",
+     "next": "Ask to watch the sounds from the table and note the times."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "heavy iron": "Heavy iron.",
+    "on at 0 min, food in at 6, burner off at 10": "On at 0 min, food in at 6, burner off at 10.",
+    "rises slowly, dips a little when food goes in, stays hot long after minute 10": "Rises slowly, dips a little when food goes in, stays hot long after minute 10.",
+    "thin aluminum": "Thin aluminum.",
+    "on at 0 min, food in at 2, burner off at 8": "On at 0 min, food in at 2, burner off at 8.",
+    "rises fast, dips deeply, falls soon after minute 8": "Rises fast, dips deeply, falls soon after minute 8.",
+    "steel with a thick base": "Steel with a thick base.",
+    "on at 0 min, food in at 4, second batch at 9, burner off at 14": "On at 0 min, food in at 4, second batch at 9, burner off at 14.",
+    "two dips; the second is smaller if there is a pause between": "Two dips.\nThe second is smaller if there is a pause between.",
+    "a pot with 4 quarts of water": "A pot with 4 quarts of water.",
+    "on at 0 min, boils at 12, pasta in at 13, burner off at 23": "On at 0 min, boils at 12, pasta in at 13, burner off at 23.",
+    "climbs, stays flat at 212°F, dips, flat again; more flame does not lift the flat line": "Climbs, stays flat at 212°F, dips, flat again.\nMore flame does not lift the flat line."
+   }
+  }
+ },
+ "lines": {
+  "pan": "Which kind of pan suits this job best? Tap one. Then tap the check mark.",
+  "pan.c": "It stores heat, browns well and goes into the oven; it changes slowly.",
+  "pan.s": "It takes sour food and hot browning, and brown bits stay for a sauce.",
+  "pan.n": "Nothing sticks at gentle heat; it is never heated empty.",
+  "pan.p": "There is much liquid.",
+  "pan.w1": "A coated pan must not be heated empty.",
+  "pan.w2": "Sour food takes a metal taste from bare iron.",
+  "hea.i1": "Which pan is it? Tap one. Then tap the check mark.",
+  "hea.i1.why": "Much metal holds much heat; the food has to leave the pan.",
+  "hea.i2": "Why? Tap one. Then tap the check mark.",
+  "hea.i2.why": "Thin metal gets hot only above the flame; stirring or a thicker base helps.",
+  "hea.i3": "What is the danger? Tap one. Then tap the check mark.",
+  "hea.i3.why": "A grown-up turns the burner off; everyone leaves the kitchen, birds too, and fresh air comes in.",
+  "hea.i4": "What happens? Tap one. Then tap the check mark.",
+  "hea.i4.why": "Wood or silicone spares it; a pan whose coating peels has done its work.",
+  "hea.i5": "What comes out? Tap one. Then tap the check mark.",
+  "hea.i5.why": "Heat needs time to travel inward.",
+  "hea.i6": "Which one? Tap one. Then tap the check mark.",
+  "hea.i6.why": "Water carries the heat to every side; when it boils, more flame gives only more steam.",
+  "hea.i7": "What happened in between? Tap one. Then tap the check mark.",
+  "hea.i7.why": "A pan needs minutes to settle; turn the knob a little and wait.",
+  "hea.i8": "Why? Tap one. Then tap the check mark.",
+  "hea.i8.why": "The pan goes off the burner; smoke is a sign that fat is close to burning.",
+  "hea.i9": "What do you expect? Tap one. Then tap the check mark.",
+  "hea.i9.why": "Pan and burner should be about the same size.",
+  "hea.i10": "What is wrong? Tap one. Then tap the check mark.",
+  "hea.i10.why": "Handles get hot and sleeves can catch; a grown-up picks another burner.",
+  "hea.i11": "What do they do? Tap one. Then tap the check mark.",
+  "hea.i11.why": "Water cannot get away; two rounds are better.",
+  "hea.i12": "What is worth trying? Tap one. Then tap the check mark.",
+  "hea.i12.why": "A crust has to form first; water in hot fat spits.",
+  "hea.i13": "What may happen? Tap one. Then tap the check mark.",
+  "hea.i13.why": "A grown-up lets it cool first.",
+  "hea.i14": "What is never done? Tap one. Then tap the check mark.",
+  "hea.i14.why": "You get out and shout for a grown-up. The grown-up turns off the burner if it is safe, slides a lid on and lets it get cold.",
+  "hea.i15": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "hea.i15.why": "Smoking oil is close to catching fire.",
+  "hea.i16": "What do cooks do? Tap one. Then tap the check mark.",
+  "hea.i16.why": "It stays hot for a long time, and wet cloth turns to steam.",
+  "hea.i17": "Is it ruined? Tap one. Then tap the check mark.",
+  "hea.i17.why": "Bare steel has no coating; vinegar takes the spots off.",
+  "hea.i18": "Why? Tap one. Then tap the check mark.",
+  "hea.i18.why": "Short cooking is no problem; store it in a box in the cold.",
+  "hea.i19": "What decides? Tap one. Then tap the check mark.",
+  "hea.i19.why": "Many coated pans have a lower limit; the leaflet or the base tells.",
+  "hea.i20": "What goes wrong? Tap one. Then tap the check mark.",
+  "hea.i20.why": "A flat stove needs a flat base.",
+  "hea.i21": "Why? Tap one. Then tap the check mark.",
+  "hea.i21.why": "A magnet on the base is a quick test in a shop.",
+  "hea.i22": "What can be cooked in it? Tap one. Then tap the check mark.",
+  "hea.i22.why": "Eggs want more fat and patience; one good pan is enough to start.",
+  "hea.i23": "What do they need? Tap one. Then tap the check mark.",
+  "hea.i23.why": "A pot, a wide pan and perhaps a coated one; second-hand is fine.",
+  "hea.i24": "What does it do? Tap one. Then tap the check mark.",
+  "hea.i24.why": "Good for cooking through, bad for crust: lid first, then without.",
+  "hea.i25": "Which one loses less of its heat? Tap one. Then tap the check mark.",
+  "hea.i25.why": "The cold meat takes heat from the pan. A heavy pan has more to give.",
+  "hea.i26": "What does the grown-up change? Tap one. Then tap the check mark.",
+  "hea.i26.why": "Simmering means gentle bubbles. Less heat and a gap for steam bring it back.",
+  "hea.i27": "What is right? Tap one. Then tap the check mark.",
+  "hea.i27.why": "The coating has done its work. Scratching sends more of it into the food.",
+  "hea.i28": "Why does the cook turn it? Tap one. Then tap the check mark.",
+  "hea.i28.why": "Handles point to the side or the back, away from people and from other flames.",
+  "hea.i29": "What is the sign? Tap one. Then tap the check mark.",
+  "hea.i29.why": "Gaps let steam out, and so the food browns.",
+  "hea.i30": "What was the mistake? Tap one. Then tap the check mark.",
+  "hea.i30.why": "Fat on high can smoke and burn within minutes. Whoever leaves turns the burner off first."
+ }
+}

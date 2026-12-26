@@ -1,0 +1,783 @@
+{
+ "topic": "vices-and-moral-defects",
+ "learner": "self",
+ "understand": {
+  "vice": "a settled bad habit of feeling, thinking and acting, such as cowardice, stinginess or spite; not one bad act",
+  "two sides": "Aristotle: many virtues have a vice on each side, one of too little and one of too much; some things, such as spite and envy, he calls bad in any amount",
+  "growth": "habits grow by repeating, by copying, and because an excuse covers them each time; few people choose a vice",
+  "no vice": "a temper one is born with, tiredness, shyness, slowness, sadness or illness is no vice",
+  "other maps": "Buddhist teachers name greed, hatred and delusion as roots of bad action; Mencius thinks that good beginnings are there in everybody and need care",
+  "words": "a vice word sticks to a person; better name the act and the habit; people can change",
+  "twin": "virtue-and-character-foundations has the right measure; this page has the names, the growth and the limits of vice"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the vice that a habit shows"
+  },
+  "limit": {
+   "claim": "recognize",
+   "does": "tells a vice from a slip and from a trait that is no fault"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "tells how a small habit grows and where it could be turned"
+  },
+  "fair": {
+   "claim": "transfer",
+   "does": "turns a label into a fair sentence about acts"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right vice",
+   "suggests": "may feel that it is bad without looking at what exactly goes wrong",
+   "next": "ask: what does this person want, and what does the person fail to see?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a name that does not fit the habit",
+   "suggests": "may not know the word yet",
+   "next": "look the word up in the lesson and make an example of your own"
+  },
+  "one-slip-makes-a-vice": {
+   "looks": "calls a single act a vice, or a habit a slip",
+   "suggests": "may pass over words that show how often",
+   "next": "look for a sign of time: always, each week, for years, or one day"
+  },
+  "trait-for-fault": {
+   "looks": "takes a temper, a state or a skill for a moral fault, or the reverse",
+   "suggests": "a trait that is only different and a real fault can look alike",
+   "next": "ask: does it wrong somebody, and could the person be asked to change it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-vice",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "pairs": [
+     {
+      "q": "Whenever something needs courage, even small courage, he leaves. Afterward he says that he had to be elsewhere.",
+      "a": "cowardice",
+      "w": "p1",
+      "near": [
+       "laziness",
+       "flattery"
+      ]
+     },
+     {
+      "q": "For years she has seen the unfair lists. She trembles at the thought of a frown, and signs.",
+      "a": "cowardice",
+      "w": "p2",
+      "near": [
+       "laziness",
+       "flattery"
+      ]
+     },
+     {
+      "q": "He jumps into every quarrel and every river and never first looks how deep it is.",
+      "a": "rashness",
+      "w": "p3",
+      "near": [
+       "boastfulness",
+       "arrogance"
+      ]
+     },
+     {
+      "q": "“Danger? Boring!” She has led her group over thin ice each winter, for no reason but the thrill.",
+      "a": "rashness",
+      "w": "p4",
+      "near": [
+       "boastfulness",
+       "arrogance"
+      ]
+     },
+     {
+      "q": "His cupboards are full. Yet each guest hears that there is sadly nothing in the house.",
+      "a": "stinginess",
+      "w": "p5",
+      "near": [
+       "greed",
+       "envy"
+      ]
+     },
+     {
+      "q": "She is rich, and every week, when the plate goes round for the poor, she gives one cent.",
+      "a": "stinginess",
+      "w": "p6",
+      "near": [
+       "greed",
+       "envy"
+      ]
+     },
+     {
+      "q": "On payday he buys drinks for the street, and by the tenth he borrows from his sister. Every month.",
+      "a": "wastefulness",
+      "w": "p7",
+      "near": [
+       "gullibility",
+       "greed"
+      ]
+     },
+     {
+      "q": "She orders five dishes, tastes one and leaves the rest. It has been so since she had money.",
+      "a": "wastefulness",
+      "w": "p8",
+      "near": [
+       "gullibility",
+       "greed"
+      ]
+     },
+     {
+      "q": "Before he answers he looks into the mirror. All his stories end with how good he looked.",
+      "a": "vanity",
+      "w": "p9",
+      "near": [
+       "arrogance",
+       "envy"
+      ]
+     },
+     {
+      "q": "She picks her friends by how well they set her off in a photo.",
+      "a": "vanity",
+      "w": "p10",
+      "near": [
+       "arrogance",
+       "envy"
+      ]
+     },
+     {
+      "q": "“You would not understand,” he tells the cook, the driver and his own teacher.",
+      "a": "arrogance",
+      "w": "p11",
+      "near": [
+       "vanity",
+       "spite"
+      ]
+     },
+     {
+      "q": "She never asks a question in a meeting. In her eyes nobody there could tell her anything.",
+      "a": "arrogance",
+      "w": "p12",
+      "near": [
+       "vanity",
+       "spite"
+      ]
+     },
+     {
+      "q": "A friend's good mark spoils his whole week, though his own marks are fine. It is always so.",
+      "a": "envy",
+      "w": "p13",
+      "near": [
+       "vanity",
+       "greed"
+      ]
+     },
+     {
+      "q": "Each time a neighbor gets something nice she lies awake and wishes that it would break.",
+      "a": "envy",
+      "w": "p14",
+      "near": [
+       "vanity",
+       "greed"
+      ]
+     },
+     {
+      "q": "He praises each boss, each hat and each joke. Whoever can do something for him hears only sweet words.",
+      "a": "flattery",
+      "w": "p15",
+      "near": [
+       "cowardice",
+       "vanity"
+      ]
+     },
+     {
+      "q": "Ask her what is wrong with your plan, and you hear how brilliant you are. She wants something from everyone.",
+      "a": "flattery",
+      "w": "p16",
+      "near": [
+       "cowardice",
+       "vanity"
+      ]
+     },
+     {
+      "q": "By his account he has caught the largest fish in three countries. Nobody has ever seen one.",
+      "a": "boastfulness",
+      "w": "p17",
+      "near": [
+       "rashness",
+       "flattery"
+      ]
+     },
+     {
+      "q": "The trip was two days long. When she tells it, it was a month, and there were wolves. So it goes with every trip.",
+      "a": "boastfulness",
+      "w": "p18",
+      "near": [
+       "rashness",
+       "flattery"
+      ]
+     },
+     {
+      "q": "“Somebody will do it.” The leak over his neighbor's bed has dripped since spring, and he has the ladder and the time.",
+      "a": "laziness",
+      "w": "p19",
+      "near": [
+       "cowardice",
+       "stinginess"
+      ]
+     },
+     {
+      "q": "Her share of the work always ends up on other desks. She is rested, able and at the beach.",
+      "a": "laziness",
+      "w": "p20",
+      "near": [
+       "cowardice",
+       "stinginess"
+      ]
+     },
+     {
+      "q": "He would gladly lose two dollars himself, if only it cost his old rival one.",
+      "a": "spite",
+      "w": "p21",
+      "near": [
+       "arrogance",
+       "greed"
+      ]
+     },
+     {
+      "q": "Years after the quarrel she still moves her fence an inch now and then, just to annoy him.",
+      "a": "spite",
+      "w": "p22",
+      "near": [
+       "arrogance",
+       "greed"
+      ]
+     },
+     {
+      "q": "He has four boats and cannot sleep, because there is a fifth.",
+      "a": "greed",
+      "w": "p23",
+      "near": [
+       "stinginess",
+       "envy"
+      ]
+     },
+     {
+      "q": "Whatever is shared out, she takes twice, and her pockets are full already.",
+      "a": "greed",
+      "w": "p24",
+      "near": [
+       "stinginess",
+       "envy"
+      ]
+     },
+     {
+      "q": "He preaches thrift to everyone and hides the bills for his own feasts.",
+      "a": "hypocrisy",
+      "w": "p25",
+      "near": [
+       "boastfulness",
+       "vanity"
+      ]
+     },
+     {
+      "q": "At the podium she scolds people who litter. Her own bags lie in the woods, every summer.",
+      "a": "hypocrisy",
+      "w": "p26",
+      "near": [
+       "boastfulness",
+       "vanity"
+      ]
+     },
+     {
+      "q": "Whoever knocks with a sad story gets his savings, for the ninth time, and nobody ever checks.",
+      "a": "gullibility",
+      "w": "p27",
+      "near": [
+       "rashness",
+       "cowardice"
+      ]
+     },
+     {
+      "q": "She believes each rumor before she has read to the end, and passes it on.",
+      "a": "gullibility",
+      "w": "p28",
+      "near": [
+       "rashness",
+       "cowardice"
+      ]
+     },
+     {
+      "q": "Each winter the neighbors dig out his car. The only thing that they ever hear from him is that they were late.",
+      "a": "ingratitude",
+      "w": "p29",
+      "near": [
+       "arrogance",
+       "laziness"
+      ]
+     },
+     {
+      "q": "Friends have lent her money, beds and time for years. “That is what friends are for,” she says, and by evening she has forgotten who it was.",
+      "a": "ingratitude",
+      "w": "p30",
+      "near": [
+       "greed",
+       "stinginess"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "vice-slip-or-no-fault",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "limit",
+    "groups": {
+     "v": "a vice: a settled bad habit",
+     "s": "a slip: one bad act",
+     "n": "no moral fault: a temper, a state or a skill"
+    },
+    "items": [
+     {
+      "t": "Since his first job Theo has let others take the blame for his mistakes. He sleeps well.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "There is no week in which Greta does not pass on a secret. She enjoys it.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Year after year the landlord keeps the deposits and calls the tenants careless.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Asked for help, Udo always promises it and never comes. It no longer bothers him.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Rick cheats at cards, at taxes and at golf. “Everybody does,” he says each time.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "It has long been her way to laugh at the accents of new neighbors.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "The captain shouts at the youngest at every practice, and thinks that this is what captains do.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Mr. Bell reads other people's letters whenever he finds one. He has a drawer full.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "“I only care about my own table.” So he has lived for thirty years, and he turned away each neighbor in need.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Whatever goes well in the office, Dora says that it was her idea. Her colleagues have stopped counting.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "At each family feast Uncle Jo finds the weak spot of one guest and pokes at it until there are tears.",
+      "g": "v",
+      "e": {
+       "s": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "On the day of the final Mira pushed ahead in line. She has never done so before or since.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Once, in a panic, Alan said that the dog had eaten the report.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Tired and hungry, Bea snapped at her brother on Tuesday. That evening she said sorry.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "The bus driver, known for his calm, yelled at a cyclist this morning.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "That one time Nils kept the extra change. It still bothers him.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Fay told a friend's secret at the party. She could have bitten her tongue.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Usually careful, Ole forgot to feed the neighbor's rabbit on Sunday.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Ivy laughed when the new boy slipped. A minute later she helped him up and was ashamed.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "In forty years at the bank Mr. Oda told one lie to a customer, and he took it back.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Zoe copied two answers in the spring test. She told the teacher the next day.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Yesterday Lars, who shares everything, ate the last of the cookies in secret.",
+      "g": "s",
+      "e": {
+       "v": "one-slip-makes-a-vice",
+       "n": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Hana is shy. In a new group it takes her weeks to say a word.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "It takes Pablo twice as long as others to read a page.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Rainy days make Wanda quiet and a little sad.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Big parties wear Igor out, so he goes home early and says a friendly goodbye.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Jana cannot carry a tune, and she sings all the same.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Loud noises make him jump. It has been like that since he was small.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Elif cries easily at films.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "After three nights with the sick calf the farmer is slow and says little.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Owen likes to be alone in the afternoon. He reads or looks out of the window.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Her handwriting is hard to read, whatever she tries.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     },
+     {
+      "t": "Before each match Lupe is so nervous that her hands shake.",
+      "g": "n",
+      "e": {
+       "v": "trait-for-fault",
+       "s": "trait-for-fault"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-path-of-a-habit",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "Nobody in the village lends Aron anything any more.",
+      "x": "one late return; “they do not need it anyway”; a broken rake that he hides; then he stops thinking about it"
+     },
+     {
+      "e": "Whatever Selma tells, people first ask somebody else.",
+      "x": "a story made a bit better; the laugh felt good; a second story; soon she no longer knows which one was true"
+     },
+     {
+      "e": "At the club no new player ever stays longer than a month. The captain says that they are too soft.",
+      "x": "he was shouted at himself; he shouts once, and it works; then each week; now he takes it for strength"
+     },
+     {
+      "e": "Mr. Kern has a full house and has had no guest for ten years.",
+      "x": "one feast was too dear; next time he found a reason; saving felt safe; at last every knock was a bother"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the end of a made-up story: {e}",
+   "ask": "tell the story backward in four steps: how did it begin? make each step so small that nobody would notice it | give the person an excuse for each step | mark the step at which it would have been easiest to turn | write what a friend could have said there, kindly | one possible path: {x}",
+   "watch": [
+    {
+     "see": "the first step is already terrible",
+     "means": "most habits begin with something small",
+     "next": "make it so small that you could understand it"
+    },
+    {
+     "see": "no excuses turn up",
+     "means": "they are what lets a habit grow",
+     "next": "finish the sentence: “It does not matter, because ...”"
+    },
+    {
+     "see": "the friend's words sound like a sermon",
+     "means": "few people turn round for a sermon",
+     "next": "try one question instead"
+    },
+    {
+     "see": "the story reminds you of somebody",
+     "means": "keep names out of it",
+     "next": "change the place and the age, and stay with the made-up person"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-a-label-to-a-fact",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Tilda is a liar.",
+      "x": "“On Monday Tilda said that she had paid, and she had not.” One act; we cannot tell yet"
+     },
+     {
+      "l": "Rob is lazy.",
+      "x": "“Rob has not finished the last three reports.” He may be tired or stuck; ask first"
+     },
+     {
+      "l": "Kaya is cold.",
+      "x": "“Kaya did not say hello at the feast.” She may be shy; then it is no fault"
+     },
+     {
+      "l": "Mr. Finch is greedy.",
+      "x": "“Mr. Finch has raised the rent four times this year and let nobody see the bills.” Again and again, and others pay; here the word may fit"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says about a made-up person: “{l}”",
+   "ask": "what do we know from this? very little | write what might have been seen or heard: an act, a time, a place | then ask three questions: how often? did it wrong somebody? could the person change it? | write a fair sentence, for example: {x} | last: is it a vice, a slip or no fault at all, or can you not tell yet?",
+   "watch": [
+    {
+     "see": "your sentence still holds a judging word",
+     "means": "words such as “rude” or “mean” hide what happened",
+     "next": "write what a camera would show"
+    },
+    {
+     "see": "you find an excuse for everything",
+     "means": "fair does not mean blind",
+     "next": "ask who was wronged, and how often"
+    },
+    {
+     "see": "you say that people never change",
+     "means": "a habit was learned, and another can be learned",
+     "next": "add one small act that would be a first step"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "illness, addiction, sadness": "named as no vice, not used as cases of blame",
+  "body and eating": "gluttony left out on purpose",
+  "too little, right, too much": "virtue-and-character-foundations",
+  "the learner's own faults": "never asked for"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "https://plato.stanford.edu/entries/moral-character/",
+  "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+  "https://plato.stanford.edu/entries/mencius/"
+ ],
+ "lines": {
+  "name": "which vice does this habit show?",
+  "name.why": "the habit in the text fits this word and none of the others",
+  "name.p1": "he runs from every risk, also from those worth taking",
+  "name.p2": "fear decides each time, although little is at stake",
+  "name.p3": "he takes risks without measure; that is the other side of courage",
+  "name.p4": "she counts no danger as too great, not even for others",
+  "name.p5": "he cannot let go of what he could easily spare",
+  "name.p6": "she gives far too little, again and again",
+  "name.p7": "he gives and spends without sense; this is too much of the giving side",
+  "name.p8": "she uses up good things for nothing",
+  "name.p9": "he lives for being admired",
+  "name.p10": "her own looks and effect come first in all she does",
+  "name.p11": "he holds himself above everybody else",
+  "name.p12": "she thinks that others have nothing to teach her",
+  "name.p13": "another's good fortune feels to him like a loss",
+  "name.p14": "she cannot bear that others have good things",
+  "name.p15": "he says what pleases, for his own gain",
+  "name.p16": "her praise is a tool and not her opinion",
+  "name.p17": "he makes himself bigger than he is, in words",
+  "name.p18": "she adds to her deeds each time",
+  "name.p19": "he leaves undone what is his to do, from comfort",
+  "name.p20": "she lets others carry what she could do",
+  "name.p21": "he wants to hurt, even at a cost to himself",
+  "name.p22": "the other's trouble is her only gain",
+  "name.p23": "enough is never enough for him",
+  "name.p24": "she wants more than her part, always",
+  "name.p25": "he demands of others what he does not do himself",
+  "name.p26": "her words and her life do not match, and she knows it",
+  "name.p27": "he trusts without looking; trust needs good sense",
+  "name.p28": "she takes everything as true, and others pay for it",
+  "limit": "what does the text show?",
+  "limit.v": "it happens again and again, it wrongs somebody, and the person has made peace with it",
+  "limit.s": "it is one act; it can be wrong and still tell little about the person",
+  "limit.n": "it is how somebody is, feels or learns, and it wrongs nobody",
+  "name.p29": "he takes much help and never gives thanks for it",
+  "name.p30": "she treats gifts as if they were owed to her, and forgets the givers"
+ }
+}

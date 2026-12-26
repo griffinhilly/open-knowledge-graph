@@ -1,0 +1,567 @@
+{
+ "topic": "absolute-value",
+ "learner": "self",
+ "understand": {
+  "far": "the absolute value of a number is its distance from zero; it is never negative",
+  "inside": "what stands between the bars is worked out first; then its distance from zero is taken",
+  "between": "|a − b| is the distance between a and b, whichever comes first",
+  "unknown": "|x| = 5 has two answers, |x| = 0 has one, |x| = −5 has none",
+  "minus": "for a negative x the absolute value is −x, and that is a positive number"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "reads distances from zero and between two points"
+  },
+  "work": {
+   "claim": "produce",
+   "does": "works out expressions with bars"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "finds the number nearest to zero or farthest from it"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses bars in stories, tests rules, finds slips"
+  },
+  "walk": {
+   "claim": "explain",
+   "does": "shows on a line why |a − b| and |b − a| are equal"
+  }
+ },
+ "errors": {
+  "makes-each-part-positive": {
+   "looks": "drops each minus sign inside the bars",
+   "suggests": "the shortcut “drop the minus” works for a single number only",
+   "next": "work out the inside first"
+  },
+  "keeps-the-minus": {
+   "looks": "leaves the answer negative",
+   "suggests": "may have read past the bars",
+   "next": "how far from zero is it?"
+  },
+  "takes-the-opposite": {
+   "looks": "turns the sign of every number",
+   "suggests": "true for negative numbers only",
+   "next": "is 6 really −6 steps from zero?"
+  },
+  "ignores-the-minus-outside": {
+   "looks": "drops a minus sign that stands in front of the bars",
+   "suggests": "the bars reach only what is between them",
+   "next": "work out the bars, then put the minus in front"
+  },
+  "thinks-minus-x-is-negative": {
+   "looks": "takes −x for a negative number",
+   "suggests": "x itself may be negative",
+   "next": "put in x = −3"
+  },
+  "adds-the-differences": {
+   "looks": "adds signed differences, so that they cancel",
+   "suggests": "too much and too little are both errors",
+   "next": "take each distance first"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every case",
+   "next": "try a case that looks quite different"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-far",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signedLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "absolute",
+     "apart"
+    ]
+   }
+  },
+  {
+   "id": "bars-first",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "abs"
+    ]
+   }
+  },
+  {
+   "id": "near-or-far-from-zero",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signedOrder",
+   "items": 9,
+   "params": {
+    "forms": [
+     "int",
+     "dec"
+    ],
+    "asks": [
+     "nearest",
+     "farthest"
+    ]
+   }
+  },
+  {
+   "id": "bars-in-stories-and-rules",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "bars",
+    "items": [
+     {
+      "id": "i1",
+      "a": "5",
+      "no": {
+       "11": "makes-each-part-positive",
+       "−5": "keeps-the-minus"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "5",
+      "no": {
+       "13": "makes-each-part-positive",
+       "−5": "takes-the-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "−6",
+      "no": {
+       "6": "ignores-the-minus-outside",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "−5",
+      "no": {
+       "5": "puts-everything-inside-the-bars",
+       "9": "makes-each-part-positive"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x = −6",
+      "a": "4",
+      "no": {
+       "8": "makes-each-part-positive",
+       "−4": "keeps-the-minus"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "9 and −9",
+      "no": {
+       "only 9": "finds-one-side-only",
+       "only −9": "finds-one-side-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "|x| = −3",
+      "a": "none",
+      "no": {
+       "−3": "keeps-the-minus",
+       "3 or −3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "|x| = 0",
+      "a": "one",
+      "no": {
+       "two": "does-not-test-the-claim",
+       "none": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Hana: |x| = −x can never be true, because −x is negative.",
+      "a": "x = −4",
+      "no": {
+       "x = 4": "does-not-test-the-claim",
+       "x = 1/2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Leo: the absolute value is the opposite of the number.",
+      "a": "−8",
+      "no": {
+       "8": "takes-the-opposite",
+       "1/8": "takes-the-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bolt should be 40 mm long. It may be up to 0.5 mm off.",
+      "a": "39.4 mm",
+      "no": {
+       "40.5 mm": "does-not-test-the-claim",
+       "39.6 mm": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A recipe wants 180 degrees. The oven shows 172 degrees.",
+      "a": "|172 − 180|",
+      "no": {
+       "172 − 180": "keeps-the-minus",
+       "|172| + |180|": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Guesses for 50 beans in a jar: Ada 44, Ben 57, Cleo 43.",
+      "a": "Ada",
+      "no": {
+       "Ben": "does-not-test-the-claim",
+       "Cleo": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Four measurements are off by 2, −3, −1 and 2 mm. Zoe adds them and gets 0.",
+      "a": "2 mm",
+      "no": {
+       "0 mm": "adds-the-differences",
+       "8 mm": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A town lies at −12 feet, below sea level. The top of a hill beside it is at 30 feet, above sea level.",
+      "a": "42 feet",
+      "no": {
+       "18 feet": "subtracts-the-sizes",
+       "30 feet": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "|−3 − 7|",
+      "no": {
+       "|−3 + 7|": "subtracts-the-sizes",
+       "|−3| − |7|": "puts-everything-inside-the-bars"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Finn: |a − b| and |b − a| are equal only when a = b.",
+      "a": "They are always equal.",
+      "no": {
+       "Finn is right.": "does-not-test-the-claim",
+       "They are never equal.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ivy: |a + b| is always |a| + |b|.",
+      "a": "a = 5, b = −2",
+      "no": {
+       "a = −5, b = −2": "does-not-test-the-claim",
+       "a = 5, b = 0": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x is an integer, and |x| < 3.",
+      "a": "5",
+      "no": {
+       "2": "finds-one-side-only",
+       "7": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "|x| > 4",
+      "a": "−6",
+      "no": {
+       "−4": "does-not-test-the-claim",
+       "3.9": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "|x − 5| = 2",
+      "a": "3 and 7",
+      "no": {
+       "−7 and 7": "adds-the-sizes",
+       "only 7": "finds-one-side-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: |4 − 9| + 1\nLine 2: = |−5| + 1\nLine 3: = −5 + 1\nLine 4: = −4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: |2 − 10|\nLine 2: = |2| + |10|\nLine 3: = 12",
+      "a": "The inside was not worked out first.",
+      "no": {
+       "The bars should have become parentheses.": "may-be-guessing",
+       "The 10 should have become −10.": "keeps-the-minus"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "|a| = |b|, and a is not equal to b.",
+      "a": "They are opposites.",
+      "no": {
+       "One of them is zero.": "does-not-test-the-claim",
+       "Both are positive.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "|a| > |b|",
+      "a": "No: take a = −9 and b = 2.",
+      "no": {
+       "Yes: take a = 9 and b = 2.": "takes-one-example-for-all",
+       "Yes: a longer distance is a greater number.": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two divers are at −18 and −31 meters.",
+      "a": "|−18 − (−31)|",
+      "no": {
+       "|−18 + (−31)|": "adds-the-sizes",
+       "|−18| × |−31|": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The sum of |x| and |y| is 0.",
+      "a": "Both are zero.",
+      "no": {
+       "One is positive, one is negative.": "adds-the-differences",
+       "One of them is negative.": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A bus came 4 minutes early on Monday and 6 minutes late on Tuesday.",
+      "a": "on Tuesday",
+      "no": {
+       "on Monday": "ignores-the-minus",
+       "equally far on both days": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "−|7|",
+      "no": {
+       "|−7|": "keeps-the-minus",
+       "|3 − 10|": "makes-each-part-positive"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x is negative.",
+      "a": "−x",
+      "no": {
+       "x": "keeps-the-minus",
+       "x + 1": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "there-and-back",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "−3",
+      "b": "5",
+      "w": "−3 − 5 = −8, 5 − (−3) = 8",
+      "d": "both become 8",
+      "c": "when zero lies between them, as here: 3 + 5 = 8",
+      "e": "1 and 9"
+     },
+     {
+      "a": "−7",
+      "b": "−2",
+      "w": "−7 − (−2) = −5, −2 − (−7) = 5",
+      "d": "both become 5",
+      "c": "only when zero lies between them; here 7 + 2 = 9 is too much",
+      "e": "−6 and 2"
+     },
+     {
+      "a": "4",
+      "b": "−5",
+      "w": "4 − (−5) = 9, −5 − 4 = −9",
+      "d": "both become 9",
+      "c": "when zero lies between them, as here: 4 + 5 = 9",
+      "e": "−9 and −1"
+     },
+     {
+      "a": "2",
+      "b": "6",
+      "w": "2 − 6 = −4, 6 − 2 = 4",
+      "d": "both become 4",
+      "c": "only when zero lies between them; here 2 + 6 = 8 is too much",
+      "e": "2 and 10"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a small thing to move",
+   "setup": "draw a line from −10 to 10 with equal steps; the two numbers for today are {a} and {b}",
+   "ask": "count the steps from {a} to {b}, then from {b} to {a} | write both ways as a subtraction and work them out: {w} | what do the bars do to the two answers? ({d}) | say why it must always be so, for every pair of numbers; start with “the way there ...” | add the distance of {a} from zero and the distance of {b} from zero: when is this sum the distance between the two numbers, and when not? ({c}) | find both numbers that are 4 steps from {b} ({e}); on your sheet, write the question with bars and x",
+   "watch": [
+    {
+     "see": "the reason is an example only",
+     "means": "one pair does not speak for all",
+     "next": "leave out the numbers: is a way longer when you walk it back?"
+    },
+    {
+     "see": "a minus sign got lost in the subtraction",
+     "means": "taking away a negative number trips many people",
+     "next": "count on the line and compare"
+    },
+    {
+     "see": "“the bars just drop the minus”",
+     "means": "that works for a single number such as −8, not when there is something to work out inside",
+     "next": "put 3 − 8 between the bars, try the rule, and count"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "equations such as |x + 3| = 7": "topics absolute-value-equations and -inequalities; here four easy ones as a first look"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/absolute-value/",
+  "https://www.cpalms.org/PreviewStandard/Export/15418 (summary only)"
+ ],
+ "lines": {
+  "bars.i1": "What is |3 − 8|?",
+  "bars.i1.why": "3 − 8 = −5, and −5 is 5 steps from zero.",
+  "bars.i2": "What is |−4 + 9|?",
+  "bars.i2.why": "−4 + 9 = 5. That is already 5 steps from zero.",
+  "bars.i3": "What is −|−6|?",
+  "bars.i3.why": "|−6| is 6. The minus in front stays.",
+  "bars.i4": "What is |2| − |−7|?",
+  "bars.i4.why": "2 − 7 = −5. The bars end before the minus sign between them.",
+  "bars.i5": "What is |x + 2|?",
+  "bars.i5.why": "−6 + 2 = −4, and −4 is 4 steps from zero.",
+  "bars.i6": "Which numbers have the absolute value 9?",
+  "bars.i6.why": "Both lie 9 steps from zero.",
+  "bars.i7": "Which number can x be?",
+  "bars.i7.why": "A distance is never negative.",
+  "bars.i8": "How many numbers fit?",
+  "bars.i8.why": "Only zero itself is 0 steps from zero.",
+  "bars.i9": "Which x shows that she is wrong?",
+  "bars.i9.why": "For x = −4 the number −x is 4, and |−4| is 4.",
+  "bars.i10": "For which number is he right?",
+  "bars.i10.why": "The opposite of −8 is 8, and |−8| = 8. For 8 the opposite is −8, but |8| = 8.",
+  "bars.i11": "Which one is no good?",
+  "bars.i11.why": "|39.4 − 40| = 0.6, more than 0.5.",
+  "bars.i12": "Which expression tells how far off it is?",
+  "bars.i12.why": "“How far off” asks for a distance, here 8.",
+  "bars.i13": "Who was closest?",
+  "bars.i13.why": "The distances are 6, 7 and 7.",
+  "bars.i14": "How large is the usual error, the mean of the distances?",
+  "bars.i14.why": "2 + 3 + 1 + 2 = 8, and 8 ÷ 4 = 2.",
+  "bars.i15": "How far up is it from the town to the top?",
+  "bars.i15.why": "|30 − (−12)| = 42.",
+  "bars.i16": "Which one is the distance between −3 and 7?",
+  "bars.i16.why": "−3 − 7 = −10, so they are 10 apart.",
+  "bars.i17": "What is true?",
+  "bars.i17.why": "The way from a to b is as long as the way from b to a.",
+  "bars.i18": "Which pair shows that she is wrong?",
+  "bars.i18.why": "|5 − 2| = 3, but 5 + 2 = 7.",
+  "bars.i19": "How many numbers fit?",
+  "bars.i19.why": "−2, −1, 0, 1, 2.",
+  "bars.i20": "Which number fits?",
+  "bars.i20.why": "−6 is 6 steps from zero. −4 is exactly 4 steps away, not more.",
+  "bars.i21": "Which numbers fit?",
+  "bars.i21.why": "x lies 2 steps from 5, on either side.",
+  "bars.i22": "Where is the first mistake?",
+  "bars.i22.why": "|−5| is 5, so the answer is 6.",
+  "bars.i23": "What went wrong in line 2?",
+  "bars.i23.why": "2 − 10 = −8, and |−8| = 8.",
+  "bars.i24": "What do you know?",
+  "bars.i24.why": "They are equally far from zero, on different sides.",
+  "bars.i25": "Must a be greater than b?",
+  "bars.i25.why": "|−9| = 9 is more than 2, but −9 is less than 2.",
+  "bars.i26": "Which expression gives the meters between them?",
+  "bars.i26.why": "−18 + 31 = 13.",
+  "bars.i27": "What do you know about x and y?",
+  "bars.i27.why": "Two distances add up to nothing only if both are nothing.",
+  "bars.i28": "On which day was it farther off its time?",
+  "bars.i28.why": "−4 and 6: the distances are 4 and 6.",
+  "bars.i29": "Which one is not equal to the others: |−7|, |7|, −|7|, |3 − 10|?",
+  "bars.i29.why": "The minus stands in front of the bars, so it stays: −7.",
+  "bars.i30": "Which one is always equal to |x|?",
+  "bars.i30.why": "If x is −5, then −x is 5."
+ }
+}

@@ -1,0 +1,912 @@
+{
+ "topic": "conflict-types-overview",
+ "learner": "self",
+ "understand": {
+  "what": "a conflict is what stands between a character and what the character wants; it is called external if it comes from outside, internal if it is within the character",
+  "four": "a common school list has four kinds: against another person, against nature, against society (rules, laws, customs), against oneself",
+  "lists": "other lists add technology, fate or the supernatural; the list is a tool, not a law",
+  "find": "ask: what does the character want? what stands in the way? if this were gone, would the way be clear?",
+  "notfight": "a conflict does not need a fight; two friends who both mean well can want different things",
+  "inner": "a feeling alone is no inner conflict; two wishes or duties have to pull in different directions",
+  "more": "a story often has several conflicts, and one can set off another"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names what stands in the way, by the clear-the-way test"
+  },
+  "inner": {
+   "claim": "explain",
+   "does": "finds the sentence that adds a conflict within the character, and tells it from a mere feeling"
+  },
+  "layers": {
+   "claim": "transfer",
+   "does": "takes a story apart into its conflicts and shows how one leads to the other"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "writes the same wish with another kind of obstacle"
+  }
+ },
+ "errors": {
+  "person-for-rule": {
+   "looks": "takes a person who only applies a rule for the opponent",
+   "suggests": "the person is easier to see than the rule",
+   "next": "if somebody else sat there, would it be any different?"
+  },
+  "rule-for-person": {
+   "looks": "takes a personal quarrel for a rule",
+   "suggests": "may think of society as other people",
+   "next": "is it a custom of many, or the will of one?"
+  },
+  "outer-for-inner": {
+   "looks": "misses that nothing outside stands in the way",
+   "suggests": "may look for an enemy",
+   "next": "what would happen if the character simply did it?"
+  },
+  "inner-for-outer": {
+   "looks": "takes a feeling about the obstacle for the obstacle",
+   "suggests": "everybody in trouble also feels something",
+   "next": "if the feeling were gone, would the way be clear?"
+  },
+  "nature-for-other": {
+   "looks": "takes the weather or the place for the obstacle although it is only the setting",
+   "suggests": "it is described",
+   "next": "does it stop anybody?"
+  },
+  "misses-nature": {
+   "looks": "overlooks that a force of nature stands in the way",
+   "suggests": "may look for somebody to blame",
+   "next": "who wants it? nobody: it simply is so"
+  },
+  "feeling-is-enough": {
+   "looks": "takes a feeling for an inner conflict",
+   "suggests": "feelings are inside as well",
+   "next": "which two things pull here?"
+  },
+  "one-more-outside": {
+   "looks": "names a new obstacle from outside",
+   "suggests": "it makes the story harder, too",
+   "next": "does it come from within?"
+  }
+ },
+ "jobs": [
+  "counterexample: a feeling that is no conflict, in game which-sentence-pulls-inside",
+  "find the error: card take-it-apart",
+  "new use: card take-it-apart, last step"
+ ],
+ "left_out": {
+  "how the trouble grows and is decided": "the page on the narrative arc",
+  "each kind in depth": "the four pages on person, nature, self and society"
+ },
+ "sources": [
+  "own passages; https://en.wikipedia.org/wiki/Conflict_(narrative) (summary only)"
+ ],
+ "lines": {
+  "way": "what stands in the way?",
+  "way.w1": "Her brother wants the same room. Without him the attic would be free.",
+  "way.p": "another person",
+  "way.w2": "Two people want the same thing, and only one can have it.",
+  "way.w3": "It is his will alone that stops her. They need not be enemies.",
+  "way.w4": "The cousin wants the opposite of what Theo wants.",
+  "way.w5": "The way to the title leads past this one player.",
+  "way.w6": "The storm is only the setting. It is about who gets the map.",
+  "way.w7": "Each stands in the other’s way.",
+  "way.w8": "The singer works against what Elsa wants.",
+  "way.w9": "Two people claim one letter.",
+  "way.w10": "It is the drought that makes her walk; nobody wants it so.",
+  "way.n": "nature",
+  "way.w11": "The snow shuts the way, not a person and not a law.",
+  "way.w12": "The frost threatens the blossoms.",
+  "way.w13": "The sea takes them; it has no will.",
+  "way.w14": "In the rain bees do not fly, and nobody can change that.",
+  "way.w15": "They cannot go on because there is no wind.",
+  "way.w16": "The plants grow over it: that is nature.",
+  "way.w17": "Animals of the forest stand in her way, and they mean her no harm.",
+  "way.w18": "They race against the thaw.",
+  "way.w19": "A custom shuts her out, not one certain person.",
+  "way.s": "a rule or custom of the community",
+  "way.w20": "The guard himself would let him in; it is the rule that stops him.",
+  "way.w21": "A whole village keeps to this habit. Lio goes against what everyone does.",
+  "way.w22": "It is a law that she goes against.",
+  "way.w23": "A school rule is in the way, and Robin tries to change it.",
+  "way.w24": "The council’s rule counts by birth.",
+  "way.w25": "His humming is no trouble in itself. The law makes it one.",
+  "way.w26": "It is the custom of the whole valley that he stands against, not one person.",
+  "way.w27": "He breaks an order that all of them live by.",
+  "way.w28": "Nothing outside stops him.",
+  "way.i": "something within the character",
+  "way.w29": "Two wishes of her own pull against each other.",
+  "way.w30": "The others are done with it. He is not.",
+  "way.w31": "The choice is free. She has to settle it with herself.",
+  "way.w32": "They want him there. What holds him back is his own thought.",
+  "way.w33": "She may stay, and she may go. The pull is within her.",
+  "way.w34": "Nobody presses him; he himself wants to tell it and does not dare.",
+  "way.w35": "It is her own promise and her own fear.",
+  "way.w36": "He is free to go. He is not at one with himself.",
+  "inner.i1": "which sentence adds a conflict within the character?",
+  "inner.i1.why": "She wants to win, and she wants her friend to win. Joy alone pulls in one direction only.",
+  "inner.i2": "which sentence adds a conflict within the character?",
+  "inner.i2.why": "His goal and his care for the camel pull in different directions.",
+  "inner.i3": "which sentence adds a conflict within the character?",
+  "inner.i3.why": "She stands against her own earlier choice. Being furious points only outward.",
+  "inner.i4": "which sentence adds a conflict within the character?",
+  "inner.i4.why": "He wants it, and he knows that it is hers by right.",
+  "inner.i5": "which sentence adds a conflict within the character?",
+  "inner.i5.why": "Two duties pull at her. Being cold is hard, but it is not a choice between two things.",
+  "inner.i6": "which sentence adds a conflict within the character?",
+  "inner.i6.why": "He wants to catch him, and he feels sorry for him.",
+  "inner.i7": "which sentence adds a conflict within the character?",
+  "inner.i7.why": "Her job says “speak”, and her conscience says “no”.",
+  "inner.i8": "which sentence adds a conflict within the character?",
+  "inner.i8.why": "His oath and his love for his mother cannot both be kept.",
+  "inner.i9": "which sentence adds a conflict within the character?",
+  "inner.i9.why": "She wants to keep him, and she knows where he belongs. Love alone pulls one way.",
+  "inner.i10": "which sentence adds a conflict within the character?",
+  "inner.i10.why": "He can help or be first, not both.",
+  "inner.i11": "which sentence adds a conflict within the character?",
+  "inner.i11.why": "She fights for the theater, and against somebody she owes thanks.",
+  "inner.i12": "which sentence adds a conflict within the character?",
+  "inner.i12.why": "One part of him wants to pass, another does not.",
+  "inner.i13": "which sentence adds a conflict within the character?",
+  "inner.i13.why": "Her task and her liking do not go together.",
+  "inner.i14": "which sentence adds a conflict within the character?",
+  "inner.i14.why": "His job says “fell it”, and his memory says “leave it”.",
+  "inner.i15": "which sentence adds a conflict within the character?",
+  "inner.i15.why": "She wants the goal, and she wants to be fair.",
+  "inner.i16": "which sentence adds a conflict within the character?",
+  "inner.i16.why": "Two duties pull at her: to her brother, and to the one who needs it more.",
+  "inner.i17": "which sentence adds a conflict within the character?",
+  "inner.i17.why": "He wants to go, and he does not want the songs to be lost.",
+  "inner.i18": "which sentence adds a conflict within the character?",
+  "inner.i18.why": "She wants peace, and she wants to honor her father.",
+  "inner.i19": "which sentence adds a conflict within the character?",
+  "inner.i19.why": "What others expect of her, and what she wants, pull apart, and she keeps it to herself.",
+  "inner.i20": "which sentence adds a conflict within the character?",
+  "inner.i20.why": "He wants to beat him, and he owes him something.",
+  "inner.i21": "which sentence adds a conflict within the character?",
+  "inner.i21.why": "She wants them to stay calm, and she wants to be honest.",
+  "inner.i22": "which sentence adds a conflict within the character?",
+  "inner.i22.why": "He would like to know, and he has promised not to look.",
+  "inner.i23": "which sentence adds a conflict within the character?",
+  "inner.i23.why": "She wants to be fair, and she does not want to give that girl the prize.",
+  "inner.i24": "which sentence adds a conflict within the character?",
+  "inner.i24.why": "He wants the bear gone, and he would miss it."
+ },
+ "tasks": [
+  {
+   "id": "what-stands-in-the-way",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "p": "another person",
+     "n": "nature",
+     "s": "a rule or custom of the community",
+     "i": "something within the character"
+    },
+    "items": [
+     {
+      "t": "Mara wants the attic as her studio. Her brother wants it for his drums, and he already has the key.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Both cooks want to run the kitchen. Each night one of them moves the pots back to where he likes them.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Old Mr. Pires will not sell the last piece of land. Lidia needs it for the playground, and she likes him.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Theo wants to tell the truth about the vase. His cousin begs him each morning not to.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The chess champion has beaten Nour nine times. Tonight she sits opposite Nour again.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "In the storm the two climbers sit safely in the hut. Each of them wants the only map for the next day.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The twins have one ticket. Neither of them wants to give way.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Elsa wants to leave the band. Every time she says so, the singer changes the subject and books another concert.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hamid has found the letter first, but his aunt holds out her hand. “That is mine,” she says. “No,” says Hamid.",
+      "g": "p",
+      "e": {
+       "n": "nature-for-other",
+       "s": "rule-for-person",
+       "i": "inner-for-outer"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The well has been dry since June. Every evening Sefa walks a little farther for water.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The pass is snowed in. Behind it lies the hospital with the medicine.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "For three nights the frost comes. Papa Louis lights small lamps between his apple blossoms.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The island is getting smaller. Each spring the sea takes another row of the graves that Tavita looks after.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Bees are what the orchard needs, and it has rained all through the blossom time.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The boat lies still. For eleven days there has been no wind, and the crew has rice for two.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The path that Beno has cleared in the morning is green again in the evening. The forest is faster than he is.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Each night the deer eat what Mei has planted on the slope. The forest begins right behind her fence.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The herd has to be over the river before the ice breaks up. It is already creaking.",
+      "g": "n",
+      "e": {
+       "p": "misses-nature",
+       "s": "misses-nature",
+       "i": "misses-nature"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "In this town women do not ring the bell. That is how it has always been. Greta has the strongest arms of all.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“I would let you in at once,” says the guard, “but nobody without papers gets through here.” Yared has no papers.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Nobody in the village greets the family from over the hill. Lio wants to invite their son to his birthday.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The law says that no one may read the old books. In her cellar Hester has seven of them.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "At this school boys wear ties and girls wear skirts. Robin wants to come in trousers, and brings three hundred signatures.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Only the sons of fishermen may join the fishers’ council. Anjo’s father was a tailor.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the city of silence, singing costs a day in prison. Pim cannot stop humming.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In Zoltan’s valley every son takes over the farm; it has been so for three hundred years. He wants to build organs.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The servants eat after the lords, and they never speak at table. One evening Ansel, a servant, asks for the salt.",
+      "g": "s",
+      "e": {
+       "p": "person-for-rule",
+       "n": "nature-for-other",
+       "i": "inner-for-outer"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The door is open, the bag is packed, nobody is holding him. Kofi sits on the bed and cannot decide.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Lina has won. Only she knows that her foot was over the line. She wants the cup, and she wants to be honest.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Everybody has forgiven Marek. He walks past the shop on the other side of the street all the same.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Ines may sing whatever she likes tonight. She has two songs: the one that people love and the one that she loves.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "His friends are waiting for him in the sunshine. Rolf stands in front of the mirror and thinks that he has nothing to say.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "She has the job and a room. Every evening Dunja looks at the train times for home, and closes the page again.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The secret is safe, and no one is asking. Still, Benoit starts the letter to his brother again and again.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Sora has promised herself to say yes for once. The phone rings. She lets it ring.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The old judge could retire tomorrow. They have even bought him a fishing rod. He comes to work and is glad, and is angry that he is glad.",
+      "g": "i",
+      "e": {
+       "p": "outer-for-inner",
+       "n": "outer-for-inner",
+       "s": "outer-for-inner"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-sentence-pulls-inside",
+   "can": "inner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inner",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Hedda wants to win the boat race against the rival village.",
+      "a": "In the rival boat sits the friend she would like to see win.",
+      "no": {
+       "In the rival boat sits the woman who has won three years in a row.": "one-more-outside",
+       "She looks forward to the race with all her heart.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bashir must cross the desert before the well closes.",
+      "a": "He could be faster if he left the old camel behind.",
+      "no": {
+       "A sandstorm has covered the track, and the next well is far away.": "one-more-outside",
+       "He is thirsty and very tired.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The council forbids Marguerite to paint on the wall.",
+      "a": "She was the one who once voted for this rule.",
+      "no": {
+       "The council takes away her brushes as well.": "one-more-outside",
+       "She is furious about the council.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Tariq and his sister quarrel over their father’s watch.",
+      "a": "He knows that their father had promised it to her.",
+      "no": {
+       "She has hidden the watch in her room and will not say where.": "one-more-outside",
+       "He is sad when he thinks of his father.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The flood has reached the lower village. Ama has the only boat.",
+      "a": "It holds six, and she has to choose where to go first.",
+      "no": {
+       "The water carries tree trunks that could sink a small boat.": "one-more-outside",
+       "She is cold, and her coat is wet.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Viktor wants to catch the thief who comes each night.",
+      "a": "He has seen how thin the thief is.",
+      "no": {
+       "The thief knows every hiding place.": "one-more-outside",
+       "He is proud of his new trap.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Suda has to give a speech for her boss.",
+      "a": "She does not believe a word of what is in it.",
+      "no": {
+       "The microphone does not work.": "one-more-outside",
+       "She is proud that the boss has asked her.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The knight has sworn to guard the bridge against everyone.",
+      "a": "Over the bridge comes his mother.",
+      "no": {
+       "Over the bridge come three giants.": "one-more-outside",
+       "He is bored on the bridge.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Pia is not allowed to keep the puppy in the apartment.",
+      "a": "She has found out where his real owner lives.",
+      "no": {
+       "The neighbor has heard him bark.": "one-more-outside",
+       "She loves him more each day.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lars wants to be the first to reach the summit of the unknown mountain.",
+      "a": "At the last camp lies a stranger with a broken leg.",
+      "no": {
+       "At the last camp the ice begins to crack, and the ropes are frozen stiff.": "one-more-outside",
+       "The thought of the summit makes him happy.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The company wants to pull down the theater. Odile fights for it.",
+      "a": "The company belongs to the man who once paid for her schooling.",
+      "no": {
+       "The company has the better lawyers, and the mayor is on its side as well.": "one-more-outside",
+       "She is angry when she sees the cranes.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Nikhil practices for the great exam.",
+      "a": "He notices that he would rather fail, and is ashamed of it.",
+      "no": {
+       "On the floor above, somebody is learning to play the trumpet at night.": "one-more-outside",
+       "He is tired after nine hours.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The spy has to bring the plan over the border.",
+      "a": "She has come to like the people she is spying on.",
+      "no": {
+       "At the border they search every shoe, every hat and every loaf of bread.": "one-more-outside",
+       "She is tired after the long trip.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Oskar is to fell the old oak for the new road.",
+      "a": "He carved his first letter into it as a boy.",
+      "no": {
+       "The saw breaks at the first cut, and the new one is not sharp.": "one-more-outside",
+       "He is glad of the good weather.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Yuna’s team needs one more goal.",
+      "a": "The ball touched her hand, and only she knows it.",
+      "no": {
+       "The best player has to leave the field with a cramp in her leg.": "one-more-outside",
+       "She is more excited than ever before.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The healer has medicine for one.",
+      "a": "One sick man is her brother, the other one is sicker.",
+      "no": {
+       "The road to the city is closed, and no more medicine will come.": "one-more-outside",
+       "She has not slept for two nights.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Dimitri wants to leave the island where nothing happens.",
+      "a": "He is the last one who still knows the old songs.",
+      "no": {
+       "The ferry has been out of service since the fall.": "one-more-outside",
+       "He is bored to tears.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The queen must sign the peace.",
+      "a": "To do so, she would have to call her dead father’s war a mistake.",
+      "no": {
+       "The other king has stolen her pen.": "one-more-outside",
+       "She is very happy that it is over.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Celia has been offered a place at the music school far away.",
+      "a": "She said no to it in her heart long ago, and tells no one.",
+      "no": {
+       "The school wants the money by Friday.": "one-more-outside",
+       "She is surprised by the letter.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tomorrow Goran will meet the man who beat him in every race.",
+      "a": "Without him he would have given up long ago, and he knows it.",
+      "no": {
+       "The man has a new and lighter bicycle.": "one-more-outside",
+       "He cannot stand the man’s smile.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The guide leads the group through the fog.",
+      "a": "She has lost the way, and wonders whether to say so.",
+      "no": {
+       "Two of the group are walking more and more slowly in the wet snow.": "one-more-outside",
+       "The fog makes her cold.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Emeka has kept the letter for his friend for a year, unopened.",
+      "a": "He could find out at last whether she wrote about him.",
+      "no": {
+       "The rain has washed off the address.": "one-more-outside",
+       "He misses his friend.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The town has chosen Lotte as its judge in the great cake contest.",
+      "a": "The best cake is by the one who laughs at her at school.",
+      "no": {
+       "Two of the cakes have been dropped on the way to the town hall.": "one-more-outside",
+       "She likes cake very much.": "feeling-is-enough"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The bear has eaten all of old Janko’s honey again.",
+      "a": "He has got used to hearing somebody in the yard at night.",
+      "no": {
+       "The bear has now found the cellar as well, where the apples are.": "one-more-outside",
+       "He is angry about the honey.": "feeling-is-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-it-apart",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Selma wants to swim for her club. The pool is shut because of a crack. The next one is an hour away, and her mother needs her in the shop. When her mother says, “Then go,” Selma stays.",
+      "c": "“It is person against person: Selma against her mother.”",
+      "a": "the crack: a thing outside; the shop: a duty to her mother; and at last herself, for her mother has said yes",
+      "x": "in the end nobody stops her any more; what is left lies within her"
+     },
+     {
+      "s": "In Tuck’s town nobody talks about the fire. Tuck finds a photo from before it, with five children on it. There are only four in his family. His father takes the photo away from him.",
+      "c": "“It is person against nature, because of the fire.”",
+      "a": "the silence of the town: society; the father, who takes the photo: a person; perhaps the father against himself",
+      "x": "the fire is long out; what stands in the way now is the silence"
+     },
+     {
+      "s": "The bridge toll is one coin. Basia has none. The keeper is her uncle. “I would pay for you,” he says, “but then I would have to pay for all.” It is getting dark, and a wind is coming up.",
+      "c": "“It is person against person: Basia against her uncle.”",
+      "a": "the toll: a rule; the uncle against himself; the dark and the wind only make it more urgent",
+      "x": "the uncle would like to help; the rule stops him, and his wish to be fair to all"
+     },
+     {
+      "s": "Two brothers sail to the island where their grandfather lived. One of them wants to turn back. The other one hides the compass. Then the fog comes.",
+      "c": "“It is person against self, because they are unsure.”",
+      "a": "brother against brother; then the fog: nature",
+      "x": "each of them knows what he wants; they want different things"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | somebody says: {c}",
+   "ask": "write down what the main character wants | list everything that stands in the way | test each: if this were gone, would the way be clear? | name the kinds; one view: {a} | what is wrong with the claim? {x} | draw arrows: which trouble sets off which? | do the same with a film or a game that you know; which conflict would be left if the opponent went home?",
+   "watch": [
+    {
+     "see": "only the loudest conflict is named",
+     "means": "the quiet one often decides the end",
+     "next": "what is left when the noise is over?"
+    },
+    {
+     "see": "every feeling becomes “against oneself”",
+     "means": "everybody in trouble feels something",
+     "next": "which two wishes pull?"
+    },
+    {
+     "see": "a conflict fits none of the four",
+     "means": "the list is short",
+     "next": "give it a name of your own, such as “against time” or “against a machine”"
+    },
+    {
+     "see": "two answers for one conflict",
+     "means": "that happens, for example with a father who speaks for a custom",
+     "next": "say what would have to change for it to be over"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-wish-other-wall",
+   "can": "turn",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a girl wants to play her song at the town fair",
+      "k": "another person, a rule, herself"
+     },
+     {
+      "w": "a baker wants to deliver a cake on time",
+      "k": "nature, another person, himself"
+     },
+     {
+      "w": "a boy wants to learn his grandmother’s language",
+      "k": "a custom, another person, himself"
+     },
+     {
+      "w": "two friends want to see the sunrise from the hill",
+      "k": "nature, each other, a rule"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the wish: {w} | what stands in the way, one after another: {k}",
+   "ask": "write three short openings of four sentences each, one for each kind | the wish stays the same, only the wall changes | do not name the kind; a reader should see it | which of the three would you go on writing? | write the next step for that one: let the first conflict set off a second one of another kind | a partner names the kinds; alone: apply the test: if this were gone, would the way be clear?",
+   "watch": [
+    {
+     "see": "all three are quarrels",
+     "means": "people are the easiest opponents",
+     "next": "who could be nice, and still have to say no?"
+    },
+    {
+     "see": "the inner conflict is only “she was afraid”",
+     "means": "a feeling, not yet a pull",
+     "next": "what does she want just as much?"
+    },
+    {
+     "see": "nature is only bad weather",
+     "means": "dry ground, distance, dark and age are nature, too",
+     "next": "which of them would stop this person?"
+    },
+    {
+     "see": "the opponent is simply evil",
+     "means": "possible",
+     "next": "which good reason might this person have?"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

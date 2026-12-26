@@ -1,0 +1,157 @@
+{
+ "title": "Rhythm in brush strokes",
+ "intro": "You are learning how strokes make a rhythm. You also learn what a stroke shows about the way it was made.",
+ "errors": {
+  "misses-the-border": {
+   "means": "This field has two zones. You may have looked at one row only.",
+   "next": "Compare the first row with the last, and the left end with the right."
+  },
+  "misses-the-turning": {
+   "means": "The strokes turn step by step. You may have seen only that they differ.",
+   "next": "Say the directions aloud from left to right."
+  },
+  "finds-order-in-a-jumble": {
+   "means": "A few equal neighbors can look like order, but the rest does not follow.",
+   "next": "Test the second and third rows as well."
+  },
+  "misses-the-order": {
+   "means": "There is an order here. Many strokes can look wild at first.",
+   "next": "Read one row, then compare it with the next."
+  },
+  "mixes-up-pressure-and-paint": {
+   "means": "Pressure and amount of paint both change how dark a line is.",
+   "next": "Does the line get wider, or do gaps appear in it?"
+  },
+  "mixes-up-path-and-pressure": {
+   "means": "The path of the hand and its pressure belong to one movement, but they differ.",
+   "next": "Did the line change its course, or its width?"
+  },
+  "reads-a-mood": {
+   "means": "A stroke does not tell you a mood. Wild lines can tempt you to guess one.",
+   "next": "Say what the hand did, and leave feelings out."
+  },
+  "sees-a-change-that-is-not-there": {
+   "means": "Every stroke here runs the same way.",
+   "next": "Look for one stroke that differs."
+  },
+  "overlooks-the-paint": {
+   "means": "The paint made this trace, not a turn of the hand.",
+   "next": "Look for gaps, drops or a color that fades."
+  },
+  "overlooks-the-course": {
+   "means": "The line or the strokes took a new direction here. Width and paint stayed as they were.",
+   "next": "Follow the trace with a finger. Where does it turn?"
+  }
+ },
+ "tasks": {
+  "read-the-field-of-strokes": {
+   "title": "Read the field",
+   "about": "This checks that you can find the order in a field of strokes."
+  },
+  "what-did-the-hand-do": {
+   "title": "What did the hand do?",
+   "about": "This checks that you can tell from a trace how a stroke was made."
+  },
+  "a-scene-of-strokes-only": {
+   "title": "A scene of strokes only",
+   "materials": "paper, a brush and one dark paint or ink, or a soft pencil",
+   "setup": "Your scene: {z}. Rhythms to start from: {a}.",
+   "say": "Draw no outlines. Make each thing only from strokes, each zone with its own rhythm of direction, length and gap. Fill the sheet. Then stand it across the room. Can a partner say where one zone ends? Alone, turn it upside down and check whether the zones still separate. Add one stroke that breaks the rhythm of its zone and see whether it is noticed. Name what repeats and what changes in each zone.",
+   "watch": [
+    {
+     "see": "If two zones melt into one:",
+     "means": "Their strokes are too alike.",
+     "next": "Change direction or length in one of them."
+    },
+    {
+     "see": "If everything turns into outlines:",
+     "means": "The line is doing the work of the rhythm.",
+     "next": "Cover the outline and fill with strokes only."
+    },
+    {
+     "see": "If a zone looks like a jumble:",
+     "means": "No feature comes back.",
+     "next": "Fix one feature, for example the direction."
+    }
+   ],
+   "safety": "Put paper under wet paint. Wash your hands afterward. Keep paint out of your mouth and eyes."
+  },
+  "what-a-stroke-cannot-tell": {
+   "title": "What a stroke tells",
+   "materials": "paper, a brush or a soft pencil, a partner or your own patience",
+   "setup": "Make five strokes {m}, and five {n}.",
+   "say": "Number the two sheets on the back. Ask a partner which sheet was made how, and why they think so. Alone, mix them, wait a day and sort single strokes that you cut or fold apart. Note which clues worked: width, dry gaps, splashes, curves. Then try to fake it: make strokes that look fast while moving slowly. Write two sentences. What can a stroke tell? What can it not tell?",
+   "watch": [
+    {
+     "see": "If your partner guesses right:",
+     "means": "Some clue gave it away.",
+     "next": "Ask which one and try to remove it."
+    },
+    {
+     "see": "If the two sheets look alike:",
+     "means": "This difference leaves little trace.",
+     "next": "Say so, since that is a finding."
+    },
+    {
+     "see": "If you read a mood into the strokes:",
+     "means": "That is your reading.",
+     "next": "Ask what on the paper led you there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "field": "Each sign is one brush stroke. What order do you find?",
+  "field.o": "All strokes run the same way.",
+  "field.z": "Each zone keeps one direction, and there is a border.",
+  "field.t": "Each stroke or pair of strokes turns a little further than the last.",
+  "field.n": "No direction holds, neither all over nor in a zone.",
+  "field.w1": "Every stroke is leaning right.",
+  "field.w2": "Left all leaning right, right all flat, with a clear border.",
+  "field.w3": "From left to right the stroke turns a little further each time: flat, leaning right, upright, leaning left.",
+  "field.w4": "No direction holds, and no row repeats another.",
+  "field.w5": "Every stroke is leaning left.",
+  "field.w6": "Left all upright, right all leaning right, with a clear border.",
+  "field.w7": "From left to right the stroke turns a little further each time: upright, leaning right, flat, leaning left.",
+  "field.w8": "No direction holds, and no row repeats another.",
+  "field.w9": "Every stroke is flat.",
+  "field.w10": "Above all upright, below all leaning right, with a clear border.",
+  "field.w11": "From left to right the stroke turns a little further each time: leaning left, upright, leaning right, flat.",
+  "field.w12": "No direction holds, and no row repeats another.",
+  "field.w13": "Every stroke is upright.",
+  "field.w14": "Above all upright, below all leaning left, with a clear border.",
+  "field.w15": "From left to right the stroke turns a little further each time: leaning right, upright, leaning left, flat.",
+  "field.w16": "No direction holds, and no row repeats another.",
+  "field.w17": "Every stroke is upright.",
+  "field.w18": "Above all leaning left, below all flat, with a clear border.",
+  "field.w19": "From left to right the stroke turns a little further each time: upright, leaning left, flat, leaning right.",
+  "field.w20": "No direction holds, and no row repeats another.",
+  "field.w21": "Every stroke is upright.",
+  "field.w22": "Above all leaning left, below all upright, with a clear border.",
+  "field.w23": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w24": "No direction holds, and no row repeats another.",
+  "field.w25": "Every stroke is leaning left.",
+  "field.w26": "Above all flat, below all upright, with a clear border.",
+  "field.w27": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w28": "No direction holds, and no row repeats another.",
+  "field.w29": "Every stroke is upright.",
+  "field.w30": "Left all upright, right all leaning left, with a clear border.",
+  "field.w31": "From left to right the stroke turns a little further each time: leaning left, upright, leaning right, flat.",
+  "field.w32": "No direction holds, and no row repeats another.",
+  "field.w33": "Every stroke is leaning left.",
+  "field.w34": "Left all leaning left, right all upright, with a clear border.",
+  "field.w35": "From left to right the stroke turns a little further each time: flat, leaning left, upright, leaning right.",
+  "field.w36": "No direction holds, and no row repeats another.",
+  "field.w37": "Every stroke is leaning right.",
+  "field.w38": "Left all flat, right all leaning left, with a clear border.",
+  "field.w39": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w40": "No direction holds, and no row repeats another.",
+  "trace": "A trace on paper. Which of the three best explains it?",
+  "trace.p": "A soft tip spreads when you press and closes when you lift, so the width changes.",
+  "trace.a": "The width of the tool stays; what changes is how fully the paint covers.",
+  "trace.d": "The line takes another course.",
+  "trace.w3": "Pushed down, the two halves of the tip spread. Going up they stay closed.",
+  "trace.w6": "The broad, dug-in part shows a heavy hand.",
+  "trace.w17": "The hand had gone already. Too much thin paint ran down."
+ }
+}

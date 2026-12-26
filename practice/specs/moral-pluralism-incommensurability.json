@@ -57,6 +57,16 @@
    "looks": "overlooks that both things are given in one unit",
    "suggests": "may go by the difference between the two things",
    "next": "look for a number or a unit that fits both"
+  },
+  "expects-a-reason": {
+   "looks": "hears a reasoned choice where there is none",
+   "suggests": "may expect that every comparison ends in a reasoned choice",
+   "next": "look whether the speaker gives a reason for one side, or says that there is none"
+  },
+  "it-depends-hides-one-good": {
+   "looks": "hears only for us where one good stands behind it all",
+   "suggests": "may hear “it depends” where the speaker lets everything serve one good",
+   "next": "ask: does the good behind it change from group to group?"
   }
  },
  "tasks": [
@@ -179,7 +189,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -187,7 +197,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -195,7 +205,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -203,7 +213,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -211,7 +221,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -219,7 +229,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -227,7 +237,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -235,7 +245,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -243,7 +253,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -251,7 +261,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -259,7 +269,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -267,7 +277,7 @@
       "g": "o",
       "e": {
        "m": "one-behind-the-many",
-       "r": "one-behind-the-many"
+       "r": "it-depends-hides-one-good"
       }
      },
      {
@@ -584,7 +594,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -592,7 +602,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -600,7 +610,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -608,7 +618,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -616,7 +626,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -624,7 +634,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -632,7 +642,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -640,7 +650,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -648,7 +658,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -656,7 +666,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -664,7 +674,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      },
      {
@@ -672,7 +682,7 @@
       "g": "n",
       "e": {
        "u": "scale-overlooked",
-       "j": "no-scale-means-no-choice"
+       "j": "expects-a-reason"
       }
      }
     ]

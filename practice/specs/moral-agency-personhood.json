@@ -1,0 +1,797 @@
+{
+ "topic": "moral-agency-personhood",
+ "learner": "self",
+ "understand": {
+  "agent": "moral agent: somebody who can see reasons of right and wrong and act on them; so we can ask him or her for an answer",
+  "patient": "moral patient: somebody or something that can be wronged; whoever can suffer or has a good of his own is widely counted here",
+  "apart": "the two can come apart: a dog can be wronged and is not put on trial",
+  "needed": "to be to blame for something, one must be able to know what one does and to control it; an agent can still be excused in one case",
+  "cause": "a storm causes damage and is not to blame; to be the cause is not to be answerable",
+  "open": "debated: apes and elephants that seem to follow rules; machines that speak and decide; firms",
+  "dignity": "all human beings are owed respect, whatever they can or cannot do: so the Universal Declaration and the major faiths; no person has to pass a test for it"
+ },
+ "can": {
+  "blame": {
+   "claim": "explain",
+   "does": "finds what is there or missing before somebody can be blamed"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells three questions: who caused it, who answers for it, who can be wronged"
+  },
+  "machine": {
+   "claim": "transfer",
+   "does": "traces who answers when a machine goes wrong"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "argues for and against drawing a line, fairly"
+  }
+ },
+ "errors": {
+  "cause-for-blame": {
+   "looks": "mixes up causing something and being to blame",
+   "suggests": "may look only at what happened",
+   "next": "ask: could it see a reason and act on it?"
+  },
+  "excuse-overlooked": {
+   "looks": "misses that somebody could not know or was not free",
+   "suggests": "whether somebody is to blame depends on two things, and one of them is easy to miss",
+   "next": "ask two things: did the person know? could the person do otherwise?"
+  },
+  "agent-for-patient": {
+   "looks": "mixes up who must answer and who can be wronged",
+   "suggests": "who must answer and who can be wronged are easy to mix up",
+   "next": "think of a dog: does it answer in court? can one be cruel to it?"
+  },
+  "cause-for-question": {
+   "looks": "all three questions can be asked about one and the same event",
+   "suggests": "all three questions can be asked about one and the same event",
+   "next": "ask: would the answer name a cause, somebody who must answer, or somebody who can be wronged?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-we-ask-for-an-answer",
+   "can": "blame",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "blame",
+    "groups": {
+     "y": "somebody who knew and was free to choose",
+     "k": "a person who could not know",
+     "f": "a person who was not free to choose",
+     "t": "only a thing or a force: nobody acts"
+    },
+    "items": [
+     {
+      "t": "Rita saw the wet paint sign, thought “who cares,” and leaned the neighbor's white coat against the wall.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Omar had read that the plant must stay dry. It belonged to his aunt. For fun he watered it every day.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "To save five minutes the driver took the closed road, and he knew why it was closed.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "“I heard you ask me not to tell. I told it anyway, it was too good a story.”",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "She counted the money twice, saw that it was too much, and put it in her pocket.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Nobody forced Karl. He wrote the false name, folded the paper and handed it in.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The guide knew about the thin ice. He took the short way with the group because he was late.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Ben was told that the box was full of glass. He threw it down the stairs to hear the noise.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The cook had tasted that the milk was sour. She poured it into forty cups.",
+      "g": "y",
+      "e": {
+       "k": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Lena gave her guest some tea. Nobody on earth knew yet that he could not stand this herb, not even he.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The bridge had passed every test. Mr. Diaz led the group across, and a plank broke.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Tim pressed the light switch. A stranger had wired it to the alarm.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "“There is nobody in there,” said the caretaker, who had checked. So Ivy locked the hall, and Paul had hidden in it.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The letter bore the right name and the right seal. Uma acted on it. It was forged.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Hannah sold the old vase for three dollars. Two experts had told her that it was worth nothing.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Following the map, which was wrong, Yusuf sent the hikers to the empty side of the lake.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Rosa planted the seeds from the bag that said “beans.” It was ivy, and it ate the shed.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The pilot had been told by the tower that the runway was clear, and she saw nothing in the fog.",
+      "g": "k",
+      "e": {
+       "y": "excuse-overlooked",
+       "f": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Someone shoved Kai from behind, and Kai fell onto the cake.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Mia sneezed. The card house was gone.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The big dog jerked Mr. Woo off his feet, and he crashed into the flower stand.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "A wave tore the tiller out of her hand, and the boat hit the pier.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The doctor tapped his knee, and his foot kicked over the lamp.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Two strong men held her arm and moved the pen. So her name got onto the paper.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The train braked hard. Nora was thrown against a stranger, and his glasses broke.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The crowd carried Leo through the gate, though he braced himself with all his might.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "A cramp shot through her leg in mid-jump, and she landed on the drum.",
+      "g": "f",
+      "e": {
+       "y": "excuse-overlooked",
+       "k": "excuse-overlooked",
+       "t": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The hail came down on Tuesday night and broke every window on the south side of the school.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "A branch, dry for years, fell on the parked car.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "By morning the river had changed its bed, and the garden was gone.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Rust ate through the pipe, year after year. In March the cellar filled with water, up to the third step.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "A toaster with a loose spring threw the bread onto the cat.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The alarm clock stopped at two, so everyone overslept.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Mold had got into the cheese during the two warm weeks in May.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "The thermostat turned the heat up in July, and the candles on Theo's shelf bent over.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     },
+     {
+      "t": "Lightning ran down the old oak and set the fence on fire.",
+      "g": "t",
+      "e": {
+       "y": "cause-for-blame",
+       "k": "cause-for-blame",
+       "f": "cause-for-blame"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-of-three-questions",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "c": "what brought it about? (cause)",
+     "a": "who must answer for it? (agent)",
+     "p": "who or what can be wronged here? (patient)"
+    },
+    "items": [
+     {
+      "t": "Why did the ice break just there?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Is it the frost or the salt that splits the stone?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "How did the fire get from the shed to the barn?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "What set the rumor off, the photo or the letter?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Which part of the engine was the first to fail?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Could it be the wind that makes the noise, or do the mice do it?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Through which crack does the water get in?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "What made the bread turn out flat this time?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Do we know by what road the plant disease reached the island?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Can it be the cold that stopped all the clocks at the same minute?",
+      "g": "c",
+      "e": {
+       "a": "cause-for-question",
+       "p": "cause-for-question"
+      }
+     },
+     {
+      "t": "Who has to explain to the guests why the hall was locked?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "The robot dropped the parcel. Whom can the customer ask to make it good?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Can we blame him, or did he have no choice?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Should it be the firm or the driver who says sorry?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "She did it, but was she in a position to know better?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "The order was wrong. Must the captain answer for it, or the sailor who obeyed?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "What excuse can the firm give for the ropes that nobody checked?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "From whom may the neighbors demand a new fence?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Would it make sense to scold a parrot for a rude word?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Did he do it on his own, so that we can hold him to it?",
+      "g": "a",
+      "e": {
+       "c": "cause-for-question",
+       "p": "agent-for-patient"
+      }
+     },
+     {
+      "t": "May one keep a hen where it can never turn round?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Is it possible to do an injustice to people who are not born yet?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "What do we owe the old horse, now that it cannot work?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Can one be cruel to a doll, or only to somebody who feels it?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "When we drain the pond, whose good is at stake?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Is a secret still owed to somebody who has died?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "If a machine could really feel, might we still lock it in a box?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Is anybody treated badly when we keep the fish like this, or is nobody there?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Who can be wronged by the plan for the dam, besides the people in the valley?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     },
+     {
+      "t": "Why spare a forest: only for us, or for its own sake?",
+      "g": "p",
+      "e": {
+       "c": "cause-for-question",
+       "a": "agent-for-patient"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-robot-dropped-it",
+   "can": "machine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "A delivery robot leaves a cake in the rain.",
+      "x": "the rain setting was never tested; the shop had read a warning; the customer had typed “leave it outside”"
+     },
+     {
+      "m": "A program that sorts letters throws away all that are written by hand.",
+      "x": "it had been shown only printed ones; somebody chose these; nobody looked into the bin for a year"
+     },
+     {
+      "m": "A chess program tells a beginner: “You will never learn this.”",
+      "x": "it put together words that it had been given; somebody decided that it may talk to beginners unchecked"
+     },
+     {
+      "m": "A machine waters a garden during a flood.",
+      "x": "the timer did what it was told; the gardener was away; the maker had left out a rain sensor to save money"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a machine went wrong: {m}",
+   "ask": "list everybody who had a hand in it: who built it, sold it, set it up, used it, could have stopped it | ask of each: what could they know? what could they have done? | put a mark where an answer is owed, and say what kind: an explanation, a repair, a change | some thoughts: {x} | then ask about the machine itself: did it see a reason, or did it follow a setting? what would you need to find out before you called it an agent?",
+   "watch": [
+    {
+     "see": "only the machine is on your list",
+     "means": "then nobody can be asked for an answer",
+     "next": "ask who chose the settings and who could look"
+    },
+    {
+     "see": "everybody is to blame a little",
+     "means": "that is possible",
+     "next": "say who could have stopped it most easily"
+    },
+    {
+     "see": "you say that the machine is an agent",
+     "means": "some thinkers expect that this may come true one day",
+     "next": "write which sign would convince you, and which would not"
+    },
+    {
+     "see": "you say that a machine can never be one",
+     "means": "others argue so",
+     "next": "write the reason: what is missing, and must it be missing?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-the-line-run",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Only those who have duties can be wronged.",
+      "x": "good: rights and duties belong together among people who deal with one another; but a dog has no duties, and most people think that one can be cruel to it"
+     },
+     {
+      "l": "Whoever follows rules in a group is a moral agent.",
+      "x": "good: it looks at what is done; but ants follow rules too; do apes that share food know why?"
+     },
+     {
+      "l": "Whatever talks about right and wrong is a moral agent.",
+      "x": "good: agents can give reasons; but a recording talks too; does it mean what it says?"
+     },
+     {
+      "l": "A firm cannot be blamed. Only people can.",
+      "x": "good: in the end people act; but the firm keeps its name when all the people have changed, and it can pay and change its rules"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody draws a line: “{l}”",
+   "ask": "first say what is good about this line | then look for a case that does not fit | some thoughts: {x} | is the line about agents (who answers) or about patients (who can be wronged)? | write a better line, or say why one line is not enough | keep to animals, machines, firms and forests; no human being has to pass a test to count",
+   "watch": [
+    {
+     "see": "you look for a case among people",
+     "means": "human dignity does not hang on a skill; that is agreed in the Universal Declaration",
+     "next": "stay with the cases on the card"
+    },
+    {
+     "see": "your line fits all cases but one",
+     "means": "that one is worth more than the others",
+     "next": "say what is special about it"
+    },
+    {
+     "see": "you need two lines",
+     "means": "one for agents and one for patients: a good result",
+     "next": "write each in one sentence"
+    },
+    {
+     "see": "you do not know what an ape or a machine understands",
+     "means": "nobody knows for sure",
+     "next": "write what one could watch or test"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "babies, people with a disability, people with dementia": "never used as doubtful cases; the lesson says that all human beings are owed respect",
+  "whether animals or machines are agents": "open, not scored",
+  "free will as such": "not here",
+  "punishment": "not here"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-responsibility/",
+  "https://plato.stanford.edu/entries/grounds-moral-status/",
+  "https://plato.stanford.edu/entries/moral-animal/",
+  "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+ ],
+ "lines": {
+  "blame": "something went wrong. What does the text show?",
+  "blame.y": "the person saw what it would do and could have done otherwise; so we can ask for an answer",
+  "blame.k": "the person acted, and nothing showed what would come of it",
+  "blame.f": "the person was pushed, held or carried along, or the body did it alone",
+  "blame.t": "it causes something and cannot see a reason at all",
+  "which": "which question is asked?",
+  "which.c": "the answer names what made it happen; it need not be anybody's fault",
+  "which.a": "the answer names somebody who can give reasons, make good or be blamed",
+  "which.p": "the question asks who or what can be wronged, or what is owed to them"
+ }
+}

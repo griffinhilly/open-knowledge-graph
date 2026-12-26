@@ -211,7 +211,7 @@
       "t": "It helps the body to take up vitamin D.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -219,7 +219,7 @@
       "t": "Olive oil is nothing else.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -227,7 +227,7 @@
       "t": "It floats on soup in little round eyes.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -235,7 +235,7 @@
       "t": "It leaves a see-through spot on paper.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -243,7 +243,7 @@
       "t": "A layer of it under the skin keeps warmth in.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -251,7 +251,7 @@
       "t": "It pads the kidneys.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -259,7 +259,7 @@
       "t": "The thin skin around each cell (the membrane) is built with it.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -267,7 +267,7 @@
       "t": "Butter is mostly this.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -275,7 +275,7 @@
       "t": "It is called saturated or unsaturated.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      },
@@ -283,7 +283,7 @@
       "t": "Walnuts and olives are rich in it.",
       "g": "f",
       "e": {
-       "c": "gives-all-energy-to-carbs",
+       "c": "wrong-group",
        "p": "takes-building-for-fat"
       }
      }

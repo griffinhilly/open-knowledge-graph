@@ -1,0 +1,803 @@
+{
+ "topic": "texture-types-and-qualities",
+ "learner": "self",
+ "understand": {
+  "two": "actual texture is really there and can be felt; implied texture is only shown to the eye on a surface that feels different",
+  "order": "regular texture repeats with a rule (weave, bricks); irregular texture does not (bark, cracked mud)",
+  "cross": "the two questions are independent, so there are four kinds",
+  "test": "tests: feel it where that is allowed; light it from the side: real bumps throw shadows that move with the lamp, drawn ones stay; look from the side for bumps",
+  "both": "one work can have both: thick paint that also shows bark"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "sorts surfaces by two questions at once: felt or shown, with a rule or without"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "chooses tests, finds false reasons and uses texture words for new cases"
+  },
+  "boxes": {
+   "claim": "produce",
+   "does": "makes all four kinds with pencil and paper"
+  },
+  "detect": {
+   "claim": "transfer",
+   "does": "tests ten surfaces at home and defends the verdict"
+  }
+ },
+ "errors": {
+  "mixes-felt-and-shown": {
+   "looks": "takes a shown surface for a real one, or the other way round",
+   "suggests": "may think of the thing in the picture and not of the picture",
+   "next": "ask: what would a fingertip find on this very sheet?"
+  },
+  "mixes-regular-and-irregular": {
+   "looks": "calls a surface without a rule regular, or the other way round",
+   "suggests": "may judge by rough and smooth",
+   "next": "cover one part: can you foretell what is under your hand?"
+  },
+  "both-questions-wrong": {
+   "looks": "misses both questions at once",
+   "suggests": "may answer too fast",
+   "next": "answer in two steps: felt or shown? then rule or no rule?"
+  },
+  "takes-smooth-for-none": {
+   "looks": "thinks that a smooth surface has no texture",
+   "suggests": "may use texture as a word for rough",
+   "next": "compare glass, paper and silk with one fingertip"
+  },
+  "makes-a-law-of-attention": {
+   "looks": "says that the eye always goes to rough, or always to smooth",
+   "suggests": "may have learned one example as a rule",
+   "next": "think of one rough spot on a smooth wall, then of the opposite"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-questions-four-kinds",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kinds",
+    "groups": {
+     "ar": "felt, with a rule",
+     "ai": "felt, without a rule",
+     "ir": "only shown, with a rule",
+     "ii": "only shown, without a rule"
+    },
+    "items": [
+     {
+      "t": "the ribs of a corduroy sleeve",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "a basket woven from equal strips",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "the grooves of a file",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "a tiled floor with sunken joints",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "the bumps on a rubber mat, in rows",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "a stiff paper folded into equal pleats",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "the teeth of a comb under your thumb",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "a waffle on a plate",
+      "g": "ar",
+      "e": {
+       "ai": "mixes-regular-and-irregular",
+       "ir": "mixes-felt-and-shown",
+       "ii": "both-questions-wrong"
+      }
+     },
+     {
+      "t": "the bark of an old oak",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a crumpled paper bag",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "thick paint laid on with a knife, in all directions",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a gravel path",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a torn edge of cardboard",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a lump of dried mud with cracks",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a broken piece of stone",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a wall with rough, hand-thrown plaster",
+      "g": "ai",
+      "e": {
+       "ar": "mixes-regular-and-irregular",
+       "ir": "both-questions-wrong",
+       "ii": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "t": "a photo of a brick wall in a glossy book",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a phone screen that shows a knitted scarf",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "wallpaper, smooth to the touch, printed with a cane weave",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a plastic table top printed with small even checks of cloth",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a drawing of fish scales in even rows, on smooth paper",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a poster of a chain-link fence",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "gift wrap, flat and shiny, printed with rows of studs",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a painted tile floor in a picture with a smooth surface",
+      "g": "ir",
+      "e": {
+       "ar": "mixes-felt-and-shown",
+       "ai": "both-questions-wrong",
+       "ii": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a photo of moss on a smooth card",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a flat poster of one knotty, weathered board",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a pencil drawing of tangled wool on smooth paper",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a tablet that shows a stormy sea",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a glossy photo of cracked earth",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a smooth photo print of scattered crumbs",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a drawing of a lion’s mane in thin pen lines",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "t": "a magazine picture of a pebble beach",
+      "g": "ii",
+      "e": {
+       "ar": "both-questions-wrong",
+       "ai": "mixes-felt-and-shown",
+       "ir": "mixes-regular-and-irregular"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-you-know",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "items": [
+     {
+      "id": "i1",
+      "a": "look along the surface from the side",
+      "no": {
+       "ask if the subject is something rough": "mixes-felt-and-shown",
+       "count how many colors were used": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "The shadows are printed or painted.",
+      "no": {
+       "The bumps are very high.": "mixes-felt-and-shown",
+       "The surface is irregular, but it can be felt.": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "Glass has no texture.",
+      "no": {
+       "Glass has a smooth texture.": "takes-smooth-for-none",
+       "Glass can be given a rough texture.": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "implied texture",
+      "no": {
+       "actual texture": "mixes-felt-and-shown",
+       "no texture of any kind": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "It shows wood grain, and it feels like glass.",
+      "a": "a smooth actual texture",
+      "no": {
+       "an implied texture": "mixes-felt-and-shown",
+       "a rough actual texture": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "even checks on a card, equal ribs on a sleeve",
+      "no": {
+       "cracks in mud, veins in marble": "mixes-regular-and-irregular",
+       "ribs on a knitted sleeve, cracks in dried mud": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "Cover a part and foretell what is under your hand.",
+      "no": {
+       "Press on it and feel whether the material is hard or soft.": "mixes-regular-and-irregular",
+       "Ask whether a person or a machine made it.": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: Regular textures are made by people.",
+      "a": "the scales of a snake",
+      "no": {
+       "a knitted scarf": "mixes-regular-and-irregular",
+       "a pebble beach": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rule: Everything rough is irregular.",
+      "a": "a metal file with even teeth",
+      "no": {
+       "a sheet of smooth window glass": "mixes-regular-and-irregular",
+       "the bark of an oak": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "both actual and implied",
+      "no": {
+       "only actual": "mixes-felt-and-shown",
+       "only implied": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "Now there is something to feel.",
+      "no": {
+       "Now it is a regular texture.": "mixes-regular-and-irregular",
+       "Now the beach is implied.": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "implied texture into actual",
+      "no": {
+       "actual texture into implied": "mixes-felt-and-shown",
+       "irregular texture into regular": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "You feel the paper, not the stone.",
+      "no": {
+       "You feel the stone.": "mixes-felt-and-shown",
+       "You feel nothing at all, for it is flat.": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "What differs from its surroundings may draw the eye.",
+      "no": {
+       "The eye always goes to the smoothest place.": "makes-a-law-of-attention",
+       "The eye always goes to the roughest place.": "makes-a-law-of-attention"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "No place differs from the rest.",
+      "no": {
+       "Dots are never a texture, only lines are.": "takes-smooth-for-none",
+       "The dots cannot be felt.": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Pencil drawing of fur. Texture: actual, soft.”",
+      "a": "The softness is shown, not felt.",
+      "no": {
+       "Fur is not a texture.": "takes-smooth-for-none",
+       "Pencil can only show hard things.": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "Can a fingertip find it here?",
+      "no": {
+       "Is it a picture of something real?": "mixes-felt-and-shown",
+       "Does it repeat?": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "the repeat from tile to tile",
+      "no": {
+       "the cracks within one tile": "mixes-regular-and-irregular",
+       "nothing, since cracks are natural": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "implied, taken from an actual one",
+      "no": {
+       "actual, as on the coin": "mixes-felt-and-shown",
+       "none, for a copy never has a texture": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "repeating",
+      "no": {
+       "soft": "mixes-regular-and-irregular",
+       "gritty": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "regular against irregular marks",
+      "no": {
+       "actual against implied texture": "mixes-felt-and-shown",
+       "a smooth sheet against a rough one": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "a white label with raised white dots",
+      "no": {
+       "a photo of a hedgehog": "mixes-felt-and-shown",
+       "a printed zebra pattern on smooth paper": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "actual and regular",
+      "no": {
+       "actual and irregular": "mixes-regular-and-irregular",
+       "implied and regular": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "a smooth surface",
+      "no": {
+       "cracked, rough bark": "mixes-felt-and-shown",
+       "no texture at all": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "There is more than one smooth texture.",
+      "no": {
+       "Neither of the two has any texture.": "takes-smooth-for-none",
+       "One of the two must really be rough.": "mixes-felt-and-shown"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "to the spot, since it differs",
+      "no": {
+       "to the pile, since rough wins": "makes-a-law-of-attention",
+       "nowhere, since smooth is empty": "makes-a-law-of-attention"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "Look for one odd speckle a second time.",
+      "no": {
+       "Press on it to feel how hard it is.": "mixes-regular-and-irregular",
+       "Ask whether a machine printed it.": "mixes-regular-and-irregular"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "Shown texture becomes felt texture.",
+      "no": {
+       "Irregular texture becomes regular.": "mixes-regular-and-irregular",
+       "Texture comes where none was before.": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "It got a felt texture with a rule.",
+      "no": {
+       "It got a shown texture with a rule.": "mixes-felt-and-shown",
+       "It got a texture for the first time.": "takes-smooth-for-none"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Note beside a glossy photo of a wall: “Rough, like sandpaper.”",
+      "a": "The wall looks rough; the photo is smooth.",
+      "no": {
+       "The photo is rough, because the wall is.": "mixes-felt-and-shown",
+       "The wall in the photo has no texture.": "takes-smooth-for-none"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-boxes",
+   "can": "boxes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a weave"
+     },
+     {
+      "r": "roof tiles in rows"
+     },
+     {
+      "r": "a net"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a scrap of paper to fold and crumple",
+   "setup": "draw four boxes, each as wide as your hand. label them: felt with a rule, felt without, shown with a rule, shown without",
+   "ask": "shown with a rule: draw {r} | shown without a rule: bark, moss or a tangle | felt with a rule: fold a scrap into equal pleats and lay it in | felt without a rule: crumple another scrap and flatten it half | shut your eyes: which boxes can a finger tell apart? | carry the sheet to a window and turn it: in which boxes do the shadows change? | write one sentence that says why there are four kinds and not two",
+   "watch": [
+    {
+     "see": "the drawn boxes feel a little rough",
+     "means": "pencil leaves grains, and paper has a tooth: that is actual too",
+     "next": "name both: what the finger finds, what the eye is shown"
+    },
+    {
+     "see": "the drawing without a rule repeats",
+     "means": "the hand likes to fall into a beat",
+     "next": "change length, distance and direction each time"
+    },
+    {
+     "see": "the pleats are not even",
+     "means": "then they drift toward the other box",
+     "next": "mark equal steps with a ruler first"
+    },
+    {
+     "see": "says that there are only two kinds",
+     "means": "two questions, each with two answers",
+     "next": "make a table with two rows and two columns"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "detective-of-surfaces",
+   "can": "detect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the kitchen table, a floor, a cushion"
+     },
+     {
+      "p": "a book cover, a bag, a wall"
+     },
+     {
+      "p": "a shoe, a package, a door"
+     }
+    ]
+   },
+   "materials": "paper | pencil | daylight",
+   "setup": "begin with {p}. add seven more things that are clean and safe to touch",
+   "ask": "first only look: write felt or shown, rule or no rule | then test: finger, and a look along the surface from the side | mark each verdict that changed | choose the most surprising one and write three sentences: what I thought, what I tested, what follows | is there a thing with two textures at once, one felt and one shown?",
+   "watch": [
+    {
+     "see": "all ten are actual",
+     "means": "each thing has a surface to feel; look for a picture on it as well",
+     "next": "look for printed wood, stone, leather or cloth"
+    },
+    {
+     "see": "a print of wood is called wood",
+     "means": "the eye was fooled, as planned",
+     "next": "run a finger across the grain"
+    },
+    {
+     "see": "rough and irregular mean the same in the notes",
+     "means": "two questions became one",
+     "next": "find something rough and even: a file, a mat, a zipper"
+    },
+    {
+     "see": "no verdict changed",
+     "means": "perhaps the guesses were careful",
+     "next": "look for a surface made to deceive: printed stone, fake stitches"
+    }
+   ],
+   "safety": "only clean, cool, dry things that belong to you; no hot stove or lamp, no broken glass, no wires"
+  }
+ ],
+ "left_out": {
+  "words for how things feel": "texture-visual-and-tactile-qualities",
+  "how paint shows fur or brass": "texture-types-and-visual-communication",
+  "marks that bend with a form": "texture-and-form-surface-structure-integration"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Texture_(visual_arts)",
+  "https://en.wikipedia.org/wiki/Elements_of_art"
+ ],
+ "lines": {
+  "kinds": "what would a fingertip find here, and does the surface follow a rule?",
+  "kinds.ar": "the bumps are really there, and they repeat evenly",
+  "kinds.ai": "the surface can really be felt, and nothing repeats evenly",
+  "kinds.ir": "the sheet or screen is smooth; the picture on it repeats evenly",
+  "kinds.ii": "the sheet or screen is smooth; the picture on it has no even repeat",
+  "test.i1": "you may not touch a painting in a museum. how can you find out if its rough paint is real?",
+  "test.i1.why": "from the side real ridges stick out; a rough subject can be painted perfectly flat",
+  "test.i2": "a lamp moves from left to right. the small shadows on the surface do not move at all. what follows?",
+  "test.i2.why": "shadows of real bumps would change sides with the lamp",
+  "test.i3": "which claim is wrong?",
+  "test.i3.why": "texture is the quality of any surface, and smooth is one of its kinds",
+  "test.i4": "a table top is printed with wood grain. your finger glides over it. what is the wood grain here?",
+  "test.i4.why": "the eye sees grain and the finger finds none; what the finger finds is smooth plastic",
+  "test.i5": "what does the finger find on this printed table top?",
+  "test.i5.why": "what is felt is actual, also when it is smooth",
+  "test.i6": "which pair is regular, though one is smooth and one is rough?",
+  "test.i6.why": "checks and ribs repeat evenly; cracks and veins do not",
+  "test.i7": "which test shows whether a texture is regular?",
+  "test.i7.why": "a rule lets you foretell; hardness and maker do not decide",
+  "test.i8": "which example breaks the rule?",
+  "test.i8.why": "scales grow in even rows; the scarf fits the rule, and the beach is not regular",
+  "test.i9": "which example breaks the rule?",
+  "test.i9.why": "the file is rough and even; glass is not rough, so it says nothing about the rule",
+  "test.i10": "a painter lays on paint an eighth of an inch thick, in strokes that follow the bark of a painted tree. which kind is it?",
+  "test.i10.why": "the ridges can be felt, and they also make the eye see bark",
+  "test.i11": "sand is glued on a picture of a beach. what has changed?",
+  "test.i11.why": "real grains are actual texture; before that the beach was only shown",
+  "test.i12": "a blind visitor is given a raised copy of a drawing. what has been turned into what?",
+  "test.i12.why": "what was only shown to the eye can now be felt",
+  "test.i13": "a photo of rough stone is printed on rough paper. which sentence is right?",
+  "test.i13.why": "the roughness of the paper is actual; the stone is implied, and the two need not agree",
+  "test.i14": "which claim about the viewer’s eye is fair?",
+  "test.i14.why": "a rough spot on a smooth wall stands out, and so does a smooth spot on a rough one",
+  "test.i15": "a whole page is filled with the same even dots. a critic asks where to look first. what is the likely trouble?",
+  "test.i15.why": "without a difference there is no first place; that may be just what a wrapping paper wants",
+  "test.i16": "what is wrong with this label in a school show?",
+  "test.i16.why": "a finger would find paper; the fur is implied",
+  "test.i17": "which question decides between actual and implied?",
+  "test.i17.why": "the fingertip decides; the repeat belongs to the other question",
+  "test.i18": "a machine prints the same crack pattern on every tile, and the tiles lie side by side. what is regular here?",
+  "test.i18.why": "inside one tile you cannot foretell the next crack; but each tile repeats the one before",
+  "test.i19": "a rubbing is made: paper on a coin, pencil over it. which kind of texture shows on the paper?",
+  "test.i19.why": "the coin has real bumps; the paper shows them mainly as light and dark",
+  "test.i20": "which word tells about regular or irregular, and not about the feel?",
+  "test.i20.why": "“Repeating” says that there is a rule. “Soft” and “gritty” say what the finger finds.",
+  "test.i21": "two drawings show the same pullover. one uses rows of small V marks, the other wild short strokes. what differs?",
+  "test.i21.why": "both are pencil on paper, so both are implied; the rows repeat, the strokes do not",
+  "test.i22": "which thing has an actual texture that the eye may miss?",
+  "test.i22.why": "the dots can be felt though they hardly show; the other two are seen and not felt",
+  "test.i23": "A doormat has stiff bristles in even rows. Which two words fit?",
+  "test.i23.why": "A finger feels the bristles, and the rows follow a rule.",
+  "test.i24": "A film shows tree bark from very near. What does a finger find on the screen?",
+  "test.i24.why": "The bark is only shown. The screen has a texture of its own, and it is smooth.",
+  "test.i25": "Silk and window glass are both smooth, yet a fingertip can tell them apart. What does this show?",
+  "test.i25.why": "Smooth is a kind of texture, and it comes in many sorts.",
+  "test.i26": "A thick carpet has one bald, smooth spot. Where may the eye go first, and why?",
+  "test.i26.why": "What differs from its surroundings may draw the eye, whether it is rough or smooth.",
+  "test.i27": "A printed stone floor seems to have no rule. How can you find out whether the print repeats?",
+  "test.i27.why": "If the same odd speckle comes back at even steps, there is a rule. Hardness and maker do not decide.",
+  "test.i28": "A photo of a knitted scarf is taken away, and the scarf itself is put there. What changes?",
+  "test.i28.why": "The knitting has the same rule in both. Only now a finger can find it.",
+  "test.i29": "A baker presses a fork into smooth dough, again and again in even rows. What has happened to the dough?",
+  "test.i29.why": "The dents are really there, and they repeat. The smooth dough had a texture too.",
+  "test.i30": "How should this note be mended?",
+  "test.i30.why": "The roughness is shown to the eye. A finger on the photo finds smooth paper."
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "topic": "design-principles-foundations",
+ "learner": "self",
+ "understand": {
+  "four": "four principles as tools: contrast (make different things clearly different), alignment (let edges meet on one line), repetition (same look for same job), proximity (put what belongs together close together)",
+  "jobs": "each answers another question: what stands out? what lies on one line? what is the same? what belongs together?",
+  "against": "they can pull against each other: repetition wants a warning to look like the rest, contrast wants it to stand out; the reader’s task decides",
+  "guide": "they are rules of thumb: broken for a reason is fine, broken by accident confuses",
+  "source": "grouping by nearness has been studied since the early 1900s; much else in design rules is habit and experience",
+  "check": "contrast can be measured, alignment checked with a ruler, repetition by a list, proximity by comparing gaps; whether the page works, readers show"
+ },
+ "can": {
+  "four": {
+   "claim": "recognize",
+   "does": "names the principle that was used"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "chooses between principles for a task and tells reasons from habits"
+  },
+  "fix": {
+   "claim": "transfer",
+   "does": "improves a notice with one principle at a time"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "breaks one principle with a reason and one without"
+  }
+ },
+ "errors": {
+  "names-another-principle": {
+   "looks": "names another of the four",
+   "suggests": "several often work at once",
+   "next": "what was changed: difference, line, sameness or nearness?"
+  },
+  "half-hearted-contrast": {
+   "looks": "makes things almost alike",
+   "suggests": "a small difference looks cautious",
+   "next": "seen from afar, is it still another size?"
+  },
+  "all-four-equally": {
+   "looks": "wants all four in full strength everywhere",
+   "suggests": "they are taught as a list",
+   "next": "which one does this reader need first?"
+  },
+  "rule-as-law": {
+   "looks": "takes a rule of thumb for a law",
+   "suggests": "it has often helped",
+   "next": "what would the reader lose if you broke it?"
+  },
+  "decoration-for-job": {
+   "looks": "takes a principle for decoration",
+   "suggests": "the results are often pretty",
+   "next": "what can the reader do faster?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-four",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "four",
+    "groups": {
+     "c": "contrast",
+     "a": "alignment",
+     "r": "repetition",
+     "p": "proximity"
+    },
+    "items": [
+     {
+      "t": "The one closed room is now black on white; the open ones stay pale.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The title went from 14 to 40 points.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Only the last bus is in bold type.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The danger sign is a triangle among all the round signs.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The dark button now sits on a light ground.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The question is set in large type, the answers in small.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "One word is upright in a line of slanting ones.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The start square is filled, all others are outlined.",
+      "g": "c",
+      "e": {
+       "a": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "All prices now end at the same right edge.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The photo was pushed up until its top met the top of the text.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Labels and boxes begin on one upright line.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The five icons sit with their middles on one level line.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The caption starts exactly below the left edge of its picture.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The page number moved under the outer edge of the text.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The three posters were hung with their lower edges at one height.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Names used to start here and there; now they start in one column.",
+      "g": "a",
+      "e": {
+       "c": "names-another-principle",
+       "r": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Every chapter now opens with the same kind of line.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "All six tips got the light bulb that the first one had.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Each date in the leaflet is written in the same way.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The arrow from page 1 is used on all other pages.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "All five signs in the hall have the same frame now.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Links are underlined on each page, as on the first.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The blue bar at the top is on every sheet of the set.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "Recipes 2 to 9 follow the layout of recipe 1.",
+      "g": "r",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "p": "names-another-principle"
+      }
+     },
+     {
+      "t": "The caption was moved from the foot of the page to its photo.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "A wide gap was put between drinks and desserts.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "Each label was moved close to its own box.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "The phone number was brought next to the name.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "The three helpers’ names moved together, away from the players’.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "The heading left the text above and came down to its own.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "The unit now stands beside its number.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     },
+     {
+      "t": "The map key was moved to the map.",
+      "g": "p",
+      "e": {
+       "c": "names-another-principle",
+       "a": "names-another-principle",
+       "r": "names-another-principle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-comes-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "first",
+    "items": [
+     {
+      "id": "i1",
+      "show": "All warnings in a manual look the same. One of them is about danger to life.",
+      "a": "repetition and contrast",
+      "no": {
+       "alignment and proximity": "names-another-principle",
+       "alignment and repetition": "names-another-principle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On a package all notes look alike, and one of them says that there are nuts inside. Repetition and contrast pull against each other. Which should win?",
+      "a": "contrast, for this one warning",
+      "no": {
+       "repetition, for a rule is a rule": "rule-as-law",
+       "neither: leave the warning out": "all-four-equally"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A title of 13 points above a text of 12 points.",
+      "a": "It looks more like a mistake than like a title.",
+      "no": {
+       "It has too much contrast to the small text.": "half-hearted-contrast",
+       "It breaks the alignment of the whole page.": "names-another-principle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On a page the names start at 2, 2.1, 1.9 and 2 inches from the edge.",
+      "a": "let all of them start at exactly 2 inches",
+      "no": {
+       "move one of them to 3 inches as a contrast": "names-another-principle",
+       "nothing, for a tenth of an inch is lively": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A list of phone numbers. Which principle helps most to compare the last digits?",
+      "a": "alignment",
+      "no": {
+       "contrast": "names-another-principle",
+       "repetition": "names-another-principle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page has 30 facts from four subjects, in one block.",
+      "a": "proximity: make four groups",
+      "no": {
+       "contrast: 30 different colors": "all-four-equally",
+       "repetition: print it twice": "all-four-equally"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sign with one word: STOP.",
+      "a": "proximity",
+      "no": {
+       "contrast": "names-another-principle",
+       "both of them": "all-four-equally"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Good design uses all four principles as strongly as possible.”",
+      "a": "If everything contrasts, then nothing stands out.",
+      "no": {
+       "Four principles are too many to remember.": "all-four-equally",
+       "Strong design is always a bit ugly.": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a poster, one line is slanted across all the straight ones.",
+      "a": "when this line is the news",
+      "no": {
+       "when all the lines are slanted": "half-hearted-contrast",
+       "when nobody can say why it is": "rule-as-law"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The four principles come from different places.",
+      "a": "that things near each other are seen as a group",
+      "no": {
+       "that two typefaces are the best number": "rule-as-law",
+       "that blue is the color of calm firms": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Text in light gray on white, contrast 2.5 to 1. “It looks elegant.”",
+      "a": "the number: normal text needs 4.5 to 1",
+      "no": {
+       "a look at it on the designer’s own screen": "decoration-for-job",
+       "a question to friends: is it elegant?": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rows of a table are so far apart that each number seems to stand alone.",
+      "a": "proximity",
+      "no": {
+       "repetition": "names-another-principle",
+       "contrast": "names-another-principle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Every third heading is green, without a reason.",
+      "a": "repetition",
+      "no": {
+       "proximity": "names-another-principle",
+       "alignment": "names-another-principle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A page read aloud by a program.",
+      "a": "all four",
+      "no": {
+       "only contrast": "names-another-principle",
+       "none of them": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two signs do the same job in one hall. One has a frame, one has none.",
+      "a": "repetition: the same frame for both",
+      "no": {
+       "contrast: a second frame for the first": "names-another-principle",
+       "proximity: hang them on top of each other": "names-another-principle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A recipe: the picture is on page 1, the steps are on page 2.",
+      "a": "proximity",
+      "no": {
+       "repetition": "names-another-principle",
+       "contrast": "names-another-principle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One designer centers each line of a long poem list; the starts jump.",
+      "a": "a fixed edge to come back to",
+      "no": {
+       "the contrast between the lines": "names-another-principle",
+       "the feeling of being special": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“I broke the alignment because rules are there to be broken.”",
+      "a": "What does the reader gain by it?",
+      "no": {
+       "Which rule will you break next?": "rule-as-law",
+       "Who has allowed you to do that?": "rule-as-law"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A page uses size, bold type, red, a frame and an arrow for the same word.",
+      "a": "take away three of the five",
+      "no": {
+       "add a second arrow on the other side": "all-four-equally",
+       "give the other words frames as well": "all-four-equally"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Labels on jars: same size, same place, same type; only the word differs.",
+      "a": "You know where to look on each of the jars.",
+      "no": {
+       "It makes the kitchen look expensive.": "decoration-for-job",
+       "It makes each jar stand out more.": "half-hearted-contrast"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two texts were placed 1 inch apart, and so was everything else on the page.",
+      "a": "nothing about groups",
+      "no": {
+       "that there are two groups": "names-another-principle",
+       "that all is important": "all-four-equally"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A map for color-blind hikers: the easy trail is green, the hard one red, equal lines.",
+      "a": "dashes for one of the two",
+      "no": {
+       "a brighter red for the hard one": "half-hearted-contrast",
+       "the same red for both of them": "names-another-principle"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A museum wall: ten equal frames, and one hangs lower.",
+      "a": "A lone break needs a reason one can see.",
+      "no": {
+       "Ten frames are too many for a wall.": "all-four-equally",
+       "Frames have to be hung by the law.": "rule-as-law"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You have ten minutes to improve a notice.",
+      "a": "ask what the reader needs first",
+      "no": {
+       "use the four principles by the alphabet": "all-four-equally",
+       "choose a more beautiful sheet of paper": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a list of ten bus stops, only the one with an elevator is set in heavy type.",
+      "a": "contrast",
+      "no": {
+       "repetition": "names-another-principle",
+       "alignment": "names-another-principle"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The title has 20 points and the text has 19 points.",
+      "a": "the title at 38 points",
+      "no": {
+       "the title at 21 points": "half-hearted-contrast",
+       "the text at 18 points": "half-hearted-contrast"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "On a menu each price stands far from its dish and close to the next one. Guests name the wrong price.",
+      "a": "proximity",
+      "no": {
+       "contrast": "names-another-principle",
+       "repetition": "names-another-principle"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Twelve drawings of different sizes hang in a row. All their lower edges lie on one level line.",
+      "a": "the common edge",
+      "no": {
+       "the different sizes": "names-another-principle",
+       "the number of drawings": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A timetable looks plain, but riders find their bus in a few seconds.",
+      "a": "They helped readers find something.",
+      "no": {
+       "Nothing, for the page is not pretty.": "decoration-for-job",
+       "Too little: it needs a frame and colors.": "decoration-for-job"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Six tips stand in one even list. Three are for Monday and three for Tuesday, and readers mix them up.",
+      "a": "proximity: two groups with a gap",
+      "no": {
+       "contrast: each tip in another color": "all-four-equally",
+       "all four at once, as strongly as possible": "all-four-equally"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-steps-one-notice",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "garage sale, Saturday 9 to 1, 14 Elm Street, books, toys, tools, rain date Sunday, cash only"
+     },
+     {
+      "x": "choir, Tuesdays 5 to 6, room 3, all voices, no test, bring water, first time May 4"
+     },
+     {
+      "x": "lost: gray cat, one white paw, shy, last seen Monday near the bridge, call 555-0123"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "text: {x}",
+   "ask": "write the text as one block in one size: version 0 | version 1: only proximity: make groups | version 2: also alignment: one left edge | version 3: also repetition: the same look for the same kind of fact | version 4: also contrast: one thing clearly larger | after each version ask somebody, or yourself after a break: When? Where? count the seconds | which step helped most? | read version 4 aloud: does the order help a listener too?",
+   "watch": [
+    {
+     "see": "all steps were done at once",
+     "means": "one sees the goal and runs",
+     "next": "then you do not know what helped; take one back"
+    },
+    {
+     "see": "contrast in five places",
+     "means": "all seemed important",
+     "next": "which one word may be seen first?"
+    },
+    {
+     "see": "the version with groups was the best jump",
+     "means": "often so with many small facts",
+     "next": "try it with a text of only two facts"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "break-it-on-purpose",
+   "can": "break",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "alignment",
+      "x": "a list of eight names"
+     },
+     {
+      "p": "repetition",
+      "x": "a row of six equal labels"
+     },
+     {
+      "p": "proximity",
+      "x": "three pairs of word and picture"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "principle: {p} | page: {x}",
+   "ask": "draw the page so that the principle holds | draw it again and break {p} at one place so that the break says something; write down what | draw it a third time and break {p} by a hair, as if by accident | show the last two without a word and ask: What do you notice? What does it mean? | does the reader find your reason? if not, is the break too small, or is there no reason?",
+   "watch": [
+    {
+     "see": "the reason is “because it looks better”",
+     "means": "taste is allowed, but the reader cannot read it",
+     "next": "what does the broken place say about its content?"
+    },
+    {
+     "see": "nobody notices the hair’s breadth",
+     "means": "good news for small slips",
+     "next": "how large must it be until somebody notices?"
+    },
+    {
+     "see": "everybody reads another meaning into it",
+     "means": "a break calls for a meaning, and not for a certain one",
+     "next": "add a word"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "each principle in depth": "visual-hierarchy-in-design, grid-systems-and-layout, consistency-and-coherence, whitespace-and-breathing-room",
+  "balance, contrast, rhythm in art": "batch 26 and the-seven-design-principles",
+  "other laws of grouping": "batch 27"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/gestalt-proximity/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://en.wikipedia.org/wiki/Gestalt_psychology (summary only)"
+ ],
+ "lines": {
+  "four": "which principle did the change use?",
+  "four.c": "Something was made clearly different from the rest.",
+  "four.a": "Edges or middles were brought onto one line.",
+  "four.r": "The same job got the same look again.",
+  "four.p": "Gaps were changed: near for what belongs together, far for what does not.",
+  "first.i1": "Which two principles pull against each other?",
+  "first.i1.why": "Repetition says: like the other warnings. Contrast says: this one must stand out.",
+  "first.i2": "Decide for the reader.",
+  "first.i2.why": "Overlooking it would be worst; all the others may go on looking alike.",
+  "first.i3": "What is the trouble?",
+  "first.i3.why": "If two things are to differ, let them differ clearly.",
+  "first.i4": "What would you do?",
+  "first.i4.why": "Small jumps look like carelessness and give no meaning.",
+  "first.i5": "Choose for this task.",
+  "first.i5.why": "If the numbers end at one edge, equal places stand below each other.",
+  "first.i6": "Which principle should come first?",
+  "first.i6.why": "The reader first has to see what belongs together.",
+  "first.i7": "Which principle has hardly anything to do here?",
+  "first.i7.why": "With a single word there is nothing to group; but it must stand out from its ground.",
+  "first.i8": "What speaks against it?",
+  "first.i8.why": "Each principle works against a background where it is not used.",
+  "first.i9": "When is this a good break of the rule?",
+  "first.i9.why": "A break that marks the news has a job; without a reason it is an accident.",
+  "first.i10": "Which part has been studied in tests for about a hundred years?",
+  "first.i10.why": "Grouping was a subject of the Gestalt psychologists; the other two are habits.",
+  "first.i11": "Which check settles whether it is strong enough?",
+  "first.i11.why": "Contrast is one of the few things here for which a standard gives a number.",
+  "first.i12": "Which principle was hurt?",
+  "first.i12.why": "What belongs to one table lies too far apart.",
+  "first.i13": "Which principle was hurt?",
+  "first.i13.why": "Same job, other look: readers will search for a meaning in the green.",
+  "first.i14": "Which of the four does the listener get only if words or marks carry it as well?",
+  "first.i14.why": "Size, edges, look and gaps are for the eye; headings, lists and names tell the same to the ear.",
+  "first.i15": "Which principle would you use?",
+  "first.i15.why": "Same job, same look.",
+  "first.i16": "A cook has to turn back and forth. Which principle helps?",
+  "first.i16.why": "What is needed together should stand together.",
+  "first.i17": "What does a reader lose?",
+  "first.i17.why": "With one left edge the eye finds the next line faster; for two lines on a card, centering does no harm.",
+  "first.i18": "What would you ask?",
+  "first.i18.why": "A reason from use can justify it; the wish to break something cannot.",
+  "first.i19": "What would you try?",
+  "first.i19.why": "One or two clear differences do it; the rest is noise around the word.",
+  "first.i20": "What does the repetition do for you in the kitchen?",
+  "first.i20.why": "What stays the same can be ignored; the eye goes to what differs, the word.",
+  "first.i21": "What do the gaps tell the reader?",
+  "first.i21.why": "Only different gaps make groups.",
+  "first.i22": "Which kind of contrast should be added?",
+  "first.i22.why": "A difference in pattern can be seen without telling red from green; add the names too.",
+  "first.i23": "Visitors ask whether it has slipped. What does this show?",
+  "first.i23.why": "If it were clearly lower, or clearly different, people would take it as meant.",
+  "first.i24": "What is a sensible start?",
+  "first.i24.why": "The task tells which of the four helps most.",
+  "first.i25": "Which principle shows it to the reader?",
+  "first.i25.why": "One entry was made clearly different from the other nine.",
+  "first.i26": "Which change gives a clear title?",
+  "first.i26.why": "Twice the size is seen at once; a step of one or two points looks like a slip.",
+  "first.i27": "Which principle was hurt?",
+  "first.i27.why": "What belongs together must be nearer than what does not.",
+  "first.i28": "What holds the row together?",
+  "first.i28.why": "The edges meet on one line. That is alignment.",
+  "first.i29": "What have the principles done here?",
+  "first.i29.why": "The principles serve the reader’s task; a page can be plain and do its job.",
+  "first.i30": "What would you use first?",
+  "first.i30.why": "The reader first has to see which tips belong together."
+ }
+}

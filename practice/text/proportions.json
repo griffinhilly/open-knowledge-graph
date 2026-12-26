@@ -1,0 +1,145 @@
+{
+ "title": "Proportions",
+ "intro": "You are learning when two ratios are equal, and when two amounts grow in step.",
+ "errors": {
+  "mixes-the-order": {
+   "means": "The two sides compare the things in different orders.",
+   "next": "Write the words beside the numbers, such as flour over oats."
+  },
+  "scales-where-it-does-not-fit": {
+   "means": "These amounts do not grow in step, so a proportion does not fit.",
+   "next": "Ask what happens when one of them doubles."
+  },
+  "turns-it-around": {
+   "means": "The question names an order, and this is the reverse.",
+   "next": "Say which of the two is asked for one of the other."
+  },
+  "compares-with-the-wrong-total": {
+   "means": "The parts add up to the whole, and they were mixed up.",
+   "next": "Write part, part and whole side by side."
+  },
+  "thinks-crossing-is-the-meaning": {
+   "means": "A proportion means that two ratios are equal, and cross products only check it.",
+   "next": "Simplify both sides instead."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "the-missing-number": {
+   "title": "The missing number",
+   "about": "This checks that you can solve a proportion."
+  },
+  "map-and-road": {
+   "title": "Map and road",
+   "about": "This checks that you can use a map scale."
+  },
+  "does-it-grow-in-step": {
+   "title": "Does it grow in step?",
+   "about": "This checks that you can set up proportions and see when they do not fit."
+  },
+  "in-step-or-not": {
+   "title": "In step or not?",
+   "materials": "squared paper and a pencil",
+   "setup": "Today’s two amounts:\n{x}.",
+   "say": "1. Guess whether they grow in step.\n2. Make a table with five rows. Start with these: {t}.\n3. Divide the second number by the first in each row. Check: {r}.\n4. Mark the pairs on squared paper. Do they lie on a straight line through (0, 0)? Check: {l}.\n5. If in step, write and solve a proportion with x. If not, say what spoils it. Check: {s}.\n6. Make up one pair of amounts of each kind.",
+   "watch": [
+    {
+     "see": "If you say that both go up, so they are in step:",
+     "means": "Going up is not enough.",
+     "next": "Test whether twice the first gives twice the second."
+    },
+    {
+     "see": "If you take any straight line to mean in step:",
+     "means": "The line must also start at (0, 0).",
+     "next": "Ask what the second amount is at zero."
+    },
+    {
+     "see": "If your right side has the numbers in another order:",
+     "means": "That breaks the proportion.",
+     "next": "Write the two words beside both fractions."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "prop.i1": "Which proportion finds the flour, x? Tap one. Then tap the check mark.",
+  "prop.i1.why": "Flour stands over oats on both sides.",
+  "prop.i2": "Which proportion finds the oranges, x, for 7 glasses? Tap one. Then tap the check mark.",
+  "prop.i2.why": "Oranges stand over glasses on both sides.",
+  "prop.i3": "What do 12 pounds cost at the same price? Tap one. Then tap the check mark.",
+  "prop.i3.why": "Since 12 pounds are 4 times as much, take 4 × 5.",
+  "prop.i4": "What do 20 stamps cost at the same price? Tap one. Then tap the check mark.",
+  "prop.i4.why": "Since 20 is 2.5 times 8, take 2.5 × 6 = 15.",
+  "prop.i5": "How many cups can you make with 9 carrots? Tap one. Then tap the check mark.",
+  "prop.i5.why": "Since 9 is 1.5 times 6, take 1.5 × 4 = 6.",
+  "prop.i6": "How long do 5 shirts take, side by side in the same sun? Tap one. Then tap the check mark.",
+  "prop.i6.why": "They dry at the same time. The time does not grow with the shirts.",
+  "prop.i7": "How old is he when Ana is 8? Tap one. Then tap the check mark.",
+  "prop.i7.why": "He stays 4 years older. Ages grow by adding.",
+  "prop.i8": "How long do 4 equally fast painters need? Tap one. Then tap the check mark.",
+  "prop.i8.why": "Twice as many painters need half the time.",
+  "prop.i9": "Do 10 miles cost twice as much as 5 miles? Tap one. Then tap the check mark.",
+  "prop.i9.why": "The start is paid only once: 4 + 20 = 24 and 4 + 10 = 14.",
+  "prop.i10": "Which size has the same width compared with its height? Tap one. Then tap the check mark.",
+  "prop.i10.why": "Both sides grow 2.5 times: 4 becomes 10 and 6 becomes 15.",
+  "prop.i11": "Which one is a true proportion? Tap one. Then tap the check mark.",
+  "prop.i11.why": "Both sides are 3/4.",
+  "prop.i12": "Which one is no true proportion? Tap one. Then tap the check mark.",
+  "prop.i12.why": "The ratio 4/6 is 2/3, but 9/12 is 3/4.",
+  "prop.i13": "What should stand in place of 9? Tap one. Then tap the check mark.",
+  "prop.i13.why": "Since 6 is 3 times 2, take 3 times 5.",
+  "prop.i14": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i14.why": "Divide by 4: x = 15. Taking 4 away does not undo “times 4”.",
+  "prop.i15": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "prop.i15.why": "Go across: 5 · x = 8 · 15, so x = 24.",
+  "prop.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "prop.i16.why": "Cups over people on the left, so x over 10 on the right.",
+  "prop.i17": "How high is the tree? Tap one. Then tap the check mark.",
+  "prop.i17.why": "The stick is 4/3 of its shadow, and 4/3 of 15 is 20.",
+  "prop.i18": "How long does it take for 180 pages? Tap one. Then tap the check mark.",
+  "prop.i18.why": "Since 180 is 4 times 45, take 4 × 2.",
+  "prop.i19": "How many girls are there? Tap one. Then tap the check mark.",
+  "prop.i19.why": "Girls are 5 of every 8: 5/8 = 25/40.",
+  "prop.i20": "How many cans of white fit? Tap one. Then tap the check mark.",
+  "prop.i20.why": "You have 3 times the blue, so take 3 times the white.",
+  "prop.i21": "Do x and y grow in step? Tap one. Then tap the check mark.",
+  "prop.i21.why": "The ratios 7/2, 14/4 and 35/10 are all 3.5.",
+  "prop.i22": "Do x and y grow in step? Tap one. Then tap the check mark.",
+  "prop.i22.why": "Equal steps are not enough. The ratio must stay the same.",
+  "prop.i23": "Which one must also be true? Tap one. Then tap the check mark.",
+  "prop.i23.why": "Multiply both sides by b and by d.",
+  "prop.i24": "Which one must also be true? Tap one. Then tap the check mark.",
+  "prop.i24.why": "Both ratios are turned around in the same way.",
+  "prop.i25": "What is the better way to say it? Tap one. Then tap the check mark.",
+  "prop.i25.why": "The equal cross products follow from the equal ratios.",
+  "prop.i26": "Which map distance stands for 100 km? Tap one. Then tap the check mark.",
+  "prop.i26.why": "On this map 1 cm stands for 20 km, and 100 ÷ 20 = 5.",
+  "prop.i27": "7 is to 2 as 21 is to what? Tap one. Then tap the check mark.",
+  "prop.i27.why": "Since 21 is 3 times 7, take 3 times 2.",
+  "prop.i28": "How much sugar is in 8 ounces of it? Tap one. Then tap the check mark.",
+  "prop.i28.why": "Each ounce holds 2.5 grams, and 8 × 2.5 = 20.",
+  "prop.i29": "How long do 3 eggs take together in one large pot? Tap one. Then tap the check mark.",
+  "prop.i29.why": "All of them cook at the same time.",
+  "prop.i30": "How tall is it at age 20? Tap one. Then tap the check mark.",
+  "prop.i30.why": "A tree does not grow in step with its age. It is faster in some years and slower in others."
+ }
+}

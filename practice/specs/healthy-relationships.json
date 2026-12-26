@@ -1,0 +1,709 @@
+{
+ "topic": "healthy-relationships",
+ "learner": "self",
+ "understand": {
+  "signs": "in a good relationship, with a friend, in a family or in love, both have room: they may say no, have other friends, disagree, be themselves",
+  "quarrel": "quarrels and bad days belong to it; what counts is whether both can speak and whether it is put right",
+  "control": "control is something else: deciding whom you see, reading your messages, threats, shaming, keeping you away from others",
+  "once": "some things are not a matter of how often: hitting, threats, forced touch are wrong the first time",
+  "jealous": "jealousy is a feeling; it gives nobody the right to control",
+  "family": "you cannot choose your family or simply leave it; grown-ups are responsible for keeping you safe, not you for them",
+  "fault": "whoever is controlled or hurt is not to blame, also if they stayed, went back or love the person",
+  "help": "you may love somebody and still need help against what they do"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells room for both, an ordinary quarrel and control apart"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "finds who is made responsible in a sentence after something went wrong"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "tests whether a rule between two people is fair by swapping them"
+  },
+  "letter": {
+   "claim": "produce",
+   "does": "answers an invented letter without blaming the writer"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-control-for-care": {
+   "looks": "takes control for love or care",
+   "suggests": "it is often called care by the one who does it",
+   "next": "ask: may the other one say no without being punished?"
+  },
+  "takes-a-quarrel-for-harm": {
+   "looks": "takes an ordinary quarrel for something dangerous",
+   "suggests": "may wish that people never quarrel",
+   "next": "ask: can both speak, and does anybody have to be afraid?"
+  },
+  "lets-the-blame-pass": {
+   "looks": "does not notice that the blame has been moved to the other one",
+   "suggests": "it is often hidden behind “but”",
+   "next": "cross out everything after “but” and look again"
+  },
+  "misses-the-threat": {
+   "looks": "does not notice the pressure in the sentence",
+   "suggests": "it may sound sad or loving",
+   "next": "ask: what happens, according to this sentence, if the answer is no?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "room-quarrel-or-control",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "f": "both have room",
+     "q": "an ordinary quarrel or a bad day",
+     "c": "control or harm"
+    },
+    "items": [
+     {
+      "t": "Ada goes to chess, Finn to swimming; they meet on Sunday.",
+      "g": "f"
+     },
+     {
+      "t": "“I would rather not,” says Kwame, and Ida says: “All right.”",
+      "g": "f"
+     },
+     {
+      "t": "They vote for different films and laugh about it.",
+      "g": "f"
+     },
+     {
+      "t": "Marta has a secret, and Sofia does not press her.",
+      "g": "f"
+     },
+     {
+      "t": "Finn’s friends are not Ada’s friends, and that is fine.",
+      "g": "f"
+     },
+     {
+      "t": "Ida tells Kwame what bothered her; he listens to the end.",
+      "g": "f"
+     },
+     {
+      "t": "Theo is glad about Marta’s prize, though he lost.",
+      "g": "f"
+     },
+     {
+      "t": "They take turns choosing where to eat.",
+      "g": "f"
+     },
+     {
+      "t": "Sofia wants to walk home alone today, and she does.",
+      "g": "f"
+     },
+     {
+      "t": "Ruben says: “I changed my mind.” Nobody makes a face.",
+      "g": "f"
+     },
+     {
+      "t": "Her grandmother knocks before she comes in.",
+      "g": "f"
+     },
+     {
+      "t": "Two friends pray in different ways and eat together.",
+      "g": "f"
+     },
+     {
+      "t": "Ada is cross because Finn was half an hour late.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Both talk at once, get loud, and stop when one says: “Break.”",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Ida forgot Kwame’s birthday, and he is hurt.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Marta snaps at Sofia, and says sorry in the evening.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "They cannot agree who gets the window seat.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Theo is in a bad mood and hardly says a word all day.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Ruben calls the joke stupid, and Theo sulks for an hour.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Two sisters quarrel about whose turn it is to do the dishes.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Finn is jealous of Ada’s new friend and tells her so, a bit grumpily.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "After the quarrel Kwame sulks for two days, then they talk.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "They argue about politics, and nobody gives in.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      }
+     },
+     {
+      "t": "Mother says no to the late film; Sofia is furious.",
+      "g": "q",
+      "e": {
+       "c": "takes-a-quarrel-for-harm"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "He wants her password to prove that she loves him.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "She may have no other friends beside him.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "He decides what Ida puts on.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "She hides his phone whenever he wants to go home.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "He says that he will hurt himself if she leaves.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "She hits him and says that a boy should not tell.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "He reads all her messages at night.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "She tells everybody his secret because he said no.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "His father calls him worthless every evening.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He holds the door shut until she gives in.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     },
+     {
+      "t": "She threatens to tell the school that he is gay.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He writes forty times an hour until she answers.",
+      "g": "c",
+      "e": {
+       "f": "takes-control-for-care",
+       "q": "takes-control-for-care"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-carries-the-blame",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "say",
+    "groups": {
+     "o": "owns what they did",
+     "b": "moves the blame to the other one",
+     "p": "presses with fear or guilt"
+    },
+    "items": [
+     {
+      "t": "“I read your diary. That was wrong.”",
+      "g": "o"
+     },
+     {
+      "t": "“I shouted at you. You did not deserve that.”",
+      "g": "o"
+     },
+     {
+      "t": "“I told Ben your secret, and I cannot take it back.”",
+      "g": "o"
+     },
+     {
+      "t": "“I was late, and you stood there in the rain.”",
+      "g": "o"
+     },
+     {
+      "t": "“I made fun of your accent. I will not do it again.”",
+      "g": "o"
+     },
+     {
+      "t": "“I broke it. I will pay for it from my money.”",
+      "g": "o"
+     },
+     {
+      "t": "“I did not listen to you. Please tell me once more.”",
+      "g": "o"
+     },
+     {
+      "t": "“I was angry, and still I should not have pushed you.”",
+      "g": "o",
+      "w": "w1"
+     },
+     {
+      "t": "“You need not forgive me. I only want to say what I did.”",
+      "g": "o"
+     },
+     {
+      "t": "“That was my mistake, not yours.”",
+      "g": "o"
+     },
+     {
+      "t": "“I left you out of the group. I did it on purpose.”",
+      "g": "o"
+     },
+     {
+      "t": "“If you were not so slow, I would not have shouted.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“You just cannot take a joke.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“Sorry that you feel that way.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“You made me do it.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“I am sorry, but you started it.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“Everybody else thought it was funny. Only you did not.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“You know what I am like. Why did you say it, then?”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“That never happened. You imagine things.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“With your behavior, no wonder I hit the wall.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“If you had answered, I would not have had to look at your phone.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“You are too sensitive. It was not that bad.”",
+      "g": "b",
+      "e": {
+       "o": "lets-the-blame-pass"
+      }
+     },
+     {
+      "t": "“If you tell anybody, we are done.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“After all that I have done for you, you owe me this.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“Go, then. But you will see what happens.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“If you loved me, you would send it.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Leave me, and I will never eat again.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Say yes, or I show the others your messages.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“You go out today, and I do not know what I will do.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“You will never find anybody else who puts up with you.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“Good friends do not go home now.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“One word to your mother, and your dog is gone.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     },
+     {
+      "t": "“Choose: them or me.”",
+      "g": "p",
+      "e": {
+       "o": "misses-the-threat",
+       "b": "misses-the-threat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap-the-two",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Finn may go out with friends. Ada has to ask Finn first.",
+      "a": "swapped, Finn would have to ask Ada; if that seems absurd to him, the rule was not fair before either"
+     },
+     {
+      "s": "Two friends agree: whoever is late writes a message.",
+      "a": "swapped, nothing changes; it holds for both"
+     },
+     {
+      "s": "A father wants to know where his son, 12, is in the evening. The son does not know where his father is.",
+      "a": "swapped, it does not work, and still it can be fair: the father is responsible for the son; but the same father may not hit, shame or lock in, and no swap makes that right"
+     },
+     {
+      "s": "Ida reads Kwame’s messages. She says: “You may read mine too.”",
+      "a": "swapped, it is the same, and still not free: a fair rule also needs two people who may say no"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {s}",
+   "ask": "swap the two and read it again | what sounds strange now? | is the rule fair? is it also free: may each say no without being punished? | one answer: {a} | write the rule so that both could agree to it, or cross it out | last: where does the swapping test fail?",
+   "watch": [
+    {
+     "see": "you say: “Equal is not the same as free”",
+     "means": "that is the hardest point here",
+     "next": "find a rule that is equal and still bad for both"
+    },
+    {
+     "see": "you find a rule unfair only when it hits the person you like",
+     "means": "everybody does that at first, and the swap shows it",
+     "next": "swap once more with two names that you do not know"
+    },
+    {
+     "see": "you think: “In my family it is not like that”",
+     "means": "families have different rules; no harm in that as long as nobody is hurt or afraid",
+     "next": "talk it over with somebody you trust if you like"
+    },
+    {
+     "see": "one of the cases is like yours, and you are afraid",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented cases; you need not judge your own friends or family here"
+  },
+  {
+   "id": "answer-a-letter-about-two",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“My friend is nice when we are alone. In front of others she makes fun of me. Am I too sensitive?” (12)",
+      "f": "no; it hurts, so it counts; you may tell her, and you may spend time with others; a friend can change, and you need not wait for it"
+     },
+     {
+      "l": "“My boyfriend wants my password. He says couples have no secrets.” (15)",
+      "f": "a password belongs to one person; love needs no proof; whoever checks and forbids is controlling; a partner who hurts, threatens or controls: love is respect, call 1-866-331-9474 or text LOVEIS to 22522"
+     },
+     {
+      "l": "“My stepfather yells and throws things. Afterward he cries, and I comfort him.” (13)",
+      "f": "you are not responsible for his feelings; it is not your fault; a grown-up outside has to know; Childhelp 1-800-422-4453, call day or night, or text GO; danger now: 911"
+     },
+     {
+      "l": "“I ended it, and now she writes that she cannot go on living.” (14)",
+      "f": "you are not to blame, and you need not go back; tell a grown-up now; call or text 988 for advice; 911 if she is in danger now"
+     },
+     {
+      "l": "“A boy from my team and I are together. Somebody says he will tell my parents.” (14)",
+      "f": "that is a threat and wrong; whom you tell is your decision; a school counselor or another grown-up you trust can help; you did nothing wrong"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented letter: {l}",
+   "ask": "answer in five sentences: I am glad that you write; it is not your fault; one fact; one step; who can help | facts you may use: {f} | cross out “just”, “why do you not” and “you should have” | read it with the eyes of the letter writer: could they do the step this week? | last: what may only a grown-up do here?",
+   "watch": [
+    {
+     "see": "your answer has one small step and one person to go to",
+     "means": "that can be done, even with fear",
+     "next": "write the first sentence that the letter writer could say to that person"
+    },
+    {
+     "see": "you wrote: “Just leave”",
+     "means": "leaving can be hard, and sometimes dangerous without help",
+     "next": "put “tell somebody who can help you” in front of it"
+    },
+    {
+     "see": "you wrote that the other one is a bad person",
+     "means": "perhaps; but then the letter writer has to defend them",
+     "next": "write about what was done"
+    },
+    {
+     "see": "one of the letters could be yours",
+     "means": "many people have written the same",
+     "next": "a partner hurts or controls you: a partner who hurts, threatens or controls: love is respect, call 1-866-331-9474 or text LOVEIS to 22522 | tell a grown-up you trust too"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented letters | never go alone to talk with somebody who has hurt or threatened you"
+  }
+ ],
+ "left_out": {
+  "saying what you want": "communication-skills-assertive has it",
+  "consent": "understanding-consent has it",
+  "listing what you will not accept from people": "left out: a child cannot refuse a family"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/teens/articles/healthy-relationship.html",
+  "https://www.nemours.org/kidshealth/teens/articles/abuse.html",
+  "https://www.cdc.gov/intimate-partner-violence/about/about-teen-dating-violence.html",
+  "https://www.loveisrespect.org/",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "tell": "two invented people. what does this show most?",
+  "tell.f": "each may say no, be different or have a life of their own",
+  "tell.q": "it may hurt, but both can speak and nobody has to be afraid; it can be talked over",
+  "tell.c": "one decides over the other or makes them afraid; that is not all right the first time either; tell a grown-up you trust",
+  "tell.w1": "it may hurt, but both can speak and nobody has to be afraid; it can be talked over | a feeling told openly is not control",
+  "tell.w2": "it may hurt, but both can speak and nobody has to be afraid; it can be talked over | a parent may set limits; it is not control in the bad sense",
+  "tell.w3": "one decides over the other or makes them afraid; that is not all right the first time either; tell a grown-up you trust | it is meant to hold her; she tells a grown-up and calls or texts 988; she is not to blame",
+  "tell.w4": "one decides over the other or makes them afraid; that is not all right the first time either; tell a grown-up you trust | boys may tell too, and nobody may hit",
+  "tell.w5": "one decides over the other or makes them afraid; that is not all right the first time either; tell a grown-up you trust | that has to stop; it is not the boy’s fault",
+  "tell.w6": "one decides over the other or makes them afraid; that is not all right the first time either; tell a grown-up you trust | whom he tells is his decision alone",
+  "say": "after something went wrong, an invented person says this. what does the sentence do?",
+  "say.o": "the person names their own act and puts nothing on the other one",
+  "say.b": "the act of the speaker disappears behind something that the other one is or did",
+  "say.p": "the sentence shows what will happen if the other one does not give in; that is pressure, and nobody has to give in to it",
+  "say.w1": "the person names their own act and puts nothing on the other one | the anger is named, but not used as an excuse",
+  "say.w2": "the act of the speaker disappears behind something that the other one is or did | it sounds like a sorry; the act is missing",
+  "say.w3": "the act of the speaker disappears behind something that the other one is or did | making somebody doubt their own memory is a way to control them",
+  "say.w4": "the sentence shows what will happen if the other one does not give in; that is pressure, and nobody has to give in to it | send nothing; whoever asks like this is in the wrong",
+  "say.w5": "the sentence shows what will happen if the other one does not give in; that is pressure, and nobody has to give in to it | this is too heavy for one person; tell a grown-up; 988 gives advice, by call or text"
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "title": "Area of circles",
+ "intro": "You are learning how much flat surface a circle covers, and how that differs from the way around it.",
+ "errors": {
+  "doubles-instead-of-squaring": {
+   "means": "The small 2 means the radius times itself, not times two.",
+   "next": "Write 5 × 5 where you see 5²."
+  },
+  "forgets-the-square": {
+   "means": "An area needs the radius times the radius.",
+   "next": "Write the radius twice before you use pi."
+  },
+  "squares-pi-too": {
+   "means": "The small 2 belongs to r alone.",
+   "next": "Work out r × r first, then multiply by pi."
+  },
+  "grows-by-the-same-factor": {
+   "means": "The way around grows like the radius, but the area grows faster.",
+   "next": "Draw a square with side 1 and one with side 2."
+  },
+  "forgets-to-take-half": {
+   "means": "The figure is only a part of a circle.",
+   "next": "Find which part of the circle is there."
+  },
+  "adds-the-whole-to-the-part": {
+   "means": "A part that is cut away must be taken off, not added.",
+   "next": "Shade what is left."
+  },
+  "subtracts-the-radii-first": {
+   "means": "The area 5² − 3² is not the same as 2².",
+   "next": "Work out both areas first, then subtract."
+  },
+  "mixes-length-and-area-units": {
+   "means": "A length unit was used for an area, which counts squares.",
+   "next": "Use square units for surface, plain units for the way around."
+  },
+  "takes-an-estimate-for-the-value": {
+   "means": "The number 3.14 is only an approximation of pi.",
+   "next": "Write π, or say “about”."
+  },
+  "stops-at-the-square-of-the-radius": {
+   "means": "You found the radius times itself, so one step is missing.",
+   "next": "Ask which number times itself gives it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "area-or-way-around": {
+   "title": "Area or around?",
+   "about": "This checks that you can find a circle’s area and the way around it."
+  },
+  "pizzas-ponds-and-rings": {
+   "title": "Pizzas, ponds, rings",
+   "about": "This checks that you can use circle areas and find slips."
+  },
+  "squares-and-wedges": {
+   "title": "Squares and wedges",
+   "materials": "squared paper, a pencil, scissors with round tips and something round, such as {x}",
+   "setup": "Draw around the thing on squared paper. Cut out a second copy and fold it twice to find the center.\nMeasure the radius in boxes.",
+   "say": "1. Guess how many squares with the radius as side would cover the circle.\n2. Count the boxes inside, two half boxes as one.\n3. Divide your count by radius × radius. Between 3 and 3.3 is good.\n4. Cut the circle into 8 wedges. Lay them side by side, points up and down in turn.\n5. The shape is nearly a parallelogram. Say its height and length.\n6. Write height × length. Where does pi come in?\n7. What would 100 wedges change?",
+   "watch": [
+    {
+     "see": "If your number is below 1:",
+     "means": "The distance across was used as the side of the square.",
+     "next": "Measure from the center to the edge."
+    },
+    {
+     "see": "If your number is between 2 and 3:",
+     "means": "Some boxes at the edge were left out.",
+     "next": "Count a box as one when at least half is inside."
+    },
+    {
+     "see": "If the wedges make a wavy edge:",
+     "means": "That is right with only 8 wedges.",
+     "next": "Picture thinner wedges, which make flatter waves."
+    },
+    {
+     "see": "If you take the whole way around as the length:",
+     "means": "Half of the circle’s edge lies on top and half below.",
+     "next": "Color the edge of the circle before you cut."
+    }
+   ],
+   "safety": "Use a cold, empty, unbroken thing. Cut with round-tipped scissors while you sit at a table."
+  },
+  "one-size-larger": {
+   "title": "One size larger",
+   "materials": "paper, a pencil and a calculator if you like",
+   "setup": "A made-up menu for {x}:\nSmall: {s} inches across, {a} dollars.\nLarge: {l} inches across, {b} dollars.",
+   "say": "1. Guess which one is the better deal.\n2. Work out both areas and keep pi.\n3. How many times the small area is the large one? Check: {t}.\n4. How many times the small price is the large price?\n5. Which gives more for each dollar? Check: {r}.\n6. What price for the large one would make both equally good? Check: {e}.\n7. Explain in two sentences why the distances across can mislead people.",
+   "watch": [
+    {
+     "see": "If you compared the inches and not the areas:",
+     "means": "A length grows one way, but an area grows two ways.",
+     "next": "Multiply each radius by itself first."
+    },
+    {
+     "see": "If you put in 3.14 and got long numbers:",
+     "means": "That is right, but pi is in both areas.",
+     "next": "Leave pi out of the comparison, since it cancels."
+    },
+    {
+     "see": "If your answer is that it depends on how hungry you are:",
+     "means": "That matters for buying, but it is another question.",
+     "next": "Now answer only how much you get for each dollar."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "circ.i1": "About how large is the top? Tap one. Then tap the check mark.",
+  "circ.i1.why": "The radius is 1 meter, so 3.14 × 1 × 1 is about 3.14.",
+  "circ.i2": "About how large is its surface? Tap one. Then tap the check mark.",
+  "circ.i2.why": "With the radius 10 you get about 3.14 × 10 × 10 = 314.",
+  "circ.i3": "What is its exact area, in square inches? Tap one. Then tap the check mark.",
+  "circ.i3.why": "The radius is 6 inches, and 6 × 6 = 36.",
+  "circ.i4": "How many small ones have the same area as the large one? Tap one. Then tap the check mark.",
+  "circ.i4.why": "The radii are 4 and 8, so the areas are 16π and 64π.",
+  "circ.i5": "Which one gives more pizza for each dollar? Tap one. Then tap the check mark.",
+  "circ.i5.why": "The areas are 25π and 49π, giving about 3.1π and 4.1π for each dollar.",
+  "circ.i6": "What happens to the area? Tap one. Then tap the check mark.",
+  "circ.i6.why": "The circle gets 3 times as long and 3 times as wide: 3 × 3.",
+  "circ.i7": "What happens to the area? Tap one. Then tap the check mark.",
+  "circ.i7.why": "Half times half is a fourth.",
+  "circ.i8": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i8.why": "The number that fits is 7, since 7 × 7 = 49.",
+  "circ.i9": "How far is it across? Tap one. Then tap the check mark.",
+  "circ.i9.why": "Since 10 × 10 = 100, the radius is 10, and across is twice that.",
+  "circ.i10": "What is its area, in square inches? Tap one. Then tap the check mark.",
+  "circ.i10.why": "The way around is pi times the distance across, so the radius is 6.",
+  "circ.i11": "What is its exact area, in square feet? Tap one. Then tap the check mark.",
+  "circ.i11.why": "The radius is 2, so the full circle would be 4π, and half is 2π.",
+  "circ.i12": "What is its exact area, in square centimeters? Tap one. Then tap the check mark.",
+  "circ.i12.why": "The full circle would be 36π. A fourth of it is 9π.",
+  "circ.i13": "What is the exact area of the path, in square meters? Tap one. Then tap the check mark.",
+  "circ.i13.why": "Take the pool from the whole: 25π − 9π = 16π.",
+  "circ.i14": "What is left, in square inches? Tap one. Then tap the check mark.",
+  "circ.i14.why": "Take the hole from the plate: 16π − 1π = 15π.",
+  "circ.i15": "About how much of the square lies outside the circle? Tap one. Then tap the check mark.",
+  "circ.i15.why": "The square has 100 and the circle about 3.14 × 5 × 5 = 78.5.",
+  "circ.i16": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "circ.i16.why": "The value of 5² is 5 × 5 = 25, not 10.",
+  "circ.i17": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "circ.i17.why": "The rule needs the radius. Half of 6 is 3, so A = 9π.",
+  "circ.i18": "What went wrong? Tap one. Then tap the check mark.",
+  "circ.i18.why": "Only the radius is multiplied by itself: 3.14 × 9 is about 28.26.",
+  "circ.i19": "Who may say “exactly”? Tap one. Then tap the check mark.",
+  "circ.i19.why": "Her answer keeps π, while 78.5 comes from 3.14, only close to pi.",
+  "circ.i20": "Which circle has the area 64π? Tap one. Then tap the check mark.",
+  "circ.i20.why": "Since 8 × 8 = 64, the radius is 8 and the distance across is 16.",
+  "circ.i21": "Which one needs the area? Tap one. Then tap the check mark.",
+  "circ.i21.why": "Seed covers a surface. A fence follows a line.",
+  "circ.i22": "What happens to the fence and to the grass? Tap one. Then tap the check mark.",
+  "circ.i22.why": "A length doubles. A surface grows in two directions.",
+  "circ.i23": "How many bags do you need for a radius of 15 meters? Tap one. Then tap the check mark.",
+  "circ.i23.why": "Three times the radius, so 3 × 3 times the area.",
+  "circ.i24": "About how large is the wet circle? Tap one. Then tap the check mark.",
+  "circ.i24.why": "The radius is 4, so the area is about 3.14 × 4 × 4.",
+  "circ.i25": "How many such squares have the same area as the circle? Tap one. Then tap the check mark.",
+  "circ.i25.why": "The rule says it: the area is pi times that square.",
+  "circ.i26": "What does that show about the area of the circle? Tap one. Then tap the check mark.",
+  "circ.i26.why": "The circle fits inside, and the corners stay empty.",
+  "circ.i27": "Which one has the longer way around? Tap one. Then tap the check mark.",
+  "circ.i27.why": "The square needs 24 inches around, the circle only about 21.3.",
+  "circ.i28": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i28.why": "The full circle has 16π, and 4 × 4 = 16.",
+  "circ.i29": "What must he find before he can work out the area? Tap one. Then tap the check mark.",
+  "circ.i29.why": "First 157 ÷ 3.14 is about 50 cm across, so the radius is 25 cm.",
+  "circ.i30": "What is wrong? Tap one. Then tap the check mark.",
+  "circ.i30.why": "The numbers agree by chance. One counts squares, the other a length."
+ }
+}

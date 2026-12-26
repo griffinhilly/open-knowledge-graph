@@ -1,0 +1,873 @@
+{
+ "topic": "justice-and-fairness",
+ "learner": "self",
+ "understand": {
+  "justice": "giving each person what he or she is due; an old Roman law book puts it so",
+  "measures": "equal shares, need, desert (effort or merit), or what was agreed on and fairly come by; each has a strong case",
+  "distribute": "distributive justice: who gets what and who carries what",
+  "procedure": "procedural justice: was the way of deciding fair? the same rules for all, everybody heard, nobody judges his own case",
+  "repair": "corrective justice: a wrong is made good",
+  "apart": "a fair way can lead to shares that seem unfair, and a good result can come about in an unfair way",
+  "thinkers": "Aristotle: the best flutes to the best players; John Rawls: choose the rules without knowing your place, and allow inequality only if it helps those who have least; Robert Nozick: what is fairly come by and freely given is just, whatever the pattern"
+ },
+ "can": {
+  "measure": {
+   "claim": "recognize",
+   "does": "tells which measure of a fair share is used"
+  },
+  "complaint": {
+   "claim": "explain",
+   "does": "finds what a complaint is about: the way, the share or the missing repair"
+  },
+  "veil": {
+   "claim": "produce",
+   "does": "writes a rule without knowing his or her own place"
+  },
+  "flute": {
+   "claim": "transfer",
+   "does": "argues for three measures in one new case"
+  }
+ },
+ "errors": {
+  "takes-another-measure": {
+   "looks": "names another measure",
+   "suggests": "may go by whether the share seems fair",
+   "next": "ask what the speaker points to: heads, needs, deeds, or how it came about"
+  },
+  "share-for-way": {
+   "looks": "mixes up a complaint about the way and one about the share",
+   "suggests": "may see only that somebody is unhappy",
+   "next": "ask: would the complaint go away if the decision were made again by a fair way?"
+  },
+  "repair-overlooked": {
+   "looks": "misses that a wrong was done and not made good",
+   "suggests": "a bad decision, a bad share and a wrong never made good can all sound like “unfair”",
+   "next": "ask: did somebody do harm or cheat before, and is the complaint that it was never put right?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-measure-of-fair",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "measure",
+    "groups": {
+     "e": "equality: the same for each",
+     "n": "need: more for those who lack more",
+     "d": "desert: by effort or achievement",
+     "h": "entitlement: by how one came to have it"
+    },
+    "items": [
+     {
+      "t": "Twelve pieces, six people, two each. Done.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "One person, one vote, for the professor and for the fisherman.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Everybody gets ten minutes at the microphone, and that is it.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The aunt left forty coins to four children. “Ten and ten and ten and ten.”",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "“We are all members, so we all pay the same fee.”",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Each table gets one lamp, whoever sits there.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "No one's share is larger than anybody else's, and that is the whole idea.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Split the night watch into five parts of the same length for the five of us.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Hand out the tickets one to a head until there are none left.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Whether you came early or late, sang well or badly: the cake is cut into even parts.",
+      "g": "e",
+      "e": {
+       "n": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Lea has no coat, and it is winter. The coat goes to Lea.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The hikers give the last water to the one who is about to faint.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Extra lessons go to those who cannot follow yet.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The house with the hole in its roof is first on the list for boards.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "He is the only one who cannot walk far, so the parking space by the door is his.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "“Who has eaten nothing today? You first.”",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The library lends its three laptops to people who have no computer at home.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "A small garden and a thirsty one, a big garden and a wet one: the water goes to the thirsty one.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The fund pays more to families with a sick child, since they have more to pay for.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Two blankets for the one by the broken window, one for each of the others.",
+      "g": "n",
+      "e": {
+       "e": "takes-another-measure",
+       "d": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Rita painted four walls and Tom one. Rita gets four fifths of the pay.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The medal goes to the fastest. She ran as if it were her last race.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Whoever has practiced hardest plays the solo.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "“She stayed until the last chair was stacked. The free ticket is hers.”",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Of all the poems, his is the best. So the prize is his.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The hen asked who would help to bake. Those who did not help get no bread.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Higher marks for better answers, and for nothing else.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The crew that saved the ship gets a bonus. The crew that slept does not.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Give the best flute to the one who plays best, says Aristotle.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Nobody else has done so much for this club. That is why the hall gets her name.",
+      "g": "d",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "h": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Grandmother gave the watch to Ali. So Ali is the owner, though Ben would like one just as much.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "They all bought a ticket of their own free will, and Kim's number was drawn.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "“We shook hands on twenty dollars for the job. So twenty it is, easy or hard.”",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "He bought the field from a man who had bought it fairly. That others have none does not matter.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "First come, first served was the rule. Jan was there at six.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The fans each chose to pay the singer five dollars. Now she is rich, and nobody was wronged.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "Whoever finds a shell on the free beach may keep it. Mia found it.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "In her will she left the boat to the harbor master. Her cousins may be surprised.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "The partners had fixed the shares in writing: one third, two thirds.",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     },
+     {
+      "t": "“How much each one has is not the question. The question is whether anybody took it from someone.”",
+      "g": "h",
+      "e": {
+       "e": "takes-another-measure",
+       "n": "takes-another-measure",
+       "d": "takes-another-measure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-complaint-about",
+   "can": "complaint",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "complaint",
+    "groups": {
+     "w": "the way it was decided (procedural justice)",
+     "s": "the shares that came out (distributive justice)",
+     "r": "a wrong that was not made good (corrective justice)"
+    },
+    "items": [
+     {
+      "t": "One judge of the cake contest is a sister of the baker who won.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "“I might even have lost. But nobody let me speak!”",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "They changed the rules in the second half.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Ida drew the lots with her eyes open.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Some were asked three questions, others only one, and nobody can say why.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The date of the vote was told to one side and not to the other.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "“Who gets the room is all the same to me. I mind that it was settled behind a closed door.”",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "My form was thrown out unread, because it was filled in with green ink.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "He was the referee, and last year he had played for one of the teams.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "It may well be the right winner. All the same, half of the votes were never counted.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "One of them got to see the questions the day before.",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "“You heard her story, and then you decided. You never asked for mine.”",
+      "g": "w",
+      "e": {
+       "s": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The lots were drawn quite properly. But now the family with nine children has the smallest flat.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "All kept to the rules. In the end two people own the whole island and the rest own nothing.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The vote was clean, and still: why does the north get ten doctors and the south one?",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Each of the three does the same job, and one of them earns twice as much.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "“I do not doubt the drawing. I only say that the one who is cold should have the stove.”",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The clever and the lucky have more each year, though nobody cheats.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "In this house the girls carry all the water and the boys all the keys.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "No trick was used. But the oldest carry the heaviest boxes.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Eight swings for the rich quarter, none for ours.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The machine gives every shop the same amount. The small one needs far less, the hospital shop far more.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "He works forty hours, and his brother works none. Each gets a plate of the same soup. Is that right?",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Nobody did anything wrong, and yet one side of the valley has all the shade.",
+      "g": "s",
+      "e": {
+       "w": "share-for-way",
+       "r": "repair-overlooked"
+      }
+     },
+     {
+      "t": "He sold her a lame horse as a sound one. She wants her money back.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Paul broke the window, and Mrs. Roy has paid for the new one herself.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The town took the family's land a hundred years ago and has never given anything for it.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "“You said in front of everyone that I had stolen it. Say in front of everyone that it was not so.”",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Her bike was crushed by the truck. The driver shrugs.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "It has come out that Lee sat out five games for something he had not done. Nobody has said a word to him.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The firm used his drawing without asking. He asks for his due.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "They found out who had let the goats into the garden. The beds are still bare.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "For ten years the scale in the shop was wrong. The customers want to know who will make up for it.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "The mask was carried off by soldiers. The village asks for it back.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "Nia worked the whole month and was cheated of a week's pay.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     },
+     {
+      "t": "He owned up to the damage, and that was all he did.",
+      "g": "r",
+      "e": {
+       "w": "repair-overlooked",
+       "s": "repair-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rules-without-a-name-tag",
+   "can": "veil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "An island has one well. Water is short in July.",
+      "x": "the farmer needs more, the old man cannot carry it, the family has five children, the guest has no pail"
+     },
+     {
+      "p": "A ship has four cabins, and one of them has a window.",
+      "x": "if only the strongest choose, you may be the weakest; if they take turns, who starts?"
+     },
+     {
+      "p": "A band earned a thousand dollars for one night.",
+      "x": "the singer drew the crowd, the driver drove all night, one was ill, one wrote the songs long ago"
+     },
+     {
+      "p": "A school has one music room and forty people who want it.",
+      "x": "beginners need it most, the best bring the prizes, some can only come at noon"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up place needs a rule: {p}",
+   "ask": "write four people who live there, very different from one another | write the rule without knowing which of the four you will be | then draw one of them by lot: could you live with the rule? | go through the other three | mend the rule until you could be any of them | one trap: {x} | compare: would your rule allow some to have more than others? for what reason?",
+   "watch": [
+    {
+     "see": "your rule fits the person whom you like best",
+     "means": "you knew who you were",
+     "next": "let the lot decide, and read the rule again"
+    },
+    {
+     "see": "everybody gets exactly the same",
+     "means": "a strong rule; ask whether the same is worth the same to all",
+     "next": "look at the person with the greatest need"
+    },
+    {
+     "see": "some get more than others",
+     "means": "John Rawls allowed that if it also helps those who have least",
+     "next": "write whom the extra helps, and how"
+    },
+    {
+     "see": "you want to ask how the things came to be there",
+     "means": "Robert Nozick would ask that too",
+     "next": "add one sentence: who made it, and what was agreed?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-flute-three-claims",
+   "can": "flute",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a flute. Ada plays it best, Bo made it with his own hands, Cem owns nothing else to play with"
+     },
+     {
+      "t": "a seat on the trip. Dina has never been away, Emre raised the most money for the trip, Fay was first on the list"
+     },
+     {
+      "t": "a garden bed. Gus grows food for his family, Hana has weeded it for a year, Ivo was promised it by the last gardener"
+     },
+     {
+      "t": "a grown apple tree. Jo planted it, Kim lives next to it and has no other fruit, Lou bought the land it stands on"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "there is only one: {t}",
+   "ask": "three people speak, each for one measure of fairness | let each give the best case in three sentences | no one is lazy, greedy or lying | then ask of each measure: what would go wrong if it were used for everything? | say which measure you find best here, and in which other case you would take another one",
+   "watch": [
+    {
+     "see": "one of the three has no good words",
+     "means": "then you have already decided",
+     "next": "write that part again as a lawyer for this person"
+    },
+    {
+     "see": "you want to cut the thing in half",
+     "means": "often a good way, but here it does not work",
+     "next": "think of turns, of sharing the use, or of giving something in return"
+    },
+    {
+     "see": "you would choose by lot",
+     "means": "a lot treats all claims as equal",
+     "next": "ask whether they are"
+    },
+    {
+     "see": "you choose need here and merit there",
+     "means": "most people use more than one measure",
+     "next": "finish the sentence: “I go by need when ...”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who has the right idea of justice": "never scored",
+  "taxes and parties": "left out; the lesson names the thinkers' ideas only",
+  "organs, medicine": "the old page's cases left out",
+  "punishment": "not here"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/justice/",
+  "https://plato.stanford.edu/entries/justice-distributive/",
+  "https://plato.stanford.edu/entries/rawls/",
+  "https://plato.stanford.edu/entries/nozick-political/",
+  "https://plato.stanford.edu/entries/aristotle-ethics/"
+ ],
+ "lines": {
+  "measure": "which measure of a fair share is used?",
+  "measure.e": "the speaker gives the same to each and looks at nothing else",
+  "measure.n": "it looks at what somebody is missing",
+  "measure.d": "it looks at what somebody has done",
+  "measure.h": "the speaker looks at how somebody came to have it: a find, a deal, a gift or an agreed rule",
+  "complaint": "what is the complaint about?",
+  "complaint.w": "the rule, the judge or the hearing was unfair, whoever got what in the end",
+  "complaint.s": "who has how much is the trouble, even if the way was clean",
+  "complaint.r": "somebody was harmed or cheated, and the repair is missing"
+ }
+}

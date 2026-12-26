@@ -1,0 +1,149 @@
+{
+ "title": "Design critique and feedback",
+ "intro": "You are learning to talk about a piece of work so that its maker can use what you say.",
+ "errors": {
+  "person-for-work": {
+   "means": "The word “you” slips in easily.",
+   "next": "Start the sentence with a part of the work."
+  },
+  "taste-for-reason": {
+   "means": "A feeling comes first and fast.",
+   "next": "Ask which part made you feel it, and whether that matters for the goal."
+  },
+  "too-vague-to-use": {
+   "means": "The place or the reason may be missing.",
+   "next": "Say where exactly, and what happened to you there."
+  },
+  "order-for-problem": {
+   "means": "Giving a repair can seem quicker than naming the problem.",
+   "next": "Say what would be better afterward."
+  },
+  "defends-instead-of-asks": {
+   "means": "It hurts to hear about faults, so you may defend the work or give in at once.",
+   "next": "Think of a question that helps you understand."
+  }
+ },
+ "tasks": {
+  "work-taste-or-person": {
+   "title": "Work, taste or person?",
+   "about": "This checks that you can tell what a remark is about."
+  },
+  "say-it-so-it-helps": {
+   "title": "Say it so it helps",
+   "about": "This checks that you can choose remarks and answers that help the work."
+  },
+  "three-sentences-for-one-page": {
+   "title": "Three steps for one page",
+   "materials": "pencil and paper",
+   "setup": "Work: {x}.\nGoal: {g}.",
+   "say": "Write the goal at the top. One, what I see: three things nobody could deny. Two, what happened to me: where did I look, stop or go wrong? Three, what that means for the goal: one thing to keep and why, and one problem, where and why.\nCross out each sentence with “you” or “nice” and write it again. Read it as if you had made the work. Could you use it?",
+   "watch": [
+    {
+     "see": "If your first step already judges:",
+     "means": "A word such as “messy” is a verdict.",
+     "next": "Say what exactly lies where."
+    },
+    {
+     "see": "If your problem is an order:",
+     "means": "“Make it bigger” skips the reason.",
+     "next": "Ask what a reader could not do."
+    },
+    {
+     "see": "If you named nothing good:",
+     "means": "Faults are easier to see.",
+     "next": "Ask what you would be sorry to lose in the next version."
+    }
+   ],
+   "safety": "Speak only with people who want critique; do not post remarks about strangers’ work online."
+  },
+  "listen-and-ask-back": {
+   "title": "Listen and ask back",
+   "materials": "pencil and paper",
+   "setup": "Remarks about a page of yours: {r}",
+   "say": "Take a page you made, or draw a small poster in five minutes. Imagine these three remarks. For each, write one question back that leads to a place on the page.\nWith a partner, let them make real remarks for two minutes. You only write and ask; you do not explain. Alone, write what each speaker may have met on the page. Sort the remarks: change now, find out more, or leave it. Give a reason from the goal for each.",
+   "watch": [
+    {
+     "see": "If your question back is a defense:",
+     "means": "“Didn’t you see that ...?” is one.",
+     "next": "Begin with “where”, “what” or “when”."
+    },
+    {
+     "see": "If every remark lands under change now:",
+     "means": "You may want to please everybody.",
+     "next": "Ask what the goal says."
+    },
+    {
+     "see": "When a remark hurts:",
+     "means": "That happens, and the work is not you.",
+     "next": "Write it down and come back to it tomorrow."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What is this sentence about? Tap one. Then tap the check mark.",
+  "kind.w": "It names a part and says what it does for a reader or for the goal.",
+  "kind.t": "It tells what the speaker likes; another person may like the opposite.",
+  "kind.p": "It judges the maker, and says nothing that could be changed on the page.",
+  "help.i1": "Which question helps the maker most? Tap one. Then tap the check mark.",
+  "help.i1.why": "It leads from a feeling to a place on the page.",
+  "help.i2": "What does the maker not learn from this? Tap one. Then tap the check mark.",
+  "help.i2.why": "Size and part are named; the problem is not. Perhaps it is only too pale.",
+  "help.i3": "Which sentence says something about the work instead? Tap one. Then tap the check mark.",
+  "help.i3.why": "It names place and effect, and it can be changed.",
+  "help.i4": "Which addition makes it useful? Tap one. Then tap the check mark.",
+  "help.i4.why": "Now there is a place and something that happened to a reader.",
+  "help.i5": "What should you talk about? Tap one. Then tap the check mark.",
+  "help.i5.why": "Details may all change; help with the question that is open now.",
+  "help.i6": "What should come first? Tap one. Then tap the check mark.",
+  "help.i6.why": "Wild may be meant; but if the date cannot be found, that is a problem for this goal too.",
+  "help.i7": "Why is this praise useful? Tap one. Then tap the check mark.",
+  "help.i7.why": "The maker now knows what to keep in the next version.",
+  "help.i8": "What is missing? Tap one. Then tap the check mark.",
+  "help.i8.why": "It is friendly, but the maker does not know what to keep.",
+  "help.i9": "What is your best answer? Tap one. Then tap the check mark.",
+  "help.i9.why": "You learn how the map is read; defending it or giving up teaches you nothing.",
+  "help.i10": "What should the maker do? Tap one. Then tap the check mark.",
+  "help.i10.why": "Behind both orders there may be one problem, for example that the main point is hard to find.",
+  "help.i11": "Must you do all of them? Tap one. Then tap the check mark.",
+  "help.i11.why": "Critique gives you news; the decision is yours, and the goal is the measure.",
+  "help.i12": "What does the speaker do well? Tap one. Then tap the check mark.",
+  "help.i12.why": "The first sentence is called taste, the second tells what works for the reader.",
+  "help.i13": "What helps the talk about the work? Tap one. Then tap the check mark.",
+  "help.i13.why": "Describing brings everybody back to the page; ranking makes people hide their work.",
+  "help.i14": "Which remark matters most? Tap one. Then tap the check mark.",
+  "help.i14.why": "It is about the goal; beauty does not help in an emergency.",
+  "help.i15": "What does this sentence hold? Tap one. Then tap the check mark.",
+  "help.i15.why": "Left column; hard to follow; lines run over. No order, no person.",
+  "help.i16": "Which of these rules does harm? Tap one. Then tap the check mark.",
+  "help.i16.why": "If the strengths are not named, they may be lost in the next version.",
+  "help.i17": "What is this remark? Tap one. Then tap the check mark.",
+  "help.i17.why": "It tells who cannot read what; other readers will have the same trouble.",
+  "help.i18": "What makes this a good way to offer a repair? Tap one. Then tap the check mark.",
+  "help.i18.why": "The maker may find another way to show the two groups.",
+  "help.i19": "What was lost? Tap one. Then tap the check mark.",
+  "help.i19.why": "On a wall the page has no maker beside it to explain it.",
+  "help.i20": "Which case speaks against it? Tap one. Then tap the check mark.",
+  "help.i20.why": "Knowing the page is what makes it hard to see it as others do.",
+  "help.i21": "Which sentence can be checked? Tap one. Then tap the check mark.",
+  "help.i21.why": "Everybody can look and see whether it is so.",
+  "help.i22": "What do you do? Tap one. Then tap the check mark.",
+  "help.i22.why": "Critique helps somebody who has asked for it.",
+  "help.i23": "What should the maker ask next? Tap one. Then tap the check mark.",
+  "help.i23.why": "With these facts the maker can see the fault and mend it.",
+  "help.i24": "What brings out their view best? Tap one. Then tap the check mark.",
+  "help.i24.why": "With notes, nobody has to speak against the first speaker.",
+  "help.i25": "What would make this remark useful? Tap one. Then tap the check mark.",
+  "help.i25.why": "The place is named, but only roughly. The maker needs to know what went wrong for a reader.",
+  "help.i26": "Which question back helps the maker most? Tap one. Then tap the check mark.",
+  "help.i26.why": "The order hides a problem. Once it is known, there may be a better repair.",
+  "help.i27": "What does this sentence talk about? Tap one. Then tap the check mark.",
+  "help.i27.why": "It guesses at a person. Nothing in it can be found or changed on the page.",
+  "help.i28": "What should you talk about first? Tap one. Then tap the check mark.",
+  "help.i28.why": "Help with what was asked. The drawing can be praised afterward.",
+  "help.i29": "What does the maker learn? Tap one. Then tap the check mark.",
+  "help.i29.why": "The remark names a part and what it did for a reader, so the maker knows what to keep.",
+  "help.i30": "Which remark counts more? Tap one. Then tap the check mark.",
+  "help.i30.why": "The second tells that the goal was missed. The first is a matter of taste."
+ }
+}

@@ -21,6 +21,18 @@
   "doubts-the-help": {
    "means": "You doubted that telling and reporting help. You may have heard of a case where nobody listened, or been through one.",
    "next": "Remember: if the first one does not help, tell another."
+  },
+  "skips-the-check": {
+   "means": "You were careful, and that is good. This one can be checked first.",
+   "next": "Reach the person or the firm in a way that you already know. If it still feels wrong, tell somebody."
+  },
+  "believes-a-common-mistake": {
+   "means": "This sounds right, and many people believe it.",
+   "next": "Ask: what could go wrong if Kim believed it?"
+  },
+  "doubts-a-true-one": {
+   "means": "This one is true, though it may be new to you.",
+   "next": "Ask: what could go wrong if Kim did not know it?"
   }
  },
  "tasks": {

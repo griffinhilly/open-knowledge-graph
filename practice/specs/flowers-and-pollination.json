@@ -80,6 +80,11 @@
    "looks": "says the bee comes to help the plant",
    "suggests": "the most usual idea: insects are thought to do it on purpose",
    "next": "ask: what does the bee get there?"
+  },
+  "overlooks-the-visitor": {
+   "looks": "says the wind carries this pollen, but it is an animal",
+   "suggests": "may know that wind can carry pollen, and think so of this flower too",
+   "next": "ask: what could draw a visitor here: color, scent or nectar?"
   }
  },
  "lines": {
@@ -212,21 +217,21 @@
       "t": "an apple blossom",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
       "t": "a pumpkin flower",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
       "t": "clover",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
@@ -247,14 +252,14 @@
       "t": "a long red flower with nectar deep inside",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
       "t": "a flower with sticky, heavy pollen",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
@@ -282,21 +287,21 @@
       "t": "a sunflower",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
       "t": "a snapdragon",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      },
      {
       "t": "lavender",
       "g": "visitor",
       "e": {
-       "wind": "expects-the-wind"
+       "wind": "overlooks-the-visitor"
       }
      }
     ]

@@ -30,59 +30,84 @@ status: validated
 # Texture on Form: Surface Quality and Structural Integration
 
 ## Core Idea
-Texture describes the quality of a surface, both visually and tactilely. When applied to form, texture must be structured to reinforce the volume and contours of that form. Texture can either enhance the sense of three-dimensional structure or flatten it depending on how it follows or ignores the underlying form's surface.
+Marks on a surface tell how the surface lies. On a flat wall that faces you, even marks look even. On a can they look squeezed at two sides, and on a ball along the whole rim. On a floor they shrink into the distance. Rings around a can bow down below your eyes and up above them. To make a round thing look flat, keep the marks even on purpose.
 
 ## How It's Best Learned
-Draw a sphere with various textures (smooth, rough, stippled) and notice which directions best suggest roundness.
+1. Roll a sheet of lined paper around a can, with the lines upright. Look from two steps away. Where do the lines crowd?
+2. Turn the sheet so that the lines run around the can. Hold it low, then level with your eyes, then high. How do the lines bend?
+3. Draw what you saw: the can from the side, with the upright lines first.
+4. Check it with a circle. Mark even steps on it and carry them down with a ruler.
+5. Draw a ball. Squeeze the marks near the whole rim.
+
+If you are stuck, ask of each place: does the surface face me, or does it turn away?
 
 ## Common Misconceptions
-Applying texture uniformly without regard to form direction; confusing visual texture with actual tactile quality.
+- “Even marks must be drawn even.” On a round thing they look squeezed where it turns away.
+- “Rings on a can always bow down.” Above your eyes they bow up, and at eye level they look straight.
+- “Texture is only decoration.” It can tell more about the form than an outline does.
+- “An even pattern on a round thing is a mistake.” It is a choice if a flat look is wanted.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a sphere and applies a brick-like texture using straight, evenly-spaced horizontal and vertical lines at the same scale across the entire surface. What is the most likely visual result?"
+- question: "A drawn ball is covered with even checks of one size. Which change makes it look rounder?"
   type: multiple-choice
   options:
-    - "The sphere looks more convincingly three-dimensional because the texture adds visual interest and complexity"
-    - "The sphere appears flat — like a circle with a pattern printed on it — because the uniform texture ignores the surface's curvature"
-    - "The straight lines emphasize the roundness by contrasting with the sphere's curved outline"
-    - "The texture makes the sphere look like a different material but does not affect the perception of dimensionality"
-  answer: 1
-  explanation: "Texture applied uniformly — at the same size, spacing, and direction across the entire surface — fails to follow the form's contours. On a real curved surface, texture elements compress and foreshorten as they wrap around the curve and move away from the viewer. Straight, evenly-spaced lines signal 'flat surface' to the eye. The illusion of volume collapses. This is the central principle: texture must obey the geometry of the form beneath it, or it actively undermines the perception of three-dimensionality."
+    - "Narrower checks near the rim"
+    - "Darker checks near the middle"
+    - "Larger checks near the rim"
+    - "Straighter lines everywhere"
+  answer: 0
+  explanation: "Near the rim the surface turns away, so even checks look squeezed there."
 
-- question: "An artist drawing a cylindrical column uses perfectly straight, parallel horizontal hatching lines across the entire surface. What should they do instead to suggest the cylinder's three-dimensional form?"
+- question: "A tall column has rings from bottom to top. Which ring may be drawn as a straight line?"
   type: multiple-choice
   options:
-    - "Add more hatching lines to increase the visual density of the texture"
-    - "Curve the horizontal lines to follow the cylindrical surface — curving toward the viewer in the center and compressing at the edges where the surface turns away"
-    - "Replace horizontal lines with vertical lines, which better suggest the column's height"
-    - "Remove the hatching entirely and use a smooth value gradient instead"
+    - "The lowest one, near the floor"
+    - "The one level with your eyes"
+    - "The highest one, near the top"
+    - "None of the rings at all"
   answer: 1
-  explanation: "Cross-contour lines — marks that travel across the surface of a form — are the most direct way to communicate volume through texture. On a cylinder, horizontal lines should curve (bowing toward the viewer in the center) and compress toward the edges where the surface turns away. This is exactly what would happen if you drew a real line around the cylinder: perspective and curvature make the line arc. Straight horizontal lines say 'flat surface'; curved lines that follow the contour say 'cylindrical surface.' The direction of marks is structural information."
+  explanation: "Seen from neither above nor below, a ring shows only its edge; rings below bow down, rings above bow up."
 
-- question: "Applying texture evenly and uniformly across an entire form is the most accurate way to represent its three-dimensional surface structure."
+- question: "On a round can, even stripes look equally far apart from the middle to the edge."
   type: true-false
   answer: false
-  explanation: "Uniform texture signals flatness. On any curved or angled surface, texture elements in the real world compress, stretch, and change direction as they follow the surface geometry. Bark ridges converge toward the edges of a tree trunk. Scales on a snake bunch on the inside of curves and stretch on the outside. Fabric weaves compress over the peak of a draped sphere. An artist who applies texture uniformly ignores all of this, producing a surface that appears flat or pasted-on. Texture must follow the form's contour lines to reinforce volume."
+  explanation: "The gaps shrink toward the edge, because the wall turns away."
 
-- question: "Cross-contour lines — marks that travel across the surface of a form rather than along its outline — are effective at communicating three-dimensional volume."
+- question: "Lines alone, without any shading, can show that a pipe is round."
   type: true-false
   answer: true
-  explanation: "Cross-contour lines work because they visually trace the path a surface follows in three-dimensional space. A set of horizontal lines curving around a cylinder immediately reads as 'this surface is round' — the curve in the line communicates the curve in the form. This is why artists use contour hatching to model form: the hatching lines are not just filling in tone, they are actively describing the surface direction. Even a few well-placed cross-contour marks can establish volume more convincingly than a flat gradient."
+  explanation: "Stripes that crowd at two edges, or rings that bow, tell the form; shading would add where the light is."
 
-- question: "Explain why texture is described as 'structural information' rather than purely decorative, and what happens when texture is applied without regard to the underlying form."
+- question: "A can is 10 inches wide with an even stripe pattern. Near the middle the stripes look 1.3 inches apart. What do you expect near the edge, and why?"
   type: short-answer
-  answer: "Texture communicates how a surface is oriented in three-dimensional space. When texture elements — marks, ridges, patterns — compress and curve to follow the contours of a form, they reinforce the viewer's understanding of its volume. When texture is applied uniformly without following the form, it contradicts the form's geometry and flattens the illusion of three-dimensionality. Every texture decision either helps the viewer perceive the form correctly or undermines it — which is why texture is structural, not decorative."
-  explanation: "The distinction matters practically: a sculptor who leaves chisel marks in specific directions is using texture to emphasize planes and angles, not just adding surface interest. An illustrator whose brushstrokes follow the musculature of a figure is using texture to describe anatomy. When artists treat texture as 'filling in' a flat area with pattern, the result looks decorative but dimensionally unconvincing. Developing the habit of asking 'how does the surface curve here, and how should my marks reflect that?' is what separates texture that describes from texture that merely decorates."
+  answer: "Much less, about 0.2 inches at the very edge; there the wall turns away, so an equal step along the wall covers little of your view."
+  explanation: "Draw the can from above, mark even steps on the circle and carry them straight down: the marks get closer and closer."
 ```
 
 ## Explainer
 
-You already know that texture describes surface quality — rough, smooth, bumpy, woven — and that form is the three-dimensional volume of an object, defined by how light wraps around it. This topic addresses what happens when these two elements meet: how texture must obey the structure of the form it sits on, or risk destroying the illusion of volume entirely.
+Lay a striped sheet on a table. Then roll it around a can. The stripes are the same, but they look different.
 
-Consider the bark of a tree trunk. The bark's texture — its ridges, cracks, and rough patches — is not flat wallpaper pasted onto a cylinder. The texture wraps around the curved surface, so the ridges compress and converge as they approach the edges of the trunk where the surface curves away from you. If you drew the bark texture at the same size and spacing across the entire trunk — ignoring the foreshortening that perspective and curvature demand — the trunk would look flat, like a rectangle with a bark pattern printed on it. **Texture must follow the contour of the form** to reinforce the illusion of volume.
+Where the wall faces you, you see a step along it in full. Where the wall turns away, you see very little of that step. So the stripes seem to crowd toward both sides.
 
-This principle applies to every kind of surface. The weave of a cloth draped over a sphere stretches and compresses to reveal the sphere beneath. The scales on a snake follow the curves of the body, bunching on the inside of bends and stretching on the outside. In drawing and painting, the direction of your marks — hatching lines, brushstrokes, stipple dots — serves as texture, and those marks must curve, compress, and expand in sympathy with the form. **Cross-contour lines** (marks that travel across the surface of a form rather than along its outline) are the most direct way to communicate volume through texture: a set of horizontal lines curving around a cylinder immediately tells the viewer "this is round" in a way that straight horizontal lines never could.
+The same thing happens with dots, checks or printed letters. A letter near the edge of a label looks squeezed, and a letter in the middle looks full.
 
-The interaction also works in reverse: texture can reveal or obscure form depending on your intent. Detailed, sharp texture in one area draws the eye and makes that surface feel close and tangible; soft, blurred texture in another area pushes the surface back and suggests distance or atmosphere. A sculptor might leave chisel marks visible on a rough-hewn stone figure precisely because those marks emphasize the planes and angles of the form. The key principle is that texture is never purely decorative — it is structural information. Every texture decision either reinforces the viewer's understanding of the three-dimensional form beneath it or undermines it, and the difference comes down to whether the texture respects the surface direction of the form it inhabits.
+**A worked example.** A can is 10 inches wide, with a stripe every 15 degrees around.
+
+1. Draw the circle of the can, seen from above.
+2. Mark the even steps on the circle.
+3. Carry each mark straight down to the side view.
+
+Seen from far away, the stripes stand 0, 1.3, 2.5, 3.5, 4.3, 4.8 and 5 inches from the middle. So the gaps are 1.3, 1.2, 1.0, 0.8, 0.5 and 0.2 inches. Draw them with even gaps instead, and you get a flat sheet.
+
+**Rings and eye level.** Put a mug low, and the near side of its rim bows down. Look up at a hanging lamp, and its ring bows up. A ring exactly at eye level looks straight.
+
+**Other surfaces.** A ball turns away on every side. Its marks look squeezed toward the whole rim. A floor runs away from you in one direction. Its marks shrink toward the far end, and straight lines stay straight.
+
+Lines alone can do this work, without any shading. Shading would add where the light is.
+
+**Flat on purpose.** Some comics give clothes an even pattern, and some modern painting does too. The even pattern then says: this is a surface. That is a choice, not a mistake.
+
+When you draw a mark, ask two questions. Does this part of the surface face me? Am I above it or below it?

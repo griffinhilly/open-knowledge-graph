@@ -1,0 +1,759 @@
+{
+ "topic": "burnishing-and-layering-graphite",
+ "learner": "self",
+ "understand": {
+  "tooth": "paper has bumps and hollows, its tooth; a light stroke grays the bumps only",
+  "layer": "layering: several light coats, each in a slightly different direction, fill the hollows bit by bit; you can still change it",
+  "burnish": "burnishing: firm pressure with a hard pencil or a clean stump at the end; it presses the gray flat and closes the hollows; the place gets smooth and shiny",
+  "last": "a burnished place takes hardly any new pencil, so it comes last",
+  "pressure": "pressing hard at the start does the same by accident: shine, dents, no way back",
+  "dark": "how dark it gets depends on the pencil too: soft ones (B) get darker than hard ones (H)",
+  "shine": "polished graphite mirrors light: from the side a dark place can look pale"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "tells layering, blending and burnishing apart"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds causes of shine, dents and pale darks from trials"
+  },
+  "squares": {
+   "claim": "produce",
+   "does": "makes a chart of layers and one burnished square and tests it"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "decides where a drawing gets polish and where the grain stays"
+  }
+ },
+ "errors": {
+  "mixes-layer-and-burnish": {
+   "looks": "mixes up layering and burnishing",
+   "suggests": "both make it darker and smoother",
+   "next": "ask: light or firm hand? at the start or at the end?"
+  },
+  "mixes-blend-and-burnish": {
+   "looks": "mixes up rubbing and polishing",
+   "suggests": "a stump can do both",
+   "next": "light rubbing spreads, firm pressure flattens"
+  },
+  "presses-too-soon": {
+   "looks": "presses hard at the start",
+   "suggests": "it is dark at once",
+   "next": "can you still change it afterward?"
+  },
+  "wrong-pencil": {
+   "looks": "expects a hard pencil to get darkest",
+   "suggests": "hard sounds strong",
+   "next": "H is hard and pale, B is soft and dark"
+  },
+  "forgets-the-shine": {
+   "looks": "overlooks that polished gray mirrors light",
+   "suggests": "the drawing is looked at from one side only",
+   "next": "tilt the sheet under the lamp"
+  }
+ },
+ "tasks": [
+  {
+   "id": "layer-blend-or-burnish",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "l": "layering",
+     "m": "blending",
+     "b": "burnishing"
+    },
+    "items": [
+     {
+      "t": "A fourth light coat with the 2B, slanting a little more than the third.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You go over the shadow again and again, always with a loose hand.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "First HB, then 2B, then 4B, each so light that the grain stays.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The gray gets one step darker, and you can still lift it with the eraser.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Strokes one way, then strokes across, hardly pressed.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Ten minutes for a square as big as a stamp, without ever pressing.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You hold the pencil at its far end, so that you cannot press.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You add pencil to the pale patches between darker ones until all is even.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "With small ovals you lay a thin veil of 3B over the dry-looking gray.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You stop after five coats because there are hollows left for later.",
+      "g": "l",
+      "e": {
+       "m": "mixes-blend-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A paper stump goes lightly over a border until it is soft.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A folded tissue evens out the strokes in the sky.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You pull a little gray from the hill into the fog with a cotton swab.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "No pencil in the hand, just a soft cloth, no pressure.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Light and dark run into one another after gentle circles with the stump.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Stripes in the shading vanish under a tissue. The paper stays dull.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A soft brush sweeps over the graphite and makes it hazy.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A clean stump carries a bit of shadow round the cheek of an apple.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The gray smears a little beyond the outline, and you clean the rim.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Your hand has brushed over the page, and the tree trunk is blurred.",
+      "g": "m",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "b": "mixes-layer-and-burnish"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "After six coats you go over the metal with a 2H and firm pressure.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The place begins to shine and feels like glass.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A new stroke of 4B slides off without leaving much.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "As the very last step the black of the pupil is polished.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Under the magnifier the white specks have gone. The gray has been pressed flat.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "With a clean, hard stump you press small tight circles into finished gray.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Seen from the side, the spoon in the drawing mirrors the lamp.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You squeeze the gray into the paper until no grain can be seen.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The back of the sheet shows a slight bulge where you worked last.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The hard pencil adds almost no color, but the patch turns smooth.",
+      "g": "b",
+      "e": {
+       "l": "mixes-layer-and-burnish",
+       "m": "mixes-blend-and-burnish"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-shine",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You press hard with a 6B at once. The place shines, and more pencil slides off.",
+      "a": "The hollows of the paper are closed.",
+      "no": {
+       "The pencil has run out of lead.": "wrong-pencil",
+       "The paper has taken too little gray.": "presses-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Gray steps 0 to 10. Coat 1 gives 2, coat 2 gives 4, coat 3 gives 5, coat 4 gives 6, coat 5 gives 6.",
+      "a": "a softer pencil",
+      "no": {
+       "a tenth coat of the same": "presses-too-soon",
+       "a harder pencil": "wrong-pencil"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A: 5 light coats of 2B reach 6. B: one hard stroke of 2B reaches 6.",
+      "a": "A",
+      "no": {
+       "B": "presses-too-soon",
+       "both alike": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plan: 1 light coats. 2 polish the whole sheet. 3 add dark details.",
+      "a": "step 3 comes too late",
+      "no": {
+       "step 1 comes too early": "presses-too-soon",
+       "nothing at all": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You burnish with 2H over 4B. The patch gets smoother, but not blacker.",
+      "a": "A hard pencil adds hardly any gray.",
+      "no": {
+       "A hard pencil takes the gray away again.": "wrong-pencil",
+       "The 4B was too soft for paper.": "wrong-pencil"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "From the front your black coat is black, from the side it looks silver.",
+      "a": "the lamp mirrored in the graphite",
+      "no": {
+       "the white of the paper": "forgets-the-shine",
+       "a gray that has come off": "forgets-the-shine"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A photo of your drawing shows a pale patch in the darkest shadow.",
+      "a": "the place of the lamp",
+      "no": {
+       "the shadow, with more pressure": "forgets-the-shine",
+       "the paper, with an eraser": "forgets-the-shine"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You want to draw rough bark and a smooth knife, in one picture, from a photo.",
+      "a": "only the blade",
+      "no": {
+       "only the bark": "mixes-layer-and-burnish",
+       "both": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The more pressure, the darker, without end.”",
+      "a": "At some point the tooth is full.",
+      "no": {
+       "Pressure makes the gray lighter.": "wrong-pencil",
+       "Only paper gets darker, not gray.": "presses-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Smooth paper and rough paper get the same five light coats. The rough one looks grainier.",
+      "a": "Its deep hollows are still white.",
+      "no": {
+       "Its bumps took no gray from the pencil.": "mixes-layer-and-burnish",
+       "It has had fewer coats.": "presses-too-soon"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "All five coats go in the same direction, and you see stripes.",
+      "a": "turn the direction a little each time",
+      "no": {
+       "press harder, but in the same direction": "presses-too-soon",
+       "polish the stripes away now": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two squares: 1 was layered, then burnished. 2 was burnished first, then layered. Square 2 stays paler.",
+      "a": "The order matters.",
+      "no": {
+       "Square 2 had worse paper.": "presses-too-soon",
+       "Layering makes gray paler.": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You find a dent in the paper from an old hard line. You shade over it, and a white line shows.",
+      "a": "The pencil passes over the dent.",
+      "no": {
+       "The dent pushes the gray to its rim.": "forgets-the-shine",
+       "The old line was made with ink.": "wrong-pencil"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An HB gives at most 5 on your strip, a 4B gives 8. The picture needs 7.",
+      "a": "the 4B",
+      "no": {
+       "the HB, pressed very hard": "presses-too-soon",
+       "the HB, polished with 2H": "wrong-pencil"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tissue goes lightly over fresh coats. The grain looks weaker, but no shine shows.",
+      "a": "blending",
+      "no": {
+       "burnishing": "mixes-blend-and-burnish",
+       "layering": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "After polishing you find a mistake. The eraser leaves a gray stain.",
+      "a": "Check everything before you polish.",
+      "no": {
+       "Polish earlier next time, before the darks.": "presses-too-soon",
+       "Use a harder eraser at once.": "presses-too-soon"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Clean hands, clean sheet, and still a gray smear lies under your drawing hand.",
+      "a": "a spare sheet under the hand",
+      "no": {
+       "more pressure on the drawing": "presses-too-soon",
+       "polishing the whole page": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You want an even gray 4. After three coats you have 3 in some spots and 5 in others.",
+      "a": "add light strokes only in the 3s",
+      "no": {
+       "add a coat over everything": "mixes-layer-and-burnish",
+       "press the 5s flat": "mixes-blend-and-burnish"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You have only one pencil, an HB.",
+      "a": "that it closes the hollows",
+      "no": {
+       "how black a 6B gets": "wrong-pencil",
+       "nothing at all": "wrong-pencil"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You stop polishing one third of the way across a patch.",
+      "a": "one part shines, the other does not",
+      "no": {
+       "the whole patch shines like a mirror": "forgets-the-shine",
+       "nothing, until it is dry": "forgets-the-shine"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A friend’s portrait of a robot is polished all over. It looks like wet plastic.",
+      "a": "the cloth of its scarf",
+      "no": {
+       "its metal arms": "mixes-layer-and-burnish",
+       "its glass eyes": "mixes-layer-and-burnish"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You test on the margin whether a place is already full.",
+      "a": "one light stroke: does it hold?",
+      "no": {
+       "one hard stroke: does it dent?": "presses-too-soon",
+       "one rub with a tissue: is it gray?": "mixes-blend-and-burnish"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-coats-and-a-polish",
+   "can": "squares",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "one pencil only, such as HB"
+     },
+     {
+      "p": "two pencils, such as HB and 4B"
+     },
+     {
+      "p": "smooth copy paper and rough drawing paper, one pencil"
+     }
+    ]
+   },
+   "materials": "pencils, paper, a pencil sharpener, ruler, eraser, a clean paper stump or a hard pencil such as 2H",
+   "setup": "you use: {p}",
+   "ask": "rule six squares, as wide as a thumb | squares 1 to 5: one, two, three, four, five light coats; turn the direction a little each time | square 6: five light coats, then press it flat with small tight circles, using stump or hard pencil | guess first: which square will be the darkest? which one will shine? | test 1: tilt the sheet under a lamp; write S under each square that shines | test 2: draw one light line across all six; where does it hold, where does it slide? | test 3: press the eraser once on each; which one lets go most? | write a rule with the words before and after | try the wrong order in a seventh square: press flat first, then five coats; compare it with square 6",
+   "watch": [
+    {
+     "see": "squares 4 and 5 look alike",
+     "means": "this pencil gives no more",
+     "next": "use a softer one for the next coat"
+    },
+    {
+     "see": "square 1 already shines",
+     "means": "the hand was too heavy",
+     "next": "hold the pencil at its far end"
+    },
+    {
+     "see": "the line holds on square 6 as well",
+     "means": "it is not pressed flat yet",
+     "next": "go on with firmer, smaller circles"
+    },
+    {
+     "see": "square 6 has a hole or a dent",
+     "means": "too much force",
+     "next": "on this paper stop sooner"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "shine-here-grain-there",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a spoon",
+      "b": "the towel under it"
+     },
+     {
+      "a": "a glass marble",
+      "b": "the wooden table"
+     },
+     {
+      "a": "a wet pebble",
+      "b": "dry sand round it"
+     },
+     {
+      "a": "a doorknob",
+      "b": "the painted door"
+     }
+    ]
+   },
+   "materials": "the things or your memory of them, pencils, paper, eraser, a clean stump or hard pencil",
+   "setup": "polish: {a}; grain stays: {b}",
+   "ask": "draw both lightly; mark the brightest spot of {a} and leave it white | build up all grays in light coats, in both things | before you polish, check: are all darks dark enough? are the mistakes gone? there is no easy way back | polish only {a}, with firm small circles; stop at the border of the white spot | draw a crisp dark beside the white spot, on unpolished paper | cover {b} with a sheet: does {a} look less shiny? uncover it | tilt the drawing: where does it shine for real, where only by contrast? | write under it: polished last, because ...",
+   "watch": [
+    {
+     "see": "the darkest dark is still missing and will not hold",
+     "means": "polished too early",
+     "next": "make a note: darks before polish"
+    },
+    {
+     "see": "the shiny thing looks gray, not shiny",
+     "means": "the white spot is lost, or its border is soft",
+     "next": "lift it out with the edge of the eraser"
+    },
+    {
+     "see": "everything is polished",
+     "means": "then nothing looks rough beside it",
+     "next": "leave one thing open in the next drawing"
+    },
+    {
+     "see": "from one side the shadow looks pale",
+     "means": "graphite mirrors the lamp",
+     "next": "look at it with the lamp on the other side"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "pressure and pencil point": "drawing-with-pencil-point-and-pressure",
+  "smudging with cloth and finger": "blending-and-smoothing-techniques",
+  "colored pencil": "works alike, with wax; not asked here"
+ },
+ "sources": [
+  "https://www.artchive.com/?p=165762",
+  "https://sibleyfineart.com/draw-with-mike-videos/ds005-layer-burnish.htm (summary only)"
+ ],
+ "lines": {
+  "step": "What is being done here?",
+  "step.l": "Light coats of pencil build up the gray.",
+  "step.m": "Gray that is there is spread lightly.",
+  "step.b": "Firm pressure at the end flattens and polishes.",
+  "step.w1": "Another light coat from the pencil.",
+  "step.w2": "Many loose passes with pencil build the gray.",
+  "step.w3": "The grain is still there, so the hollows are open.",
+  "step.w4": "Open, light coats can be lifted.",
+  "step.w5": "Two directions, light hand.",
+  "step.w6": "Patience and a light hand are signs of layering.",
+  "step.w7": "That grip keeps each coat light.",
+  "step.w8": "New pencil goes where some is missing.",
+  "step.w9": "A veil of new pencil is another coat.",
+  "step.w10": "Open hollows mean that more coats could come.",
+  "step.w11": "Lightly and without pencil: the gray is only spread.",
+  "step.w12": "The tissue spreads what is there.",
+  "step.w13": "Gray wanders from one place to the other.",
+  "step.w14": "No new gray and no pressure.",
+  "step.w15": "Gentle circles mix neighbors.",
+  "step.w16": "Dull paper has not been polished.",
+  "step.w17": "A soft brush cannot press anything flat.",
+  "step.w18": "It carries along what was there.",
+  "step.w19": "Smearing comes from rubbing sideways.",
+  "step.w20": "This is blending by accident.",
+  "step.w21": "Hard pencil, firm hand, at the end.",
+  "step.w22": "Shine and smoothness come from pressure.",
+  "step.w23": "The hollows are closed, so nothing holds on.",
+  "step.w24": "Last step, polished: burnishing.",
+  "step.w25": "Pressed flat, no hollows left.",
+  "step.w26": "Here the stump presses. It does not just spread.",
+  "step.w27": "Polished graphite mirrors light.",
+  "step.w28": "Squeezing into the paper needs firm pressure.",
+  "step.w29": "Only firm pressure marks the back.",
+  "step.w30": "It works as a polishing tool.",
+  "why.i1": "What has happened?",
+  "why.i1.why": "Pressure flattened the tooth, so nothing can hold on.",
+  "why.i2": "What do you try for a darker gray?",
+  "why.i2.why": "With this pencil it stays at 6. A softer one gets darker.",
+  "why.i3": "Which one can you still correct well?",
+  "why.i3.why": "In A the hollows are still open and the gray lies loosely.",
+  "why.i4": "What will give trouble?",
+  "why.i4.why": "On polished gray the details slide off. Details first, polish last.",
+  "why.i5": "Why?",
+  "why.i5.why": "It presses the soft gray flat and fills the last white specks.",
+  "why.i6": "What do you see from the side?",
+  "why.i6.why": "Polished graphite shines like metal.",
+  "why.i7": "What can you change first?",
+  "why.i7.why": "The patch is shine. With light from another side it goes away.",
+  "why.i8": "Where do you burnish?",
+  "why.i8.why": "Polish suits the metal. The open grain helps the bark.",
+  "why.i9": "What breaks this rule?",
+  "why.i9.why": "When the hollows are full and flat, more pressure gives dents and shine.",
+  "why.i10": "Why?",
+  "why.i10.why": "Deeper hollows need more coats.",
+  "why.i11": "What do you change?",
+  "why.i11.why": "Coats from other sides reach the gaps between the strokes.",
+  "why.i12": "What does this show?",
+  "why.i12.why": "Paper and pencil were alike. After polishing, the coats found no hold.",
+  "why.i13": "Why?",
+  "why.i13.why": "A dent is a deep hollow. A light stroke does not reach it.",
+  "why.i14": "Which pencil do you need for the darkest place?",
+  "why.i14.why": "5 is the end of the HB. Pressure only dents the paper.",
+  "why.i15": "What was this?",
+  "why.i15.why": "The gray was spread, not pressed flat.",
+  "why.i16": "What does that teach?",
+  "why.i16.why": "Pressed-in gray sits deep. Before polishing it lifts more easily.",
+  "why.i17": "What helps?",
+  "why.i17.why": "The hand rubs over loose gray. A sheet keeps them apart.",
+  "why.i18": "What do you do?",
+  "why.i18.why": "A whole coat would lift both. Fill in where it is missing.",
+  "why.i19": "What can you still learn about polishing?",
+  "why.i19.why": "Make two equal patches and press one flat with a clean paper stump: grain and shine differ.",
+  "why.i20": "What will you see when you tilt the sheet?",
+  "why.i20.why": "Shine shows exactly where you pressed.",
+  "why.i21": "What could be left open?",
+  "why.i21.why": "Cloth looks softer with visible grain. The contrast also makes the metal shine more.",
+  "why.i22": "Which test is quickest?",
+  "why.i22.why": "If a light stroke leaves gray, there is still room."
+ }
+}

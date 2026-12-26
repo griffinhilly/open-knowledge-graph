@@ -22,59 +22,91 @@ status: validated
 # Hand and Foot Proportions
 
 ## Core Idea
-Hands and feet are complex but follow consistent proportions that allow for accurate rendering. A hand's palm roughly equals the length from wrist to knuckles, and fingers extend primarily from the hand's mid-point downward. Feet are elongated rectangles, approximately one head-width long. Understanding these baselines prevents the common error of drawing hands and feet too small.
+Hands and feet are often drawn too small. As a check, a hand is about as long as the face from chin to hairline. Many drawing guides make a foot a little longer than the head is high. Begin with one big shape, a mitten for the hand and a wedge for the foot. These are averages, so look and measure.
 
 ## How It's Best Learned
-Measure your own hand and foot against your head. Draw hands in various positions from reference photos, always checking proportions first.
+1. Lay your hand flat on paper, or use a glove. Look where the thumb begins.
+2. Draw a flat box for the palm and one shape for all fingers.
+3. Check the size. Seen from the back, finger part and back of the hand are about equally long.
+4. Put the knuckles on a curve, and split the shape into fingers.
+5. Draw a face beside it, as long from chin to hairline as this hand. Does that look right?
+6. Draw an empty shoe as a wedge. Measure length and height with a pencil.
+7. Draw nails, laces and folds last.
+
+Your own hand, a glove, a shoe or a statue are enough. Work alone or with any partner. Nobody measures another person.
+
+If you are stuck, draw only mittens for a while, ten in five minutes.
 
 ## Common Misconceptions
-Drawing hands and feet too small relative to the head. Over-detailing fingers and toes before understanding overall proportion.
+- “A hand is about half as long as the face.” It reaches about from chin to hairline.
+- “The hand is as long as the whole head.” The head goes on above the hairline.
+- “The fingers start on a straight line.” Knuckles and tips lie on curves.
+- “The thumb is the first finger in the row.” It starts low at the side and faces another way.
+- “The big toe is always the longest.” In many feet the second toe is as long or longer.
+- “Begin with a finger and add the others.” Then the parts seldom fit. Begin with the mitten.
 
 ## Questions
 
 ```yaml
-- question: "An art student is drawing a standing figure and is about to render the hands. Which approach is most consistent with the proportional principles in this topic?"
+- question: "In your drawing the face measures 12 cm from chin to hairline. About how long is the hand?"
   type: multiple-choice
   options:
-    - "Start with thumbnail and fingernail details to ensure accuracy, then adjust the overall size if needed"
-    - "Check that the hand is roughly the same length as the face from chin to hairline before drawing any details"
-    - "Make the hand about half the size of the head to avoid it looking too large"
-    - "Draw each finger individually from the base up to get proportions right"
-  answer: 1
-  explanation: "The most common error in figure drawing is making hands too small. A hand — measured from wrist to fingertip — is roughly the same length as the face from chin to hairline (approximately one head-length). This proportion check should happen before any detail work. Option A reverses the correct order (large forms first, details second). Option C would produce a hand that is too small — the very error this topic corrects. Option D also reverses the order: fingers should be drawn after the palm mass is established."
+    - "6 cm"
+    - "9 cm"
+    - "12 cm"
+    - "18 cm"
+  answer: 2
+  explanation: "In the guide the hand covers the face from chin to hairline."
 
-- question: "A student draws a foot and wants to make it look convincing from a three-quarter view. Which detail will most immediately improve the drawing's believability?"
+- question: "Which simple shape helps most when you begin a foot from the side?"
   type: multiple-choice
   options:
-    - "Adding more toes to fill the visual space"
-    - "Ensuring the inner ankle bone appears higher than the outer ankle bone"
-    - "Drawing the arch symmetrically on both sides of the foot"
-    - "Making the toes roughly equal in length for anatomical accuracy"
-  answer: 1
-  explanation: "The asymmetry of the ankle bones — the inner (medial) malleolus sits higher than the outer (lateral) malleolus — is a small detail that immediately makes a foot drawing look convincing. Most beginners place both ankle bones at the same height or ignore them. Option C is incorrect: the arch is visible mainly on the inner edge; the outer edge contacts the ground along its length, so symmetric arches would be anatomically wrong. Option D is incorrect: toes graduate in length, with the big toe typically the longest."
+    - "a wedge"
+    - "a ball"
+    - "a tube"
+    - "a flat plate"
+  answer: 0
+  explanation: "A foot is high at the ankle and thin at the toes."
 
-- question: "When drawing a hand, separating the individual fingers before establishing the overall palm mass is the recommended approach because it builds accuracy from small details upward."
+- question: "It is easier to get a hand right if you finish one finger before you draw the palm."
   type: true-false
   answer: false
-  explanation: "This reverses the correct procedure. The principle is big shapes first, details second. The correct approach is to block the palm as a flat trapezoid, treat the fingers as a mitten shape, and establish the thumb's plane before separating individual fingers. Artists who jump to individual fingers first end up with fingers that don't connect to a coherent palm structure. Accurate proportion and placement of the whole hand come from establishing the large masses first, then carving in finger separations and knuckle details."
+  explanation: "The palm and the group of fingers settle the size. Single fingers come after that."
 
-- question: "An open hand held over an adult face covers approximately the same distance as the face from chin to hairline — roughly one head-length."
+- question: "The hand is about as long as the whole head is high."
   type: true-false
-  answer: true
-  explanation: "This is the single most useful proportion in hand drawing and the best corrective for the most common mistake. If you hold an open hand over your face, it covers from chin to hairline — roughly one head-length. This proportion check should precede any detail work. Because most beginning artists draw hands too small, this comparison serves as an immediate, concrete test: does the hand in my drawing cover the same vertical distance as the face? If not, it's probably too small."
+  answer: false
+  explanation: "It is about as long as the face from chin to hairline. The head goes on above that line."
 
-- question: "Why do artists draw hands and feet as simple geometric volumes before adding details, and what goes wrong when they skip this step?"
+- question: "Your drawn hand looks odd, and you do not know why. Name two things to measure."
   type: short-answer
-  answer: "Simple volumes establish the correct size, position, and orientation of the hand or foot in space before any details are committed. The palm is blocked as a trapezoid, fingers treated as a grouped mitten, the foot as a wedge. When artists skip this step and draw individual fingers or toes directly, they produce details that don't connect to a coherent underlying structure — fingers that don't originate from a consistent palm plane, toes that float rather than radiating from the ball of the foot."
-  explanation: "The principle is the same as in all representational drawing: large relationships before small details. If you get the large shapes wrong, adding accurate small details makes the drawing more convincingly wrong, not more right. The volume-first approach also handles foreshortening more reliably — once you've established a block in correct perspective, you can carve details into it. This is why experienced figure drawers block hands as mittens and feet as wedges, even in quick sketches."
+  answer: "Its length against the face from chin to hairline, and the finger part against the back of the hand."
+  explanation: "Seen from the back the two parts are about equally long. Real hands differ a little."
 ```
 
 ## Explainer
 
-Hands and feet intimidate most beginning artists, but the reason they are difficult is not complexity — it is that people try to draw fingers and toes before understanding the larger shapes. From your work with proportion and scale, you know that accurate drawing starts with big relationships before small details. Hands and feet follow the same principle: get the overall shape and proportions right first, and the details fall into place.
+Many people hide hands behind the back when they draw. Hands are not so hard if you start big.
 
-Start with the **hand as a unit**. Place your open hand over your face — it covers from chin to hairline, roughly one head-length. This is the single most useful proportion to remember, because the most common error in figure drawing is making hands too small. The hand has two major masses: the **palm** (a rough trapezoid, wider at the knuckles than the wrist) and the **finger group** (which extends from the knuckle line). The palm and fingers are approximately equal in length. The middle finger is the longest; the others step down symmetrically. The thumb operates on a separate plane, attaching at the base of the palm and swinging across it in opposition to the fingers.
+First, size. Measure a hand from the wrist to the tip of the middle finger. It is about as long as the face from chin to hairline. Many beginners draw hands too small.
 
-The **foot** is approximately one head-length long and can be simplified as a **wedge** — tall at the heel, tapering to a thin edge at the toes. From the side, the arch creates a distinctive curve where the inner edge lifts off the ground while the outer edge stays in contact. The ankle bones are asymmetric: the **inner ankle** (medial malleolus) sits higher than the **outer ankle** (lateral malleolus), which is a small detail that immediately makes a foot drawing look convincing. Toes radiate forward from the ball of the foot in a gentle arc, with the big toe usually the longest and highest.
+The hand has two halves. Seen from the back, the middle finger from its knuckle is about as long as the back of the hand. From the palm side the fingers look shorter, because skin joins them higher up.
 
-The key to drawing hands and feet from any angle is to treat them as **simple geometric volumes** first. Block the palm as a flat box, the fingers as cylinders, and the whole hand as a mitten shape before separating individual fingers. Block the foot as a wedge with a toe platform. Once the volume reads correctly in space — correct size relative to the figure, correct foreshortening for the angle — then you can carve in the knuckle lines, nail shapes, and tendon details. Artists who jump to details first end up with fingers that do not connect to a coherent palm, or toes that float disconnected from the foot's structure. Simple shapes first, refinement second.
+Next, curves. Knuckles and finger tips lie on curves. The thumb starts low at the side, near the wrist, and faces another way.
+
+Here is a hand for a face of 12 centimeters, from start to end.
+
+1. Draw a line 12 centimeters long.
+2. Halve it at 6. The back of the hand goes below, the fingers above.
+3. Draw a flat box for the palm and one shape for the fingers.
+4. Add a wedge for the thumb, low at the side.
+5. Set the knuckles on a curve at 6.
+6. Split the shape into four fingers, the middle one up to 12.
+7. Check with a paper strip against the face.
+8. Add two or three folds, then the nails.
+
+Drawing guides often make a foot a little longer than the head is high. From the side it is a wedge, high at the ankle and thin at the toes. The inner ankle bump is higher than the outer one. From the front a foot looks short, because its length points at you.
+
+Near things look larger, so a hand that reaches toward you may cover a whole face.
+
+All this is about averages. Fingers and toes differ, and a hand with four fingers is drawn with four. Babies have short, round fingers.

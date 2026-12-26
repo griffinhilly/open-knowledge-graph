@@ -29,6 +29,14 @@
   "fears-every-file": {
    "means": "You may be taking every file for dangerous.",
    "next": "Ask whether you looked for it at the real place."
+  },
+  "sees-a-sending": {
+   "means": "You may be calling it an upload because something seems to go out.",
+   "next": "Ask whether another device or service keeps a copy of the file now."
+  },
+  "overlooks-that-nothing-came": {
+   "means": "You may be calling it a download although no file came from another device.",
+   "next": "Ask where the file was before."
   }
  },
  "tasks": {

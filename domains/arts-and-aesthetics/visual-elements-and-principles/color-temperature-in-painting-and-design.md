@@ -24,56 +24,87 @@ status: validated
 # Color Temperature: Warm and Cool
 
 ## Core Idea
-Colors are perceived as warm (red, orange, yellow, and their neighbors) or cool (blue, cyan, green, and their neighbors). Temperature is relative and contextual—a color appears warmer next to cool colors and cooler next to warm ones. Warm and cool color contrast creates visual interest and emotional tone, and warm colors appear to advance while cool colors recede, affecting spatial perception.
+Painters call colors warm when they lean toward orange and cool when they lean toward blue. The words describe a look, not heat. They compare: a yellow-green is warm beside blue and cool beside orange. In a picture, you can let one side cover most of it and use the other for a small accent.
 
 ## How It's Best Learned
-Paint the same simple object or scene multiple times using different color temperature dominants—one using warm colors, one using cool, one balanced. Compare how temperature affects mood and spatial feeling.
+1. Take the painter’s wheel with twelve parts, with orange at one end and blue across from it.
+2. Count steps: the fewer steps from orange, the warmer.
+3. Collect six greens and lay them in a row from warm to cool.
+4. Say for each one what it leans toward.
+5. Lay the middle one beside the warmest, then beside the coolest.
+6. Look at the pack of a lamp: 2700 K looks orange, 6500 K bluish.
+
+If hues are hard to tell apart, use the names and the step count. A partner can name them. If you are stuck, ask: “Warmer than what?” Never look into a lamp.
+
+## Common Misconceptions
+- “Green is a cool color.” Some greens are warmer than others, so ask beside what.
+- “Warm colors are warm to the touch.” The word is only a picture.
+- “Warm light has a high number.” Lamps of 2700 K look orange, and lamps of 6500 K bluish.
+- “All books agree which blues are warm.” They do not, so say which way the blue leans.
+- “A strong accent makes a picture warm.” What covers most of it sets the temperature.
 
 ## Questions
 
 ```yaml
-- question: "A landscape painter wants the foreground to feel close to the viewer and the distant mountains to feel far away, using color temperature as the primary tool. What approach should they take?"
+- question: "A yellow-green patch lies first beside blue, then beside orange. What is true?"
   type: multiple-choice
   options:
-    - "Paint the mountains in warm oranges and yellows, and the foreground in cool blues, to create strong contrast"
-    - "Use identical temperature throughout but increase saturation in the foreground"
-    - "Paint the foreground with warmer, more saturated colors and the mountains with cool blues and violets"
-    - "Temperature creates mood but not spatial depth; use value contrast instead"
+    - "It is the warmer one both times."
+    - "It is the cooler one both times."
+    - "It is warmer than the blue and cooler than the orange."
+    - "It turns gray beside orange and yellow beside blue."
   answer: 2
-  explanation: "Warm colors advance — they appear to come forward toward the viewer — while cool colors recede, seeming to push backward. This is how landscape painters use atmospheric perspective through temperature: warm, saturated foreground colors feel close; cool, muted distances feel far. The effect works because temperature contrast encodes spatial information, not just emotional tone. Option A would reverse the spatial illusion, making mountains feel closer and the foreground feel distant."
+  explanation: "Warm and cool compare two colors, and yellow-green lies between orange and blue."
 
-- question: "A designer looks at a yellow-green swatch in isolation and declares, 'This is a warm color.' A colleague says the judgment might be unreliable. Why?"
+- question: "A lamp is marked 2700 K. How does its light look beside one marked 6500 K?"
   type: multiple-choice
   options:
-    - "Yellow-green is objectively neutral on the color wheel and has no inherent temperature"
-    - "Color temperature is relative — the same yellow-green can appear warm next to cerulean blue and cool next to cadmium orange, so temperature depends on context"
-    - "The designer needs a color temperature meter to make accurate determinations"
-    - "Yellow-green always reads as cool because it contains a blue component"
+    - "More bluish"
+    - "More orange"
+    - "Exactly alike"
+    - "Always brighter"
   answer: 1
-  explanation: "Temperature is not a fixed property of a color — it is perceived relative to surrounding colors. A yellow-green that reads as warm against blue will shift toward cool next to orange. This contextual relativity is the critical insight about color temperature: you should always think in terms of 'warmer-than' and 'cooler-than' rather than assigning absolute labels. Even within a single hue family, individual pigments differ in temperature (alizarin crimson is cool; cadmium red is warm), and context shifts perception further."
+  explanation: "Low K numbers look orange and high ones bluish. The number says nothing about how bright a lamp is."
 
-- question: "Within a single hue family like 'red,' all reds have the same color temperature — they are equally warm."
+- question: "All reds are equally warm."
   type: true-false
   answer: false
-  explanation: "Different pigments within the same hue family can have significantly different temperatures based on their spectral composition. Alizarin crimson has a cool, bluish bias and reads as cooler than cadmium red, which has a warm, orangish bias — even though both are nominally 'red.' This distinction matters practically in color mixing: mixing two warm colors produces a cleaner result than mixing a warm and a cool color from the same hue family, because the opposing temperatures create dullness. Painters learn to distinguish warm and cool within each hue."
+  explanation: "A tomato red leans toward orange, and a raspberry red toward violet. The first is the warmer one."
 
-- question: "A predominantly cool composition with warm color accents concentrated at the focal point will direct the viewer's attention to that focal area."
+- question: "A picture that is mostly blue and green, with one small orange boat, is mostly cool."
   type: true-false
   answer: true
-  explanation: "Temperature contrast creates emphasis. In a cool-dominant composition, the eye is calibrated to the prevailing cool temperature, so warm notes stand out as breaks from the pattern — the visual equivalent of a sound that differs from background noise. Designers and painters use this principle deliberately: establish a dominant temperature to create a consistent atmosphere, then use the opposite temperature sparingly at the point of greatest importance. The contrast is what creates the directional pull."
+  explanation: "The side that covers the most area dominates, and the boat is an accent."
 
-- question: "Why do landscape painters use cool blues and violets for distant elements and warmer, more saturated colors in the foreground, and what perceptual principle explains why this technique works?"
+- question: "Someone says, “Violet is a cool color.” What is missing in this sentence?"
   type: short-answer
-  answer: "Warm colors appear to advance toward the viewer while cool colors appear to recede — this is a consistent perceptual effect rooted in how the eye processes different wavelengths and in our experience of atmospheric haze. In nature, objects far away appear cooler and less saturated because light scatters in the atmosphere, filtering out warm wavelengths over distance. Painters codify this observation into atmospheric perspective: foreground elements get warm, saturated color (close, tangible, immediate); background elements get cool, muted color (distant, veiled by air). Even in compositions without literal landscape depth, the same principle applies — a warm element against a cool background will appear to come forward, giving the design a spatial dimension."
-  explanation: "The technique works because viewers bring learned expectations about how distance affects color perception. Painters exploit this expectation to encode depth information through color temperature alone, independent of value or detail."
+  answer: "The comparison. Violet is cooler than red and warmer than blue."
+  explanation: "A better sentence is: this violet leans toward red, so it is warm for a violet."
 ```
 
 ## Explainer
 
-You already understand that color has three properties — hue, saturation, and value. **Color temperature** adds a fourth perceptual dimension that cuts across all three: the sense that a color feels warm or cool. This is not a physical measurement but a deeply consistent psychological association. Reds, oranges, and yellows evoke fire, sunlight, and warmth. Blues, blue-greens, and violets evoke water, shadow, and coolness. This warm-cool axis is one of the most powerful tools available to painters and designers because it simultaneously affects mood, spatial depth, and visual contrast.
+Look at a rack of paint cards with twenty greens. Which ones are warm? First ask: beside what?
 
-The critical insight is that temperature is **relative, not absolute**. A yellow-green might feel warm next to cerulean blue, but the same yellow-green will look cool next to cadmium orange. Every color shifts in perceived temperature depending on what surrounds it. Even within a single hue family, temperature varies: alizarin crimson (a cool, bluish red) reads differently from cadmium red (a warm, orangish red), even though both are "red." This relativity means you should always think in terms of warmer-than and cooler-than rather than assigning fixed labels. If you have experience with color mixing, you know this already — mixing a warm primary with a cool primary produces a duller result than mixing two primaries on the same temperature side.
+Painters say warm for colors that lean toward orange and cool for colors that lean toward blue. The words are borrowed from fire and ice. No real heat is meant.
 
-Temperature creates the illusion of space. **Warm colors advance** — they appear to come forward in the picture plane — while **cool colors recede**, seeming to push backward. Landscape painters exploit this constantly: foreground objects get warmer, more saturated color while distant mountains and sky shift toward cool blues and violets. This is essentially atmospheric perspective expressed through temperature rather than value alone. Even in a small design composition with no literal depth, placing a warm element against a cool background will make that element pop forward.
+Warm and cool always compare. A yellow-green is warm beside blue and cool beside orange. So before you call anything warm, ask: warmer than what?
 
-In practice, most effective compositions establish a **dominant temperature** and use the opposite temperature as an accent. A predominantly cool painting with warm touches in the focal area directs attention precisely because the warm notes contrast with the prevailing coolness. A warm interior scene with cool blue shadows in the corners feels more luminous because the temperature contrast enhances the sense of light. The principle from your color mixing background applies here: contrast creates interest, and temperature contrast is one of the subtlest but most effective forms of visual contrast available.
+Here is a rule you can use. Take the painter’s wheel with twelve parts. Orange is at one end and blue is across from it. Count the steps from orange. The fewer the steps, the warmer the color.
+
+Try it with olive, grass green and mint.
+
+1. Ask what each leans to. Olive leans toward yellow, mint toward blue, and grass green is in the middle.
+2. Order them from warm to cool: olive, grass green, mint.
+3. Now lay an orange beside the olive. The olive is the cool one.
+4. So write “warm for a green”.
+
+None of the three greens changed. Only the neighbor you compared them with did.
+
+The rule has a limit. Books do not agree about which blues are warm. Name the lean instead.
+
+Lamps are marked in kelvin, written K. A candle is near 1900 K, and an old bulb about 2400 to 2700 K. An overcast sky is about 6500 K. The higher the number, the bluer the light. Notice that this runs the other way from the painters’ words: a high number gives the cooler look.
+
+When you plan, choose a dominant side, which covers most. Then add an accent, a small part that differs. A gray-blue harbor with one orange boat is an example. The plan gives a clear order. Whether you like it is up to you.
+
+Two other claims belong on other pages: that warm things come forward, and that colors change moods.

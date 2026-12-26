@@ -1,0 +1,936 @@
+{
+ "topic": "rhythm-and-visual-pacing",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: rhythm over a sequence of pages, panels, screens or rooms: steady, building, one pause, taking turns; and who sets the time",
+  "count": "you can plan pace by counting how much stands on each page",
+  "shapes": "steady; building up or thinning out; one pause; taking turns",
+  "time": "film and music set the time; with a book, a scroll or an exhibition the viewer does, the maker can only invite",
+  "open": "crowded does not simply mean fast: many small things can take long to look at; ask or time people",
+  "pause": "a nearly empty page after full ones is a clear break; what it means depends on the story"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "reads the pacing plan from the number of things on each page"
+  },
+  "clock": {
+   "claim": "explain",
+   "does": "says who decides how long each part is seen"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "plans one story in eight frames in two paces"
+  },
+  "timing": {
+   "claim": "transfer",
+   "does": "times readers instead of guessing"
+  }
+ },
+ "errors": {
+  "misses-the-direction": {
+   "looks": "does not see that the numbers go one way",
+   "suggests": "may look at neighbors only",
+   "next": "compare the first, the middle and the last"
+  },
+  "misses-the-one-break": {
+   "looks": "does not see the one page that differs",
+   "suggests": "may take small ups and downs for the point",
+   "next": "which number would you circle?"
+  },
+  "sees-an-event-in-small-changes": {
+   "looks": "makes an event of small changes",
+   "suggests": "every number seems to say something",
+   "next": "is the difference large beside the others?"
+  },
+  "misses-the-turns": {
+   "looks": "does not see that two kinds take turns",
+   "suggests": "may stop at the first drop",
+   "next": "read every second number"
+  },
+  "gives-the-clock-to-the-maker": {
+   "looks": "thinks that the maker sets the time",
+   "suggests": "a plan can feel like a command",
+   "next": "can the viewer stop, go back, skip?"
+  },
+  "gives-the-clock-to-the-viewer": {
+   "looks": "overlooks that the work runs by itself",
+   "suggests": "may think of a player with a pause button",
+   "next": "here it is said how it is shown"
+  },
+  "forgets-the-live-person": {
+   "looks": "overlooks the live performer or speaker",
+   "suggests": "somebody else sets the time here, at this very moment.",
+   "next": "Ask: who could slow down or wait right now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-plan",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shape",
+    "groups": {
+     "s": "steady",
+     "b": "building up or thinning out",
+     "p": "steady, with one pause",
+     "t": "taking turns"
+    },
+    "items": [
+     {
+      "t": "Things in the rooms of an exhibition:\n11, 12, 12, 12, 11, 12, 12, 12",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Things in the rooms of an exhibition:\n3, 4, 5, 7, 8, 9, 12, 15",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Things in the rooms of an exhibition:\n12, 12, 11, 2, 12, 12, 12, 12",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Objects on the screens of an app:\n2, 7, 2, 7, 2, 7, 2, 8",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Objects on the screens of an app:\n5, 5, 5, 6, 5, 5, 5, 5",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Things in the rooms of an exhibition:\n15, 12, 9, 8, 6, 4, 3, 1",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Objects on the screens of an app:\n8, 6, 1, 6, 8, 8, 7, 8",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n7, 2, 7, 2, 8, 2, 7, 2",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n4, 5, 5, 5, 6, 5, 5, 5",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n1, 2, 4, 5, 7, 9, 11, 12",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n7, 8, 8, 8, 7, 1, 8, 7",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n2, 12, 2, 11, 2, 12, 2, 12",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n8, 8, 9, 8, 9, 9, 10, 8",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n2, 4, 7, 9, 11, 12, 14, 17",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n9, 10, 9, 9, 9, 8, 1, 10",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n11, 2, 10, 2, 10, 2, 11, 2",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Objects on the screens of an app:\n12, 12, 12, 11, 12, 13, 12, 11",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n16, 13, 10, 8, 7, 6, 4, 3",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n12, 11, 11, 13, 13, 13, 1, 12",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n8, 1, 8, 1, 9, 1, 8, 1",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n10, 11, 11, 12, 11, 11, 11, 12",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n17, 15, 13, 11, 8, 7, 4, 2",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n11, 10, 11, 11, 11, 1, 10, 11",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Things in the rooms of an exhibition:\n2, 10, 2, 10, 2, 10, 2, 10",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Objects on the screens of an app:\n6, 7, 7, 6, 6, 6, 5, 5",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n20, 17, 15, 12, 10, 8, 5, 3",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n6, 6, 5, 6, 5, 1, 6, 6",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Lines of text on the slides of a talk:\n7, 3, 8, 3, 8, 3, 8, 3",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Objects on the screens of an app:\n5, 5, 6, 6, 5, 5, 6, 5",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Objects on the screens of an app:\n13, 11, 9, 8, 7, 6, 5, 3",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n7, 7, 6, 7, 7, 7, 1, 6",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n11, 2, 11, 2, 10, 2, 10, 2",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Pictures on the pages of a book:\n5, 5, 6, 6, 4, 5, 5, 5",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n3, 4, 6, 8, 10, 12, 14, 16",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n7, 8, 7, 7, 8, 7, 1, 8",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Objects on the screens of an app:\n9, 2, 9, 2, 9, 2, 8, 2",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Panels on the pages of a comic:\n10, 10, 10, 10, 9, 11, 10, 10",
+      "g": "s",
+      "e": {
+       "b": "sees-an-event-in-small-changes",
+       "p": "sees-an-event-in-small-changes",
+       "t": "sees-an-event-in-small-changes"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n1, 4, 6, 7, 9, 10, 11, 12",
+      "g": "b",
+      "e": {
+       "s": "misses-the-direction",
+       "p": "misses-the-direction",
+       "t": "misses-the-direction"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Lines of text on the slides of a talk:\n10, 11, 11, 1, 11, 11, 10, 11",
+      "g": "p",
+      "e": {
+       "s": "misses-the-one-break",
+       "b": "misses-the-one-break",
+       "t": "misses-the-one-break"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Figures in the parts of a long scroll:\n6, 2, 6, 2, 7, 2, 7, 2",
+      "g": "t",
+      "e": {
+       "s": "misses-the-turns",
+       "b": "misses-the-turns",
+       "p": "misses-the-turns"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-holds-the-clock",
+   "can": "clock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clock",
+    "groups": {
+     "m": "the work or its maker",
+     "v": "the viewer",
+     "o": "somebody else, live"
+    },
+    "items": [
+     {
+      "t": "A comic book in your hands",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A Chinese handscroll that you roll on with your own hands",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A painting twelve steps long on a museum wall",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A photo album on your lap",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A carpet you walk along",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A web page you scroll with your finger",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A map folded in twelve parts",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A row of statues in a park",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A schoolbook on your own desk at home",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A garden path with a new view after each bend",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Posters along a fence, seen on foot",
+      "g": "v",
+      "e": {
+       "m": "gives-the-clock-to-the-maker",
+       "o": "gives-the-clock-to-the-maker"
+      }
+     },
+     {
+      "t": "A film in a cinema",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "An animated sign that changes every four seconds",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A clock tower whose figures parade at noon",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "Fireworks set off by a program",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A picture machine in a hall: a motor turns the pages",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A cartoon on a screen in a station hall",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A fountain that dances by a timer",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A light show on a house front, one round every ten minutes",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "A toy theater driven by clockwork",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "Slides in a shop window that move on by themselves",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      }
+     },
+     {
+      "t": "The titles that roll by at the end of a film in a hall",
+      "g": "m",
+      "e": {
+       "v": "gives-the-clock-to-the-viewer",
+       "o": "gives-the-clock-to-the-viewer"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Slides that a speaker clicks on",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A picture book that a father reads to his child",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A shadow play: the player moves the figures",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A group tour: the guide says “Let’s go on”",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "Picture cards for a story, pulled out one by one by a storyteller",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A magic trick, shown step by step by a magician",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A song sheet held up line by line by a teacher",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A puppet show with a live drummer",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A parade seen from the curb: the marchers set the speed",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     },
+     {
+      "t": "A cooking class: the cook lifts the lid when ready",
+      "g": "o",
+      "e": {
+       "m": "forgets-the-live-person",
+       "v": "forgets-the-live-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-story-two-paces",
+   "can": "story",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "somebody hears a noise, looks for it, and finds a hedgehog",
+      "p": "the moment before the door opens"
+     },
+     {
+      "t": "a bucket is carried up a hill and spills at the top",
+      "p": "the first drop"
+     },
+     {
+      "t": "two friends wait for a bus that comes when they have given up",
+      "p": "the empty road"
+     },
+     {
+      "t": "a seed is planted, forgotten, and found as a tree",
+      "p": "the years between"
+     }
+    ]
+   },
+   "materials": "two strips of paper, each folded into eight frames; pencil",
+   "setup": "the story: {t}",
+   "ask": "write the story in eight short sentences, one for each frame | strip one: steady: about the same amount in each frame | strip two: the same story, but choose where it is full and where almost empty; try one nearly empty frame for {p} | write under each frame the number of things in it | show both to somebody: where did they stay longest? alone: tell the story aloud with your finger on the frames and notice where your voice waits | did the empty frame make them wait, or did they skip it? both happen | without sight: tell it aloud twice, with even sentences, then with one long silence",
+   "watch": [
+    {
+     "see": "the empty frame is skipped",
+     "means": "an empty frame does not hold a reader by itself",
+     "next": "make the frame before it end with a question"
+    },
+    {
+     "see": "both strips have the same numbers",
+     "means": "only the drawing changed, not the plan",
+     "next": "take things out of two frames and put them into others"
+    },
+    {
+     "see": "the full frame is where they stay longest",
+     "means": "often there is more to look at",
+     "next": "decide: do you want them to search there, or to hurry on?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "measure-do-not-guess",
+   "can": "timing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a page with twenty small pictures",
+      "b": "a page with one large picture"
+     },
+     {
+      "a": "a comic page with nine panels",
+      "b": "a comic page with two panels"
+     },
+     {
+      "a": "a page full of text",
+      "b": "a page with three lines"
+     }
+    ]
+   },
+   "materials": "a book or magazine you may use, a clock that shows seconds, paper, pencil",
+   "setup": "compare {a} with {b}",
+   "ask": "bet: which one do people look at longer? write the reason for your bet | let three or more people you know look at both, as long as they like, and note the seconds; every second person starts with the other page | alone: time yourself on six pages of a book you do not know | divide the seconds by the number of things on the page: how long for each thing? | which page is fast, then: the one that is over sooner, or the one with less time for each thing? the word has two meanings | write one sentence with numbers, and one about what it does not show",
+   "watch": [
+    {
+     "see": "the crowded page takes longer",
+     "means": "there is more on it, though each thing may get less time",
+     "next": "give both numbers: whole page, and each thing"
+    },
+    {
+     "see": "people hurry because you hold a clock",
+     "means": "being measured changes how people look",
+     "next": "say first that there is no hurry and no prize"
+    },
+    {
+     "see": "the results differ wildly",
+     "means": "people and pages differ",
+     "next": "write the shortest and the longest time, not only the middle"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kinds of rhythm in one row": "rhythm-through-repetition-and-variation",
+  "unit and gaps": "pattern-and-rhythm-distinction-integration",
+  "pictures in four boxes": "rhythm-pacing-and-visual-flow (younger)",
+  "dense means fast, empty means slow": "taken off as a law: no study found; a crowded page can hold a reader longer"
+ },
+ "sources": [
+  "https://www.metmuseum.org/en/essays/chinese-handscrolls (summary only)",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ],
+ "lines": {
+  "shape": "How much stands on each of eight parts? Which plan is it?",
+  "shape.s": "The amounts hardly change.",
+  "shape.b": "The amounts go in one direction.",
+  "shape.p": "One part is nearly empty, the others are full.",
+  "shape.t": "Full and nearly empty come one after the other.",
+  "shape.w1": "All numbers lie between 11 and 12. No part stands apart.",
+  "shape.w2": "From 3 to 15, each number is larger than the one before.",
+  "shape.w3": "The fourth has only 2; all others have 11 or more.",
+  "shape.w4": "Full and nearly empty take turns, every time.",
+  "shape.w5": "All numbers lie between 5 and 6. No part stands apart.",
+  "shape.w6": "From 15 to 1, each number is smaller than the one before.",
+  "shape.w7": "The third has only 1; all others have 6 or more.",
+  "shape.w8": "Full and nearly empty take turns, every time.",
+  "shape.w9": "All numbers lie between 4 and 6. No part stands apart.",
+  "shape.w10": "From 1 to 12, each number is larger than the one before.",
+  "shape.w11": "The sixth has only 1; all others have 7 or more.",
+  "shape.w12": "Full and nearly empty take turns, every time.",
+  "shape.w13": "All numbers lie between 8 and 10. No part stands apart.",
+  "shape.w14": "From 2 to 17, each number is larger than the one before.",
+  "shape.w15": "The seventh has only 1; all others have 8 or more.",
+  "shape.w16": "Full and nearly empty take turns, every time.",
+  "shape.w17": "All numbers lie between 11 and 13. No part stands apart.",
+  "shape.w18": "From 16 to 3, each number is smaller than the one before.",
+  "shape.w19": "The seventh has only 1; all others have 11 or more.",
+  "shape.w20": "Full and nearly empty take turns, every time.",
+  "shape.w21": "All numbers lie between 10 and 12. No part stands apart.",
+  "shape.w22": "From 17 to 2, each number is smaller than the one before.",
+  "shape.w23": "The sixth has only 1; all others have 10 or more.",
+  "shape.w24": "Full and nearly empty take turns, every time.",
+  "shape.w25": "All numbers lie between 5 and 7. No part stands apart.",
+  "shape.w26": "From 20 to 3, each number is smaller than the one before.",
+  "shape.w27": "The sixth has only 1; all others have 5 or more.",
+  "shape.w28": "Full and nearly empty take turns, every time.",
+  "shape.w29": "All numbers lie between 5 and 6. No part stands apart.",
+  "shape.w30": "From 13 to 3, each number is smaller than the one before.",
+  "shape.w31": "The seventh has only 1; all others have 6 or more.",
+  "shape.w32": "Full and nearly empty take turns, every time.",
+  "shape.w33": "All numbers lie between 4 and 6. No part stands apart.",
+  "shape.w34": "From 3 to 16, each number is larger than the one before.",
+  "shape.w35": "The seventh has only 1; all others have 7 or more.",
+  "shape.w36": "Full and nearly empty take turns, every time.",
+  "shape.w37": "All numbers lie between 9 and 11. No part stands apart.",
+  "shape.w38": "From 1 to 12, each number is larger than the one before.",
+  "shape.w39": "The fourth has only 1; all others have 10 or more.",
+  "shape.w40": "Full and nearly empty take turns, every time.",
+  "clock": "Who decides how long each part is seen, if the thing is used as described?",
+  "clock.m": "It runs at its own speed, and here nobody can stop it.",
+  "clock.v": "The viewer can stay, go back or skip at any moment.",
+  "clock.o": "A third person sets the time while it happens.",
+  "clock.w2": "The painter chose what comes next, but your hands set the time.",
+  "clock.w10": "The gardener set the order of the views. How long you stand is up to you.",
+  "clock.w22": "You may look away, but you cannot hold the names still.",
+  "clock.w24": "The reader aloud turns the page."
+ }
+}

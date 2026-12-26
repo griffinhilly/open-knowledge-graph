@@ -1,0 +1,742 @@
+{
+ "topic": "figure-ground-relationship",
+ "learner": "self",
+ "understand": {
+  "pair": "figure: what you see as the thing; ground: what seems to go on behind it",
+  "edge": "the edge between them seems to belong to the figure; the ground seems to have no shape of its own",
+  "cues": "cues that favor figure: smaller, enclosed, bulging outward (convex), in the lower part, symmetric; each is a tendency, not a law",
+  "against": "cues can work against each other; what you know and where you look also count",
+  "many": "a picture can have several levels: a button on a jacket on a chair",
+  "fact": "the paper has only areas; figure and ground are how you read them"
+ },
+ "can": {
+  "cue": {
+   "claim": "recognize",
+   "does": "names the cue that favors one area as the figure"
+  },
+  "behind": {
+   "claim": "explain",
+   "does": "explains the edge, weighs cues, finds figures that are not the obvious ones"
+  },
+  "cues": {
+   "claim": "produce",
+   "does": "draws two areas that differ in one cue and tests viewers"
+  },
+  "levels": {
+   "claim": "explain",
+   "does": "finds roles that change from pair to pair and explains the edge"
+  }
+ },
+ "errors": {
+  "gives-the-edge-to-the-ground": {
+   "looks": "gives the edge or the shape to the ground",
+   "suggests": "may look at the lines and not at what seems to lie in front",
+   "next": "ask: which part seems to go on behind the other?"
+  },
+  "mixes-the-cues": {
+   "looks": "names another cue than the one described",
+   "suggests": "may know the list and not the single words",
+   "next": "draw the cue alone: two areas that differ in this one point"
+  },
+  "makes-the-cue-a-law": {
+   "looks": "treats a tendency as a rule without exception",
+   "suggests": "may have learned the list as facts about every picture",
+   "next": "think of a window: a small bright area that is not the thing"
+  },
+  "thing-in-the-ink": {
+   "looks": "thinks that figure is a property of the paper",
+   "suggests": "may think of cutouts",
+   "next": "look for one area that is ground here and figure there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-cue-speaks",
+   "can": "cue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cue",
+    "groups": {
+     "s": "it is smaller",
+     "e": "it is surrounded",
+     "b": "it bulges outward",
+     "l": "it lies lower"
+    },
+    "items": [
+     {
+      "t": "A strip is cut by an upright straight line. The dark part is a quarter of it, the light part is the rest.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Dark and light stripes run upright across the frame; the dark ones are only half as wide.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A wheel is cut into slices by straight lines; the dark slices are thin, the light ones broad.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Two straight bands cross the sheet; the light one takes a tenth of it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Dark and light wedges take turns around a point; the light ones have a third of the angle.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A flag is parted by one straight upright line, one hand from the left, five from the right.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A square is cut by an upright line; the light piece is a sliver.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Upright bars from edge to edge: narrow dark, wide light, narrow dark, wide light.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A dark disk with light on all sides; both areas are equally large.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A light square in a dark frame of the same area.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "An oval field, closed, with the other tone all around, equal in area.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A light triangle that touches no side of the dark sheet; the two areas are equal.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Dark all around, a light cross in the middle; both have the same area.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A pond on a map, land on every side, as much water as land.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A dark star that does not reach the border of the light field; both take the same room.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "One tone forms a ring, the other fills its hole; both have the same area.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-cues",
+       "b": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "An upright wavy edge between equal halves; on the dark side all bows swell outward, with sharp notches between them.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Two equal halves; the edge pushes from the light side into the dark one in three round bumps.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Equal areas; the border looks like a row of thumbs that push out from the left side.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "The dark half ends in one big round belly that presses into the light half.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Equal halves; the light one has scallops like a cloud, the dark one the dents.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "One edge, equal areas: from the right it is a chain of hills lying on their side, from the left a chain of hollows.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "The border of the left half swells like bread dough into the equal right half.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Knobs like those of a jigsaw stick out from the dark half; the light half, equally large, has the holes.",
+      "g": "b",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "l": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A square is cut by a level zigzag edge into two equal halves, dark above, light below.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Equal bands, one over the other, parted by a level row of regular teeth.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A level jagged line; as much dark above it as light under it.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Upper half dark, lower half light, the edge cut like battlements with equal ups and downs.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "The frame is halved by a level line of steps that goes up as often as it goes down.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Light above, dark beneath, equal in area, an even zigzag between them.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "A level torn edge without big bumps parts two equal halves of a sheet.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     },
+     {
+      "t": "Two equal fields, one on top of the other, with a regular, level saw-tooth border.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "e": "mixes-the-cues",
+       "b": "mixes-the-cues"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "thing-or-behind",
+   "can": "behind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "behind",
+    "items": [
+     {
+      "id": "i1",
+      "a": "It seems to go on.",
+      "no": {
+       "It seems to end at the cat.": "gives-the-edge-to-the-ground",
+       "It seems to have a hole.": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A dark cat sits before a plain light wall.",
+      "a": "to the cat",
+      "no": {
+       "to the wall": "gives-the-edge-to-the-ground",
+       "to the frame": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "part of the ground",
+      "no": {
+       "the figure, as all small areas are": "makes-the-cue-a-law",
+       "neither, since holes have no color": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: The smaller area is always the figure. — A house has a small gap in its wall, and through the gap you see the sky.",
+      "a": "The small area is behind the large one.",
+      "no": {
+       "The gap in the wall is not smaller than the wall.": "mixes-the-cues",
+       "The sky has a clear edge of its own.": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "smaller and surrounded",
+      "no": {
+       "bulging outward and lower": "mixes-the-cues",
+       "lower and larger": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The lower half has deep dents, the upper half has round bumps that reach down into it. Both are equally large.",
+      "a": "lower place and outward bumps",
+      "no": {
+       "smaller size and lower place": "mixes-the-cues",
+       "enclosure and outward bumps": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "ground for the button and figure on the chair",
+      "no": {
+       "only figure, for it is a thing": "thing-in-the-ink",
+       "only ground, for it is larger than the button": "makes-the-cue-a-law"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a hole in the shape of a vase",
+      "no": {
+       "its old, whole wall behind the vase": "gives-the-edge-to-the-ground",
+       "a second vase": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "areas of dark and light with edges",
+      "no": {
+       "a figure and the ground that belongs to it": "thing-in-the-ink",
+       "a thing and a hole": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "Lower place helps an area to be seen as figure.",
+      "no": {
+       "The lower area is the figure.": "makes-the-cue-a-law",
+       "Viewers look only at the lower half of a picture.": "makes-the-cue-a-law"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "Things often stand on the ground, below the sky.",
+      "no": {
+       "The sky is always darker than things on the ground.": "mixes-the-cues",
+       "Things have no upper edge.": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "It may become the figure for a while.",
+      "no": {
+       "It becomes lighter on the paper.": "thing-in-the-ink",
+       "Nothing, for the cues decide alone.": "makes-the-cue-a-law"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "which area gets the edge",
+      "no": {
+       "how large the spot is": "mixes-the-cues",
+       "how light the spot is": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "a shadow of the ball on the sheet",
+      "no": {
+       "a darker sheet": "mixes-the-cues",
+       "a smaller sheet": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "a white paper dove on a flowered cloth",
+      "no": {
+       "a red flower on a plain gray wall": "gives-the-edge-to-the-ground",
+       "a striped fish in clear, empty water": "gives-the-edge-to-the-ground"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "the one that is at the bottom now",
+      "no": {
+       "the one that was at the bottom before": "makes-the-cue-a-law",
+       "none, for the areas are the same": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "ground for the island, figure in the land",
+      "no": {
+       "always ground, for water is behind": "makes-the-cue-a-law",
+       "always figure, for it is enclosed": "makes-the-cue-a-law"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "A white bird is seen in front of a dark wood.",
+      "no": {
+       "White and dark lie side by side.": "thing-in-the-ink",
+       "The white part takes about a tenth of the whole sheet.": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "Several together are stronger than one.",
+      "no": {
+       "One is as good as all of them.": "makes-the-cue-a-law",
+       "They count only in black and white.": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "We know the letter.",
+      "no": {
+       "The white has no edge.": "gives-the-edge-to-the-ground",
+       "The ring is lower than the white.": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "the light sheet",
+      "no": {
+       "the dark star": "gives-the-edge-to-the-ground",
+       "both of them, equally far": "thing-in-the-ink"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "three",
+      "no": {
+       "one, namely size": "mixes-the-cues",
+       "none": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two areas: one small and enclosed, the other around it. Now the small one is made as large as the other, still enclosed.",
+      "a": "size",
+      "no": {
+       "enclosure": "mixes-the-cues",
+       "place": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "the wall",
+      "no": {
+       "the coat": "gives-the-edge-to-the-ground",
+       "nothing, for a door is a thing": "thing-in-the-ink"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-cue-at-a-time",
+   "can": "cues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "smaller"
+     },
+     {
+      "c": "surrounded"
+     },
+     {
+      "c": "bulging outward"
+     },
+     {
+      "c": "lower"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw a frame as wide as your hand. your cue: {c}",
+   "ask": "fill the frame with one dark and one light area; they may differ only in this cue | draw the same picture with dark and light exchanged | show one of the two to a viewer: which part looks like a thing in front? then the other one to another viewer | alone: look away for a minute between the two and note your first answer | did the cue win both times, or did dark win? | write the result as: helps, does not help, cannot tell",
+   "watch": [
+    {
+     "see": "the areas also differ in size",
+     "means": "then two cues are at work",
+     "next": "count squares on lined paper to make them equal"
+    },
+    {
+     "see": "dark wins both times",
+     "means": "tone was stronger than the cue here",
+     "next": "write that down; it is a result"
+    },
+    {
+     "see": "the viewer says neither",
+     "means": "also an answer",
+     "next": "ask: which one would you cut out with scissors?"
+    },
+    {
+     "see": "one viewer decides the matter",
+     "means": "one person is no proof",
+     "next": "ask three, or repeat on another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-levels",
+   "can": "levels",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "a table with things on it"
+     },
+     {
+      "v": "a coat on a hook"
+     },
+     {
+      "v": "a page of a comic or a newspaper"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "your view: {v}",
+   "ask": "find three things that lie one before the other; draw only their outlines | write for each pair which one is figure, which one ground | which thing has both roles? | go along one edge with the pencil and say to whom it belongs | find a small area that is not a figure: a gap, a window, the inside of a handle | explain in three sentences to a partner, or in writing: why is the smallest not always the thing?",
+   "watch": [
+    {
+     "see": "each thing gets one role for good",
+     "means": "roles belong to pairs",
+     "next": "ask: compared with what?"
+    },
+    {
+     "see": "the gap in the handle is called a thing",
+     "means": "it can be read so",
+     "next": "ask what you see through it"
+    },
+    {
+     "see": "draws the wall as ending at the coat",
+     "means": "the wall goes on behind",
+     "next": "draw it with a dotted line"
+    },
+    {
+     "see": "finds only two levels",
+     "means": "look at buttons, labels and shadows",
+     "next": "what lies on the smallest thing?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "measuring contrast": "figure-ground-and-visual-separation",
+  "pictures that flip": "figure-ground-ambiguity-and-reversal",
+  "the space around a thing as a shape": "positive-and-negative-space"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Figure%E2%80%93ground_(perception)",
+  "https://en.wikipedia.org/wiki/Rubin_vase",
+  "https://pubmed.ncbi.nlm.nih.gov/12049239 (summary only)"
+ ],
+ "lines": {
+  "cue": "two areas, one dark, one light. all but one point is equal. which cue makes one of them look like the thing?",
+  "cue.s": "the smaller area is more often read as the thing",
+  "cue.e": "an area with the other all around it is mostly read as the thing",
+  "cue.b": "the side whose edge bulges outward is more often read as the thing",
+  "cue.l": "in a picture cut by a level edge, the lower part is more often read as the thing",
+  "behind.i1": "a dark cat is seen on a light wall. what happens to the wall behind the cat, as we read the picture?",
+  "behind.i1.why": "the edge is read as the end of the cat, not of the wall",
+  "behind.i2": "in this picture, to whom does the edge between cat and wall seem to belong?",
+  "behind.i2.why": "the figure gets the edge; the wall is read as going on behind",
+  "behind.i3": "a sheet has a square hole, and you see blue through it. the blue square is small and enclosed. what is it here?",
+  "behind.i3.why": "once you read it as a hole, the blue lies behind the sheet; the cues only push in one direction",
+  "behind.i4": "why is this a counterexample?",
+  "behind.i4.why": "the wall is the thing, and the small piece of sky belongs to the ground",
+  "behind.i5": "a big dark area surrounds a small light one. two cues point to the light one. which?",
+  "behind.i5.why": "size and enclosure are named; nothing is said about bumps or place",
+  "behind.i6": "cues disagree here. which two?",
+  "behind.i6.why": "the place speaks for the lower half, the bumps for the upper one; the sizes are equal, and nothing is surrounded",
+  "behind.i7": "a drawing shows a button on a jacket on a chair. what is the jacket?",
+  "behind.i7.why": "the roles belong to a pair of areas; one area can have both",
+  "behind.i8": "A picture shows a dark vase on a light wall. Somebody cuts out the vase and holds it up. What does the rest of the picture have now?",
+  "behind.i8.why": "on the paper there was nothing behind the vase; the going on was added by the eye",
+  "behind.i9": "what is on the paper before anybody looks at it?",
+  "behind.i9.why": "figure and ground are roles that a viewer gives to the areas",
+  "behind.i10": "in tests, the lower of two equal areas is chosen as figure more often. what is the careful conclusion?",
+  "behind.i10.why": "more often is not always; and the tests do not say where people do not look",
+  "behind.i11": "what could explain the cue “lower”? in the world around us ...",
+  "behind.i11.why": "researchers offer such regular facts of our surroundings as a reason; it is an explanation, not yet a proof",
+  "behind.i12": "You see a dark thing on a light ground. You stare at the light area and try to see it as a thing. What may happen?",
+  "behind.i12.why": "looking and wanting have some influence; strong cues are hard to beat",
+  "behind.i13": "a dark sheet has a light round spot. A says “a ball on a dark wall”, B says “a hole with light behind”. what differs?",
+  "behind.i13.why": "for A the spot has the edge and lies in front; for B the dark sheet has it, and the light goes on behind",
+  "behind.i14": "A dark sheet has a light round spot. Which added mark would settle that the spot is a ball in front of the sheet?",
+  "behind.i14.why": "the shadow says that something lies in front of the sheet",
+  "behind.i15": "in which picture is the ground richer in detail than the figure?",
+  "behind.i15.why": "the cloth has the pattern, and the plain dove still lies in front; more detail alone does not decide",
+  "behind.i16": "an equal zigzag parts a sheet from left to right. a friend turns the sheet upside down. which area does the cue “lower” favor now?",
+  "behind.i16.why": "the place in the picture counts, not the ink",
+  "behind.i17": "a map shows a lake with an island. what is the lake?",
+  "behind.i17.why": "against the island it goes on around it; against the land it is the enclosed thing",
+  "behind.i18": "a listener cannot see the picture. which sentence tells the roles, not only the areas?",
+  "behind.i18.why": "in front of tells which one is read as the thing and which goes on behind",
+  "behind.i19": "which statement about the cues is right?",
+  "behind.i19.why": "each one pushes a little; small, enclosed and bulging together leave little doubt",
+  "behind.i20": "a letter O is printed in black. the white inside is small and enclosed, yet hardly anybody sees a white disk. what helps the ring to win?",
+  "behind.i20.why": "knowledge counts too; in another place the same ring can look like a disk in a frame",
+  "behind.i21": "a small dark star lies in the middle of a light sheet. which part seems to go on behind the other?",
+  "behind.i21.why": "the star is seen as lying in front, and the sheet seems to go on under it",
+  "behind.i22": "a dark area is larger, lies above and has dents. a light one is smaller, lies below and has bumps. how many cues speak for the light one?",
+  "behind.i22.why": "smaller, lower and bulging outward all point to it",
+  "behind.i23": "which cue is taken away?",
+  "behind.i23.why": "the areas are equal now, but one still surrounds the other",
+  "behind.i24": "a coat hangs on a door, and the door stands before a wall. what is ground for the door?",
+  "behind.i24.why": "the wall seems to go on behind the door"
+ }
+}

@@ -41,6 +41,10 @@
   "counts-turns-only": {
    "means": "Turns are easy to count, so your child may leave out how far one turn moves.",
    "next": "Ask, \"How far does one turn take it?\""
+  },
+  "holds-so-a-screw": {
+   "means": "Your child may think that what holds or closes things must have a thread.",
+   "next": "Ask, \"Do you turn it? Is there a ridge that winds round?\""
   }
  },
  "tasks": {

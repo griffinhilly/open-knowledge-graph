@@ -58,6 +58,11 @@
    "looks": "picks something on the same subject that leaves the thesis as it was",
    "suggests": "the subject matches",
    "next": "does it make the thesis less likely, or not?"
+  },
+  "takes-a-topic-for-a-fact": {
+   "looks": "takes a topic for a fact",
+   "suggests": "this is a topic or a plan. It may sound like a plain fact",
+   "next": "ask: what does it say about the topic that one could look up?"
   }
  },
  "tasks": [
@@ -83,7 +88,7 @@
       "g": "t",
       "w": "t1",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -92,7 +97,7 @@
       "g": "t",
       "w": "t2",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -101,7 +106,7 @@
       "g": "t",
       "w": "t3",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -110,7 +115,7 @@
       "g": "t",
       "w": "t4",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -119,7 +124,7 @@
       "g": "t",
       "w": "t5",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -128,7 +133,7 @@
       "g": "t",
       "w": "t6",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -137,7 +142,7 @@
       "g": "t",
       "w": "t7",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -146,7 +151,7 @@
       "g": "t",
       "w": "t8",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -155,7 +160,7 @@
       "g": "t",
       "w": "t9",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -164,7 +169,7 @@
       "g": "t",
       "w": "t10",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -173,7 +178,7 @@
       "g": "t",
       "w": "t11",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },
@@ -182,7 +187,7 @@
       "g": "t",
       "w": "t12",
       "e": {
-       "f": "overlooks-the-statement",
+       "f": "takes-a-topic-for-a-fact",
        "c": "takes-a-topic-for-a-claim"
       }
      },

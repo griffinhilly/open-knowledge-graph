@@ -1,0 +1,200 @@
+{
+ "title": "Keeping food fresh and safe",
+ "intro": "You are learning what wears food out, where to keep it and when to throw it away.",
+ "errors": {
+  "takes-the-date-for-danger": {
+   "means": "The date looks like an order.",
+   "next": "Ask yourself: does it speak of taste or of safety?"
+  },
+  "trusts-the-nose": {
+   "means": "Spoiled food often smells, so you may trust your nose.",
+   "next": "Ask yourself: how long was it kept, and how cold?"
+  },
+  "cold-stops-everything": {
+   "means": "Nothing seems to move in the refrigerator.",
+   "next": "Say “slows”, not “stops”, and count the days."
+  },
+  "wrong-place": {
+   "means": "One place may seem good for every food.",
+   "next": "Ask yourself: does it need cold, dry, dark or air?"
+  },
+  "throws-out-too-soon": {
+   "means": "Being careful may feel right even when nothing is wrong.",
+   "next": "Ask yourself: what exactly is wrong with it?"
+  },
+  "opened-is-new": {
+   "means": "The date on the pack stays the same after opening.",
+   "next": "Write the day of opening on the pack."
+  }
+ },
+ "tasks": {
+  "keep-look-or-throw": {
+   "title": "Keep, use or throw?",
+   "about": "This checks that you can decide from days, place and signs."
+  },
+  "what-spoils-it": {
+   "title": "What spoils it?",
+   "about": "This checks that you can explain what wears a food out and what slows it."
+  },
+  "first-in-first-out": {
+   "title": "First in, first out",
+   "materials": "Paper slips and a pencil",
+   "setup": "The shelf:\n{shelf}",
+   "say": "Write one slip for each food.\nLay them in a row: which one is used first?\nWrite the last day on each.\nMark what could go into the freezer today.\nCompare with this answer:\n{key}\nPlan two dinners from the front of the row.",
+   "watch": [
+    {
+     "see": "If you sorted by the day of buying:",
+     "means": "Each food runs at its own speed.",
+     "next": "Sort by the last day."
+    },
+    {
+     "see": "If you put the yogurt first because of its date:",
+     "means": "Best by speaks of quality.",
+     "next": "Move it behind the raw food."
+    },
+    {
+     "see": "If two dinners use up the front of the row:",
+     "means": "You have saved food and money.",
+     "next": "Write them on the refrigerator door."
+    },
+    {
+     "see": "If you want to sniff or taste to decide:",
+     "means": "Germs may have no smell.",
+     "next": "Count the days again."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "today is Monday: raw ground beef bought today; cooked rice from yesterday; soup from Saturday; opened lunch meat from Sunday; carrots": "Today is Monday: raw ground beef bought today.\nCooked rice from yesterday.\nSoup from Saturday.\nOpened lunch meat from Sunday.\nCarrots.",
+    "cooked rice today; soup by Tuesday or Wednesday; ground beef by Wednesday or into the freezer; lunch meat within 3 to 5 days; carrots have weeks": "Cooked rice today.\nSoup by Tuesday or Wednesday.\nGround beef by Wednesday or into the freezer.\nLunch meat within 3 to 5 days.\nCarrots have weeks.",
+    "today is Friday: raw fish bought today; leftover chicken from Wednesday; boiled eggs from Tuesday; opened tomato sauce; apples": "Today is Friday: raw fish bought today.\nLeftover chicken from Wednesday.\nBoiled eggs from Tuesday.\nOpened tomato sauce.\nApples.",
+    "chicken by Saturday or Sunday; fish by Sunday or into the freezer; eggs by Tuesday; sauce as its label says; apples have weeks": "Chicken by Saturday or Sunday.\nFish by Sunday or into the freezer.\nEggs by Tuesday.\nSauce as its label says.\nApples have weeks.",
+    "today is Wednesday: raw chicken from yesterday; bean stew from Sunday; cut melon from today; yogurt with best by yesterday; onions": "Today is Wednesday: raw chicken from yesterday.\nBean stew from Sunday.\nCut melon from today.\nYogurt with best by yesterday.\nOnions.",
+    "chicken today or into the freezer; stew today or tomorrow; melon in 3 to 4 days; yogurt is fine; onions have weeks": "Chicken today or into the freezer.\nStew today or tomorrow.\nMelon in 3 to 4 days.\nYogurt is fine.\nOnions have weeks."
+   }
+  },
+  "storage-map": {
+   "title": "Storage map",
+   "materials": "Paper and a pencil",
+   "setup": "The kitchen:\n{home}",
+   "say": "Draw it with a cold place, a freezer, a dark shelf and a counter.\nPlace 12 foods. Write one word beside each: cold, dry, dark or air.\nWhich three spoil first?\nWhat is the coldest spot, and what is the warmest?\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If raw meat lies above salad:",
+     "means": "Drops fall down.",
+     "next": "Move it to the lowest shelf in a closed box."
+    },
+    {
+     "see": "If everything went into the refrigerator:",
+     "means": "Bread, potatoes, onions and green tomatoes do better outside.",
+     "next": "Find four that can move out."
+    },
+    {
+     "see": "If each food has its one word:",
+     "means": "You know why, not only where.",
+     "next": "Test a partner: cover the words."
+    },
+    {
+     "see": "If the kitchen has very little space:",
+     "means": "Many good cooks work like that.",
+     "next": "Plan more trips or smaller packs, and say which one fits."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a small room with a tiny refrigerator and one shelf": "A small room with a tiny refrigerator and one shelf.",
+    "cold place for milk, meat, cooked food; shelf for cans, rice, oil in the dark; buy small packs": "Cold place for milk, meat, cooked food.\nShelf for cans, rice, oil in the dark.\nBuy small packs.",
+    "a kitchen shared by three families": "A kitchen shared by three families.",
+    "a name and a day on every box; raw meat closed, on the lowest shelf; one drawer for each family": "A name and a day on every box.\nRaw meat closed, on the lowest shelf.\nOne drawer for each family.",
+    "a house in a hot, damp place": "A house in a hot, damp place.",
+    "tight jars for rice, flour and nuts; bread in the freezer; fruit eaten sooner": "Tight jars for rice, flour and nuts.\nBread in the freezer.\nFruit eaten sooner.",
+    "a camp for a week: one ice box": "A camp for a week: one ice box.",
+    "raw meat at the bottom in a closed bag, eaten first; cans and dry food for the last days": "Raw meat at the bottom in a closed bag, eaten first.\nCans and dry food for the last days."
+   }
+  }
+ },
+ "lines": {
+  "keep": "What is right for this one? Tap one. Then tap the check mark.",
+  "keep.k": "Place, days and look all fit.",
+  "keep.f": "The last safe day is here; the freezer stops the clock for safety.",
+  "keep.t": "The days, the warm hours, the mold or the can say no; a taste can already make you ill.",
+  "keep.w1": "Best by speaks of quality.",
+  "keep.w2": "Frozen food stays safe; the taste may be weaker.",
+  "keep.w3": "Crystals are only sugar; honey is never for babies under one.",
+  "keep.w4": "Eggs keep 3 to 5 weeks in the cold.",
+  "keep.w5": "A can without dents, bulge or rust keeps for years.",
+  "keep.w6": "It has only lost water.",
+  "keep.w7": "A grown-up cuts the bruise away.",
+  "keep.w8": "Raw poultry keeps 1 to 2 days.",
+  "keep.w9": "Leftovers keep 3 to 4 days.",
+  "keep.w10": "Raw fish keeps 1 to 2 days.",
+  "keep.w11": "Chops and roasts keep 3 to 5 days.",
+  "keep.w12": "Germs that make people ill often have no smell.",
+  "keep.w13": "Do not open it; tell a grown-up: it may hold the poison of botulism.",
+  "keep.w14": "Mold threads run through soft food.",
+  "keep.w15": "Garlic under oil can make the poison of botulism; it belongs in the cold for a few days or in the freezer.",
+  "keep.w16": "Cut melon has to stay cold: 2 hours out at most, 1 hour if it is hotter than 90°F.",
+  "keep.w17": "Green and sprouted potatoes can make you ill.",
+  "keep.w18": "It goes after more than 2 hours above 40°F (4°C), 1 hour if it is hotter than 90°F, or more than 4 hours without power.",
+  "spo.i1": "What got in? Tap one. Then tap the check mark.",
+  "spo.i1.why": "Dry food takes up water; a tight clip keeps it out.",
+  "spo.i2": "What did it? Tap one. Then tap the check mark.",
+  "spo.i2.why": "Fat turns rancid; dark and cool slows it.",
+  "spo.i3": "What would have kept them out? Tap one. Then tap the check mark.",
+  "spo.i3.why": "Insects also hide in new bags; a tight jar keeps them from moving on.",
+  "spo.i4": "Why? Tap one. Then tap the check mark.",
+  "spo.i4.why": "The bran holds oil, and oil turns rancid; the cold slows it.",
+  "spo.i5": "What is true? Tap one. Then tap the check mark.",
+  "spo.i5.why": "That is why leftovers have a last day.",
+  "spo.i6": "What does the freezer do to germs? Tap one. Then tap the check mark.",
+  "spo.i6.why": "After thawing they wake up; so food thaws in the cold.",
+  "spo.i7": "Which clock counts now? Tap one. Then tap the check mark.",
+  "spo.i7.why": "Air and germs got in; the label often says how many days.",
+  "spo.i8": "What will happen? Tap one. Then tap the check mark.",
+  "spo.i8.why": "Ripe bananas give off a gas, ethylene, that ripens others.",
+  "spo.i9": "What is likely? Tap one. Then tap the check mark.",
+  "spo.i9.why": "Ethylene from the fruit ages leaves; two drawers help.",
+  "spo.i10": "Where do they ripen best? Tap one. Then tap the check mark.",
+  "spo.i10.why": "Cold stops ripening; once ripe they may go into the cold for a few days.",
+  "spo.i11": "What is better? Tap one. Then tap the check mark.",
+  "spo.i11.why": "Light turns them green, warmth makes them sprout.",
+  "spo.i12": "What is the towel for? Tap one. Then tap the check mark.",
+  "spo.i12.why": "Wet leaves turn to slime sooner.",
+  "spo.i13": "What went wrong? Tap one. Then tap the check mark.",
+  "spo.i13.why": "Berries are washed right before they are eaten.",
+  "spo.i14": "Why is that a poor place? Tap one. Then tap the check mark.",
+  "spo.i14.why": "The back of a shelf is colder and steadier.",
+  "spo.i15": "What is wrong with that? Tap one. Then tap the check mark.",
+  "spo.i15.why": "Smell shows some spoiling, not the germs that make you ill.",
+  "spo.i16": "What is the rule? Tap one. Then tap the check mark.",
+  "spo.i16.why": "A small bite can be enough to make you ill.",
+  "spo.i17": "How is this date different? Tap one. Then tap the check mark.",
+  "spo.i17.why": "In the US infant formula has a date fixed by federal rule.",
+  "spo.i18": "Is it a fair buy? Tap one. Then tap the check mark.",
+  "spo.i18.why": "The date speaks of quality; people save good money this way.",
+  "spo.i19": "What do you do? Tap one. Then tap the check mark.",
+  "spo.i19.why": "Food banks check cans; no bulge, no rust, no deep dents, and it is fine.",
+  "spo.i20": "What helps most? Tap one. Then tap the check mark.",
+  "spo.i20.why": "Slices thaw in minutes; the refrigerator turns bread stale faster.",
+  "spo.i21": "What helps? Tap one. Then tap the check mark.",
+  "spo.i21.why": "Cut stems drink; basil likes the room, cilantro the cold.",
+  "spo.i22": "Where and how long? Tap one. Then tap the check mark.",
+  "spo.i22.why": "Under oil there is no air, and botulism germs like that; the freezer keeps it longer.",
+  "spo.i23": "Where do they keep best? Tap one. Then tap the check mark.",
+  "spo.i23.why": "Nuts hold much oil; cold and dark slow it.",
+  "spo.i24": "Which one keeps longer? Tap one. Then tap the check mark.",
+  "spo.i24.why": "Slices have more surface for air and mold.",
+  "spo.i25": "Which is its last day? Tap one. Then tap the check mark.",
+  "spo.i25.why": "Cooked food keeps 3 to 4 days in the cold. Four days after Tuesday is Saturday.",
+  "spo.i26": "What is the plan? Tap one. Then tap the check mark.",
+  "spo.i26.why": "Raw ground meat keeps 1 to 2 days in the cold. The freezer stops the clock.",
+  "spo.i27": "Are they safe? Tap one. Then tap the check mark.",
+  "spo.i27.why": "At 0°F (-18°C) food stays safe. Dry, pale spots change taste and bite.",
+  "spo.i28": "Why? Tap one. Then tap the check mark.",
+  "spo.i28.why": "Grinding makes many small surfaces, and the smell leaves through each of them.",
+  "spo.i29": "Which one is used first? Tap one. Then tap the check mark.",
+  "spo.i29.why": "Air reaches the opened jar, so its clock runs faster.",
+  "spo.i30": "What do they need? Tap one. Then tap the check mark.",
+  "spo.i30.why": "Damp makes them rot and sprout. They keep longer dry, airy and apart."
+ }
+}

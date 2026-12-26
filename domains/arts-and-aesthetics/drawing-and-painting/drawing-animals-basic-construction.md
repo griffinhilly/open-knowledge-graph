@@ -20,53 +20,88 @@ status: validated
 # Drawing Animals: Basic Construction
 
 ## Core Idea
-Animals share skeletal and muscular principles with humans but in different proportions. Building animals from basic forms (boxes, cylinders, spheres) simplifies construction. Understanding weight distribution and species-specific anatomy allows drawing diverse animals convincingly.
+A horse, a cat and a cow can all be begun with the same few shapes. Draw a line for the back, an egg for the ribs, a smaller one for the hips, and a head. Their legs have the same parts as your arms and legs, only in other lengths. The bend in the middle of a hind leg is a heel, not a knee. Measure lengths before you draw fur or stripes.
+
+## How It's Best Learned
+1. Choose a photo of an animal seen from the side.
+2. Lay thin paper on it, and draw the line from head to tail.
+3. Add an egg for the ribs, one for the hips and a shape for the head.
+4. Mark the joints: hip, knee and heel, then shoulder, elbow and wrist.
+5. Measure how many times the head goes into the body.
+6. Draw it again on a new sheet, without tracing, and compare the number.
+7. Draw fur, eyes and stripes last.
+
+Work alone or with any partner. Use photos, toys, books or films. Do not go near strange or wild animals.
+
+If you are stuck, get up on your toes and look at your own heel. That is how a dog stands.
+
+## Common Misconceptions
+- “The knee of a horse’s hind leg points backward.” That joint is its heel. The knee is higher up and points forward.
+- “The knee of a horse’s front leg is a knee.” It matches our wrist.
+- “Four legs, all alike.” Front and hind legs bend in different places.
+- “I need to know every animal by heart.” The plan is the same, so measure the lengths.
+- “Begin with the eyes.” Begin with the big shapes.
 
 ## Questions
 
 ```yaml
-- question: "A student wants to draw a horse for the first time. They have no horse-specific reference but have studied human figure drawing. What should be their first strategic move?"
+- question: "You want to draw a horse and have a photo. What do you do first?"
   type: multiple-choice
   options:
-    - "Search for a perfect horse photo and copy the outline as carefully as possible"
-    - "Memorize the unique anatomical features that distinguish a horse from all other animals"
-    - "Begin with the gesture and two primary masses (ribcage and pelvis), applying figure-drawing construction logic to new proportions"
-    - "Study horse musculature in detail before attempting any construction sketch"
+    - "draw the mane"
+    - "copy the outline of the head"
+    - "set ribs, hips and back line"
+    - "shade the shadow side"
   answer: 2
-  explanation: "Animal construction uses the same structural logic as human figure drawing — ribcage, pelvis, and limbs as simplified volumes. The student's figure-drawing skills transfer directly; the only adjustment is proportion. Starting with the gesture and primary masses establishes the animal's core identity before any species-specific details. Copying outlines produces a surface record without structural understanding; memorizing anatomy and musculature before drawing inverts the correct sequence."
+  explanation: "The big shapes settle length and pose. Outline and mane come after them."
 
-- question: "A student draws a quadruped with all four legs identical in thickness and vertical angle. What structural principle are they missing?"
+- question: "All four legs of a drawn dog are straight posts. What is missing most?"
   type: multiple-choice
   options:
-    - "They forgot to add surface texture and fur details to differentiate the limbs visually"
-    - "Front legs typically bear more weight (~60%) and are thicker and more vertical; hind legs are angled for propulsion"
-    - "The species shown may actually have symmetrical legs, so the drawing could be correct"
-    - "Legs should be drawn identically in the construction phase and differentiated only during final rendering"
-  answer: 1
-  explanation: "Quadrupeds carry roughly 60% of their weight on the front legs, which is why front legs are thicker and more vertical — they support and stabilize. Hind legs are angled for propulsion — they push. This front-weight, rear-thrust pattern appears across mammals from dogs to deer. Drawing all four legs identically misses the functional difference between support and propulsion that gives a quadruped its mechanical logic and visual credibility."
+    - "a backward bend in the hind legs"
+    - "a backward bend in the front legs"
+    - "longer claws on all feet"
+    - "fur on the lower legs"
+  answer: 0
+  explanation: "The heel of the hind leg stands out to the back, because a dog walks on its toes."
 
-- question: "A horse's lower leg — the joint that appears to bend 'backward' — is anatomically equivalent to the human wrist, not the knee."
+- question: "The joint in the middle of a horse’s hind leg, which points back, matches our heel."
   type: true-false
   answer: true
-  explanation: "A horse's limb contains the same bones as a human arm: humerus, radius, ulna, and carpals. The leg is dramatically elongated, with the carpals elevated to what appears to be a backward-bending joint — but this is the wrist. Understanding this homology means a student can apply human-anatomy knowledge to animal construction rather than treating animal limbs as alien structures."
+  explanation: "The horse stands on the tip of one toe, so its heel is high off the ground. Its true knee is close to the belly."
 
-- question: "To draw an unfamiliar animal convincingly, you must study that specific species' anatomy in detail before you can draw it."
+- question: "A giraffe and a horse can be begun with the same shapes."
   type: true-false
-  answer: false
-  explanation: "The construction approach means you can draw any animal by applying the ribcage-pelvis-limb framework and analytically observing proportions from reference — which masses are larger, which joints more angled, where the weight sits. You are not memorizing species-specific anatomy from scratch; you are adjusting a universal structural logic. A giraffe is the same horse-structure with a dramatically elongated neck and legs; a bulldog compresses the same skeleton into a squat, wide package. The framework transfers."
+  answer: true
+  explanation: "Head, ribs, hips and back are there in both. Neck and legs of the giraffe are much longer."
 
-- question: "Why is getting the spatial relationship between the ribcage and pelvis right described as the single most important step in constructing an animal drawing? What does this relationship determine?"
+- question: "In a photo the head of a cat goes three times into its back. How do you use that in your drawing?"
   type: short-answer
-  answer: "The ribcage and pelvis are the animal's two primary masses — they define its core and determine how the body bends, twists, and bears weight. Their relative size, distance apart, and angular relationship determine the animal's character and silhouette more than any surface feature. A cat's closely-spaced, roughly equal masses create compact flexibility; a horse's massive ribcage and smaller tilted pelvis set far apart define its long, powerful torso. If these two masses are wrong in size or relationship, no amount of surface rendering or detail will make the drawing convincing."
-  explanation: "This is the construction principle that separates structural drawing from outline-copying. Surface features, texture, and species-specific details are secondary additions to a structural foundation. The primary masses are the foundation, and they must be right first."
+  answer: "Measure the head in your drawing and make the back three times as long. A head of 4 centimeters needs a back of 12."
+  explanation: "The number stays the same at every size, so it also fits a large poster."
 ```
 
 ## Explainer
 
-If you can draw a human figure using basic construction — breaking the body into a ribcage, pelvis, and limb cylinders — you already have the foundational skill for drawing animals. The core insight is that animal anatomy follows the same structural logic as human anatomy: a skeletal frame, joints that hinge and rotate, and muscles that wrap around bone to create surface form. The difference is proportion and configuration, not principle. A horse's leg is not a fundamentally alien structure — it is a limb with the same bones as a human arm (humerus, radius, ulna, carpals), just dramatically elongated and with the "wrist" elevated to what looks like a backward knee.
+Stand on tiptoe. Your heel is in the air. A dog stands like this all day, and a horse stands on the tip of one toe.
 
-Start every animal drawing with **the gesture** — a single flowing line that captures the animal's overall action, weight, and energy. Then build the **primary masses**: the ribcage and pelvis as two simplified volumes (ovals, boxes, or egg shapes) connected by the spine. These two masses define the animal's core and determine how the body bends, twists, and bears weight. A cat's ribcage and pelvis are roughly equal in size and sit close together, giving cats their compact flexibility. A horse has a massive ribcage and a smaller, more tilted pelvis set far apart, producing its long, powerful torso. Getting these two masses right in size and spatial relationship is the single most important step.
+So the bend in the middle of a hind leg is a heel. The knee is higher up, near the belly, and points forward. On the front leg, the elbow lies at the chest. The middle joint is a wrist, although riders call it the knee.
 
-**Limbs** attach to these primary masses at specific skeletal landmarks — the shoulder blade slides along the ribcage, the hip socket sits at the side of the pelvis. Build each limb as a chain of cylinders connected at joints, paying close attention to **joint angles** and **weight distribution**. Quadrupeds carry most of their weight on the front legs (roughly 60%), which is why a horse's front legs are thicker and more vertical than its hind legs. The hind legs, by contrast, are angled for propulsion — they push. This front-weight, rear-thrust pattern appears across mammals from dogs to deer, and understanding it prevents the common mistake of drawing all four legs identically.
+That gives a plan that works for many animals.
 
-Once you have the basic construction, species-specific character comes from proportion adjustments and surface landmarks. A giraffe is the same ribcage-pelvis-limb structure as a horse, but with a dramatically elongated neck and legs. A bulldog compresses the same skeleton into a squat, wide package with an exaggerated chest. The key is to study reference images and real animals with your construction framework in mind — not copying outlines but analyzing which masses are larger, which joints are more angled, and where the weight sits. This analytical approach, built on the figure drawing fundamentals you already have, lets you draw any animal convincingly, even species you have never specifically studied.
+1. Draw one line for head, back and tail.
+2. Add an egg for the ribs and a smaller egg for the hips.
+3. Add the head.
+4. Put dots for the joints and join them with sticks.
+
+To get the lengths right, measure with the head. Count how many heads fit into the body.
+
+Here is a horse from a photo. In the photo, the head is 4 centimeters and the body is 10. So the body is two and a half heads. Your own head shape is 6 centimeters, which makes your body 6 times two and a half, or 15.
+
+Now draw the line of the back, then the eggs for ribs and hips. Build the front leg with elbow, wrist and hoof. Build the hind leg with the knee forward, the heel back, then the hoof. Check your number again: 15 divided by 6 is two and a half. Last come the outline and the mane.
+
+Weight matters too. A standing horse carries about 60 of every 100 kilograms on its front legs. So place those legs well under the ribs.
+
+For other animals, change the lengths. A giraffe has a long neck and long legs. A dachshund has short legs. A lizard’s upper legs go out to the side. In a bird, the backward bend in the leg is an ankle. The forward bend in the wing is a wrist.
+
+Use photos, films and toys. Watch wild animals only from far away.

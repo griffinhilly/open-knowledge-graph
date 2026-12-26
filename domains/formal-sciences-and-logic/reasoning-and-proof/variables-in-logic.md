@@ -20,48 +20,76 @@ status: validated
 # Variables in Logic
 
 ## Core Idea
-Just as algebra uses letters like x and y to stand for unknown numbers, logic uses letters like P and Q to stand for statements that can be true or false. Writing "If P, then Q" lets you study the structure of an argument without specifying what P and Q actually say. This abstraction is what makes logic powerful — a rule about "If P, then Q" applies to every argument with that shape, whether P means "it rains" or "the number is even." Variables in logic separate the form of reasoning from its content.
+In logic a letter such as P stands for a whole statement that is true or false.
+Say P is “it rains” and Q is “the ground is wet”.
+Then “If P, then Q” says: if it rains, the ground is wet.
+The letters show the form of an argument, whatever it is about.
+Each letter keeps its statement through the whole argument.
 
 ## How It's Best Learned
-Begin with a concrete argument: "If it is raining, then the ground is wet." Label the parts: let P = "it is raining" and Q = "the ground is wet." Then show the same structure in a different context: P = "you study," Q = "you pass." The identical form "If P, then Q" captures both. Have students translate five different arguments into P-Q form and recognize they share a structure. Connect to algebraic variables: in algebra, x + x = 2x works for any number; in logic, "If P, then Q" works for any statements.
+1. Read this: if it rains, the ground is wet. It rains. So the ground is wet.
+2. Write a key: P: it rains. Q: the ground is wet.
+3. Write the form: If P, then Q. P. So Q.
+4. Fill the form with a new story: P: the bell rings. Q: class is over.
+5. Try sentences with “but”, which claims both parts like “and”. Then try “only if” and “not”.
+6. Always read your letters back in words.
+
+If you are stuck, make each part a whole sentence that somebody could call false.
 
 ## Common Misconceptions
-- Confusing logical variables (which stand for statements) with algebraic variables (which stand for numbers). P represents a whole statement like "it is Tuesday," not a number.
-- Thinking the variable letters carry meaning. P and Q are arbitrary labels — you could use A and B or any other letters.
-- Assuming a logical variable can be "partially true." In classical logic, each variable is either fully true or fully false.
+- “P is the rain.” P is a whole statement: it rains.
+- “P must mean it rains.” Any statement will do, but keep it through the argument.
+- “‘I wear a hat if it is cold’ means if hat, then cold.” The condition stands after “if”: if it is cold, I wear a hat.
+- “Not Monday means Tuesday.” It means any other day.
+- “It is a bit true.” In this logic a statement is true or false, so make it more exact.
 
 ## Questions
 
 ```yaml
-- question: "In the statement 'If P, then Q,' what does the variable P represent?"
+- question: "In “If P, then Q”, what does P stand for?"
   type: multiple-choice
   options:
-    - "A number we do not know yet"
-    - "A statement that is either true or false"
-    - "A question that needs an answer"
-    - "The probability of an event"
+    - "a number that we look for"
+    - "a statement, true or false"
+    - "a question with an answer"
+    - "the chance of an event"
   answer: 1
-  explanation: "In logic, P is a propositional variable — it stands for a declarative statement with a definite truth value (true or false). This is different from algebraic variables, which represent numbers. P might stand for 'it is raining' or 'the number is prime' — any statement that is either true or false."
+  explanation: "P can be “it rains”, for example. A letter stands for a number in algebra, not here. A question is not true or false."
 
-- question: "The logical statement 'If P, then Q' can only be used when P means 'it is raining' and Q means 'the ground is wet.'"
+- question: "In “If P, then Q”, the letter P must always mean “it is raining” and Q “the ground is wet”."
   type: true-false
   answer: false
-  explanation: "That is one specific substitution, but the whole point of using variables is generality. 'If P, then Q' captures the structure of ANY if-then argument. P could mean 'you practice daily' and Q could mean 'you improve.' The form works regardless of what specific statements P and Q represent."
+  explanation: "The letters P and Q can stand for any two statements. For example, P is “you practice daily” and Q is “you improve”."
 
-- question: "Translate this argument into variable form: 'If the battery is dead, then the car will not start. The battery is dead. Therefore, the car will not start.'"
+- question: "Write this argument with letters: If the battery is dead, the car will not start. The battery is dead. So the car will not start."
   type: short-answer
-  answer: "Let P = 'the battery is dead' and Q = 'the car will not start.' The argument is: If P, then Q. P. Therefore Q."
-  explanation: "The translation strips away the specific content and reveals the logical skeleton. This skeleton — 'If P, then Q; P; therefore Q' — is a valid argument form called modus ponens. Any argument with this shape is valid, regardless of what P and Q represent. That is the power of working with variables."
+  answer: "P: the battery is dead. Q: the car will not start. The form is: If P, then Q. P. So Q."
+  explanation: "The form is: If P, then Q. P. So Q. It is always valid, and its name is modus ponens. Only the letters count here, not the car."
 ```
 
 ## Explainer
 
-In algebra, you learned to write x + 5 = 12 and solve for x. The letter x stands for an unknown number. Logic does something similar but with a different kind of object: instead of numbers, logical variables stand for statements. When you write P to mean "the sun is shining" or Q to mean "I will go for a walk," you are creating placeholders that let you talk about the structure of reasoning without getting caught up in the details.
+Here are two arguments. If it rains, the street is wet. It rains. So the street is wet. And: if a number is even, you can divide it by 2 with nothing left over. Six is even. So you can divide 6 by 2 with nothing left over.
 
-Why bother? Because logical structure is what determines whether reasoning is valid. The argument "If it is raining, then the ground is wet; it is raining; therefore the ground is wet" has exactly the same structure as "If the number is even, then it is divisible by 2; the number is even; therefore it is divisible by 2." Both are instances of "If P, then Q; P; therefore Q." By working with variables, you study all arguments of this form simultaneously rather than analyzing each one individually.
+They are about different things, yet they have the same bones. Logic shows the bones with letters.
 
-The key difference from algebraic variables: in algebra, x represents a number and can take values like 3 or -7.5. In logic, P represents a complete statement and can take exactly two values — true or false. There is no "partially true" or "somewhat false" in classical logic. When you substitute a specific statement for P, that statement is either true or false, and the logical structure tells you what follows.
+A letter such as P or Q stands for a whole **statement**, a sentence that is true or false. A **key** says what each letter means. The letters are only labels. Within one argument, each letter keeps its statement from start to end.
 
-The letters you choose are arbitrary. P and Q are traditional, but you could use A and B, or S₁ and S₂, or any other labels. What matters is consistency: once you define P as "it is raining," you must use P for that same statement throughout the argument. This is the same discipline as algebra — once you say x = 3, you cannot later treat x as 5 within the same problem.
+Here is a worked example. If the battery is dead, the car does not start. The battery is dead. So the car does not start.
 
-This abstraction is what turns logic from a collection of specific arguments into a general science of reasoning. Every rule you will learn — about conditionals, contrapositives, truth tables, and proofs — will be stated in terms of variables, and will therefore apply to every possible argument with the matching structure.
+First write the key:
+P: the battery is dead
+Q: the car does not start
+
+Then write the form:
+If P, then Q
+P
+So Q
+
+Now fill the same form with a new story. P: 14 is even. Q: 14 is divisible by 2. If 14 is even, it is divisible by 2. It is even, so it is divisible by 2. Both arguments stand, because the form is valid. Valid means that true premises always give a true conclusion.
+
+Small words matter when you write letters. The word “but” joins like “and”. A sentence such as “Q if P” means “if P, then Q”, because the condition follows “if”. But “P only if Q” means “if P, then Q”. You may ride only if you have a ticket: whoever may ride has a ticket. The word “or” needs at least one true part, and both may be true. And “not P” only says that P is false.
+
+What do the letters give you? You check a form once. Then you can use it for every topic. The story may change, but the check does not.
+
+What do you lose? The letters drop the story, so you must keep the key to read it back. Without the key, nobody can tell what P said or what Q said.

@@ -42,10 +42,10 @@
    "suggests": "may know the tool by its name only",
    "next": "say the job in verbs: scoop, drain, turn, measure"
   },
-  "thinks-a-tool-is-always-needed": {
-   "looks": "misses that something at hand does the job",
-   "suggests": "may think each recipe word needs its own tool",
-   "next": "ask: what is this tool doing, and what else in the kitchen does that?"
+  "makes-do-too-long": {
+   "looks": "makes do though the tool is missing often or something is unsafe",
+   "suggests": "may want to save money, which is often right",
+   "next": "ask: how often is it missing, and what can go wrong without it?"
   }
  },
  "tasks": [
@@ -71,8 +71,8 @@
       "t": "They cook chicken every week and guess when it is done; a food thermometer costs little.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       },
       "w": "w1"
      },
@@ -80,24 +80,24 @@
       "t": "They boil pasta for six in a pot that holds two quarts.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They cut everything on a china plate.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They lift hot pans with a damp dish towel; there are no pot holders.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       },
       "w": "w2"
      },
@@ -105,48 +105,48 @@
       "t": "They bake every Sunday and guess flour with a coffee mug.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They have one wobbly pan with a loose handle and cook in it daily.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They fish potatoes out of boiling water with a fork; there is no slotted spoon.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They stir soup with a plastic fork that melts at the edge.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "Four people eat leftovers daily, and there is not one box with a lid.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       }
      },
      {
       "t": "They roast vegetables twice a week on a cracked glass plate.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       },
       "w": "w3"
      },
@@ -154,8 +154,8 @@
       "t": "They have no thermometer in a refrigerator that feels warm.",
       "g": "g",
       "e": {
-       "h": "thinks-a-tool-is-always-needed",
-       "b": "thinks-a-tool-is-always-needed"
+       "h": "makes-do-too-long",
+       "b": "makes-do-too-long"
       },
       "w": "w4"
      },

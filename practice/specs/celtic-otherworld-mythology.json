@@ -67,6 +67,11 @@
    "looks": "says no tale has it",
    "suggests": "may have forgotten one of the four",
    "next": "go through the four one by one"
+  },
+  "thinks-of-other-tales": {
+   "looks": "finds it in all four, though it is in none",
+   "suggests": "may be thinking of another tale of an otherworld",
+   "next": "go through the four one by one and look for it"
   }
  },
  "tasks": [
@@ -672,7 +677,7 @@
       "t": "He dies first, and then his soul goes there.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w23"
@@ -681,7 +686,7 @@
       "t": "A judge weighs his good and bad deeds at the entrance.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w24"
@@ -690,7 +695,7 @@
       "t": "Ages pass for him there, and at home it was only a minute.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w25"
@@ -699,7 +704,7 @@
       "t": "In the end he wakes up, and it was a dream.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w26"
@@ -708,7 +713,7 @@
       "t": "He pays the way with gold coins.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w27"
@@ -717,7 +722,7 @@
       "t": "He enters through a mound.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w28"
@@ -726,7 +731,7 @@
       "t": "He grows old faster there than at home.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w29"
@@ -735,7 +740,7 @@
       "t": "He kills the ruler of the other world who invited him.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w30"
@@ -744,7 +749,7 @@
       "t": "He brings back food that ends a famine in his village.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w31"
@@ -753,7 +758,7 @@
       "t": "He goes there to look for a friend who has died.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w32"
@@ -762,7 +767,7 @@
       "t": "The place lies at the top of a high mountain.",
       "g": "n",
       "e": {
-       "a": "makes-a-rule-of-one-tale",
+       "a": "thinks-of-other-tales",
        "s": "gives-up-the-pattern"
       },
       "w": "w33"

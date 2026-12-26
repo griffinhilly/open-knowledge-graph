@@ -1,0 +1,881 @@
+{
+ "topic": "balance-symmetrical-asymmetrical-radial",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: tell the three plans apart with two tests, fold and turn",
+  "mirror": "symmetrical plan: fold on a line through the middle and the two sides meet",
+  "around": "radial plan: like parts stand around one middle; turn the picture part of the way and it looks the same",
+  "other": "asymmetrical plan: neither test works, and the sides still seem to hold each other; it is not another word for lopsided",
+  "near": "one part out of place is enough to fail the test; a near mirror is not a mirror",
+  "both": "many round plans fold too; then the middle that all parts share is what makes the plan radial"
+ },
+ "can": {
+  "grid": {
+   "claim": "recognize",
+   "does": "tests a pattern of squares by folding and by a quarter turn"
+  },
+  "thing": {
+   "claim": "transfer",
+   "does": "names the plan of a described thing from any place or time"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests real things and says which test failed"
+  },
+  "teach": {
+   "claim": "produce",
+   "does": "makes a counterexample for a wrong rule"
+  }
+ },
+ "errors": {
+  "misses-one-square": {
+   "looks": "calls a broken mirror or a broken wheel whole",
+   "suggests": "may look at the whole and not at the pairs",
+   "next": "compare row by row, from both ends toward the middle"
+  },
+  "stops-after-the-fold": {
+   "looks": "finds the fold and forgets the turn",
+   "suggests": "may think a picture has only one kind of order",
+   "next": "do the quarter turn as well: is it still the same?"
+  },
+  "sees-no-order": {
+   "looks": "says that nothing matches although a test works",
+   "suggests": "may have looked for equal squares in the wrong places",
+   "next": "read the first row from both ends"
+  },
+  "round-means-radial": {
+   "looks": "takes any round thing, or any middle, for a radial plan",
+   "suggests": "may go by the outline",
+   "next": "ask: do like parts stand all the way around the middle?"
+  },
+  "takes-equal-amount-for-mirror": {
+   "looks": "takes two sides with much on them for a mirror",
+   "suggests": "may count instead of comparing places",
+   "next": "fold in your mind: what lands on what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fold-or-turn",
+   "can": "grid",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grid",
+    "groups": {
+     "m": "It folds, but a quarter turn changes it",
+     "r": "A quarter turn changes nothing",
+     "n": "Neither test works"
+    },
+    "items": [
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDDDL, LDLDL, LDLDL, LLLLL, LDLDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LLDLL, LDDDL, LLLLL, DLDLD, LDLDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DDDDD, LLLLL, LDLDL, DLDLD, LDDDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: LDDDL, LLDLL, DDLDD, LDLDL, DLLLD",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLDLL, DDDDD, DLDLD, LLLLL, LLDLL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LDDDL, LDDDL, DLLLD, DLLLD, LLLLL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DLDLD, LLLLL, LLLLL, DDDDD, LDDDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDDDD, DLLLD, LDDDL, LDLDL, LLDLL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDDL, DLDLD, DDLDD, LLLLL, LDDDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: LLLLL, LDDDL, LLDLL, DLDLD, DLLLD",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DDDDD, LDLDL, LLDLL, DDDDD, LDDDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DDLDD, LDLDL, LDLDL, LLLLL, LDLDL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDLDD, DDLDD, DLDLD, DLLLD, LLDLL",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "n": "sees-no-order"
+      }
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDDDD, DLLLD, DLLLD, DLLLD, DDDDD",
+      "g": "r",
+      "e": {
+       "m": "stops-after-the-fold",
+       "n": "sees-no-order"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDDL, DDLDD, DLDLD, DDLDD, LDDDL",
+      "g": "r",
+      "e": {
+       "m": "stops-after-the-fold",
+       "n": "sees-no-order"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DDLDD, DLLLD, LLLLL, DLLLD, DDLDD",
+      "g": "r",
+      "e": {
+       "m": "stops-after-the-fold",
+       "n": "sees-no-order"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: LDDLL, LLLLD, DLLLD, DLLLL, LLDDL",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDLLL, LLLLD, LLLLL, DLLLL, LLLDL",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDLDL, DDLDD, LLDLL, DDLDD, LDLDL",
+      "g": "r",
+      "e": {
+       "m": "stops-after-the-fold",
+       "n": "sees-no-order"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLDDL, DLLLL, DLDLD, LLLLD, LDDLL",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬛ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬛ ⬜ ⬛\nRow by row, D dark, L light: DLDDD, DDDDL, DDDDD, LDDDD, DDDLD",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DDLLD, LLLLD, LLLLL, DLLLL, DLLDD",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLLDL, DLLLL, LLDLL, LLLLD, LDLLL",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: LDLDL, DDDDD, LDDDL, DDDDD, LDLDL",
+      "g": "r",
+      "e": {
+       "m": "stops-after-the-fold",
+       "n": "sees-no-order"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDDLD, LLLLD, DLLLD, DLLLL, DLDDD",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DLLDD, DLLLL, LLDLL, LLLLD, DDLLD",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDDLD, LDDDD, DDLDD, DDDDL, DLDDD",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "n": "sees-no-order"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDLDL, LLDLL, DLLLD, LLLDL, DDLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLDLL, DLLLD, LDLDL, DDLLD, LLLLL",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nRow by row, D dark, L light: LLDLL, LDLDL, DLLLD, LDLLL, DLDLD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLDLL, DLDLD, DLLDD, DLDLD, DDLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DLLLD, LDDDL, LLDLL, DLLDD, LDLDL",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LDLDL, LLDLL, DDDLD, LLDLL, LLDLL",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDDDD, DLLLL, LLDLL, LDLDL, DDDDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDL, LDLDL, DDLDD, DLLLL, DDDDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDDDL, DLLLD, LDDDL, DLLLD, DLLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDLDL, DLLLD, DLLLD, LLLLL, DLDDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLDLL, LDLDL, DLDLD, DLDLD, DLLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDDDD, LDDDL, LLLLL, DLLLD, DDLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DDDDD, LDLDL, DLLLD, DLDLD, LDLDD",
+      "g": "n",
+      "e": {
+       "m": "misses-one-square",
+       "r": "misses-one-square"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-plans-around-the-world",
+   "can": "thing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "thing",
+    "groups": {
+     "m": "symmetrical: two sides mirror each other",
+     "r": "radial: like parts around a middle",
+     "a": "asymmetrical: neither"
+    },
+    "items": [
+     {
+      "t": "A bicycle wheel: 32 spokes run from the hub to the rim",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A daisy seen from above, petals all around the yellow center",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A cook’s tray: twelve dumplings in a ring around a bowl of sauce",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A sun of clay: sixteen equal rays around a plain disk",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A round window: twelve glass panels fan out from a small circle",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A sea star with five equal arms",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "Eight dancers in a circle, each with one arm to the middle",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A basket base from Botswana: strips woven outward from one knot, the same all around",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "Fireworks: one burst, sparks flying out evenly on every side",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A sliced orange: ten equal wedges meet in the center",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "Round tent, seen from above: roof poles run from the center to the wall",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A moth with open wings, drawn from above",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The front of the Taj Mahal: a dome in the middle, two towers left, two right",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A violin body from the front, with the strings taken off",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A mask from Ivory Coast: one eye, one ear and one horn on either side of the nose",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "Two stone lions face each other across a gate",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A Greek temple front: four columns left of the door, four right, a pointed roof",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A Chinese paper cut of a vase, folded once before cutting",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A wooden chair from the front: two arms, two legs, one back",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "A kite with the same tail ribbon left and right",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      }
+     },
+     {
+      "t": "An oval mirror: a bird left, the same bird right, both looking to the middle",
+      "g": "m",
+      "e": {
+       "r": "round-means-radial",
+       "a": "sees-no-order"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A page: photo of a canoe large on the left, three short lines low on the right",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "Ink on silk: one pine bends in from the left, the right side is mist",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A raked garden in Kyoto with fifteen stones in five groups of different sizes",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A round plate: three carp swim along one edge, the rest is bare",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A desk: tall lamp at one end, low stack of books at the other",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "takes-equal-amount-for-mirror"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A street photo: a red truck close by, a row of small houses far off on the other side",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A shelf with two vases left and one wide bowl right",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "takes-equal-amount-for-mirror"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A poster: a giant number 7 in the lower left, a small ship in the upper right",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A house with its door at the far left and one long window beside it",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A portrait: the head left of the middle, a dark curtain on the right",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A robe with one crane that flies from the left hem up to the right shoulder",
+      "g": "a",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "r": "round-means-radial"
+      }
+     },
+     {
+      "t": "A clock face: the hands at ten past ten, but look only at the twelve marks",
+      "g": "r",
+      "e": {
+       "m": "takes-equal-amount-for-mirror",
+       "a": "sees-no-order"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-tests-for-real-things",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a leaf, a key and a jar lid",
+      "b": "the lid turns; many leaves nearly fold; the key does neither"
+     },
+     {
+      "a": "a spoon, a coin and a mug",
+      "b": "the spoon folds; the edge of the coin turns; the mug folds only if you look at the handle from the front"
+     },
+     {
+      "a": "a capital A, a capital F and a plus sign, each drawn 3 inches tall",
+      "b": "A folds; the plus sign turns and folds; F does neither"
+     },
+     {
+      "a": "a glove or mitten, a button and a fork",
+      "b": "the button turns; the fork folds; the glove does neither, because of the thumb"
+     }
+    ]
+   },
+   "materials": "pencil, two sheets of thin paper, three small things: {a}",
+   "setup": "three things: {a}",
+   "ask": "lay each thing down and trace its outline, or draw it as large as your hand | fold test: fold the drawing down its middle and hold it against the light: do the lines meet? | turn test: put the pencil point on the middle and turn the paper a quarter: does it look the same? | write for each: folds, turns, both or neither | compare: {b} | without sight, or with eyes shut: feel both edges at the same time from top to bottom; then turn the thing and feel again | last: find one thing in the room that fails both tests and still looks steady to you; say what is on each side",
+   "watch": [
+    {
+     "see": "the lines nearly meet",
+     "means": "most grown things are a little uneven",
+     "next": "write “nearly”, and say where it differs"
+    },
+    {
+     "see": "you call the thing radial because its outline is round",
+     "means": "the parts inside count too",
+     "next": "check a round plate with a picture on one side"
+    },
+    {
+     "see": "something passes both tests",
+     "means": "that is right for many wheels, flowers and the plus sign",
+     "next": "name the middle: if like parts stand all around it, call it radial"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "break-the-wrong-rule",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "If it is not symmetrical, it is not balanced.",
+      "h": "two small things near one edge, one large thing near the middle on the other side"
+     },
+     {
+      "q": "If it is round, it is radial.",
+      "h": "a round frame with everything on one side"
+     },
+     {
+      "q": "If both sides hold the same number of things, it is symmetrical.",
+      "h": "three things left, three right, at different heights"
+     },
+     {
+      "q": "Radial pictures can never be folded.",
+      "h": "a wheel with four equal spokes"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody says: “{q}”",
+   "ask": "a counterexample is one case that breaks a rule | think of a picture that breaks this one; an idea if you need it: {h} | draw it in two minutes, simple shapes are enough, or describe it in three sentences | show it or read it to a partner; alone: put it away for an hour, then look as if you had never seen it | write under it: this rule fails, because ... | now mend the rule: change one word or add one, so that it becomes true",
+   "watch": [
+    {
+     "see": "the picture shows the rule instead of breaking it",
+     "means": "the example fits what the person said",
+     "next": "say the rule with “always” in it, then look for a case where it is false"
+    },
+    {
+     "see": "someone says that your picture is not balanced",
+     "means": "balance is a judgment, and people differ",
+     "next": "ask two more people, or move one part and ask again"
+    },
+    {
+     "see": "the mended rule starts with “sometimes”",
+     "means": "true, but it says little",
+     "next": "name the case: “If ..., then ...”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "repairing a broken mirror; which statements about balance can be checked": "symmetry-asymmetry-and-radial-balance",
+  "slide patterns; turning without folding": "symmetry-types-characteristics-and-effects",
+  "what a plan says to people": "balance-symmetry-asymmetry-dynamics",
+  "what makes a part heavy": "visual-weight-distribution-and-balance",
+  "is it well balanced": "people judge it; not scored",
+  "merge": "this page and symmetry-asymmetry-and-radial-balance say the same three things; first candidate to become one page"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://en.wikipedia.org/wiki/Rotational_symmetry",
+  "https://en.wikipedia.org/wiki/Taj_Mahal"
+ ],
+ "lines": {
+  "grid": "Test the pattern of squares. Fold it down the middle; give it a quarter turn. What do you find?",
+  "grid.m": "Every row reads the same from both ends, so the halves meet. After a quarter turn the picture is another one.",
+  "grid.r": "After a quarter turn each dark square lands on a dark one.",
+  "grid.n": "At least one row differs when you read it from the other end, and the turn fails as well.",
+  "grid.w14": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w15": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w16": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w17": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w18": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w19": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w20": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w21": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w22": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w23": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w24": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w25": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w26": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w27": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w28": "The fourth row breaks the mirror: read from the left it is L L L D L, from the right L D L L L. The turn fails as well.",
+  "grid.w29": "The fourth row breaks the mirror: read from the left it is D D L L D, from the right D L L D D. The turn fails as well.",
+  "grid.w30": "The fourth row breaks the mirror: read from the left it is L D L L L, from the right L L L D L. The turn fails as well.",
+  "grid.w31": "The third row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w32": "The fourth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w33": "The third row breaks the mirror: read from the left it is D D D L D, from the right D L D D D. The turn fails as well.",
+  "grid.w34": "The second row breaks the mirror: read from the left it is D L L L L, from the right L L L L D. The turn fails as well.",
+  "grid.w35": "The fourth row breaks the mirror: read from the left it is D L L L L, from the right L L L L D. The turn fails as well.",
+  "grid.w36": "The fifth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w37": "The fifth row breaks the mirror: read from the left it is D L D D D, from the right D D D L D. The turn fails as well.",
+  "grid.w38": "The fifth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w39": "The first row breaks the mirror: read from the left it is L D D D D, from the right D D D D L. The turn fails as well.",
+  "grid.w40": "The fifth row breaks the mirror: read from the left it is L D L D D, from the right D D L D L. The turn fails as well.",
+  "thing": "Go only by the description. If like parts stand all the way around one middle, call it radial, even if it folds too. Which plan is it?",
+  "thing.m": "One line divides it, and each part has its twin at the same distance on the other side.",
+  "thing.r": "Like parts stand all the way around one middle.",
+  "thing.a": "The sides hold different things, and nothing is repeated around a middle.",
+  "thing.w12": "The body is the line; each wing has its twin. Nothing repeats around a middle.",
+  "thing.w18": "One fold gives two equal halves and nothing more.",
+  "thing.w21": "The frame is round, but the birds are two halves, not a ring.",
+  "thing.w24": "The groups differ in size and stand at uneven places. No line gives equal halves.",
+  "thing.w25": "The plate is round, the plan is not: the carp are on one side only.",
+  "thing.w26": "Both ends hold something, but nothing has a twin.",
+  "thing.w28": "Two against one: no twin on the other side.",
+  "thing.w33": "The marks stand evenly around the middle. The hands were left out on purpose."
+ }
+}

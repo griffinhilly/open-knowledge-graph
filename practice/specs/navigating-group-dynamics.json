@@ -53,6 +53,16 @@
    "looks": "takes an open question for trouble or delay",
    "suggests": "may want to be done",
    "next": "ask: what could the group find out through it?"
+  },
+  "takes-settling-for-pressure": {
+   "looks": "takes a step toward a decision for pressure",
+   "suggests": "a step toward a decision was taken for pressure. Both want an end to the talk",
+   "next": "ask whether somebody may still say no"
+  },
+  "takes-pressure-for-an-invitation": {
+   "looks": "takes pressure for an open question",
+   "suggests": "it speaks to somebody directly, so it may sound like an invitation",
+   "next": "ask whether a no would be welcome"
   }
  },
  "tasks": [
@@ -391,7 +401,7 @@
       "t": "Come on, everybody else agrees.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -399,7 +409,7 @@
       "t": "Only you are making trouble.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       },
       "w": "w2"
@@ -408,7 +418,7 @@
       "t": "A real friend would say yes.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       },
       "w": "w3"
@@ -417,7 +427,7 @@
       "t": "We have no time for your questions.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       },
       "w": "w4"
@@ -426,7 +436,7 @@
       "t": "Whoever is against it can leave.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -434,7 +444,7 @@
       "t": "Do not be a baby.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -442,7 +452,7 @@
       "t": "You will see what happens if you say no.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -450,7 +460,7 @@
       "t": "Nobody wants to hear that.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -458,7 +468,7 @@
       "t": "Are you with us or against us?",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -466,7 +476,7 @@
       "t": "After all we did for you, you owe us this.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       },
       "w": "w5"
@@ -475,7 +485,7 @@
       "t": "Then we will tell everybody that it was you.",
       "g": "p",
       "e": {
-       "o": "takes-pressure-for-a-decision",
+       "o": "takes-pressure-for-an-invitation",
        "d": "takes-pressure-for-a-decision"
       }
      },
@@ -483,56 +493,56 @@
       "t": "We have two ideas: which fits our goal better?",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "Let us vote, and write down who disagrees.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "Omar writes, Mei calls, I print: “All right?”",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "We try it for a week and then look again.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "I sum up: “Friday, three o’clock, in the gym.”",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "All have spoken; can everybody live with plan B?",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "The money is enough for one: which first?",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "The paper is due Thursday, so let us choose today.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       },
       "w": "w6"
      },
@@ -540,21 +550,21 @@
       "t": "Let us write down what we have settled.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "Hands up for the lake; hands up for the museum.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       }
      },
      {
       "t": "We leave it open until Ana is back.",
       "g": "d",
       "e": {
-       "p": "takes-a-question-for-delay"
+       "p": "takes-settling-for-pressure"
       },
       "w": "w7"
      }

@@ -57,6 +57,11 @@
    "looks": "thinks that it does not tell it",
    "suggests": "may not know the word measure",
    "next": "a measure is what stands between two bar lines"
+  },
+  "bottom-number-is-new": {
+   "looks": "thinks the bottom number does not tell it",
+   "suggests": "may not know yet what the bottom number is for",
+   "next": "ask: which number names the kind of note?"
   }
  },
  "tasks": [
@@ -358,7 +363,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -382,7 +387,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -406,7 +411,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -430,7 +435,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -454,7 +459,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -478,7 +483,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -502,7 +507,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -526,7 +531,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -550,7 +555,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -574,7 +579,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      },
      {
@@ -614,7 +619,7 @@
       "g": "bot",
       "e": {
        "top": "swaps-the-numbers",
-       "no": "overlooks-what-it-tells"
+       "no": "bottom-number-is-new"
       }
      }
     ]

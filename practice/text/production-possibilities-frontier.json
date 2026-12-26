@@ -7,7 +7,7 @@
    "next": "Ask whether the line moves, or the point."
   },
   "idle-is-growth": {
-   "means": "You took the use of idle hands for a shift of the line. More is made in both cases.",
+   "means": "You mixed up the use of idle hands with a shift of the line. More is made in both cases.",
    "next": "Ask whether they could have made this much before."
   },
   "trade-off-is-growth": {

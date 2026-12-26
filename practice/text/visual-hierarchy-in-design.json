@@ -1,0 +1,152 @@
+{
+ "title": "Visual hierarchy",
+ "intro": "You are learning to make levels that a reader can see, in the order the reader needs.",
+ "errors": {
+  "maker-before-reader": {
+   "means": "It is easy to design for ourselves without noticing.",
+   "next": "Ask what the reader is standing there to do."
+  },
+  "all-loud": {
+   "means": "Each part may have seemed important on its own.",
+   "next": "Ask which one may be seen last, and make it quieter."
+  },
+  "levels-against-meaning": {
+   "means": "The look may have been chosen by taste or by the room left.",
+   "next": "Write 1, 2, 3 next to the parts, then look at the sizes."
+  },
+  "equal-things-unequal": {
+   "means": "Variety can look livelier, but it also says that one thing counts more.",
+   "next": "Ask: does the reader have to pick one of them first?"
+  },
+  "color-only": {
+   "means": "Color is quick to use, so it may carry the level alone.",
+   "next": "Look at what is left in black and white."
+  },
+  "check-as-proof": {
+   "means": "A half-closed-eyes check is quick and can feel convincing.",
+   "next": "Ask somebody else to find what they need."
+  }
+ },
+ "tasks": {
+  "what-comes-first-here": {
+   "title": "What comes first here?",
+   "about": "This checks that you can choose levels that fit what the reader has to do."
+  },
+  "levels-that-fail": {
+   "title": "Levels that fail",
+   "about": "This checks that you can tell how a set of levels goes wrong."
+  },
+  "one-notice-two-readers": {
+   "title": "One notice, two readers",
+   "materials": "pencil and paper",
+   "setup": "Facts: {f}.\nReader 1: {a}.\nReader 2: {b}.",
+   "say": "For each reader, number the facts 1, 2, 3, with no more than three levels. Make two small pages by hand with the same facts, one for each reader. Use only size, thickness and room, not color.\nHalf-close your eyes: is level one left? Give each page to somebody with that reader’s task and count the seconds. Then make one page that serves both. What did you give a fixed place?",
+   "watch": [
+    {
+     "see": "If both pages look alike:",
+     "means": "You ordered the facts as the writer, not as the reader.",
+     "next": "Act out the reader: what do you do with the page in your hand?"
+    },
+    {
+     "see": "If you made six levels:",
+     "means": "Nobody can tell them apart.",
+     "next": "Join them until there are three."
+    },
+    {
+     "see": "If the quiet level cannot be read:",
+     "means": "You made it pale or tiny to make it quiet.",
+     "next": "Keep it dark and small."
+    }
+   ]
+  },
+  "quiet-it-down": {
+   "title": "Quiet it down",
+   "materials": "pencil and paper",
+   "setup": "Page: {x}.",
+   "say": "Copy its parts as plain boxes that show only size and darkness. Write in each box what it is. Which one does the reader need first?\nDraw the boxes again. You may only make things smaller, thinner or farther away, never larger. When is the first thing clear? Count your steps. Last, write the page as a list for someone who listens: first, second, third.",
+   "watch": [
+    {
+     "see": "If you made the title larger:",
+     "means": "That breaks the rule of this task, and it is a common habit.",
+     "next": "Put it back and quiet its two strongest neighbors."
+    },
+    {
+     "see": "If it is clear after two steps:",
+     "means": "Few pages need more.",
+     "next": "Ask what else could go now."
+    },
+    {
+     "see": "If your list has another order than your page:",
+     "means": "One of the two is wrong for the reader.",
+     "next": "Ask which one you would want to hear."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "first.i1": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i1.why": "The rider has to decide at once: wait or run?",
+  "first.i2": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i2.why": "If it is missed, somebody gets hurt; the other two do no harm when they are missed.",
+  "first.i3": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i3.why": "Whoever stands there wants to get in.",
+  "first.i4": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i4.why": "With these the visitor finds the way; the rest can be read at home.",
+  "first.i5": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i5.why": "The cook looks back at it again and again with full hands.",
+  "first.i6": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i6.why": "It has to be understood from afar and before the first step.",
+  "first.i7": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i7.why": "Families must change their plans.",
+  "first.i8": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i8.why": "The number is what the finger looks for.",
+  "first.i9": "What is the first repair? Tap one. Then tap the check mark.",
+  "first.i9.why": "Strong is what is stronger than its neighbors; taking away works faster than adding.",
+  "first.i10": "What will visitors think? Tap one. Then tap the check mark.",
+  "first.i10.why": "A difference in size is read as a difference in importance, so equal rooms should look equal.",
+  "first.i11": "What is wrong? Tap one. Then tap the check mark.",
+  "first.i11.why": "For some buyers this line decides; pale and tiny say: do not bother.",
+  "first.i12": "What happens? Tap one. Then tap the check mark.",
+  "first.i12.why": "Only the color made the level; size, thickness or room would have stayed.",
+  "first.i13": "What does this suggest? Tap one. Then tap the check mark.",
+  "first.i13.why": "What survives the blur has the strongest contrast; if the title should be first, weaken the star.",
+  "first.i14": "Which one counts more? Tap one. Then tap the check mark.",
+  "first.i14.why": "The squint is a hint about contrast; the tester shows whether the message arrives.",
+  "first.i15": "Most people want to send. What would help? Tap one. Then tap the check mark.",
+  "first.i15.why": "The common step should be the easy one; the risky one stays readable but less strong.",
+  "first.i16": "What does the listener miss? Tap one. Then tap the check mark.",
+  "first.i16.why": "All words are read aloud alike; the marks would let the listener hear and jump from heading to heading.",
+  "first.i17": "Which levels does a reader see? Tap one. Then tap the check mark.",
+  "first.i17.why": "40 and 39 cannot be told apart at a glance.",
+  "first.i18": "Which levels does a reader see? Tap one. Then tap the check mark.",
+  "first.i18.why": "Each size is almost twice the next, so the steps are clear.",
+  "first.i19": "Why do some people see the small line first? Tap one. Then tap the check mark.",
+  "first.i19.why": "Two tools disagree here: size says title, contrast says small line. Make them agree.",
+  "first.i20": "Is a hierarchy missing? Tap one. Then tap the check mark.",
+  "first.i20.why": "Levels are for things of different importance; here none is meant.",
+  "first.i21": "Which page shows that this can be false? Tap one. Then tap the check mark.",
+  "first.i21.why": "The photo is the largest, but the news is the small line; the other two fit the sentence.",
+  "first.i22": "What would be a better way? Tap one. Then tap the check mark.",
+  "first.i22.why": "Quiet must still be readable: the standard asks for 4.5 to 1 for normal text.",
+  "first.i23": "How can one label serve both? Tap one. Then tap the check mark.",
+  "first.i23.why": "Not every reader has the same task; what is easy to find need not be the loudest.",
+  "fail": "What is wrong with the levels? Tap one. Then tap the check mark.",
+  "fail.l": "Everything is strong, so nothing comes first.",
+  "fail.f": "Things of different importance have the same quiet look, so no start can be seen.",
+  "fail.w": "There is a clear first, but it is not what the reader needs.",
+  "first.i24": "What belongs on level one? Tap one. Then tap the check mark.",
+  "first.i24.why": "The visitors want to know when they can come in.",
+  "first.i25": "How many levels does a reader see? Tap one. Then tap the check mark.",
+  "first.i25.why": "30 is clearly larger, but 15 and 14 cannot be told apart at a glance.",
+  "first.i26": "What may readers think? Tap one. Then tap the check mark.",
+  "first.i26.why": "A difference in look is read as a difference in importance.",
+  "first.i27": "What happens to the first loud line? Tap one. Then tap the check mark.",
+  "first.i27.why": "A thing is strong only when it is stronger than its neighbors.",
+  "first.i28": "Can one still tell roads from paths? Tap one. Then tap the check mark.",
+  "first.i28.why": "Thickness made the levels, not color, so they are still there.",
+  "first.i29": "What do you know now? Tap one. Then tap the check mark.",
+  "first.i29.why": "The check shows contrast. Whether readers understand the number, only readers can show.",
+  "first.i30": "What does the listener gain? Tap one. Then tap the check mark.",
+  "first.i30.why": "The mark tells the program that this is a heading, so a listener can go from heading to heading."
+ }
+}

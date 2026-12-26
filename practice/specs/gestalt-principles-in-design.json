@@ -1,0 +1,689 @@
+{
+ "topic": "gestalt-principles-in-design",
+ "learner": "self",
+ "understand": {
+  "read": "readers take what is near, alike, framed together or in one line as belonging together, whether the maker meant it or not",
+  "fit": "a layout is clear when the groups that are seen are the groups that are meant",
+  "label": "a label must be clearly nearer to its own field than to the next one",
+  "like": "use one look for one meaning; a second look only for a second meaning",
+  "frame": "a frame or a colored field around things is a strong sign that they belong together; it can beat distance",
+  "line": "lines and rows lead the eye: at crossings let the smooth way be the right one",
+  "mend": "mend in order: first space, then likeness, then frames; take away before you add"
+ },
+ "can": {
+  "label": {
+   "claim": "recognize",
+   "does": "predicts from the layout to which box a label seems to belong"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the wrong grouping in a layout and the smallest repair"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "repairs a layout by gaps before adding anything"
+  },
+  "scribble": {
+   "claim": "transfer",
+   "does": "tests a real page without its words and argues for one change"
+  }
+ },
+ "errors": {
+  "reads-the-meaning-not-the-layout": {
+   "looks": "answers with what the maker meant",
+   "suggests": "may know the content and not look at gaps",
+   "next": "cover the words, or read them as bla bla: what is grouped?"
+  },
+  "overlooks-the-stronger-sign": {
+   "looks": "follows distance though a frame or line says otherwise",
+   "suggests": "may use one principle only",
+   "next": "ask: is there a frame, a line, a color?"
+  },
+  "adds-instead-of-parting": {
+   "looks": "adds frames, colors or arrows where space would do",
+   "suggests": "may think of a layout as things and not of its gaps",
+   "next": "try the move of one gap first"
+  },
+  "one-look-two-meanings": {
+   "looks": "gives one look to different things, or two looks to one kind",
+   "suggests": "may choose looks for decoration",
+   "next": "write a legend: this look means ..."
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-label-is-it",
+   "can": "label",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "label",
+    "groups": {
+     "a": "to the box above",
+     "b": "to the box below",
+     "n": "the layout does not say"
+    },
+    "items": [
+     {
+      "t": "Gap to the upper box: 2 mm. Gap to the lower box: 12 mm.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A frame runs around the word and the upper box.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. Word and upper box lie on one yellow field, the lower box on white.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A short line runs from the word up to the box.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. Word and upper box are blue, the lower box is black.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "The word touches the lower edge of the upper box; a finger’s width of space follows.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A thick bar crosses the page right below the word.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Three empty lines come after the word, none before it.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. An arrow leads from the word to the upper box.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "The word is 4 mm from the upper box and 5 cm from the lower one.",
+      "g": "a",
+      "e": {
+       "b": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Gap to the upper box: 14 mm. Gap to the lower box: 3 mm.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A frame runs around the word and the lower box.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. The word and the lower box stand on one gray field.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A thin line joins the word to the lower box.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. The word and the lower box are red, the upper box is gray.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "The word sits right on top of the lower box; a wide space lies above it.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A thick bar crosses the page right above the word.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Two empty lines come before the word, none after it.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Equal gaps. A dotted path leads from the word down to the box.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "The upper box ends 4 cm above the word; the lower box begins 5 mm below it.",
+      "g": "b",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "n": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "t": "Gap to the upper box: 6 mm. Gap to the lower box: 6 mm. All three are black.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. One frame runs around the word and both boxes.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. The word is green, both boxes are black.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. A line runs from the word to each of the boxes.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "One empty line before the word and one after it, all in one color.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. Everything lies on one blue field.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. A thick bar crosses above the word, and an equal one below it.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "The word is large and bold and stands exactly halfway between two equal boxes.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Both boxes touch the word, one from above and one from below; all are gray.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "t": "Equal gaps. The upper box, the word and the lower box each have an equal frame of their own.",
+      "g": "n",
+      "e": {
+       "a": "reads-the-meaning-not-the-layout",
+       "b": "reads-the-meaning-not-the-layout"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-groups",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A form: box, 8 mm, the word “Town”, 8 mm, box, 8 mm, the word “Street”, 8 mm, box.",
+      "a": "Each word is as near to one box as to the other.",
+      "no": {
+       "The boxes are too large for such short words.": "adds-instead-of-parting",
+       "The words are too short.": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A form: every word stands exactly halfway between two boxes.",
+      "a": "Move each word closer to its own box.",
+      "no": {
+       "Draw an arrow from each word to its box.": "adds-instead-of-parting",
+       "Give each word and box a color of its own.": "adds-instead-of-parting"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "Bring the prices closer to the food.",
+      "no": {
+       "Print all the prices in red.": "one-look-two-meanings",
+       "Make the gaps between the rows smaller.": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "be smaller within a column than between columns",
+      "no": {
+       "be equal in both directions": "reads-the-meaning-not-the-layout",
+       "be smaller within a row than between rows": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "STOP is taken for one of the light buttons.",
+      "no": {
+       "The light buttons cannot be pressed any more.": "reads-the-meaning-not-the-layout",
+       "Round buttons are harder to press.": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "STOP and three light buttons look alike and stand in one even row.",
+      "a": "Give STOP another form and color.",
+      "no": {
+       "Move STOP away from the others.": "overlooks-the-stronger-sign",
+       "Draw a frame around the three light buttons.": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "one net of one kind of thing",
+      "no": {
+       "rivers that lie above the roads": "reads-the-meaning-not-the-layout",
+       "roads that are longer than they are": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "The straight way on belongs to the other line.",
+      "no": {
+       "The two lines are too long for one small map.": "reads-the-meaning-not-the-layout",
+       "The point is too small.": "adds-instead-of-parting"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "click on the headline",
+      "no": {
+       "skip all the links": "reads-the-meaning-not-the-layout",
+       "read the headline as the last link": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "seven different kinds of heading",
+      "no": {
+       "one kind of heading in good order": "reads-the-meaning-not-the-layout",
+       "that the last heading matters most": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "It shows story B.",
+      "no": {
+       "It shows story A.": "reads-the-meaning-not-the-layout",
+       "It belongs to neither.": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "the two on the panel",
+      "no": {
+       "the two that are near each other": "overlooks-the-stronger-sign",
+       "all three": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "Take frames away and use space.",
+      "no": {
+       "Make the outer frame thicker.": "adds-instead-of-parting",
+       "Give each frame a color of its own.": "adds-instead-of-parting"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "They fill the gaps.",
+      "no": {
+       "The stripes all have one color, and this makes a letter.": "one-look-two-meanings",
+       "The stripes lie close to other logos.": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "The gaps are too small to be seen, or the stripes run together.",
+      "no": {
+       "Pens are looked at only from above.": "reads-the-meaning-not-the-layout",
+       "A letter must never have gaps.": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "It is unclear which circle belongs to “no”.",
+      "no": {
+       "Nobody sees that there are four choices.": "reads-the-meaning-not-the-layout",
+       "The circles look like letters.": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "Let a new reader circle what belongs together.",
+      "no": {
+       "Ask the maker which groups were meant.": "reads-the-meaning-not-the-layout",
+       "Count how many principles were used.": "adds-instead-of-parting"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "nothing, unless the groups are named in words as well",
+      "no": {
+       "the same as they tell anybody else": "reads-the-meaning-not-the-layout",
+       "only which fields are large": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "one empty line between the two",
+      "no": {
+       "an empty line after every line": "overlooks-the-stronger-sign",
+       "bold print for the whole block": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "The layout says something else than the words.",
+      "no": {
+       "Then the words should be longer.": "adds-instead-of-parting",
+       "Then readers need a lesson on Gestalt.": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "the places of the two groups",
+      "no": {
+       "the size of the letters on the sign": "adds-instead-of-parting",
+       "the color of both arrows": "one-look-two-meanings"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "With these principles you know what each viewer will see.",
+      "no": {
+       "With these principles you can often guess the groups.": "reads-the-meaning-not-the-layout",
+       "With these principles you can look for causes of mistakes.": "reads-the-meaning-not-the-layout"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "a wider gap in the middle",
+      "no": {
+       "a wider gap after each of the buttons": "overlooks-the-stronger-sign",
+       "a frame around all eight buttons": "overlooks-the-stronger-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "the bread",
+      "no": {
+       "the cake": "reads-the-meaning-not-the-layout",
+       "both together": "overlooks-the-stronger-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "form-that-misleads",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a sign-up sheet: name, class, phone, food"
+     },
+     {
+      "f": "a lunch menu: six dishes, six prices, two of them without meat"
+     },
+     {
+      "f": "a control panel: STOP, light on, light off, louder, softer"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "your job: {f}",
+   "ask": "draw it first so that it misleads: equal gaps, one look for all | write down which mistake a hurried reader will make | second version: change only gaps | third version: you may add one thing, a frame or a second look | test: cover the words with scribbles and circle the groups; are they the groups you mean? or let somebody else do it | write one rule for the next form you draw",
+   "watch": [
+    {
+     "see": "the first version is already clear",
+     "means": "good layouts come by habit",
+     "next": "now set each word exactly halfway"
+    },
+    {
+     "see": "the second version has new lines and arrows",
+     "means": "only gaps were allowed",
+     "next": "rub them out and move things"
+    },
+    {
+     "see": "groups are right, but it is hard to find the first thing",
+     "means": "another problem: contrast",
+     "next": "see the page on visual separation"
+    },
+    {
+     "see": "the rule says: make it tidy",
+     "means": "nobody can check that",
+     "next": "say which gap must be smaller than which"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "read-the-scribbles",
+   "can": "scribble",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a page of a school book"
+     },
+     {
+      "s": "a package from the kitchen"
+     },
+     {
+      "s": "a map or a timetable"
+     }
+    ]
+   },
+   "materials": "the thing itself | thin paper to lay over it, or paper for a sketch | pencil",
+   "setup": "take {s}",
+   "ask": "trace only blocks, frames and lines; words become scribbles | circle on the scribbles what seems to belong together | write beside each circle why: near, alike, framed, in one line | now read the words: which circles are wrong? | propose the smallest change that mends one | write what speaks against your change: what gets worse or costs room?",
+   "watch": [
+    {
+     "see": "all circles are right",
+     "means": "then the page works",
+     "next": "choose the weakest group and say what holds it"
+    },
+    {
+     "see": "the scribbles are left out where the text is long",
+     "means": "length is part of the look",
+     "next": "draw a gray block"
+    },
+    {
+     "see": "the change mends one group and breaks another",
+     "means": "happens often",
+     "next": "circle again after the change"
+    },
+    {
+     "see": "nothing speaks against the change",
+     "means": "there is always a cost",
+     "next": "think of room, print and small screens"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dot patterns and names": "gestalt-principles-in-visual-perception",
+  "contrast and finding": "figure-ground-and-visual-separation",
+  "whether a layout is pretty": "not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gestalt_psychology",
+  "https://en.wikipedia.org/wiki/Principles_of_grouping",
+  "https://en.wikipedia.org/wiki/FedEx"
+ ],
+ "lines": {
+  "label": "a word stands between two empty boxes, one above it and one below it. to which box does it seem to belong?",
+  "label.a": "distance, frame, look or line ties the word to the upper box",
+  "label.b": "distance, frame, look or line ties the word to the lower box",
+  "label.n": "every sign is the same for both boxes, or two equal signs disagree",
+  "mend.i1": "people write their town into the box for the street. what is the likely cause?",
+  "mend.i1.why": "equal gaps do not say whether the word belongs to the box above or below",
+  "mend.i2": "which repair of that form is the smallest?",
+  "mend.i2.why": "a changed gap does the job; arrows and colors add things to read",
+  "mend.i3": "a price list has the food at the left edge and the prices at the far right edge. readers slip into the wrong row. which change helps?",
+  "mend.i3.why": "the way across is long, and the next row is near; closer prices tie each row together",
+  "mend.i4": "a table should be read down its columns. what must the gaps do?",
+  "mend.i4.why": "near things are seen together, so the small gap must run downward",
+  "mend.i5": "on a machine, STOP and three buttons for the light are all gray, round and equally spaced. what is the danger?",
+  "mend.i5.why": "same look and same gaps make one group of four",
+  "mend.i6": "which repair uses likeness?",
+  "mend.i6.why": "all three repairs can work; only this one changes the look and leaves the places alone",
+  "mend.i7": "on a map, all rivers and all roads are equal black lines. what does a reader wrongly see?",
+  "mend.i7.why": "one look says one kind; a second look would part them",
+  "mend.i8": "on a bus map, two lines meet and bend away from each other at the same point. riders follow the wrong one. why?",
+  "mend.i8.why": "the eye follows the smooth path; let the lines cross smoothly, or use two colors",
+  "mend.i9": "a web page shows links in blue. a headline is also blue, but it is no link. what will people do?",
+  "mend.i9.why": "one look has got two meanings",
+  "mend.i10": "a class poster has seven colors for seven headings of the same kind. what does this suggest to readers?",
+  "mend.i10.why": "different looks say different meanings; readers search for a legend that does not exist",
+  "mend.i11": "a photo stands close to story B, but it belongs to story A. a line of small print says so. what do hurried readers think?",
+  "mend.i11.why": "they see the nearness first and may never read the small print",
+  "mend.i12": "two fields are far apart, but one gray panel lies under both. a third field is near the first and outside the panel. what goes together?",
+  "mend.i12.why": "a common field is a strong sign and can beat distance",
+  "mend.i13": "a page has frames around frames around frames. which step comes first?",
+  "mend.i13.why": "each frame is one more thing to read; space can part groups without adding anything",
+  "mend.i14": "a logo shows a letter in stripes with gaps. people still read the letter. why?",
+  "mend.i14.why": "the eye closes a form when enough of its outline is left",
+  "mend.i15": "A letter in stripes can be read on a wall. The same letter, 4 mm high on a pen, cannot be read. What is the best reason?",
+  "mend.i15.why": "closing needs parts that can be seen; test a sign in the size in which it is used",
+  "mend.i16": "four choices stand in one line: ( ) yes ( ) no ( ) maybe ( ) later. all gaps are equal. what goes wrong?",
+  "mend.i16.why": "a circle stands on each side of the word; put each circle close to its word, with a wide gap after it",
+  "mend.i17": "what is the surest way to learn which groups a reader sees?",
+  "mend.i17.why": "the maker knows the content; a new reader has only the layout",
+  "mend.i18": "a form is read aloud by a program for a person who cannot see it. what do gaps and frames tell this person?",
+  "mend.i18.why": "nearness on the screen is not heard; a heading for each group is",
+  "mend.i19": "a recipe has ingredients and steps in one block, with equal lines. which single change parts them best?",
+  "mend.i19.why": "a gap parts only where it is larger than the others",
+  "mend.i20": "a maker says: “They only have to read properly.” what is the best answer?",
+  "mend.i20.why": "if many people make the same mistake, look for its cause on the page",
+  "mend.i21": "seats A to F are printed on a sign, and arrows point left and right. A B C stand near the right arrow, D E F near the left one. A to C are on the left. what must change?",
+  "mend.i21.why": "each group must stand by its own arrow; now nearness sends people the wrong way",
+  "mend.i22": "which claim goes too far?",
+  "mend.i22.why": "they describe what most people tend to see; a test with readers is still needed",
+  "mend.i23": "eight equal buttons stand in a row with equal gaps. the first four belong to sound, the last four to light. which change is enough?",
+  "mend.i23.why": "only a gap that differs from the others parts the row; equal gaps and one common frame part nothing",
+  "mend.i24": "a price stands 3 mm under the bread and 15 mm above the cake. what do shoppers think it costs?",
+  "mend.i24.why": "the price is much nearer to the bread"
+ }
+}

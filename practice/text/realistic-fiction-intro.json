@@ -1,0 +1,190 @@
+{
+ "title": "Realistic fiction",
+ "intro": "You are learning to tell what could happen in our world, even if it is rare, from what could not.",
+ "errors": {
+  "unlikely-is-impossible": {
+   "means": "“That never happens” is often said of rare things.",
+   "next": "Ask whether a law of nature forbids it."
+  },
+  "impossible-is-unlikely": {
+   "means": "The impossible part may have been read only in passing.",
+   "next": "Ask whether it could be filmed without any trick."
+  },
+  "everyday-for-unlikely": {
+   "means": "You may have been looking for something special.",
+   "next": "Ask how often it happens in a town."
+  },
+  "unlikely-for-everyday": {
+   "means": "You may have looked only at whether it is possible.",
+   "next": "Ask how many people you know this has happened to."
+  },
+  "everyday-for-impossible": {
+   "means": "The sentence may have been read too fast.",
+   "next": "Read the sentence again."
+  },
+  "old-is-unreal": {
+   "means": "Realistic does not have to mean today.",
+   "next": "Ask whether it could have happened a hundred years ago."
+  },
+  "odd-is-unreal": {
+   "means": "Surprise may have made a strange detail look like the break.",
+   "next": "Ask how it could happen without magic."
+  }
+ },
+ "tasks": {
+  "everyday-unlikely-impossible": {
+   "title": "Everyday, unlikely, impossible?",
+   "about": "This checks that you can tell a rare event from an impossible one."
+  },
+  "which-detail-takes-it-out": {
+   "title": "Which detail takes it out?",
+   "about": "This checks that you can spot the one detail that could not happen."
+  },
+  "no-wonder-at-the-end": {
+   "title": "No wonder at the end",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}",
+   "say": "What solves the trouble here, and why would it not work in realistic fiction?\nWrite a new ending with only what could happen in our world.\nAt least one person must do something for it. It need not be happy.\nThe trouble: {b}.\nPossible endings: {w}. Yours may be different.\nCould each step be filmed without a trick?\nPick a film with a rescue from nowhere. What could have led up to it?",
+   "watch": [
+    {
+     "see": "If your new ending is a lucky chance:",
+     "means": "It is possible, but nobody earned it.",
+     "next": "Let somebody do something that makes the luck likelier."
+    },
+    {
+     "see": "If your new ending is sad:",
+     "means": "That is allowed.",
+     "next": "Say what has changed for the person all the same."
+    },
+    {
+     "see": "If a grown-up comes and solves everything:",
+     "means": "That is possible too.",
+     "next": "Give the main character something to do."
+    },
+    {
+     "see": "If everything stays as it was:",
+     "means": "That can be true to life.",
+     "next": "Show in one detail that something is different."
+    }
+   ]
+  },
+  "one-ordinary-afternoon": {
+   "title": "One ordinary afternoon",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{p}\nWhat happens:\n{t}",
+   "say": "Write one page with nothing impossible or huge: no crime, accident or wonder.\nSomething has to matter to somebody all the same. Decide what.\nShow it with a look, an object and an unfinished sentence.\nA partner says what mattered, and to whom. Alone, mark the sentence where it begins to matter.\nMake your people up. Do not write about a real person in a way they would not like.",
+   "watch": [
+    {
+     "see": "If an explosion comes in:",
+     "means": "The small thing was not trusted.",
+     "next": "Ask what this person would lose if nothing happened."
+    },
+    {
+     "see": "If you describe everything and nothing matters:",
+     "means": "The wish is missing.",
+     "next": "Give one of them something to want in this minute."
+    },
+    {
+     "see": "If your text says “this mattered a lot to him”:",
+     "means": "That is said, not shown.",
+     "next": "Show what his hands do."
+    },
+    {
+     "see": "If it sounds just like something that really happened:",
+     "means": "That is what realistic means, and it is still invented.",
+     "next": "Keep it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "poss": "Could it happen in our world? Tap one. Then tap the check mark.",
+  "poss.w1": "Every draw starts anew, so it is possible, only very rare.",
+  "poss.u": "Yes, but it is very unlikely.",
+  "poss.w2": "Somebody finds it; that it is he would be an enormous chance, but no law forbids it.",
+  "poss.w3": "It could be so in any hospital; to meet by chance is very rare.",
+  "poss.w4": "Snow has been seen there a few times; it is rare, not impossible.",
+  "poss.w5": "Parrots copy words. That one says the right word at the right moment is a rare chance.",
+  "poss.w6": "Such trips have been reported; most lost cats do not make them.",
+  "poss.w7": "It can happen on a flat table, but hardly ever does.",
+  "poss.w8": "Twins have been parted as babies; to find out so late is rare.",
+  "poss.w9": "It has happened in real matches, a few times among very many.",
+  "poss.w10": "Nothing prevents it, but chance alone will hardly do it.",
+  "poss.w11": "A root can grow through a ring, and it has been found so; hardly anybody will see it.",
+  "poss.w12": "Lightning can hit a place again; three times in a year is rare.",
+  "poss.w13": "To meet him at the age of twelve, one of them would have to travel in time.",
+  "poss.i": "No, not in our world.",
+  "poss.w14": "Stone cannot move by itself.",
+  "poss.w15": "What does not exist yet cannot be read.",
+  "poss.w16": "A dog can lead the way, but it cannot explain it in sentences.",
+  "poss.w17": "Held breath does not lift a body into the air.",
+  "poss.w18": "Bodies change all the time; nothing stops that for a day.",
+  "poss.w19": "Paint does not change into a new window by itself.",
+  "poss.w20": "Snow has no muscles and no will.",
+  "poss.w21": "A clock can strike wrongly, but no day comes back.",
+  "poss.w22": "A shadow is only the place where light is missing; it cannot be traded.",
+  "poss.w23": "Sound does not turn into stone.",
+  "poss.w24": "Water cannot be folded, and a lake does not fit into a pocket.",
+  "poss.w25": "It happens in many schools every month.",
+  "poss.a": "Yes, it is an everyday thing.",
+  "poss.w26": "Nearly every town knows such days.",
+  "poss.w27": "Many people do this before a speech.",
+  "poss.w28": "Where people live side by side, this is common.",
+  "poss.w29": "It happens in many kitchens each day.",
+  "poss.w30": "Most people know that feeling.",
+  "poss.w31": "Many people mix up names in a big family.",
+  "poss.w32": "This is one of the most common talks at breakfast.",
+  "poss.w33": "It feels like bad luck, and it happens to everyone.",
+  "poss.w34": "People say so every day.",
+  "poss.w35": "In each match somebody loses.",
+  "poss.w36": "It happens to everybody who is still growing.",
+  "out.i1": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i1.why": "Gas lamps were real, and a man can carry a monkey. No lamp can ask for anything.",
+  "out.i2": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i2.why": "Collecting doors is odd, but possible. Summer behind a door in a yard is not.",
+  "out.i3": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i3.why": "Telegrams were real, and people do climb out of windows. Nobody lands in the past.",
+  "out.i4": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i4.why": "A hundred trips are a strange habit, and a feather pen is old. A pond cannot row.",
+  "out.i5": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i5.why": "A cassette plays what was recorded. It cannot react to what she says now.",
+  "out.i6": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i6.why": "One phone for a village was once common. A very long scarf only takes a very long time.",
+  "out.i7": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i7.why": "Chess by mail was a real custom, and anyone can paint a stranger from imagination.",
+  "out.i8": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i8.why": "Coaches were the buses of earlier times, and nineteen hats can be carried. Horses do not speak.",
+  "out.i9": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i9.why": "Some people really can whistle two notes. Shirts need hands to fold them.",
+  "out.i10": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i10.why": "Nobody lives that long, and nobody looks thirty after it.",
+  "out.i11": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i11.why": "Many people talk to things. The thing that answers is what cannot be.",
+  "out.i12": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i12.why": "Nine feet of cheese can be piled up. A tower cannot thank anybody.",
+  "out.i13": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i13.why": "Some twins do invent words. That each written word comes true is beyond our world.",
+  "out.i14": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i14.why": "Before there were fridges, ice was delivered to homes. A penguin at home is odd. Ice that lasts through a summer in the heat is impossible.",
+  "out.i15": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i15.why": "A typewriter writes only what somebody types.",
+  "out.i16": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i16.why": "Greeting statues and playing for them is odd, but anyone could do it. Statues cannot clap.",
+  "out.i17": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i17.why": "Paper has no power over people’s memory.",
+  "out.i18": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i18.why": "Whoever walks or skis in snow leaves tracks. A curious fox may follow a person.",
+  "out.i19": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i19.why": "People do wear glass eyes and take them out. Glass cannot see or report.",
+  "out.i20": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i20.why": "A dull menu is possible, and so is a coal stove. A soup does not show a far street.",
+  "out.i21": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i21.why": "People do come for odd things. Nobody becomes seven again.",
+  "out.i22": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i22.why": "To change places, one has to move.",
+  "out.i23": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i23.why": "In a flood, animals have been brought upstairs. A piano gives no milk.",
+  "out.i24": "Which detail takes the story out of realistic fiction? Tap one. Then tap the check mark.",
+  "out.i24.why": "An old radio can play voices, but it cannot climb or drink tea. His having no love for music is odd, no more."
+ }
+}

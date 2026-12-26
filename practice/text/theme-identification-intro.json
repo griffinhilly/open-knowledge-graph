@@ -1,0 +1,202 @@
+{
+ "title": "Finding a theme",
+ "intro": "You are learning to say what a story suggests about people or life, in a full sentence that its events back.",
+ "errors": {
+  "topic-for-theme": {
+   "means": "Naming the subject may have seemed enough.",
+   "next": "Ask what the story says about it, in a full sentence."
+  },
+  "event-for-theme": {
+   "means": "You may be retelling the story.",
+   "next": "Ask whether the sentence could be true of people outside the story."
+  },
+  "theme-for-event": {
+   "means": "A thing named in a general statement may look like a scene.",
+   "next": "Ask who does it and when. If nobody does, it is no event."
+  },
+  "theme-for-topic": {
+   "means": "You may have looked only at the subject.",
+   "next": "Ask whether the sentence claims something."
+  },
+  "against-the-story": {
+   "means": "A familiar saying may have led you.",
+   "next": "Ask what came of the choice in the end."
+  },
+  "fine-but-not-shown": {
+   "means": "The sentence may be true in life but not shown here.",
+   "next": "Find the words of the story that back it."
+  }
+ },
+ "tasks": {
+  "topic-theme-or-event": {
+   "title": "Topic, theme or event?",
+   "about": "This checks that you can tell a theme from a topic and from an event."
+  },
+  "which-theme-do-the-events-back": {
+   "title": "Which theme do events back?",
+   "about": "This checks that you can pick the theme that the events of a story support."
+  },
+  "a-theme-in-the-repair-shop": {
+   "title": "A theme in the repair shop",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nThe theme somebody wrote down:\n“{t}”",
+   "say": "What is wrong with this theme: one word, a retelling, too wide or against the story?\nMend it: one full sentence about people, with no name from the story.\nPut a finger on the words that back it.\nCould it be true of a person outside the story?\nNow compare. The trouble: {d}.\nOne good answer: {g} Yours may differ.\nDo the same with a film or song you know well.",
+   "watch": [
+    {
+     "see": "If your new theme is still one or two words:",
+     "means": "The subject is found, but the claim is missing.",
+     "next": "Say what the story says about it."
+    },
+    {
+     "see": "If your new theme begins with “always” or “never”:",
+     "means": "One story cannot prove so much.",
+     "next": "Try “can” or “may”."
+    },
+    {
+     "see": "If your theme is advice, such as “be honest”:",
+     "means": "That is a lesson for the reader.",
+     "next": "Say what happens to people who are honest, or who are not."
+    },
+    {
+     "see": "If you find another theme and words to back it:",
+     "means": "One story can carry several.",
+     "next": "Keep both and see which has more words behind it."
+    }
+   ]
+  },
+  "one-event-two-themes": {
+   "title": "One event, two themes",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One event:\n{e}\nTheme 1:\n{a}\nTheme 2:\n{b}",
+   "say": "Write the event twice, in six to eight sentences each.\nOne version makes a reader think of theme 1, the other of theme 2.\nThe event stays the same. You choose what people do, what comes of it and where you stop.\nNeither theme may stand in the text.\nA partner says what each version suggests about people. Alone, reread them tomorrow and note what each seems to say.",
+   "watch": [
+    {
+     "see": "If somebody in the story says the theme aloud:",
+     "means": "The reader has nothing left to find.",
+     "next": "Cut the sentence and let a deed show it."
+    },
+    {
+     "see": "If both versions end the same way:",
+     "means": "The end carries much of the theme.",
+     "next": "Change what comes of the choice."
+    },
+    {
+     "see": "If the reader finds a third theme:",
+     "means": "That happens, and it is no fault.",
+     "next": "Ask which words led there."
+    },
+    {
+     "see": "If your second version is only sadder:",
+     "means": "A sad mood is not yet a claim.",
+     "next": "Show what somebody does or decides there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What is this: a topic, a theme or an event? Tap one. Then tap the check mark.",
+  "kind.w1": "It names a kind of friendship and claims nothing about it.",
+  "kind.o": "A topic: it names a subject.",
+  "kind.w2": "Which price? Nothing is claimed yet, so it is a subject.",
+  "kind.w3": "A subject with many possible stories; no claim is made.",
+  "kind.w4": "It tells you what a story is about, not what it says about it.",
+  "kind.w5": "It sounds deep, but it names a question and gives no answer.",
+  "kind.w6": "There is no claim here; leaving could turn out well or badly.",
+  "kind.w7": "“Power” hints at a claim, but no sentence says what words can do.",
+  "kind.w8": "Where does it end? The phrase leaves that open.",
+  "kind.w9": "It names hope, and does not say what hope does.",
+  "kind.w10": "A wish is named; what comes of it is not said.",
+  "kind.w11": "Subject and place, but no claim.",
+  "kind.w12": "The phrase points to a subject; it does not say how they do.",
+  "kind.w13": "A full claim about secrets, true or not, for more than one story.",
+  "kind.m": "A theme: it claims something about life.",
+  "kind.w14": "It claims something about people in general.",
+  "kind.w15": "The fence is no scene here; the sentence claims something about shutting others out.",
+  "kind.w16": "It says something about a feeling that many people know.",
+  "kind.w17": "It speaks of all who win in this way, not of one winner.",
+  "kind.w18": "A claim about apologies, not about one of them.",
+  "kind.w19": "It claims what can happen to fear.",
+  "kind.w20": "“You” means anybody here.",
+  "kind.w21": "A claim that can be tested in many stories.",
+  "kind.w22": "It says something about power and people in general.",
+  "kind.w23": "A full claim about families.",
+  "kind.w24": "It is about storytellers in general, not about one of them.",
+  "kind.w25": "It sounds large, but it happens in one village.",
+  "kind.e": "An event: it happens in one story.",
+  "kind.w26": "One person, one day: it happens.",
+  "kind.w27": "Forgiveness is a big subject, but this is one scene.",
+  "kind.w28": "One king finds it out; that is part of a plot.",
+  "kind.w29": "It tells that he understands, not what he understands.",
+  "kind.w30": "It may mean much, but the sentence tells what happens.",
+  "kind.w31": "It happens to her; a theme would say it of winners.",
+  "kind.w32": "One friendship, one boat.",
+  "kind.w33": "One person does something.",
+  "kind.w34": "Lying is the subject; this town does it once.",
+  "kind.w35": "It is a scene, even though it makes you think.",
+  "kind.w36": "One father, one moment.",
+  "bears.i1": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i1.why": "Three weeks without sleep, for a crack that did not matter: the hiding was the burden.",
+  "bears.i2": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i2.why": "He could be glad of the peace. Instead he does the absent neighbor’s half.",
+  "bears.i3": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i3.why": "The lights go, but her fingers still know the piece.",
+  "bears.i4": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i4.why": "The wall kept his water and cost him his baker.",
+  "bears.i5": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i5.why": "After the first lie come the photo, the letter and the visit, and in May it takes all his evenings.",
+  "bears.i6": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i6.why": "She helps him, and lets it look as if he were helping her.",
+  "bears.i7": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i7.why": "The slow one does what a captain should: she makes sure that nobody is lost.",
+  "bears.i8": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i8.why": "He meant it well, and it covered the names that she loved.",
+  "bears.i9": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i9.why": "The bridge is good for the travelers, and Alder loses its baker and its school.",
+  "bears.i10": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i10.why": "The language that she was laughed at for is the one that the woman needs.",
+  "bears.i11": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i11.why": "Each has an equal part, and nobody has a boat.",
+  "bears.i12": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i12.why": "The reason is gone, and he goes there all the same.",
+  "bears.i13": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i13.why": "Both give, neither takes, and the bread is cold.",
+  "bears.i14": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i14.why": "She has moved on, but the buyers want the old window.",
+  "bears.i15": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i15.why": "Her word did not move them; her two lines did.",
+  "bears.i16": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i16.why": "The servant’s smile may be the order or the truth; the prince cannot tell.",
+  "bears.i17": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i17.why": "Another city, another trade, and the same watch at the window.",
+  "bears.i18": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i18.why": "They waited for something great, and it was the windows.",
+  "bears.i19": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i19.why": "They were busy arguing, and the man took the seat.",
+  "bears.i20": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i20.why": "He eats the burned soup, and later he makes it like that for her.",
+  "bears.i21": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i21.why": "The picture is the same; only the name behind it has changed.",
+  "bears.i22": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i22.why": "They still climb together, and he never carries the bag again.",
+  "bears.i23": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i23.why": "They have bought years, and they spend them on guard.",
+  "bears.i24": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i24.why": "The ones who nod would have let her do it; Otto does not.",
+  "bears.i25": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i25.why": "The statue still stands, but the name is gone.",
+  "bears.i26": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i26.why": "He has the grade already, and still he needs to know.",
+  "bears.i27": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i27.why": "The mirror hides the hole, so nobody mends the roof.",
+  "bears.i28": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i28.why": "The money is there, but the walks with Ida have become worth more to him.",
+  "bears.i29": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i29.why": "In the worst bed he hears what the innkeeper never heard.",
+  "bears.i30": "Which theme do the events of this story back? Tap one. Then tap the check mark.",
+  "bears.i30.why": "There is no finished picture, but a yard full of people."
+ },
+ "words": {
+  "What is truly learned stays when all else fails.": "What is truly learned stays.",
+  "Work can pay off in a way that nobody planned.": "Work can pay off in unplanned ways."
+ }
+}

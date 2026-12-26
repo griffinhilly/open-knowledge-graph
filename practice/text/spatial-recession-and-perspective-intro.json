@@ -1,0 +1,149 @@
+{
+ "title": "First rules of depth",
+ "intro": "You are learning four clues to depth, the condition each one needs, and where the horizon line lies.",
+ "errors": {
+  "forgets-the-condition": {
+   "means": "You may know the rule without its “if.”",
+   "next": "Say the rule with its condition, such as “if both stand on level ground.”"
+  },
+  "turns-the-rule-around": {
+   "means": "You may have the rule upside down.",
+   "next": "Look down at your feet, then up toward the far wall. Which way does your eye go?"
+  },
+  "misses-a-clue": {
+   "means": "You may be looking for one clue only.",
+   "next": "Go through the four clues one by one."
+  },
+  "mixes-the-clues": {
+   "means": "You may know the clues only as one bundle.",
+   "next": "Ask what exactly was compared: cover, foot, height or color."
+  }
+ },
+ "tasks": {
+  "which-one-is-nearer": {
+   "title": "Which one is nearer?",
+   "about": "This checks that you can use one rule, with its condition, to say which thing is nearer."
+  },
+  "the-rule-and-its-if": {
+   "title": "The rule and its “if”",
+   "about": "This checks that you can name a clue, its condition and its limits, and use eye level."
+  },
+  "window-lines": {
+   "title": "Lines in a real view",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Your view: {v}. Sit so that you do not move.",
+   "say": "Hold the ruler flat at arm’s length, level with your eyes. Draw a light level line at that height.\nPut in five things as simple outlines, each with its foot at the right height.\nBeside each pair, write the clue that tells the order: cover, foot, size or air. Which pair has no clue at all?\nStand up and look again. What has moved against what?\nWrite one rule with its “if.”",
+   "watch": [
+    {
+     "see": "If all your feet stand on one line:",
+     "means": "That is a common habit.",
+     "next": "Hold the ruler level at each foot and check the height."
+    },
+    {
+     "see": "If you put eye level at the top of the page:",
+     "means": "The line depends on your eyes, not on the paper.",
+     "next": "Hold the flat ruler out at eye level and see what it meets."
+    },
+    {
+     "see": "If you name air for a colored thing:",
+     "means": "A thing may simply be pale.",
+     "next": "Compare two things of one color."
+    },
+    {
+     "see": "If you find no pair without a clue:",
+     "means": "Your view is rich in clues.",
+     "next": "Look for things in the air or on one wall."
+    }
+   ],
+   "safety": "The window stays shut and nobody climbs. Never look at the sun."
+  },
+  "break-each-rule": {
+   "title": "Break each rule",
+   "materials": "paper and pencil",
+   "setup": "Two rules without their “if”: {r}.",
+   "say": "For each rule, draw a small picture in which it fails.\nWrite why it fails.\nAdd the missing words, so that the rule holds.\nTest the new rule on a fresh picture.\nExplain it to a partner, or write it as a note for a friend who missed the lesson.",
+   "watch": [
+    {
+     "see": "If your counterexample only looks odd:",
+     "means": "The rule must give a false answer in it.",
+     "next": "Say the answer of the rule, then the true one."
+    },
+    {
+     "see": "If “what covers is nearer” seems impossible to break:",
+     "means": "Glass or a mirror can upset it.",
+     "next": "Think about what you see through a window."
+    },
+    {
+     "see": "If your new rule has five conditions:",
+     "means": "That is too many to use.",
+     "next": "Keep the one that saves the most cases."
+    },
+    {
+     "see": "If you throw the rule away:",
+     "means": "It is useful within its limits.",
+     "next": "Write “It holds when” and finish the sentence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "near": "Which one is nearer to the viewer, A or B? Tap one. Then tap the check mark.",
+  "near.a": "One rule applies here, and it points to A.",
+  "near.b": "One rule applies here, and it points to B.",
+  "near.u": "The condition of the rule is missing.",
+  "near.w1": "Above your eyes near things stand higher, so A is nearer.",
+  "near.w2": "Both are above your eyes; the nearer one stands higher in the picture.",
+  "near.w3": "Without equal trees and without their feet, a big tree far away and a small one nearby look alike.",
+  "near.w4": "Kites do not lie in one level layer, so height in the picture says nothing here.",
+  "near.w5": "The air is not the same, so paleness does not tell the distance.",
+  "near.w6": "They hang on one wall; higher does not mean farther here.",
+  "if.i1": "Which clue is at work? Tap one. Then tap the check mark.",
+  "if.i1.why": "The cart hides a part of the shed, so it is in front.",
+  "if.i2": "Which clue is at work? Tap one. Then tap the check mark.",
+  "if.i2.why": "Only the height of the feet in the picture is named.",
+  "if.i3": "Which clue is at work? Tap one. Then tap the check mark.",
+  "if.i3.why": "Color and contrast fade toward the sky with distance.",
+  "if.i4": "“Higher in the picture means farther away.” Which words are missing? Tap one. Then tap the check mark.",
+  "if.i4.why": "For clouds or ceiling lamps the rule turns around.",
+  "if.i5": "“Smaller means farther away.” Which words are missing? Tap one. Then tap the check mark.",
+  "if.i5.why": "A mouse beside a horse is small and not farther away.",
+  "if.i6": "“Paler means farther away.” Which case breaks it? Tap one. Then tap the check mark.",
+  "if.i6.why": "Things have pale and dark colors of their own; the rule compares like with like in the same air.",
+  "if.i7": "You stand on level ground and your eyes are 5 feet high. A post in your view reaches exactly up to the horizon line. How tall is it? Tap one. Then tap the check mark.",
+  "if.i7.why": "Whatever ends on the horizon line is as high as your eyes, near or far.",
+  "if.i8": "You stand on level ground with your eyes 5 feet high. A post reaches well above the horizon line. What follows? Tap one. Then tap the check mark.",
+  "if.i8.why": "The line marks your eye height at every distance; the rest of the post is above it.",
+  "if.i9": "You sit down on the grass. What happens to the horizon line? Tap one. Then tap the check mark.",
+  "if.i9.why": "The line lies at eye height, so lower eyes mean a lower line on trees and houses.",
+  "if.i10": "You lift your chin and look up, without standing up. What happens to your eye height? Tap one. Then tap the check mark.",
+  "if.i10.why": "Eye height is how high your eyes are above the ground; looking up moves the horizon down in your view, but it does not lift your eyes.",
+  "if.i11": "What is wrong in this picture? Tap one. Then tap the check mark.",
+  "if.i11.why": "Near the lower edge is near, so that cow should be the larger one.",
+  "if.i12": "In a picture of a flat field, the near one of two equal cows is small and the far one is big. Which change mends it? Tap one. Then tap the check mark.",
+  "if.i12.why": "Then the near cow is the larger one, and both rules agree.",
+  "if.i13": "On a clear day a mountain 30 miles away looks sharp, and visitors think it is close. Which clue misled them? Tap one. Then tap the check mark.",
+  "if.i13.why": "Used to haze, they read the sharp picture as near.",
+  "if.i14": "How sure is this conclusion? Tap one. Then tap the check mark.",
+  "if.i14.why": "Covering gives the order, never the distance between them.",
+  "if.i15": "A mirror or a window can upset the overlap rule. Why? Tap one. Then tap the check mark.",
+  "if.i15.why": "The rule needs solid things: what is seen through a pane is behind it, although nothing is hidden.",
+  "if.i16": "A stage painter has a room only 10 feet deep and wants a long street. Which plan uses the size clue? Tap one. Then tap the check mark.",
+  "if.i16.why": "Equal houses are expected, so smaller ones look farther away.",
+  "if.i17": "Which plan uses only the air clue? Tap one. Then tap the check mark.",
+  "if.i17.why": "Pale and bluish stands for much air; the others use overlap and size.",
+  "if.i18": "Is a picture that uses none of these clues a failure? Tap one. Then tap the check mark.",
+  "if.i18.why": "Signs, patterns and many paintings are flat on purpose.",
+  "if.i19": "Babies begin to use such picture clues at about half a year or a little earlier, as studies with reaching and looking suggest. What does this not support? Tap one. Then tap the check mark.",
+  "if.i19.why": "Half a year of seeing lies in between; early is not the same as from birth.",
+  "if.i20": "An artist lets three equal boats float on a lake, all with the bottom at one height in the picture. What does the place clue say? Tap one. Then tap the check mark.",
+  "if.i20.why": "The same height below the horizon on level water means about the same distance.",
+  "if.i21": "Two equal cups stand on a table below your eyes. Cup A stands higher in the picture. Which one is farther away? Tap one. Then tap the check mark.",
+  "if.i21.why": "The table is level and below the eyes, so farther means higher in the picture.",
+  "if.i22": "Far lamps on a level ceiling: where are they in the picture? Tap one. Then tap the check mark.",
+  "if.i22.why": "The ceiling is above the eyes, so things on it come down toward the horizon line with distance.",
+  "if.i23": "Which clue is at work? Tap one. Then tap the check mark.",
+  "if.i23.why": "Only the size of equal things is named.",
+  "if.i24": "How many clues say that A is nearer? Tap one. Then tap the check mark.",
+  "if.i24.why": "Overlap, size and place all point to A."
+ }
+}

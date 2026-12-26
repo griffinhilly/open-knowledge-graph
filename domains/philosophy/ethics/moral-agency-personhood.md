@@ -21,57 +21,94 @@ status: validated
 # Moral Agency and Personhood
 
 ## Core Idea
-Moral agency—the capacity to understand and respond to moral reasons—is typically required for moral responsibility. Paradigmatically, adult humans are agents, but membership extends to entities that can deliberate, form intentions, and govern their behavior accordingly. The boundaries are disputed: are infants, the severely cognitively disabled, animals, or artificial intelligences moral agents? These questions determine who bears moral responsibility and to whom we owe direct moral duties.
+When a storm breaks a window, nobody asks it for a reason, but when you break one, somebody may. A moral agent can see reasons of right and wrong and act on them. So an agent can be asked to answer. A moral patient is anyone who can be wronged. Most thinkers today say that a dog can be wronged. Nobody puts it on trial. Every human being is owed respect, whatever he or she can do.
 
 ## How It's Best Learned
-Consider paradigm cases of agency and non-agency (adult deliberating, infant acting on impulse, animal responding to stimulus) and ask what capacities distinguish moral agents.
+You can do this alone or with any partner.
+
+1. Find three small mishaps in a story: one by a person, one by an animal and one by a thing.
+2. For each, ask first: what caused it?
+3. Then ask: is there somebody who could see a reason and act on it?
+4. If there is, did that person know, and was that person free?
+5. Then turn it round: who was wronged, or could have been?
+6. Try a hard one: a robot delivers to the wrong door. Who answers?
+
+If you are stuck, ask each of them, “Why did you do that?” Does the question make sense?
+
+## Common Misconceptions
+
+- “It caused the damage, so it is to blame.” A storm is a cause and is not to blame.
+- “Whoever is an agent is to blame for all that comes of an act.” Not for what nobody could know.
+- “Only those who have duties can be wronged.” Most people think that one can wrong an animal.
+- “Whoever can do less is worth less.” No, respect for human beings does not depend on skill.
+- “The computer did it.” People chose, built and used it.
 
 ## Questions
 
 ```yaml
-- question: "An 18-month-old child knocks over a neighbor's expensive vase and breaks it. Why can the child not be held morally responsible?"
+- question: "A branch falls on a car. Why does nobody blame the branch?"
   type: multiple-choice
   options:
-    - "Because children under two years old lack physical control over their actions"
-    - "Because legal systems have established 18 months as the minimum age for moral accountability"
-    - "Because the child cannot recognize moral reasons, deliberate about them, or govern behavior accordingly"
-    - "Because moral responsibility requires intent, and children never form intentions"
-  answer: 2
-  explanation: "The philosophical criterion for moral agency is responsiveness to moral reasons — the capacity to recognize that something is wrong, to deliberate about it, and to govern one's behavior accordingly. An infant lacks this capacity, not merely because of age but because of the cognitive and deliberative structures that haven't yet developed. Option D is close but too strong: children do form intentions (they intend to reach for things), but intending an action is different from being responsive to moral reasons about whether the action is permissible."
+    - "It cannot act for reasons."
+    - "It did not touch the car."
+    - "It fell too fast."
+    - "It belongs to nobody."
+  answer: 0
+  explanation: "The branch did cause the damage. But there is nobody in it who could have seen a reason and acted on it."
 
-- question: "A chimpanzee enforces social norms within its group — ostracizing members who violate sharing expectations. What does this complicate about standard accounts of moral agency?"
+- question: "Lena serves tea that her guest cannot stand. Nobody could have known. What fits best?"
   type: multiple-choice
   options:
-    - "Nothing — animal behavior is purely instinctual and irrelevant to philosophical analysis of agency"
-    - "It suggests moral agency may require social behavior rather than individual deliberation"
-    - "It challenges the idea that responsiveness to norms is a uniquely human capacity, blurring the boundary between agents and non-agents"
-    - "It proves that chimpanzees are full moral agents equivalent to adult humans"
-  answer: 2
-  explanation: "If responsiveness to reasons is the criterion, and chimpanzees appear to respond to social norm violations and adjust behavior accordingly, the line between 'genuine' moral responsiveness and sophisticated social behavior becomes harder to draw. This doesn't prove chimpanzees are full moral agents — but it does suggest that the paradigm case of deliberating adult human may be a point on a continuum rather than a qualitatively distinct category. This is precisely the kind of edge case the topic invites you to reason through carefully."
+    - "She is no moral agent."
+    - "She is to blame, since she poured it."
+    - "The tea is to blame."
+    - "She is an agent who is excused."
+  answer: 3
+  explanation: "She can act for reasons, so she is an agent. But here she could not know, and so there is nothing to blame her for."
 
-- question: "An entity can be a moral patient — something we can wrong — without being a moral agent capable of bearing responsibility."
+- question: "By the meanings on this page, a moral patient need not be a moral agent."
   type: true-false
   answer: true
-  explanation: "True. Moral agency and moral patiency are distinct categories that can come apart. An infant cannot deliberate or respond to moral reasons (not a moral agent), but can clearly be harmed and has interests we are required to protect (a moral patient). A rock is neither. Adult humans paradigmatically combine both. The distinction matters because it clarifies who can be held responsible and to whom we owe duties — these are separate questions answered by separate criteria."
+  explanation: "A patient is whoever can be wronged, and an agent can act on reasons. Most people count a kicked dog as a patient, though it is no agent."
 
-- question: "Any entity that can experience suffering automatically qualifies as a moral agent."
+- question: "Whatever can feel pain is therefore a moral agent."
   type: true-false
   answer: false
-  explanation: "False. The capacity to suffer is the criterion for moral patiency — for being the kind of entity that can be wronged. Moral agency requires a different and additional capacity: responsiveness to moral reasons, the ability to deliberate, form intentions, and govern behavior accordingly. An animal that suffers may be a moral patient deserving protection, but that doesn't make it a moral agent capable of being held responsible. Conflating the two categories produces confusion about both who bears responsibility and who deserves moral consideration."
+  explanation: "To feel pain is a reason to be treated with care. To be an agent one must also be able to act on reasons of right and wrong."
 
-- question: "What is the core capacity that distinguishes a moral agent from a merely sentient being, and why does this distinction matter for how we think about AI systems?"
+- question: "A delivery robot leaves a cake in the rain. Whom would you ask for an answer, and why not the robot?"
   type: short-answer
-  answer: "The core capacity is responsiveness to moral reasons: a moral agent can recognize that something is wrong, deliberate about it, and govern its behavior on that basis — not just react to stimuli or optimize for outcomes. A sentient being can experience pleasure and pain but may not be able to respond to moral reasons as such. For AI systems, the distinction matters because if an AI merely mimics the outputs of deliberation without genuine intention formation or reason-responsiveness, it cannot bear moral responsibility for its actions. If it does satisfy the capacity conditions, questions about responsibility and even moral consideration become live — which is why careful analysis of what agency requires precedes any conclusions about AI ethics."
-  explanation: "This question targets the intersection of abstract philosophical analysis and contemporary practical stakes. The answer requires distinguishing the capacity (reason-responsiveness) from mere behavioral mimicry, which is exactly the contested question for both AI and for edge cases like animals and cognitively disabled individuals."
+  answer: "For example the maker, who never tested the rain setting, or the shop, which had read the warning. The robot followed its settings and could not see a reason."
+  explanation: "If a machine could one day really understand reasons, the question would have to be asked again. Thinkers disagree about whether that can happen."
 ```
 
 ## Explainer
 
-From your work on normative versus metaethical questions, you know that normative ethics asks what we ought to do, while metaethics asks deeper questions about the nature and grounds of moral claims. Moral agency sits at the intersection: it is a metaethical question (what makes something a moral agent?) with direct normative consequences (who can be held responsible? to whom do we owe duties?). Getting this analysis right matters practically, because attributing moral responsibility to the wrong kind of entity — or denying it to the right kind — distorts the entire moral framework.
+There are three broken windows. Hail broke the first. The neighbor’s dog jumped through the second. Omar kicked a ball through the third. Go to each and ask, “Why did you do that?”
 
-The concept of **moral agency** should be distinguished from the related but distinct concept of **moral patiency**. A moral agent is an entity that can bear moral responsibility — can be praised, blamed, required, and obligated. A moral patient is an entity that can be wronged — that has interests or status that moral agents are required to take into account. These categories can come apart. An infant is not a moral agent (it cannot deliberate or respond to moral reasons) but is a moral patient (it can be harmed, and we have strong duties toward it). A thermostat is neither — it lacks both deliberative capacity and morally relevant interests. An adult human paradigmatically combines both. The interesting philosophical cases are entities that seem to have moral patiency without agency, or that fall in gray zones for both.
+With the hail, the question makes no sense. With the dog, it is half a joke. Omar can answer.
 
-What capacities constitute moral agency? The core candidate is **responsiveness to reasons**: a moral agent is an entity that can recognize moral reasons, deliberate about them, and govern its behavior accordingly. This is why infants and severely cognitively disabled individuals present hard cases — they act, they even have preferences, but whether they can recognize and respond to moral reasons is contested. Animals present a different hard case: some exhibit apparent deliberation and social norm-following (chimpanzees, elephants, some corvids), which makes pure capacity-based criteria difficult to apply cleanly. The harder you look at the edges, the more the "paradigm case" of adult deliberating human begins to look like one point on a continuum rather than a bright line.
+Omar can see reasons of right and wrong and act on them. Such a being is called a **moral agent**. You can ask an agent for an answer, and that is what **responsibility** means. The hail is a **cause**, something that makes a thing happen, and no more.
 
-Artificial intelligence has made this debate newly urgent. Large language models and autonomous systems exhibit sophisticated language use, apparent reasoning, and consistent behavior patterns that superficially resemble deliberation. Whether any of this constitutes genuine **intention formation** or **responsiveness to moral reasons** — or merely processes that mimic the outputs of such capacities — is genuinely unresolved. The philosophical stakes are high: if an AI system is a moral agent, it can bear responsibility for its outputs. If it is a moral patient, we owe it direct moral consideration. If it is neither, then questions about AI ethics reduce entirely to questions about the humans who design, deploy, and use it. How you answer the question of what agency requires will determine which conclusion you reach — which is why careful analysis of the capacity conditions matters before applying the concept to novel cases.
+Take Omar’s window step by step.
+
+1. **Is Omar an agent?** Yes.
+2. **Did Omar know?** Yes, he saw the window.
+3. **Was he free?** Yes, nobody pushed him.
+
+So he owes an answer and a new pane of glass.
+
+Now change step 2. The window stood behind a hedge, and nobody could have seen it. Then Omar is still an agent, but he has an **excuse**, a reason why he is not to blame.
+
+And the dog? Nobody puts it on trial. But if somebody kicks it, most people say that it is wronged. Some thinkers say that the wrong lies elsewhere. Whoever can be wronged is called a **moral patient**. The word has nothing to do with a hospital.
+
+So there are two questions. Who must answer? And who can be wronged?
+
+About human beings, the Universal Declaration of Human Rights settles the second question: all are born free and equal in dignity. Nobody has to pass a test for it, and faiths teach it in their own words.
+
+The open questions lie elsewhere: apes that seem to follow rules, machines that speak, and whole firms.
+
+A robot leaves a cake in the rain. Ask first who built it, who set it up, and who could have looked.
+
+Would a machine that truly understands reasons be an agent? Some say that this can never happen. Others wait and see. Nobody can settle it today.
 

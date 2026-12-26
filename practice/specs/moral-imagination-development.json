@@ -1,0 +1,750 @@
+{
+ "topic": "moral-imagination-development",
+ "learner": "self",
+ "understand": {
+  "what": "moral imagination: to picture what is not in front of your eyes and matters for what you do",
+  "three moves": "take the view of somebody else; look ahead at what an act may lead to; notice somebody whom everybody has overlooked",
+  "not only feeling": "feeling with others (empathy) helps; thinking and asking are needed too",
+  "old voices": "Adam Smith: we picture ourselves in the other's place, and then judge as a well-informed observer without a stake would; Confucius: do not impose on others what you do not want yourself; Mencius: extend the care you feel for one to others",
+  "where it goes wrong": "we feel more easily with those who are near, like us, or shown with a face; and a picture of another mind can simply be false",
+  "check": "ask the person; picture them in their place, not only yourself in it",
+  "growth": "stories, listening and practice; it does not grow by age alone"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "names what the imagination does in a scene"
+  },
+  "bend": {
+   "claim": "recognize",
+   "does": "finds what pulls the feeling to one side"
+  },
+  "seat": {
+   "claim": "produce",
+   "does": "tells a scene from a seat that was missing"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "turns a guess about another person into a question"
+  }
+ },
+ "errors": {
+  "mixes-up-the-moves": {
+   "looks": "names another move of the imagination",
+   "suggests": "may see that somebody thinks of others and stop there",
+   "next": "ask: is it about how somebody sees it, about later, or about who is missing?"
+  },
+  "wrong-pull": {
+   "looks": "names another pull",
+   "suggests": "may see that the feeling is uneven and not why",
+   "next": "ask: would it change if the person were nearer, more like me, or only a number?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-imagination-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "groups": {
+     "v": "takes somebody else's view",
+     "a": "looks ahead to what may come of it",
+     "w": "notices somebody who was left out"
+    },
+    "items": [
+     {
+      "t": "Before she laughs at the hat, Lia wonders how he felt when he chose it this morning.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“If I had come here yesterday and knew nobody, what would this noise be like for me?”",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Kofi kneels down to see how high the counter will seem to a child.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The goalkeeper cost them the game. Rita thinks of his walk home tonight as he must see it.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "To her the joke is old. She tries to hear it as the new boy hears it, for the first time.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He reads his own message once more, as if he were the one who gets it.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "A nurse who has worked there for years lies down in the hospital bed and looks at the ceiling.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Why did the neighbor shout? Ben tries on her day: no sleep, a leaking roof, and then his ball.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“She said it was fine. How would it look to me if I were too polite to complain?”",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Two hikers want to rest, one to go on. Each explains the day as the other one sees it.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The architect goes through the plan in a borrowed wheelchair.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Mara plays the quarrel again, and this time she speaks the other part.",
+      "g": "v",
+      "e": {
+       "a": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "It is only one night of music. But what does the lawn look like on Monday?",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Tom sees the picture online. It is funny today. In fifteen years anybody can find it.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "If I lend him the money now, what do we say to each other when he cannot pay?",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The council likes the cheap roof. Has anybody thought about the tenth winter?",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She pictures next week: the secret is out, and nobody tells her anything any more.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“Say we let one skip practice. Who still comes in spring?”",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Before he cuts the tree he thinks of the summer after next, without shade.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "One small lie today, says Ina to herself, and tomorrow I need a second one to keep it up.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The class votes for the trip. Jo asks how they will get home if the last bus is full.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "It feels good to win like this. How will it feel when they play us again in May?",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“I promise!” Uma runs through the month in her head. Will she be able to keep it on the 30th?",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "They plan the dam and draw the valley as it looks in fifty years.",
+      "g": "a",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "All vote on the new hours. “And the woman who cleans here at night?” asks Paul.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Ina reads the party list one last time. Emil, one of the quiet ones, is missing, and she writes him in.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Everybody praises the cheap shirts. Nia thinks of the people at the sewing machines.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The road will save ten minutes. A farmer reminds the meeting of the frogs that cross there.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "They thank the actors, the band and the director. Leo goes to look for the girl at the lights.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“We all like it loud,” says the group. The man in the tent next door has not been asked.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "In the story about the king's voyage, Ada looks for the rowers.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The menu is ready, with meat and without. And when does Yusuf eat, who is fasting until dark?",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The team will share out the work among those present. Kim points at the empty chair.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The town plans benches for the old and swings for the small. “And we who are fourteen?”",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The museum names the king and his temple. A visitor asks about the men and women with the stones on their backs.",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Both families agree on the fence. “One moment,” says Olga. “This cat lives on both sides. What do we do for her?”",
+      "g": "w",
+      "e": {
+       "v": "mixes-up-the-moves",
+       "a": "mixes-up-the-moves"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-pulls-the-feeling",
+   "can": "bend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bend",
+    "groups": {
+     "n": "nearness: it happens here and now",
+     "l": "likeness: the person is like me",
+     "f": "a face: one person is easier to feel for than a number"
+    },
+    "items": [
+     {
+      "t": "The flood in the next town fills the front page. The larger one overseas is on page nine.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "She gives to the man outside the bakery and forgets him as soon as she has turned the corner.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The broken bench in our street makes everyone angry. Nobody speaks of the broken bench across the river.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "“What is that to us? It will happen in eighty years.”",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "He carries the hurt bird from his own doorstep to the vet. The one that he read about, two towns away, he forgets.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "As long as the smoke blew over our own roofs, we wanted a filter. Now it blows elsewhere.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The boy is moved while the film is running. An hour later the thing is far away again.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "A cut finger at our table stops the whole meal. We eat on while we hear of a mine that fell in abroad.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "Everyone lines up to help on the day of the storm. In the third month, when the roofs still leak, hardly one comes.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The class writes at once to the patient in the hospital down the road, and not to the one three countries away.",
+      "g": "n",
+      "e": {
+       "l": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "He was sorry for the lost tourist as soon as he heard his own dialect.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "“She plays the cello, as I do! Of course I am on her side.”",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The reader feels with the girl of her own age, and hardly with the grandmother who loses the same house.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "Two players are hurt. The fans groan for the one in their own colors.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The judge smiled when he learned that the accused came from his old school.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "“She laughs at the same jokes as I do,” says Per. He shares his notes with her, and not with the quiet boy next to her.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "“They dress like us and joke like us. How could we not help them?” Others had asked in vain.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "Nora was teased for her braces once. For the boy with braces she stands up, for the boy with the odd coat she does not.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "Sailors in the harbor collect for a sailor's widow. For the widow of the night watchman no one takes round a hat.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "The mayor, once a baker, feels at once what the bakers want. What the bus drivers want he has to be told twice.",
+      "g": "l",
+      "e": {
+       "n": "wrong-pull",
+       "f": "wrong-pull"
+      }
+     },
+     {
+      "t": "One photo of a girl with a bucket brings in more than the report on ten thousand villages without water.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "We remember the name of the one miner who was saved. Who knows how many were not?",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "“Tell me about one family,” says the editor. “A figure moves nobody.”",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "The whole country hopes for the lost whale in the bay. The table with the losses of all whales stays unread.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "The letter began with a boy called Sami, and the class collected eighty dollars. The letter with the totals brought six.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "After the speech full of percentages they clap politely. After the story of old Mrs. Lund they stand up.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "The rule hurts a few thousand people a little each. The reporter has to find one of them before anyone listens.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "The paper shows the runner who fell, her knee, her look. “Two hundred gave up” is only a line below, and nobody reads it.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "Each year the shelter shows one dog with its name and age, because “we have ninety dogs” does not work.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     },
+     {
+      "t": "She read that a million books had burned, and turned the page. Then she saw one, with a child's name in it.",
+      "g": "f",
+      "e": {
+       "n": "wrong-pull",
+       "l": "wrong-pull"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-missing-seat",
+   "can": "seat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A class cheers because school is closed for snow.",
+      "x": "the bus driver, a mother who has to go to work, the woman who clears the path, a pupil who eats lunch at school"
+     },
+     {
+      "s": "At the airport a man shouts at the clerk, because his flight is canceled.",
+      "x": "the clerk, the next in line, the pilot, the man's daughter who waits for him"
+     },
+     {
+      "s": "The village celebrates the new bridge.",
+      "x": "the ferryman, the fisher below, the worker who left before the feast, those who live where the road now goes"
+     },
+     {
+      "s": "A team laughs at a slow player on the other side.",
+      "x": "the slow player, the coach over there, a teammate who does not laugh, the grandmother in the stands"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a short scene: {s}",
+   "ask": "first tell it as it stands, in two sentences | then list who else is there or is touched by it | choose one who has no voice yet, and tell the scene from that seat, in six sentences: what do you see, hear, want, fear? | possible seats: {x} | what in the scene looks different now? | what do you not know about this person, and how could you find out?",
+   "watch": [
+    {
+     "see": "the person in the new seat thinks just as you do",
+     "means": "you moved the chair and stayed yourself",
+     "next": "give the person one wish that you do not have"
+    },
+    {
+     "see": "the person is only sad or only angry",
+     "means": "people are more than one feeling",
+     "next": "add something small that he or she enjoys"
+    },
+    {
+     "see": "you know the seat from your own life",
+     "means": "you need not write about that",
+     "next": "take another seat, if you like"
+    },
+    {
+     "see": "the first version now seems unfair",
+     "means": "it was only short",
+     "next": "say what you would add to it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "guess-then-ask",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "Hanna sees a classmate alone at lunch each day. “Poor thing,” she thinks, and wants to sit with him.",
+      "x": "he may like the quiet; he may wait for a friend; “I am going to eat over there. Do you want company, or do you like it quiet?”"
+     },
+     {
+      "g": "Pavel gives his blind neighbor a push toward the crossing. He would want help himself.",
+      "x": "she knows the way; being pushed may scare her; “Good morning. Can I do anything for you?”"
+     },
+     {
+      "g": "The club cooks a big meal for the new family, as they themselves would like it.",
+      "x": "they may not eat some of it; they may want to cook for others; “We would like to eat with you. What do you like, and what do you leave out?”"
+     },
+     {
+      "g": "Oskar plans a surprise party for a friend, since he would love one.",
+      "x": "some people hate surprises; “If somebody planned your birthday, what would be the best thing? And what the worst?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody means well: {g}",
+   "ask": "what does the person picture? | what could be wrong with the picture? find two other possibilities | write a question that lets the other one answer freely, without “surely” or “don't you” | some thoughts: {x} | then finish the scene: the answer is a surprise. what happens now?",
+   "watch": [
+    {
+     "see": "your question can only be answered with yes",
+     "means": "then it is not yet a question",
+     "next": "begin with “what,” “how” or “would you rather”"
+    },
+    {
+     "see": "you think that asking spoils the kindness",
+     "means": "sometimes a little, but a wrong gift spoils it more",
+     "next": "ask in general, not about the surprise"
+    },
+    {
+     "see": "you pictured yourself in the other's place",
+     "means": "Adam Smith's first step",
+     "next": "now picture the other person there, with their own likes"
+    },
+    {
+     "see": "the picture was right",
+     "means": "good, and now you know it",
+     "next": "say what in it you could have got wrong"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "photos of children in need": "only as a line in the game; no child's suffering is described",
+  "numbers from studies": "none given; the page speaks of a tendency",
+  "finding a new way out of a dilemma": "left out; the page has three moves",
+  "the feelings themselves": "moral-emotions-and-sentiment"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/empathy/",
+  "https://plato.stanford.edu/entries/smith-moral-political/",
+  "https://plato.stanford.edu/entries/mencius/",
+  "https://plato.stanford.edu/entries/confucius/",
+  "https://plato.stanford.edu/entries/ethics-chinese/"
+ ],
+ "lines": {
+  "move": "what does the person do here?",
+  "move.v": "it asks how the thing looks or feels from where another person stands",
+  "move.a": "it pictures a later moment",
+  "move.w": "it brings in a person or a living being that nobody had thought of",
+  "bend": "our feeling with others is uneven. What pulls it here?",
+  "bend.n": "the same thing farther off or later leaves people cooler",
+  "bend.l": "the feeling follows what one has in common with the person",
+  "bend.f": "one single story moves more than many who stay without names"
+ }
+}

@@ -39,8 +39,8 @@
   },
   "misses-the-steam": {
    "looks": "overlooks lid, heat or rest",
-   "suggests": "may think water alone does it",
-   "next": "ask: what cooks the top layer?"
+   "suggests": "may think of the lid and the heat first, while the amount of water explains it",
+   "next": "compare the cups of water with the cups of grain"
   },
   "heats-it-again": {
    "looks": "thinks that frying or boiling makes old rice safe",
@@ -59,7 +59,7 @@
   },
   "counts-days-only": {
    "looks": "overlooks the first hours",
-   "suggests": "may think the refrigerator makes up for them",
+   "suggests": "may be counting days, while here the warm hours count",
    "next": "begin with the moment the heat went off"
   },
   "wrong-group": {

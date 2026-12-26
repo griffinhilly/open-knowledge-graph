@@ -64,6 +64,11 @@
    "looks": "picks something that the little story does not say",
    "suggests": "may have read fast, or may be guessing",
    "next": "read the story again together and put a finger on the words that show it"
+  },
+  "thinks-of-the-work-with-it": {
+   "looks": "takes a thing for work",
+   "suggests": "may be thinking of the work that goes with it, such as a ride or a haircut",
+   "next": "ask: what is paid for: the thing, or what somebody does?"
   }
  },
  "tasks": [
@@ -87,7 +92,7 @@
       "t": "a toy bus",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r1"
      },
@@ -95,7 +100,7 @@
       "t": "a used bicycle",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r2"
      },
@@ -103,7 +108,7 @@
       "t": "a keyboard for making music",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r3"
      },
@@ -111,7 +116,7 @@
       "t": "a pair of scissors from a barber shop",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r4"
      },
@@ -135,7 +140,7 @@
       "t": "a leash for a dog",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r7"
      },
@@ -151,7 +156,7 @@
       "t": "a book about cooking",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r9"
      },
@@ -159,7 +164,7 @@
       "t": "getting a spare tire to take home",
       "g": "g",
       "e": {
-       "s": "goes-by-the-word"
+       "s": "thinks-of-the-work-with-it"
       },
       "w": "r10"
      },

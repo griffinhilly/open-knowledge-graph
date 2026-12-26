@@ -1,0 +1,163 @@
+{
+ "title": "Symbols in stories",
+ "intro": "You are learning to read a thing that stands for something more. First you look at what it does, then you give a reason for what it means.",
+ "errors": {
+  "picks-job-g": {
+   "means": "Nobody may be safer because of this thing.",
+   "next": "Look for “before the door” or “over him”."
+  },
+  "picks-job-t": {
+   "means": "Nobody may have to fear this thing.",
+   "next": "Look for swallowing, burning or breaking."
+  },
+  "picks-job-h": {
+   "means": "Nobody may be better or younger afterward.",
+   "next": "Look for new skin or a new leaf."
+  },
+  "picks-job-m": {
+   "means": "Nobody may be deceived here.",
+   "next": "Look for a false light or sweet words."
+  },
+  "picks-from-s": {
+   "means": "The reading may not rest on anything in the story.",
+   "next": "Ask: could you find it in the text?"
+  },
+  "picks-from-p": {
+   "means": "No source outside the story may be named.",
+   "next": "Ask who used the sign so, and where."
+  },
+  "picks-from-l": {
+   "means": "There may be a reason in the sentence after all.",
+   "next": "Look for a “because” and what comes after it."
+  }
+ },
+ "tasks": {
+  "what-does-it-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can say what a thing does in a story."
+  },
+  "where-from": {
+   "title": "Where does it come from?",
+   "about": "This checks that you can tell what a reading rests on."
+  },
+  "one-thing-two-stories": {
+   "title": "One thing, two stories",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The thing: {t}.",
+   "say": "Write story one, 70 words: {a}. Write story two, 70 words: {b}. Never say the meaning aloud. Give the thing something to do in each story. Let it come up twice in each, the second time changed. Show both to somebody, or read them tomorrow. Which word gave the meaning away? Where did the meaning come from, if not from the thing?",
+   "watch": [
+    {
+     "see": "If you have written “the key was a sign of”:",
+     "means": "Now the reader has nothing to do.",
+     "next": "Cut the sentence and trust the scene."
+    },
+    {
+     "see": "If the thing lies about and does nothing:",
+     "means": "Then it is decoration.",
+     "next": "Let somebody need it, hide it or give it away."
+    },
+    {
+     "see": "If both stories feel the same:",
+     "means": "Perhaps only the ending differs.",
+     "next": "Change who holds the thing."
+    }
+   ]
+  },
+  "strike-the-list": {
+   "title": "Strike the list",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A line from a list of symbols:\n{l}",
+   "say": "Write one story in which the line fits. Then write one in which it does not. Here is a hint: {h}. What decides the meaning in each: the story, or the people who told it? Strike the line out. Put in its place three questions to ask of any story. Try them on a tale that you know.",
+   "watch": [
+    {
+     "see": "If you add more meanings to the list:",
+     "means": "The list gets longer and not better.",
+     "next": "Write how one finds out, not what comes out."
+    },
+    {
+     "see": "If you say “it can mean anything”:",
+     "means": "Not in one certain story.",
+     "next": "Ask which readings this story does not allow."
+    },
+    {
+     "see": "If you are not sure whether the thing is a symbol at all:",
+     "means": "Sometimes it is only a thing.",
+     "next": "Take it out. What is missing?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the thing mainly do here?",
+  "job.g": "Something is kept safe by it.",
+  "job.t": "Something is in danger because of it.",
+  "job.h": "Something gets well or begins again.",
+  "job.m": "Somebody believes something wrong because of it.",
+  "job.w1": "She protects the king.",
+  "job.w2": "He shelters him for seven days.",
+  "job.w3": "It watches the fleece.",
+  "job.w4": "The tree shelters.",
+  "job.w5": "The water keeps the island safe.",
+  "job.w6": "The fire keeps animals away.",
+  "job.w7": "The birds stand watch.",
+  "job.w8": "The thread should protect.",
+  "job.w9": "The sun is in danger.",
+  "job.w10": "It drowns the land.",
+  "job.w11": "The water endangers the houses.",
+  "job.w12": "The fire can burn everything.",
+  "job.w13": "Something bad comes nearer.",
+  "job.w14": "The tree destroys the wall.",
+  "job.w15": "It tries to get in.",
+  "job.w16": "The picture frightens him.",
+  "job.w17": "It belongs to healing.",
+  "job.w18": "It becomes new.",
+  "job.w19": "The water renews her.",
+  "job.w20": "Something begins again.",
+  "job.w21": "The tree comes back to life.",
+  "job.w22": "The feather heals.",
+  "job.w23": "With the bell life returns.",
+  "job.w24": "The soup brings him back.",
+  "job.w25": "Its words deceive.",
+  "job.w26": "It draws travelers off the path.",
+  "job.w27": "The ship trusts a false voice.",
+  "job.w28": "They follow a false picture.",
+  "job.w29": "Its shine promises too much.",
+  "job.w30": "People believe the sign.",
+  "job.w31": "The smile is false.",
+  "job.w32": "The lights promise company.",
+  "from": "What does this reading rest on?",
+  "from.s": "Words or events in it support the reading.",
+  "from.p": "Graves, buildings, customs or other texts support it.",
+  "from.l": "The meaning is pasted on, without a look at story or people.",
+  "from.w1": "The lamp reacts to lies.",
+  "from.w2": "Tree and life are compared in the plot.",
+  "from.w3": "Well and fear always come together.",
+  "from.w4": "The song hangs on justice.",
+  "from.w5": "The teller links coat and debt.",
+  "from.w6": "How he treats it shows it.",
+  "from.w7": "The word is in the text.",
+  "from.w8": "The wall changes with the quarrel.",
+  "from.w9": "Snow and absence go together.",
+  "from.w10": "The empty chair is shown again and again.",
+  "from.w11": "Pictures of kings show it.",
+  "from.w12": "Temple customs support it.",
+  "from.w13": "Robes show the use.",
+  "from.w14": "A custom explains it.",
+  "from.w15": "Graves are the source.",
+  "from.w16": "The letter explains the lemon.",
+  "from.w17": "The wedding custom counts.",
+  "from.w18": "The coins show it.",
+  "from.w19": "Other songs support it.",
+  "from.w20": "The painted door supports it.",
+  "from.w21": "Nobody asked which water.",
+  "from.w22": "Every tree would say the same.",
+  "from.w23": "No look at the brothers.",
+  "from.w24": "“As always” instead of a look.",
+  "from.w25": "A color is made into a plot.",
+  "from.w26": "An equation for all birds.",
+  "from.w27": "Who walks does matter.",
+  "from.w28": "A ready answer for each night.",
+  "from.w29": "A sausage slice is round as well.",
+  "from.w30": "Perhaps he only sells roses."
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "title": "Impasto: thick paint",
+ "intro": "You are learning how thick paint catches real light and how that differs from painted light. You also learn why it takes long to dry.",
+ "errors": {
+  "takes-picture-for-relief": {
+   "means": "You may be taking painted light for real ridges, since a well painted highlight fools the eye.",
+   "next": "Ask what happens if the lamp moves."
+  },
+  "takes-relief-for-picture": {
+   "means": "You may be taking real ridges for painted light, since a photo makes both look alike.",
+   "next": "Ask whether a ruler laid across it would rock."
+  },
+  "wrong-side-lit": {
+   "means": "You may be putting the light on the side away from the lamp, mixing up ridge and hollow.",
+   "next": "Draw an arrow from the lamp to the ridge."
+  },
+  "skin-is-dry": {
+   "means": "You may think that a dry skin means dry all through, because the outside feels hard first.",
+   "next": "Think of pudding with a skin."
+  },
+  "more-is-better": {
+   "means": "You may be taking more thick paint for better in every case, because thick paint looks bold.",
+   "next": "Ask what it stands beside."
+  }
+ },
+ "tasks": {
+  "ridge-or-painted-light": {
+   "title": "Ridge or painted light?",
+   "about": "This checks that you can tell real relief from painted and flat."
+  },
+  "move-the-lamp": {
+   "title": "Move the lamp",
+   "about": "This checks that you can predict light and shadow on ridges and what drying does."
+  },
+  "paper-relief-under-a-lamp": {
+   "title": "Paper ridges under a lamp",
+   "materials": "stiff card, strips of scrap paper, white school glue, blunt scissors, a flashlight or cool LED lamp, pencil",
+   "setup": "Build {p} without paint.",
+   "say": "1. Fold strips lengthwise into small roofs, low and high.\n2. Glue them to half the card, following your subject.\n3. Beside them, shade one pencil ridge, light from the left.\n4. Darken the room. Guess the bright sides first, then hold the lamp low left, right and in front.\n5. Which ridge does not follow the lamp?\n6. From one lamp spot, compare the shadows of a high and a low ridge.\n7. Write one sentence about real relief and one about painted relief.",
+   "watch": [
+    {
+     "see": "If no shadows are to be seen:",
+     "means": "The lamp is too high, or too much light comes from elsewhere.",
+     "next": "Hold it almost level with the card."
+    },
+    {
+     "see": "If the drawn ridge fools you from one side:",
+     "means": "Its light fits this lamp place.",
+     "next": "Move the lamp across."
+    },
+    {
+     "see": "If the strips lie flat:",
+     "means": "The glue has soaked them.",
+     "next": "Use less glue and wait ten minutes."
+    },
+    {
+     "see": "If the longest shadow belongs to a low strip:",
+     "means": "The lamp was closer or lower there.",
+     "next": "Keep the lamp still and compare again."
+    }
+   ],
+   "safety": "Use a flashlight or cool LED lamp, never into anybody’s eyes, and no candles. Clear the floor before you darken the room.\nUse white school glue only, no hot glue and no super glue.\nSit down to cut with blunt scissors."
+  },
+  "one-raised-accent": {
+   "title": "One raised accent",
+   "materials": "a small stiff card; with paint: acrylic, stiff brush, a cardboard strip as a spatula; without paint: colored pencil and torn paper glued in layers",
+   "setup": "Your picture is {s}. Only {a} is raised.",
+   "say": "1. Color the card thinly and evenly. Let it dry.\n2. Load thick paint on the strip and set the accent in one or two moves. Without paint, glue five shrinking layers of torn paper.\n3. Stop. Do not go over it.\n4. In side light, does it throw a shadow?\n5. Cover it with your thumb. What is lost?\n6. Note the time. Look after 1 hour, 1 day, 3 days. Do not press it.\n7. Make a card with everything raised and compare.",
+   "watch": [
+    {
+     "see": "If the accent has sunk:",
+     "means": "The paint was too runny.",
+     "next": "Let it stand a little in the open, or use paper layers."
+    },
+    {
+     "see": "If the marks are smooth:",
+     "means": "It was brushed over.",
+     "next": "Set one stroke and lift the strip away."
+    },
+    {
+     "see": "If the paint cracks while it dries:",
+     "means": "It was very thick, or it dried too fast.",
+     "next": "Build it up in two layers, the second when the first is dry."
+    },
+    {
+     "see": "If the second card says more to you:",
+     "means": "That is your choice as a painter.",
+     "next": "Say what leads the eye there."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no knife, since a cardboard strip does the job. Mix in no gels or other additives."
+  }
+ },
+ "lines": {
+  "relief": "Is this raised (real ridges), painted to look raised, or simply flat? Tap one. Then tap the check mark.",
+  "relief.r": "It stands up from the surface, and the lamp in the room makes its light and shade.",
+  "relief.p": "Light and shade are painted, so they stay when the lamp moves.",
+  "relief.f": "There is neither relief nor painted shade.",
+  "relief.w1": "Only something that stands up can make a ruler rock.",
+  "relief.w2": "Light that moves with the lamp falls on a real ridge.",
+  "relief.w3": "From the side you see how far the paint stands up.",
+  "relief.w4": "Dust can lie only in real furrows.",
+  "relief.w5": "As thick as a coin is far from flat.",
+  "relief.w6": "The strips stand up, so they throw real shadows.",
+  "relief.w7": "The hill rises above the paper.",
+  "relief.w8": "Only a real lump casts a shadow that depends on the time of day.",
+  "relief.w9": "Light from the side makes real ridges visible.",
+  "relief.w10": "Creases that stand out are relief.",
+  "relief.w11": "The ruler lies flat, so the button only looks round.",
+  "relief.w12": "The gray makes the depth, and the paper has none.",
+  "relief.w13": "A painted highlight does not follow the lamp.",
+  "relief.w14": "The print shows a picture of ridges.",
+  "relief.w15": "Painted light and shade fool the eye.",
+  "relief.w16": "The shadow is ink, just as the nail is.",
+  "relief.w17": "The screen is smooth glass. The roughness was in front of the camera.",
+  "relief.w18": "Printed shade looks like folds.",
+  "relief.w19": "Its shade does not change with the window.",
+  "relief.w20": "Smooth as a plate means no relief.",
+  "relief.w21": "One even color shows neither ridges nor shade.",
+  "relief.w22": "Two flat colors, no light and shade.",
+  "relief.w23": "No furrows and no painted shade.",
+  "relief.w24": "One gray gives only a shape.",
+  "relief.w25": "Evenly brushed paint leaves no ridges, and stripes show no shade.",
+  "relief.w26": "Letters are flat signs.",
+  "relief.w27": "Colors without shade look flat.",
+  "relief.w28": "Print on smooth card is flat, and one color shows no shade.",
+  "relief.w29": "Even squares, no light and shade.",
+  "relief.w30": "Marks tell lengths, not relief.",
+  "lamp.i1": "Which side of the ridge is bright? Tap one. Then tap the check mark.",
+  "lamp.i1.why": "The left side faces the lamp. The right side lies in shade.",
+  "lamp.i2": "What changes? Tap one. Then tap the check mark.",
+  "lamp.i2.why": "Real ridges answer to the lamp in the room.",
+  "lamp.i3": "How do the ridges look? Tap one. Then tap the check mark.",
+  "lamp.i3.why": "From the front all sides get about the same light, and few shadows fall.",
+  "lamp.i4": "Do the shadows on the photo move? Tap one. Then tap the check mark.",
+  "lamp.i4.why": "The photo is flat. It keeps the light of one moment.",
+  "lamp.i5": "What is true inside? Tap one. Then tap the check mark.",
+  "lamp.i5.why": "The skin dries first and slows down the rest.",
+  "lamp.i6": "What can happen? Tap one. Then tap the check mark.",
+  "lamp.i6.why": "Under the skin the paint is still soft.",
+  "lamp.i7": "What may happen over the months? Tap one. Then tap the check mark.",
+  "lamp.i7.why": "The lower layer still shrinks and pulls at the hard one above it.",
+  "lamp.i8": "What would help? Tap one. Then tap the check mark.",
+  "lamp.i8.why": "Thick stands out beside thin.",
+  "lamp.i9": "What is fair to say? Tap one. Then tap the check mark.",
+  "lamp.i9.why": "Some painters cover whole canvases thickly and let color or direction lead.",
+  "lamp.i10": "What gets lost? Tap one. Then tap the check mark.",
+  "lamp.i10.why": "Each pass presses the soft ridges flat and mixes the colors.",
+  "lamp.i11": "What has changed? Tap one. Then tap the check mark.",
+  "lamp.i11.why": "A low sun makes long shadows. The ridge stayed at 2 mm.",
+  "lamp.i12": "Which one throws the longer shadow? Tap one. Then tap the check mark.",
+  "lamp.i12.why": "With the same slant of light the shadow grows with the height.",
+  "lamp.i13": "Choose one. Tap one. Then tap the check mark.",
+  "lamp.i13.why": "Folded strips stand up and throw real shadows.",
+  "lamp.i14": "Where does it do most? Tap one. Then tap the check mark.",
+  "lamp.i14.why": "A few raised spots stand out from the flat rest.",
+  "lamp.i15": "Why? Tap one. Then tap the check mark.",
+  "lamp.i15.why": "High ridges are easy to break, and fingers leave dirt and oil.",
+  "lamp.i16": "What does that suggest? Tap one. Then tap the check mark.",
+  "lamp.i16.why": "A thick layer shrinks more as it dries, so it cracks more easily.",
+  "lamp.i17": "Where does the dark come from? Tap one. Then tap the check mark.",
+  "lamp.i17.why": "The color is the same. The furrows get less light.",
+  "lamp.i18": "What is the trouble? Tap one. Then tap the check mark.",
+  "lamp.i18.why": "Only paint that is stiff like butter keeps the marks.",
+  "lamp.i19": "What do you write on your plan? Tap one. Then tap the check mark.",
+  "lamp.i19.why": "Thick paint needs far longer, and a dry skin tells little.",
+  "lamp.i20": "What is good about doing it now? Tap one. Then tap the check mark.",
+  "lamp.i20.why": "As long as it is soft, it can be lifted off.",
+  "lamp.i21": "What may it be? Tap one. Then tap the check mark.",
+  "lamp.i21.why": "Real ridges follow the lamp. This one has its light painted on.",
+  "lamp.i22": "Choose one. Tap one. Then tap the check mark.",
+  "lamp.i22.why": "On real relief the shadows wander, on painted relief they stay."
+ }
+}

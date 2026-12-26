@@ -1,0 +1,160 @@
+{
+ "title": "Kinds of texture",
+ "intro": "You are learning to tell felt texture from shown texture, and texture with a rule from texture without one.",
+ "errors": {
+  "mixes-felt-and-shown": {
+   "means": "You may be thinking of the thing in the picture and not of the picture itself.",
+   "next": "Ask: what would a fingertip find on this very sheet?"
+  },
+  "mixes-regular-and-irregular": {
+   "means": "You may be judging by rough and smooth.",
+   "next": "Cover one part. Can you foretell what is under your hand?"
+  },
+  "both-questions-wrong": {
+   "means": "You may be answering too fast.",
+   "next": "Answer in two steps: felt or shown, then rule or no rule."
+  },
+  "takes-smooth-for-none": {
+   "means": "You may be using “texture” as a word for “rough.”",
+   "next": "Compare glass, paper and silk with one fingertip."
+  },
+  "makes-a-law-of-attention": {
+   "means": "You may have learned one example as a rule.",
+   "next": "Think of one rough spot on a smooth wall, then of the opposite."
+  }
+ },
+ "tasks": {
+  "two-questions-four-kinds": {
+   "title": "Two questions, four kinds",
+   "about": "This checks that you can sort surfaces by two questions at once."
+  },
+  "how-do-you-know": {
+   "title": "How do you know?",
+   "about": "This checks that you can choose tests, find false reasons and use texture words."
+  },
+  "four-boxes": {
+   "title": "Four boxes",
+   "materials": "paper, a pencil, and a scrap of paper to fold and crumple",
+   "setup": "Draw four boxes, each as wide as your hand. Label them: felt with a rule, felt without, shown with a rule, shown without.",
+   "say": "Shown with a rule: draw {r}.\nShown without: bark, moss or a tangle.\nFelt with a rule: fold a scrap into equal pleats and lay it in.\nFelt without: crumple a scrap and flatten it halfway.\nShut your eyes. Which boxes can a finger tell apart?\nTurn the sheet at a window. Where do the shadows change?\nWrite one sentence: why four kinds and not two?",
+   "watch": [
+    {
+     "see": "If your drawn boxes feel a little rough:",
+     "means": "Pencil leaves grains and paper has a tooth, so that is actual texture too.",
+     "next": "Name both what the finger finds and what the eye is shown."
+    },
+    {
+     "see": "If your drawing without a rule repeats:",
+     "means": "The hand likes to fall into a beat.",
+     "next": "Change length, distance and direction each time."
+    },
+    {
+     "see": "If your pleats are not even:",
+     "means": "They then drift toward the other box.",
+     "next": "Mark equal steps with a ruler first."
+    },
+    {
+     "see": "If you say there are only two kinds:",
+     "means": "There are two questions, each with two answers.",
+     "next": "Make a table with two rows and two columns."
+    }
+   ]
+  },
+  "detective-of-surfaces": {
+   "title": "Surface detective",
+   "materials": "paper, pencil and daylight",
+   "setup": "Begin with {p}. Add seven more things that are clean and safe to touch.",
+   "say": "First only look. Write “felt” or “shown,” and “rule” or “no rule.”\nThen test with a finger and a look along the surface from the side. Mark each verdict that changed.\nChoose the most surprising one and write three sentences: what I thought, what I tested, what follows.\nIs there a thing with two textures at once, one felt and one shown?",
+   "watch": [
+    {
+     "see": "If all ten come out as actual:",
+     "means": "Each thing has a surface to feel, so look for a picture on it as well.",
+     "next": "Look for printed wood, stone, leather or cloth."
+    },
+    {
+     "see": "If you called a print of wood “wood”:",
+     "means": "Your eye was fooled, as the maker planned.",
+     "next": "Run a finger across the grain."
+    },
+    {
+     "see": "If “rough” and “irregular” mean the same in your notes:",
+     "means": "Two questions became one.",
+     "next": "Find something rough and even, such as a file, a mat or a zipper."
+    },
+    {
+     "see": "If no verdict changed:",
+     "means": "Your guesses may have been careful.",
+     "next": "Look for a surface made to deceive, such as printed stone or fake stitches."
+    }
+   ],
+   "safety": "Touch only clean, cool, dry things that belong to you. No hot stove or lamp, no broken glass and no wires."
+  }
+ },
+ "lines": {
+  "kinds": "What would a fingertip find here, and does the surface follow a rule? Tap one. Then tap the check mark.",
+  "kinds.ar": "The bumps are really there, and they repeat evenly.",
+  "kinds.ai": "The surface can really be felt, and nothing repeats evenly.",
+  "kinds.ir": "The sheet or screen is smooth; the picture on it repeats evenly.",
+  "kinds.ii": "The sheet or screen is smooth; the picture on it has no even repeat.",
+  "test.i1": "You may not touch a painting in a museum. How can you find out if its rough paint is real? Tap one. Then tap the check mark.",
+  "test.i1.why": "From the side real ridges stick out; a rough subject can be painted perfectly flat.",
+  "test.i2": "A lamp moves from left to right. The small shadows on the surface do not move at all. What follows? Tap one. Then tap the check mark.",
+  "test.i2.why": "Shadows of real bumps would change sides with the lamp.",
+  "test.i3": "Which claim is wrong? Tap one. Then tap the check mark.",
+  "test.i3.why": "Texture is the quality of any surface, and smooth is one of its kinds.",
+  "test.i4": "A table top is printed with wood grain. Your finger glides over it. What is the wood grain here? Tap one. Then tap the check mark.",
+  "test.i4.why": "The eye sees grain and the finger finds none; what the finger finds is smooth plastic.",
+  "test.i5": "What does the finger find on this printed table top? Tap one. Then tap the check mark.",
+  "test.i5.why": "What is felt is actual, also when it is smooth.",
+  "test.i6": "Which pair is regular, though one is smooth and one is rough? Tap one. Then tap the check mark.",
+  "test.i6.why": "Checks and ribs repeat evenly; cracks and veins do not.",
+  "test.i7": "Which test shows whether a texture is regular? Tap one. Then tap the check mark.",
+  "test.i7.why": "A rule lets you foretell; hardness and maker do not decide.",
+  "test.i8": "Which example breaks the rule? Tap one. Then tap the check mark.",
+  "test.i8.why": "Scales grow in even rows; the scarf fits the rule, and the beach is not regular.",
+  "test.i9": "Which example breaks the rule? Tap one. Then tap the check mark.",
+  "test.i9.why": "The file is rough and even; glass is not rough, so it says nothing about the rule.",
+  "test.i10": "A painter lays on paint an eighth of an inch thick, in strokes that follow the bark of a painted tree. Which kind is it? Tap one. Then tap the check mark.",
+  "test.i10.why": "The ridges can be felt, and they also make the eye see bark.",
+  "test.i11": "Sand is glued on a picture of a beach. What has changed? Tap one. Then tap the check mark.",
+  "test.i11.why": "Real grains are actual texture; before that the beach was only shown.",
+  "test.i12": "A blind visitor is given a raised copy of a drawing. What has been turned into what? Tap one. Then tap the check mark.",
+  "test.i12.why": "What was only shown to the eye can now be felt.",
+  "test.i13": "A photo of rough stone is printed on rough paper. Which sentence is right? Tap one. Then tap the check mark.",
+  "test.i13.why": "The roughness of the paper is actual; the stone is implied, and the two need not agree.",
+  "test.i14": "Which claim about the viewer’s eye is fair? Tap one. Then tap the check mark.",
+  "test.i14.why": "A rough spot on a smooth wall stands out, and so does a smooth spot on a rough one.",
+  "test.i15": "A whole page is filled with the same even dots. A critic asks where to look first. What is the likely trouble? Tap one. Then tap the check mark.",
+  "test.i15.why": "Without a difference there is no first place; that may be just what a wrapping paper wants.",
+  "test.i16": "What is wrong with this label in a school show? Tap one. Then tap the check mark.",
+  "test.i16.why": "A finger would find paper; the fur is implied.",
+  "test.i17": "Which question decides between actual and implied? Tap one. Then tap the check mark.",
+  "test.i17.why": "The fingertip decides; the repeat belongs to the other question.",
+  "test.i18": "A machine prints the same crack pattern on every tile, and the tiles lie side by side. What is regular here? Tap one. Then tap the check mark.",
+  "test.i18.why": "Inside one tile you cannot foretell the next crack. But each tile repeats the one before.",
+  "test.i19": "A rubbing is made: paper on a coin, pencil over it. Which kind of texture shows on the paper? Tap one. Then tap the check mark.",
+  "test.i19.why": "The coin has real bumps; the paper shows them mainly as light and dark.",
+  "test.i20": "Which word tells about regular or irregular, and not about the feel? Tap one. Then tap the check mark.",
+  "test.i20.why": "“Repeating” says that there is a rule. “Soft” and “gritty” say what the finger finds.",
+  "test.i21": "Two drawings show the same pullover. One uses rows of small V marks, the other wild short strokes. What differs? Tap one. Then tap the check mark.",
+  "test.i21.why": "Both are pencil on paper, so both are implied; the rows repeat, the strokes do not.",
+  "test.i22": "Which thing has an actual texture that the eye may miss? Tap one. Then tap the check mark.",
+  "test.i22.why": "The dots can be felt though they hardly show; the other two are seen and not felt.",
+  "test.i23": "A doormat has stiff bristles in even rows. Which two words fit? Tap one. Then tap the check mark.",
+  "test.i23.why": "A finger feels the bristles, and the rows follow a rule.",
+  "test.i24": "A film shows tree bark from very near. What does a finger find on the screen? Tap one. Then tap the check mark.",
+  "test.i24.why": "The bark is only shown. The screen has a texture of its own, and it is smooth.",
+  "test.i25": "Silk and window glass are both smooth, yet a fingertip can tell them apart. What does this show? Tap one. Then tap the check mark.",
+  "test.i25.why": "Smooth is a kind of texture, and it comes in many sorts.",
+  "test.i26": "A thick carpet has one bald, smooth spot. Where may the eye go first, and why? Tap one. Then tap the check mark.",
+  "test.i26.why": "What differs from its surroundings may draw the eye, whether it is rough or smooth.",
+  "test.i27": "A printed stone floor seems to have no rule. How can you find out whether the print repeats? Tap one. Then tap the check mark.",
+  "test.i27.why": "If the same odd speckle comes back at even steps, there is a rule. Hardness and maker do not decide.",
+  "test.i28": "A photo of a knitted scarf is taken away, and the scarf itself is put there. What changes? Tap one. Then tap the check mark.",
+  "test.i28.why": "The knitting has the same rule in both. Only now a finger can find it.",
+  "test.i29": "A baker presses a fork into smooth dough, again and again in even rows. What has happened to the dough? Tap one. Then tap the check mark.",
+  "test.i29.why": "The dents are really there, and they repeat. The smooth dough had a texture too.",
+  "test.i30": "How should this note be mended? Tap one. Then tap the check mark.",
+  "test.i30.why": "The roughness is shown to the eye. A finger on the photo finds smooth paper."
+ }
+}

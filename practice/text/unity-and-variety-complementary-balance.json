@@ -1,0 +1,174 @@
+{
+ "title": "What stays and what changes",
+ "intro": "You are learning to read a set by two questions: what stays the same, and what changes?",
+ "errors": {
+  "misses-what-stays": {
+   "means": "All four share more than this. You may have stopped after the first thing.",
+   "next": "Go through the four lines, one property at a time."
+  },
+  "names-what-changes": {
+   "means": "This property changes. You may have compared only two or three pieces.",
+   "next": "One exception is enough to cross it out."
+  },
+  "sees-only-the-change": {
+   "means": "Something stays here too. Differences can call louder.",
+   "next": "What would you tell a person who should add one more piece?"
+  },
+  "sees-only-the-sameness": {
+   "means": "Something differs as well. You may have read the description too quickly.",
+   "next": "Which word tells you that something differs?"
+  },
+  "finds-a-link-that-is-not-there": {
+   "means": "The description rules this link out. It is tempting to find order.",
+   "next": "Could you predict anything about the next piece?"
+  },
+  "sees-a-change-that-is-not-told": {
+   "means": "The description names no difference. All the pieces are equal.",
+   "next": "Look for a word that says how the pieces differ."
+  }
+ },
+ "tasks": {
+  "what-do-all-four-share": {
+   "title": "What do all four share?",
+   "about": "This checks that you can find everything that four pieces share."
+  },
+  "stays-changes-or-both": {
+   "title": "Stays, changes or both?",
+   "about": "This checks that you can say whether something stays, changes or both in a described work."
+  },
+  "theme-with-five-variations": {
+   "title": "A theme, five variations",
+   "materials": "paper and pencil",
+   "setup": "Theme: {t}. It must keep {k}. You may change {w}.",
+   "say": "Draw the theme once, plainly. Draw five variations, each changing something else or more. Under each, write what stays and what changes. Mix them with two drawings that are not of your theme. Ask a partner to pick out the family. Alone, leave them for a day and sort them again, cold. Which variation is the boldest one that still belongs?",
+   "watch": [
+    {
+     "see": "If all five look alike:",
+     "means": "The variety is slight.",
+     "next": "Change a second thing at once."
+    },
+    {
+     "see": "If a stranger is taken for family:",
+     "means": "What you fixed is too common.",
+     "next": "Fix one more detail."
+    },
+    {
+     "see": "If a variation is not recognized:",
+     "means": "What stays got lost.",
+     "next": "Point out what stayed and see whether that is enough."
+    }
+   ]
+  },
+  "where-does-the-theme-get-lost": {
+   "title": "When is it lost?",
+   "materials": "paper, pencil, a ruler if you have one",
+   "setup": "Start with {t}.",
+   "say": "Draw it, then change it one step at a time: {a}. Make at least six drawings, each a little further from the start. Number them. Ask a partner at which number the theme is gone. Alone, shuffle them and decide tomorrow. Then say what was lost at that step. There is no right number.",
+   "watch": [
+    {
+     "see": "If two people stop at different numbers:",
+     "means": "The border of a theme is judged.",
+     "next": "Ask each which part they held on to."
+    },
+    {
+     "see": "If it gets lost in one jump:",
+     "means": "That step changed what mattered most.",
+     "next": "Split it into two smaller steps."
+    },
+    {
+     "see": "If it is never lost:",
+     "means": "Something you kept is very strong.",
+     "next": "Name it, then change that too."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stays.i1": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i1.why": "All four are frayed. The size changes: number 1 is small, number 2 is large. The filling changes: number 1 is pale, number 2 is dark. The direction changes: number 1 is upright, number 2 is lying. The shape changes: number 1 is an oval, number 2 is a triangle.",
+  "stays.i2": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i2.why": "All four are pale, of the shape “leaf”. The edge changes: number 1 is soft-edged, number 3 is sharp-edged. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i3": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i3.why": "All four are large, lying. The shape changes: number 1 is a fish, number 2 is an oval.",
+  "stays.i4": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i4.why": "All four are small, frayed, of the shape “leaf”. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i5": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i5.why": "All four are of the shape “fish”. The size changes: number 1 is small, number 4 is large. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i6": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i6.why": "All four are pale, of the shape “triangle”. The edge changes: number 1 is frayed, number 3 is sharp-edged.",
+  "stays.i7": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i7.why": "All four are frayed, lying. The filling changes: number 1 is striped, number 2 is pale. The shape changes: number 1 is a leaf, number 2 is a triangle.",
+  "stays.i8": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i8.why": "All four are striped, soft-edged, of the shape “fish”. The direction changes: number 1 is an exception.",
+  "stays.i9": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i9.why": "All four are of the shape “triangle”. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is sharp-edged, number 4 is soft-edged. The direction changes: number 1 is slanted, number 4 is lying.",
+  "stays.i10": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i10.why": "All four are tiny, of the shape “oval”. The direction changes: number 1 is lying, number 2 is slanted.",
+  "stays.i11": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i11.why": "All four are striped, of the shape “oval”. The size changes: number 1 is tiny, number 2 is small. The direction changes: number 1 is slanted, number 2 is lying.",
+  "stays.i12": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i12.why": "All four are tiny, pale, slanted. The edge changes: number 1 is sharp-edged, number 2 is frayed.",
+  "stays.i13": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i13.why": "All four are small. The filling changes: number 1 is dark, number 2 is pale. The direction changes: number 1 is lying, number 2 is upright.",
+  "stays.i14": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i14.why": "All four are frayed, slanted. The size changes: number 1 is small, number 3 is large. The shape changes: number 1 is a leaf, number 2 is a triangle.",
+  "stays.i15": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i15.why": "All four are dark, lying. The shape changes: number 1 is an oval, number 3 is a leaf.",
+  "stays.i16": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i16.why": "All four are small, sharp-edged, lying. The filling changes: number 4 is an exception.",
+  "stays.i17": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i17.why": "All four are lying. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is frayed, number 2 is soft-edged. The shape changes: number 1 is a fish, number 2 is an oval.",
+  "stays.i18": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i18.why": "All four are small, of the shape “triangle”. The edge changes: number 1 is soft-edged, number 2 is sharp-edged.",
+  "stays.i19": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i19.why": "All four are large, of the shape “leaf”. The direction changes: number 4 is an exception.",
+  "stays.i20": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i20.why": "All four are dark, sharp-edged, of the shape “oval”. The size changes: number 1 is small, number 2 is large. The direction changes: number 1 is slanted, number 4 is lying.",
+  "stays.i21": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i21.why": "All four are striped. The size changes: number 1 is large, number 3 is small. The edge changes: number 1 is frayed, number 2 is sharp-edged. The shape changes: number 1 is a triangle, number 2 is an oval.",
+  "stays.i22": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i22.why": "All four are small, upright. The edge changes: number 1 is sharp-edged, number 2 is frayed.",
+  "stays.i23": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i23.why": "All four are dark, sharp-edged. The direction changes: number 1 is slanted, number 3 is lying. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i24": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i24.why": "All four are pale, sharp-edged, upright. The size changes: number 4 is an exception.",
+  "stays.i25": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i25.why": "All four are upright. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is frayed, number 2 is sharp-edged. The shape changes: number 1 is a triangle, number 2 is an oval.",
+  "stays.i26": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i26.why": "All four are tiny, of the shape “fish”. The filling changes: number 1 is striped, number 3 is dark. The edge changes: number 1 is soft-edged, number 2 is sharp-edged.",
+  "stays.i27": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i27.why": "All four are pale, of the shape “fish”. The size changes: number 1 is large, number 2 is tiny.",
+  "stays.i28": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i28.why": "All four are tiny, sharp-edged, slanted. The filling changes: number 1 is pale, number 3 is striped. The shape changes: number 1 is an oval, number 2 is a leaf.",
+  "stays.i29": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i29.why": "All four are pale. The size changes: number 1 is tiny, number 2 is small. The edge changes: number 1 is frayed, number 3 is sharp-edged.",
+  "stays.i30": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i30.why": "All four are striped, slanted. The shape changes: number 1 is an exception.",
+  "stays.i31": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i31.why": "All four are pale, of the shape “oval”. The size changes: number 1 is small, number 2 is large. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is slanted, number 2 is lying.",
+  "stays.i32": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i32.why": "All four are tiny, dark, of the shape “leaf”. The edge changes: number 2 is an exception.",
+  "stays.i33": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i33.why": "All four are striped. The size changes: number 1 is small, number 2 is tiny. The edge changes: number 1 is soft-edged, number 2 is sharp-edged. The direction changes: number 1 is upright, number 2 is slanted.",
+  "stays.i34": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i34.why": "All four are small, pale. The edge changes: number 1 is soft-edged, number 2 is frayed. The direction changes: number 1 is lying, number 3 is slanted.",
+  "stays.i35": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i35.why": "All four are large, sharp-edged. The direction changes: number 1 is upright, number 2 is slanted. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i36": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i36.why": "All four are dark, soft-edged, upright. The shape changes: number 1 is a fish, number 2 is a triangle.",
+  "stays.i37": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i37.why": "All four are small. The filling changes: number 1 is pale, number 3 is dark. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is lying, number 2 is slanted.",
+  "stays.i38": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i38.why": "All four are small, slanted. The edge changes: number 1 is frayed, number 2 is soft-edged. The shape changes: number 1 is a triangle, number 3 is an oval.",
+  "stays.i39": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i39.why": "All four are striped, soft-edged. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i40": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i40.why": "All four are soft-edged, of the shape “fish”, lying. The filling changes: number 3 is an exception.",
+  "kind": "Go by the description. Does something stay, does something change?",
+  "kind.b": "You can say what all pieces share, and also in what they differ.",
+  "kind.s": "All pieces are equal; the description names no difference.",
+  "kind.c": "The description names no quality that the pieces have in common.",
+  "kind.w11": "The red earth and the hand shape stay; the size changes.",
+  "kind.w26": "Being glued on one page is a place, not a shared look."
+ }
+}

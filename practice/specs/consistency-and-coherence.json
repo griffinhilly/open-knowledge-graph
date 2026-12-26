@@ -1,0 +1,800 @@
+{
+ "topic": "consistency-and-coherence",
+ "learner": "self",
+ "understand": {
+  "rule": "same job, same look and same name; another job, another look",
+  "two": "two ways to break it: one job with two looks (search and find), or two jobs with one look (the same star means save and rate)",
+  "inside": "internal consistency: inside one product or series; external: with what people know from elsewhere, such as an underlined link",
+  "not-same": "consistent does not mean identical: “Page 4” and “Previous page” may both be right",
+  "risk": "a step that cannot be taken back should look and work differently from a harmless one, and that difference should be the same everywhere",
+  "coherence": "coherence: all parts serve one aim; a page can use the same blue everywhere and still not know what it wants"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells the two breaks from a sound case"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "decides when a difference helps and when it harms"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "finds breaks by listing jobs and looks"
+  },
+  "aim": {
+   "claim": "produce",
+   "does": "writes the aim of a small set and throws out what does not serve it"
+  }
+ },
+ "errors": {
+  "two-looks-for-one-job": {
+   "looks": "does not see that one job has two looks or names",
+   "suggests": "each one alone looks fine",
+   "next": "list what each thing does, then what it looks like"
+  },
+  "one-look-for-two-jobs": {
+   "looks": "does not see that one look has two jobs",
+   "suggests": "sameness feels tidy",
+   "next": "press each in your mind: what happens?"
+  },
+  "same-means-identical": {
+   "looks": "wants everything identical",
+   "suggests": "may take consistent for equal in every way",
+   "next": "do they do the same job?"
+  },
+  "inside-for-outside": {
+   "looks": "mixes rules inside a product with habits from outside",
+   "suggests": "both are called consistency",
+   "next": "where did the user learn it: here or elsewhere?"
+  },
+  "even-means-coherent": {
+   "looks": "takes an even look for a common aim",
+   "suggests": "an even look is what one sees first",
+   "next": "finish the sentence: all of this is there so that ..."
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-job-same-look",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "a": "broken: one job, two looks",
+     "b": "broken: one look, two jobs",
+     "k": "it holds"
+    },
+    "items": [
+     {
+      "t": "The magnifier is called “Search” on page 1 and “Find” on page 2.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "To go back, one presses an arrow here and a house there.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "Dates are written 5/6 on the poster and 6 May on the ticket for the same day.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "In the recipe book “tsp” and “t” both stand for a teaspoon.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "Exits are marked in green on floor 1 and in blue on floor 2.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "The same trail is a red line on the map and yellow dots on the trees.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "The team is the “Owls” on the shirt and the “Night Birds” on the schedule.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "Step headings are bold in chapter 1 and underlined in chapter 2.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "To save, one presses a disk on one screen and a check mark on another.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "The first-aid box has a white cross in the hall and only a number in the gym.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "Hot water has a red dot in the kitchen and the letter H in the bath.",
+      "g": "a",
+      "e": {
+       "b": "two-looks-for-one-job",
+       "k": "two-looks-for-one-job"
+      }
+     },
+     {
+      "t": "A star means “save for later” in the list and “rate it” on the page.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "Red is “sold out” on one map and “best seats” on the next.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "Two doors have the same sign “Office”; one leads to the furnace room.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "A tap on the picture opens it here and deletes it there.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "“Back” goes one page back in the menu and closes the program in the game.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "Underlined words are links in the text and titles of books in the notes.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "A round gray button starts the fan in room 1 and the alarm in room 2.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "A triangle marks campsites and also places with danger of falling rock.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "The bell rings once for lunch and once for a fire drill.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "“Free” means “costs nothing” on one sign and “not taken” on the one beside it, in the same style.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "The folded corner means “new” on one card and “torn” on another.",
+      "g": "b",
+      "e": {
+       "a": "one-look-for-two-jobs",
+       "k": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "t": "Every link is underlined, and nothing else is.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "“Delete” is framed and asks again; “Save” does neither, on all screens.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Each of the six stairs has the same sign.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "A cup means “café” on the map, on the door and in the list.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "“Page 4” is called “Previous page” when you are on page 5.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Warnings have a triangle; tips have a light bulb.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Titles are large in all nine leaflets of the series.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "On the phone the word “Search” shrinks to the magnifier that stood beside it before.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Each chapter opens with a drawing; each drawing is another one.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Emergency doors have a bar, all other doors a handle.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     },
+     {
+      "t": "Odd rooms on the left, even rooms on the right, on every floor.",
+      "g": "k",
+      "e": {
+       "a": "same-means-identical",
+       "b": "same-means-identical"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-it-or-change-it",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "keep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The app’s buttons all look alike. A tester says: “I did not dare to press anything.” One of the buttons deletes all photos.",
+      "a": "the look of the risky button, everywhere",
+      "no": {
+       "the look of all the buttons, to a kinder blue": "same-means-identical",
+       "nothing, as consistent buttons are the best": "same-means-identical"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On web pages, underlined words are usually links. Jo underlines words just because they matter.",
+      "a": "It breaks a habit from outside.",
+      "no": {
+       "It breaks a rule inside her page.": "inside-for-outside",
+       "None, for it is her own page.": "inside-for-outside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In one product, “Next” is on the right on five screens and on the left on the sixth.",
+      "a": "inside the product",
+      "no": {
+       "with other products": "inside-for-outside",
+       "none: it is still there": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A clock app is even in every detail: one blue, one type, one margin. Nobody can say what it is for.",
+      "a": "a common aim",
+      "no": {
+       "a second color": "even-means-coherent",
+       "an equal margin": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A link on page 4 is called “Page 5”; on page 6 the same target is called “Previous page”.",
+      "a": "no: both names tell where it leads",
+      "no": {
+       "yes: names must never differ at all": "same-means-identical",
+       "yes: the target should be hidden": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A series of leaflets: all use the same grid, type and tone. Number 7, on grief, leaves out the funny owl.",
+      "a": "It has a reason in the subject.",
+      "no": {
+       "It breaks the series, so it is a fault.": "same-means-identical",
+       "It shows that the owl was never needed.": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two teams make one website. In one half a bin deletes a file, in the other it files it away.",
+      "a": "A file is gone that was to be kept.",
+      "no": {
+       "The page loads more slowly than before.": "one-look-for-two-jobs",
+       "The user learns two signs at once.": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In the English version of an app, an arrow to the left means “back”. In the version for Arabic, the arrow is mirrored.",
+      "a": "no: it keeps the meaning “back”",
+      "no": {
+       "yes: an arrow is an arrow": "same-means-identical",
+       "yes: left is left in all languages": "same-means-identical"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "All error messages are red, and nothing else tells them from tips, which are green.",
+      "a": "no difference at all",
+      "no": {
+       "a warmer look": "even-means-coherent",
+       "the same difference": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three signs for one room: “Toilet”, “WC”, “Restroom”.",
+      "a": "one word to learn, not three",
+      "no": {
+       "a nicer hall to walk through": "even-means-coherent",
+       "more toilets to choose from": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Consistency means: never change anything.”",
+      "a": "a new sign that replaces all the old ones",
+      "no": {
+       "an old sign that nobody has touched for years": "same-means-identical",
+       "one new sign among forty of the old ones": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A school prints tests. Some say “Circle the right answer”, some “Tick it”. The answers are counted by hand.",
+      "a": "little: each paper is clear by itself",
+      "no": {
+       "very much: the answers are all wrong": "same-means-identical",
+       "not at all: rules are never needed": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A museum app copies the place of the search box from other apps.",
+      "a": "learning a new place",
+      "no": {
+       "walking through the museum": "inside-for-outside",
+       "typing the word they look for": "inside-for-outside"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Kit gives each of twelve icons another line thickness, “for variety”.",
+      "a": "a meaning of the thickness",
+      "no": {
+       "the name of the artist": "even-means-coherent",
+       "a thirteenth icon": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In a cookbook “cup” means 240 milliliters, but in one chapter, taken from another book, 250.",
+      "a": "say it there, or convert the chapter",
+      "no": {
+       "nothing, as both are called a cup": "one-look-for-two-jobs",
+       "use a prettier word for a cup": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A page has five kinds of blue for links, all close to each other.",
+      "a": "choose one of the five",
+      "no": {
+       "add a sixth in the middle": "two-looks-for-one-job",
+       "explain all five in a note": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A game shows a heart for “lives left” on top and a heart for “like this level” below.",
+      "a": "one of the two signs",
+      "no": {
+       "the size of both hearts": "one-look-for-two-jobs",
+       "the color of the page": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An organizer writes one sentence above her work: “So that nobody at the fair gets lost.”",
+      "a": "a wall with old posters of the fair",
+      "no": {
+       "the same color for each path on map and floor": "even-means-coherent",
+       "large numbers at each crossing": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "User A learned the app last year. After the update all signs are new, and they are consistent with each other.",
+      "a": "the habits from last year",
+      "no": {
+       "the rule inside the new app": "inside-for-outside",
+       "nothing: it is consistent": "same-means-identical"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a list, some entries end with a period and some do not.",
+      "a": "Does the difference mean anything?",
+      "no": {
+       "Which of the entries is the longest?": "even-means-coherent",
+       "Can one leave out the whole list?": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A hospital uses a blue line on the floor for X-ray. The café paints its own blue line.",
+      "a": "whoever follows the blue line",
+      "no": {
+       "whoever reads the signs on the wall": "one-look-for-two-jobs",
+       "nobody: a café is easy to tell": "one-look-for-two-jobs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ben says: “All my screens look alike, so the app is coherent.”",
+      "a": "What are they all for?",
+      "no": {
+       "Which blue did you use?": "even-means-coherent",
+       "How many are there?": "even-means-coherent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The word for a class is “course” in the menu, “class” in the list and “lesson” in the mail. All mean the same.",
+      "a": "list all names, with what they mean",
+      "no": {
+       "read the page once from the end": "two-looks-for-one-job",
+       "print it all in a larger type": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On a remote control, “volume up” is above “volume down”, but “channel up” is below “channel down”.",
+      "a": "People press the wrong channel button.",
+      "no": {
+       "People turn the volume off by mistake.": "two-looks-for-one-job",
+       "People stop watching films at all.": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On the cards of a game, red means “lose a turn”. On its board, red means “roll again”.",
+      "a": "one of the two reds",
+      "no": {
+       "nothing: red is red": "one-look-for-two-jobs",
+       "the size of the board": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A library marks children’s books with a yellow dot. A new helper puts the same yellow dot on books that need repair.",
+      "a": "Readers take a damaged book for a children’s book.",
+      "no": {
+       "Readers find the children’s books faster than before.": "one-look-for-two-jobs",
+       "Nothing, for all the dots look the same.": "same-means-identical"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In an app all links are green and underlined. “Save” is called “Keep” on one of the screens.",
+      "a": "the two names for one job",
+      "no": {
+       "the line under all of the links": "same-means-identical",
+       "the green color of the links": "inside-for-outside"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On one phone, the button for calls shows a cloud. It is the same cloud in every menu of that phone.",
+      "a": "with habits from outside",
+      "no": {
+       "inside the menus of the phone": "inside-for-outside",
+       "none: it is the same everywhere": "same-means-identical"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A building has nine exit signs that look alike.",
+      "a": "All nine get a larger arrow.",
+      "no": {
+       "The oldest one gets a nicer arrow.": "two-looks-for-one-job",
+       "Each one gets an arrow of its own.": "two-looks-for-one-job"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A folder is to help new people find their way in town. It holds a map, a bus plan and a quiz about film stars. All have the same blue frame.",
+      "a": "the quiz",
+      "no": {
+       "the blue frame": "even-means-coherent",
+       "none: the frames match": "even-means-coherent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "list-of-names-and-looks",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the signs in one building that you know",
+      "j": "go up, go out, toilet, do not enter"
+     },
+     {
+      "x": "one page of a web site or a printed catalog",
+      "j": "go on, go back, order, ask for help"
+     },
+     {
+      "x": "your own school notes of one week",
+      "j": "title, date, important word, homework"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "thing to check: {x} | jobs to look for: {j}",
+   "ask": "make a table with three columns: job, name used, look | fill in at least ten rows | mark with A where one job has two names or looks, with B where one look has two jobs | for each mark: could a stranger go wrong? how? | mend the two worst; write the rule in one line | read your table aloud: do the names alone tell a listener enough?",
+   "watch": [
+    {
+     "see": "no break was found",
+     "means": "possible in a small set, or only the looks were compared",
+     "next": "add the names, and include somebody else’s part of the building or page"
+    },
+    {
+     "see": "everything different was marked",
+     "means": "differences for different jobs are fine",
+     "next": "ask of each: same job?"
+    },
+    {
+     "see": "the rule is three sentences long",
+     "means": "nobody will follow it",
+     "next": "same job, same ..."
+    }
+   ],
+   "safety": "signs in a building: look from places where you are allowed to be; touch no switches"
+  },
+  {
+   "id": "one-sentence-above-it-all",
+   "can": "aim",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a kit for a picnic with games: sign, list, two cards",
+      "a": "so that people who have never met start to play"
+     },
+     {
+      "x": "a folder for a new neighbor: map, phone list, note",
+      "a": "so that the first week is easy"
+     },
+     {
+      "x": "labels for a shared shelf: food, tools, lost things",
+      "a": "so that everybody finds and returns things"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "set: {x} | aim: {a}",
+   "ask": "sketch the parts in ten minutes | give them two things in common that help the aim, not only the look | hold each word and drawing against the aim: does it help? cross out what does not | exchange with a partner, or wait a day, and guess the aim from the parts alone | what would make the set look even but useless?",
+   "watch": [
+    {
+     "see": "all parts have the same frame, and nothing else in common",
+     "means": "even, but no aim shows",
+     "next": "which word or picture tells what it is for?"
+    },
+    {
+     "see": "nothing was crossed out",
+     "means": "maybe the set is lean, or it is hard to part with something",
+     "next": "ask: who would miss it?"
+    },
+    {
+     "see": "the guess is far from the aim",
+     "means": "the parts tell another story",
+     "next": "which part gave that idea?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "pictures that belong together": "unity-creating-visual-coherence",
+  "signs that show what can be done": "affordance-signifiers-usability",
+  "grids": "grid-systems-and-layout"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html",
+  "https://www.nngroup.com/articles/consistency-and-standards/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+ ],
+ "lines": {
+  "job": "same job, same look: does it hold?",
+  "job.a": "The same thing is done or meant, but it looks or is called different from place to place.",
+  "job.b": "Two different things look or are called the same, so one cannot tell what will happen.",
+  "job.k": "What does the same looks the same, and a difference in look stands for a difference in job.",
+  "keep.i1": "What would you change?",
+  "keep.i1.why": "A step that cannot be undone should look different, and that same difference should hold on every screen.",
+  "keep.i2": "What kind of trouble does that make?",
+  "keep.i2.why": "Inside, all her underlines may mean the same; visitors bring another meaning with them.",
+  "keep.i3": "What kind of trouble is that?",
+  "keep.i3.why": "Users learned the place here, on five screens, and the sixth breaks it.",
+  "keep.i4": "What is missing?",
+  "keep.i4.why": "It is consistent but not coherent: the parts match and serve nothing in common.",
+  "keep.i5": "Is that a fault?",
+  "keep.i5.why": "Consistent need not mean identical; each name fits its place.",
+  "keep.i6": "What do you think of the exception?",
+  "keep.i6.why": "The aim is to help the reader; a joke would work against it here.",
+  "keep.i7": "What can happen to a user?",
+  "keep.i7.why": "The user trusts what the bin meant in the first half.",
+  "keep.i8": "Is the Arabic version inconsistent?",
+  "keep.i8.why": "Where text runs from right to left, back is to the right; the job counts, not the drawing.",
+  "keep.i9": "What does a user who mixes up red and green get?",
+  "keep.i9.why": "The rule is consistent, but it is told by color only; add a word or a sign.",
+  "keep.i10": "What would a visitor who is learning English gain from one name?",
+  "keep.i10.why": "Three names look like three places.",
+  "keep.i11": "Which example shows that this is wrong?",
+  "keep.i11.why": "A change made everywhere at once keeps the rule; one new sign among forty breaks it.",
+  "keep.i12": "Does it matter?",
+  "keep.i12.why": "Nobody has to carry a habit from one paper to the next in the same minute; one form would still save questions.",
+  "keep.i13": "What does it save its visitors?",
+  "keep.i13.why": "They bring the habit from elsewhere; that is external consistency.",
+  "keep.i14": "What may readers look for in vain?",
+  "keep.i14.why": "A difference in look promises a difference in job; here there is none.",
+  "keep.i15": "What must be done?",
+  "keep.i15.why": "One word has two values; the reader cannot see it.",
+  "keep.i16": "What is the smallest repair?",
+  "keep.i16.why": "Five looks for one job; one is enough.",
+  "keep.i17": "What would you change?",
+  "keep.i17.why": "Same sign, two jobs; a thumb or a word for the second would do.",
+  "keep.i18": "Which part does not serve this aim?",
+  "keep.i18.why": "The posters may be nice, but they do not help anybody to find the way; the aim lets you decide.",
+  "keep.i19": "What did A lose?",
+  "keep.i19.why": "The new app is even in itself, but not with what A knew; so change rarely and with a reason.",
+  "keep.i20": "Which question comes first?",
+  "keep.i20.why": "If it means nothing, make them alike; the difference only makes readers wonder.",
+  "keep.i21": "Who will be misled?",
+  "keep.i21.why": "One look, two jobs; the line itself does not say which.",
+  "keep.i22": "What would you ask him?",
+  "keep.i22.why": "Looking alike is consistency; coherence needs a common aim.",
+  "keep.i23": "How do you find such cases?",
+  "keep.i23.why": "Side by side in one list, three names for one thing are easy to see.",
+  "keep.i24": "What will happen again and again?",
+  "keep.i24.why": "The first pair teaches “up is above”; the second breaks it.",
+  "keep.i25": "What should be changed?",
+  "keep.i25.why": "One look has two jobs, so a player cannot tell what red will bring.",
+  "keep.i26": "What can happen now?",
+  "keep.i26.why": "The same dot now has two jobs, and it does not say which one is meant.",
+  "keep.i27": "Which part breaks the rule?",
+  "keep.i27.why": "Saving has two names. The links are alike, and they do the same kind of job.",
+  "keep.i28": "What kind of trouble is that?",
+  "keep.i28.why": "Inside, the rule holds. But people have learned elsewhere that a cloud stands for other things.",
+  "keep.i29": "Which change keeps them consistent?",
+  "keep.i29.why": "If all nine change in the same way, the same job still has the same look.",
+  "keep.i30": "Which part hurts the coherence?",
+  "keep.i30.why": "The quiz does not help anybody to find the way. A matching frame does not give it a job."
+ }
+}

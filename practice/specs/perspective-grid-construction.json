@@ -1,0 +1,562 @@
+{
+ "topic": "perspective-grid-construction",
+ "learner": "self",
+ "understand": {
+  "goal": "a grid of square floor tiles gives every place on the floor a size and a position",
+  "across": "even marks on the base line, all joined to the vanishing point: these lines go straight back",
+  "depth": "the cross lines crowd toward the horizon; their places come from a diagonal: diagonals of square tiles run to a point on the horizon line, the distance point",
+  "formula": "with the horizon 12 cm above the base and the distance point 2 tile widths to the side of the vanishing point, line 1 stands at 4 cm, line 2 at 6, line 3 at 7.2, line 4 at 8",
+  "width": "halfway up to the horizon a tile is half as wide as on the base line; at three quarters it is a quarter as wide",
+  "middle": "the middle of a receding tile lies where its two diagonals cross, not halfway on the paper",
+  "help": "the grid is a help and can be rubbed out; things need not stand on its lines"
+ },
+ "can": {
+  "steps": {
+   "claim": "recognize",
+   "does": "orders the steps of three constructions"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "computes lines and widths, finds the wrong step, places things"
+  },
+  "floor": {
+   "claim": "produce",
+   "does": "constructs a tiled floor and checks it with a second diagonal"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the error in a wrong floor and proves it"
+  }
+ },
+ "errors": {
+  "spaces-the-lines-evenly": {
+   "looks": "keeps the cross lines at equal steps",
+   "suggests": "may carry the real floor over to the paper",
+   "next": "draw one diagonal through your tiles: is it straight?"
+  },
+  "shrinks-by-a-guess": {
+   "looks": "halves each step or guesses the next one",
+   "suggests": "knows that steps shrink, but not how",
+   "next": "take the ruler: the straight diagonal gives the place"
+  },
+  "mixes-the-two-points": {
+   "looks": "mixes the vanishing point with the distance point",
+   "suggests": "may see two points on one line and no difference",
+   "next": "ask: what runs there, tile edges or tile diagonals?"
+  },
+  "halves-on-the-paper": {
+   "looks": "takes the middle with the ruler",
+   "suggests": "may forget that the far half looks smaller",
+   "next": "draw both diagonals of the tile"
+  },
+  "takes-the-grid-for-a-rule": {
+   "looks": "puts all things on grid lines",
+   "suggests": "may see the lines as places",
+   "next": "put a cup in the middle of a tile"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse",
+   "suggests": "may think back from the finished drawing",
+   "next": "ask: what must already be on the paper for this step?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "may do both without noticing the order",
+   "next": "try the later one first: what is missing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-of-the-grid",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "lines": [
+     {
+      "id": "grid",
+      "steps": [
+       "Draw the base line.",
+       "Mark even tile widths on the base line.",
+       "Join these marks to the vanishing point.",
+       "Cross the joined lines with a diagonal to the distance point.",
+       "Draw level lines through the crossings.",
+       "Read the size of a post from the finished tiles."
+      ]
+     },
+     {
+      "id": "mid",
+      "steps": [
+       "Draw one diagonal, corner to corner.",
+       "Draw the other diagonal through the two corners that are left.",
+       "Mark the crossing.",
+       "Draw a level line and a receding line through the mark.",
+       "Measure off the window around these two lines."
+      ]
+     },
+     {
+      "id": "figure",
+      "steps": [
+       "Choose the tile where the new figure will stand.",
+       "Measure the width of this tile on its near edge.",
+       "Double the measured width.",
+       "Mark the doubled length above the tile.",
+       "Draw the figure up to this mark."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "place-it-on-the-grid",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grid",
+    "items": [
+     {
+      "id": "i1",
+      "a": "A diagonal through the tiles is not straight.",
+      "no": {
+       "The lines are not level.": "shrinks-by-a-guess",
+       "The tiles have different widths.": "mixes-the-two-points"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "the diagonals of the tiles",
+      "no": {
+       "the side edges of the tiles": "mixes-the-two-points",
+       "the front edges of the tiles": "mixes-the-two-points"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "the edges that go straight back",
+      "no": {
+       "the diagonals of the tiles": "mixes-the-two-points",
+       "the front edges of the tiles": "mixes-the-two-points"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "It gets shallower.",
+      "no": {
+       "It gets deeper.": "mixes-the-two-points",
+       "It stays the same.": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "spaces-the-lines-evenly",
+       "1 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "1 cm",
+      "no": {
+       "2 cm": "shrinks-by-a-guess",
+       "3 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "3 cm",
+      "no": {
+       "4 cm": "shrinks-by-a-guess",
+       "1 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "where its diagonals cross",
+      "no": {
+       "halfway up on the paper": "halves-on-the-paper",
+       "halfway between crossing and front edge": "halves-on-the-paper"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "a little nearer to the far edge",
+      "no": {
+       "a little nearer to the front edge": "halves-on-the-paper",
+       "exactly at the same place": "halves-on-the-paper"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "at 2.4 cm",
+      "no": {
+       "at 2 cm": "halves-on-the-paper",
+       "at 1.6 cm": "halves-on-the-paper"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "It may, and its size comes from that place.",
+      "no": {
+       "It must be moved to a line.": "takes-the-grid-for-a-rule",
+       "It must be as wide as a tile.": "takes-the-grid-for-a-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "They may stay or go.",
+      "no": {
+       "They must always be rubbed out.": "takes-the-grid-for-a-rule",
+       "They must be drawn darker.": "takes-the-grid-for-a-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "Only the diagonals of squares run to this distance point.",
+      "no": {
+       "Boards have no diagonals.": "mixes-the-two-points",
+       "Boards do not get smaller.": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "on the line at 8.6 cm",
+      "no": {
+       "on the line at 8 cm": "shrinks-by-a-guess",
+       "on the horizon line": "mixes-the-two-points"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "Each step gets smaller, and some way is always left.",
+      "no": {
+       "The paper is too small.": "spaces-the-lines-evenly",
+       "The floor must end at a wall.": "takes-the-grid-for-a-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The horizon is 12 cm above the base line. The distance point lies 2 tile widths beside the vanishing point. Lines 1 and 2 stand at 4 and 6 cm.",
+      "a": "7.2 cm",
+      "no": {
+       "8 cm": "spaces-the-lines-evenly",
+       "7 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The horizon is 12 cm above the base line. The distance point lies 1 tile width beside the vanishing point. Lines 1 and 2 stand at 6 and 8 cm.",
+      "a": "9 cm",
+      "no": {
+       "8.2 cm": "shrinks-by-a-guess",
+       "8.5 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The horizon is 12 cm above the base line. The distance point lies 3 tile widths beside the vanishing point. Lines 1 and 2 stand at 3 and 4.8 cm.",
+      "a": "6 cm",
+      "no": {
+       "6.6 cm": "spaces-the-lines-evenly",
+       "7.6 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The horizon is 15 cm above the base line. The distance point lies 2 tile widths beside the vanishing point. Lines 1 and 2 stand at 5 and 7.5 cm.",
+      "a": "9 cm",
+      "no": {
+       "8.75 cm": "shrinks-by-a-guess",
+       "8.12 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The horizon is 20 cm above the base line. The distance point lies 3 tile widths beside the vanishing point. Lines 1 and 2 stand at 5 and 8 cm.",
+      "a": "10 cm",
+      "no": {
+       "11 cm": "spaces-the-lines-evenly",
+       "9.5 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The horizon is 24 cm above the base line. The distance point lies 2 tile widths beside the vanishing point. Lines 1 and 2 stand at 8 and 12 cm.",
+      "a": "14.4 cm",
+      "no": {
+       "16 cm": "spaces-the-lines-evenly",
+       "17 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The horizon is 12 cm above the base line. The distance point lies 2 tile widths beside the vanishing point. Lines 1, 2 and 3 stand at 4, 6, 7.2 cm.",
+      "a": "8 cm",
+      "no": {
+       "7.8 cm": "shrinks-by-a-guess",
+       "7.5 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The horizon is 20 cm above the base line. The distance point lies 3 tile widths beside the vanishing point. Lines 1, 2 and 3 stand at 5, 8, 10 cm.",
+      "a": "11.43 cm",
+      "no": {
+       "12 cm": "spaces-the-lines-evenly",
+       "13 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The horizon is 30 cm above the base line. The distance point lies 3 tile widths beside the vanishing point. Lines 1 and 2 stand at 7.5 and 12 cm.",
+      "a": "15 cm",
+      "no": {
+       "16.5 cm": "spaces-the-lines-evenly",
+       "14.25 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "6 cm",
+      "no": {
+       "4 cm": "spaces-the-lines-evenly",
+       "8 cm": "shrinks-by-a-guess"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "6 cm",
+      "no": {
+       "4 cm": "shrinks-by-a-guess",
+       "5 cm": "halves-on-the-paper"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "come closer to the picture",
+      "no": {
+       "stepped back from the picture": "mixes-the-two-points",
+       "stood up from a low chair": "mixes-the-two-points"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "3.6 cm",
+      "no": {
+       "1.8 cm": "takes-the-grid-for-a-rule",
+       "6 cm": "spaces-the-lines-evenly"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "at 7.2 cm",
+      "no": {
+       "at 7 cm": "halves-on-the-paper",
+       "at 6.8 cm": "halves-on-the-paper"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "where the lines between the tiles meet the sides",
+      "no": {
+       "halfway along each side, measured with a ruler": "halves-on-the-paper",
+       "at the four outer corners of the square": "takes-the-grid-for-a-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "floor-of-tiles",
+   "can": "floor",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "12",
+      "d": "6",
+      "r": "4, 6, 7.2 and 8"
+     },
+     {
+      "h": "12",
+      "d": "9",
+      "r": "3, 4.8, 6 and 6.9"
+     },
+     {
+      "h": "9",
+      "d": "6",
+      "r": "3, 4.5, 5.4 and 6"
+     }
+    ]
+   },
+   "materials": "paper, wide side at the bottom | sharp pencil | ruler with centimeters",
+   "setup": "base line near the lower edge, horizon line {h} cm above it. vanishing point in the middle of the horizon line. distance point {d} cm to its left",
+   "ask": "mark every 3 cm on the base line, four tiles to the right and four to the left of the middle | join all marks to the vanishing point | join the mark on the far right to the distance point | through each crossing on this diagonal a level line | check: lines at {r} cm | check two: draw the diagonal of another row; does it run through the corners? | put in a post one tile high at the front, and the same post three tiles farther back",
+   "watch": [
+    {
+     "see": "the crossings give other numbers",
+     "means": "one mark or one point has slipped",
+     "next": "check the distance point first, then the 3 cm marks"
+    },
+    {
+     "see": "the cross lines are not level",
+     "means": "the ruler was laid by eye",
+     "next": "measure the height at both sides of the sheet"
+    },
+    {
+     "see": "the second diagonal misses the corners",
+     "means": "then some cross line is off",
+     "next": "draw it again from the crossing"
+    },
+    {
+     "see": "the far post is as tall as the front one",
+     "means": "it does not follow the grid",
+     "next": "measure the tile width at its foot"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-floor",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "cross lines at 3, 6, 9 cm: equal steps"
+     },
+     {
+      "w": "cross lines at 4, 6, 7, 7.5 cm: each step half of the last"
+     },
+     {
+      "w": "cross lines at 4, 6, 7.2 cm, but the tiles at the back are as wide as at the front"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler with centimeters",
+   "setup": "draw this floor, horizon 12 cm above the base, tiles 3 cm wide at the front: {w}",
+   "ask": "draw a diagonal through several tiles and lay the ruler along it: is it straight? | write what is wrong in one sentence, and why the eye may or may not notice it | mend it | explain to a partner, or in writing, why a straight line on the floor must be straight in the drawing | last: draw two diagonals in one tile and mark its true middle; how far is it from the middle on the paper?",
+   "watch": [
+    {
+     "see": "the halved steps look right",
+     "means": "they are close: 7 for 7.2, 7.5 for 8",
+     "next": "lengthen the diagonal by three more tiles"
+    },
+    {
+     "see": "says the diagonal bends because the floor is far away",
+     "means": "straight stays straight in a perspective drawing",
+     "next": "look along the edge of a real table"
+    },
+    {
+     "see": "mends the lines by eye",
+     "means": "good for a sketch, not for a proof",
+     "next": "use the diagonal"
+    },
+    {
+     "see": "finds no difference for the middle",
+     "means": "the tile is too small",
+     "next": "draw one large tile, 9 cm wide"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which system to choose": "linear-perspective-1-and-2-point",
+  "walls and ceiling": "perspective-in-interior-spaces",
+  "two-point grids by construction": "told in the lesson, not asked"
+ },
+ "sources": [
+  "https://gutenberg.org/files/20165/20165-h/20165-h.htm",
+  "computed by script: height of line n = horizon height times n divided by (distance in tiles plus n)"
+ ],
+ "lines": {
+  "grid": "put the steps of a floor grid in order",
+  "grid.why": "each step needs what the step before has put on the paper: marks need the base line, crossings need lines and diagonal",
+  "mid": "a receding tile is drawn. put the steps for a window in its middle in order",
+  "mid.why": "only both diagonals together give the middle, and the window needs the middle first",
+  "figure": "a figure 2 tiles tall stands at the front. put the steps for an equal figure farther back in order",
+  "figure.why": "the place gives the tile, the tile gives the measure, the measure gives the height",
+  "grid.i1": "a student spaces the cross lines at 2, 4, 6, 8 cm. how can the student see with one ruler line that this is wrong?",
+  "grid.i1.why": "the diagonal of a row of square tiles is one straight line on the floor, so it must be straight in the drawing",
+  "grid.i2": "which lines of the grid run to the distance point?",
+  "grid.i2.why": "the side edges run to the vanishing point; the front edges stay level",
+  "grid.i3": "which lines of the grid run to the vanishing point?",
+  "grid.i3.why": "the diagonals run to the distance point, and the front edges stay level",
+  "grid.i4": "the distance point is moved farther out, and everything else stays. what happens to the first row of tiles?",
+  "grid.i4.why": "a flatter diagonal crosses the next line lower down: the viewer stands farther back",
+  "grid.i5": "the horizon is 12 cm above the base line. a tile is 4 cm wide on the base line. how wide is a tile whose near edge stands 6 cm up?",
+  "grid.i5.why": "6 is half the way to the horizon, so half of the width is left",
+  "grid.i6": "the horizon is 12 cm up. a tile is 4 cm wide on the base line. how wide is a tile whose near edge stands 9 cm up?",
+  "grid.i6.why": "three quarters of the way to the horizon, so one quarter of the width is left",
+  "grid.i7": "the horizon is 10 cm up. a figure on the base line is 5 cm tall. how tall is an equal figure whose feet stand 4 cm up?",
+  "grid.i7.why": "four tenths of the way are gone, so six tenths of 5 are left",
+  "grid.i8": "where is the middle of a receding tile?",
+  "grid.i8.why": "the diagonals of a square cross in its middle, from every point of view",
+  "grid.i9": "compare the crossing of the diagonals with the place halfway up on the paper. where is the crossing?",
+  "grid.i9.why": "the near half of the tile looks deeper than the far half",
+  "grid.i10": "a tile runs from 0 to 4 cm, and the horizon is 12 cm up. where does its middle lie?",
+  "grid.i10.why": "on the base the tile is as wide as 3, at 4 cm as wide as 2; the crossing divides the height in the ratio 3 to 2",
+  "grid.i11": "a chair should stand between two tiles. what does the grid say?",
+  "grid.i11.why": "the grid tells the scale at each place; it does not say where things have to be",
+  "grid.i12": "the grid is finished, and the drawing on it as well. what about the grid lines?",
+  "grid.i12.why": "they are a help; some artists let them show",
+  "grid.i13": "why does the diagonal work for tiles and not for boards that are twice as long as wide?",
+  "grid.i13.why": "the diagonal of a long board has another direction and needs its own point; or count each board as two tiles",
+  "grid.i14": "a hall has 5 tiles in front of a pillar. you see lines at 4, 6, 7.2, 8 and 8.6 cm. where does the pillar stand?",
+  "grid.i14.why": "the first tile ends at line 1, so the fifth ends at line 5",
+  "grid.i15": "no line of the floor ever reaches the horizon. why?",
+  "grid.i15.why": "with the horizon at 12, line n stands at 12 times n divided by 2 plus n: always less than 12",
+  "grid.i16": "how high above the base line does line 3 stand?",
+  "grid.i16.why": "the crossing on the diagonal lies at 12 times 3, divided by 2 plus 3; so the steps are 4, 2, 1.2 cm",
+  "grid.i17": "how high above the base line does line 3 stand?",
+  "grid.i17.why": "the crossing on the diagonal lies at 12 times 3, divided by 1 plus 3; so the steps are 6, 2, 1 cm",
+  "grid.i18": "how high above the base line does line 3 stand?",
+  "grid.i18.why": "the crossing on the diagonal lies at 12 times 3, divided by 3 plus 3; so the steps are 3, 1.8, 1.2 cm",
+  "grid.i19": "how high above the base line does line 3 stand?",
+  "grid.i19.why": "the crossing on the diagonal lies at 15 times 3, divided by 2 plus 3; so the steps are 5, 2.5, 1.5 cm",
+  "grid.i20": "how high above the base line does line 3 stand?",
+  "grid.i20.why": "the crossing on the diagonal lies at 20 times 3, divided by 3 plus 3; so the steps are 5, 3, 2 cm",
+  "grid.i21": "how high above the base line does line 3 stand?",
+  "grid.i21.why": "the crossing on the diagonal lies at 24 times 3, divided by 2 plus 3; so the steps are 8, 4, 2.4 cm",
+  "grid.i22": "how high above the base line does line 4 stand?",
+  "grid.i22.why": "the crossing on the diagonal lies at 12 times 4, divided by 2 plus 4; so the steps are 4, 2, 1.2, 0.8 cm",
+  "grid.i23": "how high above the base line does line 4 stand?",
+  "grid.i23.why": "the crossing on the diagonal lies at 20 times 4, divided by 3 plus 4; so the steps are 5, 3, 2, 1.43 cm",
+  "grid.i24": "How high above the base line does line 3 stand?",
+  "grid.i24.why": "The crossing on the diagonal lies at 30 times 3, divided by 3 plus 3; so the steps are 7.5, 4.5, 3 cm.",
+  "grid.i25": "The horizon is 15 cm up. A post on the base line is 10 cm tall. How tall is an equal post whose foot stands 6 cm up?",
+  "grid.i25.why": "Six fifteenths of the way are gone, so nine fifteenths of 10 are left.",
+  "grid.i26": "The horizon is 10 cm up. A tile is 5 cm wide on the base line. Farther back, an equal tile is 2 cm wide at its near edge. How high up is this edge?",
+  "grid.i26.why": "Two fifths of the width are left, so three fifths of the way to the horizon are gone.",
+  "grid.i27": "You move the distance point nearer to the vanishing point. What has the viewer done?",
+  "grid.i27.why": "The distance point tells how far the eye is from the paper. Standing up would lift the horizon line.",
+  "grid.i28": "A post is 2 tiles tall. Its foot stands on line 3, where a tile is 1.8 cm wide. How tall do you draw it?",
+  "grid.i28.why": "The tile at its foot gives the scale: 2 times 1.8.",
+  "grid.i29": "The horizon is 12 cm up. A tile runs from 6 to 8 cm, where it is 2 cm wide in front and 1.33 cm at the back. Where does its middle lie?",
+  "grid.i29.why": "The diagonals cross nearer to the far edge. They divide the 2 cm of height in the ratio 3 to 2.",
+  "grid.i30": "A round rug just fits into a square of two by two tiles. Where does it touch the sides of the square?",
+  "grid.i30.why": "The rug touches each side in its true middle, and there the line between two tiles ends. On the side edges, a ruler gives a wrong middle."
+ }
+}

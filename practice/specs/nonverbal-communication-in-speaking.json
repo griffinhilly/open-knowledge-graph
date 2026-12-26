@@ -46,8 +46,8 @@
   },
   "sees-a-rule-that-is-not-there": {
    "looks": "hears a rule where one person is meant",
-   "suggests": "the tone is sure",
-   "next": "is it about one person or about people in general?"
+   "suggests": "this speaks of one person or one talk, though the tone is sure",
+   "next": "ask whether it is about this one talk or about people in general"
   },
   "movement-without-meaning": {
    "looks": "picks a movement that shows nothing of the content",

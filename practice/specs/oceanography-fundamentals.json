@@ -29,7 +29,7 @@
  "errors": {
   "says-physics": {
    "looks": "takes it for physics",
-   "suggests": "may think of anything that moves",
+   "suggests": "may take anything that moves or can be measured for physics",
    "next": "does it ask how water moves or warms?"
   },
   "says-chemistry": {
@@ -44,7 +44,7 @@
   },
   "says-geology": {
    "looks": "takes it for geology",
-   "suggests": "may think of anything deep down",
+   "suggests": "may take anything deep down, or any stone or metal, for geology",
    "next": "is it about the sea floor?"
   },
   "skips-a-link": {

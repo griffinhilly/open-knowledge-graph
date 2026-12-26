@@ -77,6 +77,11 @@
    "looks": "always taps the higher sound",
    "suggests": "may listen for one word only",
    "next": "read the question again: higher or lower, faster or slower?"
+  },
+  "thinks-one-must-hear-it": {
+   "looks": "wants to hear it first, though the change is told",
+   "suggests": "may think that one has to hear it first, but the sentence says what was done to the pattern",
+   "next": "ask: what happened to the gaps and the rhythm?"
   }
  },
  "tasks": [
@@ -794,7 +799,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       },
       "w": "w4"
      },
@@ -803,7 +808,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -811,7 +816,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -819,7 +824,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       },
       "w": "w5"
      },
@@ -828,7 +833,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -836,7 +841,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -844,7 +849,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -852,7 +857,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -860,7 +865,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       }
      },
      {
@@ -868,7 +873,7 @@
       "g": "n",
       "e": {
        "s": "overlooks-the-pattern",
-       "c": "overlooks-the-pattern"
+       "c": "thinks-one-must-hear-it"
       },
       "w": "w6"
      },

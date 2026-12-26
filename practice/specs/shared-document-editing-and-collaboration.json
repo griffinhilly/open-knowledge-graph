@@ -56,6 +56,11 @@
    "looks": "changes the words of others without asking",
    "suggests": "it is quicker",
    "next": "try a comment or a suggestion"
+  },
+  "misses-the-way-in": {
+   "looks": "thinks somebody is shut out who may come in",
+   "suggests": "may have passed over the name, the group or the setting that lets this person in",
+   "next": "look for the person on the list and in the groups, then at the link setting"
   }
  },
  "tasks": [
@@ -82,7 +87,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w1"
      },
@@ -100,7 +105,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w3"
      },
@@ -109,7 +114,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w4"
      },
@@ -127,7 +132,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w6"
      },
@@ -136,7 +141,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w7"
      },
@@ -145,7 +150,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w8"
      },
@@ -154,7 +159,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       }
      },
      {
@@ -171,7 +176,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w11"
      },
@@ -188,7 +193,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w13"
      },
@@ -197,7 +202,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       }
      },
      {
@@ -205,7 +210,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w15"
      },
@@ -214,7 +219,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "w16"
      },
@@ -303,7 +308,7 @@
       "g": "e",
       "e": {
        "l": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "x2"
      },
@@ -321,7 +326,7 @@
       "g": "l",
       "e": {
        "e": "mixes-look-and-edit",
-       "x": "link-means-chosen-people"
+       "x": "misses-the-way-in"
       },
       "w": "x4"
      },

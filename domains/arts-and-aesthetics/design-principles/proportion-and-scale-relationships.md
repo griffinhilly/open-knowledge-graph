@@ -22,61 +22,80 @@ status: validated
 # Proportion and Scale Relationships
 
 ## Core Idea
-Proportion refers to the comparative sizes and quantities of elements in a design. A design feels harmonious when elements relate to each other in meaningful ratios. Scale—the size of an element in relation to others or to the human body—communicates importance and creates visual hierarchy. Extreme disparities in scale create drama and emphasis; similar scales create equality and unity.
+Proportion compares the parts of one thing: how wide is it for its height? Scale compares a thing with something outside it, such as a page or your hand. It can also compare with the distance you look from. Multiply all sides by the same number and the shape stays, but stretch one side and it changes. A size alone, such as 24 points, is neither large nor small. Large beside small draws attention, and equal sizes say equal importance.
 
 ## How It's Best Learned
-Study the proportions in classical architecture, typography, and nature (the golden ratio appears throughout). Measure and sketch a design's proportional relationships. Create a hierarchy by varying scale and notice how the eye is drawn to the largest elements first.
+1. Measure the width and height of a photo or a card. Divide the larger number by the smaller.
+2. Draw the same shape at double size: multiply both sides by 2.
+3. Now add 2 inches to both sides of your first shape instead. Lay the drawings side by side. This one has another shape.
+4. Write one word that you can just read from two steps. Measure the letters. Work out the height for eight steps, which is four times as high. Test it.
+5. Take any page. Write down the sizes of headline, text and caption. How many times is each larger than the next?
+
+If you are stuck, put a word next to each number before you divide: wide, high, near or far.
 
 ## Common Misconceptions
-- Proportion is subjective; while individual preferences vary, proportional harmony follows measurable principles.
-- Scale is about size; scale is about the relationship between sizes and the intended meaning.
-- Proportional systems are rigid; they enable flexibility within a coherent framework.
+- “To enlarge a picture, add the same to both sides.” Multiply both sides. Adding changes the shape, except for a square.
+- “24 points is a large size.” It is large on a business card and tiny on a billboard.
+- “Proportion is only taste.” Whether two shapes have the same proportion is a sum. Which one you like is taste.
+- “If all things have the same size, the page is in harmony.” Then nothing says where to begin. For a list of equal things, that may be just right.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a poster with a 24-point headline that feels bold and dominant. She reuses the exact same 24-point size on a billboard. What is likely to happen, and why?"
+- question: "A headline of 24 points fills a business card. The same 24 points are printed on a billboard. What happens?"
   type: multiple-choice
   options:
-    - "Nothing changes — point size is an absolute measurement that produces the same visual weight everywhere"
-    - "The headline will feel tiny and lose its dominance because scale is relational, not absolute"
-    - "The headline will appear larger because billboards have lower pixel density"
-    - "The color will need adjustment to maintain the same visual hierarchy"
-  answer: 1
-  explanation: "Scale is always relative to context. A 24-point size that dominates a small business card is negligible on a billboard viewed from 100 feet. What creates visual hierarchy is not the raw measurement of an element but its size relative to everything surrounding it and the viewing distance. The same number communicates entirely different things in different contexts — this is the core insight of the topic."
+    - "It looks tiny, since scale is a comparison."
+    - "The letters are printed larger."
+    - "It looks just as strong as on the card."
+    - "It looks tiny, since billboards use paler ink."
+  answer: 0
+  explanation: "Points are a fixed measure, 72 to an inch. So 24 points are a third of an inch, and the letters are not even that high. That is almost nothing next to a billboard. The ink has nothing to do with it."
 
-- question: "A layout has three elements: a large heading, a medium-sized image, and a small caption. What does the presence of three clearly distinct scales primarily accomplish?"
+- question: "A photo is 4 by 6 inches. Which print has the same shape?"
   type: multiple-choice
   options:
-    - "It creates visual unity by repeating the same elements at different sizes"
-    - "It creates symmetrical balance by distributing visual weight evenly"
-    - "It establishes unambiguous visual hierarchy, guiding the viewer's eye from most to least important"
-    - "It applies the golden ratio to organize the composition mathematically"
+    - "6 by 8 inches"
+    - "8 by 10 inches"
+    - "10 by 15 inches"
+    - "8 by 14 inches"
   answer: 2
-  explanation: "Distinct scale levels create a reading order the viewer follows automatically: the eye moves to the largest element first, then steps down through progressively smaller ones. This is visual hierarchy established through scale. Unity (A) comes from repetition of consistent elements; balance (B) concerns equilibrium of visual weight, not reading order; the golden ratio (D) is one proportional system among many, not the outcome of using multiple scales."
+  explanation: "10 ÷ 15 and 4 ÷ 6 are both about 0.67. A 6 by 8 print adds the same 2 inches to both sides, and that changes the shape."
 
-- question: "A design where all elements are roughly the same size will feel balanced and harmonious because no single element dominates."
+- question: "If you add 3 inches to the width and 3 inches to the height of a poster, its shape always stays the same."
   type: true-false
   answer: false
-  explanation: "Uniform size produces flatness, not harmony. When everything is the same scale, the viewer has no visual cue about where to look first, making the composition feel undifferentiated and difficult to navigate. Harmony in design comes from elements that relate to each other in meaningful ratios and establish clear hierarchy — not from eliminating size differences. Balance is a separate property from scale and hierarchy."
+  explanation: "Only a square keeps its shape that way. A 10 by 20 poster becomes 13 by 23. 10 ÷ 20 is 0.5, but 13 ÷ 23 is about 0.57."
 
-- question: "Proportion and scale are relational properties — what matters is not the raw size of an element but its size relative to other elements and the viewing context."
+- question: "A sign twice as far away needs letters twice as high to look the same size."
   type: true-false
   answer: true
-  explanation: "This is the central principle. A doorknob, a billboard, a paragraph indent — all have specific sizes, but those sizes are meaningful only in relation to the human hand, the passing car, and the surrounding text column. A 'large' element is only large relative to what surrounds it. Changing the context changes the meaning of every size within it, which is why the same design cannot simply be scaled up from a business card to a poster without reconsidering all proportional relationships."
+  explanation: "How large a thing looks goes with its size divided by its distance. Double both, and it looks the same to your eye."
 
-- question: "Why can the same 24-point font feel overwhelming on a business card but invisible on a billboard? What does this reveal about how scale works in design?"
+- question: "Letters 2 inches high can be read well from 20 feet. How high must they be for 50 feet? Show your steps."
   type: short-answer
-  answer: "On a business card held at arm's length, a 24-point font is large relative to the card's total area — it dominates the composition. On a billboard read from 200 feet away, the same 24 points is visually tiny relative to the billboard's area and the viewing distance. Scale is not an intrinsic property of an element but a relational one: how the element's size compares to its surroundings, the composition as a whole, and the conditions of viewing. The raw measurement is irrelevant; the ratio is everything."
-  explanation: "This example isolates the key insight by holding one variable constant (font size in points) while changing context. Students often think of size as an absolute property of an object. Design thinking requires a relational view: size is always size-in-relation-to. That shift in framing is what enables intentional control of visual hierarchy across different media and viewing conditions."
+  answer: "50 ÷ 20 = 2.5, so the letters need 2.5 times the height: 2.5 × 2 = 5 inches."
+  explanation: "Adding 30 feet of distance does not mean adding 30 of anything to the letters. Compare by dividing. Then test the sign with real readers, because eyes differ."
 ```
 
 ## Explainer
 
-Imagine two rectangles on a page — one twice the height of the other. That size relationship is not random; it communicates something. The larger rectangle feels more important, more dominant. The smaller one feels subordinate. This intuitive reading is the foundation of **proportion** and **scale** in design: the idea that the relative sizes of elements carry meaning before a single word is read or an image is recognized.
+Two words about size are easy to mix up. Proportion compares the parts of one thing with each other. Scale compares a thing with something outside it.
 
-**Proportion** describes the internal size relationships between parts of a composition. A poster where the headline occupies one-third of the space and the body text fills two-thirds establishes a specific proportional rhythm. Change that ratio — give the headline half the space — and the entire feel of the design shifts. Designers have long used mathematical systems to guide these decisions. The **golden ratio** (approximately 1:1.618) appears in classical architecture, Renaissance painting, and modern typography because compositions built on it tend to feel balanced without being static. The rule of thirds in photography is a simplified cousin of the same idea. These systems are not rigid formulas but starting points — scaffolding that helps you make proportional choices with intention rather than guesswork.
+Take a door 3 feet wide and 7 feet high. When you compare its width with its height, you speak of proportion. When you put the same door next to a cat, you speak of scale.
 
-**Scale**, by contrast, is about size in relation to something external — often the human body or the surrounding environment. A doorknob is scaled to a human hand; a highway billboard is scaled to be read from a moving car. When scale matches expectation, design feels natural and invisible. When scale is deliberately violated — a perfume ad showing a bottle the size of a skyscraper, or a business card with a single enormous letter — the disruption creates drama, surprise, and emphasis. This is why scale is one of the most direct tools for establishing **visual hierarchy**: the eye moves to the largest element first, then steps down through progressively smaller ones.
+A shape stays the same when you multiply all its sides by one number. It changes when you add the same amount to each side.
 
-The practical skill is learning to use proportion and scale together to control how a viewer navigates a composition. A page with elements at three clearly distinct scales (large heading, medium image, small caption) reads quickly because the hierarchy is unambiguous. A page where everything is roughly the same size feels flat and undifferentiated — the viewer does not know where to look first. The key insight is that proportion and scale are relational, not absolute. A 24-point headline feels enormous on a business card and tiny on a billboard. What matters is never the raw measurement but always the ratio between elements and the context in which they appear.
+Here is a worked example. A flyer is 4 by 6 inches. Its headline is half an inch high, and people read it from 2 feet. You want a poster of the same shape. It will hang where people read it from 12 feet.
+
+First, compare the distances: 12 ÷ 2 = 6. The reader is six times as far away. So the headline needs 6 × half an inch, which is 3 inches.
+
+Next, make the whole sheet six times as large. Since 6 × 4 = 24 and 6 × 6 = 36, the poster is 24 by 36 inches.
+
+Check the shape: 4 ÷ 6 and 24 ÷ 36 are both two thirds. Then test the poster with people. Some see less sharply than others, so larger is safer.
+
+A difference in size also tells the reader what matters. One large thing among small ones stands out. Ten things of one size say that all ten count the same.
+
+Scale can also surprise. Draw a pencil as tall as a tree, and people will stop to look. It works because everybody knows how large a pencil is.
+
+Some ratios have names, such as 1 to 1.618 or 2 to 3. They are tools for choosing a shape. They are not laws of beauty.

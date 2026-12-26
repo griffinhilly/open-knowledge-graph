@@ -11,7 +11,7 @@
    "next": "Ask whether you could answer “that is true” or “that is not true.”"
   },
   "misses-the-no": {
-   "means": "You may be reading “if” as “perhaps” each time.",
+   "means": "You may have passed over the past form. Here it says that the thing is not so.",
    "next": "Ask: has she wings? Does he live here?"
   },
   "open-read-as-unreal": {

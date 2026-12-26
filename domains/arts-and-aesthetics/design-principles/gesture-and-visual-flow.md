@@ -23,53 +23,87 @@ status: validated
 # Gesture and Visual Flow
 
 ## Core Idea
-Gesture in design refers to the implied movement or direction suggested by the arrangement of elements. Lines, shapes, and forms can guide the viewer's eye along a visual path, controlling the order and pace of information consumption. Diagonals suggest action and drama; horizontal lines suggest calm; vertical lines suggest strength.
+Gesture is the main direction of a thing, as if one stroke ran through it. A page with several parts needs an order that a reader can find. Three things stop readers: two starts, a dead end and parts torn apart. Some people listen to a page, and some languages start at the right. The order must work for them too.
+
+## How It's Best Learned
+
+1. Write the steps of something simple on slips, one step on each.
+2. Lay them on a sheet so that the order is clear without numbers.
+3. Let somebody follow the order with a finger.
+4. Look for the three faults: two starts, a dead end and parts torn apart.
+5. Mend one and try again.
+6. Read the slips aloud from top to bottom. This is what a listener gets.
+
+If you are stuck, number the parts. Numbers work in every direction and can be spoken. Then read the slips aloud once more.
+
+## Common Misconceptions
+
+- “Everybody starts at the upper left.” Hebrew and Arabic start at the upper right.
+- “A stronger color repairs the order.” Color makes a part stand out. It does not say what comes next.
+- “Going back is a fault.” A step back is fine when the page says when and why.
+- “If it looks right, it is right for all.” A program that reads aloud follows the order in the file.
 
 ## Questions
 
 ```yaml
-- question: "A magazine layout places two large, equally bold headlines on opposite sides of the page. What visual flow problem does this create?"
+- question: "Two headlines of the same size stand side by side. What is the trouble for the reader?"
   type: multiple-choice
   options:
-    - "A dead end — the eye reaches one headline and has nowhere to go"
-    - "Competing entry points — the eye oscillates between the two elements without progressing through the content"
-    - "A circular trap — the eye loops endlessly between the two headlines"
-    - "No problem — strong elements on both sides create helpful visual balance"
-  answer: 1
-  explanation: "When two elements of equal visual weight sit on opposite sides of a composition, the eye enters from one and immediately jumps to the other — oscillating rather than following an intentional path through the content. This is the 'competing entry points' problem. Visual balance (the distractor) is a separate concept from visual flow; elements can be balanced in weight while still creating poor directional guidance."
+    - "There is a dead end."
+    - "Parts are torn apart."
+    - "There are two starts."
+    - "The page has no title."
+  answer: 2
+  explanation: "Nothing says which headline comes first. Make one of them clearly smaller."
 
-- question: "A photograph of a person looking to the right is placed on the left side of a layout. What gestural effect does this typically create?"
+- question: "A page looks right, but a program that reads aloud says the price before the title. Why?"
   type: multiple-choice
   options:
-    - "It pulls the viewer's eye to the left, back toward the image entry point"
-    - "It pulls the viewer's eye to the right, into the rest of the layout"
-    - "The direction of gaze has no measurable effect on visual flow"
-    - "It creates a circular trap, looping the eye back to the face repeatedly"
-  answer: 1
-  explanation: "Human vision instinctively follows the direction of gaze. A person looking right acts like an arrow pointing right — the viewer's eye wants to follow that implied direction into the right side of the layout. Placing key content (a headline, call to action) where the gaze points leverages this gestural pull. This is one of the most reliable gestural cues in design: the direction of gaze in a photograph creates directional energy without any explicit line or shape."
+    - "The price is first in the file."
+    - "The voice starts with numbers."
+    - "The price is printed larger."
+    - "The title is a picture word."
+  answer: 0
+  explanation: "The voice follows the order in which the parts are written, not how they look. Size does not matter to it."
 
-- question: "Diagonal lines in a composition tend to create a sense of calm and stability."
+- question: "In a book in Hebrew, a page begins at the upper left."
   type: true-false
   answer: false
-  explanation: "Diagonal lines suggest action, drama, and movement — the opposite of calm. Horizontal lines create calm and stability because they echo the horizon and a resting body. Vertical lines suggest strength and height. Diagonal lines resist the eye's default horizontal reading pattern and create directional urgency. A composition dominated by diagonals feels dynamic and active, which is why they are used in action sequences, sports graphics, and high-energy advertising."
+  explanation: "Hebrew runs from right to left, so a page begins at the upper right."
 
-- question: "Visual flow can fail even if every individual element in a composition is well-designed and attractive."
+- question: "Each part of a page can be well made while the order of the parts is still wrong."
   type: true-false
   answer: true
-  explanation: "Visual flow is a property of the whole composition — specifically, the path the eye follows through the arrangement of elements. Individual elements can be beautiful and well-crafted while the overall composition produces competing entry points, dead ends, or circular traps. A designer must trace the actual path the eye follows and compare it to the intended reading order; individual element quality does not guarantee effective flow."
+  explanation: "A warning may be clear and well drawn, and still stand after the step it warns of."
 
-- question: "How would you diagnose and fix a visual flow problem in a completed layout?"
+- question: "A leaflet has six steps. Readers stop after step 3; step 4 is on the back. Name the fault, repair it, and say how you check the repair."
   type: short-answer
-  answer: "Trace the path your eye actually follows through the design and mark it. Compare that path to the intended order of information consumption. Where they diverge, adjust gestural cues — size, contrast, direction, alignment, or white space — to redirect the flow. For example, reduce the visual weight of competing elements, add connecting directional shapes, or use white space to slow the eye at key content."
-  explanation: "The diagnosis step is the key insight: many designers assume the composition works because they know the intended reading order. But the viewer's eye follows gestural cues, not the designer's intentions. Tracing the actual path makes flow problems visible and specific, so fixes can be targeted. The best layouts feel effortless to read precisely because the gesture does the navigating invisibly."
+  answer: "It is a dead end. Write “Step 4 is on the back” after step 3. Give it to somebody who has not seen it and watch whether they turn it over."
+  explanation: "Color or a frame would not help, because the reader lacks the way on."
 ```
 
 ## Explainer
 
-If rhythm and visual pacing tell the viewer *how fast* to move through a composition, gesture and visual flow tell them *where to go*. Every design creates an implied path — a sequence in which the eye encounters elements — and a skilled designer controls that path as deliberately as a film director controls where the camera points. When visual flow works, the viewer absorbs information in the intended order without conscious effort. When it fails, the eye wanders aimlessly or exits the composition before reaching key content.
+Gesture is the main direction of a thing. Picture one stroke through a person who pulls a rope. It slants from the foot to the hand.
 
-**Gesture** is the directional energy embedded in visual elements. A diagonal line cutting across a page creates a sense of motion and urgency — your eye wants to follow it. A curved line sweeping from one corner to another creates a gentler, more inviting path. Even elements that are not literally lines create gestural force: a row of progressively larger circles implies movement toward the largest one; a photograph of a person looking to the right pulls the viewer's eye in that direction; a pointed shape acts like an arrow. These are not arbitrary associations — they are rooted in how human vision processes directional cues. We instinctively follow the direction of movement, the direction of gaze, and the direction that shapes point.
+The same idea works for a page. A row of boxes can climb, fall or run level. A page also needs an order. Your reader has to know where to start and where to go on.
 
-The practical skill is learning to construct a **visual flow path** that serves your communication goals. In Western reading cultures, the eye naturally enters a composition at the top-left and scans in a rough Z-pattern or F-pattern. Designers can work with this tendency or deliberately disrupt it. A large, high-contrast element placed at the top-left confirms the natural entry point; the same element placed at the bottom-right forces the eye to search, creating tension. Connecting elements through aligned edges, shared color, or gestural lines creates a visual path from the entry point through the hierarchy of information to the final destination — usually a call to action, a logo, or a concluding message. The white space between elements controls pacing along this path: tight spacing accelerates the eye, generous spacing slows it down and creates emphasis.
+Here is a worked example. You make a leaflet on how to repair a bike tire. It has six steps in two columns.
 
-Common flow failures include **competing entry points** (two elements of equal visual weight on opposite sides of the composition, causing the eye to oscillate), **dead ends** (the visual path leads to a corner with no onward connection), and **circular traps** (the eye loops between elements without progressing through the content). Diagnosing these problems is straightforward: trace the path your eye actually follows through the design, mark it with a pencil, and compare that path to the order in which you want information consumed. Where the traced path diverges from the intended sequence, adjust the gestural cues — size, contrast, direction, alignment — to redirect flow. The best layouts feel effortless to read because the gesture does the navigating for the viewer.
+Readers go 1, 4, 2, 5. The columns stand closer together than the steps, so their eyes jump across.
+
+Your first repair is to move the columns apart. Now readers go 1, 2, 3 and stop. The foot of the column is a dead end.
+
+Your second repair is to number the steps. Now readers go on to 4.
+
+There is one more fault. The note “let the air out first” stood after step 6. It belongs to step 1, so you move it there.
+
+That leaflet shows the kinds of fault to look for. There are three of them: two starts, a dead end and parts torn apart.
+
+Direction is not the same for everyone. English runs to the right. Hebrew and Arabic run to the left. Numbers help both.
+
+Think of the ear too. Many blind people use a program that reads a page aloud. It follows the order in the file. The web standard asks that this order make sense.
+
+Here is a check you can do. Read all the words aloud from top to bottom. If a listener could do the job from that alone, the order is good.
+
+Color cannot replace this check. It makes a part stand out, but it does not say what comes next. Going back is fine too, when the page says when and why.

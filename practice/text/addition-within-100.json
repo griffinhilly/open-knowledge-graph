@@ -23,15 +23,15 @@
    "next": "Put the answer into the empty place and work it out together."
   },
   "makes-ten-tens-and-ten-ones": {
-   "means": "Your child says that 37 + 73 is just 100. Your child may be making ten with the tens and ten with the ones as well.",
+   "means": "Your child says that the sum is just 100. Your child may be making ten with the tens and ten with the ones as well.",
    "next": "Ask, \"The ones make a ten. How many tens are there with it?\""
   },
   "forgets-the-ten-in-the-ones": {
-   "means": "Your child says that 37 + 63 is less than 100. Your child may count nine tens and overlook the tenth in the ones.",
+   "means": "Your child says that the sum is less than 100. Your child may count the tens and overlook the ten in the ones.",
    "next": "Add the ones and ask, \"What do they make?\""
   },
   "stops-at-ten-ones": {
-   "means": "Your child says that 37 + 53 is just 100. Your child may see ten ones and think that it is done.",
+   "means": "Your child says that the sum is just 100. Your child may see ten ones and think that it is done.",
    "next": "Ask, \"How many tens are there with that new one?\""
   },
   "stops-near-a-hundred": {

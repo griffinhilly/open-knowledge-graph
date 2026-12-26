@@ -1,0 +1,855 @@
+{
+ "topic": "ought-implies-can",
+ "learner": "self",
+ "understand": {
+  "principle": "“ought implies can”: if a person ought to do something, then the person can do it; so where somebody really cannot, there is no such duty",
+  "turned round": "it does not say that whoever can must; and it does not say that whoever has no duty cannot",
+  "can": "ability (I cannot lift it), chance (the shop is shut), knowledge (I could not know); hard, boring or costly is not the same as impossible",
+  "own doing": "if I made myself unable, I may still be to blame for that earlier step",
+  "what is left": "a duty that cannot be met may leave others: to say so in time, to do a part, to make up for it",
+  "debate": "the principle is linked with Kant; many accept it, some doubt it: a debt still seems owed when the money is gone"
+ },
+ "can": {
+  "obstacle": {
+   "claim": "recognize",
+   "does": "tells what stands in the way: ability, chance, knowledge, or only effort"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "tells what follows from the principle and which conclusions turn it round"
+  },
+  "earlier": {
+   "claim": "transfer",
+   "does": "looks at the steps before and after the moment of “I cannot”"
+  },
+  "doubt": {
+   "claim": "produce",
+   "does": "argues for and against the principle with a case"
+  }
+ },
+ "errors": {
+  "hard-for-impossible": {
+   "looks": "takes hard or unwelcome for impossible",
+   "suggests": "may hear “I can't” in the everyday sense",
+   "next": "ask: if a great prize were offered, could the person do it now?"
+  },
+  "one-cannot-for-another": {
+   "looks": "mixes up ability, chance and knowledge",
+   "suggests": "may stop once it is clear that it will not work",
+   "next": "ask what would have to change: the person, the situation, or what the person knows"
+  },
+  "turns-it-round": {
+   "looks": "reads the principle backward",
+   "suggests": "may take “ought implies can” as “can implies ought”",
+   "next": "try it with an easy act: you can stand on one leg; must you?"
+  },
+  "grants-the-excuse": {
+   "looks": "lets an excuse pass that the principle does not cover",
+   "suggests": "may hear only that somebody says “I could not”",
+   "next": "look for what shows that it was possible after all: it was only tiring, dull, long or unpleasant"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-stands-in-the-way",
+   "can": "obstacle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "a": "the person is not able to do it",
+     "o": "there is no chance or no means just now",
+     "k": "the person could not know about it",
+     "h": "it is possible, only hard or unwelcome"
+    },
+    "items": [
+     {
+      "t": "“Please translate this Finnish poem for us, right now.” To Omar, Finnish is only a string of sounds.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Pull the fallen oak off the road, alone, with bare hands? Rita has tried with all her might.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“Sing the solo tonight!” The highest note lies far above Paul's voice.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The guest asks Lena to repair his watch. Last year she opened one and could not put it together again.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Tomorrow Jon is to act in a play in French. He had his first French lesson this morning.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The boat must be steered through the rocks. Nobody on board has ever held a wheel.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Carry the piano up the stairs by yourself: no single person has the strength for that.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“Know the whole book by heart by noon!” No memory can do that, says Tess.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“I need hours and paper for that,” says Nora. It is 48 digits times 48 digits, in her head, in one minute.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Hugo is asked to interpret for a guest who signs. He was once shown the sign for “hello,” and that is all he can sign.",
+      "g": "a",
+      "e": {
+       "o": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Kim is a fine swimmer and would gladly teach today. The pool is locked.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Ada wants to bring the cake by three. The last bus left at noon, and it is forty miles.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The baker was glad to give bread to the hikers. Not a crumb was left in the shop.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Finn had fixed many bikes and would fix this one. All his tools are on a ship to Norway.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“I know her number by heart, and I would call her at once.” There is no signal in the whole valley.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Mei promised to return the book this morning. A storm has closed every road to the library.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The doctor never travels without her bag. This time it was stolen at the station, and she has no medicine with her.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Leo can play the wedding march in his sleep. The church has no organ and no piano.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Sara can drive and wants to fetch her friend. The only car was towed away this morning.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Ben has the skill to finish the wall. The stones will not be delivered before May.",
+      "g": "o",
+      "e": {
+       "a": "one-cannot-for-another",
+       "k": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Behind the closed curtain somebody is waiting for help. No sound comes out, and nobody tells Ida.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Max walks past the new neighbor without a word. How is he to guess that it is her birthday?",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The soup has nuts in it. The label says that it has none, and Yusuf serves it to his guests.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Pia takes the blue path. The warning has blown away in the night, and there is no other sign.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "A letter asks Karl to come on Friday. It lies at the wrong house until Monday.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Vera sits down on a chair that is kept for the speaker. No card stands on it, and no one says a word.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "His friend is sad today. She smiles, jokes and tells Sam, “I have never felt better!”",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The meeting is moved to nine. The message goes out to everybody except Gita.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The coin that Noor spent was a rare one that belonged to a museum. It looked like any other.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Emil whistled in the garden. Next door a baby had just fallen asleep, and the windows were dark and silent.",
+      "g": "k",
+      "e": {
+       "a": "one-cannot-for-another",
+       "o": "one-cannot-for-another",
+       "h": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“I can't tell him that I broke it. He will be so annoyed!”",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "To give the wallet back, Ines would have to walk ten minutes in the rain.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Bo was asked to help with the move at six. The alarm works, and he slept well. But the bed is so warm.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Say sorry in front of everybody? Dan would rather eat his hat.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Returning the drill means missing the first half of the game.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Uma has never liked painting, and her friends are online. She could finish her share of the poster tonight.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "It would take Rosa a whole Saturday to clean what she spilled. The Saturday is free.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "“Impossible! I would have to admit that my sister was right.”",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Jan had learned the words: “It was me.” Now the team waits, his heart beats, and his knees shake.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Paying the money back means that Tariq will not buy the new game this month.",
+      "g": "h",
+      "e": {
+       "a": "hard-for-impossible",
+       "o": "hard-for-impossible",
+       "k": "hard-for-impossible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-it",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "follow",
+    "groups": {
+     "y": "it follows from the principle",
+     "t": "it turns the principle round",
+     "x": "it calls something impossible that is not"
+    },
+    "items": [
+     {
+      "t": "Nobody can be in two towns at once. So nobody has a duty to be in both.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Ravi ought to return the key today. So it is possible for Ravi to return it today.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "She cannot lift the stone, whatever she tries. Hence she has no duty to lift it.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "No human being can know all that will happen. So nobody is bound to know it.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "If I must pay you back on Monday, then I am able to pay you back on Monday.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "The bridge is gone, and there is no other way across. So he is not bound to cross tonight.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Who says “you ought to have warned him” must also say “you could have warned him.”",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Undoing what happened yesterday is beyond everybody. It follows that no one ought to undo it.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "A rule tells me to lift the town hall. As a duty for me it cannot stand.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "You have a duty to vote on the plan, I am told. In that case there must be a way for me to vote.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Lea could not have heard my call. So she did not fail in a duty to answer me.",
+      "g": "y",
+      "e": {
+       "t": "turns-it-round",
+       "x": "hard-for-impossible"
+      }
+     },
+     {
+      "t": "Tom is able to give his bike away, since it belongs to him and to nobody else. So he ought to give it away.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "You can stand on one leg for an hour, as you showed me last week. Therefore you must.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "She has no duty to sing at the feast. So she is not able to sing.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "He can learn ten languages, for he has a good ear and plenty of time. Then it is his duty to learn them.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "I need not lend you my skates. It follows that I cannot lend them.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "We could paint the whole street blue. Consequently we have to.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "Mia is strong enough to carry everybody's bags from the bus to the top of the hill. That makes it her duty.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "It is possible to answer each letter within a minute. Thus every letter must be answered within a minute.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "Nobody owes Karl a present. So nobody can give him one.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "The rich man can buy the lake. From this it follows that he should buy it.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "Since you are able to stay until midnight, you are bound to stay until midnight.",
+      "g": "t",
+      "e": {
+       "y": "turns-it-round",
+       "x": "turns-it-round"
+      }
+     },
+     {
+      "t": "Getting up early is so unpleasant. So I have no duty to open the shop at seven, as I promised.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "It would cost me my free afternoon to help you as agreed. So I cannot, and I need not.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "Saying sorry makes me blush. Hence nobody can expect it of me.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "The way back to the shop is long and it drizzles. So I am not bound to return the extra change.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "I do not feel like sharing the work. What I do not feel like I cannot do, so I am free of it.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "Honest answers are hard for me. That means they are impossible, and so no duty.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "She would have to ask her brother for the number. So she was unable to call.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "Feeding the cat, as agreed, means leaving the party for ten minutes. Therefore it was out of my power.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "His friends would tease him if he returned the lost scarf. So there is no duty to return it.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "The form has four pages! Nobody can fill in four dull pages, so she did not owe it to them.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     },
+     {
+      "t": "I had already sat down. So it was no longer possible for me to give my seat to the man with the cast.",
+      "g": "x",
+      "e": {
+       "y": "grants-the-excuse",
+       "t": "grants-the-excuse"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-and-after-i-cannot",
+   "can": "earlier",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Ana has lent her only tent to a friend. Now her cousin, to whom she had promised it, stands at the door.",
+      "x": "now: no tent; before: she had promised it and gave it away; after: say sorry, help to find another one"
+     },
+     {
+      "s": "Bo wants to come to the rehearsal as agreed. The train line is closed after a storm.",
+      "x": "now: no way there; before: nothing he could foresee; after: tell the others at once, practice his part alone"
+     },
+     {
+      "s": "Cleo should give her speech today. She stayed up all night with a game and cannot keep her eyes open.",
+      "x": "now: she is really too tired; before: the choice was hers; after: say what happened, ask for another day"
+     },
+     {
+      "s": "Dev has to return ten dollars today. Yesterday he spent the last of it on a hat.",
+      "x": "now: the money is gone; before: he knew the date; after: name a new day, offer help until then"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says “I cannot”: {s}",
+   "ask": "draw a line with three marks: before, now, after | now: is it really impossible, or only hard? | before: did an earlier step of this person lead to it? could they have seen it coming? | after: what can the person still do? | some thoughts: {x} | then write two honest sentences for the person to say",
+   "watch": [
+    {
+     "see": "“now” is only hard, not impossible",
+     "means": "then the principle does not help the person",
+     "next": "ask what it would cost, and whether that is too much"
+    },
+    {
+     "see": "the person made themself unable",
+     "means": "the duty may be gone for now; the earlier step can still be a fault",
+     "next": "write the earlier duty as a sentence: “I ought not to have ...”"
+    },
+    {
+     "see": "nothing seems to be left to do",
+     "means": "there is nearly always something",
+     "next": "try: tell them in time, do a part, make up for it"
+    },
+    {
+     "see": "you blame the person for a storm",
+     "means": "nobody could foresee it",
+     "next": "move the blame only to steps that were in the person's hands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-the-principle-hold",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A man owes his neighbor money and has none left. Does he still owe it?",
+      "x": "for: he ought to pay when he can, and today he has other duties; against: “he owes it” sounds true today"
+     },
+     {
+      "c": "A teacher tells the class: “You ought to be fair to everybody, always.” Nobody manages that.",
+      "x": "for: the duty is to try, and that can be done; against: it is an ideal, and it guides us although we fall short"
+     },
+     {
+      "c": "Two promises were made in good faith. Now they fall on the same hour.",
+      "x": "for: only one of them can be the duty now, or neither alone; against: whichever is broken, somebody is owed something, so both were duties"
+     },
+     {
+      "c": "An old saying asks people to love their enemies. Can one love on command?",
+      "x": "for: what is asked is to act with good will and to practice, and that can be done; against: the saying asks for more than an act, and it is meant to pull us further"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a case that is used to test the principle: {c}",
+   "ask": "first defend the principle: why does it hold here too? | then attack it: why does the “ought” seem to stay although the “can” is gone? | some thoughts: {x} | say which kind of “can” each side has in mind | end with the sentence that you find hardest to answer",
+   "watch": [
+    {
+     "see": "defense and attack use “can” in two ways",
+     "means": "that is often the whole dispute",
+     "next": "write “can right now” or “can with practice” each time"
+    },
+    {
+     "see": "you say: it is only an ideal",
+     "means": "a good move; many thinkers make it",
+     "next": "say how an ideal differs from a duty"
+    },
+    {
+     "see": "you treat the saying as silly",
+     "means": "people have lived by it with care",
+     "next": "say first what it helps them to do"
+    },
+    {
+     "see": "you find no attack",
+     "means": "look at how it feels to be owed",
+     "next": "speak for the person who was let down"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "drink and driving": "the old page's case left out; a night of games and a tent lent twice show the same",
+  "whether the principle is true": "never scored; the second game takes it as given",
+  "addiction and illness": "left out as test cases"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-dilemmas/",
+  "https://plato.stanford.edu/entries/kant-moral/",
+  "https://plato.stanford.edu/entries/moral-responsibility/",
+  "https://en.wikipedia.org/wiki/Ought_implies_can"
+ ],
+ "lines": {
+  "way": "what stands in the way?",
+  "way.a": "even with time, tools and good will the person does not have the strength or the skill",
+  "way.o": "the person has the skill, but the situation does not allow it",
+  "way.k": "nobody told the person, and there was no sign",
+  "way.h": "the text shows that it could be done; it costs effort, time or pride",
+  "follow": "take the principle “ought implies can” as given. How good is this conclusion?",
+  "follow.y": "where there is a duty there must be a “can”; where there is no “can” there is no duty",
+  "follow.t": "it goes from a “can” to a duty, or from no duty to no “can”. The principle does neither",
+  "follow.x": "the text shows that it could be done, so the principle does not apply"
+ }
+}

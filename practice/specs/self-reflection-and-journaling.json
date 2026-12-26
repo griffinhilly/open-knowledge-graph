@@ -58,6 +58,16 @@
    "looks": "stops writing that is doing good",
    "suggests": "may think that writing has to be neat, long or daily",
    "next": "ask: does this person get anything from it?"
+  },
+  "takes-a-circle-for-a-report": {
+   "looks": "takes a circling thought for a report",
+   "suggests": "it says what goes through the head, so it may look like a report. But the thought gets no further",
+   "next": "ask: does anything new come, or the same again?"
+  },
+  "worries-about-good-writing": {
+   "looks": "raises the alarm where the writing helps",
+   "suggests": "this may sound troubled, but the writing is doing the person good",
+   "next": "ask: does it get easier or heavier while they write?"
   }
  },
  "tasks": [
@@ -167,7 +177,7 @@
       "t": "Why am I always like this, why, why?",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -175,7 +185,7 @@
       "t": "I keep hearing that one sentence, over and over.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -183,7 +193,7 @@
       "t": "What if they all laughed? What if they all laughed?",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -191,7 +201,7 @@
       "t": "I should have known, I should have known.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -199,7 +209,7 @@
       "t": "Nothing ever works, and nothing ever will.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       },
       "w": "w2"
@@ -208,7 +218,7 @@
       "t": "Everybody must hate me, I am sure of it.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       },
       "w": "w3"
@@ -217,7 +227,7 @@
       "t": "Three pages, and I am back at my first line.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -225,7 +235,7 @@
       "t": "It is all my fault, all of it, as always.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       },
       "w": "w4"
@@ -234,7 +244,7 @@
       "t": "I cannot stop asking what is wrong with me.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -242,7 +252,7 @@
       "t": "If only I had not, if only, if only.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -250,7 +260,7 @@
       "t": "The same thought as yesterday and the day before.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -258,7 +268,7 @@
       "t": "And then I think it all through again from the start.",
       "g": "c",
       "e": {
-       "r": "takes-a-circle-for-depth",
+       "r": "takes-a-circle-for-a-report",
        "f": "takes-a-circle-for-depth"
       }
      },
@@ -330,7 +340,7 @@
     "groups": {
      "o": "write on if they like",
      "s": "stop for now and do something else",
-     "t": "tell somebody today"
+     "t": "do not wait: tell somebody"
     },
     "items": [
      {
@@ -338,7 +348,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -346,7 +356,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -354,7 +364,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -362,7 +372,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       },
       "w": "w1"
      },
@@ -371,7 +381,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -379,7 +389,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       },
       "w": "w2"
      },
@@ -388,7 +398,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       },
       "w": "w3"
      },
@@ -397,7 +407,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       },
       "w": "w4"
      },
@@ -406,7 +416,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       },
       "w": "w5"
      },
@@ -415,7 +425,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -423,7 +433,7 @@
       "g": "o",
       "e": {
        "s": "stops-what-helps",
-       "t": "raises-the-alarm-early"
+       "t": "worries-about-good-writing"
       }
      },
      {
@@ -665,7 +675,7 @@
     {
      "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
      "means": "it is serious, it is not your fault, and you need not carry it alone",
-     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then do not wait: tell a grown-up you trust | outside the US: your country's emergency number"
     }
    ],
    "safety": "invented scenes; nobody asks for yours"
@@ -761,10 +771,10 @@
   "next.w5": "it does them good, and there is no rule about how it must look | that is wise, not cowardly",
   "next.s": "nothing new comes, or the body has had enough; the page can wait",
   "next.w6": "nothing new comes, or the body has had enough; the page can wait | nobody has to",
-  "next.t": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO",
-  "next.w7": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | she did nothing wrong; send nothing, tell a grown-up today; National Center for Missing & Exploited Children: 1-800-843-5678, day and night, or report.cybertip.org",
-  "next.w8": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up and a doctor can help with that; it does not have to be an emergency",
-  "next.w9": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up has to know now; 911 if there is danger",
-  "next.w10": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | such a secret is to be told, whatever was promised | Childhelp 1-800-422-4453, call day or night, or text GO; danger now: 911"
+  "next.t": "a page cannot help with this alone; do not wait: tell a grown-up you trust | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO",
+  "next.w7": "a page cannot help with this alone; do not wait: tell a grown-up you trust | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | she did nothing wrong; send nothing, tell a grown-up today; National Center for Missing & Exploited Children: 1-800-843-5678, day and night, or report.cybertip.org",
+  "next.w8": "a page cannot help with this alone; do not wait: tell a grown-up you trust | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up and a doctor can help with that; it does not have to be an emergency",
+  "next.w9": "a page cannot help with this alone; do not wait: tell a grown-up you trust | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up has to know now; 911 if there is danger",
+  "next.w10": "a page cannot help with this alone; do not wait: tell a grown-up you trust | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | such a secret is to be told, whatever was promised | Childhelp 1-800-422-4453, call day or night, or text GO; danger now: 911"
  }
 }

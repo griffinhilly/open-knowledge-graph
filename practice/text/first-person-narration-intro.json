@@ -1,0 +1,195 @@
+{
+ "title": "Stories told by “I”",
+ "intro": "You are learning to ask how a character who tells a story can know what is told.",
+ "errors": {
+  "told-is-seen": {
+   "means": "The scene may be so clear that it seemed to be seen, though it was told.",
+   "next": "Ask whether the “I” was there at that moment."
+  },
+  "guess-is-seen": {
+   "means": "Sure-sounding words may have made a conclusion look like something seen.",
+   "next": "Look for “must have”, “probably” or a reason."
+  },
+  "seen-is-guess": {
+   "means": "You may be doubting everything that the “I” says.",
+   "next": "Ask whether it happened before the eyes or ears of the “I”."
+  },
+  "guess-and-report": {
+   "means": "In both cases the “I” was not there, so they can blur.",
+   "next": "Ask whether somebody told it."
+  },
+  "the-then-self": {
+   "means": "The person back then also says “I” and tells a feeling.",
+   "next": "Ask whether the “I” knew this at that moment."
+  },
+  "only-the-scene": {
+   "means": "Words that describe the scene may stand close by.",
+   "next": "Ask which words somebody could say only afterward."
+  }
+ },
+ "tasks": {
+  "how-does-the-i-know": {
+   "title": "How does the narrator know?",
+   "about": "This checks that you can tell whether something was seen, told or worked out."
+  },
+  "which-words-know-more": {
+   "title": "Which words know more?",
+   "about": "This checks that you can spot words that come from a later time."
+  },
+  "what-could-i-know": {
+   "title": "What could I know?",
+   "materials": "paper and pencil",
+   "setup": "Somebody has begun a story with “I”:\n{i}",
+   "say": "Go through it sentence by sentence. Is each thing seen, told or worked out?\nWhat cannot be known? One view: {x}.\nMend it and keep the “I”. One way: {m}.\nNow tell the same moment from another person’s place. What comes into view, and what gets lost?\nUse the same question on news and gossip: how does the teller know it?",
+   "watch": [
+    {
+     "see": "If you cross out everything that is not seen:",
+     "means": "A teller may also guess and pass on what others say.",
+     "next": "Put in “I think” or “she told me”."
+    },
+    {
+     "see": "If your mending uses a narrator who knows everything:",
+     "means": "Then the “I” has gone.",
+     "next": "Use something that could be heard, smelled or found."
+    },
+    {
+     "see": "If you find another place that is odd:",
+     "means": "That is very possible.",
+     "next": "Give the reason, then mend it."
+    },
+    {
+     "see": "If you say the “I” can make up whatever it wants:",
+     "means": "Then it would be a teller we cannot trust, which is another game.",
+     "next": "Find a clue that would show us that."
+    }
+   ]
+  },
+  "two-who-say-i": {
+   "title": "Two who say “I”",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene:\n{s}\nThe bystander, somebody watching:\n{b}",
+   "say": "Write six to eight sentences as the person it happens to: “I ...”\nThen write the same scene as the bystander: “I ...”\nEach may say only what this person can know.\nAdd to each one sentence that only the later “I” can say: “Today I know that ...”\nWhat does only the first one know? Only the second one?\nA partner picks the better teller for the whole story and says why. Alone, pick one yourself.\nThis “I” is made up. It need not be you.",
+   "watch": [
+    {
+     "see": "If both versions tell the same things:",
+     "means": "The window has not moved.",
+     "next": "Find something that one of them holds out of sight."
+    },
+    {
+     "see": "If the bystander knows the main person’s feelings:",
+     "means": "Seen from outside, a feeling is a guess.",
+     "next": "Add the sign that leads to the guess."
+    },
+    {
+     "see": "If the “I” sounds just like you:",
+     "means": "That is how most people begin.",
+     "next": "Think of something this person would never say."
+    },
+    {
+     "see": "If the later “I” tells the end too soon:",
+     "means": "That can be on purpose, and it changes what we wait for.",
+     "next": "Decide whether we should ask “what?” or “how?”."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "know": "How does the narrator know what is told in the last sentence? Tap one. Then tap the check mark.",
+  "know.w1": "The narrator sits above and sees him come in.",
+  "know.s": "The narrator was there: saw, heard or felt it.",
+  "know.w2": "The narrator felt it on one ear.",
+  "know.w3": "The narrator heard it through the wall.",
+  "know.w4": "The narrator stands below and watches.",
+  "know.w5": "The narrator felt the wet hand.",
+  "know.w6": "It is a memory of what the narrator smelled and saw.",
+  "know.w7": "The narrator is behind the counter and sees and hears it.",
+  "know.w8": "The narrator looks back and sees her.",
+  "know.w9": "Teeth and tongue told the narrator.",
+  "know.w10": "The narrator heard the list.",
+  "know.w11": "The narrator sees it from the roof.",
+  "know.w12": "The narrator was not alive yet; the grandmother told it, and she must have been told herself.",
+  "know.t": "Somebody told the narrator.",
+  "know.w13": "“According to Lola” names the source.",
+  "know.w14": "“Papa says”: the narrator has never been there.",
+  "know.w15": "The narrator was at the dentist. The class told it.",
+  "know.w16": "The narrator hears of it by phone.",
+  "know.w17": "The farmhands told what happened before the narrator came.",
+  "know.w18": "The narrator has read it in the letter.",
+  "know.w19": "Matti says it; the narrator only repeats it.",
+  "know.w20": "The others bring the news into the kitchen.",
+  "know.w21": "It is the mother’s version, so she told it.",
+  "know.w22": "The narrator has it from the radio.",
+  "know.w23": "The narrator sees the wet coat and works out the rest.",
+  "know.g": "The narrator worked it out.",
+  "know.w24": "“They must have” marks a conclusion.",
+  "know.w25": "“Probably”: the narrator has not read it.",
+  "know.w26": "The narrator reads the tracks, and is left with two answers.",
+  "know.w27": "Babies do not tell; the narrator concludes it.",
+  "know.w28": "Nobody has told the narrator; it follows from the rolls.",
+  "know.w29": "The straight picture leads the narrator to this idea.",
+  "know.w30": "What the brother says is the opposite; the narrator goes by the signs.",
+  "know.w31": "“Must have”: nobody can ask the dog.",
+  "know.w32": "The narrator concludes it from the speed of the answer.",
+  "know.w33": "Cards without a stamp were never sent; the narrator works it out.",
+  "later.i1": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i1.why": "On the stairs nobody can know that it is the last time.",
+  "later.i2": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i2.why": "“Today” is the time of telling. The hate belongs to the time back then.",
+  "later.i3": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i3.why": "Only afterward does the narrator know that the map was upside down.",
+  "later.i4": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i4.why": "Whoever understands little does not notice it at the time. The later I looks back.",
+  "later.i5": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i5.why": "At the start the narrator does not know that there is something left to count on.",
+  "later.i6": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i6.why": "“For years” looks back from much later.",
+  "later.i7": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i7.why": "At their first meeting the narrator does not know that the name is false.",
+  "later.i8": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i8.why": "The nine-year-old thinks it is thunder. The one who tells it knows better.",
+  "later.i9": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i9.why": "It speaks of the telling itself. Nobody on the bus knows yet that there will be a story.",
+  "later.i10": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i10.why": "Back then it was a nuisance to have no stamp. Only later did it turn out to be lucky.",
+  "later.i11": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i11.why": "That a winter will be the longest shows only when it is over.",
+  "later.i12": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i12.why": "“As it turned out” is said by somebody who knows what came of it.",
+  "later.i13": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i13.why": "At the first meeting nobody can know that.",
+  "later.i14": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i14.why": "That it happens to everybody is something one learns only later.",
+  "later.i15": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i15.why": "On the day of the oath nobody knows how often they will keep it.",
+  "later.i16": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i16.why": "Knowing it then, anybody would have turned the page over. It is told from later.",
+  "later.i17": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i17.why": "“Now” is the time of telling. The shame came on the spot.",
+  "later.i18": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i18.why": "That evening ten years had not yet passed.",
+  "later.i19": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i19.why": "Only somebody who knows the whole story can say where it began.",
+  "later.i20": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i20.why": "“Since” counts the time after that day.",
+  "later.i21": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i21.why": "“Not yet” can be said only by one who knows by now.",
+  "later.i22": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i22.why": "The eleven years lie after the bite.",
+  "later.i23": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i23.why": "The child thinks of a vacation. The one who tells it knows that they did not come back.",
+  "later.i24": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i24.why": "In the moment of throwing, nobody knows yet what lies behind the wall.",
+  "later.i25": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i25.why": "On the day of the loan none of these Mondays has passed yet.",
+  "later.i26": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i26.why": "“By now” is the time of telling. At the gate he was only a man who wanted a ticket.",
+  "later.i27": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i27.why": "With the key in hand, the narrator believes in the shed. The locksmith comes later.",
+  "later.i28": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i28.why": "Only somebody who knows how the boat did in the water can make this joke.",
+  "later.i29": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i29.why": "On that day it was only chalk on a wall. The glass came later.",
+  "later.i30": "Which words come from the later I, who knows how it went on? Tap one. Then tap the check mark.",
+  "later.i30.why": "Whoever knows of the mistake does not feel ready for anything. It came out later."
+ }
+}

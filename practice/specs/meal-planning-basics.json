@@ -1,0 +1,838 @@
+{
+ "topic": "meal-planning-basics",
+ "learner": "self",
+ "understand": {
+  "order": "look at the days, look at the shelf, plan, then write the list",
+  "days": "raw fish, poultry, ground meat 1 to 2 days in the cold; roasts and chops 3 to 5; cooked food 3 to 4; dry, canned and frozen food for the end",
+  "fit": "short evenings get quick dishes",
+  "share": "two dinners share one food",
+  "open": "one evening stays open",
+  "scale": "amounts are multiplied, not added",
+  "all": "every day has its meals; allergies stand at the top"
+ },
+ "can": {
+  "fit": {
+   "claim": "transfer",
+   "does": "matches dinners to the evenings of a week"
+  },
+  "repair": {
+   "claim": "explain",
+   "does": "finds what is wrong with a plan and changes it"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans five dinners for a described family"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes a plan when the day changes"
+  }
+ },
+ "errors": {
+  "plans-an-ideal-week": {
+   "looks": "plans for a week that nobody has",
+   "suggests": "a plan looks best when it is full",
+   "next": "ask: who is home, and how much time is there on that day?"
+  },
+  "fresh-food-too-late": {
+   "looks": "puts the food that spoils first at the end of the week",
+   "suggests": "the days on the pack were not read",
+   "next": "write the last day beside each fresh food"
+  },
+  "counts-wrong": {
+   "looks": "slips in amounts or money",
+   "suggests": "several numbers are mixed",
+   "next": "write what one person needs, then multiply"
+  },
+  "rule-over-people": {
+   "looks": "sticks to the plan when the day has changed",
+   "suggests": "a plan feels like a promise",
+   "next": "ask: which dinner can move without spoiling?"
+  },
+  "buys-before-looking": {
+   "looks": "starts with shopping",
+   "suggests": "the shop gives ideas",
+   "next": "open cupboard and refrigerator first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-evening",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "eve",
+    "groups": {
+     "e": "Monday, a short evening: 20 minutes",
+     "m": "Wednesday, a long evening at home: 2 hours",
+     "l": "Saturday, last day before the next shopping"
+    },
+    "items": [
+     {
+      "t": "Fresh fish fillets with bread and salad, 15 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      }
+     },
+     {
+      "t": "Tacos from fresh ground turkey, 20 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Shrimp bought fresh, with quick noodles.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Fresh chicken strips in a hot wok, 15 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Burgers from fresh ground beef and lettuce.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Fresh mussels, 10 minutes in the pot.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Quick rice bowl with raw salmon strips, to be cooked.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Beef stew from a whole roast, bought Sunday, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Pork roast with root vegetables, 1 hour 45 minutes.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Lamb chops and stuffed peppers with fresh spinach, an hour and a half.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Lasagna with fresh spinach and ricotta, 1 hour 40 minutes.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Dumplings, folded by all hands, with fresh cabbage and herbs, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Pot roast with fresh green beans, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Moussaka from fresh eggplant and tofu, nearly 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Spaghetti with canned tomatoes and dried herbs.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Black beans from a can with rice and frozen corn.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Lentil dal from dry red lentils and coconut milk in a can.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Frozen peas, pasta and a jar of pesto.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Chickpea curry from cans, rice from the shelf.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Tuna from a can with noodles and frozen spinach.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Pancakes from flour, long-life milk and frozen berries.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Fresh cod with frozen peas, 15 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Fresh chicken cutlets with salad, 20 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Fresh shrimp with snow peas in a wok, 15 minutes.",
+      "g": "e",
+      "e": {
+       "m": "fresh-food-too-late",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Beef roast in one piece with fresh carrots, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Stuffed cabbage with fresh mushrooms, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "wx1"
+     },
+     {
+      "t": "Homemade ravioli with fresh spinach, 2 hours.",
+      "g": "m",
+      "e": {
+       "e": "plans-an-ideal-week",
+       "l": "fresh-food-too-late"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Bean soup from cans with dry noodles.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Couscous with canned chickpeas and raisins.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     },
+     {
+      "t": "Baked beans from a can on frozen bread, toasted.",
+      "g": "l",
+      "e": {
+       "e": "buys-before-looking",
+       "m": "buys-before-looking"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "repair-the-week",
+   "can": "repair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Shopping: Sunday. Fresh fish is planned for Wednesday.",
+      "a": "move it to Monday or freeze it",
+      "no": {
+       "smell it on Wednesday and decide": "fresh-food-too-late",
+       "keep it in the refrigerator door": "fresh-food-too-late"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tuesday: practice until 7 p.m. Plan: a stew that takes two hours.",
+      "a": "the time does not fit the day",
+      "no": {
+       "a stew is always wrong in a week": "plans-an-ideal-week",
+       "stew has to be on a Sunday": "rule-over-people"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Every evening has a new dish with ten new things to buy.",
+      "a": "half packs of many things are left",
+      "no": {
+       "all of it gets used in time": "plans-an-ideal-week",
+       "the list gets shorter each day": "buys-before-looking"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A list was written at the store. At home there are three bags of carrots now.",
+      "a": "a look at what is there already",
+      "no": {
+       "a bigger bag for the shopping": "buys-before-looking",
+       "a stricter plan for next week": "rule-over-people"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Chili for 4 takes 2 cans of beans. Ten people come.",
+      "a": "5",
+      "no": {
+       "8": "counts-wrong",
+       "4": "counts-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A pot of soup costs $12 and gives 4 bowls.",
+      "a": "$3",
+      "no": {
+       "$4": "counts-wrong",
+       "$48": "counts-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Five dinners cost $11, $8, $6, $14 and $6.",
+      "a": "$45",
+      "no": {
+       "$39": "counts-wrong",
+       "$55": "counts-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A family has $50 for five dinners. Two of them cost $12 each.",
+      "a": "about $8.67",
+      "no": {
+       "exactly $10": "counts-wrong",
+       "about $12.60": "counts-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cooked chicken from Monday is planned for tacos on Friday.",
+      "a": "tacos on Wednesday or Thursday",
+      "no": {
+       "tacos on Friday, heated very well": "fresh-food-too-late",
+       "tacos on Saturday, out of the freezer door": "fresh-food-too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The plan says bean soup. Neighbors bring a big pan of rice and chicken.",
+      "a": "eat that, and move the soup",
+      "no": {
+       "cook the soup too, it is planned": "rule-over-people",
+       "refuse it, the plan is full": "rule-over-people"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two evenings in a week always go wrong.",
+      "a": "something that needs no cooking",
+      "no": {
+       "the two hardest dishes, for practice": "plans-an-ideal-week",
+       "nothing, and hope for ideas": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A plan for a family where one person is allergic to nuts.",
+      "a": "at the top of the plan",
+      "no": {
+       "beside the days with nuts only": "rule-over-people",
+       "on the shopping bill at the end": "buys-before-looking"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "There is no oven, only one hot plate.",
+      "a": "dishes that need one pot",
+      "no": {
+       "the same plan, but with less food": "plans-an-ideal-week",
+       "only cold food for the whole week": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The shop is an hour away by bus, once a week.",
+      "a": "fresh first, cans and frozen later",
+      "no": {
+       "only fresh food for all seven days": "fresh-food-too-late",
+       "a second trip for the milk each day": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Food from the food bank comes on Thursday; nobody knows what is in the bag.",
+      "a": "leave open days after Thursday",
+      "no": {
+       "plan all days before it comes": "buys-before-looking",
+       "do not plan at all in such weeks": "rule-over-people"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A roast is cooked on Sunday.",
+      "a": "roast, then fried rice on Tuesday",
+      "no": {
+       "roast, then a new roast on Monday": "buys-before-looking",
+       "roast, then tacos the next Sunday": "fresh-food-too-late"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Leftover night is for people who planned badly.”",
+      "a": "it is planned: nothing gets lost",
+      "no": {
+       "yes, good cooks have no leftovers": "rule-over-people",
+       "yes, so throw them out unseen": "rule-over-people"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Sam wants to plan alone and surprises everybody with seven dishes nobody asked for.",
+      "a": "ask each person for one dish",
+      "no": {
+       "make everybody eat what is planned": "rule-over-people",
+       "plan fourteen dishes to choose from": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Breakfast, lunch and a snack are missing on the plan.",
+      "a": "only if nobody knows what there is",
+      "no": {
+       "no, dinner is the only real meal": "plans-an-ideal-week",
+       "no, people can do without them": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rice for 5 takes 2 cups dry. For 8 people a cook takes 5 cups: “three more people, three more cups.”",
+      "a": "a little over 3 cups",
+      "no": {
+       "a little over 6 cups": "counts-wrong",
+       "exactly 5 cups, as he did": "counts-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ground beef: 5 pounds for $20, or 1 pound for $5. The family needs 2 pounds. There is a freezer.",
+      "a": "buy 5, freeze 3 today",
+      "no": {
+       "buy 5, eat it by next Sunday": "fresh-food-too-late",
+       "buy 5, throw out what is over": "buys-before-looking"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "There is no freezer and no space.",
+      "a": "not if part of it spoils",
+      "no": {
+       "yes, the price per pound decides": "counts-wrong",
+       "yes, big packs are always cheaper": "counts-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A plan is full on Sunday. On Wednesday two people get the flu.",
+      "a": "one with two easy days in it",
+      "no": {
+       "one with every hour filled in": "plans-an-ideal-week",
+       "one that nobody may change": "rule-over-people"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A stew for Thursday is cooked on Monday, since that is the free day.",
+      "a": "yes, in the cold: Thursday is day three",
+      "no": {
+       "no, cooked food keeps only one day": "fresh-food-too-late",
+       "yes, on the stove": "fresh-food-too-late"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A recipe for 6 needs 9 potatoes. Four people eat.",
+      "a": "6",
+      "no": {
+       "7": "counts-wrong",
+       "4": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The plan has frozen fish for Friday. It is still in the freezer on Friday at 5 p.m.",
+      "a": "a line on Thursday: fish into the refrigerator",
+      "no": {
+       "a second fish as a spare": "buys-before-looking",
+       "a line for a sauce": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two shops: rice costs $6 for 4 pounds, or $10 for 8 pounds. It keeps for years.",
+      "a": "the big bag, at $1.25 a pound",
+      "no": {
+       "the small bag, at $1.50 a pound": "counts-wrong",
+       "both cost the same": "counts-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One person hates peas. The plan has pea soup on Monday.",
+      "a": "a soup of beans, or peas served beside the dish",
+      "no": {
+       "no dinner for that person": "rule-over-people",
+       "peas every day until it works": "rule-over-people"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Nobody wants to cook on Sunday, but there is time on Saturday.",
+      "a": "cook a double pot and put half into the cold",
+      "no": {
+       "shop for ten new things": "buys-before-looking",
+       "nothing, each day has its own dish": "plans-an-ideal-week"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The list says “vegetables”. In the shop nobody knows how many or which.",
+      "a": "2 cabbages, 1 bag of carrots, 3 onions",
+      "no": {
+       "more vegetables than last week, if possible": "buys-before-looking",
+       "good food": "plans-an-ideal-week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-dinners",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "Shopping on Sunday. Tuesday and Thursday everybody comes home at 7 p.m. One person eats no meat.",
+      "key": "quick dishes on Tuesday and Thursday; fresh fish or poultry at most on Monday; beans, eggs or tofu for all, or a base that everyone tops"
+     },
+     {
+      "home": "Shopping on Saturday. One hot plate, no oven. Eight people.",
+      "key": "one-pot dishes; scale each recipe; dry beans, rice, lentils, cabbage; two open evenings"
+     },
+     {
+      "home": "Food bank on Wednesday, little money before that. A toddler and a grandmother live there.",
+      "key": "Monday and Tuesday from the shelf; three open days; soft dishes; no hard round pieces for the toddler"
+     },
+     {
+      "home": "Shopping on Friday. One parent works nights and eats at 3 p.m. One guest is allergic to milk.",
+      "key": "dishes that can be warmed once, in the cold within 2 hours, 1 hour if it is hotter than 90°F; the milk-free guest’s dish marked at the top"
+     }
+    ]
+   },
+   "materials": "paper with five boxes, a pencil",
+   "setup": "the family: {home}",
+   "ask": "plan five dinners | use one food in two of them | write a time beside each | leave one evening open | write what is bought, after a look at a made-up shelf with rice, oil, onions and one can of beans | compare: {key} | who cooks, and what can you do?",
+   "watch": [
+    {
+     "see": "If all five evenings are full and new",
+     "means": "One surprise breaks the plan.",
+     "next": "Leave one open."
+    },
+    {
+     "see": "If fresh fish or poultry stands on day four",
+     "means": "It keeps 1 to 2 days.",
+     "next": "Move it forward or write freeze."
+    },
+    {
+     "see": "If two dinners share a cabbage, a pot of beans or a roast",
+     "means": "That is planning.",
+     "next": "Draw a line between them."
+    },
+    {
+     "see": "If you wrote good or bad beside a food",
+     "means": "A plan needs no grades.",
+     "next": "Write quick, slow, keeps, spoils."
+    },
+    {
+     "see": "If someone goes without a meal in your plan",
+     "means": "Every day has its meals.",
+     "next": "Add what that person eats and when."
+    }
+   ],
+   "safety": "paper only: no stove, no blade | nobody writes down or counts what people at home eat"
+  },
+  {
+   "id": "plan-b",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "Monday fish, Tuesday bean tacos, Wednesday chicken stew (chicken bought Sunday, raw)",
+      "happens": "on Monday the power fails from 4 p.m. to 6 p.m.",
+      "key": "2 hours with the door shut are fine; fish today or tomorrow; the chicken would reach day three: cook it by Tuesday or freeze it now"
+     },
+     {
+      "plan": "Monday curry, Tuesday curry from the box, Wednesday soup",
+      "happens": "on Monday six cousins come to dinner",
+      "key": "the curry will be gone; Tuesday needs a dish from the shelf; add rice or bread today"
+     },
+     {
+      "plan": "Thursday pizza, Friday leftovers, Saturday beans",
+      "happens": "on Thursday nobody is hungry before 9 p.m.",
+      "key": "small dinner; the dough can wait in the cold until Friday; beans keep for weeks"
+     },
+     {
+      "plan": "Monday lentils, Tuesday ground turkey (bought Sunday, raw), Wednesday eggs",
+      "happens": "on Tuesday everybody comes home late",
+      "key": "eggs today; the turkey was bought Sunday: freeze it today or cook it late tonight"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the plan: {plan} | what happens: {happens}",
+   "ask": "what has to be used now? | what can wait, and how long? | write the new order | write one sentence to the family that explains it calmly | compare: {key}",
+   "watch": [
+    {
+     "see": "If you kept the old order at any price",
+     "means": "The plan serves the people.",
+     "next": "Ask which food spoils first."
+    },
+    {
+     "see": "If the freezer solved it",
+     "means": "Then it was in time.",
+     "next": "Write the day on the pack."
+    },
+    {
+     "see": "If you threw everything out",
+     "means": "Look at each food by itself.",
+     "next": "Which one keeps for weeks?"
+    },
+    {
+     "see": "If your new order is written with reasons",
+     "means": "Everybody can follow it.",
+     "next": "Say it in one breath."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "balance by numbers": "no counting of nutrients or of what people eat",
+  "gaps in a day’s menu": "planning-a-balanced-daily-menu"
+ },
+ "lines": {
+  "eve": "the family shops on Sunday; which evening fits this dinner best?",
+  "eve.e": "it is quick, or it uses raw fish, poultry or ground meat within 1 to 2 days",
+  "eve.m": "it takes long, and its food keeps until then",
+  "eve.l": "all of it comes from cans, the freezer or the dry shelf",
+  "eve.w1": "raw ground meat keeps 1 to 2 days",
+  "eve.w2": "raw shellfish keeps 1 to 2 days",
+  "eve.w3": "raw poultry keeps 1 to 2 days",
+  "eve.w4": "raw ground meat keeps 1 to 2 days",
+  "eve.w5": "mussels are eaten within a day or two",
+  "eve.w6": "raw fish keeps 1 to 2 days",
+  "eve.w7": "raw roasts keep 3 to 5 days",
+  "eve.w8": "raw roasts keep 3 to 5 days",
+  "eve.w9": "chops keep 3 to 5 days; spinach would not last until Saturday",
+  "eve.w10": "spinach would be tired by Saturday",
+  "eve.w11": "it needs time and hands; the herbs do not last until Saturday",
+  "eve.w12": "roasts keep 3 to 5 days",
+  "eve.w13": "a short evening is not enough, and the eggplant is past its best on Saturday",
+  "rep.i1": "what is the best change?",
+  "rep.i1.why": "raw fish keeps 1 to 2 days in the cold",
+  "rep.i2": "what is wrong?",
+  "rep.i2.why": "swap it with a free day, or cook it the day before",
+  "rep.i3": "what will happen?",
+  "rep.i3.why": "dishes that share food use up what is bought",
+  "rep.i4": "which step was missing?",
+  "rep.i4.why": "first look, then plan, then list",
+  "rep.i5": "how many cans?",
+  "rep.i5.why": "10 ÷ 4 = 2½, and 2½ × 2 = 5",
+  "rep.i6": "what does one bowl cost?",
+  "rep.i6.why": "12 ÷ 4 = 3",
+  "rep.i7": "what is the cost of all five?",
+  "rep.i7.why": "11 + 8 + 6 + 14 + 6 = 45",
+  "rep.i8": "what is left for each of the others?",
+  "rep.i8.why": "50 − 24 = 26, and 26 ÷ 3 is about 8.67",
+  "rep.i9": "what do you change?",
+  "rep.i9.why": "cooked food keeps 3 to 4 days in the cold",
+  "rep.i10": "what now?",
+  "rep.i10.why": "a plan is a help; beans can wait",
+  "rep.i11": "what would you plan for them?",
+  "rep.i11.why": "bread, hummus and salad, or soup out of the freezer, is a real dinner",
+  "rep.i12": "where does that belong?",
+  "rep.i12.why": "then every dish is chosen to be safe for all",
+  "rep.i13": "what makes a good plan?",
+  "rep.i13.why": "stews, noodles, rice with vegetables, soups: whole kitchens work that way",
+  "rep.i14": "what does the plan need?",
+  "rep.i14.why": "the order of the week follows how long food keeps",
+  "rep.i15": "how can one plan?",
+  "rep.i15.why": "look into the bag, then fill the open days; many families plan like this",
+  "rep.i16": "which plan uses it twice?",
+  "rep.i16.why": "cooked meat keeps 3 to 4 days, in shallow boxes in the cold",
+  "rep.i17": "what is a fair answer?",
+  "rep.i17.why": "one open evening catches everything that was too much",
+  "rep.i18": "which step helps?",
+  "rep.i18.why": "people like to eat what they helped to choose",
+  "rep.i19": "is that a mistake?",
+  "rep.i19.why": "every day has its meals; the plan may cover them with a short list",
+  "rep.i20": "how much is right?",
+  "rep.i20.why": "8 ÷ 5 × 2 = 3⅕; you multiply, you do not add",
+  "rep.i21": "what is a sensible plan?",
+  "rep.i21.why": "raw ground meat keeps 1 to 2 days in the cold; frozen it stays safe",
+  "rep.i22": "is the big pack still the cheap one?",
+  "rep.i22.why": "you pay for what you throw out as well",
+  "rep.i23": "which plan was the better one?",
+  "rep.i23.why": "soup, toast and rice are a plan too",
+  "eve.wx1": "it needs a long evening, and the mushrooms would not stay fresh until Saturday",
+  "rep.i24": "Does it last until then?",
+  "rep.i24.why": "Cooked food keeps 3 to 4 days in the cold. It goes in within 2 hours, 1 hour if it is hotter than 90°F.",
+  "rep.i25": "How many potatoes is that?",
+  "rep.i25.why": "9 ÷ 6 = 1½ for each person, and 4 × 1½ = 6.",
+  "rep.i26": "Which step was missing?",
+  "rep.i26.why": "Thawing in the refrigerator takes about a day. A plan needs a line for it too.",
+  "rep.i27": "Which one is cheaper per pound?",
+  "rep.i27.why": "6 ÷ 4 = 1.50 and 10 ÷ 8 = 1.25. White rice does not spoil soon, so the big bag is no risk.",
+  "rep.i28": "What is a friendly way out?",
+  "rep.i28.why": "People eat with more joy when a plan makes room for them.",
+  "rep.i29": "What can Saturday do for Sunday?",
+  "rep.i29.why": "One round of work gives two dinners. The second one only has to be heated until it steams all through.",
+  "rep.i30": "What would a better list say?",
+  "rep.i30.why": "A list helps when it names the thing and the amount."
+ },
+ "sources": [
+  "https://www.fda.gov/media/74435/download (storage chart, read)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "https://policylab.chop.edu/node/22378",
+  "prices: made up"
+ ]
+}

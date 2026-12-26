@@ -23,61 +23,96 @@ status: validated
 # Food Waste Reduction
 
 ## Core Idea
-Roughly one-third of all food produced globally is wasted, and household kitchens are a major contributor. Food waste reduction operates on three principles: prevention (buying only what you will use, planning meals around perishables), transformation (turning vegetable scraps into stock, stale bread into croutons or breadcrumbs, overripe fruit into smoothies or baking), and proper rotation using FIFO — first in, first out — so older items get used before newer ones. Understanding the difference between cosmetic imperfection and actual spoilage prevents discarding safe, edible food.
+Much good food never gets eaten: in 2022, about a fifth of the food on offer to people was wasted. You save the most before you buy, so look, plan and then shop. Then keep food well and use all of it. Compost is good, but it comes last. Food that stood too long in the warm is thrown out, not saved.
 
 ## How It's Best Learned
-Audit your trash and compost for one week, categorizing what gets thrown away and why. Keep a freezer scrap bag for vegetable trimmings (onion ends, carrot peels, celery tops) and make stock when the bag is full. Practice a weekly "clean out the fridge" meal where the goal is to use whatever needs to be eaten first.
+You can do this alone or with a partner.
+
+1. Ask at home which food often gets forgotten, and why.
+2. Make a box or a corner at the front of the refrigerator and call it “Eat me first.”
+3. Write names and days on boxes.
+4. Before the next shopping trip, look what is there. Write the list after that.
+5. Invent one meal from the front corner. A grown-up cooks it with you.
+6. After two weeks, ask: did it help? Change one thing.
+
+Do not count what others eat or leave.
+
+One rule comes first: 2 hours in the warm, 1 hour if it is hotter than 90°F. In the cold, it is 3 to 4 days. After that the food goes.
+
+If you are stuck, ask: at which step could this have been saved?
+
+Cooking is something to do with a grown-up, who does the work at the stove and with sharp knives.
 
 ## Common Misconceptions
-- Wilted vegetables are spoiled — most wilted greens are simply dehydrated and can be revived in ice water, or cooked into soups and sautés where texture is less important.
-- Leftovers are lower-quality meals — many dishes (stews, curries, soups) improve overnight as flavors meld, and leftovers can be intentionally repurposed into new meals.
-- Composting solves food waste — composting handles inevitable scraps but does not address the root problem of overbuying and underusing food; prevention is far more impactful.
+- “Past best by means bad.” It speaks of taste.
+- “Heating saves everything.” Not food that stood too long, since some poisons stay.
+- “Waste comes from careless people.” Often the pack was too big or the day too long.
+- “Compost makes up for it.” The water and work that grew the food are gone.
+- “Clean your plate, or it is waste.” You stop when you are full. The rest goes into a box in the cold.
 
 ## Questions
 
 ```yaml
-- question: "A household consistently buys more produce than they use, then composts what goes bad. A knowledgeable friend says 'composting isn't really solving your waste problem.' Why?"
+- question: "Which idea saves the most food?"
   type: multiple-choice
   options:
-    - "Composting is less environmentally beneficial than throwing food in the trash"
-    - "Composting handles inevitable scraps but doesn't address the root cause — overbuying and underusing — which is a planning problem"
-    - "The household should be freezing excess produce instead of composting it"
-    - "Composting is only appropriate for yard waste and inedible scraps, not food that could have been eaten"
+    - "a bigger compost bin beside the back door"
+    - "a look in the refrigerator before shopping"
+    - "a freezer full of food nobody remembers"
+    - "a lecture for those who leave food"
   answer: 1
-  explanation: "Composting recovers value from unavoidable scraps, but it doesn't recover the money spent on food that was bought and never eaten, and it doesn't address the planning failure that caused the waste. Prevention — buying only what you'll use, planning meals around perishables — is far more impactful. Composting is the last resort in the waste hierarchy, not the solution to overbuying."
+  explanation: "What is not bought too much does not have to be saved. Compost helps only at the end."
 
-- question: "You open the refrigerator and find a bunch of wilted spinach. According to food waste reduction principles, you should:"
+- question: "Rice and chicken stood on the table for four hours. What now?"
   type: multiple-choice
   options:
-    - "Discard it immediately — wilted greens are spoiled and potentially unsafe"
-    - "Assess whether it's dehydrated or actually spoiled; if dehydrated, revive in ice water or use in cooked dishes where texture matters less"
-    - "Compost it right away to prevent further deterioration"
-    - "Freeze it to extend its life for another week"
-  answer: 1
-  explanation: "Wilted greens are typically dehydrated, not spoiled — a cosmetic change, not a safety issue. They can often be revived in ice water or used in soups, sautés, and smoothies where heat and sauce compensate for texture loss. Understanding the difference between cosmetic imperfection and actual spoilage is a core food waste skill that prevents discarding safe, edible food. Option A is the common misconception this topic directly targets."
+    - "give it to a food pantry"
+    - "fry it very hot"
+    - "throw it away"
+    - "taste a little first"
+  answer: 2
+  explanation: "The limit is 2 hours in the warm, 1 hour if it is hotter than 90°F (32°C). Heat does not destroy every poison, and nobody should get unsafe food as a gift."
 
-- question: "Meal planning around perishables — deciding what you'll cook before shopping, based on what will expire soonest — is more effective at reducing food waste than any post-purchase strategy."
+- question: "Limp carrots without mold or slime can still be eaten."
   type: true-false
   answer: true
-  explanation: "True. Every item that gets thrown away represents a planning failure at the point of purchase. Once food is in your kitchen with a limited shelf life, your options are constrained. Planning before purchase eliminates waste before it starts. Post-purchase strategies like transformation and FIFO are valuable but operate within the constraints set by the original shopping decision."
+  explanation: "They have lost water, no more. In a soup nobody will notice."
 
-- question: "FIFO (first in, first out) is primarily a restaurant technique that requires labeling and dating food, making it impractical for home kitchens."
+- question: "One count says 19% of food on offer is wasted. Another says 13% is lost earlier. So 32% of the harvest is gone."
   type: true-false
   answer: false
-  explanation: "False. FIFO in a home kitchen simply means putting newly purchased items behind older ones when you unpack groceries, so you always reach for the oldest first. No labeling system is required. Combined with a weekly scan for what needs to be used first, it is highly practical and prevents food from being forgotten at the back of a shelf — which is where most household food waste originates."
+  explanation: "The two numbers are parts of different wholes. They cannot simply be added."
 
-- question: "Explain the 'transformation' principle in food waste reduction and what mindset shift it requires."
+- question: "A family throws out half a bag of spinach every week. Name a cause that blames nobody and one change."
   type: short-answer
-  answer: "Transformation means treating ingredients approaching the end of their useful life as inputs for different preparations rather than as food that has failed. Wilted greens become soup; stale bread becomes croutons; overripe fruit becomes baking. The mindset shift is from 'this is no longer good for its original purpose' to 'this is optimally suited for a different purpose.'"
-  explanation: "Most food waste happens at the point where an ingredient has changed but isn't spoiled — it's cosmetically imperfect or no longer ideal for its intended use. Transformation unlocks a second window of use that most kitchens bypass by defaulting to discarding. It also changes how you cook over time: a kitchen practicing transformation builds a different pantry (croutons, stock, preserved fruit) than one that simply discards near-spent ingredients."
+  answer: "The bag is too big, or it stands where nobody sees it. A smaller bag, freezing half on day one, or a place at the front would help."
+  explanation: "A cause you can change is worth more than a person to blame."
 ```
 
 ## Explainer
 
-From food storage and preservation, you know how to extend the life of ingredients — proper refrigerator temperatures, airtight containers, and the difference between actual spoilage and harmless cosmetic change. Food waste reduction builds directly on that knowledge but shifts the focus from preserving individual items to managing the whole kitchen system. The goal is not just to keep food longer but to plan and use it so that as little as possible reaches the end of its shelf life uneaten.
+A bag of spinach sits behind the juice until it turns to slime. Nobody is guilty. Nobody saw it.
 
-The most powerful waste-reduction tool is **meal planning around perishables**, not around cravings. When you shop, you're not just buying what sounds good — you're making implicit promises about what you'll cook before each ingredient spoils. A bunch of cilantro has maybe five days; a head of cabbage has two weeks. A kitchen that consistently wastes food usually has a planning gap: ingredients were bought with vague intentions but no committed meals. Reversing this means deciding, before you shop, what specific meals you'll cook with what specific ingredients, and buying only what those meals require. Your grocery-shopping and budgeting skills feed directly into this — every item thrown away is money paid and never recovered.
+This happens on a huge scale. The UN counted 1.05 billion tonnes of food wasted in 2022. That was 19% of the food on offer to people. Homes threw out 60% of it. About 13% more is lost between the harvest and the shop. These two percentages count parts of different wholes, so do not add them.
 
-The second principle is **transformation** — the habit of seeing "about to turn" ingredients as inputs rather than trash. Slightly wilted greens become soup or stir-fry, where heat and sauce mask texture. Stale bread becomes croutons, breadcrumbs, French toast, or panzanella. Overripe bananas become banana bread. Vegetable trimmings — onion skins, carrot peels, celery leaves, herb stems — can be saved in a freezer bag and turned into stock. Transformation isn't about being frugal for its own sake; it's about seeing the kitchen as a continuous process where every ingredient flows toward a use rather than toward the bin.
+Five steps save food, and the earlier ones matter most.
 
-**FIFO** — First In, First Out — is the rotation discipline that prevents food from being forgotten at the back of a shelf. Newly purchased items go behind older items in the refrigerator and pantry, so you always reach for the oldest first. Combined with a weekly "use first" triage — a quick scan to identify whatever needs to be eaten this week — FIFO closes the gap between storage and use. These habits compound: a kitchen that plans meals around perishables, transforms near-spent ingredients creatively, and rotates stock systematically will waste a fraction of what an unmanaged kitchen wastes, both in food and in money.
+1. Buy: look and plan first.
+2. Keep: put each food where it lasts.
+3. Use: eat what is oldest, and use all of it.
+4. Share: give what is still good.
+5. Compost: let scraps turn into soil.
+
+**One example.** A family throws out $9 of food a week. Over 52 weeks that is $468. They look for the biggest cause. In their notes, food was forgotten 8 times and too much was cooked 3 times. So they start with forgetting and make a front corner. After two weeks they compare.
+
+Cooks all over the world save food with taste: fried rice, bread soup, Mexican chilaquiles from old tortillas, the rice porridge congee and pesto from carrot tops.
+
+Saving starts with small facts. Limp carrots without mold or slime have only lost water, so they can go into a soup. A bag that is always half wasted may simply be too big. A smaller bag helps, and so does freezing half on the first day.
+
+Not everything can be eaten. Rhubarb leaves and green potatoes are poisonous.
+
+Safety comes before saving. Food may stay 2 hours in the warm, 1 hour if it is hotter than 90°F. In the cold, it keeps 3 to 4 days. After that, throw it out.
+
+Food pantries take closed, whole packs. The people who use them deserve good food.
+
+Nobody has to finish a plate. Stop when you are full, and put the rest in a box in the cold.

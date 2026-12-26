@@ -1,0 +1,160 @@
+{
+ "title": "Depth in flat pictures",
+ "intro": "You are learning how clues to depth agree or quarrel, and how other traditions order space.",
+ "errors": {
+  "overlooks-a-quarrel": {
+   "means": "You may be stopping at the first clue.",
+   "next": "Ask each clue alone who is nearer. Then compare."
+  },
+  "sees-a-quarrel-that-is-none": {
+   "means": "You may be counting every difference as a clue.",
+   "next": "Ask: which rule links this difference with distance?"
+  },
+  "finds-depth-in-any-difference": {
+   "means": "You may think that unlike means far.",
+   "next": "Check the list of clues. Is this difference on it?"
+  },
+  "measures-all-with-one-rule": {
+   "means": "You may be taking one tradition as the measure for all.",
+   "next": "Ask what this picture wants to tell, and whether it does."
+  },
+  "mixes-the-systems": {
+   "means": "You may be carrying a rule from one tradition into another.",
+   "next": "Name the tradition first, then its rule."
+  }
+ },
+ "tasks": {
+  "do-the-clues-agree": {
+   "title": "Do the clues agree?",
+   "about": "This checks that you can compare the clues to depth in one picture."
+  },
+  "other-ways-to-order-space": {
+   "title": "Other ways to order space",
+   "about": "This checks that you can read how a picture orders space and judge claims fairly."
+  },
+  "three-clues-then-a-quarrel": {
+   "title": "Build, then quarrel",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Draw four equal frames, as wide as your hand. The subject: {v}, always with three equal things.",
+   "say": "Frame one: only overlap.\nFrame two: only size.\nFrame three: overlap, size and place agree.\nFrame four: as in three, but turn one clue around.\nAsk a viewer, or yourself after a day: which thing is nearest in each? Where did the answer come fast, and where slowly?\nWrite one line about a story or poster where frame four would be just right.",
+   "watch": [
+    {
+     "see": "If frame two says nothing to your viewer:",
+     "means": "Size alone may be read as small things, not far things.",
+     "next": "Say that all three are equal, and ask again."
+    },
+    {
+     "see": "If nobody notices anything in frame four:",
+     "means": "One strong clue can win.",
+     "next": "Put the quarrel on the biggest thing."
+    },
+    {
+     "see": "If you say that frame four is ruined:",
+     "means": "It is strange, and strange can be the plan.",
+     "next": "Think of a dream or a riddle picture."
+    },
+    {
+     "see": "If overlap in frame one shows no distance:",
+     "means": "You are right: it gives only the order.",
+     "next": "Write that beside the frame."
+    }
+   ]
+  },
+  "one-garden-two-systems": {
+   "title": "One place, two ways",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "The place: {s}.",
+   "say": "Picture one: from one standing point, as a camera would see it.\nPicture two: each thing from its clearest side, the most important person largest or in the middle, and distant people higher.\nList two things that each picture tells better.\nNow argue for the one you like less, in three sentences that its friends would accept.\nWhich would you choose for a map, for a memory, for a story?",
+   "watch": [
+    {
+     "see": "If the second one looks childish to you:",
+     "means": "You may be measuring it with the rule of the first.",
+     "next": "Ask only what you can learn from it."
+    },
+    {
+     "see": "If both have small people at the back:",
+     "means": "The camera habit is strong.",
+     "next": "Give the back people the same size and move them up."
+    },
+    {
+     "see": "If your list says only “prettier” or “better”:",
+     "means": "That is taste.",
+     "next": "Write facts, such as: all seats can be counted."
+    },
+    {
+     "see": "If your argument makes fun of the picture:",
+     "means": "Then its friends would not sign it.",
+     "next": "Begin with “This way lets you see.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "agree": "Two things in one picture on level ground. Do the clues agree about which one is nearer? Tap one. Then tap the check mark.",
+  "agree.a": "Every clue that speaks here points to the same thing.",
+  "agree.q": "One clue says one thing is nearer, another clue says the opposite.",
+  "agree.n": "The difference named here has no rule that links it with distance.",
+  "agree.w1": "Overlap puts the small one in front, size puts the big one nearer.",
+  "agree.w2": "Overlap puts the pale house in front, air puts it far away.",
+  "order.i1": "An overlap shows that a fence stands in front of a barn. What does it not show? Tap one. Then tap the check mark.",
+  "order.i1.why": "Covering gives an order; the barn may be one foot or one mile behind the fence.",
+  "order.i2": "Which claim can be broken by one example? Tap one. Then tap the check mark.",
+  "order.i2.why": "The miniature shows near and far by height, without a vanishing point; one such picture is enough.",
+  "order.i3": "In many Persian miniatures the people at the top are nearly as large as those at the bottom. What tells you that they are farther away? Tap one. Then tap the check mark.",
+  "order.i3.why": "Distance is shown by height; the light is even, without cast shadows.",
+  "order.i4": "In an old Egyptian wall painting the owner is three times as tall as the workers. What does the size tell? Tap one. Then tap the check mark.",
+  "order.i4.why": "Size shows importance here; the workers are not farther away.",
+  "order.i5": "A Chinese handscroll is several yards long. How was it meant to be seen? Tap one. Then tap the check mark.",
+  "order.i5.why": "It is unrolled in sections, so the view moves along with the hands.",
+  "order.i6": "A Chinese handscroll is several yards long. Why would one single vanishing point fit it badly? Tap one. Then tap the check mark.",
+  "order.i6.why": "A vanishing point belongs to one fixed eye; the scroll takes the viewer along the way.",
+  "order.i7": "The painter Guo Xi, who worked in China in the 11th century, painted mountains from several viewpoints in one picture. What does this allow? Tap one. Then tap the check mark.",
+  "order.i7.why": "Several viewpoints join what no single eye could see at once.",
+  "order.i8": "Which reply is fair? Tap one. Then tap the check mark.",
+  "order.i8.why": "A picture without a vanishing point may serve another goal, such as rank, story or a view of many places.",
+  "order.i9": "A painter gives all things sharp edges, one brightness and no overlap. What is the likely effect? Tap one. Then tap the check mark.",
+  "order.i9.why": "Three cues to depth are missing; whether that is wanted is up to the painter.",
+  "order.i10": "Which change makes the space look shallower? Tap one. Then tap the check mark.",
+  "order.i10.why": "The air cue then no longer says far; the other two changes speak for depth.",
+  "order.i11": "Size speaks for A being nearer, overlap for B. On which cue can you rely more, and why? Tap one. Then tap the check mark.",
+  "order.i11.why": "A big thing may stand far away, but what covers another solid thing is in front of it.",
+  "order.i12": "A picture shows a cloud above and a cloud just over the horizon. Which one looks farther away? Tap one. Then tap the check mark.",
+  "order.i12.why": "In the sky things near the horizon look farther; on the ground too, so there higher means farther.",
+  "order.i13": "Which statement is about the picture and not about taste? Tap one. Then tap the check mark.",
+  "order.i13.why": "Equal detail can be checked; better and more beautiful are judgments.",
+  "order.i14": "A poster should show five sports as equally important. Why might its designer avoid depth? Tap one. Then tap the check mark.",
+  "order.i14.why": "The near and big figure takes the first place; side by side all five are equal.",
+  "order.i15": "A tiny man leans against a huge mouse, and both stand at one height. Which reading is possible without any mistake in the picture? Tap one. Then tap the check mark.",
+  "order.i15.why": "They touch, so they are at the same distance; then the sizes must be real in this story.",
+  "order.i16": "Which cue is missing here? Tap one. Then tap the check mark.",
+  "order.i16.why": "Smaller is size, paler is air, rising is place; nothing is covered.",
+  "order.i17": "Which cue is missing here? Tap one. Then tap the check mark.",
+  "order.i17.why": "Both rocks are equally dark; covering and size are named.",
+  "order.i18": "In fog a barn 200 feet away looks as pale as a hill far away in clear air. What does this show? Tap one. Then tap the check mark.",
+  "order.i18.why": "The more haze between you and the thing, the paler it looks.",
+  "order.i19": "What is the weak point in this reason? Tap one. Then tap the check mark.",
+  "order.i19.why": "A red roof on the horizon is still far; overlap, size and place can outweigh color.",
+  "order.i20": "Two pictures of one garden: one from a single standpoint, one with the pool seen from above and the trees from the side. What does the second tell better? Tap one. Then tap the check mark.",
+  "order.i20.why": "From above the pool shows all its sides; the first picture shows the view of one visitor.",
+  "order.i21": "Which question fits every tradition? Tap one. Then tap the check mark.",
+  "order.i21.why": "The other two take one system for granted and ask only what is missing.",
+  "order.i22": "An Egyptian painting shows a pool from above, and the trees around it lie flat to all four sides. What can you read from it easily? Tap one. Then tap the check mark.",
+  "order.i22.why": "Each tree shows its full side, and none hides another. The picture keeps no single standpoint.",
+  "order.i23": "A table top is drawn from above, and its four legs stick out to the sides. What does this drawing tell better than a photo from one side? Tap one. Then tap the check mark.",
+  "order.i23.why": "A photo from the side bends the square and may hide a leg.",
+  "order.i24": "What is the weak point in this reason? Tap one. Then tap the check mark.",
+  "order.i24.why": "In Egyptian pictures a large figure can be the important one, at any distance.",
+  "order.i25": "In a picture the road does not get narrow. But the equal houses along it get smaller and paler, and stand higher. What can a viewer still read? Tap one. Then tap the check mark.",
+  "order.i25.why": "Three clues agree. Lines that run together are only one more clue.",
+  "order.i26": "Which change makes a landscape look deeper? Tap one. Then tap the check mark.",
+  "order.i26.why": "Overlap puts the branch in front. Equal detail takes a clue away.",
+  "order.i27": "Two equal bottles are drawn at one height. How can overlap show that bottle A is nearer? Tap one. Then tap the check mark.",
+  "order.i27.why": "What covers is in front. A label or a gap says nothing about the order.",
+  "order.i28": "A park map shows benches, paths and ponds from straight above. Why would a low viewpoint serve this map badly? Tap one. Then tap the check mark.",
+  "order.i28.why": "A map should show every path. From above, nothing on the ground covers the next thing.",
+  "order.i29": "One scroll shows the same traveler three times: at a gate, on a bridge, at an inn. What is the likeliest reason? Tap one. Then tap the check mark.",
+  "order.i29.why": "One picture can hold several moments. The viewer follows the traveler along the way.",
+  "order.i30": "In clear air, a pale hill covers part of a dark hill. What explains this without any mistake in the picture? Tap one. Then tap the check mark.",
+  "order.i30.why": "What covers is in front. Rock can be pale by itself, so paleness does not decide here."
+ }
+}

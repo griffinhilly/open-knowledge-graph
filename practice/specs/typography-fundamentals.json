@@ -1,0 +1,775 @@
+{
+ "topic": "typography-fundamentals",
+ "learner": "self",
+ "understand": {
+  "parts": "baseline: the line that letters stand on; x-height: the height of a small x; ascender: the part of b, d, h above it; descender: the part of g, p, y below the baseline",
+  "three": "three kinds of space: leading (from line to line), tracking (between all letters of a text), kerning (between one pair, such as A and V)",
+  "read": "numbers of the web standard: contrast at least 4.5 to 1 for normal text, 3 to 1 for large text; for easy reading (level AAA) at most 80 characters a line and lines one and a half spaces apart",
+  "large": "large text means at least 18 point, or 14 point and bold",
+  "justified": "text pushed to both edges gets uneven gaps between words; in narrow columns they join to “rivers”",
+  "serif": "reviews (seen in summaries only) seem to find no clear gain in reading from serifs or from leaving them out; what a type feels like is habit and taste"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "tells leading, tracking and kerning apart"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "names letter parts and applies the numbers for readable text"
+  },
+  "set": {
+   "claim": "transfer",
+   "does": "changes one kind of space at a time and tests reading"
+  },
+  "lines": {
+   "claim": "produce",
+   "does": "draws a word on four lines and names the parts"
+  }
+ },
+ "errors": {
+  "mixes-the-three-spaces": {
+   "looks": "mixes leading, tracking and kerning",
+   "suggests": "all three are gaps",
+   "next": "between lines, between all letters, or between two?"
+  },
+  "wrong-letter-part": {
+   "looks": "mixes ascender, descender and x-height",
+   "suggests": "the names sound alike",
+   "next": "draw the baseline first: is the part above or below?"
+  },
+  "forgets-large-text": {
+   "looks": "uses the number for normal text for large text, or the reverse",
+   "suggests": "there are two limits",
+   "next": "how many points? bold?"
+  },
+  "nearly-is-enough": {
+   "looks": "rounds up a number that is just too small",
+   "suggests": "may think 4.48 is as good as 4.5",
+   "next": "read “at least”: is it there?"
+  },
+  "taste-for-reading": {
+   "looks": "takes how a type feels for how well it is read",
+   "suggests": "both are judged at a glance",
+   "next": "who read it, and what was counted?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-space-is-it",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "l": "leading: from line to line",
+     "t": "tracking: between all letters",
+     "k": "kerning: between one pair"
+    },
+    "items": [
+     {
+      "t": "The tails of g no longer hit the tops of the letters below.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The same twelve lines now fill the whole page and not half.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "There is room to write a word between two rows of text.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The poem has grown taller, but no wider.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "Readers stopped slipping into the wrong row.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "From baseline to baseline it is 24 points now; it was 14.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "Accents on capital letters no longer touch the row above.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The paragraph is shorter from top to bottom, with every line ending as before.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "You could lay a thin ruler between the rows now.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The rows drifted so far apart that they look like a list.",
+      "g": "l",
+      "e": {
+       "t": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The whole title is wider; each letter stands a hair farther from the next.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "M U S E U M is spelled with air between all its letters.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The long name now fits on the badge, as all its letters moved closer.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "A line held 60 letters and now holds 55 of the same size.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "In small print everything was loosened evenly, so that letters do not clot.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "Each gap in the word grew by the same tenth of a point.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The word is longer, and no pair stands out.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "All letters of the paragraph crept together, and it lost a line.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "HELLO was stretched by its gaps; the letters kept their shape.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The caption is set a little looser from its first letter to its last.",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "k": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "In AVENUE only A and V moved closer.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The gap after the T in “To” was closed a little.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The W and the a in “Water” no longer look torn apart.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The 1 in 2015 stood too far from the 0; now it fits.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "L and T in “SALT” were drawn together, nothing else.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "P and the period after it now stand closer.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The r and the n in “corn” got a hair more room, so it no longer reads “com”.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The gap between Y and o in “You” got smaller; the gap before u did not.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "One ugly hole in the middle of the logo word was closed.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "t": "The f and the closing mark after it no longer collide.",
+      "g": "k",
+      "e": {
+       "l": "mixes-the-three-spaces",
+       "t": "mixes-the-three-spaces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-it-be-read",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Text of 12 points, not bold. Its contrast to the paper is 4.48 to 1.",
+      "a": "no: it takes at least 4.5",
+      "no": {
+       "yes: it takes at least 3": "forgets-large-text",
+       "yes: it is close enough": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Text of 12 points, not bold. Its contrast to the paper is 4.6 to 1.",
+      "a": "yes: it takes at least 4.5",
+      "no": {
+       "yes: it takes at least 3": "forgets-large-text",
+       "no: it takes at least 10": "forgets-large-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Text of 24 points, not bold. Its contrast to the paper is 3.2 to 1.",
+      "a": "yes: it takes at least 3",
+      "no": {
+       "no: it takes at least 4.5": "forgets-large-text",
+       "no: it takes at least 10": "forgets-large-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Text of 24 points, not bold. Its contrast to the paper is 2.9 to 1.",
+      "a": "no: it takes at least 3",
+      "no": {
+       "no: it takes at least 4.5": "forgets-large-text",
+       "yes: it is close enough": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Text of 12 points, not bold. Its contrast to the paper is 3.8 to 1.",
+      "a": "no: it takes at least 4.5",
+      "no": {
+       "yes: it takes at least 3": "forgets-large-text",
+       "yes: it is close enough": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Text of 12 points, not bold. Its contrast to the paper is 7.1 to 1.",
+      "a": "yes: it takes at least 4.5",
+      "no": {
+       "yes: it takes at least 3": "forgets-large-text",
+       "no: it takes at least 10": "forgets-large-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The word “dog” stands on a line.",
+      "a": "g",
+      "no": {
+       "d": "wrong-letter-part",
+       "none of them": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The word “happy” stands on a line.",
+      "a": "p and y",
+      "no": {
+       "h": "wrong-letter-part",
+       "none of them": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The word “jump” stands on a line.",
+      "a": "j and p",
+      "no": {
+       "u and m": "wrong-letter-part",
+       "none of them": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The word “bed” stands on a line.",
+      "a": "b and d",
+      "no": {
+       "only e": "wrong-letter-part",
+       "all three": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two typefaces, both at 12 points. In A the small x is higher than in B.",
+      "a": "A, though both are 12 points",
+      "no": {
+       "neither, as both are 12 points": "wrong-letter-part",
+       "B, as its capitals stand out more": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A web page has lines of 130 characters.",
+      "a": "at most 80 characters",
+      "no": {
+       "at most 200 characters": "nearly-is-enough",
+       "nothing about lines": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Type of 14 points, bold.",
+      "a": "yes: bold counts from 14 points",
+      "no": {
+       "no: large begins at 18 points, always": "forgets-large-text",
+       "no: bold text is never called large": "forgets-large-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A newspaper column is five words wide, and its text is pushed to both edges.",
+      "a": "Wide gaps open between some words.",
+      "no": {
+       "The letters shrink from line to line.": "mixes-the-three-spaces",
+       "The lines move closer to each other.": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone says: “Text with serifs is easier to read. That is proved.”",
+      "a": "mostly, no clear difference",
+      "no": {
+       "text with serifs wins by far": "taste-for-reading",
+       "text without them wins by far": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A designer: “This type feels honest.”",
+      "a": "an impression, not a test result",
+      "no": {
+       "a measured fact about reading": "taste-for-reading",
+       "a rule of the web standard": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Text of 16 pixels and lines 20 pixels apart. A reader slips into wrong rows.",
+      "a": "the leading: 24 pixels or more",
+      "no": {
+       "the kerning: every pair by hand": "mixes-the-three-spaces",
+       "the typeface: one with more feeling": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An invitation is set wholly in a curly script with loops.",
+      "a": "in the address in small print",
+      "no": {
+       "in one large word on the front": "taste-for-reading",
+       "in the first letter of the name": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A reader with low vision enlarges a web page to twice its size.",
+      "a": "that words are cut off or overlap",
+      "no": {
+       "that lines hold fewer words": "nearly-is-enough",
+       "that the page gets longer": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kim measures leading from the bottom of one line to the top of the next.",
+      "a": "from baseline to baseline",
+      "no": {
+       "from x-height to baseline": "wrong-letter-part",
+       "from one letter to the next": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A warning is printed in light gray, 8 points, contrast 2.3 to 1. “It is there, isn’t it?”",
+      "a": "It is there, but many cannot read it.",
+      "no": {
+       "It is there, so it does its job well.": "nearly-is-enough",
+       "It should be in a more serious type.": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two printed pages have the same text. One was read by 20 people in 60 seconds on average, the other by 20 like them in 75.",
+      "a": "The first was read faster here.",
+      "no": {
+       "The first is the more beautiful.": "taste-for-reading",
+       "The first is better for any text.": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sign must be read from across the street.",
+      "a": "read it from across the street",
+      "no": {
+       "read it at your desk, twice": "taste-for-reading",
+       "ask which type looks friendly": "taste-for-reading"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Text of 18 points, not bold. Its contrast to the paper is 3.4 to 1.",
+      "a": "yes: it takes at least 3",
+      "no": {
+       "no: it takes at least 4.5": "forgets-large-text",
+       "no: it takes at least 10": "forgets-large-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Text of 14 points, not bold. Its contrast to the paper is 4.2 to 1.",
+      "a": "no: it takes at least 4.5",
+      "no": {
+       "yes: it takes at least 3": "forgets-large-text",
+       "yes: it is close enough": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The word “ball” stands on a line.",
+      "a": "b and both l",
+      "no": {
+       "only a": "wrong-letter-part",
+       "all four letters": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The word “sun” stands on a line.",
+      "a": "none of them",
+      "no": {
+       "s and u": "wrong-letter-part",
+       "only n": "wrong-letter-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Type of 10 points. The rows are to be one and a half times the size apart.",
+      "a": "15 points",
+      "no": {
+       "11.5 points": "mixes-the-three-spaces",
+       "20 points": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In a title only the gap between the T and the o looks too wide.",
+      "a": "the kerning",
+      "no": {
+       "the tracking": "mixes-the-three-spaces",
+       "the leading": "mixes-the-three-spaces"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The same people read page A faster and find page B prettier. The page tells what to do in a flood.",
+      "a": "how fast it was read",
+      "no": {
+       "how pretty it looked": "taste-for-reading",
+       "neither: both are only taste": "taste-for-reading"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-words-four-ways",
+   "can": "set",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "six lines from a book",
+      "c": "leading: lines almost touching, then one and a half spaces apart"
+     },
+     {
+      "x": "one title in capitals",
+      "c": "tracking: letters close together, then each with a gap as wide as an I"
+     },
+     {
+      "x": "six lines from a book",
+      "c": "line length: ten words a line, then four words a line"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, a book to copy from",
+   "setup": "text: {x} | change: {c}",
+   "ask": "draw light pencil lines first: a baseline for each row, and a line for the height of the small x | write the text by hand in the first way, then in the second; keep size and pencil the same | read each aloud, or let somebody read, and mark every slip | which one had fewer slips? which one do you like more? write the two answers apart | hold both at arm’s length and at three arms’ length: does the answer change?",
+   "watch": [
+    {
+     "see": "size and spacing were changed together",
+     "means": "now nobody knows what helped",
+     "next": "copy it again; size as before"
+    },
+    {
+     "see": "no slips in either",
+     "means": "the text is short",
+     "next": "try from farther away, or with a page of text"
+    },
+    {
+     "see": "the favorite had more slips",
+     "means": "liking and reading are two things",
+     "next": "where would you use each?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "letters-on-their-lines",
+   "can": "lines",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "garden"
+     },
+     {
+      "w": "playful"
+     },
+     {
+      "w": "midnight"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "word: {w}",
+   "ask": "draw four level lines: top of the tall letters, height of the small x, baseline, bottom of the tails | write {w} large between them | mark each ascender with a, each descender with d | write it once more with a higher small x, and the outer lines as before: which looks larger from across the room? | tell someone who cannot see it how the letter g stands on the lines",
+   "watch": [
+    {
+     "see": "the g stands on the baseline with its tail",
+     "means": "many write it that way by hand",
+     "next": "let the round part stand on the line and the tail hang below"
+    },
+    {
+     "see": "t is marked like d",
+     "means": "t is often shorter than d",
+     "next": "does it rise above the small x? then it counts, only less"
+    },
+    {
+     "see": "both versions look alike",
+     "means": "the change was too small",
+     "next": "make the small x half as high again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "levels by size": "visual-hierarchy-in-design",
+  "gaps between groups": "whitespace-and-breathing-room",
+  "pairing typefaces": "type-pairing-and-hierarchy"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+  "https://www.w3.org/TR/WCAG22/",
+  "Richardson 2022, serif and sans serif (summary only)",
+  "Dyson and Kipping, line length on screens (summary only)"
+ ],
+ "lines": {
+  "gap": "which space was changed?",
+  "gap.l": "The lines have moved up or down; the letters in each line are as before.",
+  "gap.t": "Every gap between letters in the text has changed by the same step.",
+  "gap.k": "Only the gap between two certain letters has changed.",
+  "read.i1": "Does it meet the web standard for contrast?",
+  "read.i1.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 4.48 is less.",
+  "read.i2": "Does it meet the web standard for contrast?",
+  "read.i2.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 4.6 is enough.",
+  "read.i3": "Does it meet the web standard for contrast?",
+  "read.i3.why": "Text of 24 points counts as large, so the limit is 3 to 1; 3.2 is enough.",
+  "read.i4": "Does it meet the web standard for contrast?",
+  "read.i4.why": "Text of 24 points counts as large, so the limit is 3 to 1; 2.9 is less.",
+  "read.i5": "Does it meet the web standard for contrast?",
+  "read.i5.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 3.8 is less.",
+  "read.i6": "Does it meet the web standard for contrast?",
+  "read.i6.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 7.1 is enough.",
+  "read.i7": "Which letters reach below the baseline?",
+  "read.i7.why": "The tail of g hangs under the line; d rises above.",
+  "read.i8": "Which letters reach below the baseline?",
+  "read.i8.why": "p and y hang below the line; h rises above.",
+  "read.i9": "Which letters reach below the baseline?",
+  "read.i9.why": "j and p reach below the line; u and m stand on it.",
+  "read.i10": "Which letters have an ascender?",
+  "read.i10.why": "b and d rise above the height of a small x; e does not.",
+  "read.i11": "Which of them looks larger in a paragraph?",
+  "read.i11.why": "Most letters of a text are small ones, so their height makes the difference.",
+  "read.i12": "What does the standard for easy reading (level AAA) say?",
+  "read.i12.why": "Long lines can make it hard for some readers to find the start of the next one.",
+  "read.i13": "Is that large text for the web standard?",
+  "read.i13.why": "Large means 18 points, or 14 points if it is bold.",
+  "read.i14": "What will happen?",
+  "read.i14.why": "With so few words, the leftover room goes into four gaps; over several lines they form rivers.",
+  "read.i15": "What do reviews of the studies say?",
+  "read.i15.why": "Size, contrast and spacing matter more surely than the small feet of letters.",
+  "read.i16": "What kind of sentence is that?",
+  "read.i16.why": "Others may feel something else; to know how it is read, let people read.",
+  "read.i17": "What should be changed first?",
+  "read.i17.why": "The trouble is between the rows; one and a half times 16 is 24.",
+  "read.i18": "Where would that hurt most?",
+  "read.i18.why": "Each letter of an address matters, and small loops run together.",
+  "read.i19": "What must not happen?",
+  "read.i19.why": "Fewer words a line and a longer page are normal; text that cannot be read any more is the fault.",
+  "read.i20": "From where to where should it be measured?",
+  "read.i20.why": "The baseline is the same for all lines, whichever letters are in them.",
+  "read.i21": "What is the best reply?",
+  "read.i21.why": "Half of the contrast that the standard asks for is missing, above all for older eyes.",
+  "read.i22": "What may you say?",
+  "read.i22.why": "Speed was measured with this text and these people; beauty was not.",
+  "read.i23": "Which test fits best?",
+  "read.i23.why": "Test where it will be used; what is clear at a desk can blur at a distance.",
+  "read.i24": "Does it meet the web standard for contrast?",
+  "read.i24.why": "Text of 18 points counts as large, so the limit is 3 to 1; 3.4 is enough.",
+  "read.i25": "Does it meet the web standard for contrast?",
+  "read.i25.why": "14 points count as large only in bold. So the limit is 4.5 to 1, and 4.2 is less.",
+  "read.i26": "Which letters have an ascender?",
+  "read.i26.why": "B and l rise above the height of a small x; a does not.",
+  "read.i27": "Which letters reach below the baseline?",
+  "read.i27.why": "All three letters stand on the baseline and end there.",
+  "read.i28": "How far is it from baseline to baseline?",
+  "read.i28.why": "1.5 × 10 = 15. One multiplies by one and a half; one does not add it.",
+  "read.i29": "What should be changed?",
+  "read.i29.why": "Kerning is the space between one pair. Tracking would move all the letters.",
+  "read.i30": "Which result counts first here?",
+  "read.i30.why": "In a flood people must understand quickly. Reading time was measured, and it fits this aim."
+ }
+}

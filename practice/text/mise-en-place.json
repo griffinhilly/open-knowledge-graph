@@ -41,6 +41,14 @@
   "goes-the-wrong-way": {
    "means": "Most time questions go forward, so you may have added.",
    "next": "Go back: the start is earlier than the end."
+  },
+  "does-it-too-soon": {
+   "means": "You may want to do everything beforehand, but this job has to wait for the heat or the food.",
+   "next": "Ask what must be there before it can start."
+  },
+  "mixes-up-the-times": {
+   "means": "You may know the job, but not when its moment comes.",
+   "next": "Play the cooking through in your head and see when you need it."
   }
  },
  "tasks": {

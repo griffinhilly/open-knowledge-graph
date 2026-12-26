@@ -1,0 +1,155 @@
+{
+ "title": "How the eye groups things",
+ "intro": "You are learning the Gestalt principles, how two of them can disagree, and what they do not explain.",
+ "errors": {
+  "names-another-principle": {
+   "means": "You may know the names and not the test.",
+   "next": "Ask: what would I change to make the group fall apart?"
+  },
+  "counts-instead-of-grouping": {
+   "means": "You may not be asking which dots hold together.",
+   "next": "Half shut your eyes. What holds together?"
+  },
+  "one-principle-always-wins": {
+   "means": "You may have kept one example as a law.",
+   "next": "Make the gaps larger step by step. When does the group change?"
+  },
+  "describing-is-explaining": {
+   "means": "You may think that a name answers the question why.",
+   "next": "Ask: how would I find out why?"
+  }
+ },
+ "tasks": {
+  "which-principle-holds": {
+   "title": "Which principle holds?",
+   "about": "This checks that you can name the principle that holds a group together."
+  },
+  "dots-that-hold": {
+   "title": "Dots that hold",
+   "about": "This checks that you can predict groups, set two principles against each other and see limits."
+  },
+  "two-against-each-other": {
+   "title": "Two principles compete",
+   "materials": "paper with squares if you have some, a pencil and a ruler",
+   "setup": "Your two principles: {a} against {b}.",
+   "say": "Draw a field of dots, four by four, where {a} says rows and {b} says columns.\nWhat do you see first?\nDraw it three more times. Each time, change only one thing, a step further: {s}.\nAt which step does your eye change sides?\nShow the four fields to a viewer: rows or columns? Alone, look again tomorrow.\nWrite one sentence: which one won, and when?",
+   "watch": [
+    {
+     "see": "If both of your principles say rows:",
+     "means": "Then there is no contest.",
+     "next": "Write R or C beside each before you draw."
+    },
+    {
+     "see": "If two things change at once:",
+     "means": "You cannot tell which one did it.",
+     "next": "Trace the first field and change one thing."
+    },
+    {
+     "see": "If your viewer changes sides at another step:",
+     "means": "That is normal, because people differ a little.",
+     "next": "Note both steps."
+    },
+    {
+     "see": "If one principle always wins:",
+     "means": "Your steps may be too small.",
+     "next": "Go to an extreme, with huge gaps or none."
+    }
+   ]
+  },
+  "principles-around-you": {
+   "title": "Groups around you",
+   "materials": "paper and pencil",
+   "setup": "Look at {w}.",
+   "say": "Find four groups that your eye makes by itself.\nFor each, write what holds it together: closeness, likeness, a closed form or a smooth path.\nWhich change would break each group? Try it in your mind or with your hands.\nFind a place where two principles disagree.\nFind a group that you see only because you know something.\nDescribe one group so that a listener could draw it.",
+   "watch": [
+    {
+     "see": "If you name things that belong together, like cup and saucer:",
+     "means": "That is knowledge, not yet a pattern for the eye.",
+     "next": "Ask whether a stranger from another planet would group them."
+    },
+    {
+     "see": "If you find only closeness:",
+     "means": "It is the easiest one.",
+     "next": "Cover the near ones and look for what else is alike."
+    },
+    {
+     "see": "If your test change does not break the group:",
+     "means": "Another principle holds it too.",
+     "next": "Change that one as well."
+    },
+    {
+     "see": "If your description lists things only:",
+     "means": "Your listener needs gaps and looks.",
+     "next": "Say how far apart they are and what is alike."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name": "What holds the group together here? Tap one. Then tap the check mark.",
+  "name.p": "Take away the difference in distance, and the groups are gone.",
+  "name.s": "The distances are equal; only the look of the parts makes the groups.",
+  "name.c": "Parts of the outline are missing, and we still see the whole form.",
+  "name.f": "At a crossing or a break, the eye goes on in the same direction.",
+  "dots.i1": "Which groups do most people see? Tap one. Then tap the check mark.",
+  "dots.i1.why": "The small gaps hold two and two together.",
+  "dots.i2": "What do most people see? Tap one. Then tap the check mark.",
+  "dots.i2.why": "The gaps are alike, so the look decides, and it is the same along each line.",
+  "dots.i3": "What do most people see? Tap one. Then tap the check mark.",
+  "dots.i3.why": "Like stands under like, so the groups run from top to bottom.",
+  "dots.i4": "Which principle is at work here? Tap one. Then tap the check mark.",
+  "dots.i4.why": "The narrow gaps run from top to bottom. The look is the same everywhere, so it cannot make one group rather than another.",
+  "dots.i5": "Two principles disagree here. Which two? Tap one. Then tap the check mark.",
+  "dots.i5.why": "Closeness makes mixed pairs; likeness would join the three black ones and the three rings.",
+  "dots.i6": "A line of dots has three pairs, each a black dot close to a ring. The wide gaps between the pairs shrink until all gaps are equal. Which grouping gets weaker? Tap one. Then tap the check mark.",
+  "dots.i6.why": "The difference in distance goes away, the difference in look stays.",
+  "dots.i7": "Tim says: “Closeness always beats likeness.” How can Tim be shown to be wrong? Tap one. Then tap the check mark.",
+  "dots.i7.why": "One field in which people group by color is enough; either principle can win, depending on strength.",
+  "dots.i8": "Twenty equal birds fly mixed up. Eight of them turn left at the same moment. What do you see? Tap one. Then tap the check mark.",
+  "dots.i8.why": "Moving together holds things together; this is called common fate.",
+  "dots.i9": "A gray lizard on gray bark cannot be seen until it runs. Which principle helps you? Tap one. Then tap the check mark.",
+  "dots.i9.why": "Likeness hides it in the bark; when it runs, all its spots move as one.",
+  "dots.i10": "How would you make this field fall into columns by likeness, without moving a dot? Tap one. Then tap the check mark.",
+  "dots.i10.why": "Pushing apart would also give columns, but by closeness, and it moves dots.",
+  "dots.i11": "In an even field of black dots, one single dot is made a ring. What is likely? Tap one. Then tap the check mark.",
+  "dots.i11.why": "The others are alike and hold together, and the odd one is left alone.",
+  "dots.i12": "A circle has gaps in its line. At which point does closing fail? Tap one. Then tap the check mark.",
+  "dots.i12.why": "A few bits of a curve could belong to an egg, a wave or a circle.",
+  "dots.i13": "Why do you read this as two lines that cross? Tap one. Then tap the check mark.",
+  "dots.i13.why": "A V standing on its head and a V would touch at a corner; the straight way is the smoother one.",
+  "dots.i14": "“We group near dots because of the law of closeness.” What is missing in this answer? Tap one. Then tap the check mark.",
+  "dots.i14.why": "The law says that we group near dots; it does not say how eye and brain do it.",
+  "dots.i15": "What do the principles claim about people? Tap one. Then tap the check mark.",
+  "dots.i15.why": "They are tendencies, found by asking many viewers.",
+  "dots.i16": "A listener cannot see the dots. Which sentence tells enough to predict the groups? Tap one. Then tap the check mark.",
+  "dots.i16.why": "Distances and looks are what the groups depend on.",
+  "dots.i17": "Which test shows that likeness, not closeness, makes the groups? Tap one. Then tap the check mark.",
+  "dots.i17.why": "Equal gaps take closeness away; if the groups are still there, the look has made them.",
+  "dots.i18": "People who read letters every day see a word in a few broken strokes; others see only strokes. What does this suggest? Tap one. Then tap the check mark.",
+  "dots.i18.why": "The strokes are the same; experience was named among the principles from early on.",
+  "dots.i19": "Two principles point the same way: near dots are also alike. What happens to the groups? Tap one. Then tap the check mark.",
+  "dots.i19.why": "Both say the same, so there is hardly any other way to see it.",
+  "dots.i20": "Which groups do closeness and likeness give together? Tap one. Then tap the check mark.",
+  "dots.i20.why": "The gaps cut the line in three, and the color links first and last.",
+  "dots.i21": "A page says: “The whole is seen before its parts.” Which case supports it best? Tap one. Then tap the check mark.",
+  "dots.i21.why": "The form comes first, and the parts get their role from it.",
+  "dots.i22": "Which change turns three pairs into two groups of three? Tap one. Then tap the check mark.",
+  "dots.i22.why": "With small gaps between the first three and the last three, one wide gap parts them.",
+  "dots.i23": "Likeness can come from many traits. Which pair of dots is alike in no trait named here? Tap one. Then tap the check mark.",
+  "dots.i23.why": "A and C are both large, B and C are both red disks; A and B differ in size, color and filling.",
+  "dots.i24": "How many groups do most people see? Tap one. Then tap the check mark.",
+  "dots.i24.why": "The two wide gaps cut the line into three parts of four dots.",
+  "dots.i25": "Which groups do most people see? Tap one. Then tap the check mark.",
+  "dots.i25.why": "All gaps are alike, so closeness cannot part anything. The look changes after every second mark.",
+  "dots.i26": "A field has five rows of five equal dots, all gaps alike. You want people to see rows, by closeness alone. What do you change? Tap one. Then tap the check mark.",
+  "dots.i26.why": "Then the dots of one row are nearer to each other than to the next row. Rings would work by likeness.",
+  "dots.i27": "Two straight lines cross like an X. The two upper arms are painted red, the two lower arms blue. Which two principles now disagree? Tap one. Then tap the check mark.",
+  "dots.i27.why": "The smooth path joins each upper arm to the lower arm across from it. Color joins the two upper arms.",
+  "dots.i28": "Three small and three large dots stand in a line, with equal gaps. Which change makes the two groups clearer by a second principle? Tap one. Then tap the check mark.",
+  "dots.i28.why": "Likeness parts them already. One wide gap in the same place adds closeness.",
+  "dots.i29": "Twenty equal birds fly as one group. What would split them into two groups for your eye? Tap one. Then tap the check mark.",
+  "dots.i29.why": "Things that move together are seen together, so two movements make two groups.",
+  "dots.i30": "What would turn this sentence into an explanation? Tap one. Then tap the check mark.",
+  "dots.i30.why": "A name and more cases describe what we see. A cause tells how it comes about."
+ }
+}

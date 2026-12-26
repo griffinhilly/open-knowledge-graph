@@ -1,0 +1,742 @@
+{
+ "topic": "figure-ground-and-visual-separation",
+ "learner": "self",
+ "understand": {
+  "means": "four means set a figure off: a difference of light and dark, an outline, free space around it, a difference of color",
+  "ratio": "the light-dark difference can be measured: contrast ratio from 1:1 (equal) to 21:1 (black and white)",
+  "rule": "the web guideline WCAG 2.2, level AA, asks for at least 4.5:1 for normal text and 3:1 for large text",
+  "values": "computed: gray 777777 on white 4.48:1, just too little for small text; pure yellow on white 1.07:1; yellow on black 19.56:1; pure red on white 4:1; red on mid green 1.28:1",
+  "color": "color alone is weak: some people do not tell red and green apart, and a gray print loses it",
+  "goal": "stand out is no aim for everything: a page needs quiet parts so that one thing can be found"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "names the one means that separates a figure from its ground"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "reads contrast ratios, predicts failures and mends pages"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "sets one figure off in four ways and tests how fast it is found"
+  },
+  "repair": {
+   "claim": "transfer",
+   "does": "mends a weak layout with the smallest changes"
+  }
+ },
+ "errors": {
+  "trusts-color-alone": {
+   "looks": "thinks a different color is enough",
+   "suggests": "may see the colors very well",
+   "next": "imagine the page printed in gray"
+  },
+  "mixes-the-means": {
+   "looks": "names another means than the one that works",
+   "suggests": "may see that it stands out, and not why",
+   "next": "ask what would have to change to make it vanish"
+  },
+  "misreads-the-ratio": {
+   "looks": "takes a small ratio for a strong contrast",
+   "suggests": "may read the number like a rank",
+   "next": "black on white has 21, equal grays have 1"
+  },
+  "bigger-is-the-cure": {
+   "looks": "answers each problem with more size",
+   "suggests": "may think of one means only",
+   "next": "keep the size and change what is around it"
+  },
+  "everything-must-shout": {
+   "looks": "makes all parts strong",
+   "suggests": "may forget that strong needs weak beside it",
+   "next": "count what should be found first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-sets-it-off",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "v": "light against dark",
+     "o": "an outline",
+     "s": "free space",
+     "c": "color alone"
+    },
+    "items": [
+     {
+      "t": "White letters on a black board.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "A dark gray coat before a pale gray wall.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "A candle flame in a dark room.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "Black crows on snow.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "A light gray button on a nearly black page.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "The dark silhouette of a tower against a bright evening sky.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "Pale stones in a bed of black soil.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "Cream-colored text on a deep brown sign.",
+      "g": "v",
+      "e": {
+       "o": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "trusts-color-alone"
+      }
+     },
+     {
+      "t": "A white cloud drawn on white paper with a thin pen line.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A gray button on the same gray, with a black line around it.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A coloring book page before it is colored.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A blue circle on the same blue, with a white ring drawn around it.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A speech balloon in a comic, white on a white page, with a black border.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A snowman on snow, drawn with one line.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A field on a paper form: white like the paper, with a thin frame.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A brown box on a brown wall in a cartoon, edged in black.",
+      "g": "o",
+      "e": {
+       "v": "mixes-the-means",
+       "s": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "One word in the middle of a page, in the same type as all other words of the book.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A single chair in an empty hall; around the walls stand many equal chairs, side by side.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "One gray dot far away from a crowd of equal gray dots.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "The last line of a poem, with three blank lines before it, printed like the rest.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A house alone in a field, while equal houses stand wall to wall in the village.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A name on a list, set apart from the other names by a wide gap, in the same type.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "One button in a corner, and ten equal buttons packed together in the other corner.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A bird that sits a yard away from a row of equal birds on a wire.",
+      "g": "s",
+      "e": {
+       "v": "mixes-the-means",
+       "o": "mixes-the-means",
+       "c": "mixes-the-means"
+      }
+     },
+     {
+      "t": "Red text on a green field; both have the same brightness.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "One orange fish among equally bright blue fish.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A pink square on a sky-blue square of the same lightness.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "On a map, two countries in green and in red, equally dark, without a border line.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A purple tile in a wall of equally dark blue tiles, laid without a gap.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "One green pencil in a tight row of red pencils of the same darkness.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "A yellow-green word in a line of light-blue words, equally pale.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     },
+     {
+      "t": "The red player in a game among green ones, all of the same brightness.",
+      "g": "c",
+      "e": {
+       "v": "trusts-color-alone",
+       "o": "mixes-the-means",
+       "s": "mixes-the-means"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-and-mend",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "measure",
+    "items": [
+     {
+      "id": "i1",
+      "a": "dark gray on white, 7 to 1",
+      "no": {
+       "light gray on white, 1.6 to 1": "misreads-the-ratio",
+       "pure red on white, 4 to 1": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "in a large title, but not in small text",
+      "no": {
+       "in small text, but not in a large title": "misreads-the-ratio",
+       "in neither": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "two equal grays",
+      "no": {
+       "black and white": "misreads-the-ratio",
+       "red and white": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "They can hardly read it.",
+      "no": {
+       "It shines and is easy to read.": "trusts-color-alone",
+       "It is as clear as black on yellow.": "trusts-color-alone"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "Not passed, for the number is not rounded.",
+      "no": {
+       "Passed, for rounding up is always allowed.": "misreads-the-ratio",
+       "Passed, for gray counts as large text.": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "people who do not tell red and green apart",
+      "no": {
+       "people who read more slowly than most others": "mixes-the-means",
+       "people who have a large screen": "bigger-is-the-cure"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Red and green dots of the same brightness show “full” and “free”.",
+      "a": "Make the free ones empty rings.",
+      "no": {
+       "Make all dots larger.": "bigger-is-the-cure",
+       "Make both of the colors stronger.": "trusts-color-alone"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a plain light field behind the text",
+      "no": {
+       "a darker and thicker black for the text": "mixes-the-means",
+       "a sharper photo": "everything-must-shout"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "Decide which one should be found first.",
+      "no": {
+       "Give all ten of them a thicker outline.": "everything-must-shout",
+       "Make all ten larger.": "bigger-is-the-cure"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "Look at a gray copy of it.",
+      "no": {
+       "Look at it from very near.": "bigger-is-the-cure",
+       "Ask which color people prefer.": "trusts-color-alone"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "movement",
+      "no": {
+       "its color": "trusts-color-alone",
+       "its outline": "mixes-the-means"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "light from the side, so that shadows mark its edge",
+      "no": {
+       "a brighter lamp from the front": "everything-must-shout",
+       "a larger cup": "bigger-is-the-cure"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "gray on gray, no line, close to others",
+      "no": {
+       "gray on gray, with a black line": "mixes-the-means",
+       "white on black, close to others": "mixes-the-means"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "It parts the word from the rest.",
+      "no": {
+       "It makes the letters darker.": "mixes-the-means",
+       "It makes the letters larger.": "bigger-is-the-cure"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "Many will miss it.",
+      "no": {
+       "Many will read it first, for it is modest.": "everything-must-shout",
+       "Nobody can misread it.": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "size, space and an outline",
+      "no": {
+       "color and brightness": "trusts-color-alone",
+       "none": "everything-must-shout"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "The text has a contrast of 3 to 1.",
+      "no": {
+       "The text looks elegant and modern.": "mixes-the-means",
+       "The text is too shy.": "mixes-the-means"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "It is allowed, but may still be hard to read.",
+      "no": {
+       "Logos are always easy to read.": "misreads-the-ratio",
+       "Nobody needs to read logos.": "everything-must-shout"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "the outline",
+      "no": {
+       "the weight": "mixes-the-means",
+       "the shadow of others": "mixes-the-means"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "a white ground",
+      "no": {
+       "a larger blue text": "bigger-is-the-cure",
+       "a purple ground": "trusts-color-alone"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "No.",
+      "no": {
+       "Yes, for large type has no limit.": "bigger-is-the-cure",
+       "Yes, for 2.9 is nearly 3.": "misreads-the-ratio"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Eleven gray leaves in a heap. One gray leaf, equal to them, lies a hand away.",
+      "a": "the single leaf",
+      "no": {
+       "the leaf in the middle of the heap": "mixes-the-means",
+       "none, since all leaves are equal": "trusts-color-alone"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "nothing of it",
+      "no": {
+       "a label that is a little paler": "mixes-the-means",
+       "a label with a soft shadow": "mixes-the-means"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "light against dark",
+      "no": {
+       "red against green, both of them strong": "trusts-color-alone",
+       "a thin line around pale letters": "mixes-the-means"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-ways-to-find-it",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "one fish among eleven others"
+     },
+     {
+      "f": "one key among eleven others"
+     },
+     {
+      "f": "one leaf among eleven others"
+     }
+    ]
+   },
+   "materials": "paper | pencil | something with a second color, if you have it",
+   "setup": "draw four frames, each with the same twelve small things: {f}",
+   "ask": "set the one off, each time by one means only: tone; outline; free space; form or color | all else stays equal | hold each frame before a viewer for one second: where is it? | alone: turn the sheet over, turn it back and note where your eye lands | which of the four would survive a gray copy? which one a blurred look with half-shut eyes? | write a rule for a sign that must work in bad light",
+   "watch": [
+    {
+     "see": "two means at once",
+     "means": "then you do not know which one worked",
+     "next": "take one away"
+    },
+    {
+     "see": "the free one is not noticed",
+     "means": "the gap is too small beside the others",
+     "next": "double it"
+    },
+    {
+     "see": "color is the fastest",
+     "means": "for those who see it",
+     "next": "add a second means for the others"
+    },
+    {
+     "see": "the fish is larger as well",
+     "means": "size sneaked in",
+     "next": "trace all twelve from one pattern"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "repair-the-page",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a notice: time and place in pale gray, a big colored picture, black small print"
+     },
+     {
+      "p": "a page with nine buttons, all red"
+     },
+     {
+      "p": "a map with roads and rivers in two equally dark colors"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw this quickly: {p}",
+   "ask": "who needs it, and what must this person find first? | say which means is missing: tone, outline, space, form | mend it with at most three changes; none of them may be “larger” | make something quieter, too | test with half-shut eyes: what is left? | write to the maker in three sentences: what was hard, why, what you changed; no word about taste",
+   "watch": [
+    {
+     "see": "each change makes something stronger",
+     "means": "nothing became quiet",
+     "next": "take tone or space away from the picture"
+    },
+    {
+     "see": "the map is mended with new colors only",
+     "means": "a gray copy would lose it again",
+     "next": "make rivers dashed or double"
+    },
+    {
+     "see": "the letter says ugly",
+     "means": "the maker cannot use that",
+     "next": "write what a reader could not find"
+    },
+    {
+     "see": "more than three changes",
+     "means": "a new design, not a repair",
+     "next": "choose the three that help the first thing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why the eye picks one side at all": "figure-ground-relationship",
+  "two readings on purpose": "figure-ground-ambiguity-and-reversal",
+  "which colors go well together": "not scored"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://en.wikipedia.org/wiki/Figure%E2%80%93ground_(perception)",
+  "computed with the WCAG formula"
+ ],
+ "lines": {
+  "means": "only one thing sets the figure off here. which one?",
+  "means.v": "one is light and the other dark; a gray print would still show it",
+  "means.o": "inside and outside are alike; only the line parts them",
+  "means.s": "nothing differs but the room around it",
+  "means.c": "both are equally bright, so a gray print would lose it",
+  "measure.i1": "the web guideline WCAG 2.2 (level AA) asks for a contrast ratio of at least 4.5 to 1 for normal text. which text passes?",
+  "measure.i1.why": "7 is more than 4.5; the other two are less",
+  "measure.i2": "for large text the guideline asks for at least 3 to 1. where is pure red on white (4 to 1) allowed by it?",
+  "measure.i2.why": "4 lies between 3 and 4.5",
+  "measure.i3": "which pair has the ratio 1 to 1?",
+  "measure.i3.why": "1 to 1 means equally bright; black and white have 21 to 1",
+  "measure.i4": "pure yellow is printed on white, and the ratio is about 1.07 to 1. what will readers say?",
+  "measure.i4.why": "yellow and white are almost equally bright; yellow on black has more than 19 to 1",
+  "measure.i5": "a gray on white has 4.48 to 1. somebody rounds it to 4.5 and says: passed. what does the guideline say?",
+  "measure.i5.why": "the computed value itself must reach 4.5",
+  "measure.i6": "on a page, wrong answers are red and right ones are green, both equally dark. who is left out?",
+  "measure.i6.why": "for them both are one color; a sign such as a check or a cross helps",
+  "measure.i7": "which change helps most here?",
+  "measure.i7.why": "ring and disk differ in form, and this works in gray as well",
+  "measure.i8": "black text lies on a photo with dark trees and a bright sky. half of it cannot be read. which change mends it without moving the text?",
+  "measure.i8.why": "the field gives the same bright ground to every letter",
+  "measure.i9": "a poster has ten things in strong contrast, all equally large. a viewer finds nothing. which step comes first?",
+  "measure.i9.why": "if all are strong, none stands out; then the others can be made quieter",
+  "measure.i10": "how can you test light-dark contrast without any tool?",
+  "measure.i10.why": "gray keeps only light and dark; what vanishes there hung on color alone",
+  "measure.i11": "a moth sits on bark of the same tone and pattern. a bird does not see it. then it walks, and the bird sees it. what set it off?",
+  "measure.i11.why": "color, tone and pattern stayed the same; only the movement was new",
+  "measure.i12": "a white cup must stand out in a photo, on white cloth. which plan keeps cup and cloth white?",
+  "measure.i12.why": "side light makes one side of the cup dark and throws a shadow; front light makes all white alike",
+  "measure.i13": "which button is hardest to find?",
+  "measure.i13.why": "all four means are missing; one of them is enough to help",
+  "measure.i14": "what does free space do for a word?",
+  "measure.i14.why": "letters and tone stay as they are; only the distance to the others grows",
+  "measure.i15": "a warning is in pale gray at the foot of a page: “Do not close this window.” what follows from its look?",
+  "measure.i15.why": "weak contrast and a place at the edge both make it hard to find",
+  "measure.i16": "ink costs money, and a flyer may use one gray only. which means are left to set off the title?",
+  "measure.i16.why": "with one gray on white, tone and color are fixed; form and place are free",
+  "measure.i17": "which sentence can be checked?",
+  "measure.i17.why": "the ratio is computed from the two colors; elegant and shy are opinions",
+  "measure.i18": "text in a logo has no contrast rule in the guideline. what does this mean?",
+  "measure.i18.why": "an exception from the rule changes nothing in the eye of the reader",
+  "measure.i19": "camouflage is the opposite of a clear figure. what does a good camouflage pattern break up?",
+  "measure.i19.why": "patches that run over the edge make it hard to see where the thing ends",
+  "measure.i20": "Pure blue text stands on black: 2.4 to 1. Which single change gives the best contrast?",
+  "measure.i20.why": "the same blue on white has more than 8 to 1; size does not change the ratio",
+  "measure.i21": "a title with 2.9 to 1 is set in large type. does it reach 3 to 1?",
+  "measure.i21.why": "large type has the lower limit of 3, and 2.9 is below it",
+  "measure.i22": "which one is found first by most people?",
+  "measure.i22.why": "free space sets it off, though it looks like the others",
+  "measure.i23": "a white label on white paper has only a thin gray line around it. the line is taken away. what is left to see?",
+  "measure.i23.why": "the outline was the only means that set it off",
+  "measure.i24": "a sign must work in fog, at night and for people who do not tell colors apart. on what should it rely?",
+  "measure.i24.why": "tone works without color; thin lines vanish first"
+ }
+}

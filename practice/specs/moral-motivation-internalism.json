@@ -1,0 +1,752 @@
+{
+ "topic": "moral-motivation-internalism",
+ "learner": "self",
+ "understand": {
+  "q": "does it belong to a sincere judgment “I ought to do this” that it moves me at least a little?",
+  "internalism": "yes: the pull is part of the judgment; whoever feels no pull at all has not really judged so; the pull can still be weak and lose",
+  "externalism": "no: one can truly judge that an act is right and feel nothing; a further thing, such as caring about doing right, brings the pull",
+  "weak will": "a pull is there and another wish wins; both sides accept that this happens",
+  "amoralist": "the made-up person at the center of the debate: says sincerely what is right and is not moved at all",
+  "best points": "for internalism: when people change their mind about what is right, their wishes usually change with it; for externalism: tired, sad or bitter people seem to know what is right and feel nothing",
+  "twin": "moral-authority-and-justification asks what makes a demand binding; this page asks what moves a person to act on it"
+ },
+ "can": {
+  "claim": {
+   "claim": "explain",
+   "does": "says whether a sentence is internalist, externalist or acceptable to both"
+  },
+  "scene": {
+   "claim": "recognize",
+   "does": "tells a missing pull, a pull that loses, and a pull that comes from somewhere else"
+  },
+  "other": {
+   "claim": "transfer",
+   "does": "finds the best reading of a case for each side"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "finds the step that fails in an argument about motivation"
+  }
+ },
+ "errors": {
+  "takes-one-side-for-the-other": {
+   "looks": "mixes up internalism and externalism",
+   "suggests": "may have turned the two names round",
+   "next": "ask: is the pull inside the judgment (internal) or added to it (external)?"
+  },
+  "misses-common-ground": {
+   "looks": "gives one side a sentence that both accept",
+   "suggests": "some sentences belong to one side only, and some fit both",
+   "next": "ask: could the other side say this too without giving up its view?"
+  },
+  "weak-for-missing": {
+   "looks": "mixes up a weak pull and no pull",
+   "suggests": "may look only at what the person did in the end",
+   "next": "look for a sign of a struggle: a sigh, a second thought, regret"
+  },
+  "pull-from-elsewhere": {
+   "looks": "overlooks where the pull comes from",
+   "suggests": "what somebody does and what moves them to it are two things",
+   "next": "ask first whether the right act is done. If it is, ask what brought the person to it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-could-say-it",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "i": "only an internalist: the pull belongs to the judgment",
+     "x": "only an externalist: judgment and pull can come apart",
+     "b": "both of them"
+    },
+    "items": [
+     {
+      "t": "To judge sincerely that I ought to help is already to be drawn to help, at least a little.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "If nothing in him stirs, he has only repeated the words. He does not really think it wrong.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "No pull at all? Then it was no moral judgment.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "A person who truly thinks “this is unfair” cannot be completely cold about it.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Being moved is part of what it means to find something right.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "The unmoved judge of right and wrong is a figure like a married bachelor: he cannot exist.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "You can test whether somebody means it: is there any pull, however faint?",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Whoever comes to believe that she should share gains a wish to share in the same moment, and this can never fail.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "“I ought to, and it leaves me entirely cold.” Such a speaker does not mean the first half.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Take away every trace of a wish, and you have taken away the judgment too.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Between a real “I must not” and some wish not to, there is a bond that cannot break.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Somebody who says “cruel” and feels nothing against it is using the word in quotation marks.",
+      "g": "i",
+      "e": {
+       "x": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "She sees quite clearly that it is wrong, and it does not touch her in the least. That can happen.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Judging is one thing. Caring is a second thing, and it may be missing.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Somebody may know every duty by heart, mean every word, and not be moved by any.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "It takes a judgment plus a wish to do right. Without that wish the judgment just lies there.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "A sincere “I ought to” can leave a person as cold as “seven is a prime number.”",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Yes, he means it. No, he feels no pull. I see no contradiction.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "The amoralist, who judges and does not care, is unusual but quite possible.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "What moves us is a desire that most people happen to have, and not the judgment by itself.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Well rested and with a clear head, a man may judge rightly what he owes and feel no pull at all.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "That most people care about doing right is a fact about people. It is not part of what “right” means.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "We can explain why judgments move us: we want to be good. Someone without that want would judge and sit still.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Moral knowledge without any moral pull is rare. It is not impossible.",
+      "g": "x",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-common-ground"
+      }
+     },
+     {
+      "t": "People often do not do what they think right.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "A person may feel the pull to help and still stay on the couch.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Many people care about doing the right thing.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Fear of being caught can also make somebody act well.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "It is hard to look into another person's heart and see what she really thinks.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Some people say “that is wrong” only to please others.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Two people can judge alike, and one of them tries much harder.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "A strong wish for something else can win against a judgment about what is right.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Someone can do the right thing and not think about right and wrong at all.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "Habits can make it easier to do what one thinks right.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "When people change their mind about what is right, their wishes often change too.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     },
+     {
+      "t": "That a duty leaves you cold does not show that you do not have it.",
+      "g": "b",
+      "e": {
+       "i": "misses-common-ground",
+       "x": "misses-common-ground"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happened-to-the-pull",
+   "can": "scene",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pull",
+    "groups": {
+     "n": "no pull is there",
+     "l": "a pull is there, but something else wins",
+     "o": "the act is done, but for another reason"
+    },
+    "items": [
+     {
+      "t": "“I ought to give the book back,” says Ada. She means it, and it leaves her as cold as a line in a phone book.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Omar agrees that he owes his cousin a call. He waits for some wish to call. Not the faintest one comes.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "“It would be right to warn them,” Lea says, and she believes it. Nothing in her stirs.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Worn out after the long trip, Jan sees that he should thank the driver. He finds in himself no wish to, and no regret.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Pia can explain without a mistake why the rule is fair. As to following it, she is wholly indifferent.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Is it wrong to skip the line? “Yes,” says Tom sincerely. Does that hold him back? “Not in the least, not even a little.”",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "In the story the count judges as others judge and calls theft wrong. That it is wrong has never once drawn him to anything.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Mia writes: “I know that I should help Ben move. I looked for a bit of willingness and found none.”",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "The robot in the novel is honest: “My judgment is that I should stop. My drive to stop is zero.”",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "“You should have said sorry.” “I should,” says Kai calmly. He is not torn, and he feels no sting.",
+      "g": "n",
+      "e": {
+       "l": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Rosa wants to keep her promise to clean up. The movie is just too good. She sighs and stays.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Emil's hand is already on the phone to call his aunt. Then the game begins, and he puts it down, not quite happily.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "“I really wanted to speak up for her,” says Noor. “But I was too scared.”",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "All evening the unreturned umbrella nags at Finn. All evening he finds the couch more comfortable.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Half of Gita is out of bed to help with the boxes. The other half is warm and wins.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Sam bites his lip, looks at the last piece that he meant to leave for his sister, and eats it.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "It bothers Hugo that he laughs along. He nearly stops. Then he laughs again.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Twice Ines begins a letter to say sorry, as she knows she should. Pride wins both times.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Paul feels uneasy as he walks past the full trash can that is his job today. He walks faster.",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "“I kept thinking that I ought to give the money back,” says Vera, “and it hurt a little each time I did not.”",
+      "g": "l",
+      "e": {
+       "n": "weak-for-missing",
+       "o": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Leo hands in the wallet. Without the reward, he says, he would not have bothered.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Because the coach is watching, Nadia picks up the cones. She would not think of it otherwise.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Ben tells the truth, since the camera has filmed it all anyway and lying would be useless.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Carla shares her notes. She wants to be voted class speaker, and that is all there is to it.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "The shop gives correct change for one reason only, says its owner: cheats lose customers.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Dan apologizes so that he may go to the party. He does not think about the person he hurt.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Every Friday Uma waters the neighbor's plants. She does it as she ties her shoes, with no thought of right or wrong.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Max returns the bike on time. He is afraid of the late fee, and of nothing else.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "The prince spares the village. A burned village pays no taxes, he explains.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     },
+     {
+      "t": "Ella helps her brother with the dishes, as she should, because then she gets to pick the film.",
+      "g": "o",
+      "e": {
+       "n": "pull-from-elsewhere",
+       "l": "pull-from-elsewhere"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-unmoved-speaker",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Nora says that eating the last piece without asking is unfair. She eats it and feels nothing.",
+      "x": "internalist: “unfair” is here only what others call it; externalist: she sees the unfairness as she sees the color of the plate, and it does not move her"
+     },
+     {
+      "p": "After a very hard week Yusuf says that he should visit his friend. He feels no wish at all to go.",
+      "x": "internalist: he would be moved if he were rested, and that is enough; or a small pull is hidden under the tiredness; externalist: he judges as he did last week, only the wish is gone"
+     },
+     {
+      "p": "A clever man in a novel says: “Yes, cheating is wrong. So what?”",
+      "x": "internalist: the “so what” shows that he only borrows the word; externalist: he knows what is wrong and does not care, and that is just what is bad about him"
+     },
+     {
+      "p": "A judge in a story knows all duties and explains them well. She never lifts a finger for one of them.",
+      "x": "internalist: she knows what people call duties, as one knows the rules of a foreign game; externalist: her knowledge is real, her care is missing"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up person: {p}",
+   "ask": "give each side its best answer, two or three sentences each | the internalist: why did this person not really judge so, or where is a hidden pull? | the externalist: how can the judgment be sincere all the same? | one way: {x} | then: what would you have to find out about the person to choose between the two?",
+   "watch": [
+    {
+     "see": "both of your answers say the same thing in other words",
+     "means": "the debate is only about a pull of exactly zero",
+     "next": "use the words “not even the faintest pull” in both"
+    },
+    {
+     "see": "you want to say that the person is just bad",
+     "means": "that may be so, and both sides can say it",
+     "next": "ask what is missing: the judgment, or the care"
+    },
+    {
+     "see": "the internalist answer adds “if he were rested” or “if he were thinking clearly”",
+     "means": "many internalists do say so; it is a milder form of the view",
+     "next": "say why this is still a tie between judgment and pull"
+    },
+    {
+     "see": "one side seems plainly right to you",
+     "means": "then its best reply is worth looking for",
+     "next": "write the one sentence that would worry you most"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-step-too-far",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "He did not help. So he does not really think that helping is right.",
+      "x": "from no act to no judgment: the pull may have been there and lost; even internalists allow that"
+     },
+     {
+      "a": "She helped. So she must have judged that it was right.",
+      "x": "she may have helped for a reward, from habit or because she likes him"
+     },
+     {
+      "a": "Externalists say that you can judge without being moved. So they say that morality does not matter.",
+      "x": "they speak about what moves people, and not about what is binding; a duty can hold for somebody whom it leaves cold"
+     },
+     {
+      "a": "Most people who find something wrong feel a pull not to do it. So internalism is true.",
+      "x": "internalism says always and by its nature; externalists also expect that most people care"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody argues: “{a}”",
+   "ask": "find the step that does not follow | say in one sentence what is missing | one way to put it: {x} | write a careful version that does follow | which side, if any, gains from the careful version?",
+   "watch": [
+    {
+     "see": "you attack the ending and not the step",
+     "means": "the ending may even be true",
+     "next": "write: “even if the first sentence is true, it could be that ...”"
+    },
+    {
+     "see": "your careful version has the word “maybe” or “often” in it",
+     "means": "that is often just what was missing",
+     "next": "check that it no longer claims more than the reason gives"
+    },
+    {
+     "see": "you find no fault",
+     "means": "read the word “so” again",
+     "next": "invent one case in which the first sentence is true and the second is false"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which side is right": "never scored",
+  "sadness and illness as proof": "only in the milder form (tired, bitter, a hard week); no illness is made a test case",
+  "where duties get their force": "moral-authority-and-justification",
+  "reasons internalism": "left out: a second debate with nearly the same name"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-motivation/",
+  "https://plato.stanford.edu/entries/moral-cognitivism/"
+ ],
+ "lines": {
+  "claim": "take internalism in its strict form: some pull always belongs to the judgment. Who could say this?",
+  "claim.i": "it ties the judgment and the pull together, so that one cannot come without the other",
+  "claim.x": "by this sentence, a sincere judge may feel no pull at all",
+  "claim.b": "both views leave room for this; it does not say whether a sincere judgment can come with no pull at all",
+  "pull": "what does the text tell about the pull?",
+  "pull.n": "the person judges what is right, and the text says that nothing in them answers",
+  "pull.l": "the text shows a sign of the pull, and another wish is stronger; this is called weakness of will",
+  "pull.o": "the person does the right thing, and what moves them is a gain, a fear or a habit"
+ }
+}

@@ -23,60 +23,95 @@ status: validated
 # Watercolor: Wet Techniques and Transparency
 
 ## Core Idea
-Watercolor's key characteristic is transparency—you layer light washes, allowing paper to shine through. Wet-on-wet (painting into wet paper) creates soft edges and luminous blends; wet-on-dry creates controlled shapes. Water control is critical: too much puddles and runs; too little yields stiff marks. Mistakes are harder to fix than in opaque media, requiring strategic planning and embrace of happy accidents.
+Watercolor is clear: light shines through it onto the paper and comes back. So the white of the paper is your lightest light. Every dry layer you add makes a place darker, never lighter. Plan the white places first, then go from pale to dark. Soft shapes go onto wet paper, and crisp ones onto dry paper.
 
 ## How It's Best Learned
-Practice wet-on-wet washes. Experiment with glazing (layering transparent washes). Learn when and how to 'lift' color by rewetting and blotting.
+1. Rule five boxes and lay clear coats over them, one box fewer each time. Let each coat dry.
+2. Look: every coat makes the place darker.
+3. Draw a small scene and mark with crosses what stays white.
+4. List the parts: wide and pale, middle, then dark and small.
+5. Paint in this order, and go round the crosses.
+6. Put a scrap of paper beside your white. Is it as bright?
+
+Work alone or with any partner. Use paint only with the AP seal and no warning on the label. Never put the brush in your mouth.
+
+Without paint, use a pencil held flat, always lightly, and no eraser.
+
+If you are stuck, ask what is the lightest thing in the picture, and keep the brush away from it.
 
 ## Common Misconceptions
-- Watercolor must be light and delicate; dark values and bold statements are equally valid.
-- Corrections are impossible; lifting, scraping, and repainting can solve many problems.
+- “White comes last, with white paint.” In clear watercolor the paper is the white. Some painters add a little opaque white.
+- “A pale layer makes a dark place lighter.” A clear layer only takes light away.
+- “Watercolor is always pale.” Much paint and little water give strong darks.
+- “If the shine is gone, it is dry.” If the paper feels cool, it is still damp.
+- “Yellow over blue is quite another color than blue over yellow.” With clear layers the order matters little. Test your own paints.
 
 ## Questions
 
 ```yaml
-- question: "A watercolorist wants to paint a sunlit white sail against a dark stormy sky. When in the painting process should they address the white sail?"
+- question: "You paint a white sail before a dark sky with clear watercolor only. When do you think about the sail?"
   type: multiple-choice
   options:
-    - "Paint the sky first, then add white paint over it to create the sail"
-    - "Plan the sail's location from the very beginning and avoid painting over that area, since the paper's white is the only source of true luminous light"
-    - "Add the sail last by scraping dried paint away with a palette knife"
-    - "The sail can be recovered at any stage by rewetting and blotting the area"
+    - "after the sky has dried"
+    - "before the first wash"
+    - "while the sky is wet"
+    - "at the very end"
   answer: 1
-  explanation: "In watercolor, the paper's white IS the lightest value. There is no white pigment that can match the luminosity of untouched paper once darker washes are applied over it. The sail must be planned — and preserved — from the first brushstroke. Option D (lifting) can lighten areas but rarely restores pristine paper. The fundamental constraint of transparency is that you can darken but not reliably lighten; planning is therefore more important in watercolor than in any opaque medium."
+  explanation: "The sail is bare paper, so the sky has to go round it from the start."
 
-- question: "A student applies a loaded dark blue wash onto paper that already has a glossy, wet wash. The blue spreads outward in an uncontrolled bloom. What caused this behavior?"
+- question: "Three clear strips of the same gray cross in one place. How does this place look?"
   type: multiple-choice
   options:
-    - "The blue pigment was too concentrated and needed more water"
-    - "The brush carried more water than the surface, so pigment flowed outward through the wetter paper toward drier areas"
-    - "The paper was too dry and could not accept additional wet paint"
-    - "The previous wash had not dried sufficiently and reactivated"
-  answer: 1
-  explanation: "Water moves from wetter to drier areas. When a brush carries more water than the surface it contacts, the excess moisture flows outward into the surrounding damp paper, carrying pigment with it and creating soft, spreading blooms. This is wet-on-wet's defining behavior. The key variable is the relative wetness of brush versus paper — controlling this ratio is the core skill of wet technique. Option D is close but doesn't capture the mechanism: it's the relative wetness differential, not reactivation, that drives the bloom."
+    - "as pale as one strip"
+    - "lighter than the paper"
+    - "darker than two strips"
+    - "exactly black"
+  answer: 2
+  explanation: "Three layers lie there, and every layer takes away some light."
 
-- question: "Watercolor mistakes are essentially permanent — once paint dries, there is no meaningful way to correct or lighten an area."
+- question: "A pale yellow wash can make a dark blue place lighter again."
   type: true-false
   answer: false
-  explanation: "Lifting (rewetting a dry area with clean water and blotting with a cloth or sponge) can meaningfully lighten passages, and scraping, salt, and masking fluid offer additional correction methods. However, corrections are harder and less reliable than in opaque media — lifting rarely returns truly pristine paper, and repeated rewetting can damage the paper surface. The practical implication is not 'corrections are impossible' but 'corrections are costly enough that planning is worth the investment.'"
+  explanation: "A clear layer takes away some light and gives none back. The place gets darker and changes its color."
 
-- question: "Because watercolor is transparent, applying a blue glaze over a dry yellow wash produces a different visual result than applying yellow over a dry blue wash — the layer order affects the final color."
+- question: "The lightest place in a clear watercolor is bare paper."
   type: true-false
   answer: true
-  explanation: "Transparency means light passes through each layer, reflects off the paper, and passes back out through all layers. The order in which transparent layers are stacked changes how they interact optically — analogous to stacking colored glass in different sequences. This is why glazing (layering transparent washes) requires deliberate sequencing, and why painters plan their layer order before painting begins rather than improvising."
+  explanation: "Every wash makes the paper a little darker, so nothing is lighter than the paper itself."
 
-- question: "Why is preserving whites one of the most critical planning decisions in watercolor, and how does this differ from working in opaque media like oil or acrylic?"
+- question: "Why do you paint from light to dark with clear watercolor?"
   type: short-answer
-  answer: "In watercolor, the white of the paper is the lightest value available — there is no white pigment that matches the luminosity of light reflecting directly off uncoated paper through transparent layers. Once an area is painted, you cannot add light back; you can only darken. In opaque media (oil, acrylic), white pigment can be painted over any dark area at any stage, so the painting can evolve freely. Watercolor's transparency forces forward planning: you must know where your lights will be before you begin and work around them throughout."
-  explanation: "This constraint is both the medium's primary challenge and its defining aesthetic quality. The glow of watercolor comes precisely from light traveling through transparent pigment and bouncing off white paper — an effect impossible to achieve with opaque media. The planning discipline that transparency demands is inseparable from the luminosity it produces."
+  answer: "A dark layer covers a pale one well, but a pale one cannot make a dark one lighter. So the pale parts go first, and white places stay free."
+  explanation: "With opaque paint you can go the other way, because it hides what lies below."
 ```
 
 ## Explainer
 
-From your work with basic watercolor techniques and wet-on-wet painting, you already know that watercolor behaves differently from opaque media — the pigment is suspended in water, and the white of the paper serves as your lightest value. Wet techniques and transparency take this further, making water itself your most important tool. The central skill is **water control**: understanding exactly how wet your paper and brush are at any given moment and predicting how pigment will behave at that moisture level.
+Hold a colored candy wrapper up to white paper, then to gray paper. The light you see comes from what lies behind. Watercolor works the same way.
 
-**Wet-on-wet** technique means applying pigment to paper that is already damp or wet. The result is soft, diffused edges where colors blend organically — the water does much of the work for you. This is ideal for skies, atmospheric backgrounds, and anywhere you want forms to merge without hard boundaries. The key variable is the relative wetness of brush versus paper. If your brush carries more water than the surface, pigment flows outward in unpredictable blooms. If the paper is wetter than the brush, pigment stays more controlled but still spreads softly. Learning to read the sheen on the paper's surface — the difference between a glossy puddle, a satin sheen, and a matte dampness — is the practical skill that governs all wet-on-wet painting.
+Watercolor is transparent, which means clear. Light goes through the paint, meets the paper and comes back. The paper is the lamp of your picture.
 
-**Wet-on-dry**, by contrast, applies paint to dry paper, producing crisp, defined edges. Most watercolor paintings use both: wet-on-wet for soft atmospheric passages and wet-on-dry for sharp details and foreground definition. **Glazing** — layering one transparent wash over a completely dry previous wash — is how you build depth and complexity. Each layer modifies the color beneath it optically, the way stacking colored glass changes the light passing through. Because watercolor is transparent, the order of your layers matters: a blue glaze over dry yellow produces a different green than yellow over blue.
+Each layer takes some light away. A layer laid over a dry one is called a glaze. It can only make a place darker, and no clear layer makes it lighter.
 
-Planning is more important in watercolor than in any other painting medium because of its transparency. You must **preserve your whites** from the start — once you paint over an area, you cannot recover the pure white of the paper without lifting. Lifting (rewetting a dry passage and blotting with a clean cloth or sponge) can lighten areas and correct mistakes, but it rarely returns you to pristine paper. This constraint is what makes watercolor simultaneously challenging and beautiful: the luminosity of light passing through transparent pigment and reflecting off white paper produces a glow that no opaque medium can match.
+So work from light to dark. Leave the white places free first. Then lay pale, wide washes, which are thin, watery layers. Darker and smaller shapes come last.
+
+Here are some numbers. Say bare paper sends back 100 parts of light, and each layer lets half through. One layer leaves 50, two leave 25, and three leave 12 and a half.
+
+The order of two clear layers hardly matters. Real paints are never quite clear, so test yours.
+
+Soft shapes go into wet paper. Crisp shapes and glazes need paper that is dry all through. If it feels cool, wait.
+
+Here is a white boat on a lake at dusk, from start to end.
+
+1. Mark the boat with a cross. It stays paper.
+2. Paint pale sky and water over all the rest. Let it dry.
+3. Add a middle gray for the far shore. Let it dry.
+4. Paint dark trees and their reflections.
+5. At the end, draw a crisp dark line under the boat.
+6. Lay a scrap of paper beside the boat. The two are equally bright.
+
+Strong darks are possible with much paint and little water.
+
+Without paint, layers of pencil or tracing paper show the same rule.
+
+If the white gets lost, you can lift a little or change the plan. You can also use opaque white, which hides what lies below. Many painters do.

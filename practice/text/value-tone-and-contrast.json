@@ -1,0 +1,217 @@
+{
+ "title": "Value and contrast at an edge",
+ "intro": "You are learning how light and dark make an edge clear or make it melt. Then you can change an edge on purpose.",
+ "errors": {
+  "looks-at-the-darkest": {
+   "means": "You may be taking dark for contrast.",
+   "next": "Subtract one value from the other."
+  },
+  "looks-at-the-lightest": {
+   "means": "You may be taking light for contrast.",
+   "next": "Work out the step between the two values."
+  },
+  "counts-one-side-only": {
+   "means": "You may be looking at one side of the edge only.",
+   "next": "Name both values, since an edge has two sides."
+  },
+  "misses-the-smallest-step": {
+   "means": "A small step may seem like nothing to you.",
+   "next": "Cover all but the two neighbors."
+  },
+  "goes-by-the-hue": {
+   "means": "The two colors may feel different enough to you.",
+   "next": "Imagine a gray copy of them."
+  },
+  "more-contrast-is-better": {
+   "means": "You may be taking more contrast for better, since strong is easy to praise.",
+   "next": "Ask what the edge is for."
+  },
+  "mixes-up-the-words": {
+   "means": "You may be mixing up two words that sound alike in use.",
+   "next": "Link them: white gives a tint, black gives a shade."
+  },
+  "says-stronger": {
+   "means": "You may be looking at the change and not at the step.",
+   "next": "Work out the step before and after."
+  },
+  "says-weaker": {
+   "means": "You may be going by what moved, not by the gap that is left.",
+   "next": "Subtract the two values both times."
+  },
+  "says-same": {
+   "means": "You may think that only the thing itself counts.",
+   "next": "Check the step again, with the background too."
+  }
+ },
+ "tasks": {
+  "where-is-the-edge": {
+   "title": "Where is the edge?",
+   "about": "This checks that you can work out where an edge is strong and where it gets lost."
+  },
+  "stronger-weaker-or-the-same": {
+   "title": "Stronger, weaker or the same?",
+   "about": "This checks that you can tell what a change does to an edge."
+  },
+  "lost-and-found": {
+   "title": "Lost and found",
+   "materials": "paper, a pencil, blunt scissors",
+   "setup": "Cut {s} as large as your palm out of paper. Shade it an even middle gray.",
+   "say": "On another sheet, make five broad stripes from white to nearly black, side by side. Lay the shape across them. Draw a map of its edge: a thick line where it is clear and a thin one where it is weak. Leave a gap where it is lost. Shift the shape by one stripe: where is the gap now? Make the shape one step darker. Which way does the gap move, and why? Write one sentence with the word “step”.",
+   "watch": [
+    {
+     "see": "If the gap never comes:",
+     "means": "No stripe equals the shape.",
+     "next": "Shade one stripe until it does."
+    },
+    {
+     "see": "If the pencil shines and seems lighter:",
+     "means": "Graphite reflects light at some angles.",
+     "next": "Turn the sheet away from the lamp."
+    },
+    {
+     "see": "If you can still see the edge in the gap:",
+     "means": "A cut edge throws a small shadow.",
+     "next": "Press it flat, or draw the shape instead."
+    },
+    {
+     "see": "When you follow the whole outline by heart:",
+     "means": "You know the shape, so your eye fills it in.",
+     "next": "Look at one finger-wide piece only."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand."
+  },
+  "a-drawing-without-lines": {
+   "title": "A drawing without lines",
+   "materials": "paper, a soft or ordinary pencil, an eraser; {t}; a window or a lamp on one side",
+   "setup": "Draw {t} without any outline.",
+   "say": "First look: where is it lighter than what lies behind it, and where darker? Shade the background only where the thing is light. Shade the thing only where the background is light. Leave at least one edge lost on purpose. Step back two meters: can you still tell what it is? In two places, write the step you made as two numbers from 1 (white) to 9 (black).",
+   "watch": [
+    {
+     "see": "If a thin outline sneaks in:",
+     "means": "That is a habit, because your hand wants to be sure.",
+     "next": "Widen it into the darker side."
+    },
+    {
+     "see": "If all your edges are equally strong:",
+     "means": "Then none of them leads the eye.",
+     "next": "Soften two of them."
+    },
+    {
+     "see": "If the light side vanishes on white paper:",
+     "means": "Light needs dark behind it.",
+     "next": "Shade the ground there."
+    },
+    {
+     "see": "When a lost edge makes the thing hard to read:",
+     "means": "Perhaps too many edges are lost.",
+     "next": "Bring one back."
+    }
+   ],
+   "safety": "Never look into the lamp."
+  }
+ },
+ "lines": {
+  "edge.i1": "Where does its edge nearly vanish? Tap one. Then tap the check mark.",
+  "edge.i1.why": "The steps are 6 − 3 = 3, 3 − 2 = 1, 7 − 3 = 4. You want the smallest one.",
+  "edge.i2": "Against which place does it stand out most? Tap one. Then tap the check mark.",
+  "edge.i2.why": "Work them out: 7 − 5 = 2, 8 − 7 = 1, 7 − 3 = 4. Pick the largest result.",
+  "edge.i3": "Against which place is it hardest to see? Tap one. Then tap the check mark.",
+  "edge.i3.why": "Compare the steps: 5 − 2 = 3, 9 − 5 = 4, 5 − 4 = 1. The smallest one answers it.",
+  "edge.i4": "Which neighbor gives the clearest edge? Tap one. Then tap the check mark.",
+  "edge.i4.why": "9 − 2 = 7, 4 − 2 = 2, 5 − 2 = 3. The largest step marks the spot.",
+  "edge.i5": "Which neighbor lets the edge melt away? Tap one. Then tap the check mark.",
+  "edge.i5.why": "The steps are 5 − 4 = 1, 5 − 1 = 4, 8 − 5 = 3. You want the smallest one.",
+  "edge.i6": "Where do you see its outline best? Tap one. Then tap the check mark.",
+  "edge.i6.why": "Work them out: 6 − 1 = 5, 8 − 6 = 2, 6 − 5 = 1. Pick the largest result.",
+  "edge.i7": "Where would you lose its outline? Tap one. Then tap the check mark.",
+  "edge.i7.why": "Compare the steps: 8 − 4 = 4, 5 − 4 = 1, 9 − 4 = 5. The smallest one answers it.",
+  "edge.i8": "Which edge of it is clearest? Tap one. Then tap the check mark.",
+  "edge.i8.why": "7 − 2 = 5, 9 − 7 = 2, 8 − 7 = 1. The largest step marks the spot.",
+  "edge.i9": "Which edge of it is weakest? Tap one. Then tap the check mark.",
+  "edge.i9.why": "The steps are 6 − 2 = 4, 8 − 2 = 6, 3 − 2 = 1. You want the smallest one.",
+  "edge.i10": "Where is its edge strongest? Tap one. Then tap the check mark.",
+  "edge.i10.why": "Work them out: 5 − 3 = 2, 9 − 5 = 4, 6 − 5 = 1. Pick the largest result.",
+  "edge.i11": "Where does its edge nearly vanish? Tap one. Then tap the check mark.",
+  "edge.i11.why": "Compare the steps: 8 − 5 = 3, 6 − 5 = 1, 5 − 1 = 4. The smallest one answers it.",
+  "edge.i12": "Against which place does it stand out most? Tap one. Then tap the check mark.",
+  "edge.i12.why": "9 − 7 = 2, 7 − 1 = 6, 7 − 3 = 4. The largest step marks the spot.",
+  "edge.i13": "Against which place is it hardest to see? Tap one. Then tap the check mark.",
+  "edge.i13.why": "The steps are 6 − 5 = 1, 6 − 1 = 5, 9 − 6 = 3. You want the smallest one.",
+  "edge.i14": "Which neighbor gives the clearest edge? Tap one. Then tap the check mark.",
+  "edge.i14.why": "Work them out: 6 − 5 = 1, 6 − 2 = 4, 8 − 6 = 2. Pick the largest result.",
+  "edge.i15": "Which neighbor lets the edge melt away? Tap one. Then tap the check mark.",
+  "edge.i15.why": "Compare the steps: 2 − 1 = 1, 8 − 2 = 6, 6 − 2 = 4. The smallest one answers it.",
+  "edge.i16": "Where do you see its outline best? Tap one. Then tap the check mark.",
+  "edge.i16.why": "6 − 2 = 4, 3 − 2 = 1, 9 − 2 = 7. The largest step marks the spot.",
+  "edge.i17": "Where would you lose its outline? Tap one. Then tap the check mark.",
+  "edge.i17.why": "The steps are 7 − 3 = 4, 6 − 3 = 3, 4 − 3 = 1. You want the smallest one.",
+  "edge.i18": "Which edge of it is clearest? Tap one. Then tap the check mark.",
+  "edge.i18.why": "Work them out: 8 − 4 = 4, 8 − 6 = 2, 8 − 1 = 7. Pick the largest result.",
+  "edge.i19": "Is this a strong contrast, since both are dark? Tap one. Then tap the check mark.",
+  "edge.i19.why": "Contrast is the step between two values, not how dark they are.",
+  "edge.i20": "What happens to the edge of the hill? Tap one. Then tap the check mark.",
+  "edge.i20.why": "Both sides are light, so the step is small.",
+  "edge.i21": "Why can you see both sides of the jug? Tap one. Then tap the check mark.",
+  "edge.i21.why": "Light against middle on one side, dark against middle on the other.",
+  "edge.i22": "Which side of the jug gets lost? Tap one. Then tap the check mark.",
+  "edge.i22.why": "Dark meets equally dark there. The light side stands out clearly.",
+  "edge.i23": "Which ground do you choose? Tap one. Then tap the check mark.",
+  "edge.i23.why": "An edge melts when the two values meet.",
+  "edge.i24": "You make a gray copy. What do you see of the letters? Tap one. Then tap the check mark.",
+  "edge.i24.why": "The gray copy keeps only the value, and it is equal.",
+  "edge.i25": "What do you do? Tap one. Then tap the check mark.",
+  "edge.i25.why": "Both uses stand in good books.",
+  "edge.i26": "What is the word for a color with white in it? Tap one. Then tap the check mark.",
+  "edge.i26.why": "White gives a tint, black gives a shade.",
+  "edge.i27": "What is the word for a color with black in it? Tap one. Then tap the check mark.",
+  "edge.i27.why": "Black gives a shade, white gives a tint.",
+  "edge.i28": "Why may the face be hard to find, though the page is full of contrast? Tap one. Then tap the check mark.",
+  "edge.i28.why": "A strong edge leads the eye only when the others are quiet.",
+  "edge.i29": "How should neighboring patches differ? Tap one. Then tap the check mark.",
+  "edge.i29.why": "Small steps look like a curve, a large step looks like an edge.",
+  "edge.i30": "What are two ways to do it? Tap one. Then tap the check mark.",
+  "edge.i30.why": "Only the step between the two counts. If both move together, it stays zero.",
+  "edge.i31": "You want them clearly apart, but may change only one. Which change does most? Tap one. Then tap the check mark.",
+  "edge.i31.why": "Then the step is 4. With the others it is 1 or 2.",
+  "edge.i32": "What happens to the glow of the moon? Tap one. Then tap the check mark.",
+  "edge.i32.why": "The step has gone from 7 to 4.",
+  "change": "1 is white and 9 is black. What happens to the edge between the two? Tap one. Then tap the check mark.",
+  "change.s": "It gets stronger.",
+  "change.w": "It gets weaker.",
+  "change.e": "It stays as strong.",
+  "change.w1": "Before the change the step was 2; after it, 7.",
+  "change.w2": "Subtract both times: 1 before, 3 after.",
+  "change.w3": "The two values were 2 apart. Now they are 6 apart.",
+  "change.w4": "First a step of 6, then a step of 8.",
+  "change.w5": "Count the step again: it goes from 1 to 3.",
+  "change.w6": "The step was 4 and is now 7.",
+  "change.w7": "Before the change the step was 1; after it, 4.",
+  "change.w8": "Subtract both times: 2 before, 4 after.",
+  "change.w9": "The two values were 1 apart. Now they are 3 apart.",
+  "change.w10": "First a step of 2, then a step of 5.",
+  "change.w11": "Count the step again: it goes from 1 to 3.",
+  "change.w12": "The step was 4 and is now 1.",
+  "change.w13": "Before the change the step was 5; after it, 1.",
+  "change.w14": "Subtract both times: 3 before, 1 after.",
+  "change.w15": "The two values were 5 apart. Now they are 2 apart.",
+  "change.w16": "First a step of 4, then a step of 1.",
+  "change.w17": "Count the step again: it goes from 6 to 1.",
+  "change.w18": "The step was 5 and is now 1.",
+  "change.w19": "Before the change the step was 5; after it, 3.",
+  "change.w20": "Subtract both times: 7 before, 3 after.",
+  "change.w21": "The two values were 3 apart. Now they are 1 apart.",
+  "change.w22": "First a step of 3, then a step of 1.",
+  "change.w23": "Subtract before and after: you get 4 each time.",
+  "change.w24": "First a step of 2, and then 2 again.",
+  "change.w25": "The step was 2 and is still 2.",
+  "change.w26": "Both times the values are 1 apart.",
+  "change.w27": "The step stays at 2.",
+  "change.w28": "Subtract before and after: you get 1 each time.",
+  "change.w29": "First a step of 3, and then 3 again.",
+  "change.w30": "The step was 1 and is still 1.",
+  "change.w31": "Both times the values are 3 apart.",
+  "change.w32": "The step stays at 1.",
+  "change.w33": "Subtract before and after: you get 2 each time."
+ }
+}

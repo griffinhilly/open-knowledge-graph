@@ -1,0 +1,126 @@
+{
+ "title": "Body image",
+ "intro": "You are learning how pictures and remarks can change the way you see your body. Every body deserves respect.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "mixes-the-tricks": {
+   "means": "You mixed up what was changed, what was picked out and what is sold. All three often happen together.",
+   "next": "Ask whether the picture was changed, picked out, or used to sell."
+  },
+  "takes-praise-for-harmless": {
+   "means": "You missed that this gives a body a grade. Praise can be a grade too.",
+   "next": "Ask if somebody is being given a grade for their looks."
+  },
+  "takes-care-for-a-mark": {
+   "means": "You took care for the body for a judgment about looks. Many ads mix the two.",
+   "next": "Ask if it is about how it feels, or how it looks."
+  }
+ },
+ "tasks": {
+  "changed-chosen-or-selling": {
+   "title": "Changed, picked, or selling?",
+   "about": "This checks that you can tell what was done to a picture and why it is shown."
+  },
+  "mark-notice-or-care": {
+   "title": "Mark, notice, or care?",
+   "about": "This checks that you can tell a grade for a body from plain noticing and from care."
+  },
+  "behind-the-picture": {
+   "title": "Behind the picture",
+   "materials": "paper and pencil",
+   "setup": "An invented picture:\n{p}",
+   "say": "Write five questions to the picture: who, how, how many tries, what is missing, and who gains.\nSome questions:\n{h}\nWrite the scene one minute before the photo, and one minute after.\nWhat would you change to tell the opposite with the same people?\nLast, such pictures work even on people who know the tricks. Why, do you think?",
+   "watch": [
+    {
+     "see": "If you found something that is missing.",
+     "means": "What you do not see is the strongest trick.",
+     "next": "Look for it in a school book as well."
+    },
+    {
+     "see": "If you say “I know that it is fake, and still I feel worse.”",
+     "means": "That happens to very many people, and knowing alone may not protect.",
+     "next": "Look at it less. In one small trial, that helped after three weeks."
+    },
+    {
+     "see": "If you started to compare yourself.",
+     "means": "That comes by itself.",
+     "next": "Put it away, and look at something that has nothing to do with looks."
+    },
+    {
+     "see": "If thoughts about your body or food take up much of the day, or you eat in secret, hardly eat, or feel you must make up for eating.",
+     "means": "It may be an illness, and it can be treated. You are not to blame, and it can hit anybody, also somebody who does not look ill.",
+     "next": "Tell a grown-up you trust and ask a doctor this week.\nIf you are faint or very weak, or your heart races or beats unevenly, call 911 or go to the emergency room now.\nIf it is too much to bear, call or text 988 in the US, day or night."
+    }
+   ],
+   "safety": "Use only invented pictures. Nobody photographs, measures or compares a body.",
+   "values": {
+    "who took it? what was tried before? why is the label so easy to read?": "Who took it? What was tried before? Why is the label so easy to read?",
+    "who holds the camera? what is missing: dishes, waiting, a bad mood?": "Who holds the camera? What is missing: dishes, waiting, a bad mood?",
+    "same light? same expression? same time of day? who earns by it?": "Same light? Same expression? Same time of day? Who earns by it?",
+    "who was asked, and who was not? what is it supposed to say?": "Who was asked, and who was not? What is it supposed to say?"
+   }
+  },
+  "an-answer-to-a-remark": {
+   "title": "Answer a remark",
+   "materials": "paper and pencil",
+   "setup": "An invented remark:\n{r}",
+   "say": "What does the remark claim, without saying it?\nWrite three answers: one short, one with humor that hurts nobody, and one without words.\nSome answers:\n{a}\nWhich one could a tired person still manage?\nWhat could somebody say who sits beside them?\nLast, write a sentence of praise that has nothing to do with looks.",
+   "watch": [
+    {
+     "see": "If your answer ends the matter and hurts nobody.",
+     "means": "Short is mostly enough.",
+     "next": "Find one for somebody who overhears it."
+    },
+    {
+     "see": "If your answer strikes back at the other one’s body.",
+     "means": "It feels good for a moment, and it passes the hurt on.",
+     "next": "Aim at the remark, not at the body."
+    },
+    {
+     "see": "If you say “In our family they always talk like that.”",
+     "means": "Many families do, and it can hurt all the same.",
+     "next": "Choose one person to whom you can say: “Please stop that.”"
+    },
+    {
+     "see": "If such remarks come again and again.",
+     "means": "That is not your fault, and you need not get used to it.",
+     "next": "Tell a grown-up you trust. If the first does not help, tell the next."
+    },
+    {
+     "see": "If somebody talks about your body in a sexual way, or touches it.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The remarks are invented. Nobody says anything about the body of anybody present.",
+   "values": {
+    "“Quite sure. How is your garden?” – or a cousin says: “Please do not talk about her body.”": "“Quite sure. How is your garden?”\nOr a cousin says: “Please do not talk about her body.”",
+    "“And you talk like a poster. Pass the ball.” – or simply go; the coach should know if it goes on": "“And you talk like a poster. Pass the ball.”\nOr simply go. The coach should know if it goes on.",
+    "“I like having you here. Shall we take none today?” – not: “No, you are pretty!”, since that is a mark as well": "“I like having you here. Shall we take none today?”\nNot “No, you are pretty!”, since that is a mark as well.",
+    "“That is a story for people I know.” – nobody owes anybody an explanation": "“That is a story for people I know.”\nNobody owes anybody an explanation.",
+    "do not pass it on; write to the classmate: “That was mean”; show it to a grown-up": "Do not pass it on. Write to the classmate: “That was mean.” Show it to a grown-up."
+   }
+  }
+ },
+ "lines": {
+  "picture": "This invented picture is online or on a poster. What is told about it? Tap one. Then tap the check mark.",
+  "picture.e": "Light, pose, a filter or a program made it look different from the moment itself.",
+  "picture.c": "The picture may be real, but it is one of many, and you do not see the rest.",
+  "picture.s": "Somebody earns by it. That is a reason to make people feel that something is missing.",
+  "picture.w1": "Somebody earns by it. That is a reason to make people feel that something is missing. Such powders are often not checked, so ask a doctor before you take anything like that.",
+  "voice": "This invented sentence is about a body. What does it do? Tap one. Then tap the check mark.",
+  "voice.j": "It says that a body looks good or bad, right or wrong, as if there were a grade for it.",
+  "voice.n": "It tells what is there, and leaves it at that.",
+  "voice.c": "It is about what does the body good, whatever it looks like.",
+  "voice.w1": "It says that a body looks good or bad, right or wrong, as if there were a grade for it. Many people think such things, but you need not believe every thought.",
+  "voice.w2": "It is meant as praise, but it says that the body was wrong before. That is a grade, and the change may come from an illness."
+ }
+}

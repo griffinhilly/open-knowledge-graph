@@ -1,0 +1,202 @@
+{
+ "title": "Resting meat",
+ "intro": "You are learning how heat keeps moving after meat leaves the stove, and why the safe number must show first.",
+ "errors": {
+  "counts-on-the-rise": {
+   "means": "You may think that the rise makes meat safe.",
+   "next": "Cross out the rise and read the number on the heat alone."
+  },
+  "forgets-the-rest": {
+   "means": "You may take the rest for a matter of taste only.",
+   "next": "Say the rule in two parts: the number, then 3 minutes."
+  },
+  "wrong-kind": {
+   "means": "You may have mixed up whole cuts, ground meat and poultry.",
+   "next": "Ask first: is it a bird, ground, or one whole piece?"
+  },
+  "juice-is-the-only-reason": {
+   "means": "The juice story is the one told most often.",
+   "next": "Ask yourself: what happens to the heat in these minutes?"
+  },
+  "treats-all-sizes-alike": {
+   "means": "One number is easy to remember for every piece.",
+   "next": "Ask yourself: how much hot outside is there around the middle?"
+  },
+  "sees-a-look-as-proof": {
+   "means": "A look is quicker than a thermometer.",
+   "next": "Ask yourself: which number was read, and when?"
+  },
+  "number-slip": {
+   "means": "A number may have slipped in the sum.",
+   "next": "Write the later number on top, then subtract."
+  }
+ },
+ "tasks": {
+  "on-rest-or-serve": {
+   "title": "On, rest or serve?",
+   "about": "This checks that you can say what the grown-up does next from the kind, the number and the minutes."
+  },
+  "read-the-minutes": {
+   "title": "Read the minutes",
+   "about": "This checks that you can explain what happens to heat and juice while meat rests."
+  },
+  "read-the-table": {
+   "title": "Read the table",
+   "materials": "Squared paper and a pencil",
+   "setup": "The notes of a cook for this meat:\n{meat}\n{tab}",
+   "say": "Draw the line, with minutes along and degrees up.\nMark the number that counts for safety.\nMark the hottest moment.\nWrite two sentences: is it safe, and why?\nCompare with this answer:\n{key}\nWhat would a piece twice as thick do?",
+   "watch": [
+    {
+     "see": "If you marked the highest number as the safe one:",
+     "means": "That is the common trap.",
+     "next": "Cover everything after minute 0 and judge again."
+    },
+    {
+     "see": "If you used 145°F for every kind of meat:",
+     "means": "It is only for whole cuts.",
+     "next": "Write bird, ground, whole and one number beside each."
+    },
+    {
+     "see": "If your line goes up and then down:",
+     "means": "You have seen the whole story: heat moves in, then the piece cools.",
+     "next": "Say where the heat went after the top."
+    },
+    {
+     "see": "If you said nothing about the 3 minutes:",
+     "means": "For whole cuts they belong to the rule.",
+     "next": "Add a mark at minute 3."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "beef roast": "Beef roast.",
+    "on the heat 151°F; after 5 min 156; after 10 min 158; after 20 min 155": "On the heat 151°F.\nAfter 5 min 156.\nAfter 10 min 158.\nAfter 20 min 155.",
+    "151°F on the heat is above 145°F, and the rest was longer than 3 minutes: safe; the top was about 158°F": "151°F on the heat is above 145°F, and the rest was longer than 3 minutes: safe.\nThe top was about 158°F.",
+    "chicken breast": "Chicken breast.",
+    "on the heat 161°F; after 5 min 163; after 10 min 163": "On the heat 161°F.\nAfter 5 min 163.\nAfter 10 min 163.",
+    "not safe: poultry needs 165°F on the heat, and the rise stopped at 163°F; back on the heat": "Not safe: poultry needs 165°F on the heat, and the rise stopped at 163°F.\nBack on the heat.",
+    "pork chop, thin": "Pork chop, thin.",
+    "on the heat 146°F; after 3 min 147; after 6 min 143": "On the heat 146°F.\nAfter 3 min 147.\nAfter 6 min 143.",
+    "safe after the 3 minutes; the rise was one degree, since a thin piece cools soon": "Safe after the 3 minutes.\nThe rise was one degree, since a thin piece cools soon.",
+    "leg of lamb": "Leg of lamb.",
+    "on the heat 142°F; after 10 min 149; after 20 min 150": "On the heat 142°F.\nAfter 10 min 149.\nAfter 20 min 150.",
+    "not by the rule: 142°F on the heat is below 145°F, though it climbed later; back on the heat until 145°F, then 3 minutes": "Not by the rule: 142°F on the heat is below 145°F, though it climbed later.\nBack on the heat until 145°F, then 3 minutes."
+   }
+  },
+  "a-fair-test": {
+   "title": "A fair test",
+   "materials": "Paper and a pencil",
+   "setup": "The claim:\n{claim}",
+   "say": "Plan a test that a grown-up could cook one day.\nWhat is changed:\n{vary}\nList what must stay the same: kind, weight, oven and number on the heat.\nWhat is measured, and with what?\nHow many pieces, and why not one of each?\nWrite which result would prove the claim wrong.",
+   "watch": [
+    {
+     "see": "If two things change at once:",
+     "means": "You cannot tell which one did it.",
+     "next": "Cross out one of them."
+    },
+    {
+     "see": "If you planned one piece of each:",
+     "means": "One piece can be odd.",
+     "next": "Plan three of each and compare the middle one."
+    },
+    {
+     "see": "If you named a result that would prove the claim wrong:",
+     "means": "That is the heart of a test.",
+     "next": "Give your plan to a partner who believes the claim."
+    },
+    {
+     "see": "If your pieces stop below the safe number:",
+     "means": "Then nobody could eat them.",
+     "next": "Write the safe number on top of the plan."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "“A rested roast loses less juice on the board.”": "“A rested roast loses less juice on the board.”",
+    "minutes of rest: 0, 10, 20": "Minutes of rest: 0, 10, 20.",
+    "“Foil makes the crust soft.”": "“Foil makes the crust soft.”",
+    "cover: none, loose, tight": "Cover: none, loose, tight.",
+    "“A thick piece rises more than a thin one.”": "“A thick piece rises more than a thin one.”",
+    "thickness: 1 inch, 3 inches": "Thickness: 1 inch, 3 inches.",
+    "“A roast on a cold plate rises less.”": "“A roast on a cold plate rises less.”",
+    "plate: cold, warm": "Plate: cold, warm."
+   }
+  }
+ },
+ "lines": {
+  "next": "The number was read in the thickest part, on the heat; what does the grown-up do next? Tap one. Then tap the check mark.",
+  "next.h": "The number on the heat is below the safe one, and a later rise does not count.",
+  "next.r": "A whole cut has reached 145°F (63°C); now the 3 minutes belong to the rule.",
+  "next.s": "The safe number was read on the heat, and no more waiting is needed for safety.",
+  "next.w1": "Poultry must show 165°F (74°C) on the heat; the five degrees are only a hope.",
+  "next.w2": "Ground beef needs 160°F (71°C).",
+  "next.w3": "The lowest reading counts, and poultry needs 165°F (74°C).",
+  "next.w4": "Ground poultry is poultry: 165°F (74°C).",
+  "next.w5": "Sausage is ground meat: 160°F (71°C).",
+  "next.w6": "Duck is poultry: 165°F (74°C).",
+  "next.w7": "Kofta is ground meat: 160°F (71°C); 145°F is for whole cuts.",
+  "next.w8": "Raw ham is a whole cut of pork.",
+  "next.w9": "Treated like beef: a whole cut.",
+  "next.w10": "165°F (74°C) is reached; the color of the juice shows nothing.",
+  "min.i1": "Where did the heat come from? Tap one. Then tap the check mark.",
+  "min.i1.why": "The outside is hotter than the middle, and heat moves toward the cooler place.",
+  "min.i2": "Which middle rises more? Tap one. Then tap the check mark.",
+  "min.i2.why": "A big piece holds more heat in its outer part; a thin one cools at once.",
+  "min.i3": "When was it hottest? Tap one. Then tap the check mark.",
+  "min.i3.why": "The number climbs, stands still and then falls as the piece cools.",
+  "min.i4": "Is that allowed? Tap one. Then tap the check mark.",
+  "min.i4.why": "Early is fine only when the number on the heat is already safe; then come the 3 minutes.",
+  "min.i5": "What is wrong? Tap one. Then tap the check mark.",
+  "min.i5.why": "In a thin breast the rise can be very small, and nobody has measured it.",
+  "min.i6": "What do tests say? Tap one. Then tap the check mark.",
+  "min.i6.why": "In one kitchen test a pork roast rested for 10 minutes lost 4 tablespoons and one cut at once lost 10; other testers doubt that it tastes juicier.",
+  "min.i7": "Why is the test unfair? Tap one. Then tap the check mark.",
+  "min.i7.why": "Hotter meat loses more juice before the rest even begins.",
+  "min.i8": "What happens to the crust? Tap one. Then tap the check mark.",
+  "min.i8.why": "The steam cannot get out; a loose tent or no cover keeps it crisper.",
+  "min.i9": "Where is the mistake? Tap one. Then tap the check mark.",
+  "min.i9.why": "Minutes of rest are fine. After 2 hours in the warm it is no longer safe, 1 hour if it is hotter than 90°F.",
+  "min.i10": "What does the cook say? Tap one. Then tap the check mark.",
+  "min.i10.why": "For whole cuts the rest is part of the safety rule.",
+  "min.i11": "What is the trouble? Tap one. Then tap the check mark.",
+  "min.i11.why": "Cooked meat goes on a clean plate or board.",
+  "min.i12": "What does it show? Tap one. Then tap the check mark.",
+  "min.i12.why": "That is why the number has to be there before the rise.",
+  "min.i13": "What follows? Tap one. Then tap the check mark.",
+  "min.i13.why": "Most risky meals go well; the rule is for the one that would not.",
+  "min.i14": "Does she know that it is safe? Tap one. Then tap the check mark.",
+  "min.i14.why": "The rule asks for 145°F on the heat; she writes it down next time.",
+  "min.i15": "Is that resting? Tap one. Then tap the check mark.",
+  "min.i15.why": "A pan stays hot for minutes; for a rest the meat goes on a clean board.",
+  "min.i16": "What is a clever plan? Tap one. Then tap the check mark.",
+  "min.i16.why": "The pause of one dish is the time of another.",
+  "min.i17": "What does the clock do? Tap one. Then tap the check mark.",
+  "min.i17.why": "The rise stops after some minutes, and then everything cools.",
+  "min.i18": "Which number does the cook trust? Tap one. Then tap the check mark.",
+  "min.i18.why": "Bone misleads. The tip belongs in the thickest part, so the roast stays on until 145°F (63°C) shows there.",
+  "min.i19": "Does it need the 3 minutes? Tap one. Then tap the check mark.",
+  "min.i19.why": "The rule is about germs on beef, pork, veal and lamb.",
+  "min.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "min.i20.why": "The pan hisses because juice still comes out; browning is for flavor.",
+  "min.i21": "How long must it rest for safety? Tap one. Then tap the check mark.",
+  "min.i21.why": "At 160°F (71°C) ground beef is safe without a waiting time.",
+  "min.i22": "What happens to the middle? Tap one. Then tap the check mark.",
+  "min.i22.why": "The hot walls go on giving heat.",
+  "min.i23": "What does the cook do? Tap one. Then tap the check mark.",
+  "min.i23.why": "Near is not there; the pan stays on until the number shows.",
+  "min.i24": "Which guess fits a 3-inch roast? Tap one. Then tap the check mark.",
+  "min.i24.why": "It lies between the two; it is still a guess and never counts for safety.",
+  "min.i25": "When may it be cut? Tap one. Then tap the check mark.",
+  "min.i25.why": "For whole cuts, 145°F (63°C) and 3 minutes of rest go together.",
+  "min.i26": "By how much did it climb? Tap one. Then tap the check mark.",
+  "min.i26.why": "156 − 148 = 8.",
+  "min.i27": "Which one is done? Tap one. Then tap the check mark.",
+  "min.i27.why": "Ground beef needs 160°F (71°C), all poultry 165°F (74°C).",
+  "min.i28": "Which one cools faster? Tap one. Then tap the check mark.",
+  "min.i28.why": "Metal and moving air carry heat away. So the climb on the plate can be small.",
+  "min.i29": "What is the reason? Tap one. Then tap the check mark.",
+  "min.i29.why": "A thin piece gives its bit of heat to the air at once.",
+  "min.i30": "Which one goes into the safety note? Tap one. Then tap the check mark.",
+  "min.i30.why": "The climb is a guess that changes from piece to piece. The rule counts on what was read on the heat."
+ }
+}

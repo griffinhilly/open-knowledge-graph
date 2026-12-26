@@ -1,0 +1,189 @@
+{
+ "title": "Frying in hot oil",
+ "intro": "You are learning what hot oil, water and heat do, why frying is a grown-up’s work and what to do in a fire.",
+ "errors": {
+  "water-on-oil": {
+   "means": "Water puts out other fires, so it may seem right here too.",
+   "next": "Say what water does below hot oil: it turns to steam at once and throws the oil out."
+  },
+  "carries-or-fights": {
+   "means": "You may want to save the kitchen.",
+   "next": "Ask yourself: who gets out, and who calls?"
+  },
+  "grease-misread": {
+   "means": "You may have mixed up what makes food greasy with what is safe or dangerous.",
+   "next": "Ask yourself: can it burn someone, or only spoil the food?"
+  },
+  "young-hands": {
+   "means": "You may have judged wrong who can be near the hot oil, or what puts them at risk.",
+   "next": "Ask yourself: who is near the oil? Everybody else stays 3 feet (1 meter) away."
+  },
+  "heat-guess": {
+   "means": "Cooks on videos judge heat by eye.",
+   "next": "Ask yourself: what does the oil thermometer say?"
+  },
+  "end-forgotten": {
+   "means": "You may have looked past a danger in the plan, such as oil that is left or too full.",
+   "next": "Ask yourself: what can this hot oil do now, and in an hour?"
+  },
+  "burn-home-cure": {
+   "means": "Butter, oil and ice are old home cures, so they may seem right.",
+   "next": "Say it to yourself: cool running water, 20 minutes, and shout for a grown-up."
+  }
+ },
+ "tasks": {
+  "stop-or-go": {
+   "title": "Stop or go?",
+   "about": "This checks that you can judge a grown-up’s frying plan."
+  },
+  "oil-and-steam": {
+   "title": "Oil and steam",
+   "about": "This checks that you can explain what oil, water and heat do, and what people do."
+  },
+  "three-foot-plan": {
+   "title": "Three foot plan",
+   "materials": "Paper and a pencil",
+   "setup": "The evening:\n{eve}",
+   "say": "Draw the room from above, with a circle of 3 feet (1 meter) or more around the oil.\nWrite what is ready before the burner goes on: lid, thermometer, dry food and long spoon.\nWrite the three sentences everyone must know in case of fire.\nWould an oven, a shop or another dish be wiser?\nCompare with this answer:\n{key}\nWhat is your job, outside the circle?",
+   "watch": [
+    {
+     "see": "If water stands in your plan:",
+     "means": "Water and burning oil make a ball of fire.",
+     "next": "Cross it out and write lid."
+    },
+    {
+     "see": "If a young person stands inside the circle:",
+     "means": "Oil can splash or tip.",
+     "next": "Move them to the table."
+    },
+    {
+     "see": "If your three sentences say out, shout, call:",
+     "means": "That is right.",
+     "next": "Say them aloud: get out, shout for a grown-up, 911 from outside."
+    },
+    {
+     "see": "If your plan ends with dinner:",
+     "means": "The oil is still hot.",
+     "next": "Add who stays near it, and when it is cold."
+    }
+   ],
+   "safety": "Paper only: no stove, no oil. Frying stays a grown-up’s work.",
+   "values": {
+    "pakora for eight in a small kitchen, a toddler and a dog in the house": "Pakora for eight in a small kitchen, a toddler and a dog in the house.",
+    "door gate; toddler with another grown-up in another room; back burner; pot less than half full; lid beside it": "Door gate.\nToddler with another grown-up in another room.\nBack burner.\nPot less than half full.\nLid beside it.",
+    "fried fish in a camp kitchen, wind, uneven ground": "Fried fish in a camp kitchen, wind, uneven ground.",
+    "better: a pan with a lid over gentle heat, or foil in the coals by a grown-up; no pot of hot oil on uneven ground": "Better: a pan with a lid over gentle heat, or foil in the coals by a grown-up.\nNo pot of hot oil on uneven ground.",
+    "doughnuts for a school fair, 200 pieces": "Doughnuts for a school fair, 200 pieces.",
+    "better bought or baked; if fried: trained adults, outdoors, barrier around it, nobody under 18 at the oil": "Better bought or baked.\nIf fried: trained grown-ups, outdoors, with a barrier around the oil.\nNobody under 18 at the oil.",
+    "spring rolls for New Year; Grandmother fries, the phone rings often": "Spring rolls for New Year.\nGrandmother fries, the phone rings often.",
+    "someone else answers; burner off before anybody leaves; thermometer; oil cold until morning": "Someone else answers.\nBurner off before anybody leaves.\nThermometer.\nOil cold until morning."
+   }
+  },
+  "crisp-another-way": {
+   "title": "Crisp another way",
+   "materials": "Paper and a pencil",
+   "setup": "The food:\n{food}",
+   "say": "Write what makes it crisp: where must the water go?\nPlan it for the oven: dry food, a thin film of oil, space, heat and turning.\nWhat will be different from the fried one? Be honest.\nCompare with this answer:\n{key}\nWho opens the oven?",
+   "watch": [
+    {
+     "see": "If your plan has a full tray:",
+     "means": "The water cannot leave.",
+     "next": "Two trays, or fewer pieces."
+    },
+    {
+     "see": "If you wrote it is just the same:",
+     "means": "It is not.",
+     "next": "Say what is missing and what is gained."
+    },
+    {
+     "see": "If you explained it with steam:",
+     "means": "You know why fried food is crisp too.",
+     "next": "Explain a potato chip."
+    },
+    {
+     "see": "If the oven door is your job:",
+     "means": "Hot metal and steam burn at once.",
+     "next": "A grown-up opens it."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "potato wedges": "Potato wedges.",
+    "dry, thin film of oil, one layer, hot oven, turned once by a grown-up": "Dry, thin film of oil, one layer, hot oven, turned once by a grown-up.",
+    "chicken pieces with a crust": "Chicken pieces with a crust.",
+    "crumbs toasted first, hot oven, 165°F in the middle": "Crumbs toasted first, hot oven, 165°F in the middle.",
+    "chickpea balls: falafel": "Chickpea balls: falafel.",
+    "flat cakes, brushed with oil, hot oven": "Flat cakes, brushed with oil, hot oven.",
+    "plantain slices": "Plantain slices.",
+    "thin film of oil, hot oven, one layer; ripe ones brown sooner": "Thin film of oil, hot oven, one layer.\nRipe ones brown sooner."
+   }
+  }
+ },
+ "lines": {
+  "sto": "A grown-up plans to deep fry; what do you say to this part of the plan? Tap one. Then tap the check mark.",
+  "sto.o": "This keeps oil, water, fire and people apart.",
+  "sto.x": "Hot oil spills, boils over, catches fire or reaches somebody.",
+  "sto.q": "Soft, greasy or unevenly done.",
+  "sto.w1": "Water on burning oil makes a ball of fire.",
+  "oil.i1": "What do you do first? Tap one. Then tap the check mark.",
+  "oil.i1.why": "You do not fight it; no grown-up at once, or it goes on burning: everyone out, 911 from outside.",
+  "oil.i2": "What happens? Tap one. Then tap the check mark.",
+  "oil.i2.why": "Water sinks below the oil and becomes steam in an instant.",
+  "oil.i3": "What may the grown-up do? Tap one. Then tap the check mark.",
+  "oil.i3.why": "Only if it can be done safely; the lid stays on until all is cold; flour can explode.",
+  "oil.i4": "What do you say? Tap one. Then tap the check mark.",
+  "oil.i4.why": "With new air it can start burning again.",
+  "oil.i5": "Why? Tap one. Then tap the check mark.",
+  "oil.i5.why": "Steam that streams out keeps the oil from coming in; it also browns too slowly.",
+  "oil.i6": "What does that tell? Tap one. Then tap the check mark.",
+  "oil.i6.why": "Bubbles are steam from the food, not boiling oil.",
+  "oil.i7": "What happens to the crust? Tap one. Then tap the check mark.",
+  "oil.i7.why": "When the steam stops, oil gets in; a rack or paper towels keep it apart.",
+  "oil.i8": "What does it tell the grown-up? Tap one. Then tap the check mark.",
+  "oil.i8.why": "After smoke comes fire.",
+  "oil.i9": "What is better? Tap one. Then tap the check mark.",
+  "oil.i9.why": "Bread turns brown at many heats; the number does not guess.",
+  "oil.i10": "What does the thermometer do? Tap one. Then tap the check mark.",
+  "oil.i10.why": "So small rounds, and a wait in between.",
+  "oil.i11": "May it be served? Tap one. Then tap the check mark.",
+  "oil.i11.why": "Two thermometers: one for oil, one for food.",
+  "oil.i12": "Is that all right? Tap one. Then tap the check mark.",
+  "oil.i12.why": "Oil has no steam to warn you; it stays hot for hours.",
+  "oil.i13": "Where does it go? Tap one. Then tap the check mark.",
+  "oil.i13.why": "Fat blocks pipes; oily paper towels in a heap can heat up by themselves.",
+  "oil.i14": "What is done at once? Tap one. Then tap the check mark.",
+  "oil.i14.why": "Rings and watch off, shout for a grown-up; a grown-up asks a doctor about a burn on a child.",
+  "oil.i15": "What is missing in this plan? Tap one. Then tap the check mark.",
+  "oil.i15.why": "Speed is no protection from a splash.",
+  "oil.i16": "Which way fits a family with small children? Tap one. Then tap the check mark.",
+  "oil.i16.why": "Crisp without a pot of hot oil.",
+  "oil.i17": "Which one is it? Tap one. Then tap the check mark.",
+  "oil.i17.why": "Deep means the food swims; both spit, both are a grown-up’s work.",
+  "oil.i18": "Who uses it? Tap one. Then tap the check mark.",
+  "oil.i18.why": "The jet can throw burning oil out of the pan.",
+  "oil.i19": "Where does it stand? Tap one. Then tap the check mark.",
+  "oil.i19.why": "And the bird is thawed all through; buying it ready-made is safest.",
+  "oil.i20": "What do both need before hot oil? Tap one. Then tap the check mark.",
+  "oil.i20.why": "Drops of water explode into steam and spray oil.",
+  "oil.i21": "What does the cook do? Tap one. Then tap the check mark.",
+  "oil.i21.why": "Old oil smokes and burns at lower heat.",
+  "oil.i22": "What is the order? Tap one. Then tap the check mark.",
+  "oil.i22.why": "Leaving is the main cause of kitchen fires.",
+  "oil.i23": "What do they share? Tap one. Then tap the check mark.",
+  "oil.i23.why": "Nearly every kitchen fries; many families buy it at a stand for good reason.",
+  "oil.i24": "What is the danger? Tap one. Then tap the check mark.",
+  "oil.i24.why": "That is why a pot is never more than half full.",
+  "oil.i25": "What do you shout? Tap one. Then tap the check mark.",
+  "oil.i25.why": "Even a little water turns to steam and throws burning oil about. You both leave and shout for a grown-up.",
+  "oil.i26": "Where do you call from? Tap one. Then tap the check mark.",
+  "oil.i26.why": "You get out first and shut doors behind you. Then you call 911.",
+  "oil.i27": "Where is the pot of oil? Tap one. Then tap the check mark.",
+  "oil.i27.why": "Nobody moves hot oil. It stays where it is until it is cold.",
+  "oil.i28": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "oil.i28.why": "Poultry needs 165°F (74°C) inside. The number is read out of the oil, in the thickest part.",
+  "oil.i29": "Which one makes the oil spit? Tap one. Then tap the check mark.",
+  "oil.i29.why": "Water on the outside turns to steam at once and throws oil out.",
+  "oil.i30": "What do you answer? Tap one. Then tap the check mark.",
+  "oil.i30.why": "Watching does not stop a splash. Hot oil is a grown-up’s work."
+ }
+}

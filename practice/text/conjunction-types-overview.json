@@ -25,6 +25,14 @@
   "does-not-match": {
    "means": "The two sides are built in different ways. Many people talk like that.",
    "next": "Say each side alone after the same beginning: likes swimming, likes rowing."
+  },
+  "joining-makes-a-pair": {
+   "means": "Your child may think that a word joining two parts makes them a pair.",
+   "next": "Look for either, both, neither or whether."
+  },
+  "each-joining-word-leans": {
+   "means": "Your child may think that each joining word makes a part lean.",
+   "next": "Read the part after it alone and ask, \"Does it wait?\""
   }
  },
  "tasks": {

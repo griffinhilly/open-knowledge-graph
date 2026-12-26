@@ -1,0 +1,155 @@
+{
+ "title": "From flat shape to solid form",
+ "intro": "You are learning which added mark tells which fact about a solid, and when a picture is better left flat.",
+ "errors": {
+  "mixes-the-two-shadows": {
+   "means": "You may be using “shadow” as one word for two things.",
+   "next": "Ask: is the dark place on the thing, or on something else?"
+  },
+  "one-outline-one-solid": {
+   "means": "You may be thinking of the most usual thing.",
+   "next": "Look at a cup from three sides and draw only the outline."
+  },
+  "shadow-toward-the-lamp": {
+   "means": "You may remember dark and light as a pair, without their order.",
+   "next": "Draw a straight line from the lamp through the thing. The shadow lies beyond it."
+  },
+  "takes-flat-for-wrong": {
+   "means": "You may think that all pictures want to look deep.",
+   "next": "Name a sign that works because it is flat."
+  },
+  "any-mark-makes-depth": {
+   "means": "You may not be asking what the mark says.",
+   "next": "Ask: which fact about the thing does this mark add?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  }
+ },
+ "tasks": {
+  "what-does-this-mark-tell": {
+   "title": "What does the mark tell?",
+   "about": "This checks that you can say what a mark in a drawing tells about the solid thing."
+  },
+  "which-solid-which-light": {
+   "title": "Which solid, which light?",
+   "about": "This checks that you can reason about outlines, light direction and flatness as a choice."
+  },
+  "one-mark-at-a-time": {
+   "title": "One mark at a time",
+   "materials": "paper, pencil, a ruler and something round to trace",
+   "setup": "Draw {s} four times, all alike. Leave the first one plain.",
+   "say": "Turn the other three into {r}. Add as few marks as you can, and number them in the order you draw them.\nBeside each number, write what the mark tells: a face, a round end, a curve or a place.\nCover all but the first two marks. What could it still be?\nLast, give one of them a cast shadow and write what it adds.",
+   "watch": [
+    {
+     "see": "If all three get a shadow first:",
+     "means": "A cast shadow tells about place, not about the form.",
+     "next": "Begin with an inner edge, an oval or a slow change of tone."
+    },
+    {
+     "see": "If an oval has corners at its ends:",
+     "means": "Round ends never have corners.",
+     "next": "Go round twice in the air, then draw."
+    },
+    {
+     "see": "If a solid needs ten marks:",
+     "means": "Some of them say the same thing twice.",
+     "next": "Rub out one after another until the solid is lost, and put the last one back."
+    },
+    {
+     "see": "If the plain one seems poor:",
+     "means": "It is a sign, and signs are often better that way.",
+     "next": "Write where you would use it."
+    }
+   ]
+  },
+  "find-the-lamp": {
+   "title": "Find the lamp",
+   "materials": "the picture, thin paper to lay over it or a sketch of it, a pencil and a ruler",
+   "setup": "Your picture: {k}.",
+   "say": "Mark the light side of each thing. Draw an arrow for each cast shadow, from the foot of the thing outward.\nWhere does the light come from? Do all arrows agree?\nWith a lamp close by, arrows spread like a fan from a point below it. With the sun far to one side, they run nearly side by side.\nWrite three sentences: what you see, what follows, how sure you are.\nNo shadows at all? Write why the picture may not need any.",
+   "watch": [
+    {
+     "see": "If your arrows spread like a fan or run together:",
+     "means": "A lamp close by does that, and so does a low sun in front of you or behind you.",
+     "next": "Draw them longer at both ends and see whether they meet in one place."
+    },
+    {
+     "see": "If two arrows point straight at each other:",
+     "means": "There is a second light or a mistake.",
+     "next": "Look for a window or a lamp in the picture."
+    },
+    {
+     "see": "If you say it is wrong because it looks odd:",
+     "means": "A verdict needs a line, not a feeling.",
+     "next": "Draw the arrow that breaks the rule."
+    },
+    {
+     "see": "If you find no shadow and call the picture bad:",
+     "means": "Many pictures are flat on purpose.",
+     "next": "Name what the picture gains by it."
+    }
+   ],
+   "safety": "Never look into the sun or a bright lamp to check a shadow."
+  }
+ },
+ "lines": {
+  "tell": "Somebody adds this to a flat drawing. What does it tell the viewer? Tap one. Then tap the check mark.",
+  "tell.f": "It shows how the surface bends or where its faces meet.",
+  "tell.p": "It shows whether the thing touches the ground or the wall, or floats above it.",
+  "tell.o": "What covers is in front of what is covered.",
+  "tell.n": "It changes the look of the flat shape only.",
+  "tell.w1": "The oval shows a round end seen from a little above: now it can be a can.",
+  "tell.w2": "The gap says that the ball floats above the ground.",
+  "tell.w3": "The patch shows where the stone lies and that there is a step beside it.",
+  "light.i1": "A drawing shows only a circle. What can you say for sure? Tap one. Then tap the check mark.",
+  "light.i1.why": "One outline fits many solids; more marks would narrow it down.",
+  "light.i2": "A square gets two slanting lines and a back edge that joins them. It becomes the picture of a box. What did the lines add? Tap one. Then tap the check mark.",
+  "light.i2.why": "The second face says that the thing goes back in space.",
+  "light.i3": "The lamp stands on the left. Where does the cast shadow of a cup fall? Tap one. Then tap the check mark.",
+  "light.i3.why": "Light goes straight from the lamp past the cup, and the dark place lies beyond it.",
+  "light.i4": "A ball has its light side at the upper right. Where is the lamp? Tap one. Then tap the check mark.",
+  "light.i4.why": "The side turned to the lamp is the light one.",
+  "light.i5": "The sun stands far to the left of the picture, on one side. Two posts stand on level ground. One shadow falls to the right, the other to the left. What follows? Tap one. Then tap the check mark.",
+  "light.i5.why": "With the sun at the left, every shadow falls to the right; height changes only the length.",
+  "light.i6": "Ana draws a flat disk and puts a shadow on the table under it. It still looks like a disk. Why? Tap one. Then tap the check mark.",
+  "light.i6.why": "Only tone on the thing itself would show that it is round like a ball.",
+  "light.i7": "What must Ana add to turn her disk into a ball? Tap one. Then tap the check mark.",
+  "light.i7.why": "Slow change of tone on the surface shows the curve.",
+  "light.i8": "A shadow lies under a ball. In the second picture the shadow is lower on the page, with a gap below the ball. What has happened? Tap one. Then tap the check mark.",
+  "light.i8.why": "A gap between a thing and its shadow says that it floats.",
+  "light.i9": "What is wrong with the claim? Tap one. Then tap the check mark.",
+  "light.i9.why": "The shadow of a flat disk is a shadow too. The look of a solid comes from tone and edges on the thing itself.",
+  "light.i10": "Researchers showed pictures in which one thing was lit from another side. Many viewers did not notice. What follows? Tap one. Then tap the check mark.",
+  "light.i10.why": "The eye is generous; whoever looks for it can still prove the mistake.",
+  "light.i11": "A road sign shows a flat black deer. Why does it need no shading? Tap one. Then tap the check mark.",
+  "light.i11.why": "A driver has a second; a clear outline is quicker to read.",
+  "light.i12": "Who has made the stronger argument about a flat poster? Tap one. Then tap the check mark.",
+  "light.i12.why": "Only other works or words of the artist can tell what they were able to do.",
+  "light.i13": "An upright rectangle should become a can. Which change does it? Tap one. Then tap the check mark.",
+  "light.i13.why": "Round ends look like ovals when you see them at a slant.",
+  "light.i14": "A six-sided outline is drawn. Which added lines turn it into a cube? Tap one. Then tap the check mark.",
+  "light.i14.why": "Three edges that meet show the near corner and three faces.",
+  "light.i15": "A six-sided outline has three lines that meet in its middle. It can be seen as a corner that sticks out or as the corner of a room. Why? Tap one. Then tap the check mark.",
+  "light.i15.why": "Lines alone do not say what is near; tone or a shadow can settle it.",
+  "light.i16": "What could settle it? Tap one. Then tap the check mark.",
+  "light.i16.why": "A block throws a shadow on what stands around it, so now it is a block. A filling or a thick outer edge fits both readings.",
+  "light.i17": "The afternoon sun is low. What does this do to the shadows on level ground? Tap one. Then tap the check mark.",
+  "light.i17.why": "Light that comes in flat passes the top of a post and reaches the ground far behind it.",
+  "light.i18": "An artist wants to say “this is a deep bowl, not a disk” with one mark. Which mark helps most? Tap one. Then tap the check mark.",
+  "light.i18.why": "In a hollow, the wall near the lamp is turned away from it, so it is the darker one.",
+  "light.i19": "A bump and a dent are both lit from the left. Which one is light on its left side? Tap one. Then tap the check mark.",
+  "light.i19.why": "The left side of a bump faces the lamp; in a dent it is the right side that does.",
+  "light.i20": "Turn a photo of footprints in the sand upside down, and they may look like bumps. What is the best reason? Tap one. Then tap the check mark.",
+  "light.i20.why": "Light on the lower side of a mark means a dent if the light comes from above; upside down the light side is at the top, so it looks like a bump.",
+  "light.i21": "Which order goes from the least to the most told about the solid? Tap one. Then tap the check mark.",
+  "light.i21.why": "Each step rules out some solids; a name or a pattern tells nothing about the surface.",
+  "light.i22": "Two cups stand side by side under one lamp. Which pair of shadows can be true? Tap one. Then tap the check mark.",
+  "light.i22.why": "Each shadow lies on the line from the lamp through its cup.",
+  "light.i23": "A picture has no tone and no shadow, yet nobody doubts that the horse stands behind the fence. Which mark tells it? Tap one. Then tap the check mark.",
+  "light.i23.why": "Overlap gives the order without any light.",
+  "light.i24": "A drawn box shows its front as a square, and no edge runs back. Which fact is missing? Tap one. Then tap the check mark.",
+  "light.i24.why": "The square gives width and height; only an edge that runs back can show how deep the box is."
+ }
+}

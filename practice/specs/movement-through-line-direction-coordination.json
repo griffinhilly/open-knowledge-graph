@@ -1,0 +1,796 @@
+{
+ "topic": "movement-through-line-direction-coordination",
+ "learner": "self",
+ "understand": {
+  "one": "one line has a direction: level, upright or slanting, against the edge of the sheet",
+  "many": "several lines have a relation: they run the same way (parallel), they aim at one point (converge), they cross, or one runs against all the others",
+  "point": "lines that aim at one point mark that point, also when they stop before it",
+  "odd": "a line that breaks the common direction stands out, because it is the only one; that works with a level line among slanting ones just as well",
+  "feel": "level is often called calm and slanting lively; many teachers use that as a rule of thumb, not as a law"
+ },
+ "can": {
+  "rel": {
+   "claim": "recognize",
+   "does": "names the relation of several lines"
+  },
+  "odd": {
+   "claim": "explain",
+   "does": "finds the common direction, the point of meeting and the counterexample"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "coordinates twelve lines to one relation, then breaks it"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "reduces a picture to its main lines and names their relation"
+  }
+ },
+ "errors": {
+  "names-one-line-only": {
+   "looks": "describes one line and not how they stand to one another",
+   "suggests": "may have stopped at the first line",
+   "next": "take a second line: same way, meeting, crossing?"
+  },
+  "mixes-same-way-and-meeting": {
+   "looks": "mixes parallel lines with lines that meet",
+   "suggests": "lines often look parallel over a short piece",
+   "next": "make both longer in your mind: does the gap stay the same?"
+  },
+  "forgets-the-lines-go-on": {
+   "looks": "counts only what is drawn",
+   "suggests": "the lines may meet outside what is drawn",
+   "next": "lay a pencil on each line and slide it on"
+  },
+  "slant-always-stands-out": {
+   "looks": "thinks that the slanting line is always the one seen first",
+   "suggests": "the rule of thumb is taken for a law",
+   "next": "count: which direction occurs only once?"
+  },
+  "mood-for-direction": {
+   "looks": "gives a mood instead of a direction",
+   "suggests": "may not have been asked for what is on the sheet",
+   "next": "could somebody check it with a ruler?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-do-the-lines-stand",
+   "can": "rel",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rel",
+    "groups": {
+     "s": "the same way",
+     "m": "aiming at one point",
+     "x": "one against the rest"
+    },
+    "items": [
+     {
+      "t": "Rain falls in slanting strokes, all with the same slant.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Five shelves, one above the other, all level.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The planks of a floor, seen straight from above.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Eight fence posts, each one upright.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Three skis leaning at the same angle against a wall.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The strings of a harp drawn as straight upright lines.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The lines of a sheet of writing paper.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Ladder rungs, seen from the front.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Four lines, each climbing 2 squares for every 3 across.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "A comb lying flat: all its teeth.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Marks at 30, 30, 30 and 30 degrees.",
+      "g": "s",
+      "e": {
+       "m": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The spokes of a wheel.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "A straight railroad track drawn as it looks to someone standing on it.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Six pencils laid like the rays of a star.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The ribs of an open fan.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Tent ropes that run from the top of one pole to the ground.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "The edges of a corridor in a photo taken from its middle.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Cracks in glass, spreading from the spot where the stone hit.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Ribbons from the top of a maypole to the dancers’ hands.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Dashes around a coin; each would hit the coin’s middle if it went on.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Hour marks on a clock face, made longer inward.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Slices of a pie: all the cuts.",
+      "g": "m",
+      "e": {
+       "s": "mixes-same-way-and-meeting",
+       "x": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Nine upright trees and a fallen trunk.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Seven slanting spears and a level one.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "All the books stand; the last one leans.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Marks at 90, 90, 90, 20 and 90 degrees.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Level clouds, a level sea, a level beach and a mast.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Every arm in the crowd is up, but a girl’s points sideways.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Twelve level blinds; the bottom slat hangs askew.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "A row of leaning bicycles and an upright one.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "All stripes on the shirt slant left; the zipper goes straight down.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Six level lines of print, with a slanting pencil stroke through them.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     },
+     {
+      "t": "Slanting roofs from left to right, and in the middle a level terrace.",
+      "g": "x",
+      "e": {
+       "s": "names-one-line-only",
+       "m": "names-one-line-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-breaks-the-row",
+   "can": "odd",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "odd",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Four lines: 90, 90, 90 and 45 degrees.",
+      "a": "the one at 45",
+      "no": {
+       "the first at 90": "names-one-line-only",
+       "none of them": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Four lines: 45, 45, 0 and 45 degrees. 0 is level.",
+      "a": "the level one",
+      "no": {
+       "the slanting ones, as slants stand out": "slant-always-stands-out",
+       "none: all are straight": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A drawing has ten lines, each in another direction.",
+      "a": "none: no direction is common",
+      "no": {
+       "the steepest line": "slant-always-stands-out",
+       "the level line": "slant-always-stands-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two lines are 4 inches apart at the left, 3 inches in the middle, 2 inches at the right.",
+      "a": "They will meet.",
+      "no": {
+       "They will stay 2 inches apart.": "mixes-same-way-and-meeting",
+       "They will move apart again.": "forgets-the-lines-go-on"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two lines are 2 inches apart at the left, in the middle and at the right.",
+      "a": "They stay 2 inches apart.",
+      "no": {
+       "They meet far outside the sheet.": "mixes-same-way-and-meeting",
+       "They cross in the middle of it.": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Six lines aim at a small lamp, but stop an inch before it.",
+      "a": "the lamp, where they would meet",
+      "no": {
+       "nothing, since they do not touch it": "forgets-the-lines-go-on",
+       "the edge of the sheet behind you": "forgets-the-lines-go-on"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a photo of a street, the edges of road and roofs run toward one spot. A bike stands at that spot, a dog at the edge of the picture.",
+      "a": "the bike",
+      "no": {
+       "the dog": "names-one-line-only",
+       "both alike": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Joy: “My poster is lively, because the stripes are slanting.” Max: “The stripes slant up to the right, all at 30 degrees.”",
+      "a": "Max’s: an angle can be measured",
+      "no": {
+       "Joy’s: slanting always means lively": "mood-for-direction",
+       "neither: lines are a matter of taste": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "All lines in a picture are level. The artist wants exactly one place to stand out by its direction.",
+      "a": "turn one line",
+      "no": {
+       "turn all the lines": "slant-always-stands-out",
+       "draw all lines thicker": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“A slanting line always stands out.”",
+      "a": "forty slanting strokes of rain",
+      "no": {
+       "one slanting tree in a level field": "slant-always-stands-out",
+       "one slanting mast among upright ones": "slant-always-stands-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A page has upright columns of text. An ad on it is set at a slant.",
+      "a": "one against the rest",
+      "no": {
+       "all the same way": "mixes-same-way-and-meeting",
+       "all aiming at one point": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Teachers often say: “Level lines look calm.” In a picture level lines show a train at full speed.",
+      "a": "What is shown matters as well.",
+      "no": {
+       "The train cannot be moving fast.": "mood-for-direction",
+       "Level lines are always lively.": "slant-always-stands-out"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You turn a sheet with slanting parallel lines until they are level.",
+      "a": "their direction, not their relation",
+      "no": {
+       "their relation, not their direction": "mixes-same-way-and-meeting",
+       "both of them, since all has turned": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rails are parallel, yet in a photo they run together far away.",
+      "a": "On the paper they aim at one point.",
+      "no": {
+       "The real rails meet over there.": "mixes-same-way-and-meeting",
+       "On the paper they are parallel.": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Lines at 10, 12, 9, 11 and 80 degrees.",
+      "a": "80",
+      "no": {
+       "9": "names-one-line-only",
+       "12": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lines at 88, 91, 45, 90 and 89 degrees.",
+      "a": "45",
+      "no": {
+       "91": "names-one-line-only",
+       "88": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three lines cross in one point. A fourth runs past it at a distance of 2 inches.",
+      "a": "no: the fourth misses it",
+      "no": {
+       "yes: three out of four is enough": "names-one-line-only",
+       "yes: all lines meet somewhere": "forgets-the-lines-go-on"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A sign maker wants all lines to lead to the word EXIT.",
+      "a": "lines from all corners toward the word",
+      "no": {
+       "level lines above and below the word": "mixes-same-way-and-meeting",
+       "a frame of upright lines at each side": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A blind friend asks what the lines in your drawing do.",
+      "a": "Five lines fan out from the lower left.",
+      "no": {
+       "It is full of energy and very bold.": "mood-for-direction",
+       "There are lines, you have to see it.": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Eight paintings of straight lines were turned to different angles and rated. Level and upright lines were liked better on average.",
+      "a": "that slanting lines look lively",
+      "no": {
+       "how these eight were rated": "mood-for-direction",
+       "that turning made a difference": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The top edge of a door, a shelf and a table are drawn at the same height, with gaps between them.",
+      "a": "one level line with gaps",
+      "no": {
+       "three lines that converge": "mixes-same-way-and-meeting",
+       "nothing, for they do not touch": "forgets-the-lines-go-on"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two level lines. You add a third that also runs level.",
+      "a": "one against the rest",
+      "no": {
+       "three the same way": "mixes-same-way-and-meeting",
+       "three with equal gaps": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Umbrella ribs, seen from below.",
+      "a": "in the middle, at the stick",
+      "no": {
+       "at the rim, where they end": "forgets-the-lines-go-on",
+       "nowhere, for they are bent": "forgets-the-lines-go-on"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If lines are not parallel, they aim at one common point.” You draw three lines that form a triangle.",
+      "a": "The sentence is false.",
+      "no": {
+       "The sentence is true.": "mixes-same-way-and-meeting",
+       "The lines are parallel.": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Four lines: 20, 20, 110 and 20 degrees.",
+      "a": "the one at 110",
+      "no": {
+       "the first at 20": "names-one-line-only",
+       "none: all of them slant": "slant-always-stands-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Three straight lines side by side. At the bottom each gap is 6 inches, at the top each gap is 1 inch.",
+      "a": "They aim at one point above.",
+      "no": {
+       "They all run the same way.": "mixes-same-way-and-meeting",
+       "Two agree and one breaks the row.": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Eight lines run level. One runs from the lower left to the upper right.”",
+      "a": "which line breaks the row",
+      "no": {
+       "how the picture feels to everyone": "mood-for-direction",
+       "nothing without seeing it": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In a drawing nine sails lean to the right, all by the same angle. A tenth leans to the left.",
+      "a": "the tenth",
+      "no": {
+       "none, for all of them lean": "slant-always-stands-out",
+       "the first of the nine": "names-one-line-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two straight lines on a sheet do not touch, and they are not parallel.",
+      "a": "They meet at one point.",
+      "no": {
+       "They never meet.": "forgets-the-lines-go-on",
+       "They stay equally far apart.": "mixes-same-way-and-meeting"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Four lines aim at a door. A fifth line, made longer, runs past the door.",
+      "a": "It breaks the common aim.",
+      "no": {
+       "It aims at the door too, for it is near.": "forgets-the-lines-go-on",
+       "It makes the other four parallel.": "mixes-same-way-and-meeting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twelve-lines-one-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "all twelve run the same way",
+      "b": "turn one of them"
+     },
+     {
+      "r": "all twelve aim at one point that you do not draw",
+      "b": "let one miss the point"
+     },
+     {
+      "r": "six run one way and six cross them",
+      "b": "bend one of them"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "plan: {r} | change: {b}",
+   "ask": "draw twelve straight lines with a ruler so that the plan holds, small, on half a sheet | on the other half draw them again and make the change: {b} | cover the title and ask a partner: What do the lines have in common? Which one does not fit? | no partner: turn the sheets over, look again tomorrow, and answer the questions yourself | write one sentence for a reader who cannot see the sheet",
+   "watch": [
+    {
+     "see": "the partner names the changed line at once",
+     "means": "the common direction was clear",
+     "next": "make the change smaller, step by step: when is it missed?"
+    },
+    {
+     "see": "the partner names another line",
+     "means": "an older line was off by accident",
+     "next": "measure: which lines are not where the plan wants them?"
+    },
+    {
+     "see": "the sentence only says lively or calm",
+     "means": "that is an effect; it cannot be pictured",
+     "next": "add number, direction and place"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "lines-under-a-picture",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a photo of a street or a corridor"
+     },
+     {
+      "x": "a photo of trees, masts or shelves"
+     },
+     {
+      "x": "a comic panel in which somebody runs or falls"
+     }
+    ]
+   },
+   "materials": "thin paper, pencil, a printed picture; or sketch from a screen",
+   "setup": "picture: {x}",
+   "ask": "lay thin paper over it, or sketch it small beside it | draw only the five to eight longest straight lines, no things | what is their relation: same way, one point, crossing, one against the rest? | mark the point or the odd line | then compare with the picture: what stands there? | is it what the picture is about, or something else?",
+   "watch": [
+    {
+     "see": "the lines meet at an empty spot",
+     "means": "that happens a lot; lines alone do not make a picture good or bad",
+     "next": "what would you place there?"
+    },
+    {
+     "see": "every edge has been drawn",
+     "means": "the relation drowns",
+     "next": "keep the longest five"
+    },
+    {
+     "see": "no relation can be found",
+     "means": "some pictures have none",
+     "next": "choose another one and compare the two"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "arrows, glances, contrast and other cues": "visual-movement-directing-the-eye",
+  "weight and edge of a line": "line-weight-direction-and-continuity and line-types-qualities-expression",
+  "which direction feels calm": "not scored: a rule of thumb"
+ },
+ "sources": [
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://pubmed.ncbi.nlm.nih.gov/11145089/ (summary only)",
+  "https://en.wikipedia.org/wiki/Vanishing_point"
+ ],
+ "lines": {
+  "rel": "how do the lines stand to one another?",
+  "rel.s": "The gap between the lines stays the same, so they run the same way: they are parallel.",
+  "rel.m": "Made longer, all of them run through one point: they converge.",
+  "rel.x": "All but one share a direction; that one breaks it.",
+  "odd.i1": "Which one stands out by its direction?",
+  "odd.i1.why": "45 occurs once, 90 three times.",
+  "odd.i2": "Which one stands out by its direction?",
+  "odd.i2.why": "The level line is the only one of its kind here; the slants are the crowd.",
+  "odd.i3": "Which one stands out by its direction?",
+  "odd.i3.why": "A line can only break a direction that the others share.",
+  "odd.i4": "What will happen if they go on to the right?",
+  "odd.i4.why": "The gap shrinks by the same step each time; two steps more and it is gone.",
+  "odd.i5": "What will happen if they go on?",
+  "odd.i5.why": "The gap does not change: the lines are parallel.",
+  "odd.i6": "What do they mark?",
+  "odd.i6.why": "Make the lines longer in your mind: all six run through the lamp.",
+  "odd.i7": "Which of the two do the lines point at?",
+  "odd.i7.why": "The bike is where the lines meet. Whether a viewer looks there first is another question.",
+  "odd.i8": "Whose sentence can be checked with a tool?",
+  "odd.i8.why": "Max tells what is on the sheet; Joy tells what it does to her.",
+  "odd.i9": "What is the smallest change?",
+  "odd.i9.why": "If all are turned, they share a direction again.",
+  "odd.i10": "Which picture shows that this is false?",
+  "odd.i10.why": "Among forty equal slants no single one stands out; the other two pictures fit the sentence.",
+  "odd.i11": "Which relation is that?",
+  "odd.i11.why": "The columns share a direction, the ad breaks it.",
+  "odd.i12": "What does this tell us?",
+  "odd.i12.why": "The rule of thumb is about direction alone; a picture has more in it than that.",
+  "odd.i13": "What has changed?",
+  "odd.i13.why": "Against the edge of the table they are level now; to one another they are as parallel as before.",
+  "odd.i14": "What is true?",
+  "odd.i14.why": "On the ground the gap stays; in the picture far things are smaller, and so is the gap.",
+  "odd.i15": "Which one breaks the common direction?",
+  "odd.i15.why": "The others lie within 3 degrees of one another; 80 is far off.",
+  "odd.i16": "Which one breaks the common direction?",
+  "odd.i16.why": "Four of them are upright or almost; 45 is far from them.",
+  "odd.i17": "Do all four aim at one point?",
+  "odd.i17.why": "Aiming at one point means that every line, made longer, runs through it.",
+  "odd.i18": "Which plan does that?",
+  "odd.i18.why": "Only lines from the corners toward the word meet there; level or upright ones run past it.",
+  "odd.i19": "Which answer lets your friend picture it?",
+  "odd.i19.why": "Number, relation and place can be pictured without eyes; a mood alone cannot.",
+  "odd.i20": "What does this not show?",
+  "odd.i20.why": "People were asked how appealing it was, not how lively.",
+  "odd.i21": "What do the three edges make together?",
+  "odd.i21.why": "They have the same direction and lie on one line, so they can be read as one.",
+  "odd.i22": "Which new relation can the third line not make?",
+  "odd.i22.why": "To break a direction it would have to run another way.",
+  "odd.i23": "Where is the point that they mark?",
+  "odd.i23.why": "All ribs start at the stick; that is the one point they share.",
+  "odd.i24": "What does the triangle show?",
+  "odd.i24.why": "The three lines meet two by two, in three points; no point lies on all three.",
+  "odd.i25": "Which one stands out by its direction?",
+  "odd.i25.why": "110 occurs once, 20 three times. That all four slant does not matter.",
+  "odd.i26": "How do the lines stand to one another?",
+  "odd.i26.why": "Both gaps shrink by the same amount. A little higher they are gone, and the lines meet.",
+  "odd.i27": "What can a listener learn from this?",
+  "odd.i27.why": "Number and direction are given, so one can picture the lines and name the odd one.",
+  "odd.i28": "Which sail stands out by its direction?",
+  "odd.i28.why": "Nine share a direction, and the tenth breaks it. Leaning alone does not make a sail stand out.",
+  "odd.i29": "What happens if you make both longer at both ends, as far as needed?",
+  "odd.i29.why": "On a flat sheet, only parallel lines keep their distance. All others meet somewhere.",
+  "odd.i30": "What does the fifth line do?",
+  "odd.i30.why": "Aiming at a point means that the line, made longer, runs through it. The fifth one misses."
+ }
+}

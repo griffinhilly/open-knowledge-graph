@@ -1,0 +1,945 @@
+{
+ "topic": "hero-journey-monomyth-campbell",
+ "learner": "self",
+ "jobs": {
+  "leave-tested-return": "recognize the three parts",
+  "which-objection": "find the error in an argument about the pattern",
+  "test-one-hero": "apply and count, with a case that breaks it",
+  "write-against-the-plan": "a new use: a plot that is good without the pattern"
+ },
+ "understand": {
+  "who": "Joseph Campbell, an American teacher of literature, published “The Hero with a Thousand Faces” in 1949; he had read Jung",
+  "idea": "he claimed that hero stories from all over the world share one pattern, the monomyth, with three parts: departure, initiation (the tests) and return; he lists 17 stages and says that not every story has them all",
+  "critics": "folklorists such as Alan Dundes and Barre Toelken objected that he took the stories that fit and left out the others; others objected that the hero is thought of as a man, that women appear as goddess or temptress, and that the setting of each people is lost",
+  "use": "writers and film makers use the pattern as a plan, George Lucas for “Star Wars”; that a film follows it does not prove that old myths do",
+  "fair": "the pattern is a good question to a story, not its answer"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "puts a scene into one of Campbell’s three parts"
+  },
+  "object": {
+   "claim": "explain",
+   "does": "matches a faulty use of the pattern with the critics’ objection"
+  },
+  "apply": {
+   "claim": "transfer",
+   "does": "tests one hero against the pattern and counts honestly"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "writes a strong story that the pattern does not cover"
+  }
+ },
+ "errors": {
+  "picks-stage-d": {
+   "looks": "thinks it is the departure",
+   "suggests": "ask whether the known world is already behind the hero",
+   "next": "look for home, call, first step"
+  },
+  "picks-stage-i": {
+   "looks": "thinks it is a test",
+   "suggests": "perhaps the prize is already won, or the hero has not left yet",
+   "next": "ask: is there something to pass here?"
+  },
+  "picks-stage-r": {
+   "looks": "thinks it is the return",
+   "suggests": "ask whether the main thing has already been won",
+   "next": "look for home, sharing, coming back"
+  },
+  "picks-objection-p": {
+   "looks": "thinks the stories were picked",
+   "suggests": "look for a case that was put aside",
+   "next": "ask: what happened to the others?"
+  },
+  "picks-objection-m": {
+   "looks": "thinks women are left out",
+   "suggests": "look at what the speaker says about women",
+   "next": "ask: who is allowed to be the hero here?"
+  },
+  "picks-objection-c": {
+   "looks": "thinks the story’s own setting is lost",
+   "suggests": "look for what the speaker says about where the story belongs",
+   "next": "ask: what would the tellers miss?"
+  },
+  "picks-objection-f": {
+   "looks": "thinks the use is fair",
+   "suggests": "look for “all”, “only”, “just” or a case that is left out",
+   "next": "compare the claim with what was looked at"
+  }
+ },
+ "tasks": [
+  {
+   "id": "leave-tested-return",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stage",
+    "groups": {
+     "d": "departure",
+     "i": "tests far from home",
+     "r": "return"
+    },
+    "items": [
+     {
+      "t": "A pigeon brings a letter to a boy who sleeps in the stable.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Send somebody else,” says the smith. “I have a shop.”",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An old neighbor puts a compass into her hand before the bus comes.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He walks past the last house in which he knows somebody.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Everything is as always, only the bird feeder is empty and the birds are gone.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The ferry pulls away. His mother on the pier gets smaller and smaller.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The queen of the village asks who will go. For the third time nobody looks up. Then a chair moves.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The guard at the border of the forest asks: “Do you know that you cannot come back as the same?”",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Before she goes, she teaches her little brother how to feed the goat.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Uncle Hamid tells her for the first time what her mother did before the war.",
+      "g": "d",
+      "e": {
+       "i": "picks-stage-i",
+       "r": "picks-stage-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Three doors, three riddles, and the sand is running.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "He holds the thread and walks into the maze in which the monster lives.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She sorts a hill of seeds before sunrise, and the ants help her.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In the city under the water everybody is friendly. Too friendly.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Now without the sword,” says the master of the seventh hall.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "For the first time he sees the face of the enemy, and it is like his own.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "They have run out of bread on the glass mountain. One of the two has a last apple.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Behind the dragon lies the cup. The dragon has one eye open.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "She loses the second fight and learns why.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The giant asks for a song. If he falls asleep, the way is free.",
+      "g": "i",
+      "e": {
+       "d": "picks-stage-d",
+       "r": "picks-stage-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "With the fire hidden in a hollow stem he runs down the mountain, and the others are after him.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The healing water is in the bottle, and the bottle is on its way to the sick king.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Stay with us,” say the people of light. She thinks of the goat, and packs.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Nobody at the market believes where he has been.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Eagles come and carry the two worn-out friends off the mountain.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "She stands at her own garden gate, and it is lower than she remembers.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He shows the whole village how to make the lamp that he won.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "In the morning he works in the mill, at night he speaks with the birds. Both are his now.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The spring flows again, because she put the stone back in its place.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A magic comb becomes a forest behind her, and the witch loses her trail. The lights of home are near.",
+      "g": "r",
+      "e": {
+       "d": "picks-stage-d",
+       "i": "picks-stage-i"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-objection",
+   "can": "object",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "objection",
+    "groups": {
+     "p": "“You picked the stories that fit.”",
+     "m": "“You take a man’s story for everybody’s.”",
+     "c": "“You lose what it means to its own people.”",
+     "f": "nothing: this is a fair use"
+    },
+    "items": [
+     {
+      "t": "“I studied hero myths. The ones without a return I put aside as incomplete.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Look at Odysseus, Jason and Perseus: every culture has this journey.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“In one version she comes back, in four she does not. I use the one.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“My students found the pattern in the films I chose for them.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“A myth where the hero stays at home is not really a hero myth.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“I skipped the middle of the epic. It would only confuse the pattern.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“All my examples follow the 17 stages. The list of the others would be too long.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Our book of hero tales proves the pattern; the editors took only tales that have it.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The three tales in which the people save the hero are just badly told.”",
+      "g": "p",
+      "e": {
+       "m": "picks-objection-m",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“The hero meets the woman on his way; she is the prize or the trap.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“A girl who stays and saves the village from inside has no journey, so she has no story.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Every young man must leave his mother; that is what myths are about.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Heroine tales are a side branch. The main road is his.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“I read Penelope as a sign of home, no more.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“If the hero is a woman, she simply does what he does.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Mothers, witches, brides: these are the stations on the hero’s way.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“We need no tales told by women; the pattern already covers them.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The hero is Everyman.” She asks: “And I?” He says: “You are at the well, with the water.”",
+      "g": "m",
+      "e": {
+       "p": "picks-objection-p",
+       "c": "picks-objection-c",
+       "f": "picks-objection-f"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Whether it is sung at a funeral or at a wedding makes no difference for the pattern.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Names, rivers, gods are only dress. Take them off, and you see the one story.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“I do not need to know the language; stage six is stage six.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“They say it is about their land rights. No, it is about the inner journey.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Here a whole clan acts together. I simply call the clan the hero.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The tale is told only in winter. I leave that out; it has nothing to do with it.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“A stew of all myths tastes best when you no longer recognize the single vegetables.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“The teller says that it is a warning about the river. I write down: road of trials.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“In the glass case the mask looks like any other hero’s mask.”",
+      "g": "c",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "f": "picks-objection-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“I checked ten Grimm tales. Six have departure, tests and return; four do not.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“This film follows the pattern; the writer says that he used Campbell’s book.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The pattern made me look at the return. It is missing here, and that is interesting.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Campbell says that all myths share it. That is his claim, and many scholars reject it.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“I use the three parts to compare two novels. About other novels I say nothing.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“For this song I first asked the singer what it is for, then I looked at the plot.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "“She is the hero of this tale, and she never leaves the village. So the pattern fails here.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "“Odysseus comes home, but he does not bring a gift for all. That stage does not fit.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "“It is a handy plan for writing a story. It is not a law of nature.”",
+      "g": "f",
+      "e": {
+       "p": "picks-objection-p",
+       "m": "picks-objection-m",
+       "c": "picks-objection-c"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "test-one-hero",
+   "can": "apply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "Odysseus",
+      "s": "he is away for twenty years, meets the Cyclops, Circe and the Sirens, speaks with the dead, comes home alone, wins back his house",
+      "k": "departure is hardly told, the tests and the return fit well; he brings no gift for everybody"
+     },
+     {
+      "h": "Gilgamesh",
+      "s": "he and his friend defeat the giant of the forest; the friend dies; he looks for life without end, loses the plant and comes home",
+      "k": "departure and tests fit; he returns without the prize"
+     },
+     {
+      "h": "Penelope",
+      "s": "for twenty years she keeps house and land against the suitors, weaves by day and undoes it by night, sets the contest with the bow and tests the man who says he is her husband",
+      "k": "she has tests, a plan and a victory, but no departure and no return; if she is a hero, the pattern does not cover all heroes"
+     },
+     {
+      "h": "the smallest pig",
+      "s": "three pigs leave home; the wolf blows down two houses; the third pig has built with brick and is safe",
+      "k": "departure and test fit; nobody goes back"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the hero: {h} | the story, in short: {s}",
+   "ask": "make three columns: departure, tests, return | write under each what fits, and “missing” where nothing fits | do not stretch a word to fill a gap | compare: {k} | write what the pattern helped you to see | write what it made you overlook",
+   "watch": [
+    {
+     "see": "you found something for every column",
+     "means": "perhaps you stretched a word",
+     "next": "ask whether a friend would accept it without your help"
+    },
+    {
+     "see": "you want to give the hero a better story so that it fits",
+     "means": "the pattern has become a rule",
+     "next": "go back to what is told"
+    },
+    {
+     "see": "you think a story without the pattern is worse",
+     "means": "that does not follow",
+     "next": "write what is good about it as it is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-against-the-plan",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "nobody leaves home",
+      "i": "a flood comes, and a street has one hour",
+      "h": "ask what each neighbor knows how to do"
+     },
+     {
+      "b": "there is no single hero",
+      "i": "a choir has lost its music sheets on the evening of the concert",
+      "h": "let the solution pass from one to the next"
+     },
+     {
+      "b": "nobody comes back, and it is good so",
+      "i": "two sisters start a bakery in a country whose language they cannot speak",
+      "h": "ask what they leave behind and what they find"
+     },
+     {
+      "b": "the helper is wrong",
+      "i": "an old captain gives a young one bad advice about the weather",
+      "h": "let the young one find it out without a disaster"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "break this part of the pattern: {b} | a beginning: {i}",
+   "ask": "write the plan in six lines | a hint: {h} | write one scene of 120 words | under it write: which part of Campbell’s pattern is missing, and what holds the story together instead? | would Campbell say “that is no hero story”? answer him in two sentences",
+   "watch": [
+    {
+     "see": "the story has a journey after all",
+     "means": "the pattern is a strong habit",
+     "next": "ask what happens if everybody stays in the room"
+    },
+    {
+     "see": "nothing is at stake",
+     "means": "a story without the pattern still needs a question",
+     "next": "write what somebody could lose"
+    },
+    {
+     "see": "it is good, and you cannot say why",
+     "means": "look at what you want to know while reading",
+     "next": "that question holds it together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "quest stories and their endings": "quest-narrative-heroic-journey",
+  "born, traveled or same life, the causes of likeness": "archetype-universal-pattern",
+  "living faiths used as examples by Campbell (Buddha, Moses, Jesus)": "not used here; believers do not see these lives as cases of a pattern",
+  "the hero’s journey as advice for your own life": "not taught; nobody needs a crisis in order to grow"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hero%27s_journey (Campbell’s text, Toelken, Dundes and others quoted there)",
+  "https://en.wikipedia.org/wiki/Joseph_Campbell",
+  "https://www.gutenberg.org/ebooks/1727 (Odyssey)"
+ ],
+ "lines": {
+  "stage": "in which part of Campbell’s pattern would this scene stand?",
+  "stage.d": "the hero is still at home or just leaving it",
+  "stage.i": "the hero is in the other world and has to pass something",
+  "stage.r": "the prize is won, and the way home begins or ends",
+  "stage.w1": "the call reaches him at home",
+  "stage.w2": "Campbell calls this refusing the call",
+  "stage.w3": "the helper’s gift comes at the start",
+  "stage.w4": "he steps over the first threshold",
+  "stage.w5": "the usual world gets a crack",
+  "stage.w6": "he is just leaving the world he knows",
+  "stage.w7": "somebody takes on the task",
+  "stage.w8": "this is the door, not yet the other side",
+  "stage.w9": "she is preparing to leave",
+  "stage.w10": "the news gives her a reason to set out",
+  "stage.w11": "a chain of tests, far from home",
+  "stage.w12": "the great test in the middle",
+  "stage.w13": "one of the tasks that she has to pass",
+  "stage.w14": "a temptation to forget the goal",
+  "stage.w15": "a new test, harder than the last",
+  "stage.w16": "the hardest meeting stands at the center",
+  "stage.w17": "need tests the friendship",
+  "stage.w18": "the prize is near but not won",
+  "stage.w19": "a lost test belongs to the road as well",
+  "stage.w20": "The giant must be passed before the way goes on.",
+  "stage.w21": "the prize is won; now comes the flight",
+  "stage.w22": "the gain goes to those who need it",
+  "stage.w23": "she might have refused to go back",
+  "stage.w24": "it is hard to bring the news home",
+  "stage.w25": "rescue from outside, after the deed",
+  "stage.w26": "the threshold again, from the other side",
+  "stage.w27": "the gain is shared with all",
+  "stage.w28": "he is at home in two worlds",
+  "stage.w29": "home has something from the journey",
+  "stage.w30": "she is on the run, and home is near",
+  "objection": "what would a critic say to this use of Campbell’s pattern?",
+  "objection.p": "cases that do not fit were left out",
+  "objection.m": "women are left out or only stand by the road",
+  "objection.c": "place, language and use of the story are cut away",
+  "objection.f": "it says what was looked at and claims no more",
+  "objection.w1": "what does not fit is called incomplete",
+  "objection.w2": "three Greek heroes stand for the whole world",
+  "objection.w3": "four versions are thrown away",
+  "objection.w4": "the teacher chose the fitting films",
+  "objection.w5": "the rule shuts out every counterexample",
+  "objection.w6": "the part that does not fit is hidden",
+  "objection.w7": "he knows of others and says so only by the way",
+  "objection.w8": "the choice was made before the proof",
+  "objection.w9": "unwelcome cases are called bad",
+  "objection.w10": "she has no road of her own",
+  "objection.w11": "her deeds do not count",
+  "objection.w12": "half of all listeners are missing",
+  "objection.w13": "the male tale is made the standard",
+  "objection.w14": "she plans, waits and tests; that is passed over",
+  "objection.w15": "the pattern stays cut to the man’s measure",
+  "objection.w16": "women are only stations",
+  "objection.w17": "their own tales are not even heard",
+  "objection.w18": "her place is fixed beside the road",
+  "objection.w19": "the use of the song is thrown away",
+  "objection.w20": "for the tellers these names are the story",
+  "objection.w21": "words that matter to the tellers are ignored",
+  "objection.w22": "he corrects the people whose story it is",
+  "objection.w23": "what is special here, acting together, is lost",
+  "objection.w24": "a rule of the tellers is brushed aside",
+  "objection.w25": "the critics speak of a soup without local flavor",
+  "objection.w26": "the warning disappears in the pattern",
+  "objection.w27": "without its dance nobody knows what it does",
+  "objection.w28": "the four are counted as well",
+  "objection.w29": "there is a source for the link",
+  "objection.w30": "the gap is used as a finding",
+  "objection.w31": "the claim has an owner and an answer",
+  "objection.w32": "the claim is as large as the evidence",
+  "objection.w33": "the use comes first",
+  "objection.w34": "the counterexample is allowed to count",
+  "objection.w35": "one stage is honestly crossed out",
+  "objection.w36": "plan and law are kept apart"
+ }
+}

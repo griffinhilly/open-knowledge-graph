@@ -1,0 +1,778 @@
+{
+ "topic": "managing-anger-constructively",
+ "learner": "self",
+ "understand": {
+  "signal": "anger says that something seems wrong, unfair or in the way; it can be right, and it can rest on a mistake",
+  "two": "the feeling and the act are two things; you may feel all of it, and you choose the act",
+  "heat": "a review of 154 studies: what calms the body (slow breathing, muscle relaxation, a break) lowered anger on average; letting it out did not; jogging tended to raise it; ball games and play lowered it",
+  "cause": "calming down is only half: the cause is still there, and somebody has to deal with it",
+  "say": "what happened, what it did to me, what I ask for",
+  "right": "anger at being hurt or shamed is no fault of yours, and you need not be calm in order to be believed",
+  "other": "some people hide anger, some are often told that they look angry when they are not; ask",
+  "help": "if anger often ends in hitting, breaking things or being afraid of yourself, a doctor or counselor can help"
+ },
+ "can": {
+  "effect": {
+   "claim": "recognize",
+   "does": "tells what calms the body, what keeps it going and what deals with the cause"
+  },
+  "chain": {
+   "claim": "recognize",
+   "does": "finds the link in a chain from event to act"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "turns an angry message into one that can change something"
+  },
+  "signal": {
+   "claim": "explain",
+   "does": "checks what anger points to: a real wrong, a mistake, or an empty tank"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "thinks-letting-out-helps": {
+   "looks": "thinks that hitting, shouting or going over it lets the anger out",
+   "suggests": "many people say so, and it can feel good for a moment",
+   "next": "ask: is the body quieter after it, or busier?"
+  },
+  "forgets-the-cause": {
+   "looks": "takes calming down for solving it, or the other way round",
+   "suggests": "both are needed, one after the other",
+   "next": "ask: does this change what made the person angry?"
+  },
+  "mixes-the-links": {
+   "looks": "mixes up the links of the chain",
+   "suggests": "they follow each other within a second",
+   "next": "ask: did it happen outside, in the body, in the head, or did the person do it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "down-up-or-at-the-cause",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "effect",
+    "groups": {
+     "d": "brings the body down",
+     "u": "keeps the anger going",
+     "c": "deals with the cause"
+    },
+    "items": [
+     {
+      "t": "Ravi breathes out slowly ten times.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Selma sits down in the quiet stairwell for a while.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Otis lets his fists go soft, then his shoulders.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Nadia lies on her bed and listens to rain on the window.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Felix strokes the cat until his breath is slow.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Hana holds her hands under lukewarm water.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Ravi says: “I need a break,” and goes to the next room.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Selma stretches slowly, one side after the other.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Otis rocks in the hammock with his eyes half shut.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Nadia hums one low note, again and again.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Felix colors a page, field by field.",
+      "g": "d",
+      "e": {
+       "c": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Hana hits her pillow and thinks of him.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ravi types the angriest message he can.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Selma tells the story for the sixth time, louder each time.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Otis kicks the fence.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Nadia reads the cruel message over and over.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Felix slams every door on the way.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Hana plans in bed how she will pay it back.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Ravi shouts until his throat hurts.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Selma goes through the quarrel again in her head, word by word.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Otis plays the song that makes him rage.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      }
+     },
+     {
+      "t": "Nadia runs hard and curses him with every step.",
+      "g": "u",
+      "e": {
+       "d": "thinks-letting-out-helps",
+       "c": "thinks-letting-out-helps"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Felix says: “You took my bike. Please ask me first.”",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Hana asks for a lock for her locker.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Ravi shows the unfair grade to the teacher, with the rule.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Selma tells the counselor who takes her things.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Otis agrees with his sister on who has the room when.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Nadia asks what was meant, and it was a mistake.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Felix writes down three missed turns and shows them to the coach.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Hana tells her mother that her uncle hits her.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Ravi changes seats, away from the boy who pokes him.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Selma collects names for a ramp at the library.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Otis asks for the money back, with the receipt.",
+      "g": "c",
+      "e": {
+       "d": "forgets-the-cause",
+       "u": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "links-of-the-chain",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "chain",
+    "groups": {
+     "e": "the event",
+     "b": "a signal of the body",
+     "t": "a thought about it",
+     "a": "an act"
+    },
+    "items": [
+     {
+      "t": "The seat is taken when Zara comes back.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Somebody has drawn on Eli’s bag.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "The bus drives off in front of Malik’s nose.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“You are not on the list,” says the coach.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Her brother has eaten the last piece.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "The teacher calls on someone else for the third time.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "The game freezes one second before the end.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Two people whisper as Zara walks in.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "It says “canceled” on the door.",
+      "g": "e",
+      "e": {
+       "t": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Eli’s ears grow hot.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Malik’s heart beats faster.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Zara’s jaw goes tight.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "His hands turn into fists before he notices it.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Her breath gets short.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "A pressure rises behind his eyes.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Eli’s stomach turns hard.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Malik’s face goes red.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Her voice trembles.",
+      "g": "b",
+      "e": {
+       "a": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“They did that on purpose.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Eli is sure that nobody respects him.",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“That is against the rules.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“It is always me.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“Maybe she did not see it.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“He wants to make me look stupid.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Malik thinks of the weeks of work that he put into it.",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“Next time it will be even worse.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "“She promised me that seat.”",
+      "g": "t",
+      "e": {
+       "e": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Zara throws the bag into the corner.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Eli says: “Stop. That is mine.”",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Malik walks out and shuts the door.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "She writes three lines and deletes them again.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "He asks who has taken the chair.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Zara pushes the table away.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Eli tells his grandfather about it.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "Malik shouts back.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     },
+     {
+      "t": "She counts to twenty and then answers.",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-links"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-a-shout-to-a-request",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“You are such a thief! You ALWAYS take my stuff!”",
+      "e": "her sister took the charger, and now the phone is dead",
+      "w": "“You took my charger, and my phone went dead before my ride. Please ask me first, or buy your own with me.”"
+     },
+     {
+      "m": "“Thanks for NOTHING, great friend.”",
+      "e": "he waited an hour at the pool; nobody came or wrote",
+      "w": "“I waited an hour. I felt stupid standing there. Write to me next time, even if it is late.”"
+     },
+     {
+      "m": "“This school is a joke!!!”",
+      "e": "the elevator has been out of order for three weeks, and he uses a wheelchair",
+      "w": "“The elevator has been broken for three weeks. I miss two lessons a day. When will it be fixed, and what happens until then?”"
+     },
+     {
+      "m": "“You never let me do anything!!”",
+      "e": "the answer was no to the concert, with no reason given",
+      "w": "“You said no to the concert. I am disappointed and would like to know why. Is there a way it could work?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented message, not sent yet: {m} | what happened: {e}",
+   "ask": "underline what a reader would defend themselves against | write it new in three pieces: what happened; what it did to me; what I ask for | one way: {w} | is the anger still in it? it may be: strong and clear is not the same as cruel | when should it go out: now, in an hour, tomorrow? say why | last: in which case is a message to this person the wrong way?",
+   "watch": [
+    {
+     "see": "your request can be answered with yes or no",
+     "means": "then something can change",
+     "next": "add a day or a time"
+    },
+    {
+     "see": "it has become so polite that nobody sees what is wrong",
+     "means": "anger may be seen",
+     "next": "put the strongest true sentence back in"
+    },
+    {
+     "see": "you kept “always” or “never”",
+     "means": "the other one will look for the one exception",
+     "next": "write how often it was this month"
+    },
+    {
+     "see": "you say: “With this person that does not work”",
+     "means": "you may be right; words need somebody who listens",
+     "next": "go to somebody else who can act; you need not try again first"
+    },
+    {
+     "see": "the person you are angry with hurts you or frightens you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented messages; send nothing from this card | nobody has to talk calmly with somebody who hurts them"
+  },
+  {
+   "id": "what-is-the-anger-about",
+   "can": "signal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Malik’s friends met without him. He finds out from a photo. The photo is a year old.",
+      "a": "it rests on a mistake; the feeling was real, the reason was not; asking clears it up"
+     },
+     {
+      "s": "In Zara’s club the boys get the good field every week, the girls once a month.",
+      "a": "it points to something unfair; the anger can be used: count, write it down, ask for a plan, find others"
+     },
+     {
+      "s": "Eli has slept four hours and had no lunch. His sister hums, and he explodes.",
+      "a": "the tank is empty; food and rest first; he can say sorry, and need not hate himself for it"
+     },
+     {
+      "s": "Nadia’s stepmother locks her out whenever she speaks up. Nadia is furious and ashamed of it.",
+      "a": "her anger is right; it is not she who has to calm down first; a grown-up outside has to know today"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {s}",
+   "ask": "what does the anger point to: a wrong, a mistake, or a body that has run out? | which detail tells you? | what helps first, and what helps with the cause? | one answer: {a} | then turn it round: what would be lost if this person had never been angry? | last: “Anger is bad.” Find or invent a case that breaks this rule",
+   "watch": [
+    {
+     "see": "you say what the anger is good for in one of the cases",
+     "means": "that is why nobody should try to get rid of it altogether",
+     "next": "find an example from history: people who were angry about an unfair law"
+    },
+    {
+     "see": "you tell all four to calm down",
+     "means": "for Nadia that would mean: put up with it",
+     "next": "ask who has to change something in her case"
+    },
+    {
+     "see": "you know the empty tank",
+     "means": "most people do",
+     "next": "note what your tank needs first: sleep, food, quiet, somebody to talk to"
+    },
+    {
+     "see": "your anger often ends with hitting, breaking things or being afraid of yourself",
+     "means": "it can be treated, and asking for help is no shame",
+     "next": "tell a grown-up you trust and ask a doctor or school counselor"
+    },
+    {
+     "see": "one of the cases is like yours",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases"
+  }
+ ],
+ "left_out": {
+  "first steps with anger": "feeling-angry has them",
+  "many ways to calm down": "emotional-regulation-strategies has them",
+  "hitting a pillow": "not advised: the studies do not support it"
+ },
+ "sources": [
+  "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486788/ (summary only)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "effect": "an invented person is angry and does this. what does it do, for most people?",
+  "effect.d": "slow and quiet things lower the alarm in the body; that makes thinking possible again",
+  "effect.u": "it keeps the body busy or feeds the thoughts; studies did not find that letting it out makes anger smaller",
+  "effect.c": "it changes something about what made the person angry",
+  "effect.w1": "it keeps the body busy or feeds the thoughts; studies did not find that letting it out makes anger smaller | the pillow is not hurt, but the body practices and the thought stays",
+  "effect.w2": "it keeps the body busy or feeds the thoughts; studies did not find that letting it out makes anger smaller | jogging tended to raise anger in the studies; it is good for other things",
+  "effect.w3": "it changes something about what made the person angry | the cause is gone, since it was a misunderstanding",
+  "effect.w4": "it changes something about what made the person angry | anger is right here; somebody else has to stop it",
+  "chain": "one link from the story of an invented person who gets angry. which link is it?",
+  "chain.e": "it happens outside the person, and a camera would show it",
+  "chain.b": "the body gets ready; nobody chooses that",
+  "chain.t": "the person gives the event a meaning; it can be right or wrong",
+  "chain.a": "the person does something; here there is a choice, though it can be hard to find",
+  "chain.w1": "the body gets ready; nobody chooses that | it happens by itself; hitting would be an act",
+  "chain.w2": "the person gives the event a meaning; it can be right or wrong | a thought can also cool things down"
+ }
+}

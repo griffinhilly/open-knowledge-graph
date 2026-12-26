@@ -25,6 +25,14 @@
   "copies-or-list": {
    "means": "You may be mixing up copies of page parts and the list of addresses. Visiting pages makes both.",
    "next": "Ask: does it hold a picture or an address?"
+  },
+  "cookies-hold-everything": {
+   "means": "You may think that cookies store everything a site leaves behind.",
+   "next": "Say: the cache copies pictures, and cookies know who you are."
+  },
+  "overlooks-an-effect": {
+   "means": "You may think that clearing has no such effect.",
+   "next": "Say what each store holds: a list, copies or notes."
   }
  },
  "tasks": {

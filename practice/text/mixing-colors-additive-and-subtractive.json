@@ -1,0 +1,208 @@
+{
+ "title": "Mixing lights and inks",
+ "intro": "You are learning what comes out when lights, inks or tiny dots of color meet. Then you can work out a result before you see it.",
+ "errors": {
+  "mixes-like-paint": {
+   "means": "You may be using the paint rule for light.",
+   "next": "Ask whether each new lamp adds light or takes it away."
+  },
+  "mixes-like-light": {
+   "means": "You may be using the light rule for ink.",
+   "next": "Ask what each ink soaks up."
+  },
+  "gets-darker": {
+   "means": "You may be thinking of stirring paint.",
+   "next": "Remember that a second lamp never takes light away."
+  },
+  "gets-lighter": {
+   "means": "You may be thinking of lamps.",
+   "next": "Count what each layer of ink keeps back."
+  },
+  "leaves-one-out": {
+   "means": "You may have overlooked one of the two parts.",
+   "next": "Write down both parts before you answer."
+  },
+  "misreads-the-numbers": {
+   "means": "You may not be sure yet what 0 and 255 stand for.",
+   "next": "Say each number as none, half or full."
+  },
+  "thumb-rule-as-law": {
+   "means": "You may be taking red, yellow and blue for the start of all colors.",
+   "next": "Ask what the screen or the printer really uses."
+  },
+  "light-rule": {
+   "means": "You may be going by the bright colors.",
+   "next": "Ask whether each part shines by itself onto the same spot."
+  },
+  "ink-rule": {
+   "means": "You may be going by the word “color”.",
+   "next": "Ask whether light has to get past both colors."
+  },
+  "eye-rule": {
+   "means": "You may be seeing bits that are not there, since the colors lie on one spot.",
+   "next": "Ask whether you could still find single bits from close up."
+  }
+ },
+ "tasks": {
+  "light-or-ink": {
+   "title": "Light or ink?",
+   "about": "This checks that you can work out the result of mixing lights, inks, filters or screen numbers."
+  },
+  "which-rule-is-at-work": {
+   "title": "Which mixing is it?",
+   "about": "This checks that you can tell which of three ways of mixing is at work."
+  },
+  "bet-on-the-layers": {
+   "title": "Bet on the layers",
+   "materials": "white paper; colored pencils or crayons, for example {p} (other colors will do); each pencil with its name on it",
+   "setup": "Draw a table with three rows and three columns. Put the same three pencils along the top and down the side: {p}.",
+   "say": "Color each square lightly with its row’s pencil. Before you add the column’s pencil, write your bet: which color, and lighter or darker than both? Add the layer and compare. Which square surprised you most, and what does each pencil soak up there? Go over one square with the third color too. Write one rule for layers that all your squares obey. If you cannot tell the hues apart, judge lighter or darker and read the names.",
+   "watch": [
+    {
+     "see": "If the upper pencil covers the lower one:",
+     "means": "Wax and thick lead hide what is below.",
+     "next": "Press less, or change the order."
+    },
+    {
+     "see": "If “red on blue” and “blue on red” differ:",
+     "means": "With pencils, the top layer counts for more.",
+     "next": "Say so in your rule."
+    },
+    {
+     "see": "If a mixture comes out brown:",
+     "means": "The two soak up nearly everything between them, which is no mistake.",
+     "next": "Name the light that is left."
+    },
+    {
+     "see": "If every square is darker than its lighter partner:",
+     "means": "That is the rule for layers.",
+     "next": "Try to break it with any other pair."
+    }
+   ]
+  },
+  "numbers-for-a-color": {
+   "title": "Numbers for a color",
+   "materials": "paper and pencil",
+   "setup": "You are the screen. Each color is three numbers from 0 (off) to 255 (full), in the order red, green, blue. Your things: {c}.",
+   "say": "For each thing, write three numbers. First decide none, half or full for each light, then fine-tune. Give only the numbers to a partner, or read them again tomorrow. Which color comes to mind? Then change one recipe to make it paler, and one to make it darker. Keep the hue, the color family, about the same. Write down which numbers you moved.",
+   "watch": [
+    {
+     "see": "If brown is hard to find:",
+     "means": "On a screen, brown is a dark orange.",
+     "next": "Take orange and halve all three numbers."
+    },
+    {
+     "see": "If you made a color paler with less light:",
+     "means": "Paler means nearer to white.",
+     "next": "Raise the small numbers, not the big one."
+    },
+    {
+     "see": "If you wrote yellow as red and blue:",
+     "means": "The paint rule slipped in, since red and green light make yellow.",
+     "next": "Swap the blue light for green."
+    },
+    {
+     "see": "When your partner reads another color:",
+     "means": "Color names cover a wide range.",
+     "next": "Compare the largest and the smallest number first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mix.i1": "What color is the spot? Tap one. Then tap the check mark.",
+  "mix.i1.why": "Red and green light together look yellow.",
+  "mix.i2": "Which color do the two beams make? Tap one. Then tap the check mark.",
+  "mix.i2.why": "Green and blue light together look cyan, and lighter than either.",
+  "mix.i3": "How does the overlap look? Tap one. Then tap the check mark.",
+  "mix.i3.why": "Red and blue light add up to magenta.",
+  "mix.i4": "What do you see where all three meet? Tap one. Then tap the check mark.",
+  "mix.i4.why": "All three together give the eye what white light gives it.",
+  "mix.i5": "What happens to the spot? Tap one. Then tap the check mark.",
+  "mix.i5.why": "Yellow light is red and green; blue was the only one missing.",
+  "mix.i6": "What is left? Tap one. Then tap the check mark.",
+  "mix.i6.why": "Red and green are still on, and together they look yellow.",
+  "mix.i7": "What is left? Tap one. Then tap the check mark.",
+  "mix.i7.why": "Green and blue remain.",
+  "mix.i8": "What color is the spot? Tap one. Then tap the check mark.",
+  "mix.i8.why": "Now red, green and blue are all there.",
+  "mix.i9": "What changes? Tap one. Then tap the check mark.",
+  "mix.i9.why": "More of the same light is only more light.",
+  "mix.i10": "What color do you see? Tap one. Then tap the check mark.",
+  "mix.i10.why": "Red and blue are gone; green is what neither ink takes.",
+  "mix.i11": "Which color is left for your eye? Tap one. Then tap the check mark.",
+  "mix.i11.why": "Only blue light gets past both inks.",
+  "mix.i12": "What color shows where the inks overlap? Tap one. Then tap the check mark.",
+  "mix.i12.why": "Red is the one kind of light that neither ink takes.",
+  "mix.i13": "How does that patch look? Tap one. Then tap the check mark.",
+  "mix.i13.why": "One takes red, one green, one blue; hardly any light is left.",
+  "mix.i14": "Which one? Tap one. Then tap the check mark.",
+  "mix.i14.why": "The three together give a poor black, use much ink and dry slowly.",
+  "mix.i15": "Which inks does the printer put down? Tap one. Then tap the check mark.",
+  "mix.i15.why": "The paper itself sends back all the light.",
+  "mix.i16": "What do you see? Tap one. Then tap the check mark.",
+  "mix.i16.why": "Only green can pass both sheets.",
+  "mix.i17": "What do you see through both? Tap one. Then tap the check mark.",
+  "mix.i17.why": "What passes the first is stopped by the second.",
+  "mix.i18": "What color is it? Tap one. Then tap the check mark.",
+  "mix.i18.why": "Red and green are full, blue is off.",
+  "mix.i19": "Which color does the screen show? Tap one. Then tap the check mark.",
+  "mix.i19.why": "All three lights are off.",
+  "mix.i20": "What do you see on the screen? Tap one. Then tap the check mark.",
+  "mix.i20.why": "All three lights are full on.",
+  "mix.i21": "How does this square look? Tap one. Then tap the check mark.",
+  "mix.i21.why": "Three equal parts have no hue; here none of them is full.",
+  "mix.i22": "Which color do these numbers give? Tap one. Then tap the check mark.",
+  "mix.i22.why": "Red and blue are full, green is off.",
+  "mix.i23": "Name the color of this square. Tap one. Then tap the check mark.",
+  "mix.i23.why": "Full red and half green lie between red and yellow.",
+  "mix.i24": "What is this color closest to? Tap one. Then tap the check mark.",
+  "mix.i24.why": "Only the last pair, blue, is full.",
+  "mix.i25": "Which light do you turn up? Tap one. Then tap the check mark.",
+  "mix.i25.why": "Yellow already has red and green; the missing one leads to white.",
+  "mix.i26": "What do you expect? Tap one. Then tap the check mark.",
+  "mix.i26.why": "Each soaks up much of what the other sends back.",
+  "mix.i27": "What usually happens? Tap one. Then tap the check mark.",
+  "mix.i27.why": "Every pigment keeps back some more light.",
+  "mix.i28": "What is wrong with this? Tap one. Then tap the check mark.",
+  "mix.i28.why": "Red, yellow, blue is a painters’ rule of thumb. It says nothing about screens.",
+  "mix.i29": "What does the printer use for the red part? Tap one. Then tap the check mark.",
+  "mix.i29.why": "Magenta soaks up mostly green, so more blue is left for a violet.",
+  "mix.i30": "What do you see from a normal distance? Tap one. Then tap the check mark.",
+  "mix.i30.why": "The eye blends the dots with the white paper between them.",
+  "rule": "Which kind of mixing is this? Tap one. Then tap the check mark.",
+  "rule.a": "Light is added to light.",
+  "rule.s": "Each color takes light away.",
+  "rule.e": "Tiny bits blend in the eye.",
+  "rule.w1": "Both beams reach the same spot of the floor.",
+  "rule.w2": "The door sends back the light of both lamps.",
+  "rule.w3": "Every projector adds its own light.",
+  "rule.w4": "The wall gets both lights at once.",
+  "rule.w5": "A second beam adds light.",
+  "rule.w6": "Red, green and blue light add up to white.",
+  "rule.w7": "The ceiling gets some of each.",
+  "rule.w8": "The fog sends the light of both to you.",
+  "rule.w9": "More light and lighter: that is adding.",
+  "rule.w10": "Each window throws its own colored light on it.",
+  "rule.w11": "Both pigments soak up light in the same drop.",
+  "rule.w12": "Light has to pass both layers.",
+  "rule.w13": "In each thread both dyes soak up light.",
+  "rule.w14": "Each ink keeps back one part of the light.",
+  "rule.w15": "Little light gets past both.",
+  "rule.w16": "Both juices hold light back.",
+  "rule.w17": "Light passes the red twice and meets the yellow.",
+  "rule.w18": "More pigment soaks up more light.",
+  "rule.w19": "Both inks lie on the same spot now.",
+  "rule.w20": "Each glass takes away part of the light.",
+  "rule.w21": "From close up the single dots are still there.",
+  "rule.w22": "The threads lie side by side.",
+  "rule.w23": "Each knot has one color, and the knots lie side by side.",
+  "rule.w24": "Each stone keeps its color.",
+  "rule.w25": "Nobody’s shirt has changed.",
+  "rule.w26": "With a sharp eye you can still find each grain.",
+  "rule.w27": "Flowers and grass stand next to each other.",
+  "rule.w28": "The white gaps between the lines count too.",
+  "rule.w29": "Stitch lies beside stitch, not on top.",
+  "rule.w30": "No bead is orange."
+ }
+}

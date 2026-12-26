@@ -1,0 +1,187 @@
+{
+ "title": "Wasting less food",
+ "intro": "You are learning how food gets saved, from the shopping to the last leftover, and when it has to go.",
+ "errors": {
+  "saves-the-unsafe": {
+   "means": "Throwing food away may feel like the bigger wrong.",
+   "next": "Ask first: is it safe? Only then: how do we use it?"
+  },
+  "throws-away-the-good": {
+   "means": "It may not look like the picture, so it seems spoiled.",
+   "next": "Name what exactly is wrong with it."
+  },
+  "blames-people": {
+   "means": "Blaming a person is a quick answer.",
+   "next": "Ask yourself: what in the plan, the pack or the day led to it?"
+  },
+  "misreads-the-numbers": {
+   "means": "Big numbers impress, and their meaning can slip.",
+   "next": "Ask yourself: a part of what, in which year and counted how?"
+  },
+  "late-help-only": {
+   "means": "You may have missed the step at which this idea saves the food.",
+   "next": "Go step by step: the shop, the shelf, the kitchen, the end."
+  },
+  "counts-wrong": {
+   "means": "Parts and wholes may have changed places.",
+   "next": "Write down what one whole is."
+  }
+ },
+ "tasks": {
+  "where-does-it-help": {
+   "title": "Where does it help?",
+   "about": "This checks that you can order ideas by the step at which they save food."
+  },
+  "rescue-or-not": {
+   "title": "Rescue or not?",
+   "about": "This checks that you can decide between rescue and trash, and read numbers."
+  },
+  "the-front-of-the-shelf": {
+   "title": "The front of the shelf",
+   "materials": "Paper and a pencil",
+   "setup": "This has to go first:\n{left}",
+   "say": "Invent a meal that uses all of it and at most two things more.\nWrite what a grown-up does at the stove or with a knife, and what you do.\nWhat if someone is allergic to egg, milk or wheat?\nSome ideas:\n{ideas}\nGive your dish a name that would sell it.",
+   "watch": [
+    {
+     "see": "If you need five more things:",
+     "means": "Then you are shopping, not saving.",
+     "next": "Leave out all but two."
+    },
+    {
+     "see": "If the leftovers stood in the warm:",
+     "means": "Then they are not saved, they are thrown out.",
+     "next": "Write how long each was out."
+    },
+    {
+     "see": "If your dish has a name from your family:",
+     "means": "That is how many good dishes began.",
+     "next": "Ask at home for one more."
+    },
+    {
+     "see": "If cooked food in it is warmed again:",
+     "means": "It has to be steaming hot all through: 165°F (74°C).",
+     "next": "Write that beside the grown-up’s step."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "cooked rice from yesterday (kept cold), half a cabbage, two eggs, a limp carrot": "Cooked rice from yesterday (kept cold), half a cabbage, two eggs, a limp carrot.",
+    "fried rice; cabbage pancakes; rice soup with egg": "Fried rice.\nCabbage pancakes.\nRice soup with egg.",
+    "dry bread, soft tomatoes, a heel of cheese, an onion": "Dry bread, soft tomatoes, a heel of cheese, an onion.",
+    "bread soup; baked bread with tomato; bread dumplings": "Bread soup.\nBaked bread with tomato.\nBread dumplings.",
+    "cooked lentils from yesterday, wilted spinach, plain yogurt, a lemon": "Cooked lentils from yesterday, wilted spinach, plain yogurt, a lemon.",
+    "lentil soup; lentil cakes with yogurt; warm lentil salad": "Lentil soup.\nLentil cakes with yogurt.\nWarm lentil salad.",
+    "ripe bananas, oats, a little milk, a handful of raisins": "Ripe bananas, oats, a little milk, a handful of raisins.",
+    "banana oat cookies; oatmeal; frozen banana cream": "Banana oat cookies.\nOatmeal.\nFrozen banana cream.",
+    "cooked chicken from yesterday (kept cold), tortillas, a pepper, canned corn": "Cooked chicken from yesterday (kept cold), tortillas, a pepper, canned corn.",
+    "tacos; chicken corn soup; baked tortillas": "Tacos.\nChicken corn soup.\nBaked tortillas."
+   }
+  },
+  "find-the-cause": {
+   "title": "Find the cause",
+   "materials": "Paper and a pencil",
+   "setup": "The story:\n{story}",
+   "say": "Write what happened, without saying that someone is bad.\nAsk why, three times in a row.\nName one small change that costs little.\nHow would they notice after two weeks that it works?\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your cause is the word lazy or careless:",
+     "means": "It explains nothing and hurts.",
+     "next": "Ask what made it hard."
+    },
+    {
+     "see": "If your change is compost:",
+     "means": "That comes after the waste.",
+     "next": "Go one step back."
+    },
+    {
+     "see": "If your change costs nothing:",
+     "means": "People will try it.",
+     "next": "Say who does it and on which day."
+    },
+    {
+     "see": "If you thought of your own home:",
+     "means": "Every home wastes something.",
+     "next": "Offer one idea, do not hold a trial."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "the Okafors bought spinach on Saturday; on Thursday it was slime; it was behind the juice": "The Okafors bought spinach on Saturday.\nOn Thursday it was slime.\nIt was behind the juice.",
+    "cause: nobody saw it; change: a box at the front for what has to go first": "Cause: nobody saw it.\nChange: a box at the front for what has to go first.",
+    "Marta’s mother works nights; the planned dinners stay raw in the refrigerator": "Marta’s mother works nights.\nThe planned dinners stay raw in the refrigerator.",
+    "cause: the plan does not fit the shifts; change: two dinners that keep, or are frozen on day one": "Cause: the plan does not fit the shifts.\nChange: two dinners that keep, or are frozen on day one.",
+    "at the Lins’ party half the noodles were left, and they stood out until midnight": "At the Lins’ party half the noodles were left, and they stood out until midnight.",
+    "cause: too much cooked, and no clock; change: ask who comes, put half in the cold at once": "Cause: too much cooked, and no clock.\nChange: ask who comes, put half in the cold at once.",
+    "Grandpa throws out all cans on their best-by day": "Grandpa throws out all cans on their best-by day.",
+    "cause: the date is taken for danger; change: explain what best by means": "Cause: the date is taken for danger.\nChange: explain what best by means."
+   }
+  }
+ },
+ "lines": {
+  "step": "At which step does this idea save food? Tap one. Then tap the check mark.",
+  "step.b": "Less comes into the house that nobody needs.",
+  "step.k": "It lasts longer or is seen in time.",
+  "step.u": "Parts and leftovers turn into a meal.",
+  "step.g": "People come first, then animals, then soil.",
+  "res.i1": "What is the right end for it? Tap one. Then tap the check mark.",
+  "res.i1.why": "It was more than 2 hours in the warm, 1 hour if it is hotter than 90°F. Giving it away would only pass on the risk.",
+  "res.i2": "What are they good for? Tap one. Then tap the check mark.",
+  "res.i2.why": "Shape has nothing to do with taste.",
+  "res.i3": "What may help? Tap one. Then tap the check mark.",
+  "res.i3.why": "The leaves take up water again; slimy ones go on the compost.",
+  "res.i4": "What is a better question? Tap one. Then tap the check mark.",
+  "res.i4.why": "Big packs, late shifts, unclear dates and changed plans are common causes.",
+  "res.i5": "How much is that? Tap one. Then tap the check mark.",
+  "res.i5.why": "60% of 1.05 is 0.63; the rest came from shops, restaurants and canteens.",
+  "res.i6": "May you add them to 32%? Tap one. Then tap the check mark.",
+  "res.i6.why": "One number starts at the harvest, the other at the shop.",
+  "res.i7": "What do you check first? Tap one. Then tap the check mark.",
+  "res.i7.why": "Newer reports count loss and waste apart, with better data.",
+  "res.i8": "How much is it in 52 weeks? Tap one. Then tap the check mark.",
+  "res.i8.why": "52 × 9 = 468.",
+  "res.i9": "Which is cheaper for what they eat? Tap one. Then tap the check mark.",
+  "res.i9.why": "The bag costs $5 for 6 eaten oranges, unless the other four are used.",
+  "res.i10": "What changes most? Tap one. Then tap the check mark.",
+  "res.i10.why": "The reason was the size, not the guests.",
+  "res.i11": "What might be a cause? Tap one. Then tap the check mark.",
+  "res.i11.why": "In some schools longer lunch breaks lowered waste; ask before you judge.",
+  "res.i12": "What do you answer? Tap one. Then tap the check mark.",
+  "res.i12.why": "3 to 4 days in the cold is the limit; saving starts sooner.",
+  "res.i13": "Can it be saved? Tap one. Then tap the check mark.",
+  "res.i13.why": "2 hours have not passed. The limit is 1 hour if it is hotter than 90°F.",
+  "res.i14": "What is lost? Tap one. Then tap the check mark.",
+  "res.i14.why": "Peeled by a grown-up, the stem is sweet and crisp.",
+  "res.i15": "May they go into a soup? Tap one. Then tap the check mark.",
+  "res.i15.why": "Not every part of a plant is food; ask before you try a new part.",
+  "res.i16": "Good idea? Tap one. Then tap the check mark.",
+  "res.i16.why": "Green and sprouted potatoes go to the compost.",
+  "res.i17": "Where is the gap? Tap one. Then tap the check mark.",
+  "res.i17.why": "Compost saves a little at the end; eating it saves all of it.",
+  "res.i18": "What is the simplest fix? Tap one. Then tap the check mark.",
+  "res.i18.why": "The plan did not fit the week.",
+  "res.i19": "What will it say? Tap one. Then tap the check mark.",
+  "res.i19.why": "People who use a pantry deserve safe food like everyone else.",
+  "res.i20": "What is the lesson? Tap one. Then tap the check mark.",
+  "res.i20.why": "A pattern of three weeks says more than a good intention.",
+  "res.i21": "Where do you start? Tap one. Then tap the check mark.",
+  "res.i21.why": "The bigger cause first.",
+  "res.i22": "What would you tell them? Tap one. Then tap the check mark.",
+  "res.i22.why": "Nobody has to be a trash can; stop when you are full and keep the rest.",
+  "res.i23": "What part is that? Tap one. Then tap the check mark.",
+  "res.i23.why": "5 of 20 is ¼.",
+  "res.i24": "What do cooks do with it? Tap one. Then tap the check mark.",
+  "res.i24.why": "It gives taste and is lifted out at the end; wax or paper rinds go to the trash.",
+  "res.i25": "How much of the bag was wasted? Tap one. Then tap the check mark.",
+  "res.i25.why": "5 − 1 = 4 pounds, and 4 of 5 pounds are four fifths.",
+  "res.i26": "What does the date tell? Tap one. Then tap the check mark.",
+  "res.i26.why": "The date speaks of quality. The cold and the time since opening count for safety.",
+  "res.i27": "What is the best moment to put it away? Tap one. Then tap the check mark.",
+  "res.i27.why": "The limit is 2 hours, and 1 hour if it is hotter than 90°F. Half an hour is left.",
+  "res.i28": "Should both make the same change? Tap one. Then tap the check mark.",
+  "res.i28.why": "Bread can be frozen, lettuce cannot. The change has to fit the food and the cause.",
+  "res.i29": "What is different about them? Tap one. Then tap the check mark.",
+  "res.i29.why": "Many crooked vegetables never reach a shop. Eating them saves good food.",
+  "res.i30": "By which part did the waste go down? Tap one. Then tap the check mark.",
+  "res.i30.why": "12 − 9 = 3, and 3 of 12 is ¼. You compare with the first number."
+ }
+}

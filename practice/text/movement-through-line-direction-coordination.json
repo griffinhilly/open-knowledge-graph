@@ -1,0 +1,148 @@
+{
+ "title": "How lines stand to one another",
+ "intro": "You are learning to say how several lines stand to one another, and where they lead the lines of a picture together.",
+ "errors": {
+  "names-one-line-only": {
+   "means": "You may have stopped at the first line.",
+   "next": "Take a second line and ask: same way, meeting or crossing?"
+  },
+  "mixes-same-way-and-meeting": {
+   "means": "Lines often look parallel over a short piece.",
+   "next": "Picture both longer and ask whether the gap stays the same."
+  },
+  "forgets-the-lines-go-on": {
+   "means": "The lines may meet outside what is drawn.",
+   "next": "Lay a pencil on each line and slide it on."
+  },
+  "slant-always-stands-out": {
+   "means": "A rule of thumb about slanting lines may have felt like a law.",
+   "next": "Count which direction occurs only once."
+  },
+  "mood-for-direction": {
+   "means": "You may have given a mood, when the question was what is on the sheet.",
+   "next": "Ask whether somebody could check it with a ruler."
+  }
+ },
+ "tasks": {
+  "how-do-the-lines-stand": {
+   "title": "How do the lines stand?",
+   "about": "This checks that you can tell whether lines run the same way, meet or break the row."
+  },
+  "which-one-breaks-the-row": {
+   "title": "Which one breaks the row?",
+   "about": "This checks that you can judge what lines do together."
+  },
+  "twelve-lines-one-plan": {
+   "title": "Twelve lines, one plan",
+   "materials": "pencil, paper and ruler",
+   "setup": "Plan: {r}.\nChange: {b}.",
+   "say": "Draw twelve straight lines with a ruler so that the plan holds, small, on half a sheet. On the other half, draw them again and make the change.\nCover the plan and ask a partner: what do the lines have in common, and which does not fit? Alone, turn the sheets over and answer tomorrow. Write one sentence for a reader who cannot see the sheet.",
+   "watch": [
+    {
+     "see": "If your partner names the changed line at once:",
+     "means": "The common direction was clear.",
+     "next": "Make the change smaller, step by step, until it is missed."
+    },
+    {
+     "see": "If your partner names another line:",
+     "means": "An older line was off by accident.",
+     "next": "Measure which lines are not where the plan wants them."
+    },
+    {
+     "see": "If your sentence says only lively or calm:",
+     "means": "That is an effect, and nobody can picture it.",
+     "next": "Add number, direction and place."
+    }
+   ]
+  },
+  "lines-under-a-picture": {
+   "title": "Lines under a picture",
+   "materials": "thin paper, pencil and a printed picture; or sketch from a screen",
+   "setup": "Picture: {x}.",
+   "say": "Lay thin paper over the picture, or sketch it small beside it. Draw only the five to eight longest straight lines, with no things.\nHow do they stand to one another: the same way, one point, crossing or one against the rest? Mark the point or the odd line. Compare with the picture. What stands there? Is it what the picture is about, or something else?",
+   "watch": [
+    {
+     "see": "If the lines meet at an empty spot:",
+     "means": "That happens a lot, and lines alone do not make a picture good or bad.",
+     "next": "Ask what you would place there."
+    },
+    {
+     "see": "If you drew every edge:",
+     "means": "The relation drowns.",
+     "next": "Keep the longest five."
+    },
+    {
+     "see": "If you find no relation:",
+     "means": "Some pictures have none.",
+     "next": "Choose another picture and compare the two."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rel": "How do the lines stand to one another? Tap one. Then tap the check mark.",
+  "rel.s": "The gap between the lines stays the same, so they run the same way: they are parallel.",
+  "rel.m": "Made longer, all of them run through one point: they converge.",
+  "rel.x": "All but one share a direction; that one breaks it.",
+  "odd.i1": "Which one stands out by its direction? Tap one. Then tap the check mark.",
+  "odd.i1.why": "45 occurs once, 90 three times.",
+  "odd.i2": "Which one stands out by its direction? Tap one. Then tap the check mark.",
+  "odd.i2.why": "The level line is the only one of its kind here; the slants are the crowd.",
+  "odd.i3": "Which one stands out by its direction? Tap one. Then tap the check mark.",
+  "odd.i3.why": "A line can only break a direction that the others share.",
+  "odd.i4": "What will happen if they go on to the right? Tap one. Then tap the check mark.",
+  "odd.i4.why": "The gap shrinks by the same step each time; two steps more and it is gone.",
+  "odd.i5": "What will happen if they go on? Tap one. Then tap the check mark.",
+  "odd.i5.why": "The gap does not change: the lines are parallel.",
+  "odd.i6": "What do they mark? Tap one. Then tap the check mark.",
+  "odd.i6.why": "Make the lines longer in your mind: all six run through the lamp.",
+  "odd.i7": "Which of the two do the lines point at? Tap one. Then tap the check mark.",
+  "odd.i7.why": "The bike is where the lines meet. Whether a viewer looks there first is another question.",
+  "odd.i8": "Whose sentence can be checked with a tool? Tap one. Then tap the check mark.",
+  "odd.i8.why": "Max tells what is on the sheet; Joy tells what it does to her.",
+  "odd.i9": "What is the smallest change? Tap one. Then tap the check mark.",
+  "odd.i9.why": "If all are turned, they share a direction again.",
+  "odd.i10": "Which picture shows that this is false? Tap one. Then tap the check mark.",
+  "odd.i10.why": "Among forty equal slants no single one stands out; the other two pictures fit the sentence.",
+  "odd.i11": "Which relation is that? Tap one. Then tap the check mark.",
+  "odd.i11.why": "The columns share a direction, the ad breaks it.",
+  "odd.i12": "What does this tell us? Tap one. Then tap the check mark.",
+  "odd.i12.why": "The rule of thumb is about direction alone; a picture has more in it than that.",
+  "odd.i13": "What has changed? Tap one. Then tap the check mark.",
+  "odd.i13.why": "Against the edge of the table they are level now; to one another they are as parallel as before.",
+  "odd.i14": "What is true? Tap one. Then tap the check mark.",
+  "odd.i14.why": "On the ground the gap stays; in the picture far things are smaller, and so is the gap.",
+  "odd.i15": "Which one breaks the common direction? Tap one. Then tap the check mark.",
+  "odd.i15.why": "The others lie within 3 degrees of one another; 80 is far off.",
+  "odd.i16": "Which one breaks the common direction? Tap one. Then tap the check mark.",
+  "odd.i16.why": "Four of them are upright or almost; 45 is far from them.",
+  "odd.i17": "Do all four aim at one point? Tap one. Then tap the check mark.",
+  "odd.i17.why": "Aiming at one point means that every line, made longer, runs through it.",
+  "odd.i18": "Which plan does that? Tap one. Then tap the check mark.",
+  "odd.i18.why": "Only lines from the corners toward the word meet there; level or upright ones run past it.",
+  "odd.i19": "Which answer lets your friend picture it? Tap one. Then tap the check mark.",
+  "odd.i19.why": "Number, relation and place can be pictured without eyes; a mood alone cannot.",
+  "odd.i20": "What does this not show? Tap one. Then tap the check mark.",
+  "odd.i20.why": "People were asked how appealing it was, not how lively.",
+  "odd.i21": "What do the three edges make together? Tap one. Then tap the check mark.",
+  "odd.i21.why": "They have the same direction and lie on one line, so they can be read as one.",
+  "odd.i22": "Which new relation can the third line not make? Tap one. Then tap the check mark.",
+  "odd.i22.why": "To break a direction it would have to run another way.",
+  "odd.i23": "Where is the point that they mark? Tap one. Then tap the check mark.",
+  "odd.i23.why": "All ribs start at the stick; that is the one point they share.",
+  "odd.i24": "What does the triangle show? Tap one. Then tap the check mark.",
+  "odd.i24.why": "The three lines meet two by two, in three points; no point lies on all three.",
+  "odd.i25": "Which one stands out by its direction? Tap one. Then tap the check mark.",
+  "odd.i25.why": "110 occurs once, 20 three times. That all four slant does not matter.",
+  "odd.i26": "How do the lines stand to one another? Tap one. Then tap the check mark.",
+  "odd.i26.why": "Both gaps shrink by the same amount. A little higher they are gone, and the lines meet.",
+  "odd.i27": "What can a listener learn from this? Tap one. Then tap the check mark.",
+  "odd.i27.why": "Number and direction are given, so one can picture the lines and name the odd one.",
+  "odd.i28": "Which sail stands out by its direction? Tap one. Then tap the check mark.",
+  "odd.i28.why": "Nine share a direction, and the tenth breaks it. Leaning alone does not make a sail stand out.",
+  "odd.i29": "What happens if you make both longer at both ends, as far as needed? Tap one. Then tap the check mark.",
+  "odd.i29.why": "On a flat sheet, only parallel lines keep their distance. All others meet somewhere.",
+  "odd.i30": "What does the fifth line do? Tap one. Then tap the check mark.",
+  "odd.i30.why": "Aiming at a point means that the line, made longer, runs through it. The fifth one misses."
+ }
+}

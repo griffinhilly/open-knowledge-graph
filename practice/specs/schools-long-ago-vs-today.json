@@ -65,6 +65,11 @@
    "looks": "picks something that the little story does not say",
    "suggests": "may have read fast, or may be guessing",
    "next": "read the story again together and put a finger on the words that show it"
+  },
+  "still-done-today": {
+   "looks": "thinks a thing of both times is gone",
+   "suggests": "may think that this belongs to the old days only, but it is still done",
+   "next": "ask: have you seen this at your school?"
   }
  },
  "tasks": [
@@ -187,7 +192,7 @@
       "t": "Friends play tag at recess.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r15"
@@ -196,7 +201,7 @@
       "t": "A pupil reads aloud to the class.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r16"
@@ -205,7 +210,7 @@
       "t": "Somebody gets a word wrong in a spelling contest.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r17"
@@ -214,7 +219,7 @@
       "t": "A map of the world hangs on the wall.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r18"
@@ -223,7 +228,7 @@
       "t": "Two pupils whisper, and the teacher hears it.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r19"
@@ -232,7 +237,7 @@
       "t": "An older pupil helps a younger one to read.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r20"
@@ -241,7 +246,7 @@
       "t": "Pupils carry their lunch from home.",
       "g": "b",
       "e": {
-       "t": "older-than-you-think",
+       "t": "still-done-today",
        "n": "older-than-you-think"
       },
       "w": "r21"

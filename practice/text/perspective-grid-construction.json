@@ -1,0 +1,168 @@
+{
+ "title": "Building a perspective grid",
+ "intro": "You are learning to build a floor of square tiles in perspective and to use it to size and place things.",
+ "errors": {
+  "spaces-the-lines-evenly": {
+   "means": "You may be carrying the real floor straight over to the paper.",
+   "next": "Draw one diagonal through your tiles. Is it straight?"
+  },
+  "shrinks-by-a-guess": {
+   "means": "You know that the steps shrink, but may not know by how much.",
+   "next": "Take the ruler. The straight diagonal gives the place."
+  },
+  "mixes-the-two-points": {
+   "means": "You may see two points on one line and no difference between them.",
+   "next": "Ask what runs there: tile edges or tile diagonals?"
+  },
+  "halves-on-the-paper": {
+   "means": "You may be forgetting that the far half looks smaller.",
+   "next": "Draw both diagonals of the tile."
+  },
+  "takes-the-grid-for-a-rule": {
+   "means": "You may see the grid lines as the only places for things.",
+   "next": "Put a cup in the middle of a tile."
+  },
+  "starts-at-the-end": {
+   "means": "You may be thinking back from the finished drawing.",
+   "next": "Ask: what must already be on the paper for this step?"
+  },
+  "swaps-two-steps": {
+   "means": "You may be doing both without noticing their order.",
+   "next": "Try the later one first. What is missing?"
+  }
+ },
+ "tasks": {
+  "steps-of-the-grid": {
+   "title": "Steps of the grid",
+   "about": "This checks that you can put the steps of three constructions in order."
+  },
+  "place-it-on-the-grid": {
+   "title": "Place it on the grid",
+   "about": "This checks that you can find lines and widths, spot a wrong step and place things."
+  },
+  "floor-of-tiles": {
+   "title": "A floor of tiles",
+   "materials": "paper with the wide side at the bottom, a sharp pencil and a centimeter ruler",
+   "setup": "Draw a base line near the lower edge and a horizon line {h} cm above it. Put the vanishing point in its middle and the distance point {d} cm to the left.",
+   "say": "Mark every 3 cm on the base line, four tiles each side of the middle.\nJoin all marks to the vanishing point.\nJoin the far right mark to the distance point.\nThrough each crossing on this diagonal, draw a level line.\nCheck for lines at {r} cm.\nDraw the diagonal of another row. Does it run through the corners?\nAdd a post one tile high in front, and the same post three tiles back.",
+   "watch": [
+    {
+     "see": "If your crossings give other numbers:",
+     "means": "One mark or one point has slipped.",
+     "next": "Check the distance point first, then the 3 cm marks."
+    },
+    {
+     "see": "If your cross lines are not level:",
+     "means": "The ruler was laid by eye.",
+     "next": "Measure the height at both sides of the sheet."
+    },
+    {
+     "see": "If your second diagonal misses the corners:",
+     "means": "Some cross line is off.",
+     "next": "Draw it again from the crossing."
+    },
+    {
+     "see": "If your far post is as tall as the front one:",
+     "means": "It does not follow the grid.",
+     "next": "Measure the tile width at its foot."
+    }
+   ]
+  },
+  "mend-the-floor": {
+   "title": "Mend the floor",
+   "materials": "paper, a pencil and a centimeter ruler",
+   "setup": "Draw this floor, with the horizon 12 cm above the base and tiles 3 cm wide at the front: {w}.",
+   "say": "Draw a diagonal through several tiles and lay the ruler along it. Is it straight?\nWrite in one sentence what is wrong, and why the eye may or may not notice it. Then mend it.\nExplain, to a partner or in writing, why a straight line on the floor must be straight in the drawing.\nLast, draw two diagonals in one tile to mark its true middle. How far is it from the middle on the paper?",
+   "watch": [
+    {
+     "see": "If the halved steps look right to you:",
+     "means": "They are close: 7 is near 7.2, and 7.5 is near 8.",
+     "next": "Lengthen the diagonal by three more tiles."
+    },
+    {
+     "see": "If you say the diagonal bends because the floor is far away:",
+     "means": "A straight line stays straight in a perspective drawing.",
+     "next": "Look along the edge of a real table."
+    },
+    {
+     "see": "If you mend the lines by eye:",
+     "means": "That is good for a sketch, but not for a proof.",
+     "next": "Use the diagonal."
+    },
+    {
+     "see": "If you find no difference for the middle:",
+     "means": "The tile is too small.",
+     "next": "Draw one large tile, 9 cm wide."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grid": "Put the steps of a floor grid in order. Tap them in order. Then tap the check mark.",
+  "grid.why": "Each step needs what the step before has put on the paper: marks need the base line, crossings need lines and diagonal.",
+  "mid": "A receding tile is drawn. Put the steps for a window in its middle in order. Tap them in order. Then tap the check mark.",
+  "mid.why": "Only both diagonals together give the middle, and the window needs the middle first.",
+  "figure": "A figure 2 tiles tall stands at the front. Put the steps for an equal figure farther back in order. Tap them in order. Then tap the check mark.",
+  "figure.why": "The place gives the tile, the tile gives the measure, the measure gives the height.",
+  "grid.i1": "A student spaces the cross lines at 2, 4, 6, 8 cm. How can the student see with one ruler line that this is wrong? Tap one. Then tap the check mark.",
+  "grid.i1.why": "The diagonal of a row of square tiles is one straight line on the floor, so it must be straight in the drawing.",
+  "grid.i2": "Which lines of the grid run to the distance point? Tap one. Then tap the check mark.",
+  "grid.i2.why": "The side edges run to the vanishing point; the front edges stay level.",
+  "grid.i3": "Which lines of the grid run to the vanishing point? Tap one. Then tap the check mark.",
+  "grid.i3.why": "The diagonals run to the distance point, and the front edges stay level.",
+  "grid.i4": "The distance point is moved farther out, and everything else stays. What happens to the first row of tiles? Tap one. Then tap the check mark.",
+  "grid.i4.why": "A flatter diagonal crosses the next line lower down: the viewer stands farther back.",
+  "grid.i5": "The horizon is 12 cm above the base line. A tile is 4 cm wide on the base line. How wide is a tile whose near edge stands 6 cm up? Tap one. Then tap the check mark.",
+  "grid.i5.why": "6 is half the way to the horizon, so half of the width is left.",
+  "grid.i6": "The horizon is 12 cm up. A tile is 4 cm wide on the base line. How wide is a tile whose near edge stands 9 cm up? Tap one. Then tap the check mark.",
+  "grid.i6.why": "Three quarters of the way to the horizon, so one quarter of the width is left.",
+  "grid.i7": "The horizon is 10 cm up. A figure on the base line is 5 cm tall. How tall is an equal figure whose feet stand 4 cm up? Tap one. Then tap the check mark.",
+  "grid.i7.why": "Four tenths of the way are gone, so six tenths of 5 are left.",
+  "grid.i8": "Where is the middle of a receding tile? Tap one. Then tap the check mark.",
+  "grid.i8.why": "The diagonals of a square cross in its middle, from every point of view.",
+  "grid.i9": "Compare the crossing of the diagonals with the place halfway up on the paper. Where is the crossing? Tap one. Then tap the check mark.",
+  "grid.i9.why": "The near half of the tile looks deeper than the far half.",
+  "grid.i10": "A tile runs from 0 to 4 cm, and the horizon is 12 cm up. Where does its middle lie? Tap one. Then tap the check mark.",
+  "grid.i10.why": "On the base the tile is as wide as 3, at 4 cm as wide as 2; the crossing divides the height in the ratio 3 to 2.",
+  "grid.i11": "A chair should stand between two tiles. What does the grid say? Tap one. Then tap the check mark.",
+  "grid.i11.why": "The grid tells the scale at each place; it does not say where things have to be.",
+  "grid.i12": "The grid is finished, and the drawing on it as well. What about the grid lines? Tap one. Then tap the check mark.",
+  "grid.i12.why": "They are a help; some artists let them show.",
+  "grid.i13": "Why does the diagonal work for tiles and not for boards that are twice as long as wide? Tap one. Then tap the check mark.",
+  "grid.i13.why": "The diagonal of a long board has another direction and needs its own point; or count each board as two tiles.",
+  "grid.i14": "A hall has 5 tiles in front of a pillar. You see lines at 4, 6, 7.2, 8 and 8.6 cm. Where does the pillar stand? Tap one. Then tap the check mark.",
+  "grid.i14.why": "The first tile ends at line 1, so the fifth ends at line 5.",
+  "grid.i15": "No line of the floor ever reaches the horizon. Why? Tap one. Then tap the check mark.",
+  "grid.i15.why": "With the horizon at 12, line n stands at 12 times n divided by 2 plus n: always less than 12.",
+  "grid.i16": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i16.why": "The crossing on the diagonal lies at 12 times 3, divided by 2 plus 3; so the steps are 4, 2, 1.2 cm.",
+  "grid.i17": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i17.why": "The crossing on the diagonal lies at 12 times 3, divided by 1 plus 3; so the steps are 6, 2, 1 cm.",
+  "grid.i18": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i18.why": "The crossing on the diagonal lies at 12 times 3, divided by 3 plus 3; so the steps are 3, 1.8, 1.2 cm.",
+  "grid.i19": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i19.why": "The crossing on the diagonal lies at 15 times 3, divided by 2 plus 3; so the steps are 5, 2.5, 1.5 cm.",
+  "grid.i20": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i20.why": "The crossing on the diagonal lies at 20 times 3, divided by 3 plus 3; so the steps are 5, 3, 2 cm.",
+  "grid.i21": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i21.why": "The crossing on the diagonal lies at 24 times 3, divided by 2 plus 3; so the steps are 8, 4, 2.4 cm.",
+  "grid.i22": "How high above the base line does line 4 stand? Tap one. Then tap the check mark.",
+  "grid.i22.why": "The crossing on the diagonal lies at 12 times 4, divided by 2 plus 4; so the steps are 4, 2, 1.2, 0.8 cm.",
+  "grid.i23": "How high above the base line does line 4 stand? Tap one. Then tap the check mark.",
+  "grid.i23.why": "The crossing on the diagonal lies at 20 times 4, divided by 3 plus 4; so the steps are 5, 3, 2, 1.43 cm.",
+  "grid.i24": "How high above the base line does line 3 stand? Tap one. Then tap the check mark.",
+  "grid.i24.why": "The crossing on the diagonal lies at 30 times 3, divided by 3 plus 3; so the steps are 7.5, 4.5, 3 cm.",
+  "grid.i25": "The horizon is 15 cm up. A post on the base line is 10 cm tall. How tall is an equal post whose foot stands 6 cm up? Tap one. Then tap the check mark.",
+  "grid.i25.why": "Six fifteenths of the way are gone, so nine fifteenths of 10 are left.",
+  "grid.i26": "The horizon is 10 cm up. A tile is 5 cm wide on the base line. Farther back, an equal tile is 2 cm wide at its near edge. How high up is this edge? Tap one. Then tap the check mark.",
+  "grid.i26.why": "Two fifths of the width are left, so three fifths of the way to the horizon are gone.",
+  "grid.i27": "You move the distance point nearer to the vanishing point. What has the viewer done? Tap one. Then tap the check mark.",
+  "grid.i27.why": "The distance point tells how far the eye is from the paper. Standing up would lift the horizon line.",
+  "grid.i28": "A post is 2 tiles tall. Its foot stands on line 3, where a tile is 1.8 cm wide. How tall do you draw it? Tap one. Then tap the check mark.",
+  "grid.i28.why": "The tile at its foot gives the scale: 2 times 1.8.",
+  "grid.i29": "The horizon is 12 cm up. A tile runs from 6 to 8 cm, where it is 2 cm wide in front and 1.33 cm at the back. Where does its middle lie? Tap one. Then tap the check mark.",
+  "grid.i29.why": "The diagonals cross nearer to the far edge. They divide the 2 cm of height in the ratio 3 to 2.",
+  "grid.i30": "A round rug just fits into a square of two by two tiles. Where does it touch the sides of the square? Tap one. Then tap the check mark.",
+  "grid.i30.why": "The rug touches each side in its true middle, and there the line between two tiles ends. On the side edges, a ruler gives a wrong middle."
+ }
+}

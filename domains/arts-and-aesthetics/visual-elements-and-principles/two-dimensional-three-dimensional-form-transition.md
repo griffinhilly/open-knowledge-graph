@@ -31,59 +31,88 @@ status: validated
 # From Two Dimensions to Three: Form Transition and Illusion
 
 ## Core Idea
-Two-dimensional shapes can suggest three-dimensional form through techniques like shading, overlapping, perspective, and atmospheric effects. Form suggests mass, volume, and spatial occupation in ways that flat shapes cannot. Mastering the translation from 2D to 3D perception is essential for creating convincing spatial illusions.
+A flat outline can stand for many solids: a circle fits a ball, a disk or a can from above. You turn it into one solid by adding marks, and each mark tells one thing. Inner edges show faces, and ovals show round ends. Slow changes of tone show a curve, and a shadow on the ground shows where the thing stands. You can also leave a picture flat on purpose.
 
 ## How It's Best Learned
-Take a flat shape and progressively add shading, perspective lines, and overlaps to build volumetric form.
+1. Draw a circle four times.
+2. Leave the first one plain.
+3. Give the second a slow change of tone. It becomes a ball.
+4. Under the third, draw a second bent line and join it with two short side lines. Now you see a low can from a little above.
+5. Give the fourth only a shadow on the ground. It is still a disk, but now it has a place.
+6. Beside each, write what the new mark tells.
+
+If you are stuck, ask what the mark is about. Is it the surface, the place, or what is in front?
 
 ## Common Misconceptions
-Believing that adding shadows automatically makes form appear 3D, regardless of direction and consistency; confusing flattening of form with intentional stylization.
+- “A shadow makes a thing solid.” A shadow on the ground shows its place. Tone on the thing shows its form.
+- “The dark side is where the lamp is.” The light side is turned to the lamp, and the cast shadow lies beyond the thing.
+- “A wrong shadow is always noticed.” Many viewers miss it, but a ruler can prove it.
+- “Flat means unfinished.” Road signs and many posters are flat on purpose.
 
 ## Questions
 
 ```yaml
-- question: "An artist adds a shadow on the right side of a circle, making it appear as a sphere lit from the left. They then add a second object in the same composition but place its shadow on the LEFT side. What happens to the spatial illusion?"
+- question: "Two cups stand under one lamp. The artist lets one shadow fall to the left and one to the right, both away from the lamp. When is that possible?"
   type: multiple-choice
   options:
-    - "The composition becomes more dynamic and visually interesting"
-    - "The illusion is disrupted — inconsistent light direction prevents the brain from reading both objects as existing in the same coherent space"
-    - "The second object appears to float in front of the first because it has a different implied light source"
-    - "The technique works equally well as long as each object has a shadow somewhere"
-  answer: 1
-  explanation: "Consistency of light direction is a prerequisite for convincing 3D illusion. Your visual system expects a single dominant light source and uses the pattern of light and shadow to infer three-dimensional form. When two objects in the same composition have shadows on opposite sides, the brain cannot reconcile them into a coherent spatial scene — the illusion breaks down into visual contradiction. This is why 'just adding shadows' is insufficient; they must all originate from the same implied light direction."
+    - "When one cup is much taller"
+    - "When the cups differ a lot in color"
+    - "When the lamp is very bright"
+    - "When the lamp stands between them"
+  answer: 3
+  explanation: "Each shadow lies beyond its cup, seen from the lamp; with a lamp in the middle, one falls left and one right."
 
-- question: "A graphic designer creates icons with deliberately flat shapes — no shading, no perspective cues — in a modern UI style. A student says the icons 'look unfinished' because they lack 3D volume. Who is correct?"
+- question: "A sign shows a flat black bicycle. What would shading add for a driver who has one second?"
   type: multiple-choice
   options:
-    - "The student — professional illustration should always suggest three-dimensional form"
-    - "The designer — intentional flatness is a valid stylistic choice when the 3D cues have been deliberately suppressed"
-    - "Both — it depends on the intended context of use"
-    - "Neither — the icons are simply too simple to evaluate"
-  answer: 1
-  explanation: "The key insight of this topic is the distinction between unintentional flatness (a failed attempt at volume) and intentional flatness (a conscious design choice). A designer who understands how to create 3D illusion and chooses to suppress those techniques has made a legitimate stylistic decision. The student's criticism would only apply if the designer was attempting and failing to suggest volume. Modern flat UI design, poster art, and icon illustration deliberately suppress 3D cues for clarity, consistency, and visual efficiency — not because the designers don't know how to produce depth."
+    - "Nothing that the driver needs"
+    - "The right direction of travel"
+    - "The distance to the next town"
+    - "Proof that the sign is official"
+  answer: 0
+  explanation: "The outline already says bicycle; more marks take more time to read."
 
-- question: "Value gradation — the smooth transition from light to dark across a surface — is the primary visual cue the brain uses to infer three-dimensional form."
-  type: true-false
-  answer: true
-  explanation: "Value gradation is the most fundamental tool in the 2D-to-3D transition. Your visual system is trained by a lifetime of seeing real objects lit from above — light-to-dark gradations across curved surfaces are the primary signal your brain uses to infer curvature and volume. A flat circle becomes a sphere when consistent value gradation is applied. While overlapping, perspective convergence, and cast shadows all contribute to spatial illusion, value gradation across the form itself is the most direct signal of three-dimensional structure."
-
-- question: "Adding a cast shadow beneath an object is sufficient to make that object appear three-dimensional."
+- question: "A drawn circle can only stand for a ball."
   type: true-false
   answer: false
-  explanation: "Cast shadows establish spatial relationships (where the object sits relative to a ground plane) but don't describe the object's own form. A flat disc with a cast shadow looks like a flat disc resting on a surface — not a sphere. Conveying three-dimensional form requires value gradation *across the object's surface*, showing how it curves away from or toward the light. The cast shadow and the form shadow serve different perceptual roles: one places the object in space, the other describes its volume."
+  explanation: "It also fits a disk, a hole, a coin or a can seen from above."
 
-- question: "Why is understanding how to create 3D illusion valuable even if your goal is to create intentionally flat artwork?"
+- question: "A shadow on the ground can show that a ball floats."
+  type: true-false
+  answer: true
+  explanation: "If there is a gap between the ball and its shadow, the ball is above the ground."
+
+- question: "Name two marks that turn a rectangle into a can, and say what each one tells."
   type: short-answer
-  answer: "Mastery means having conscious control — the ability to deploy or suppress techniques at will. If you don't understand what creates the illusion of volume (value gradation, overlapping, perspective cues), any flatness in your work is accidental rather than chosen. You can't deliberately flatten form unless you know which mechanisms produce depth. A designer who chooses flat style has made a decision; one who ends up with flat style has made an error. The same principle applies to any stylistic choice: you must understand the rule to break it intentionally."
-  explanation: "This connects to a broader principle in visual practice: technique serves intention, and intention requires understanding. Flat design has become a major style category precisely because skilled designers chose to strip away depth cues for good reasons — speed, clarity, reproducibility. That choice is only available to designers who understand what they are choosing to leave out."
+  answer: "An oval at the top tells that the end is round and seen a little from above; tone that changes slowly from side to side tells that the wall is curved."
+  explanation: "A bent bottom line would do as a third; a pattern of even dots would tell nothing about the form."
 ```
 
 ## Explainer
 
-You already understand shape as a flat, two-dimensional element, and you have explored how form adds the suggestion of volume and mass. You also know that depth cues like overlapping and atmospheric effects can create spatial illusion. This topic focuses on the specific **transition** — the techniques that transform a flat shape on a page into something your brain reads as a solid, three-dimensional object occupying real space.
+Draw a circle on paper. Which solid is it? It could be a ball, a disk or a can from above. The outline alone does not say.
 
-The most fundamental tool in this transition is **value gradation** — the smooth change from light to dark across a surface. A circle is just a circle until you add a highlight on one side, a gradual darkening toward the opposite edge, and a shadow beneath it. Then it becomes a sphere. This works because your visual system is trained by a lifetime of seeing real objects lit from above: the pattern of light-to-dark across a curved surface is the primary signal your brain uses to infer three-dimensional form. The key requirement is **consistency of light direction**. If the light source appears to come from the upper left on one object but from the right on another, the illusion breaks — your brain cannot reconcile the conflicting information into a coherent spatial scene.
+You add marks, and each mark tells one thing.
 
-Beyond value, several other techniques support the 2D-to-3D transition. **Overlapping** immediately establishes that one form is in front of another, creating spatial layers. **Perspective convergence** — where parallel edges of a box appear to angle toward a vanishing point — signals that the object extends back into space. **Cast shadows** anchor objects to a surface, telling the viewer that the form has mass and exists in a specific spatial relationship to a ground plane. **Foreshortening** compresses dimensions that recede from the viewer, making a pointing arm look shorter than it actually is because it extends toward you. Each of these techniques gives the brain a different piece of spatial evidence, and the more consistently they work together, the more convincing the illusion becomes.
+- An **inner edge** shows where two faces meet.
+- An **oval** shows a round end seen at a slant.
+- **Tone** that changes slowly shows a curve.
+- A **cast shadow** shows where the thing stands or floats.
+- **Overlap** shows which thing is in front.
 
-Understanding this transition is not just about rendering realistic objects — it is about having **conscious control** over the degree of dimensionality in your work. Sometimes you want full three-dimensional illusion, as in a still life or architectural rendering. Other times you deliberately flatten form for stylistic effect, as in poster design, icon illustration, or certain painting traditions. The difference between unintentional flatness (a failed attempt at volume) and intentional flatness (a design choice) is whether you understand the mechanisms well enough to deploy or suppress them at will.
+There are two kinds of shadow. A **form shadow** lies on the thing itself and tells about its surface. A **cast shadow** lies on something else, such as a table, and tells about place.
+
+**A worked example.** Turn a flat rectangle into a can.
+
+1. Put an oval on top. This shows a round end seen from above.
+2. Bend the bottom line the same way as the front of the oval.
+3. Put a lamp on the left. Keep the tone light at the left and make it slowly darker to the right.
+4. Draw a shadow on the table to the right, touching the can. Now it stands.
+
+Without step 4, the can could be floating.
+
+**The light** must agree. With one lamp, all shadows fall away from it. Many viewers may not notice a thing lit from another side. So check with a ruler, not with a feeling.
+
+Some drawings still allow two readings. A cube made only of lines can look like a block or like the corner of a room. The lines fit both, so tone or a shadow must settle it.
+
+A picture may also stay **flat on purpose**. Road signs do, and so do many posters and many old traditions. A flat picture is not an earlier step on the way to a deep one. It is a choice that the maker makes.

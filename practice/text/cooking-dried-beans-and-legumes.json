@@ -25,6 +25,10 @@
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",
    "next": "Take two items together and say the reason aloud for each."
+  },
+  "misses-the-hard-boil": {
+   "means": "You may have missed that this pot boiled hard for long enough.",
+   "next": "Ask yourself: dry or canned? which bean? did it boil hard?"
   }
  },
  "tasks": {

@@ -21,6 +21,10 @@
   "forgets-the-time": {
    "means": "Energy and power are used loosely in everyday talk.",
    "next": "Ask whether it is an amount, or an amount per second."
+  },
+  "takes-stuff-for-energy": {
+   "means": "People talk of food and fuel as energy, so you may take the stuff for it.",
+   "next": "Ask whether you could put it on a plate by itself."
   }
  },
  "tasks": {

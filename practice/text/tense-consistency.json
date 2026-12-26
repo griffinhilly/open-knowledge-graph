@@ -25,6 +25,10 @@
   "taps-another-word": {
    "means": "Your child may be guessing, or may not know the question yet.",
    "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "overlooks-the-change": {
+   "means": "The story is clear, so your child may not notice that the time changes.",
+   "next": "Ask, \"Do both things happen at the same time?\""
   }
  },
  "tasks": {

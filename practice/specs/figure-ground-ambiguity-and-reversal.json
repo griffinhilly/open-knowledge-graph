@@ -1,0 +1,700 @@
+{
+ "topic": "figure-ground-ambiguity-and-reversal",
+ "learner": "self",
+ "understand": {
+  "flip": "a picture can flip when one edge fits a thing on both of its sides; Edgar Rubin described the vase and the two faces about 1915",
+  "one": "at any moment the edge belongs to one side: you see the vase or the faces, and they take turns; you can influence it a little, but not stop it for good",
+  "same": "the ink does not change; what changes is which side you read as the thing",
+  "build": "to build a flip: one shared edge, both sides nameable, both sides about equally strong in size, color and place",
+  "tip": "you can tip the balance: add an eye, make one side smaller or enclosed",
+  "use": "a hidden second reading is a pleasure in a logo or a poster and a danger on a warning sign"
+ },
+ "can": {
+  "both": {
+   "claim": "recognize",
+   "does": "says whether an edge bounds a nameable thing on one side or on both"
+  },
+  "flip": {
+   "claim": "explain",
+   "does": "explains the flip, tips it, and judges where it helps"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a picture that flips and tests it on a viewer"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "argues for and against a double reading for a given job"
+  }
+ },
+ "errors": {
+  "one-side-only": {
+   "looks": "overlooks the thing on the other side of the edge",
+   "suggests": "may have fixed one side as background",
+   "next": "color the other side in your mind and read again"
+  },
+  "sees-a-flip-everywhere": {
+   "looks": "finds a second thing where the other side has no name",
+   "suggests": "may take each gap for a picture",
+   "next": "ask: could a stranger name it without help?"
+  },
+  "overlooks-the-gap": {
+   "looks": "finds a shared edge where the shapes do not meet",
+   "suggests": "may think that two things in one picture are enough",
+   "next": "follow the edge with a finger: is the other shape on its other side?"
+  },
+  "blames-the-ink": {
+   "looks": "says that the picture itself changes",
+   "suggests": "may mix what is on paper with what is seen",
+   "next": "photograph it or trace it twice and compare"
+  },
+  "flip-is-a-mistake": {
+   "looks": "calls every double reading an error",
+   "suggests": "may think of signs only",
+   "next": "name a place where two readings are welcome"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-lies-on-both-sides",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "both",
+    "groups": {
+     "t": "on both sides",
+     "o": "on one side only",
+     "n": "the two things share no edge"
+    },
+    "items": [
+     {
+      "t": "The two sides of a white vase are also the profiles of two dark faces.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "Dark fish fill the sheet, and the gaps between them are light birds.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "The gap between the letters E and x has the form of an arrow.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "The dark trunks of two trees leave a light gap in the form of a standing woman.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "The jagged edge of a dark forest is also the edge of a row of light teeth.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "A dark hand spreads its fingers, and between them stand four light candles.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "The hole in a dark cloud has the outline of a rabbit.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "Black and white lizards lock into each other like puzzle pieces.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "The curve of a dark wave is also the back of a light dolphin.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "Between two dark bottles the light space forms a third bottle.",
+      "g": "t",
+      "e": {
+       "o": "one-side-only",
+       "n": "one-side-only"
+      }
+     },
+     {
+      "t": "A dark cat sits on an even light wall.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A white cup stands before a black curtain.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark leaf lies in the middle of a blank page.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "One dark key on a light table.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A light moon hangs in an even dark sky.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The black letter T stands alone on a white card.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark bird flies in the upper corner of an empty light sky.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A single light glove lies on dark ground.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark bicycle is painted on a light road.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A pale ship stands before a dark, even sea.",
+      "g": "o",
+      "e": {
+       "t": "sees-a-flip-everywhere",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark dog lies at the left, a light ball far to the right, on gray.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "Two hearts, one dark and one light, stand apart on a yellow page.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A white star and a black star hang in a red field, a hand apart.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A dark house and a light tree stand on a green hill with grass between them.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A light swan and a dark swan swim at the two ends of a blue lake.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "One dark and one light chess piece stand on brown squares, two squares apart.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A black shoe is on the lower shelf, a white shoe on the upper shelf.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A dark spoon and a light spoon lie side by side on a red cloth without touching.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A white cloud floats high above a black car on a blue-gray page.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     },
+     {
+      "t": "A dark button and a light button are sewn to the two ends of a red ribbon.",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-gap",
+       "o": "overlooks-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-flip",
+   "can": "flip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "flip",
+    "items": [
+     {
+      "id": "i1",
+      "a": "nothing",
+      "no": {
+       "the edge has moved": "blames-the-ink",
+       "the white has become darker": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "to the vase",
+      "no": {
+       "to the faces": "one-side-only",
+       "to both at once, equally": "sees-a-flip-everywhere"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "Mei’s",
+      "no": {
+       "Omar’s": "sees-a-flip-everywhere",
+       "neither, since only one is there": "one-side-only"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "painting flowers on the vase",
+      "no": {
+       "painting an eye on each face": "one-side-only",
+       "making both sides equally large": "flip-is-a-mistake"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "adding an eye and an ear on each side",
+      "no": {
+       "adding a pattern of flowers to the vase": "one-side-only",
+       "cutting off both faces at the nose": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "The light side has no form with a name.",
+      "no": {
+       "The cup is drawn too well.": "flip-is-a-mistake",
+       "The paper around the cup is not white enough.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "one line that can be read from both sides",
+      "no": {
+       "two finished pictures, set side by side": "overlooks-the-gap",
+       "one picture with a wide frame": "one-side-only"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "two things with similar bends",
+      "no": {
+       "two things of the same color": "blames-the-ink",
+       "two things that people like": "flip-is-a-mistake"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "on a sign that marks the way out",
+      "no": {
+       "on the cover of a riddle book": "flip-is-a-mistake",
+       "in a drawing for your own wall": "flip-is-a-mistake"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "No, for the name can be read by all.",
+      "no": {
+       "Yes, for all of it must be seen at once.": "flip-is-a-mistake",
+       "Yes, for gaps may not have a form.": "flip-is-a-mistake"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "You can influence them, but not stop them for good.",
+      "no": {
+       "You decide freely each time which one you see.": "blames-the-ink",
+       "They follow a clock, one per second.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "Both readings fit the picture.",
+      "no": {
+       "One of them looks wrongly.": "flip-is-a-mistake",
+       "They have two different copies.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "Near and far change places, not thing and background.",
+      "no": {
+       "The cube has no edges.": "overlooks-the-gap",
+       "The cube really turns.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A row of white church towers stands in front of a black sky. Read upside down, black drops hang from above.",
+      "a": "the line between white and black",
+      "no": {
+       "the frame of the picture": "overlooks-the-gap",
+       "the cross on the first tower": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "moving the faces apart and closing the vase with its own line",
+      "no": {
+       "printing it in blue and yellow": "blames-the-ink",
+       "printing it at half the size": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "first: is the tree clear? then: is the bird found?",
+      "no": {
+       "first the bird, for it is the idea": "sees-a-flip-everywhere",
+       "no test, for people see what they want": "flip-is-a-mistake"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "One line is the side of a vase and also the profile of a face.",
+      "no": {
+       "A famous picture that plays with the eye.": "one-side-only",
+       "It is a famous picture in black and white, drawn with great care.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "About half of the viewers name each side first.",
+      "no": {
+       "All viewers name the same side first.": "one-side-only",
+       "No viewer can name anything on either side.": "sees-a-flip-everywhere"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“A good picture has exactly one thing and one background.”",
+      "a": "Some pictures live from two readings.",
+      "no": {
+       "Some pictures have a dark background.": "overlooks-the-gap",
+       "Every picture must have two readings.": "sees-a-flip-everywhere"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "Give the light side as much room as the dark one.",
+      "no": {
+       "Make the dark side still larger than it is at present.": "one-side-only",
+       "Draw a thick frame around the page.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "Yes.",
+      "no": {
+       "No, for the vase must be white.": "blames-the-ink",
+       "No, for the faces must be dark.": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "empty background",
+      "no": {
+       "a vase in front of the faces": "sees-a-flip-everywhere",
+       "a third face, seen from the front": "sees-a-flip-everywhere"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "a name for the white part",
+      "no": {
+       "a darker black for the fish": "blames-the-ink",
+       "a frame around the whole picture": "blames-the-ink"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "Leave one reading.",
+      "no": {
+       "Keep both, for double readings are fun.": "sees-a-flip-everywhere",
+       "Print the sign larger and leave the rest.": "blames-the-ink"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-two-things",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a face in profile and a candlestick"
+     },
+     {
+      "p": "a wave and the back of a fish"
+     },
+     {
+      "p": "a row of fir trees and a row of teeth or towers"
+     }
+    ]
+   },
+   "materials": "paper | a soft pencil | a ruler for the frame",
+   "setup": "draw a frame as wide as your hand. your pair, or one of your own: {p}",
+   "ask": "draw one single line through the frame that could be the edge of both | shade one side; add nothing else | turn the sheet, half shut your eyes: does each side have a name? | mend the line where one side is weak, not by adding details | show it to somebody: what do you see? wait. and now? | no viewer at hand: look again tomorrow and note what came first | last: add one mark that makes one side win",
+   "watch": [
+    {
+     "see": "only one side has a name",
+     "means": "the usual first result",
+     "next": "change the line itself: a nose, a bend, a tip"
+    },
+    {
+     "see": "the viewer needs a hint",
+     "means": "the second side is weaker",
+     "next": "give it more room or shade the other side"
+    },
+    {
+     "see": "both are named at once",
+     "means": "then the viewer is fast at changing",
+     "next": "ask: which one is in front right now?"
+    },
+    {
+     "see": "the shaded side always wins",
+     "means": "dark on white paper is strong",
+     "next": "shade the other side instead and compare"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-two-readings-belong",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "a sign for a first-aid room and the cover of a riddle book"
+     },
+     {
+      "j": "a button on a machine and a school play poster"
+     },
+     {
+      "j": "a road sign and a logo for a bakery"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "two jobs: {j}",
+   "ask": "for each job: would a second, hidden reading help or harm? write who looks, for how long, and what happens if they misread | sketch the version you would choose | now argue the other side for one of them, so well that you nearly change your mind | write a test in two questions that any designer could use before hiding something",
+   "watch": [
+    {
+     "see": "harm and help are decided by taste",
+     "means": "look at time and danger instead",
+     "next": "ask: what if the reader has one second?"
+    },
+    {
+     "see": "says never on any sign",
+     "means": "think of a sign at a playground or a party",
+     "next": "name one where it does no harm"
+    },
+    {
+     "see": "the hidden thing changes the message",
+     "means": "then the first reading fails",
+     "next": "hide something that says the same"
+    },
+    {
+     "see": "the two questions are about beauty",
+     "means": "a test needs an answer that can be checked",
+     "next": "begin with: does everybody read the first message?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why one side wins in other pictures": "figure-ground-relationship",
+  "making a figure easy to find": "figure-ground-and-visual-separation",
+  "which reading is better": "not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rubin_vase",
+  "https://en.wikipedia.org/wiki/Figure%E2%80%93ground_(perception)",
+  "https://en.wikipedia.org/wiki/Multistable_perception",
+  "https://en.wikipedia.org/wiki/FedEx"
+ ],
+ "lines": {
+  "both": "follow the edge between dark and light. on which sides does it draw a thing with a name?",
+  "both.t": "the same line is the outline of two things, so the picture can flip",
+  "both.o": "the other side is only what is left over",
+  "both.n": "each thing has an outline of its own, with space between them",
+  "both.w1": "the light part has the same edge, but nobody would give it a name of its own",
+  "flip.i1": "you look at the vase and suddenly see two faces. what has changed on the paper?",
+  "flip.i1.why": "the ink is the same; you now read the edge as belonging to the other side",
+  "flip.i2": "in a picture of a vase between two faces, you see the vase. to which side does the edge belong at this moment?",
+  "flip.i2.why": "the side that is seen as the thing gets the edge; the other side seems to go on behind it",
+  "flip.i3": "Mei says: “I know that both are there.” Omar says: “I see both as things at the same moment.” which one fits what most people report?",
+  "flip.i3.why": "you can know both, but the two readings take turns; only one is held at a time",
+  "flip.i4": "you want the vase to win. which change helps?",
+  "flip.i4.why": "flowers make the vase side richer as a thing; eyes would help the faces",
+  "flip.i5": "you want the faces to win. which change helps?",
+  "flip.i5.why": "marks that belong to a face make that side easy to name",
+  "flip.i6": "your first try does not flip: everybody sees only a dark cup. what is the likeliest reason?",
+  "flip.i6.why": "the rest of the page is only what is left over; its edge must draw something too",
+  "flip.i7": "which first step suits a flip best?",
+  "flip.i7.why": "the shared edge is the heart of it",
+  "flip.i8": "which of these pairs is easiest to join with one shared edge?",
+  "flip.i8.why": "one line must be a good outline for both",
+  "flip.i9": "where is a double reading a danger?",
+  "flip.i9.why": "somebody in a hurry must read the sign in one way, at once",
+  "flip.i10": "a delivery company has a logo with an arrow hidden between two letters. many people never notice it. is the logo a failure?",
+  "flip.i10.why": "the first reading works without the second; the arrow is an extra",
+  "flip.i11": "which claim about flips is right?",
+  "flip.i11.why": "the turns come partly by themselves and at different speed for different people",
+  "flip.i12": "Leo sees the faces first, Ana the vase. what follows?",
+  "flip.i12.why": "the picture supports two readings, and either may come first",
+  "flip.i13": "a drawing of a cube without shading also flips: now one corner is in front, now another. what is different from the vase?",
+  "flip.i13.why": "in the cube picture you see a cube both times; in the vase picture you see another thing",
+  "flip.i14": "what is the shared edge in this picture?",
+  "flip.i14.why": "this one line is the outline of the towers and of the drops",
+  "flip.i15": "which change would destroy the flip of the vase picture for sure?",
+  "flip.i15.why": "then each has its own edge, and there is space between them; color and size do not touch the shared edge",
+  "flip.i16": "a poster shows a dark tree on yellow. between its branches people discover a bird. in which order should the designer test it?",
+  "flip.i16.why": "the first reading has to carry the message, the second is a gift",
+  "flip.i17": "a viewer cannot see the picture. which description lets this person understand the flip?",
+  "flip.i17.why": "the description names the edge and both of its readings",
+  "flip.i18": "which test shows that both sides are equally strong?",
+  "flip.i18.why": "if one side always comes first, it is the stronger one",
+  "flip.i19": "Which fact shows that this rule is too strict?",
+  "flip.i19.why": "one example that works with two readings is enough to break the rule",
+  "flip.i20": "how can you mend a flip that nobody notices because the dark side always wins?",
+  "flip.i20.why": "a tiny leftover is hardly read as a thing of its own; more room makes it stronger",
+  "flip.i21": "the vase picture is printed with light and dark exchanged. can it still flip?",
+  "flip.i21.why": "the shared edge is the same; versions with a dark vase exist as well",
+  "flip.i22": "you see the two faces. what does the part between them look like at this moment?",
+  "flip.i22.why": "while the faces are the things, the part between them seems to go on behind",
+  "flip.i23": "A dark fish swims on plain white. Somebody says: “The white is a second thing.” What is missing?",
+  "flip.i23.why": "the white has an edge too, but it draws nothing that a stranger could name",
+  "flip.i24": "a sign on a door can be read as “push” or as “pull”. what should be done?",
+  "flip.i24.why": "a person at a door must know at once what to do"
+ }
+}

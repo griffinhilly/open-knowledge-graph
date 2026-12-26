@@ -1,0 +1,932 @@
+{
+ "topic": "contrast-visual-tension-and-variety",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: contrast has an amount and a place; read how it is spread over a whole picture",
+  "amount": "contrast is a difference between neighbors; the bigger the step, the stronger",
+  "step": "the darkest spot is not always the place of the strongest contrast; what lies beside it decides",
+  "spread": "gathered in one place, spread everywhere, or low everywhere: three plans, each with its uses",
+  "managed": "to make one place strong you can keep the rest low; that is a choice, not a duty"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "finds the biggest step between neighbors in a map of tones"
+  },
+  "spread": {
+   "claim": "recognize",
+   "does": "says how contrast is spread in a described picture"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes three tone plans of one scene"
+  },
+  "defend": {
+   "claim": "explain",
+   "does": "finds a good use for a plan that a rule forbids"
+  }
+ },
+ "errors": {
+  "goes-by-the-darkest": {
+   "looks": "takes the darkest square instead of the biggest step",
+   "suggests": "may look at one square, not at two",
+   "next": "subtract neighbors: which difference is largest?"
+  },
+  "takes-a-smaller-step": {
+   "looks": "takes a step that is not the biggest",
+   "suggests": "may have stopped at the first big one",
+   "next": "write the difference between each two neighbors"
+  },
+  "misses-the-quiet-part": {
+   "looks": "calls gathered contrast spread",
+   "suggests": "may see only the strong place",
+   "next": "what is said about the rest of the picture?"
+  },
+  "misses-the-strong-place": {
+   "looks": "does not see that one place differs",
+   "suggests": "may go by the general mood",
+   "next": "look for a word such as only or one"
+  },
+  "takes-calm-for-strong": {
+   "looks": "takes small differences for big ones",
+   "suggests": "different colors can still be close in tone",
+   "next": "would you see it in thick fog?"
+  },
+  "overlooks-the-spread": {
+   "looks": "picks one place or low for a picture with strong contrast all over",
+   "suggests": "the contrast here is strong and comes back in every part. One spot, or the even look, may have led you.",
+   "next": "Check the edges and corners too."
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-biggest-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5  8  7  5\n8  7  6  7\n4  7  5  8",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "row 1, squares 1 and 2": "goes-by-the-darkest",
+       "row 3, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4  6  5  7\n2  4  4  8\n7  6  4  4",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "row 2, squares 3 and 4": "goes-by-the-darkest",
+       "row 1, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2  4  2  3\n9  1  3  1\n2  1  3  3",
+      "a": "row 2, squares 1 and 2",
+      "no": {
+       "square 1 of rows 1 and 2": "goes-by-the-darkest",
+       "square 2 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "7  4  5  8\n0  6  4  7\n6  7  7  4",
+      "a": "square 1 of rows 1 and 2",
+      "no": {
+       "row 1, squares 3 and 4": "goes-by-the-darkest",
+       "square 1 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1  3  1  1\n3  3  6  4\n4  2  4  6",
+      "a": "square 3 of rows 1 and 2",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "square 4 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "8  7  6  6\n7  6  5  6\n6  7  3  5",
+      "a": "row 3, squares 2 and 3",
+      "no": {
+       "row 1, squares 1 and 2": "goes-by-the-darkest",
+       "square 3 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "4  4  2  2\n5  5  2  3\n9  3  0  2",
+      "a": "row 3, squares 1 and 2",
+      "no": {
+       "square 1 of rows 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "3  3  5  6\n4  4  4  3\n6  3  1  5",
+      "a": "row 3, squares 3 and 4",
+      "no": {
+       "row 3, squares 1 and 2": "goes-by-the-darkest",
+       "square 3 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6  2  1  6\n6  9  4  5\n6  6  6  3",
+      "a": "square 2 of rows 1 and 2",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "row 2, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5  6  7  5\n6  7  4  5\n1  5  6  8",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "square 4 of rows 2 and 3": "goes-by-the-darkest",
+       "square 3 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "6  9  3  4\n1  2  3  2\n3  2  2  2",
+      "a": "square 2 of rows 1 and 2",
+      "no": {
+       "row 1, squares 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "5  4  2  3\n4  2  2  4\n1  4  1  0",
+      "a": "square 4 of rows 2 and 3",
+      "no": {
+       "row 1, squares 1 and 2": "goes-by-the-darkest",
+       "square 1 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3  3  3  4\n8  4  3  6\n5  4  1  4",
+      "a": "square 1 of rows 1 and 2",
+      "no": {
+       "row 2, squares 1 and 2": "goes-by-the-darkest",
+       "row 3, squares 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "6  6  6  1\n4  7  6  3\n4  4  5  5",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "row 2, squares 1 and 2": "goes-by-the-darkest",
+       "square 1 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "7  5  3  7\n7  7  3  4\n6  5  8  6",
+      "a": "square 3 of rows 2 and 3",
+      "no": {
+       "row 3, squares 2 and 3": "goes-by-the-darkest",
+       "row 2, squares 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "6  5  6  6\n5  3  8  6\n4  7  5  9",
+      "a": "row 2, squares 2 and 3",
+      "no": {
+       "row 3, squares 3 and 4": "goes-by-the-darkest",
+       "square 3 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "7  5  8  5\n8  8  7  9\n6  7  7  8",
+      "a": "square 4 of rows 1 and 2",
+      "no": {
+       "row 2, squares 3 and 4": "goes-by-the-darkest",
+       "square 2 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "7  7  7  7\n8  5  2  6\n5  4  3  7",
+      "a": "square 3 of rows 1 and 2",
+      "no": {
+       "row 2, squares 1 and 2": "goes-by-the-darkest",
+       "row 2, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "6  5  4  7\n7  4  6  5\n6  0  7  5",
+      "a": "row 3, squares 2 and 3",
+      "no": {
+       "row 1, squares 3 and 4": "goes-by-the-darkest",
+       "row 3, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "8  9  8  8\n1  5  7  6\n6  7  6  5",
+      "a": "square 1 of rows 1 and 2",
+      "no": {
+       "square 2 of rows 1 and 2": "goes-by-the-darkest",
+       "row 2, squares 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "7  5  5  7\n7  6  5  6\n5  6  2  8",
+      "a": "row 3, squares 3 and 4",
+      "no": {
+       "square 4 of rows 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1  5  1  5\n7  6  4  7\n6  7  8  6",
+      "a": "square 1 of rows 1 and 2",
+      "no": {
+       "square 3 of rows 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "9  6  5  3\n8  6  6  7\n6  8  8  7",
+      "a": "square 4 of rows 1 and 2",
+      "no": {
+       "row 1, squares 1 and 2": "goes-by-the-darkest",
+       "row 1, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1  6  7  5\n5  5  4  6\n7  5  7  7",
+      "a": "row 1, squares 1 and 2",
+      "no": {
+       "square 3 of rows 1 and 2": "goes-by-the-darkest",
+       "square 3 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "7  5  4  5\n4  3  5  5\n6  1  7  4",
+      "a": "row 3, squares 2 and 3",
+      "no": {
+       "row 3, squares 3 and 4": "goes-by-the-darkest",
+       "row 3, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "4  3  6  6\n3  4  8  4\n5  1  6  6",
+      "a": "row 3, squares 2 and 3",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "row 2, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "5  4  2  5\n2  0  0  2\n3  5  4  4",
+      "a": "square 2 of rows 2 and 3",
+      "no": {
+       "row 1, squares 3 and 4": "goes-by-the-darkest",
+       "square 3 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "6  5  7  2\n8  7  6  4\n6  7  5  3",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "square 1 of rows 1 and 2": "goes-by-the-darkest",
+       "row 2, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "4  1  7  0\n2  1  3  5\n0  0  3  0",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "row 1, squares 2 and 3": "goes-by-the-darkest",
+       "square 4 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "4  4  6  5\n7  8  5  6\n2  5  3  5",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "square 2 of rows 1 and 2": "goes-by-the-darkest",
+       "row 2, squares 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "6  6  5  7\n8  1  4  6\n4  5  7  6",
+      "a": "row 2, squares 1 and 2",
+      "no": {
+       "square 1 of rows 2 and 3": "goes-by-the-darkest",
+       "square 2 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "6  5  5  3\n5  3  5  5\n1  4  2  4",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "row 1, squares 1 and 2": "goes-by-the-darkest",
+       "row 3, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "3  3  4  3\n4  2  3  3\n8  3  4  1",
+      "a": "row 3, squares 1 and 2",
+      "no": {
+       "square 1 of rows 2 and 3": "goes-by-the-darkest",
+       "row 2, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "4  5  0  4\n6  7  3  3\n4  6  4  7",
+      "a": "row 1, squares 2 and 3",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "square 4 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "5  3  4  2\n5  3  7  2\n4  6  5  3",
+      "a": "row 2, squares 3 and 4",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "square 2 of rows 2 and 3": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "8  8  6  1\n5  6  5  5\n8  6  2  6",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "square 1 of rows 1 and 2": "goes-by-the-darkest",
+       "row 3, squares 3 and 4": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "6  4  5  4\n7  7  4  4\n1  5  5  4",
+      "a": "square 1 of rows 2 and 3",
+      "no": {
+       "row 2, squares 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "1  4  7  5\n5  3  5  5\n6  5  6  6",
+      "a": "square 1 of rows 1 and 2",
+      "no": {
+       "row 1, squares 2 and 3": "goes-by-the-darkest",
+       "row 1, squares 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "6  5  1  8\n6  6  6  5\n9  7  8  8",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "square 1 of rows 2 and 3": "goes-by-the-darkest",
+       "square 3 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "7  7  7  2\n5  5  7  5\n6  8  7  5",
+      "a": "row 1, squares 3 and 4",
+      "no": {
+       "square 2 of rows 2 and 3": "goes-by-the-darkest",
+       "square 4 of rows 1 and 2": "takes-a-smaller-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gathered-spread-or-low",
+   "can": "spread",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spread",
+    "groups": {
+     "g": "gathered in one place",
+     "e": "strong all over",
+     "l": "low all over"
+    },
+    "items": [
+     {
+      "t": "A candle in a dark room; the walls are nearly as dark as the furniture",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A gray harbor in rain, and one orange coat",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "Night sky with a full moon and no stars",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "White page, one black word near the bottom",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A portrait: bright collar on a black robe, brown face on a brown ground",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Ink scroll: hills in pale washes, one jet-black boat",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A field of short grass with a single tall tower",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Smooth clay jar with one band of deep cuts around its neck",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A carpet all in reds, with a white square in the center",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A blurred crowd, and one face with sharp edges",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A sheet of equal thin lines, with one line as thick as a thumb",
+      "g": "g",
+      "e": {
+       "e": "misses-the-quiet-part",
+       "l": "misses-the-strong-place"
+      }
+     },
+     {
+      "t": "A chessboard",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Zebras side by side, filling the whole frame",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A quilt of black and yellow triangles from edge to edge",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A wall of posters, each with other bright colors",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A woodcut with no gray: black and white in every corner",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "Bright beads on black felt, all over the cloth",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A comic page where each panel has thick black shapes on white",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "Leaf shadows on a white wall in strong sun, all across",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A bowl painted inside and out with dark zigzags on cream",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "A flag market: every stall full of flags",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "Newspaper photo in large black dots, all over the page",
+      "g": "e",
+      "e": {
+       "g": "overlooks-the-spread",
+       "l": "overlooks-the-spread"
+      }
+     },
+     {
+      "t": "Fog over a gray lake; the far shore can hardly be seen",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "White eggs on a white plate on a white cloth",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "A sand-colored lizard on sand",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "Pale pink letters on pale orange paper",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A black cat on a black sofa at dusk",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A celadon bowl: green glaze over shallow carving in the same green",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "Snow falling on snowy roofs, no window lit",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "Three grays that you can only just tell apart",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "A cloth woven in white thread on white",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "Dry grass, straw hats and sandy hills in one soft light",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     },
+     {
+      "t": "A page of faint pencil lines, none darker than the others",
+      "g": "l",
+      "e": {
+       "g": "takes-calm-for-strong",
+       "e": "takes-calm-for-strong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-scene-three-spreads",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "a kitchen table with a cup, a bowl and a spoon",
+      "o": "the cup"
+     },
+     {
+      "z": "three houses and a tree on a hill",
+      "o": "one window"
+     },
+     {
+      "z": "a road with two people and a dog",
+      "o": "the dog"
+     },
+     {
+      "z": "a shelf with five books and a clock",
+      "o": "the clock"
+     }
+    ]
+   },
+   "materials": "paper, one pencil",
+   "setup": "the scene: {z}. The chosen place: {o}.",
+   "ask": "draw three small frames, each about as wide as your hand, and the scene in simple shapes in all three | make a scale first: 1 white, 2 light, 3 middle, 4 dark | frame one: strong contrast only at {o}; everywhere else neighbors may differ by one step | frame two: strong contrast all over | frame three: no step larger than one anywhere | show them, or look again after an hour: in which is {o} easiest to find? which one would you choose for a dream, a warning, a quiet morning? say why | without sight: say the plan as numbers, row by row, and let a partner fill it in",
+   "watch": [
+    {
+     "see": "frame one looks like frame two",
+     "means": "the rest is still too strong",
+     "next": "go over the rest with an even gray"
+    },
+    {
+     "see": "your darkest tone is a middle gray",
+     "means": "then no step can be large",
+     "next": "press harder or lay lines on top of lines"
+    },
+    {
+     "see": "others choose another frame for the dream",
+     "means": "moods are not fixed to a plan",
+     "next": "ask what they saw in it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "defend-the-forbidden-plan",
+   "can": "defend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Contrast must be strong somewhere, or a picture is a failure.",
+      "h": "fog, white on white, a hidden animal"
+     },
+     {
+      "q": "Strong contrast all over is always a mess.",
+      "h": "a chessboard, a zebra, a quilt, a woodcut"
+     },
+     {
+      "q": "The strongest contrast must be on the main person.",
+      "h": "a story where the person hides and the open door is what counts"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a rule from a book: “{q}”",
+   "ask": "first say what is good about the rule: when does it help? | now look for a picture or thing that breaks it and still works; ideas: {h} | what is that picture for? how does its plan serve this? | write the rule again, so that it is true: “If you want ..., then ...” | read both versions to a partner, or aloud to yourself: which one would you give to a beginner?",
+   "watch": [
+    {
+     "see": "you only say that rules are bad",
+     "means": "then nobody learns anything from it",
+     "next": "name one case where the rule works"
+    },
+    {
+     "see": "your example breaks another rule",
+     "means": "easy to mix up",
+     "next": "say where contrast is strong and where it is low in your example"
+    },
+    {
+     "see": "the new rule is longer",
+     "means": "it should be: it now has a condition",
+     "next": "cut every word that does no work"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which property differs": "visual-contrast-in-elements",
+  "odd one out in a notice": "contrast-and-focal-emphasis",
+  "whether strong contrast is dramatic": "often said; a judgment, not scored",
+  "where the eye goes first": "needs an eye tracker; in one study of landscapes viewers looked long at the planned places, but in no fixed order"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7963460/fullTextXML",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5678963 (summary only)"
+ ],
+ "lines": {
+  "step.i1": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i1.why": "From 8 to 4 is a step of 4. No other two neighbors differ by more than 3.",
+  "step.i2": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i2.why": "From 2 to 7 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i3": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i3.why": "From 9 to 1 is a step of 8. No other two neighbors differ by more than 7.",
+  "step.i4": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i4.why": "From 7 to 0 is a step of 7. No other two neighbors differ by more than 6. The darkest square, 8, has closer neighbors.",
+  "step.i5": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i5.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 3.",
+  "step.i6": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i6.why": "From 7 to 3 is a step of 4. No other two neighbors differ by more than 2. The darkest square, 8, has closer neighbors.",
+  "step.i7": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i7.why": "From 9 to 3 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i8": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i8.why": "From 1 to 5 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 6, has closer neighbors.",
+  "step.i9": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i9.why": "From 2 to 9 is a step of 7. No other two neighbors differ by more than 5.",
+  "step.i10": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i10.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i11": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i11.why": "From 9 to 2 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i12": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i12.why": "From 4 to 0 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 5, has closer neighbors.",
+  "step.i13": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i13.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i14": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i14.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 3. The darkest square, 7, has closer neighbors.",
+  "step.i15": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i15.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i16": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i16.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 9, has closer neighbors.",
+  "step.i17": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i17.why": "From 5 to 9 is a step of 4. No other two neighbors differ by more than 3.",
+  "step.i18": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i18.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i19": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i19.why": "From 0 to 7 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i20": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i20.why": "From 8 to 1 is a step of 7. No other two neighbors differ by more than 5. The darkest square, 9, has closer neighbors.",
+  "step.i21": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i21.why": "From 2 to 8 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i22": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i22.why": "From 1 to 7 is a step of 6. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i23": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i23.why": "From 3 to 7 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 9, has closer neighbors.",
+  "step.i24": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i24.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 7, has closer neighbors.",
+  "step.i25": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i25.why": "From 1 to 7 is a step of 6. No other two neighbors differ by more than 5.",
+  "step.i26": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i26.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i27": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i27.why": "From 0 to 5 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i28": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i28.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 2. The darkest square, 8, has closer neighbors.",
+  "step.i29": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i29.why": "From 7 to 0 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i30": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i30.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i31": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i31.why": "From 8 to 1 is a step of 7. No other two neighbors differ by more than 5.",
+  "step.i32": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i32.why": "From 5 to 1 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 6, has closer neighbors.",
+  "step.i33": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i33.why": "From 8 to 3 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i34": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i34.why": "From 5 to 0 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 7, has closer neighbors.",
+  "step.i35": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i35.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i36": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i36.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i37": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i37.why": "From 7 to 1 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i38": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i38.why": "From 1 to 5 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 7, has closer neighbors.",
+  "step.i39": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i39.why": "From 1 to 8 is a step of 7. No other two neighbors differ by more than 5. The darkest square, 9, has closer neighbors.",
+  "step.i40": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i40.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 3. The darkest square, 8, has closer neighbors.",
+  "spread": "How is the contrast spread in this picture?",
+  "spread.g": "One place has a strong difference, and the rest is kept close.",
+  "spread.e": "Strong differences come back in every part.",
+  "spread.l": "Nowhere are neighbors far apart.",
+  "spread.w5": "Only at the collar do light and dark meet.",
+  "spread.w7": "The strong difference is one of size, and it is in one place.",
+  "spread.w10": "The strong difference is between sharp and soft, and only one face has it.",
+  "spread.w12": "Light and dark meet at every edge of every square.",
+  "spread.w26": "The colors differ, but both are light and close to each other.",
+  "spread.w27": "Dark on dark is a small difference too."
+ }
+}

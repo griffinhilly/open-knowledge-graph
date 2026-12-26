@@ -1,0 +1,529 @@
+{
+ "topic": "proportions",
+ "learner": "self",
+ "understand": {
+  "equal": "a proportion says that two ratios are equal: 2/3 = 6/9",
+  "times": "from one ratio to an equal one you multiply or divide both numbers; adding the same number does not work",
+  "units": "both sides compare the same things in the same order",
+  "cross": "in equal fractions the cross products are equal; this follows from multiplying both sides by both bottoms",
+  "limits": "not everything grows in step: a start amount, an age, a time for shared work do not"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the missing number in a proportion"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "goes from a map to the real distance and back"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "sets up a proportion, tells when none holds, finds slips"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests with a table whether two amounts grow in step"
+  }
+ },
+ "errors": {
+  "mixes-the-order": {
+   "looks": "compares the two things in another order on the other side",
+   "suggests": "may have filled in the numbers as they came",
+   "next": "write the words beside the numbers: flour over oats on both sides"
+  },
+  "scales-where-it-does-not-fit": {
+   "looks": "uses a proportion where the amounts do not grow in step",
+   "suggests": "twice the one is not always twice the other",
+   "next": "what happens at zero? what happens when one doubles?"
+  },
+  "turns-it-around": {
+   "looks": "takes the reverse ratio",
+   "suggests": "the question names an order",
+   "next": "which of the two is asked for one of the other?"
+  },
+  "compares-with-the-wrong-total": {
+   "looks": "mixes up a part and the whole",
+   "suggests": "the parts add up to the whole",
+   "next": "write part, part and whole side by side"
+  },
+  "thinks-crossing-is-the-meaning": {
+   "looks": "takes the cross products for the meaning of a proportion",
+   "suggests": "they are a way to check; the meaning is that both ratios are equal",
+   "next": "simplify both sides instead"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-number",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "solve"
+    ]
+   }
+  },
+  {
+   "id": "map-and-road",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mapToReal",
+     "realToMap"
+    ]
+   }
+  },
+  {
+   "id": "does-it-grow-in-step",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "prop",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2 cups of flour go with 3 cups of oats. You use 9 cups of oats.",
+      "a": "2/3 = x/9",
+      "no": {
+       "2/3 = 9/x": "mixes-the-order",
+       "3/2 = x/9": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "5 oranges give 2 glasses of juice.",
+      "a": "5/2 = x/7",
+      "no": {
+       "5/2 = 7/x": "mixes-the-order",
+       "5/7 = 2/x": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3 pounds of rice cost 5 dollars.",
+      "a": "20 dollars",
+      "no": {
+       "14 dollars": "adds-instead-of-scaling",
+       "36 dollars": "multiplies-along-instead-of-across"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "8 stamps cost 6 dollars.",
+      "a": "15 dollars",
+      "no": {
+       "18 dollars": "adds-instead-of-scaling",
+       "26 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "4 cups of soup need 6 carrots.",
+      "a": "6",
+      "no": {
+       "7": "adds-instead-of-scaling",
+       "13.5": "turns-it-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One shirt dries on the line in 2 hours.",
+      "a": "2 hours",
+      "no": {
+       "10 hours": "scales-where-it-does-not-fit",
+       "24 minutes": "scales-where-it-does-not-fit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ana is 4 and her brother is 8 years old.",
+      "a": "12",
+      "no": {
+       "16": "scales-where-it-does-not-fit",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2 painters need 6 hours for a fence.",
+      "a": "3 hours",
+      "no": {
+       "12 hours": "scales-where-it-does-not-fit",
+       "8 hours": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A taxi costs 4 dollars to start and 2 dollars for each mile.",
+      "a": "No, 24 is not twice 14.",
+      "no": {
+       "Yes, 10 is twice 5.": "scales-where-it-does-not-fit",
+       "No, they cost less than 5 miles.": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A photo is 4 inches wide and 6 inches high. Sizes are written as width by height.",
+      "a": "10 by 15",
+      "no": {
+       "8 by 10": "adds-instead-of-scaling",
+       "8 by 18": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "6/8 = 9/12",
+      "no": {
+       "6/8 = 8/10": "adds-instead-of-scaling",
+       "6/8 = 12/14": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "4/6 = 9/12",
+      "no": {
+       "4/6 = 10/15": "does-not-test-the-claim",
+       "4/6 = 14/21": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Jo: from 2 to 6 I added 4, so 2/5 = 6/9.",
+      "a": "15",
+      "no": {
+       "9": "adds-instead-of-scaling",
+       "11": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Line 1: 3/4 = x/20\nLine 2: 4 · x = 3 · 20\nLine 3: 4 · x = 60\nLine 4: x = 56",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Line 1: 5/8 = 15/x\nLine 2: 5 · 15 = 8 · x\nLine 3: 75 = 8 · x",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rosa sets up 3 cups / 4 people = 10 people / x cups.",
+      "a": "The right side is upside down.",
+      "no": {
+       "Cups and people can never be compared.": "may-be-guessing",
+       "She needs the total of cups and people.": "compares-with-the-wrong-total"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A tree casts a shadow of 15 feet. Beside it a stick 4 feet high casts one of 3 feet.",
+      "a": "20 feet",
+      "no": {
+       "16 feet": "adds-instead-of-scaling",
+       "11.25 feet": "turns-it-around"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A copy machine makes 45 pages in 2 minutes.",
+      "a": "8 minutes",
+      "no": {
+       "137 minutes": "adds-instead-of-scaling",
+       "4 minutes": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The ratio of boys to girls in a camp is 3:5. There are 40 children in all.",
+      "a": "25",
+      "no": {
+       "24": "compares-with-the-wrong-total",
+       "15": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A paint mix has 2 parts blue and 7 parts white. You have 6 cans of blue.",
+      "a": "21",
+      "no": {
+       "11": "adds-instead-of-scaling",
+       "27": "compares-with-the-wrong-total"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a table, x is 2, 4, 10 and y is 7, 14, 35.",
+      "a": "yes, y is always 3.5 times x",
+      "no": {
+       "no, y grows faster than x": "adds-instead-of-scaling",
+       "no, the steps in x are not equal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a table, x is 1, 2, 3 and y is 5, 7, 9.",
+      "a": "no, 5/1 and 7/2 are not equal",
+      "no": {
+       "yes, y goes up by 2 each time": "scales-where-it-does-not-fit",
+       "yes, both columns go up": "scales-where-it-does-not-fit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "a/b = c/d, and none of the letters is zero.",
+      "a": "a · d = b · c",
+      "no": {
+       "a · c = b · d": "multiplies-along-instead-of-across",
+       "a + d = b + c": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "a/b = c/d, and none of the letters is zero.",
+      "a": "b/a = d/c",
+      "no": {
+       "a/d = c/b": "mixes-the-order",
+       "a/b = d/c": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Tim: a proportion means that the cross products are equal.",
+      "a": "It means that two ratios are equal.",
+      "no": {
+       "It means that two products are large.": "thinks-crossing-is-the-meaning",
+       "It means that all four numbers are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On a map 3 cm stand for 60 km.",
+      "a": "5 cm",
+      "no": {
+       "43 cm": "adds-instead-of-scaling",
+       "20 cm": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "6",
+      "no": {
+       "16": "adds-instead-of-scaling",
+       "73.5": "turns-it-around"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A 12-ounce jar holds 30 grams of sugar in all.",
+      "a": "20 grams",
+      "no": {
+       "26 grams": "adds-instead-of-scaling",
+       "45 grams": "turns-it-around"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An egg cooks in 8 minutes.",
+      "a": "about 8 minutes",
+      "no": {
+       "24 minutes": "scales-where-it-does-not-fit",
+       "under 3 minutes": "scales-where-it-does-not-fit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tree is 5 feet tall at age 10.",
+      "a": "You cannot work it out this way.",
+      "no": {
+       "10 feet, since 20 is twice 10": "scales-where-it-does-not-fit",
+       "15 feet, since 10 more is added": "adds-instead-of-scaling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-step-or-not",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "pounds of apples and the price, 3 dollars a pound",
+      "t": "1 and 3, 2 and 6, 5 and 15",
+      "r": "yes, 3",
+      "l": "straight, through (0, 0)",
+      "s": "for example 2/6 = 7/x, x = 21"
+     },
+     {
+      "x": "miles in a taxi and the price, 4 dollars to start and 2 dollars a mile",
+      "t": "1 and 6, 2 and 8, 5 and 14",
+      "r": "no: 6, 4, 2.8",
+      "l": "straight, but it starts at (0, 4)",
+      "s": "the 4 dollars at the start"
+     },
+     {
+      "x": "the side of a square and its area",
+      "t": "1 and 1, 2 and 4, 5 and 25",
+      "r": "no: 1, 2, 5",
+      "l": "no, it bends upward",
+      "s": "the side is multiplied by itself"
+     },
+     {
+      "x": "the side of a square and the way around it",
+      "t": "1 and 4, 2 and 8, 5 and 20",
+      "r": "yes, 4",
+      "l": "straight, through (0, 0)",
+      "s": "for example 2/8 = 7/x, x = 28"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "two amounts: {x}",
+   "ask": "before you write: do they grow in step? guess | make a table with five rows; start with these: {t} | divide the second number by the first in each row: is it always the same? ({r}) | mark the pairs on squared paper: do they lie on a straight line? does the line go through (0, 0)? ({l}) | if they grow in step, write one proportion with x and solve it; if not, say in one sentence what spoils it ({s}) | make up one pair of amounts of each kind",
+   "watch": [
+    {
+     "see": "“both go up, so they are in step”",
+     "means": "going up is not enough",
+     "next": "does twice the first give twice the second?"
+    },
+    {
+     "see": "a straight line is taken for “in step”",
+     "means": "the line must also start at (0, 0)",
+     "next": "what does the second amount cost or measure at zero?"
+    },
+    {
+     "see": "the proportion has the numbers in another order on the right",
+     "means": "that breaks it",
+     "next": "write the two words beside both fractions"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing whether a proportion fits, with fresh stories": "no form; the list and the card have it",
+  "three or more parts, inverse variation": "later topics"
+ },
+ "sources": [
+  "https://dergipark.org.tr/en/download/article-file/2247576 (summary only)",
+  "https://im.kendallhunt.com/MS/teachers/1/3/6/preparation.html"
+ ],
+ "lines": {
+  "prop.i1": "Which proportion finds the flour, x?",
+  "prop.i1.why": "Flour stands over oats on both sides.",
+  "prop.i2": "Which proportion finds the oranges, x, for 7 glasses?",
+  "prop.i2.why": "Oranges stand over glasses on both sides.",
+  "prop.i3": "What do 12 pounds cost at the same price?",
+  "prop.i3.why": "12 pounds are 4 times as much: 4 × 5.",
+  "prop.i4": "What do 20 stamps cost at the same price?",
+  "prop.i4.why": "20 is 2.5 times 8, and 2.5 × 6 = 15.",
+  "prop.i5": "How many cups can you make with 9 carrots?",
+  "prop.i5.why": "9 is 1.5 times 6, and 1.5 × 4 = 6.",
+  "prop.i6": "How long do 5 shirts take, side by side in the same sun?",
+  "prop.i6.why": "They dry at the same time. The time does not grow with the shirts.",
+  "prop.i7": "How old is he when Ana is 8?",
+  "prop.i7.why": "He stays 4 years older. Ages grow by adding.",
+  "prop.i8": "How long do 4 equally fast painters need?",
+  "prop.i8.why": "Twice as many painters need half the time.",
+  "prop.i9": "Do 10 miles cost twice as much as 5 miles?",
+  "prop.i9.why": "The start is paid only once: 4 + 20 = 24 and 4 + 10 = 14.",
+  "prop.i10": "Which size has the same width compared with its height?",
+  "prop.i10.why": "10 is 2.5 times 4, and 15 is 2.5 times 6.",
+  "prop.i11": "Which one is a true proportion?",
+  "prop.i11.why": "Both sides are 3/4.",
+  "prop.i12": "Which one is no true proportion?",
+  "prop.i12.why": "4/6 is 2/3, but 9/12 is 3/4.",
+  "prop.i13": "What should stand in place of 9?",
+  "prop.i13.why": "6 is 3 times 2, so take 3 times 5.",
+  "prop.i14": "Where is the first mistake?",
+  "prop.i14.why": "Divide by 4: x = 15. Taking 4 away does not undo “times 4”.",
+  "prop.i15": "Where is the first mistake?",
+  "prop.i15.why": "Go across: 5 · x = 8 · 15, so x = 24.",
+  "prop.i16": "What is wrong?",
+  "prop.i16.why": "Cups over people on the left, so x over 10 on the right.",
+  "prop.i17": "How high is the tree?",
+  "prop.i17.why": "The stick is 4/3 of its shadow, and 4/3 of 15 is 20.",
+  "prop.i18": "How long does it take for 180 pages?",
+  "prop.i18.why": "180 is 4 times 45, so 4 × 2.",
+  "prop.i19": "How many girls are there?",
+  "prop.i19.why": "Girls are 5 of every 8: 5/8 = 25/40.",
+  "prop.i20": "How many cans of white fit?",
+  "prop.i20.why": "3 times the blue, so 3 times the white.",
+  "prop.i21": "Do x and y grow in step?",
+  "prop.i21.why": "7/2, 14/4 and 35/10 are all 3.5.",
+  "prop.i22": "Do x and y grow in step?",
+  "prop.i22.why": "Equal steps are not enough. The ratio must stay the same.",
+  "prop.i23": "Which one must also be true?",
+  "prop.i23.why": "Multiply both sides by b and by d.",
+  "prop.i24": "Which one must also be true?",
+  "prop.i24.why": "Both ratios are turned around in the same way.",
+  "prop.i25": "What is the better way to say it?",
+  "prop.i25.why": "The equal cross products follow from the equal ratios.",
+  "prop.i26": "Which map distance stands for 100 km?",
+  "prop.i26.why": "1 cm stands for 20 km, and 100 ÷ 20 = 5.",
+  "prop.i27": "Which number fits?",
+  "prop.i27.why": "21 is 3 times 7, so take 3 times 2.",
+  "prop.i28": "How much sugar is in 8 ounces of it?",
+  "prop.i28.why": "2.5 grams in each ounce, and 8 × 2.5 = 20.",
+  "prop.i29": "How long do 3 eggs take together in one large pot?",
+  "prop.i29.why": "All of them cook at the same time.",
+  "prop.i30": "How tall is it at age 20?",
+  "prop.i30.why": "A tree does not grow in step with its age. It is faster in some years and slower in others."
+ }
+}

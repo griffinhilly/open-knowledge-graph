@@ -1,0 +1,795 @@
+{
+ "topic": "fantasy-magical-stories-intro",
+ "learner": "self",
+ "understand": {
+  "what": "fantasy is fiction in which something happens that cannot happen in our world, and the story does not explain it by science or machines",
+  "rules": "many fantasies follow rules of their own: what the magic can do (its power), what it cannot do (its limit), and what has to be paid for it (its price)",
+  "consistent": "once a rule is set, events should fit it, or the story should say why not; this is called internal consistency",
+  "work": "a limit or a price gives the characters something to decide",
+  "vague": "some fantasies leave their magic unexplained on purpose, as many fairy tales do; that is a choice, not a mistake",
+  "scifi": "in science fiction the impossible thing is explained by science or technology; the border is not sharp"
+ },
+ "can": {
+  "break": {
+   "claim": "recognize",
+   "does": "finds the event that breaks a rule set by the story"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "tells whether a sentence gives the power, the limit or the price of the magic"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "invents magic with a limit and a price and finds the trouble that follows"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "finds the hole in somebody’s magic rules and mends it"
+  }
+ },
+ "errors": {
+  "odd-but-allowed": {
+   "looks": "takes something strange for a broken rule",
+   "suggests": "may measure it by our world",
+   "next": "which rule of this story speaks about it?"
+  },
+  "follows-the-rule": {
+   "looks": "names an event that the rule itself produces",
+   "suggests": "may have read the rule only in part",
+   "next": "say the rule once more, then the event"
+  },
+  "power-for-limit": {
+   "looks": "mixes up what the magic can do and what it cannot do",
+   "suggests": "may look only at the magic word",
+   "next": "is something possible here, or shut out?"
+  },
+  "price-overlooked": {
+   "looks": "overlooks that somebody has to pay",
+   "suggests": "the loss may look like a mere detail",
+   "next": "what is lost, used up or owed each time?"
+  },
+  "limit-for-price": {
+   "looks": "mixes up a border and a payment",
+   "suggests": "both make magic harder",
+   "next": "is it impossible, or possible and costly?"
+  }
+ },
+ "jobs": [
+  "counterexample: vague magic can work, in card the-hole-in-the-rule and in the lesson",
+  "find the error: card the-hole-in-the-rule",
+  "new use: card magic-with-a-bill"
+ ],
+ "left_out": {
+  "telling fantasy from mystery or science fiction by the opening": "the page on genres",
+  "traditional tales": "the page on fairy tales and folklore",
+  "which world may break which rules outside magic": "the page on realistic fiction"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "brk.i1": "which event does not fit the rule of this story?",
+  "brk.i1.why": "Only a true secret opens a door. A thief can tell one as well; the sigh is odd, but no rule forbids it.",
+  "brk.i2": "which event does not fit the rule of this story?",
+  "brk.i2.why": "The cloak does not work on animals, so the dog should see the one who wears it.",
+  "brk.i3": "which event does not fit the rule of this story?",
+  "brk.i3.why": "Three wishes cost three years. Shoes that are too small fit with being a year older.",
+  "brk.i4": "which event does not fit the rule of this story?",
+  "brk.i4.why": "The river runs, so no dragon can cross it. A frozen brook does not run.",
+  "brk.i5": "which event does not fit the rule of this story?",
+  "brk.i5.why": "If nobody knows the cave, nobody can be there thinking of him.",
+  "brk.i6": "which event does not fit the rule of this story?",
+  "brk.i6.why": "Without a sound no word is said aloud.",
+  "brk.i7": "which event does not fit the rule of this story?",
+  "brk.i7.why": "Twice within a week is more than once a year.",
+  "brk.i8": "which event does not fit the rule of this story?",
+  "brk.i8.why": "She has eaten bread, so she would have to stay.",
+  "brk.i9": "which event does not fit the rule of this story?",
+  "brk.i9.why": "The answer in the tower is a statement, not a question.",
+  "brk.i10": "which event does not fit the rule of this story?",
+  "brk.i10.why": "After the lie in the morning he should not be able to fly any more.",
+  "brk.i11": "which event does not fit the rule of this story?",
+  "brk.i11.why": "One stone alone has no power. That they argue, all seven together, is not forbidden.",
+  "brk.i12": "which event does not fit the rule of this story?",
+  "brk.i12.why": "The shadow falls only on those who owe something.",
+  "brk.i13": "which event does not fit the rule of this story?",
+  "brk.i13.why": "She should have the toothache now. The limp is just what the rule says.",
+  "brk.i14": "which event does not fit the rule of this story?",
+  "brk.i14.why": "Ola has lost nothing, so the train should pass by.",
+  "brk.i15": "which event does not fit the rule of this story?",
+  "brk.i15.why": "After telling his brother he should not understand the owl.",
+  "brk.i16": "which event does not fit the rule of this story?",
+  "brk.i16.why": "The letter was written for the queen, so the spy should see nothing.",
+  "brk.i17": "which event does not fit the rule of this story?",
+  "brk.i17.why": "The day before is just what they forget.",
+  "brk.i18": "which event does not fit the rule of this story?",
+  "brk.i18.why": "With all eyes on it, it has to be still.",
+  "brk.i19": "which event does not fit the rule of this story?",
+  "brk.i19.why": "Nine times would cost nine memories.",
+  "brk.i20": "which event does not fit the rule of this story?",
+  "brk.i20.why": "Noon is not full moon. Talking is not walking, and no rule forbids it.",
+  "brk.i21": "which event does not fit the rule of this story?",
+  "brk.i21.why": "The door leads to what he fears, not to what he loves.",
+  "brk.i22": "which event does not fit the rule of this story?",
+  "brk.i22.why": "The sun has set in between, so the spell should be gone.",
+  "brk.i23": "which event does not fit the rule of this story?",
+  "brk.i23.why": "Nothing comes back quite the same, so the very same cap breaks the rule.",
+  "brk.i24": "which event does not fit the rule of this story?",
+  "brk.i24.why": "The guard is snoring, so he is asleep and safe from it.",
+  "part": "what does the sentence tell you about the magic?",
+  "part.w1": "The whistle calls the wind: that is what it does.",
+  "part.p": "its power: what it can do",
+  "part.w2": "It tells what a drop can bring about.",
+  "part.w3": "The gloves make climbing on glass possible.",
+  "part.w4": "It tells what the lantern can show.",
+  "part.w5": "His humming opens locks; nothing is said of a border or of a loss.",
+  "part.w6": "It feeds as many as come: that is its strength.",
+  "part.w7": "The coat lets you understand a language.",
+  "part.w8": "She can bring drawings to life.",
+  "part.w9": "Its sound goes farther than any other bell’s.",
+  "part.w10": "The string can stop time from passing.",
+  "part.w11": "Within walls it does not work.",
+  "part.l": "its limit: what it cannot do",
+  "part.w12": "Here is something that the magic cannot do.",
+  "part.w13": "Ice is where their power stops.",
+  "part.w14": "The word “never” draws the border.",
+  "part.w15": "One lock is beyond his power.",
+  "part.w16": "It tells where the power ends.",
+  "part.w17": "A whole kind of change is shut out.",
+  "part.w18": "Speech yes, writing no.",
+  "part.w19": "More than three times is impossible.",
+  "part.w20": "Iron is outside her power. She loses nothing; it simply does not work.",
+  "part.w21": "The wind comes, and she pays with a hair.",
+  "part.c": "its price: what has to be paid",
+  "part.w22": "The meal is paid for with a bad night.",
+  "part.w23": "The lock opens, but a name is gone.",
+  "part.w24": "The light uses up what you need yourself.",
+  "part.w25": "The day is won now and owed later.",
+  "part.w26": "The first half names a power; the second half says what it costs her.",
+  "part.w27": "The shoes are the fare.",
+  "part.w28": "One day of use, one week of cold.",
+  "part.w29": "The help is paid for in sleep.",
+  "part.w30": "It works; the healer bears the cost."
+ },
+ "tasks": [
+  {
+   "id": "which-event-breaks-the-rule",
+   "can": "break",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brk",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule: In Orrin, doors can hear, and they open to anyone who tells them a true secret.",
+      "a": "A door opens to a liar who has told it nothing true.",
+      "no": {
+       "A door sighs when it is left alone.": "odd-but-allowed",
+       "A door opens to a thief who admits a theft.": "follows-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule: The cloak hides whoever wears it, but only from people, not from animals.",
+      "a": "The guard dog cannot see the one who wears it.",
+      "no": {
+       "The cloak hums a tune when it is folded.": "odd-but-allowed",
+       "The cook cannot see the one who wears it.": "follows-the-rule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: Each wish makes the one who wishes one year older.",
+      "a": "After three wishes Pilar has not aged at all.",
+      "no": {
+       "After one wish Pilar’s shoes are too small.": "follows-the-rule",
+       "The wishing well grumbles about the weather.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: The dragons of the north cannot cross running water.",
+      "a": "A dragon walks through the river to the mill.",
+      "no": {
+       "A dragon weeps because it wants to see the sea.": "odd-but-allowed",
+       "A dragon waits in front of the brook until it freezes.": "follows-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: The map shows only places where somebody is thinking of you.",
+      "a": "The map shows a cave that nobody knows about.",
+      "no": {
+       "The map shows his aunt’s kitchen on his birthday.": "follows-the-rule",
+       "The map smells of apples when it is hungry.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: Magic works only if you say the word aloud.",
+      "a": "Under water, without a sound, Idris does magic.",
+      "no": {
+       "With a sore throat Idris cannot light the lamp.": "follows-the-rule",
+       "Idris’s magic word is the name of a cheese.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: The dead king may speak once a year, for as long as a candle burns.",
+      "a": "He speaks at midsummer, and again a week later.",
+      "no": {
+       "He uses the time to complain about his statue.": "odd-but-allowed",
+       "In mid-sentence he falls silent as the flame goes out.": "follows-the-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: Who eats bread in the land under the hill must stay there.",
+      "a": "Sunna eats a whole loaf there and walks home.",
+      "no": {
+       "Sunna keeps her mouth shut all night and walks home.": "follows-the-rule",
+       "The bread there glows and tells jokes.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rule: The mirror answers every question, but each answer is a question too.",
+      "a": "“He is in the tower,” says the mirror.",
+      "no": {
+       "“Why do you want to know that?” says the mirror.": "follows-the-rule",
+       "The mirror yawns, and frost grows on its frame.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rule: Whoever can fly loses it on the day of the first lie.",
+      "a": "Jun lies in the morning and flies home at night.",
+      "no": {
+       "Jun tells the truth and stays in the air.": "follows-the-rule",
+       "Jun is sick each time he flies over water.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: The seven stones must lie together, or they are only stones.",
+      "a": "One stone alone lights up the whole cave.",
+      "no": {
+       "Six stones lie in the bag, and nothing happens.": "follows-the-rule",
+       "The stones argue about who is the oldest.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rule: The shadow of a giant falls on those who owe him something.",
+      "a": "She owes him nothing, and his shadow covers her.",
+      "no": {
+       "He owes the giant a cow, and it grows dark around him.": "follows-the-rule",
+       "The giant’s shadow has a hat, the giant has none.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rule: A healer takes the pain over and has to bear it for as long as it would have lasted.",
+      "a": "Thandi heals a toothache and dances at once.",
+      "no": {
+       "Thandi heals a broken toe and limps for weeks.": "follows-the-rule",
+       "Thandi can heal only when she is barefoot.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rule: The night train stops only for those who have lost something.",
+      "a": "It stops for Ola, who has never lost anything.",
+      "no": {
+       "It stops for a boy without his left glove.": "follows-the-rule",
+       "The conductor is a heron in uniform.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rule: You can talk to birds until you have told somebody about it.",
+      "a": "He tells his brother, and then he asks the owl for the way.",
+      "no": {
+       "He tells his brother, and the birds only twitter.": "follows-the-rule",
+       "The gull speaks with the voice of his teacher.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: The magic ink can be read only by the person it was written for.",
+      "a": "The spy reads the letter to the queen without any help.",
+      "no": {
+       "The spy holds the queen’s letter and sees blank paper.": "follows-the-rule",
+       "The ink is made out of moonlight and old tea.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rule: On this island everybody remembers tomorrow and forgets yesterday.",
+      "a": "The innkeeper tells what he did the day before.",
+      "no": {
+       "The innkeeper greets a guest who comes tomorrow.": "follows-the-rule",
+       "The innkeeper’s clock runs on honey.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rule: The statue comes to life while nobody is looking at it.",
+      "a": "With all eyes on it, the statue scratches its nose.",
+      "no": {
+       "They turn around, and the statue stands somewhere else.": "follows-the-rule",
+       "The statue is afraid of pigeons.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rule: The ring gives strength, and it takes one memory each time.",
+      "a": "He uses it nine times and remembers everything.",
+      "no": {
+       "He lifts the gate and no longer knows his street.": "follows-the-rule",
+       "The ring is cold on Sundays only.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rule: Trees can walk in this forest, but only at full moon.",
+      "a": "At noon an oak steps aside for the cart.",
+      "no": {
+       "The morning after a full moon the path is gone.": "follows-the-rule",
+       "The birches gossip about the oaks all day.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rule: The door in the lighthouse leads to the place that you fear most.",
+      "a": "He opens it and stands in his favorite garden.",
+      "no": {
+       "He opens it and stands before the whole school.": "follows-the-rule",
+       "The door has a handle made of ice.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rule: Spells fade at sunset.",
+      "a": "The next morning the pumpkin is still a boat.",
+      "no": {
+       "At dusk the boat becomes a pumpkin under her.": "follows-the-rule",
+       "The boat is orange and has a stem.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rule: The river gives back what falls in, but always something slightly different.",
+      "a": "She drops her cap and gets back that very cap.",
+      "no": {
+       "She drops a red cap and gets back a blue one.": "follows-the-rule",
+       "The river laughs at people who cannot swim.": "odd-but-allowed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rule: No spell can touch a person who is asleep.",
+      "a": "She turns the snoring guard into a goose.",
+      "no": {
+       "She waits until the guard wakes up, then casts it.": "follows-the-rule",
+       "The guard talks to a goose in his dream.": "odd-but-allowed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "power-limit-or-price",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "p": "its power: what it can do",
+     "l": "its limit: what it cannot do",
+     "c": "its price: what has to be paid"
+    },
+    "items": [
+     {
+      "t": "With the whistle she calls the wind from any side she likes.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One drop of the oil makes old wood grow leaves again.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Whoever puts on the gloves can climb up glass.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The lantern shows how a room looked a hundred years ago.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "When he hums, every lock in the house springs open.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bread fills as many people as sit down at the table.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "In the coat you understand the language of whoever made it.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Her drawings step down from the paper and walk around.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The bell can be heard by friends on the other side of the sea.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A knot in the red string holds a day so that it does not end.",
+      "g": "p",
+      "e": {
+       "l": "power-for-limit",
+       "c": "power-for-limit"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The whistle is silent wherever there are walls.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Not even the queen’s magic can wake somebody who wants to sleep.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The gloves do not hold on ice.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The lantern shows the past, but never the future.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He can open every lock except the one on his own door.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The spell reaches as far as a shout, and not a step farther.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Nobody can be turned into something that has never lived.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The coat does not help with written words.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "After the third time the bell stays silent for good.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Iron does not obey her, however long she tries.",
+      "g": "l",
+      "e": {
+       "p": "power-for-limit",
+       "c": "limit-for-price"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Each time she calls the wind, one of her hairs turns white.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Whoever eats of the bread dreams the baker’s bad dreams that night.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "For every lock that he opens, he forgets a name.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Each hour of light uses up a jug of the oil that you need for your own winter.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A day that is held by the string will be missing at the end.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "She can bring drawings to life, but she gets a little paler each time.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The river carries you home, and it keeps your shoes.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Whoever wears the coat for a day is cold for a week.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The giant helps anyone who gives him an hour of sleep.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The healing works, and the healer limps until the next moon.",
+      "g": "c",
+      "e": {
+       "p": "price-overlooked",
+       "l": "limit-for-price"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "magic-with-a-bill",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a pair of scissors",
+      "w": "a tailor’s daughter who wants to help everyone"
+     },
+     {
+      "o": "a pocketful of sand",
+      "w": "a boy who is always late"
+     },
+     {
+      "o": "an old radio",
+      "w": "twins who no longer talk to each other"
+     },
+     {
+      "o": "a key without a lock",
+      "w": "a guard who has never left his town"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the magic thing: {o} | who finds it: {w}",
+   "ask": "write three sentences: what can the thing do? what can it not do? what does it cost each time? | the price must be something that this person does not like to give | write the scene of the first use; the price shows, but nobody explains it | write the scene in which using it once more would help, and costs too much | what does the person decide? | a partner tries to get round your rules: is there a hole? | alone: ask yourself why the person does not simply use it for everything",
+   "watch": [
+    {
+     "see": "the thing can do everything",
+     "means": "then no trouble lasts",
+     "next": "cross out half of what it can do"
+    },
+    {
+     "see": "the price is something that does not matter",
+     "means": "then it is no price",
+     "next": "what would this very person miss?"
+    },
+    {
+     "see": "the rules fill a whole page",
+     "means": "many rules are hard to remember for a reader",
+     "next": "keep the three that the story needs"
+    },
+    {
+     "see": "the magic stays a riddle on purpose",
+     "means": "that can work, as in many old tales",
+     "next": "do not let it solve the trouble at the end, though"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-hole-in-the-rule",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "The carpet flies anywhere in a second. For three hundred pages the friends walk to the capital, on foot, with the carpet under their arm.",
+      "h": "why do they walk?",
+      "m": "the carpet flies only to places where it has been before; or it carries one person only"
+     },
+     {
+      "r": "Nobody can lie in the hall of truth. In chapter nine the minister lies there, and nobody wonders.",
+      "h": "the lie should be impossible.",
+      "m": "he says only true things, and they are misunderstood; or the hall was moved in the night, and the story lets us find out"
+     },
+     {
+      "r": "The potion makes you invisible for one hour. The spy drinks it at noon and at five he is still invisible.",
+      "h": "four hours too many.",
+      "m": "he has a second bottle, and we saw him steal it earlier"
+     },
+     {
+      "r": "The old woman can see the future. She is taken by surprise by the thieves.",
+      "h": "she should have seen them.",
+      "m": "she sees everyone’s future except her own, and that was said early on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "from somebody’s story: {r}",
+   "ask": "where is the hole? say the rule, then the event that does not fit | mend it in two ways: once by changing the rule, once by changing the event | the new rule has to be told before it is needed: in which scene would you put it? | compare: the hole: {h}; one way to mend it: {m} | is a hole always a mistake? think of a tale in which nobody explains the magic | look for a rule of this kind in a film or game that you know",
+   "watch": [
+    {
+     "see": "the mending is one more spell",
+     "means": "then the next hole is not far",
+     "next": "take something away from the magic instead of adding to it"
+    },
+    {
+     "see": "the new rule turns up just when it is needed",
+     "means": "it feels like a trick",
+     "next": "plant it early, in passing"
+    },
+    {
+     "see": "finds the hole, and says that fantasy may do anything",
+     "means": "it may set any rule; after that readers go by it",
+     "next": "what did the story itself promise?"
+    },
+    {
+     "see": "another way to mend it than the one above",
+     "means": "very likely",
+     "next": "does it fit all the events? then it works"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

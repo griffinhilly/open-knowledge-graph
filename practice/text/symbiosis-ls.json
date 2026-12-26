@@ -3,7 +3,7 @@
  "intro": "You are learning about symbiosis, two different kinds living closely together for a long time. You learn to tell who gains.",
  "errors": {
   "thinks-symbiosis-is-friendship": {
-   "means": "You may be giving both a gain where one is harmed, since symbiosis is often heard as teamwork.",
+   "means": "You may be giving both a gain, since symbiosis is often heard as teamwork.",
    "next": "Ask whether the second partner is better or worse off."
   },
   "overlooks-the-second-gain": {

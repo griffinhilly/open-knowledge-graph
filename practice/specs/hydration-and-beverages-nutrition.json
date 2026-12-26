@@ -1,0 +1,875 @@
+{
+ "topic": "hydration-and-beverages-nutrition",
+ "learner": "self",
+ "understand": {
+  "water": "water is the everyday drink; milk or fortified plant drinks are another; food brings water too",
+  "need": "how much differs with heat, moving, illness and person: no fixed number",
+  "sport": "water is enough for most sport; sport drinks are for long, hard sport or heavy sweat",
+  "energy": "energy drinks hold much caffeine and are not for children or teenagers; a racing heart after one needs help at once",
+  "label": "the front sells, the list tells; guarana and mate mean caffeine",
+  "allergy": "milk, soy and tree nut drinks can harm an allergic guest",
+  "heat": "dizzy, sick, headache in the heat: shade, sips, a grown-up; confused, fainting: 911"
+ },
+ "can": {
+  "label": {
+   "claim": "recognize",
+   "does": "reads what kind of drink it is from the list"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "judges cases about drinks, heat and claims"
+  },
+  "ad": {
+   "claim": "explain",
+   "does": "compares the front of a package with its list"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "plans drinks for a hot day with others"
+  }
+ },
+ "errors": {
+  "energy-drink-as-sport-drink": {
+   "looks": "takes an energy drink for a drink that helps in sport",
+   "suggests": "the names and pictures look alike",
+   "next": "look for one word on the can: caffeine"
+  },
+  "believes-the-front": {
+   "looks": "goes by pictures and big words",
+   "suggests": "the front is made to sell",
+   "next": "turn it round and read the list"
+  },
+  "one-number-for-all": {
+   "looks": "believes in one fixed amount for everyone",
+   "suggests": "a number is easy to remember",
+   "next": "ask: heat, moving, fever, size?"
+  },
+  "allergen-in-the-cup": {
+   "looks": "forgets that a drink can hold an allergen",
+   "suggests": "people think of food first",
+   "next": "read the word contains"
+  },
+  "waits-with-heat-signs": {
+   "looks": "takes signs of too much heat lightly",
+   "suggests": "everybody sweats",
+   "next": "ask: is the person dizzy, sick, confused or hot?"
+  },
+  "sees-a-rule-too-strict": {
+   "looks": "makes a ban out of advice",
+   "suggests": "clear bans feel safe",
+   "next": "ask: every day or now and then?"
+  },
+  "hidden-caffeine": {
+   "looks": "does not see caffeine under a plant name",
+   "suggests": "the word caffeine is often missing from the list",
+   "next": "look for coffee, tea, mate, cola nut, guarana"
+  },
+  "germs-forgotten": {
+   "looks": "shares one bottle between mouths",
+   "suggests": "water looks clean",
+   "next": "ask: whose mouth was on it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-in-the-cup",
+   "can": "label",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "cup",
+    "groups": {
+     "w": "water, with or without a taste",
+     "s": "a drink sweetened with sugar, no caffeine",
+     "c": "a drink with caffeine",
+     "m": "milk or a plant drink like it"
+    },
+    "items": [
+     {
+      "t": "Water, carbon dioxide.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Tap water with slices of cucumber.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, natural lemon flavor.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Sparkling water, a little salt, lime oil.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water that stood with mint leaves in it.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Mineral water: water, calcium, magnesium.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Hot water with a slice of ginger.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, sugar, orange juice from concentrate, color.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, glucose syrup, salts, flavor. “For sport.”",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Water, hibiscus, cane sugar.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Water, tamarind, sugar, salt.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Carbonated water, corn syrup, lemon flavor.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, honey, ginger, lemon juice.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Water, fruit punch powder: sugar, acid, red color.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, sugar, taurine, guarana extract. “Energy.”",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Carbonated water, sugar, cola nut extract, caffeine.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      }
+     },
+     {
+      "t": "Green tea leaves, water.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Brewed coffee, ice, milk.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      }
+     },
+     {
+      "t": "Water, yerba mate, mint.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      }
+     },
+     {
+      "t": "Black tea, milk, cardamom, sugar.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      }
+     },
+     {
+      "t": "Water, sweetener, caffeine from coffee beans. “Zero sugar.”",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Milk, vitamin D.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, soybeans, calcium, vitamins.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, oats, sunflower oil, calcium.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Yogurt, water, salt, mint.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Milk without lactose.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, almonds, sea salt.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Water, rice, calcium.",
+      "g": "m",
+      "e": {
+       "w": "believes-the-front",
+       "s": "believes-the-front",
+       "c": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, lemon slices, ice.",
+      "g": "w",
+      "e": {
+       "s": "believes-the-front",
+       "c": "believes-the-front",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Water, sugar, strawberry flavor, red color.",
+      "g": "s",
+      "e": {
+       "w": "believes-the-front",
+       "c": "energy-drink-as-sport-drink",
+       "m": "believes-the-front"
+      }
+     },
+     {
+      "t": "Black tea, peach flavor, sugar.",
+      "g": "c",
+      "e": {
+       "w": "hidden-caffeine",
+       "s": "hidden-caffeine",
+       "m": "hidden-caffeine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drinks-and-days",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "day",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Before a match a friend holds out an energy drink: “It is made for sport.”",
+      "a": "“No thanks. That is caffeine, not water.”",
+      "no": {
+       "“Only half the can, then it is all right.”": "energy-drink-as-sport-drink",
+       "“Yes, after the match, when I am tired.”": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Someone drank a big energy drink. The heart races and beats unevenly.",
+      "a": "a grown-up at once; medical help",
+      "no": {
+       "a glass of water and a short nap": "waits-with-heat-signs",
+       "a run around the block to burn it off": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Forty minutes of easy basketball in a cool gym.",
+      "a": "water",
+      "no": {
+       "a sport drink in any case": "believes-the-front",
+       "an energy drink before it": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A hike of four hours in the sun, much sweat.",
+      "a": "something salty to eat, or a sport drink",
+      "no": {
+       "a large iced coffee in the shade": "energy-drink-as-sport-drink",
+       "small sips only, to save the water": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Everyone needs exactly 8 glasses a day.”",
+      "a": "needs differ with heat, moving and person",
+      "no": {
+       "everyone needs exactly that, also in winter": "one-number-for-all",
+       "only athletes need to drink anything": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Soup, melon, cucumber, yogurt.",
+      "a": "they bring water too",
+      "no": {
+       "they dry out the body": "believes-the-front",
+       "they count only if they are cold": "believes-the-front"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "At noon, 98°F. A teammate is dizzy, feels sick, has a headache.",
+      "a": "shade, a grown-up, sips of water",
+      "no": {
+       "let the teammate finish the game": "waits-with-heat-signs",
+       "a cold energy drink, all at once": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A teammate in the heat is confused and stumbles.",
+      "a": "an emergency: 911, and cool them now",
+      "no": {
+       "tiredness: rest in the sunny grass": "waits-with-heat-signs",
+       "thirst: two bottles, quickly": "waits-with-heat-signs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Vitamin water: strong and clever!” The list: water, sugar, vitamins.",
+      "a": "it is a sweet drink with vitamins added",
+      "no": {
+       "it makes you strong, as it says": "believes-the-front",
+       "it is medicine and needs a doctor": "sees-a-rule-too-strict"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Zero sugar.” In the list stands caffeine, 200 mg.",
+      "a": "nothing about the caffeine",
+      "no": {
+       "that it is fine for young people": "energy-drink-as-sport-drink",
+       "that it is plain water in a can": "believes-the-front"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A guest is allergic to tree nuts. The only plant drink is made of almonds.",
+      "a": "leave it closed, offer another drink",
+      "no": {
+       "pour only a little of it": "allergen-in-the-cup",
+       "warm it up first, then pour": "allergen-in-the-cup"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Coconut water, soy drink, cow’s milk. A guest is allergic to milk.",
+      "a": "cow’s milk, and lactose-free milk too",
+      "no": {
+       "only cow’s milk with much fat in it": "allergen-in-the-cup",
+       "the soy drink, for it looks like milk": "allergen-in-the-cup"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In many homes tap water is boiled or filtered, since the pipes are old.",
+      "a": "people do what makes water safe there",
+      "no": {
+       "they do not know what is good water": "sees-a-rule-too-strict",
+       "bottles are always the better choice": "sees-a-rule-too-strict"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A family drinks cola at a birthday. A cousin says: “That is poison.”",
+      "a": "a sweet drink at a party is not poison",
+      "no": {
+       "the cousin is right, throw it out": "sees-a-rule-too-strict",
+       "then drink it every day as well": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A coach says: “No drinking until training is over.” It is hot.",
+      "a": "you may drink; tell a grown-up at home",
+      "no": {
+       "the coach decides, so be strong": "waits-with-heat-signs",
+       "one very big drink at the end makes up for it": "waits-with-heat-signs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Someone wants to win a dare: a gallon of water in an hour.",
+      "a": "“Stop, too much at once is dangerous.”",
+      "no": {
+       "“Water can never harm anybody.”": "one-number-for-all",
+       "“Only if the water is warm.”": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A teammate forgot the bottle at home. It is 88°F, and you have yours.",
+      "a": "pour some into a clean cup",
+      "no": {
+       "one bottle for both mouths, it is only water": "germs-forgotten",
+       "the teammate can wait for the way home": "waits-with-heat-signs"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Fruit juice and a whole orange.",
+      "a": "the orange has its fiber",
+      "no": {
+       "juice has no sugar in it at all": "believes-the-front",
+       "juice is the only one with vitamins": "believes-the-front"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Iced tea in a bottle, a girl cannot fall asleep.",
+      "a": "caffeine",
+      "no": {
+       "too little ice for the evening": "believes-the-front",
+       "too much water for the evening": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A can shows a runner and the word POWER. Next to it stands a bottle with a runner and the word SPORT.",
+      "a": "look for caffeine in the list",
+      "no": {
+       "by the color of the runner’s shirt": "believes-the-front",
+       "by the price, energy costs more": "believes-the-front"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pregnant aunt, small brother, you.",
+      "a": "all three",
+      "no": {
+       "only the small brother": "energy-drink-as-sport-drink",
+       "only the aunt, for the baby": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A summer job: 95°F, picking berries for five hours.",
+      "a": "a bottle within reach, a sip often",
+      "no": {
+       "one big drink in the evening": "waits-with-heat-signs",
+       "one energy drink per hour": "energy-drink-as-sport-drink"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sick child has thrown up three times.",
+      "a": "small sips; a grown-up asks a doctor",
+      "no": {
+       "a big glass of juice at once": "waits-with-heat-signs",
+       "a cola, stirred until it is flat": "believes-the-front"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Milk, soy drink with calcium, small fish with bones, greens.",
+      "a": "calcium for the bones",
+      "no": {
+       "caffeine for the morning": "energy-drink-as-sport-drink",
+       "nothing at all, they are too different": "believes-the-front"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A teammate felt dizzy in the heat. After rest in the shade and sips of water it gets worse.",
+      "a": "911, and keep cooling with water",
+      "no": {
+       "back to the game, moving helps": "waits-with-heat-signs",
+       "wait at least another hour": "waits-with-heat-signs"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bottle says: “Made with real fruit!” The list begins with water, sugar, corn syrup.",
+      "a": "far down, so there is little of it",
+      "no": {
+       "first, for the front says so": "believes-the-front",
+       "nowhere, that is never allowed": "believes-the-front"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A label: “Serving: 1 cup. Caffeine: 80 mg.” The can holds 2 cups.",
+      "a": "160 mg",
+      "no": {
+       "80 mg": "believes-the-front",
+       "40 mg": "believes-the-front"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Winter, no sweat, a long day at school.",
+      "a": "yes, only less than on a hot day",
+      "no": {
+       "no, water is just for summer and for sport": "one-number-for-all",
+       "yes, and exactly as much as in July": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A guest with a soy allergy asks what is in the shake. The box says: water, soybeans, cocoa.",
+      "a": "“This one has soy. I will get you another.”",
+      "no": {
+       "“It is only a plant drink, so it is fine.”": "allergen-in-the-cup",
+       "“There is cocoa in it, so you taste no soy.”": "allergen-in-the-cup"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Sweet drinks are forbidden for everyone, for ever.”",
+      "a": "“Water and milk every day, sweet drinks now and then.”",
+      "no": {
+       "“Sweet drinks are fine all day long, if they are cold.”": "believes-the-front",
+       "“Only energy drinks are allowed.”": "energy-drink-as-sport-drink"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "front-and-back",
+   "can": "ad",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "front": "“ENERGY! Feel the storm.” A lightning bolt.",
+      "back": "water, sugar, taurine, caffeine 160 mg, guarana",
+      "key": "caffeine twice: caffeine and guarana; not for children or teenagers"
+     },
+     {
+      "front": "“Pure fruit power.” Six fruits.",
+      "back": "water, sugar, apple juice 5%, flavors",
+      "key": "mostly sweet water; six fruits on the front, one in the list"
+     },
+     {
+      "front": "“Sport. For champions.” A runner.",
+      "back": "water, sugar, salts, flavor",
+      "key": "sweet water with salts; useful after long, hard sport or heavy sweat; for an easy hour water does it"
+     },
+     {
+      "front": "“Barista oat. So creamy.” A cow winks.",
+      "back": "water, oats, canola oil, calcium",
+      "key": "no milk in it, fine for a milk allergy if the label says so; oats can carry traces of wheat"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the front: {front} | the list on the back: {back}",
+   "ask": "write what the front wants you to feel | write what the list says, in plain words | which word matters most for a young person or an allergic guest? | draw an honest front | compare: {key}",
+   "watch": [
+    {
+     "see": "If your honest front still sells",
+     "means": "Then it says what the drink really is.",
+     "next": "Read it to someone who would like to buy it."
+    },
+    {
+     "see": "If you overlooked guarana or mate",
+     "means": "They are plants with caffeine.",
+     "next": "Underline them as you would the word caffeine."
+    },
+    {
+     "see": "If you called a drink good or bad",
+     "means": "That does not say what is in it.",
+     "next": "Say what, for whom, and how often."
+    },
+    {
+     "see": "If this makes you think a lot about what you may drink",
+     "means": "Reading labels is a skill, not a duty.",
+     "next": "Put the card away, and tell a grown-up you trust if it stays on your mind."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  },
+  {
+   "id": "water-for-a-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "a sports day for 40 children, 90°F, one tap in the yard",
+      "key": "cups or named bottles; tap signs; a drink pause every 20 minutes; shade; who watches for dizzy children?"
+     },
+     {
+      "plan": "a walk with Grandfather, 85°F, two hours, benches",
+      "key": "go early; a bottle for each; pauses in the shade; his doctor’s advice on drinking counts"
+     },
+     {
+      "plan": "a move to a new home, five helpers, no cups there",
+      "key": "bottles with names, a jug; salty snacks; ask about allergies"
+     },
+     {
+      "plan": "a bus trip of six hours, a small cousin gets sick in buses",
+      "key": "small sips; pauses; a bag; something plain to eat"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the day: {plan}",
+   "ask": "what drinks, and how do people get at them? | when are the pauses? | write four signs of too much heat and what is done | what costs nothing? | compare: {key} | who should know your plan?",
+   "watch": [
+    {
+     "see": "If your plan needs many bought bottles",
+     "means": "A tap and cups do it too.",
+     "next": "Find the nearest tap or refill place."
+    },
+    {
+     "see": "If the pauses have times",
+     "means": "People will really drink.",
+     "next": "Say who calls them."
+    },
+    {
+     "see": "If your signs say dizzy, sick, headache, confused",
+     "means": "You could help someone.",
+     "next": "Write 911 beside confused or fainting."
+    },
+    {
+     "see": "If there is an energy drink in the plan",
+     "means": "It is not for children or teenagers.",
+     "next": "Swap it for water and a salty snack."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  }
+ ],
+ "left_out": {
+  "noting down one’s own drinks, sums of sugar": "nobody tracks what they drink",
+  "fixed amounts in liters": "needs differ",
+  "coffee as food": "children’s doctors advise against caffeine for the young"
+ },
+ "lines": {
+  "cup": "you read the list on the back; what is this drink?",
+  "cup.w": "water is the main part, with no sugar and no caffeine",
+  "cup.s": "sugar or syrup stands in the list, and there is no caffeine",
+  "cup.c": "coffee, tea, guarana, yerba mate, cola or caffeine stands in the list",
+  "cup.m": "milk, soy, oats, rice or nuts are the base",
+  "cup.w1": "a sport drink: water, sugar and salts",
+  "cup.w2": "hibiscus is a flower without caffeine",
+  "cup.w3": "honey is a sugar too; never for babies under one year",
+  "cup.w4": "guarana is a plant full of caffeine; children’s doctors say no to energy drinks",
+  "cup.w5": "green tea has caffeine, less than coffee",
+  "cup.w6": "no sugar does not mean no caffeine",
+  "cup.w7": "almonds are tree nuts, a common allergen",
+  "day.i1": "what do you answer?",
+  "day.i1.why": "children’s doctors say energy drinks are not for children and teenagers",
+  "day.i2": "what now?",
+  "day.i2.why": "call Poison Help 1-800-222-1222 or a doctor; 911 if someone faints, has chest pain or trouble breathing",
+  "day.i3": "which drink fits?",
+  "day.i3.why": "sport drinks are for long, hard sport or heavy sweat",
+  "day.i4": "what helps besides water?",
+  "day.i4.why": "sweat carries salt out; food gives it back",
+  "day.i5": "what is true?",
+  "day.i5.why": "food and other drinks give water as well; thirst and hot days tell you when to drink more",
+  "day.i6": "what have they to do with drinking?",
+  "day.i6.why": "a good part of our water comes with food",
+  "day.i7": "what do you do first?",
+  "day.i7.why": "these are signs of heat illness; confused, fainting or very hot skin: 911 at once, and cool with water",
+  "day.i8": "what is this?",
+  "day.i8.why": "shade, wet cloths, water on skin; nothing to drink for someone who is not fully awake",
+  "day.i9": "what do you know from the list?",
+  "day.i9.why": "the front sells, the list tells",
+  "day.i10": "what does zero sugar tell you about it?",
+  "day.i10.why": "two different things; caffeine is why it is not for you",
+  "day.i11": "what do you do?",
+  "day.i11.why": "almonds are tree nuts; heat does not help; use a clean cup and spoon",
+  "day.i12": "which one is out?",
+  "day.i12.why": "lactose-free milk still holds milk protein",
+  "day.i13": "what is a kind thought?",
+  "day.i13.why": "city notices tell when water has to be boiled; ask at school for free refill places",
+  "day.i14": "what is a calmer truth?",
+  "day.i14.why": "water and milk are the everyday drinks; a party is a party",
+  "day.i15": "what is right?",
+  "day.i15.why": "people need water when it is hot; pauses are part of safe sport",
+  "day.i16": "what do you say?",
+  "day.i16.why": "too much water in a short time thins the salt in the blood and can kill",
+  "day.i17": "what is a good way to share?",
+  "day.i17.why": "mouths share germs, a cup does not; or look for the nearest tap",
+  "day.i18": "what is one difference?",
+  "day.i18.why": "juice is sweet and quickly drunk; for ages 7 to 18 doctors advise at most a cup a day",
+  "day.i19": "what might be in it?",
+  "day.i19.why": "black and green tea contain it; it can keep you awake for hours",
+  "day.i20": "how do you tell them apart?",
+  "day.i20.why": "sport drinks hold sugar and salts, energy drinks hold caffeine",
+  "day.i21": "who should not have energy drinks?",
+  "day.i21.why": "caffeine passes to the baby, and young bodies react more strongly",
+  "day.i22": "what is the plan for water?",
+  "day.i22.why": "drink before you are very thirsty; rest in the shade; work with a grown-up near",
+  "day.i23": "which drink, and who decides?",
+  "day.i23.why": "there are special drinks with salts from the pharmacy for this",
+  "day.i24": "what do they share?",
+  "day.i24.why": "people who drink no milk find it elsewhere",
+  "day.i25": "What now?",
+  "day.i25.why": "Getting worse in spite of help is a reason for 911. Someone stays with the teammate.",
+  "day.i26": "Where is the fruit in the list?",
+  "day.i26.why": "The list starts with what there is most of.",
+  "day.i27": "How much caffeine is in the can?",
+  "day.i27.why": "2 × 80 = 160. That makes it an energy drink to leave alone.",
+  "day.i28": "Does the body need water?",
+  "day.i28.why": "You lose water with each breath too. The need changes, but it never stops.",
+  "day.i29": "What do you say?",
+  "day.i29.why": "Soybeans stand in the list. The taste does not matter, a trace can be enough.",
+  "day.i30": "What is a fairer sentence?",
+  "day.i30.why": "A sweet drink at a party is not poison. It is just not the drink for every day."
+ },
+ "sources": [
+  "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html",
+  "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Choose-Water-for-Healthy-Hydration.aspx",
+  "https://healthychildren.org/English/healthy-living/nutrition/Pages/the-effects-of-caffeine-on-kids-a-parents-guide.aspx",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "AAP report on sport and energy drinks, 2011 (summary only)",
+  "heat illness, too much water, dares: practice/SAFETY-FACTS.md and general first-aid knowledge (not opened again)",
+  "the drinks and lists are made up",
+  "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "https://medlineplus.gov/ency/article/000056.htm"
+ ]
+}

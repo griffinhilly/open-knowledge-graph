@@ -1,0 +1,545 @@
+{
+ "topic": "simple-probability",
+ "learner": "self",
+ "understand": {
+  "count": "probability = the outcomes you want divided by all outcomes, when all are equally likely",
+  "scale": "from 0 (impossible) to 1 (certain); as a fraction, a decimal or a percent",
+  "rest": "something happens or it does not: both probabilities together make 1",
+  "long": "1/6 does not promise one hit in six tries; over very many tries the share comes near 1/6"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "finds the probability of one color from the counts"
+  },
+  "not": {
+   "claim": "produce",
+   "does": "finds the probability that something does not happen"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "checks whether outcomes are equally likely, compares chances, reads forecasts, finds slips"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "compares a prediction with a trial and explains the difference"
+  }
+ },
+ "errors": {
+  "thinks-two-outcomes-mean-half": {
+   "looks": "gives 1/2 because there are two outcomes",
+   "suggests": "two outcomes need not be equally likely",
+   "next": "how large is the part for each of them?"
+  },
+  "expects-it-to-even-out": {
+   "looks": "expects the next try to make up for the last ones",
+   "suggests": "a spinner has no memory",
+   "next": "what has changed on the spinner since the last try?"
+  },
+  "takes-chance-for-a-promise": {
+   "looks": "takes a probability as an exact count",
+   "suggests": "it says what to expect over many tries, not what must happen",
+   "next": "could it also turn out differently?"
+  },
+  "takes-unlikely-for-impossible": {
+   "looks": "takes a small chance for none, or a large one for certain",
+   "suggests": "only 0 is impossible and only 1 is certain",
+   "next": "is there one single case in which it happens?"
+  },
+  "goes-by-the-count-alone": {
+   "looks": "compares only how many there are",
+   "suggests": "a larger bag also has more of the others",
+   "next": "what share of the whole is it?"
+  },
+  "leaves-an-outcome-out": {
+   "looks": "misses an outcome in the list",
+   "suggests": "may have listed without a plan",
+   "next": "keep the first one fixed and change the second"
+  },
+  "uses-the-number-asked-for": {
+   "looks": "uses the number in the event as a count",
+   "suggests": "“a 2” is one outcome, not two",
+   "next": "how many of the outcomes fit?"
+  },
+  "forgets-that-one-is-gone": {
+   "looks": "counts as at the start",
+   "suggests": "something was taken out",
+   "next": "write the new counts first"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "counts-the-colors-only": {
+   "looks": "counts the kinds, not the single outcomes",
+   "suggests": "each part, slip or marble has the same chance, not each kind",
+   "next": "count every single one"
+  },
+  "compares-with-the-rest": {
+   "looks": "compares the wanted ones with the others",
+   "suggests": "a probability compares with all of them, the wanted ones too",
+   "next": "divide by the number of all outcomes"
+  },
+  "counts-the-border-too": {
+   "looks": "counts the number that was named as well",
+   "suggests": "greater than 4 leaves out 4 itself",
+   "next": "does 4 itself fit?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-from-the-bag",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "chance",
+   "items": 8,
+   "params": {
+    "forms": [
+     "one"
+    ]
+   }
+  },
+  {
+   "id": "not-that-one",
+   "can": "not",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "chance",
+   "items": 8,
+   "params": {
+    "forms": [
+     "not"
+    ]
+   }
+  },
+  {
+   "id": "fair-likely-or-certain",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "prob",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A spinner has 8 equal parts: 3 green, 4 white, 1 black.",
+      "a": "3/8",
+      "no": {
+       "3/5": "compares-with-the-rest",
+       "1/3": "counts-the-colors-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A spinner has two parts. The red part takes up three fourths of it, the blue part the rest.",
+      "a": "1/4",
+      "no": {
+       "1/2": "thinks-two-outcomes-mean-half",
+       "1/3": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You write each letter of BANANA on its own slip and draw one slip.",
+      "a": "1/2",
+      "no": {
+       "1/3": "counts-the-colors-only",
+       "1/6": "leaves-an-outcome-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A fair number cube has the numbers 1 to 6.",
+      "a": "1/6",
+      "no": {
+       "2/6": "uses-the-number-asked-for",
+       "1/5": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A fair number cube has the numbers 1 to 6.",
+      "a": "1/3",
+      "no": {
+       "1/2": "counts-the-border-too",
+       "2/3": "answers-the-opposite"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Slips with the numbers 1 to 20 are in a hat. You draw one.",
+      "a": "1/5",
+      "no": {
+       "1/20": "leaves-an-outcome-out",
+       "1/4": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The probability of rain tomorrow is 0.35.",
+      "a": "0.65",
+      "no": {
+       "0.35": "answers-the-opposite",
+       "0.5": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A forecast gives a 90% chance of rain. It stays dry.",
+      "a": "One dry day does not show it was wrong.",
+      "no": {
+       "The forecast was wrong, since 90% means it rains.": "takes-unlikely-for-impossible",
+       "The chance of rain was really 0%.": "takes-chance-for-a-promise"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A fair coin shows heads five times in a row.",
+      "a": "1/2",
+      "no": {
+       "more than 1/2": "expects-it-to-even-out",
+       "less than 1/2": "expects-it-to-even-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A spinner has 6 equal parts, one of them gold. You spin 6 times.",
+      "a": "That is not certain; it can be 0 times.",
+      "no": {
+       "exactly once, because 6 × 1/6 is 1": "takes-chance-for-a-promise",
+       "at least once, since gold has its turn": "takes-chance-for-a-promise"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A spinner has 6 equal parts, one of them gold. You spin 600 times.",
+      "a": "300 times gold",
+      "no": {
+       "92 times gold": "takes-chance-for-a-promise",
+       "108 times gold": "takes-chance-for-a-promise"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Bag A: 3 red and 3 blue marbles. Bag B: 5 red and 10 blue marbles.",
+      "a": "from bag A",
+      "no": {
+       "from bag B": "goes-by-the-count-alone",
+       "equally likely": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Bag A: 2 red and 6 blue marbles. Bag B: 5 red and 15 blue marbles.",
+      "a": "equally likely",
+      "no": {
+       "from bag A": "goes-by-the-count-alone",
+       "from bag B": "goes-by-the-count-alone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A drawer has 4 black and 6 gray socks. You take out a black one and keep it.",
+      "a": "1/3",
+      "no": {
+       "2/5": "forgets-that-one-is-gone",
+       "3/10": "forgets-that-one-is-gone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You throw two fair coins.",
+      "a": "HH, HT, TH, TT",
+      "no": {
+       "HH, HT, TT": "leaves-an-outcome-out",
+       "HT, TH": "leaves-an-outcome-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You throw two fair coins.",
+      "a": "1/4",
+      "no": {
+       "1/3": "leaves-an-outcome-out",
+       "1/2": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "1.2",
+      "no": {
+       "0": "takes-unlikely-for-impossible",
+       "0.03": "takes-unlikely-for-impossible"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "a 7 on a cube with the numbers 1 to 6",
+      "no": {
+       "rain on your next birthday": "takes-unlikely-for-impossible",
+       "heads ten times in a row": "takes-unlikely-for-impossible"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One of 25 students is picked at random to feed the class fish.",
+      "a": "4%",
+      "no": {
+       "25%": "gives-another-number-from-the-story",
+       "50%": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a box are 12 pens. The probability of taking a blue one is 1/4.",
+      "a": "9",
+      "no": {
+       "3": "answers-the-opposite",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bag holds 5 red marbles and some green ones. The probability of red is 1/3.",
+      "a": "10",
+      "no": {
+       "15": "stops-one-step-early",
+       "3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bag holds 4 red and 6 blue marbles.",
+      "a": "put in 2 red marbles",
+      "no": {
+       "put in 1 of each color": "goes-by-the-count-alone",
+       "take out 2 red marbles": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A paper cup is thrown. It can land on its side, on its base or on its rim.",
+      "a": "You cannot tell without trying it out.",
+      "no": {
+       "It is 1/3, because there are 3 ways.": "thinks-two-outcomes-mean-half",
+       "It is 1/2, because it stands or it does not.": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In 200 throws a paper cup landed on its side 150 times.",
+      "a": "0.75",
+      "no": {
+       "0.33": "thinks-two-outcomes-mean-half",
+       "1.5": "goes-by-the-count-alone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ben: tomorrow it snows or it does not. So the chance of snow is 1/2.",
+      "a": "The two outcomes need not be equally likely.",
+      "no": {
+       "There are more than two outcomes, because it can rain.": "leaves-an-outcome-out",
+       "Nothing, since there are only two outcomes.": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A jar has red, blue and green marbles. P(red) = 0.5 and P(blue) = 0.2.",
+      "a": "0.3",
+      "no": {
+       "0.7": "answers-the-opposite",
+       "0.1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A calendar page of a year that is not a leap year is picked at random from its 12 pages.",
+      "a": "1/3",
+      "no": {
+       "1/4": "leaves-an-outcome-out",
+       "1/2": "thinks-two-outcomes-mean-half"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Pia spun a spinner with 4 equal colors 10 times. Yellow never came. She says yellow is impossible.",
+      "a": "Ten spins are few; that can happen.",
+      "no": {
+       "She is right, since 10 spins cover 4 colors.": "takes-chance-for-a-promise",
+       "Yellow must come on the next spin.": "expects-it-to-even-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A fair number cube has the numbers 1 to 6.",
+      "a": "1",
+      "no": {
+       "1/6": "leaves-an-outcome-out",
+       "5/6": "leaves-an-outcome-out"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A spinner has 10 equal parts, red, blue and white. The probability of red is 0.3, and of blue 0.5.",
+      "a": "2",
+      "no": {
+       "8": "answers-the-opposite",
+       "3": "gives-another-number-from-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "spin-it",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "8 equal parts, 2 of them striped",
+      "c": "striped",
+      "p": "1/4, 25%"
+     },
+     {
+      "s": "4 equal parts, 3 of them dotted",
+      "c": "dotted",
+      "p": "3/4, 75%"
+     },
+     {
+      "s": "8 equal parts, 1 of them gray",
+      "c": "gray",
+      "p": "1/8, 12.5%"
+     },
+     {
+      "s": "8 equal parts, 3 of them with a star",
+      "c": "a star",
+      "p": "3/8, 37.5%"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a paper clip",
+   "setup": "draw a large circle on paper with parts like this: {s}; put the pencil point on the center through the clip, hold it upright and flick the clip: that is your spinner",
+   "ask": "what is the probability of {c}? write it as a fraction and as a percent ({p}) | guess: how often will it come in 10 spins? in 40? | spin 10 times and keep a tally; then 30 more | write both results as a share of the spins | which one lies closer to your probability? is it always the larger number of spins? | explain to somebody who says “your spinner is broken” why the result need not match | change the spinner so that {c} gets the probability 1/2",
+   "watch": [
+    {
+     "see": "10 spins are far from what you guess",
+     "means": "that is common with few tries",
+     "next": "add 30 more and compare the shares, not the counts"
+    },
+    {
+     "see": "40 spins are still quite far off",
+     "means": "it can happen; or the clip sticks, or the parts are not equal",
+     "next": "spin on a flat table and check the parts"
+    },
+    {
+     "see": "you count “{c} or not” and say 1/2",
+     "means": "there are two outcomes, but not equally large ones",
+     "next": "how much of the circle does each one have?"
+    },
+    {
+     "see": "a spin is done again because it “does not count”",
+     "means": "leaving results out changes the share",
+     "next": "set the rule for the line between two parts before you start"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "spinners with fresh parts, drawn": "no form draws one; bags of marbles stand in for it",
+  "two events together": "topic compound-probability"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/statistics-and-probability/theoretical-probability/",
+  "https://link.springer.com/10.1007/s10763-024-10464-4 (summary only)"
+ ],
+ "lines": {
+  "prob.i1": "What is the probability of green?",
+  "prob.i1.why": "3 of 8 equal parts are green.",
+  "prob.i2": "What is the probability of blue?",
+  "prob.i2.why": "The parts are not equally large. Blue has one fourth.",
+  "prob.i3": "What is the probability of an A?",
+  "prob.i3.why": "3 of the 6 slips have an A.",
+  "prob.i4": "What is the probability of a 2?",
+  "prob.i4.why": "One of six faces shows a 2.",
+  "prob.i5": "What is the probability of a number greater than 4?",
+  "prob.i5.why": "5 and 6 fit: 2 of 6.",
+  "prob.i6": "What is the probability of a number that can be divided by 5?",
+  "prob.i6.why": "5, 10, 15 and 20 fit: 4 of 20.",
+  "prob.i7": "What is the probability that it does not rain?",
+  "prob.i7.why": "Both together make 1.",
+  "prob.i8": "What follows?",
+  "prob.i8.why": "On about 1 of 10 such days it stays dry.",
+  "prob.i9": "What is the probability of tails on the next throw?",
+  "prob.i9.why": "The coin does not remember. Both sides are equally likely every time.",
+  "prob.i10": "How often does it stop on gold?",
+  "prob.i10.why": "1/6 says what to expect over many spins.",
+  "prob.i11": "Which result would surprise you most?",
+  "prob.i11.why": "About 100 is to be expected. 92 and 108 are close to it, 300 is not.",
+  "prob.i12": "From which bag is red more likely?",
+  "prob.i12.why": "A: 3 of 6 is 1/2. B: 5 of 15 is 1/3.",
+  "prob.i13": "From which bag is red more likely?",
+  "prob.i13.why": "2 of 8 and 5 of 20 are both 1/4.",
+  "prob.i14": "What is the probability that the next one is black?",
+  "prob.i14.why": "Now there are 3 black socks among 9.",
+  "prob.i15": "Which list has all outcomes, each equally likely?",
+  "prob.i15.why": "The first coin and the second coin are two different coins, so HT and TH both count.",
+  "prob.i16": "What is the probability of two heads?",
+  "prob.i16.why": "One of the four outcomes HH, HT, TH, TT fits.",
+  "prob.i17": "Which number can be no probability?",
+  "prob.i17.why": "A probability lies from 0 to 1. More than certain does not exist.",
+  "prob.i18": "Which event has the probability 0?",
+  "prob.i18.why": "No face shows a 7. The other two are unlikely or rare, but possible.",
+  "prob.i19": "What is the probability for each student?",
+  "prob.i19.why": "1 of 25 is 4 of 100.",
+  "prob.i20": "How many pens are not blue?",
+  "prob.i20.why": "A fourth of 12 is 3 blue pens, so 9 are not.",
+  "prob.i21": "How many green ones are there?",
+  "prob.i21.why": "5 is one third of 15, so 10 are green.",
+  "prob.i22": "How do you make red and blue equally likely?",
+  "prob.i22.why": "6 red and 6 blue: 6 of 12 each.",
+  "prob.i23": "What is the probability that it lands on its base?",
+  "prob.i23.why": "The three ways are not equally likely. Many throws give an estimate.",
+  "prob.i24": "What is a good estimate for the probability of the side?",
+  "prob.i24.why": "150 of 200 is 75 of 100.",
+  "prob.i25": "What is wrong?",
+  "prob.i25.why": "Counting outcomes only works when each has the same chance. In a hot place it is far smaller.",
+  "prob.i26": "What is P(green)?",
+  "prob.i26.why": "All three together make 1.",
+  "prob.i27": "What is the probability of a month with exactly 30 days?",
+  "prob.i27.why": "April, June, September and November: 4 of 12.",
+  "prob.i28": "What is the best answer?",
+  "prob.i28.why": "Without yellow in 10 spins: about 6 times in 100 such rounds.",
+  "prob.i29": "What is the probability of a number less than 7?",
+  "prob.i29.why": "All six faces fit, so it is certain: 6 of 6.",
+  "prob.i30": "How many parts are white?",
+  "prob.i30.why": "Red has 3 parts and blue has 5, which leaves 2 of the 10."
+ }
+}

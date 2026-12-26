@@ -1,0 +1,768 @@
+{
+ "topic": "drawing-from-memory-and-imagination",
+ "learner": "self",
+ "understand": {
+  "three": "from looking: the thing is there; from memory: you saw it, it is gone; from imagination: you put together what you never saw like this",
+  "gap": "comparing a memory drawing with the thing shows what you did not notice",
+  "cycle": "look, cover, draw, check, look again at the gap",
+  "measure": "compare proportions, count parts, check places; not beauty",
+  "invent": "made-up things look believable if light, overlapping and size still follow what you know from looking",
+  "habit": "a sign for a thing (a stick tree) is quick, but tells little; looking again renews it",
+  "limits": "memory is incomplete in everyone; it leaves things out and now and then adds one, so a memory drawing is no proof of what happened",
+  "reference": "artists use pictures and models too; looking things up is no cheating"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells drawing from looking, memory and imagination apart"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "reads from numbers and trials what was remembered"
+  },
+  "cover": {
+   "claim": "produce",
+   "does": "runs look, cover, draw, check three times"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "joins two studied things into a new one that obeys the same light"
+  }
+ },
+ "errors": {
+  "memory-is-a-photo": {
+   "looks": "takes memory for a photo",
+   "suggests": "it feels complete until you draw",
+   "next": "ask for a number: how many legs, buttons, windows?"
+  },
+  "calls-it-imagination": {
+   "looks": "calls something remembered invented, or the other way round",
+   "suggests": "both happen without a model in view",
+   "next": "ask: was there ever such a thing before your eyes?"
+  },
+  "copying-is-remembering": {
+   "looks": "takes copying for remembering",
+   "suggests": "the drawing looks good while the model is there",
+   "next": "cover the model"
+  },
+  "misreads-the-gap": {
+   "looks": "draws the wrong conclusion from the comparison",
+   "suggests": "may look at how good it is, not at what differs",
+   "next": "name one part, one number, one place"
+  },
+  "no-rules-in-fantasy": {
+   "looks": "thinks that made-up things need no rules",
+   "suggests": "anything goes in a made-up world",
+   "next": "where does the lamp stand in your picture?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "from",
+    "groups": {
+     "l": "from looking",
+     "m": "from memory",
+     "i": "from imagination"
+    },
+    "items": [
+     {
+      "t": "Ana draws the kettle on her desk and looks up every few seconds.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ben draws his left hand with his right.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A nurse sketches a plant from a photo that lies beside her.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Out on the balcony Mei draws the roofs across the street.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Omar traces the shadow of a fern on his paper.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Two friends draw the same shoe from two sides.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A class draws a skull from a poster on the wall.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Leo pauses a film and draws the frozen picture.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Rosa measures a jug with her pencil and puts the lengths on paper.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "At the pond Kofi draws a duck that keeps swimming past.",
+      "g": "l",
+      "e": {
+       "m": "calls-it-imagination",
+       "i": "calls-it-imagination"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "On the bus home Ana draws the kettle of her aunt.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ben closes the book and draws the beetle from page 12.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A witness draws the way the chairs stood last night.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Mei draws the front of her old school, a year after the move.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "After ten seconds the cup goes under a box. Omar draws it.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Grandfather draws the boat he sailed as a boy.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Rosa draws a map of the way to the bakery without going there.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "In the morning Leo draws the bridge he crossed yesterday.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Kofi draws the back of a coin and then turns the coin over to compare.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Zara draws the logo of her favorite cereal from her head.",
+      "g": "m",
+      "e": {
+       "l": "copying-is-remembering",
+       "i": "calls-it-imagination"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ana draws a kettle with chicken legs that walks to the sink.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Ben plans a tree house for a tree that has not been planted.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A set designer draws a harbor on the moon.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Mei draws what the shoe would look like if it were a boat.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Omar draws his street as it may look in 200 years.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Rosa joins the wings of a bat to the body of a cat.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Leo draws the inside of a clock in which tiny people work.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Kofi draws a fruit that peels itself.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Zara draws the villain of a story that has no pictures.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An engineer sketches a bridge shape that nobody has built.",
+      "g": "i",
+      "e": {
+       "l": "copying-is-remembering",
+       "m": "calls-it-imagination"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-gap-tells",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A mug is 10 cm high and 8 cm wide. From memory you drew it 10 high and 5 wide.",
+      "a": "It made the mug slimmer.",
+      "no": {
+       "It made the mug taller than it is.": "misreads-the-gap",
+       "It made the mug wider.": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A chair has 4 legs and 5 bars in its back. In your memory drawing it has 4 legs and 3 bars.",
+      "a": "the number of bars",
+      "no": {
+       "the number of legs": "misreads-the-gap",
+       "the color of the chair": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Round 1: 6 of 10 parts right. Round 2: 8. Round 3: 9. The model is the same bicycle.",
+      "a": "You remember this bicycle better.",
+      "no": {
+       "You can now draw any machine from memory.": "memory-is-a-photo",
+       "You remember all of it.": "memory-is-a-photo"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Noor copies a plant five times with the plant in view. Then it is taken away.",
+      "a": "what stays without the plant",
+      "no": {
+       "how well you can copy the plant": "copying-is-remembering",
+       "how to hold the pencil": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You drew the same key from memory on Monday. Which check is the most useful one?",
+      "a": "lay the key beside it and count the teeth",
+      "no": {
+       "ask a friend whether it looks nice": "misreads-the-gap",
+       "draw it larger from the drawing": "copying-is-remembering"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Everybody in a group draws the front of a coin they use daily. All make mistakes.",
+      "a": "Seeing is not noticing.",
+      "no": {
+       "The group has never seen the coin.": "calls-it-imagination",
+       "Coins change from day to day.": "memory-is-a-photo"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A witness draws a car from memory, with a roof rack. The film shows none.",
+      "a": "Memory can add things.",
+      "no": {
+       "The film must be wrong.": "memory-is-a-photo",
+       "The witness wanted to lie.": "memory-is-a-photo"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A made-up dragon stands in the evening sun. Its shadow falls toward the sun.",
+      "a": "The shadow points the wrong way.",
+      "no": {
+       "Dragons do not have any shadows.": "no-rules-in-fantasy",
+       "Nothing, since it is made up.": "no-rules-in-fantasy"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A made-up castle floats in clouds. It is as large as a bird that flies right in front of it.",
+      "a": "The bird covers part of it.",
+      "no": {
+       "The castle is drawn in color.": "misreads-the-gap",
+       "Castles are always far off.": "no-rules-in-fantasy"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your invented hand has fingers that look like sausages.",
+      "a": "look at a real hand and draw it",
+      "no": {
+       "leave hands out from now on": "misreads-the-gap",
+       "invent ten more without looking": "no-rules-in-fantasy"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A friend says: “Real artists never use a model.”",
+      "a": "Many look things up and use models.",
+      "no": {
+       "Using a model is a kind of cheating.": "memory-is-a-photo",
+       "Only beginners use models.": "memory-is-a-photo"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You look at a teapot for one minute. What helps you most to draw it later?",
+      "a": "saying its parts and sizes to yourself",
+      "no": {
+       "staring at one spot of it": "memory-is-a-photo",
+       "thinking of another teapot": "calls-it-imagination"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the first round you forgot the handle. In the second you drew it, but too small.",
+      "a": "You now recall that it is there.",
+      "no": {
+       "You now recall its size.": "misreads-the-gap",
+       "Nothing has got better.": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You draw your street from memory, then walk along it with a grown-up or look at a photo. Two houses are swapped.",
+      "a": "a wrong place",
+      "no": {
+       "a wrong number": "misreads-the-gap",
+       "a missing part": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cat with wings: the wings are stuck on its ears. A viewer finds it hard to believe that it flies.",
+      "a": "wings at the shoulders, like a bird’s",
+      "no": {
+       "wings of brighter color": "no-rules-in-fantasy",
+       "fewer whiskers": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Day 1: you draw a leaf from memory right after looking. Day 8: you draw it again without looking. Three veins are lost.",
+      "a": "what lasted a week",
+      "no": {
+       "how well you see": "copying-is-remembering",
+       "how well you invent": "calls-it-imagination"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want to draw a sleeping giant. You have never seen one.",
+      "a": "at a sleeping person in a painting",
+      "no": {
+       "nowhere, giants are made up": "no-rules-in-fantasy",
+       "at your own older drawing of a giant": "copying-is-remembering"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two memory drawings of the same lamp. A is neat, with a wrong foot. B is shaky, with all parts in place.",
+      "a": "B",
+      "no": {
+       "A": "misreads-the-gap",
+       "neither of the two": "memory-is-a-photo"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You always draw trees as a stick with a green ball.",
+      "a": "a sign learned by heart",
+      "no": {
+       "an exact memory of one tree": "memory-is-a-photo",
+       "a picture made by looking": "copying-is-remembering"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You remember eight of nine windows in a house.",
+      "a": "at the ninth and its neighbors",
+      "no": {
+       "at all nine windows for equally long": "misreads-the-gap",
+       "at the eight you know": "misreads-the-gap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Light comes from the left on the robot you made up, and from the right on the tree beside it.",
+      "a": "shade both from one side",
+      "no": {
+       "add a second robot": "misreads-the-gap",
+       "leave out the ground": "no-rules-in-fantasy"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You cover the model, draw, and then you “improve” the drawing while you look at the model.",
+      "a": "the record of what you had remembered",
+      "no": {
+       "the chance to look at the model once more": "copying-is-remembering",
+       "the right to call it a drawing": "memory-is-a-photo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-cover-draw-check",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a pair of scissors or a stapler, closed"
+     },
+     {
+      "t": "a shoe with laces"
+     },
+     {
+      "t": "a bottle or a jug"
+     },
+     {
+      "t": "a leaf or a feather made of paper"
+     }
+    ]
+   },
+   "materials": "the thing, a box to put over it, pencil, one colored pencil, paper",
+   "setup": "your thing: {t}",
+   "ask": "round 1: look for one minute; do not draw; say parts and sizes to yourself | cover it, draw it from memory for three minutes | uncover it; with the colored pencil correct your drawing: missing, too many, wrong place, wrong size | count the corrections and write the number down | write the one place where you will look harder | round 2 and 3: the same on new sheets; the old drawings stay turned over | put the three numbers in a row; which kind of mistake went away first? | tomorrow: draw it once more without looking first, then check",
+   "watch": [
+    {
+     "see": "you peek",
+     "means": "the box is there for that",
+     "next": "write “peeked” on the sheet and go on"
+    },
+    {
+     "see": "the numbers do not get smaller",
+     "means": "you may look at the whole thing each time",
+     "next": "look only at the last gap"
+    },
+    {
+     "see": "the drawing gets nicer, the mistakes stay",
+     "means": "neat is not the same as remembered",
+     "next": "count parts and compare sizes"
+    },
+    {
+     "see": "tomorrow some of it is lost again",
+     "means": "this happens to everyone",
+     "next": "one short look, then draw once more"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | closed, blunt scissors; no knife"
+  },
+  {
+   "id": "two-things-one-animal",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "an umbrella",
+      "b": "a bat",
+      "w": "it hangs from a branch"
+     },
+     {
+      "a": "a teapot",
+      "b": "an elephant",
+      "w": "it drinks from a pond"
+     },
+     {
+      "a": "a zipper",
+      "b": "a fish",
+      "w": "it opens in the water"
+     },
+     {
+      "a": "a chair",
+      "b": "a crab",
+      "w": "it carries somebody along the beach"
+     }
+    ]
+   },
+   "materials": "a picture of each thing; animals only as pictures, pencil, paper",
+   "setup": "you join {a} and {b}: {w}",
+   "ask": "first study: draw each thing by looking, two minutes each; note how its parts are joined | cover both studies | make three tiny sketches of the new being, each joined in another place | choose one and draw it larger: which parts bend? on what does it stand or hang? | draw a small sun or lamp in a corner and shade everything from there | let one part cover another, so that the viewer sees what is in front | check with three questions: does every shadow fall away from the lamp? can each part move? where did you have to guess? | for the guess go back, look at the model again, and mend that place",
+   "watch": [
+    {
+     "see": "the two things only lie side by side",
+     "means": "they are not joined yet",
+     "next": "find a part that both have: a handle and a trunk, ribs and spokes"
+    },
+    {
+     "see": "it looks flat",
+     "means": "no overlap, no shade",
+     "next": "let one leg or part cover the body"
+    },
+    {
+     "see": "you cannot begin",
+     "means": "an empty sheet is hard for many people",
+     "next": "trace a study and change one part"
+    },
+    {
+     "see": "it looks like a figure you know",
+     "means": "others have joined these too",
+     "next": "change the place where they meet"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "whether an invention is original or good": "not scored",
+  "memories that hurt": "nobody has to draw or tell them",
+  "how memory works in the brain": "not needed"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/6315028 (summary only: drawings from memory keep many objects and their places)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10519161/ (summary only: recalling meaningful pictures helps memory)",
+  "https://www.psychologytoday.com/ie/blog/illusions-delusions-and-reality/202312/can-we-learn-to-draw-faces-from-memory (summary only: faces from memory are hard, also for artists)"
+ ],
+ "lines": {
+  "from": "Where does this drawing come from?",
+  "from.l": "The model is in view while the hand draws.",
+  "from.m": "It was seen before and is now out of view.",
+  "from.i": "Known things are put together in a way nobody saw.",
+  "from.w1": "The kettle is in front of her.",
+  "from.w2": "The hand is there the whole time.",
+  "from.w3": "A photo in view is a model too.",
+  "from.w4": "She sees the roofs as she draws.",
+  "from.w5": "The shadow is on the paper in front of him.",
+  "from.w6": "Both have the shoe in view.",
+  "from.w7": "The poster is the model.",
+  "from.w8": "The picture stays in view.",
+  "from.w9": "You can measure only what is in view.",
+  "from.w10": "He looks at the duck again and again.",
+  "from.w11": "The kettle is not there, but she has seen it.",
+  "from.w12": "The page is shut. He uses what stayed.",
+  "from.w13": "It was seen, and it is gone. It may have gaps.",
+  "from.w14": "She saw it many times and does not see it now.",
+  "from.w15": "The cup is hidden, and he draws from memory.",
+  "from.w16": "The boat existed, and he saw it.",
+  "from.w17": "She has walked the way and recalls it.",
+  "from.w18": "Yesterday’s bridge is out of view.",
+  "from.w19": "While he drew, the back was hidden.",
+  "from.w20": "She has seen it often. It is not in view.",
+  "from.w21": "Kettles and chickens exist, a walking kettle does not.",
+  "from.w22": "Nobody has seen this house.",
+  "from.w23": "Harbor and moon are known. Together they are new.",
+  "from.w24": "She changes a known thing into a new one.",
+  "from.w25": "Nobody can have seen that street.",
+  "from.w26": "The parts are known, the animal is new.",
+  "from.w27": "Clocks are real, the workers are made up.",
+  "from.w28": "No such fruit was ever before his eyes.",
+  "from.w29": "She builds a figure from words and from things she knows.",
+  "from.w30": "It rests on what she knows, but it is new.",
+  "gap.i1": "What did your memory change?",
+  "gap.i1.why": "The height is right. 5 instead of 8 is too narrow.",
+  "gap.i2": "What do you look at next time?",
+  "gap.i2.why": "The gap tells you where to look: the bars.",
+  "gap.i3": "What do the numbers show?",
+  "gap.i3.why": "They tell about this bicycle. A tractor would need a new look.",
+  "gap.i4": "What has Noor not tested yet?",
+  "gap.i4.why": "Copying shows seeing. Only covering tests memory.",
+  "gap.i5": "Choose one.",
+  "gap.i5.why": "Counting shows what is missing. Nice or not says nothing about it.",
+  "gap.i6": "What does this suggest?",
+  "gap.i6.why": "We use coins without looking at details.",
+  "gap.i7": "What does the drawing prove?",
+  "gap.i7.why": "People may be honest and still remember a thing that was not there.",
+  "gap.i8": "What looks wrong?",
+  "gap.i8.why": "Shadows fall away from the light, for dragons too.",
+  "gap.i9": "How does the viewer know that the castle is far off?",
+  "gap.i9.why": "What covers another thing lies in front of it.",
+  "gap.i10": "What do you do next?",
+  "gap.i10.why": "The gap sends you back to looking, for the part that failed.",
+  "gap.i11": "What is true?",
+  "gap.i11.why": "Looking fills the store that memory and invention draw on.",
+  "gap.i12": "Choose one.",
+  "gap.i12.why": "Words and comparisons, such as “spout as high as the lid”, give memory something to hold.",
+  "gap.i13": "What has got better?",
+  "gap.i13.why": "First comes the part, then its size and place.",
+  "gap.i14": "What kind of gap is that?",
+  "gap.i14.why": "Both houses are there. Only their order is wrong.",
+  "gap.i15": "What could make it more believable?",
+  "gap.i15.why": "Borrow the place from an animal that flies.",
+  "gap.i16": "What does day 8 test?",
+  "gap.i16.why": "A test after some time shows what has stayed.",
+  "gap.i17": "Where can you look first?",
+  "gap.i17.why": "A new thing is built from known ones.",
+  "gap.i18": "Which one shows more of the lamp?",
+  "gap.i18.why": "The test asks what was remembered, not how neat the lines are.",
+  "gap.i19": "What is this drawing?",
+  "gap.i19.why": "It says “tree”, but tells nothing about any one tree. Look at a real one.",
+  "gap.i20": "Where do you look in the next round?",
+  "gap.i20.why": "Use the time where the gap is.",
+  "gap.i21": "What is the simplest repair?",
+  "gap.i21.why": "One lamp for all makes them stand in the same place.",
+  "gap.i22": "What do you lose?",
+  "gap.i22.why": "Correct in another color. Then you still see the gap."
+ }
+}

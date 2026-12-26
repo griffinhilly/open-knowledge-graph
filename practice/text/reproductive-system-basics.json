@@ -1,0 +1,139 @@
+{
+ "title": "The reproductive system",
+ "intro": "You are learning what the reproductive organs are called and what they do. Knowing the right names helps you ask a doctor or nurse.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You mixed up two organs that lie close together. The names may be new.",
+   "next": "Say for each one what it makes, carries or holds."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet. Many people were never told.",
+   "next": "Read the clue and the word aloud together three times."
+  },
+  "swaps-two-steps": {
+   "means": "You swapped two steps. The start is right or nearly right.",
+   "next": "Ask what has to be there before this can happen."
+  },
+  "starts-at-the-end": {
+   "means": "You began with the last step. You may be thinking backward from the result.",
+   "next": "Look for the step that needs nothing before it."
+  }
+ },
+ "tasks": {
+  "which-part-is-it": {
+   "title": "Which part is it?",
+   "about": "This checks that you can name each organ from what it does or where it lies."
+  },
+  "what-comes-first": {
+   "title": "What comes first?",
+   "about": "This checks that you can put the steps of a body process in order."
+  },
+  "counting-an-invented-calendar": {
+   "title": "Count the days",
+   "materials": "paper and pencil, a calendar",
+   "setup": "Invented first days of bleeding:\n{d}",
+   "say": "Count the days from each first day to the next.\nCompare: {r}.\nIs it ordinary, or something to ask about?\n{t}\nWhy does one count from the first day and not from the last?\nUse your numbers to say why “28 days” is an average, not a rule.\nLast, write one question that this person could ask a nurse.",
+   "watch": [
+    {
+     "see": "If your count is one too high.",
+     "means": "You counted the first day as well.",
+     "next": "Begin with 1 on the day after."
+    },
+    {
+     "see": "If you took every number other than 28 for a fault.",
+     "means": "Many tables show only 28.",
+     "next": "Look at the longest gap. Is it more than 90 days?"
+    },
+    {
+     "see": "If you or somebody you know has very heavy bleeding or strong pain.",
+     "means": "That can be helped, and nobody has to bear it.",
+     "next": "For a new pad every hour or two, more than seven days, or pain that keeps you in bed, ask a doctor or nurse.\nFaint, dizzy or very pale with it: get help now."
+    },
+    {
+     "see": "If you have no periods, and wonder if this concerns you.",
+     "means": "It is good to know about for everybody.",
+     "next": "Go on. About your own body you can ask a doctor or nurse alone."
+    }
+   ],
+   "safety": "The dates are invented. Nobody tells about their own body or writes down their own cycle for this.",
+   "values": {
+    "41 and 26 days (28 days in February; 27 days if it has 29)": "41 and 26 days, with 28 days in February (27 days if it has 29)",
+    "both ordinary": "Both are ordinary.",
+    "in the first years long and uneven gaps are common": "In the first years, long and uneven gaps are common.",
+    "like the example in many books; most people are not so regular": "This is like the example in many books. Most people are not so regular.",
+    "more than 90 days: time to ask a doctor or nurse; there are many possible reasons; if a pregnancy is possible, one asks this week and does not wait 90 days": "It is more than 90 days, so it is time to ask a doctor or nurse. There are many possible reasons. If a pregnancy is possible, one asks this week and does not wait 90 days."
+   }
+  },
+  "mend-the-sentence": {
+   "title": "Mend the sentence",
+   "materials": "paper and pencil",
+   "setup": "A false or half-true sentence:\n{s}",
+   "say": "What is wrong with it? Use a fact.\nSome facts:\n{f}\nWrite the sentence new, so that it is right and hurts nobody.\nWhom could the old sentence have hurt?\nLast, how do you find out if a sentence about the body is right? Name two places to look.",
+   "watch": [
+    {
+     "see": "If your sentence is right and calm.",
+     "means": "This is how doctors talk.",
+     "next": "Read it aloud, since the words get easier each time."
+    },
+    {
+     "see": "If you have to laugh or blush at the words.",
+     "means": "That is very common.",
+     "next": "Say them five times. They are names, like “elbow.”"
+    },
+    {
+     "see": "If you do not know where to look.",
+     "means": "Then ask a nurse or doctor, or a health service such as MedlinePlus.",
+     "next": "Leave out sites that sell something."
+    },
+    {
+     "see": "If your own body does not fit the pictures in books.",
+     "means": "That is so for many people.",
+     "next": "A doctor can explain what holds for you. You can ask to speak alone, and you need not tell anybody else."
+    },
+    {
+     "see": "If somebody touches your body against your will, or a grown-up or somebody older wants to see or touch it in secret.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use words only: no pictures of bodies, and no looking at your own body for this task.",
+   "values": {
+    "it is blood and lining from the uterus; it is no illness and no dirt; pads, cups and clean hands are all that is needed": "It is blood and lining from the uterus. It is no illness and no dirt. Pads, cups and clean hands are all that is needed.",
+    "most bodies follow one of two plans, and within each they differ much; some people are born with organs, genes or hormones that follow another way; that is called differences in sex development, or intersex": "Most bodies follow one of two plans, and within each they differ much. Some people are born with organs, genes or hormones that follow another way. That is called differences in sex development, or intersex.",
+    "they are there from birth; one ripens at a time, as a rule; sperm, though, are made new every day from puberty on": "Egg cells are there from birth, and as a rule one ripens at a time. Sperm, though, are made new every day from puberty on.",
+    "one can; but ovaries and testicles also make hormones that bones and other parts need, so a doctor may replace them": "One can. But ovaries and testicles also make hormones that bones and other parts need, so a doctor may replace them.",
+    "the hymen is a thin fold of tissue; it differs from birth and can change for many reasons; looking at it cannot show whether somebody has had sex": "The hymen is a thin fold of tissue. It differs from birth and can change for many reasons. Looking at it cannot show whether somebody has had sex."
+   }
+  }
+ },
+ "lines": {
+  "parts": "Which word fits the clue? Tap one. Then tap the check mark.",
+  "parts.why": "The clue says what this part does or where it lies, and no other part does that.",
+  "parts.w1": "The ovary holds the egg cells and makes estrogen and progesterone. Most bodies of this kind have two.",
+  "parts.w2": "Letting an egg cell go is called ovulation.",
+  "parts.w3": "The fallopian tube is about as thin inside as a sewing needle. Tiny hairs move the egg cell along.",
+  "parts.w4": "Egg and sperm cell usually meet in the tube. The uterus comes afterward.",
+  "parts.w5": "The other name of the uterus is womb. Without a pregnancy it is about as big as a pear.",
+  "parts.w6": "The lining of the uterus was built up for a pregnancy that did not begin.",
+  "parts.w7": "The opening of the cervix is very small and becomes wide at a birth.",
+  "parts.w8": "The vagina lies inside the body, and it can stretch.",
+  "parts.w9": "Many people say vagina for the vulva. The vagina is only the passage inside.",
+  "parts.w10": "The testicles make sperm from puberty on.",
+  "parts.w11": "It is common for one testicle to hang lower than the other.",
+  "parts.w12": "The scrotum gets smaller in the cold and looser in the heat.",
+  "parts.w13": "The epididymis lies at the back of each testicle.",
+  "parts.w14": "The medical name of the sperm duct is vas deferens.",
+  "parts.w15": "The prostate lies round the beginning of the urethra.",
+  "parts.w16": "In bodies with a penis, semen also passes through the urethra.",
+  "parts.w17": "The urethra runs through the penis. With or without a foreskin it works the same.",
+  "parts.w18": "The bladder lies close by and belongs to the urinary system.",
+  "cycle": "This is a cycle without a pregnancy, counted from the first day of bleeding. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "cycle.why": "The count begins with the bleeding. An egg cell ripens, leaves the ovary and travels. Without a pregnancy the hormones fall, and it begins anew.",
+  "sperm": "Put the way of sperm through the body in order. Tap them in order. Then tap the check mark.",
+  "sperm.why": "Sperm are made, ripen, are carried up, get their fluid and leave through the urethra.",
+  "start": "Put the steps of a pregnancy in order. Tap them in order. Then tap the check mark.",
+  "start.why": "One cell becomes many, and the ball settles in the uterus. Organs begin early, and most of the time is growing.",
+  "signal": "Put the steps of how puberty begins in order. Tap them in order. Then tap the check mark.",
+  "signal.why": "The brain gives the signal. Ovaries or testicles answer with hormones of their own, and the blood carries them everywhere."
+ }
+}

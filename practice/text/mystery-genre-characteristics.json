@@ -1,0 +1,180 @@
+{
+ "title": "What makes a mystery",
+ "intro": "You are learning to weigh clues and to tell a riddle about the past from fear of what comes next.",
+ "errors": {
+  "one-clue-only": {
+   "means": "The first fitting idea is tempting, but it may clash with another clue.",
+   "next": "Go through the other clues one by one."
+  },
+  "not-in-the-text": {
+   "means": "An exciting idea may have no clue behind it.",
+   "next": "Ask which detail speaks for it."
+  },
+  "suspense-for-mystery": {
+   "means": "Fear of what comes and a riddle of what was both make you read on.",
+   "next": "Ask whether it has happened already."
+  },
+  "mystery-for-suspense": {
+   "means": "A riddle about the past and suspense both make you read on.",
+   "next": "Ask whether you fear something or want to find something out."
+  },
+  "question-where-none": {
+   "means": "You may expect an open question in every text.",
+   "next": "Ask what you still do not know."
+  },
+  "question-overlooked": {
+   "means": "A question may be asked without a question mark.",
+   "next": "Ask what you would like to know now."
+  }
+ },
+ "tasks": {
+  "which-explanation-fits-all": {
+   "title": "Which explanation fits all?",
+   "about": "This checks that you can pick the explanation that fits every clue."
+  },
+  "what-keeps-you-reading": {
+   "title": "What keeps you reading?",
+   "about": "This checks that you can tell a riddle from suspense."
+  },
+  "was-that-fair": {
+   "title": "Was that fair?",
+   "materials": "paper and pencil",
+   "setup": "The mystery, in short:\n{s}",
+   "say": "Could a reader have found it out? Underline anything that would have led there.\nIs it fair? One view: {v}.\nMend it or make it better. One way: {m}.\nIf two solutions fit the clues, add a clue that rules one out.\n“Fair play” is a custom of these stories, not a law.\nCan you think of a reason to break it?",
+   "watch": [
+    {
+     "see": "If you say, “I did not guess it, so it is unfair”:",
+     "means": "To be surprised is not the same as to be cheated.",
+     "next": "Check whether the clue was there before the end."
+    },
+    {
+     "see": "If your added clue gives everything away:",
+     "means": "Then there is no riddle left.",
+     "next": "Hide it among other things or behind a joke."
+    },
+    {
+     "see": "If your added clue stands just before the solution:",
+     "means": "That is too late to help.",
+     "next": "Move it into the first third."
+    },
+    {
+     "see": "If you judge it another way and give reasons:",
+     "means": "What counts as fair is a matter of degree.",
+     "next": "Point to the line that you go by."
+    }
+   ]
+  },
+  "a-riddle-in-the-kitchen": {
+   "title": "A riddle in the kitchen",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The riddle:\n{r}\nThe solution:\n{a}\nA false trail:\n{f}",
+   "say": "Write one page. The riddle stands in the first two sentences.\nPlant two clues for the solution, in passing, inside something else.\nMake the false trail one that a reader will like.\nStop before the solution and write it on another paper.\nA partner guesses and names the clues. Alone, reread it after a day: does your solution explain everything?\nNobody in your riddle has to be bad.",
+   "watch": [
+    {
+     "see": "If your partner guesses it at once:",
+     "means": "One clue is too loud.",
+     "next": "Move it away from the riddle, into a list."
+    },
+    {
+     "see": "If your partner has no chance:",
+     "means": "The clues are missing or too thin.",
+     "next": "Write them in once more, in another form."
+    },
+    {
+     "see": "If the false trail is as good as the solution:",
+     "means": "Then there are two answers.",
+     "next": "Add a small fact that rules the false one out."
+    },
+    {
+     "see": "If the solution surprises even you:",
+     "means": "Writers know this.",
+     "next": "Go back and plant its clues."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "solve.i1": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i1.why": "Crumbs on the floor and a dog without hunger fit together. With the window shut, no bird came in.",
+  "solve.i2": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i2.why": "Many children, lost gloves, a new one each day: somebody picks them up. His own gloves would come in pairs, and again and again.",
+  "solve.i3": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i3.why": "One plug and cleaning day fit a gap of ten minutes. An old clock would lose time on the other days too.",
+  "solve.i4": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i4.why": "The lunch box in the evening and dark curtains by day fit night work. Dislike would explain the door, but not the box.",
+  "solve.i5": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i5.why": "The same lines in the scrapbook tell where the pages are. Pages that fall out do not leave a clean cut.",
+  "solve.i6": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i6.why": "He buys fish for somebody else, and the cat has its fixed times.",
+  "solve.i7": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i7.why": "A clean envelope has not traveled for years, and the new shelves tell when it came to light.",
+  "solve.i8": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i8.why": "With only one of them it is right. So neither of them alone can be the reason.",
+  "solve.i9": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i9.why": "The wide flat track leads from the old place to the new one. A new snowman would need no track.",
+  "solve.i10": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i10.why": "It rings with the truck, and never without one. Children do not wait for trucks.",
+  "solve.i11": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i11.why": "In the morning there was no high tide to be seen. Who painted it, the clues do not tell.",
+  "solve.i12": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i12.why": "Two suitcases that look alike, a trumpet, and a man who hums and is looking for something.",
+  "solve.i13": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i13.why": "The same order and the same hour each night fit a round. A forgotten lamp does not move.",
+  "solve.i14": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i14.why": "Three times a week instead of once, and the pot stands in water.",
+  "solve.i15": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i15.why": "Eight grams are only about a spoonful. That explains the tiny bread and the full bag. A cool oven or a hungry guest does not explain the bag.",
+  "solve.i16": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i16.why": "Five books, one printer, one day: the fault lies there, and nobody had to tear anything.",
+  "solve.i17": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i17.why": "The key is at home, and somebody tall has set the seat.",
+  "solve.i18": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i18.why": "All the chairs were on the tables, so none was forgotten. The hair tells who wants to get to the window.",
+  "solve.i19": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i19.why": "Dorn and Horn look alike on a plate that is hard to read. That he means it, no clue says.",
+  "solve.i20": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i20.why": "It lies low, and water runs out: it has filled up on the way.",
+  "solve.i21": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i21.why": "It was there before and after, and somebody was paid for hiding something.",
+  "solve.i22": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i22.why": "Under the table, on Tuesdays only, and with new teeth: that is Bobo. Poor laces would break on other days as well.",
+  "solve.i23": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i23.why": "He moves his lips along and needs no open book, so he knows when each piece ends.",
+  "solve.i24": "Which explanation fits all the clues? Tap one. Then tap the check mark.",
+  "solve.i24.why": "No ferry for two days, and the rose is two days late.",
+  "quest": "What does the text make you want to know? Tap one. Then tap the check mark.",
+  "quest.w1": "Somebody has laid a seventh place. Who, and for whom?",
+  "quest.m": "What has happened: a riddle.",
+  "quest.w2": "It was written long ago. We want to know what lies behind it.",
+  "quest.w3": "It has been turned already, and we wonder how and by whom.",
+  "quest.w4": "The birds have gone. What drove them away?",
+  "quest.w5": "The question lies in the past: who locked it, and why?",
+  "quest.w6": "Somebody cut him out. We want to know who he was.",
+  "quest.w7": "Somebody must just have touched it. Who?",
+  "quest.w8": "One too many: how did that come about?",
+  "quest.w9": "It has gone wrong several times, and Tilda looks for the reason.",
+  "quest.w10": "He is gone, and the question remains: who is she to him?",
+  "quest.w11": "We see the branch and fear what will come next.",
+  "quest.s": "What will happen: suspense.",
+  "quest.w12": "Will his voice hold? That lies ahead.",
+  "quest.w13": "Will the match light? We are waiting for it.",
+  "quest.w14": "We are afraid for them: what will come now?",
+  "quest.w15": "We know what has happened. We tremble at what it will lead to.",
+  "quest.w16": "Will they make it? The answer lies ahead.",
+  "quest.w17": "The lie is no riddle to us; we wait for what will happen at noon.",
+  "quest.w18": "Will they get it in time? We look ahead.",
+  "quest.w19": "We know more than they do, and wait for them to meet.",
+  "quest.w20": "Everybody holds their breath: what will come?",
+  "quest.w21": "The loss is explained and over.",
+  "quest.n": "Nothing is left open.",
+  "quest.w22": "The answer comes at once, and nothing is left to fear.",
+  "quest.w23": "We know why, and how it ended.",
+  "quest.w24": "The question is asked and answered in the same breath.",
+  "quest.w25": "The worry is over; we know how it came out.",
+  "quest.w26": "All goes as usual.",
+  "quest.w27": "Found, unlocked, done: nothing is open.",
+  "quest.w28": "The light is explained, and nobody is in danger.",
+  "quest.w29": "There is neither a riddle nor a threat.",
+  "quest.w30": "The race is run, and the result is known."
+ }
+}

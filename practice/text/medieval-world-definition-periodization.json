@@ -25,6 +25,10 @@
   "wrong-or-wide": {
    "means": "A false sentence and a sentence that is too wide fail for different reasons.",
    "next": "Add “in Western Europe”. If it is then true, it was too wide."
+  },
+  "false-passes": {
+   "means": "The names or dates in it are real, so the sentence may sound right. It is true nowhere.",
+   "next": "Ask who, where and when, and check each one."
   }
  },
  "tasks": {

@@ -25,6 +25,30 @@
   "more-makes-up": {
    "means": "More may seem stronger.",
    "next": "What is gone is not in the second spoon either."
+  },
+  "turns-fading-round": {
+   "means": "You may have turned the groups round. Heat, light, air, damp and fine grinding speed up fading.",
+   "next": "Ask: does this let them in, or keep them away?"
+  },
+  "forgets-air-and-damp": {
+   "means": "Air and damp are easy to overlook, so you may think this changes nothing.",
+   "next": "Ask: can air or water get at it now?"
+  },
+  "sees-no-help": {
+   "means": "It looks like a small thing, so you may think it does nothing. But it helps the spice to stay fresh.",
+   "next": "Ask what it keeps away from the spice."
+  },
+  "takes-order-for-care": {
+   "means": "It has to do with the spice, so you may expect it to matter to the taste.",
+   "next": "Ask: does heat, light, air or damp change?"
+  },
+  "trusts-dry-spice": {
+   "means": "Dry spice may seem too clean to spoil or to carry germs.",
+   "next": "Ask what could be in it that you cannot see. Mold or beetles: throw it all out."
+  },
+  "risks-the-allergy": {
+   "means": "Heat or age may seem to make it harmless.",
+   "next": "With an allergy even a little can be too much. Leave it out."
   }
  },
  "tasks": {

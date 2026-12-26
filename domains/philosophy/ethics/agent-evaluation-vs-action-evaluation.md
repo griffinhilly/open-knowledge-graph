@@ -22,53 +22,90 @@ status: validated
 # Agent Evaluation vs Action Evaluation
 
 ## Core Idea
-Should ethics evaluate agents (their character, virtues, vices) as good or bad, or evaluate actions (their rightness, wrongness) as correct or incorrect? Agent-centered approaches focus on what traits and dispositions make someone good; action-centered approaches focus on rules, consequences, or duties. This choice affects which facts are primary to moral theory: virtue ethics prioritizes character, deontology emphasizes rules, and consequentialism emphasizes outcomes.
+You can judge a deed, and you can judge the person who did it. “That was a lie” judges a deed, but “You are a liar” judges a person. The two can come apart: a right thing can be done for show, and a decent person can do wrong. Some views of ethics start from the deed, asking about duties or results. Virtue ethics starts from the person and asks what somebody of good character would do.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Collect five verdicts from a story or a film.
+2. Mark each one: is it about a deed, a motive or a person?
+3. Cover the name of the person. If the verdict still makes sense, it is about the deed.
+4. Invent a right deed done for a poor reason. Then invent a wrong deed by a decent person.
+5. Judge both twice: once from the deed and once from the person.
+6. Change one “You are ...” into “You did ...”.
+
+If you are stuck, ask whether one afternoon is enough to know it. If it is not, the verdict is about a person.
+
+## Common Misconceptions
+
+- “She did the right thing, so she is a good person.” One deed tells little about a person.
+- “He is a good man, so it was right.” Good people make mistakes too.
+- “A bad motive makes every deed wrong.” Thinkers disagree, and John Stuart Mill said no.
+- “Whoever judges deeds does not care about character.” Most views have a place for both.
+- “‘You are a liar’ and ‘you lied’ say the same.” The first is about a life, the second about one sentence.
 
 ## Questions
 
 ```yaml
-- question: "Two soldiers both run into a burning building and successfully rescue a child. One acts from genuine courage; the other acts recklessly, seeking to impress onlookers with no regard for personal safety. From a purely action-evaluating (consequentialist) perspective, how are these soldiers most likely assessed?"
+- question: "Mei and Rolf both hand in a wallet: Mei for the owner's sake, Rolf for the reward. What would John Stuart Mill say?"
   type: multiple-choice
   options:
-    - "The courageous soldier is evaluated more positively because good character makes the action more right"
-    - "The reckless soldier is evaluated more harshly because reckless motivation increases the risk of bad future consequences"
-    - "Both are evaluated identically in terms of the action, since both produced the same outcome — a rescued child"
-    - "Consequentialism cannot evaluate these cases because outcomes depend on future events we cannot know"
-  answer: 2
-  explanation: "Consequentialism evaluates actions by their outcomes. Both soldiers produced the same outcome (rescue), so from a pure action/outcome perspective, the actions are equally right. This is the precise point of the two-soldiers example: agent-centered frameworks (like virtue ethics) see a deep moral difference between the courageous and reckless soldier; action-centered frameworks (especially consequentialism) tend to grade them identically. Which framework you find more compelling partly depends on whether you think character is a primary or derivative moral concern."
-
-- question: "Someone argues: 'Virtue ethics is really just long-run consequentialism — virtuous people tend to produce better outcomes over time, so character is just a proxy for outcomes.' What is wrong with this reduction?"
-  type: multiple-choice
-  options:
-    - "Nothing — virtue ethics is best understood as an empirical claim that virtuous character reliably maximizes long-run welfare"
-    - "Virtue ethics takes the agent's character and perception as the primary subject of moral evaluation; whether virtuous people happen to produce good outcomes is secondary — the frameworks differ in what they treat as morally fundamental"
-    - "The reduction is wrong only because virtue ethics explicitly prohibits consequentialist reasoning in any form"
-    - "Virtue ethics applies only to individual decisions while consequentialism applies to policy — they are not competing frameworks"
+    - "Only Mei did the right thing, as only Mei meant well."
+    - "Both acted rightly, but Mei shows more worth."
+    - "Neither did anything right."
+    - "Rolf is the better person, since he is clever."
   answer: 1
-  explanation: "The reductionist claim collapses a fundamental distinction: what is the *primary* subject of moral evaluation? Virtue ethics says it is the agent — their character, perceptions, and habituated dispositions. Consequentialism says it is the action's outcome. A virtue ethicist doesn't evaluate character instrumentally (because virtuous people produce good results); character is the *direct* target of moral assessment. The two frameworks sometimes converge on verdicts but for different reasons and with different emphases."
+  explanation: "For Mill the motive does not change whether the act is right, but it says much about the person."
 
-- question: "The agent/action distinction matters practically because two people performing identical outward actions can receive different moral evaluations under agent-centered ethics if their character or motivations differ."
+- question: "Which sentence judges a person and not a deed?"
+  type: multiple-choice
+  options:
+    - "Opening the letter was wrong."
+    - "The sale was unfair."
+    - "He has been fair all his life."
+    - "Stopping the match was right."
+  answer: 2
+  explanation: "It speaks of what somebody is like over time. The other sentences would fit whoever had done it."
+
+- question: "Two people can do the same deed and deserve different praise as persons."
   type: true-false
   answer: true
-  explanation: "This is the whole point of the two-soldiers example. From the outside, both soldiers performed the same action. An action-evaluating framework (which grades the action by its properties or outcomes) will tend to assess both soldiers' actions identically. An agent-evaluating framework (virtue ethics) sees a morally significant difference between genuine courage and reckless self-promotion — and judges the persons, not just the acts, differently. This divergence has real implications for praise, blame, moral education, and what we think ethics is ultimately about."
+  explanation: "One may act out of care and the other for show. The deed is the same, the person behind it is not."
 
-- question: "Because both consequentialism and deontology are action-centered frameworks, they always agree on whether a specific action is right or wrong."
+- question: "All views that start from the deed always agree on which deeds are right."
   type: true-false
   answer: false
-  explanation: "Being both action-centered means both frameworks ask 'was this action right?' — but they evaluate different properties of the action. Consequentialism asks about outcomes: does this action produce the best consequences? Deontology asks about rule-conformity: does this action violate a categorical duty? These criteria frequently conflict. Lying to save a life is right under consequentialism (saves lives) but wrong under Kantian deontology (violates the categorical prohibition against lying). Same focus on actions, radically different verdicts."
+  explanation: "One may look at duties and another at results. A broken promise that turns out well shows the difference."
 
-- question: "How does the distinction between agent evaluation and action evaluation explain why virtue ethics and consequentialism can reach different moral verdicts about exactly the same observable behavior?"
+- question: "Rewrite “You are so selfish!” so that it judges a deed. What gets better?"
   type: short-answer
-  answer: "Because they treat different things as the primary subject of moral assessment. Consequentialism evaluates the action by its outcome — since both soldiers produced the same rescue, their actions are evaluated identically. Virtue ethics evaluates the agent's character and disposition — genuine courage is virtuous; reckless self-promotion is not — so the same outward behavior receives different moral assessments depending on what character it expresses. The frameworks are not just giving different answers; they are answering different questions."
-  explanation: "The key word is 'primary.' Both frameworks acknowledge both agents and outcomes exist — they differ in which one grounds the other. For a virtue ethicist, an action is right because it expresses excellent character; for a consequentialist, good character is instrumentally valuable because it reliably produces right actions (good outcomes). Reversing this priority changes everything about how moral education, praise, blame, and ethical development are conceived."
+  answer: "“You took both seats, and Ana had to stand”. It can be checked, it can be answered, and it leaves the person room to change."
+  explanation: "A verdict on a whole person needs much more evidence than one afternoon."
 ```
 
 ## Explainer
 
-Your prerequisite gave you an overview of the three major normative frameworks: virtue ethics, deontology, and consequentialism. You know their central concerns — character and flourishing, duty and rules, outcomes and welfare. What this topic adds is a deeper organizational key for understanding *why* these frameworks diverge so sharply. They are not just different answers to "what should I do?" — they are often different answers to a more fundamental question about what the *primary subject* of moral evaluation is: the **agent** (a person, their character, their habits of feeling and response) or the **action** (a specific choice, its properties, its effects)?
+Mei finds a wallet and brings it back. She thinks of the woman who is looking for it. Rolf finds a wallet and brings it back too. He thinks of the reward.
 
-**Action-centered ethics** fixes attention on individual actions. The question is: was *this action* right or wrong? The answer is derived from some property of the act or its context, independent of who performed it. For **deontologists**, the relevant property is whether the action conforms to a moral rule or duty: lying is wrong because it violates a categorical prohibition against lying, regardless of the liar's character or the outcome. For **consequentialists**, the relevant property is the action's outcome: an action is right if and only if it produces the best consequences from among available alternatives. Both frameworks center the act. The agent's character is at best instrumentally relevant — a good character makes right action more reliable — but it is not the primary subject of moral assessment. What you *do* is what matters.
+Did both do the right thing? Yes, the wallets are back. Are both equally honest people? Here you may hesitate.
 
-**Agent-centered ethics**, exemplified by virtue ethics (Aristotle, and contemporary neo-Aristotelians like Anscombe, MacIntyre, and Foot), reverses this priority. The primary moral question is not "was this action right?" but "is this person good?" or "is this what a person of good character would do?" **Virtues** are stable dispositions — courage, honesty, practical wisdom, temperance — that enable a person to feel, perceive, and respond appropriately across a range of situations. The virtuous person doesn't perform the right action by consulting a rulebook or running a cost-benefit calculation; she perceives the morally salient features of the situation and responds well because her character inclines her to. The action is correct *because* it expresses excellent character, not the other way around.
+You have just judged two things. One is the **deed**, or **action**: something somebody does. The other is the person. Philosophers call the person who acts the **agent**.
 
-The distinction matters practically because it points to different things worth developing or criticizing. If ethics is primarily about actions, moral education is about learning rules, extending calculation skills, and cultivating reliability at following duty. If ethics is primarily about agents, moral education is about **forming character** — through habituation, role models, and the gradual development of practical wisdom (*phronesis*) over a lifetime. It also generates real evaluative disagreements. Two soldiers run into a burning building to rescue a child: one from genuine courage, one from reckless disregard for his own welfare hoping to impress others. Their actions are identical from the outside. Action-evaluating frameworks tend to grade them identically; agent-evaluating frameworks see a deep moral difference. Which difference you focus on reflects which primary object — action or agent — your moral theory is organized around.
+Try it step by step.
+
+1. **The deed.** Cover the names. “A found wallet was returned.” That was right.
+2. **The motive**, which means why somebody did it. Mei did it for the owner’s sake. Rolf did it for a reward.
+3. **The person.** Here you need more. What does Rolf do when there is no reward? One afternoon does not tell you.
+
+The thinker John Stuart Mill put it like this. The motive has nothing to do with whether the act is right. It has much to do with the worth of the person. Your **character** is the kind of person you are over time.
+
+It works the other way round too. A decent person can do wrong. Ina, tired after two nights without sleep, shouts at a child. The shouting was wrong, and Ina is still kind.
+
+Views of ethics start from different ends. Some start from the deed. Was it a duty, something you are bound to do? Did it turn out well? For such a view, a good person is somebody who reliably does such deeds.
+
+**Virtue ethics** starts from the person. A virtue is a good trait of character. On this view, a deed is right if an honest, fair and brave person would do it.
+
+Each way of looking sees something. A judge has to look at the deed. A friend wants to know the person.
+
+In a quarrel, the difference helps you. “You are a liar” judges a whole life. “That was not true” judges one sentence. The second can be checked, answered and made good.

@@ -21,6 +21,14 @@
   "takes-a-question-for-delay": {
    "means": "An open question was taken for trouble or delay. Wanting to be done can do that.",
    "next": "Ask what the group could find out through it."
+  },
+  "takes-settling-for-pressure": {
+   "means": "A step toward a decision was taken for pressure. Both want an end to the talk.",
+   "next": "Ask whether somebody may still say no."
+  },
+  "takes-pressure-for-an-invitation": {
+   "means": "It speaks to somebody directly, so it may sound like an invitation.",
+   "next": "Ask whether a no would be welcome."
   }
  },
  "tasks": {

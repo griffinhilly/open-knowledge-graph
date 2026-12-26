@@ -33,6 +33,10 @@
   "mixes-up-the-cause": {
    "means": "You may have picked another thing that affects wind.",
    "next": "Ask what would change if the Earth stood still."
+  },
+  "forgets-rest-and-equator": {
+   "means": "You may have missed that it is at rest, or moves level at the equator.",
+   "next": "Ask: is it moving, and is it away from the equator?"
   }
  },
  "tasks": {

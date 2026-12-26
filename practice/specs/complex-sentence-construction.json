@@ -79,6 +79,16 @@
    "looks": "picks an end that has nothing to do with it",
    "suggests": "may go by a word that sounds true",
    "next": "read the whole sentence aloud"
+  },
+  "because-of-seems-to-lean": {
+   "looks": "takes a phrase with a noun for a leaning part",
+   "suggests": "may be misled by \"because of\" or \"until\" with a noun",
+   "next": "look at the words after it: who does something there?"
+  },
+  "each-joining-word-leans": {
+   "looks": "takes \"and\", \"but\", \"or\", \"so\" or \"yet\" for a word that makes a part lean",
+   "suggests": "may think that any joining word makes a part lean",
+   "next": "read each part alone, without the joining word"
   }
  },
  "tasks": [
@@ -103,7 +113,7 @@
       "t": "The owl hooted, and the mice sat still.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -111,7 +121,7 @@
       "t": "We rang twice, but nobody came to the door.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -119,7 +129,7 @@
       "t": "You can paint the boat, or I can do it.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -127,7 +137,7 @@
       "t": "The snow was deep, so we took the sled.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -135,7 +145,7 @@
       "t": "Grandma knits socks, and Grandpa wears them out.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -143,7 +153,7 @@
       "t": "The bridge looks old, yet it holds a truck.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -160,7 +170,7 @@
       "t": "Because of the fog the ferry was slow, but nobody minded.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "because-of-seems-to-lean",
        "b": "sees-a-part-too-many"
       },
       "w": "r8"
@@ -169,7 +179,7 @@
       "t": "The soup is ready, so call your brother.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       },
       "w": "r9"
@@ -178,7 +188,7 @@
       "t": "The lamp fell, but the bulb is fine.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -195,7 +205,7 @@
       "t": "One goat slept, and the other one ate my list.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -203,7 +213,7 @@
       "t": "The door was open, but the shop was dark.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -211,7 +221,7 @@
       "t": "Raj drew the map, and his sister colored it in.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "each-joining-word-leans",
        "b": "sees-a-part-too-many"
       }
      },
@@ -219,7 +229,7 @@
       "t": "Until last week it rained daily, so the garden is green.",
       "g": "d",
       "e": {
-       "x": "takes-equal-for-leaning",
+       "x": "because-of-seems-to-lean",
        "b": "sees-a-part-too-many"
       },
       "w": "r15"

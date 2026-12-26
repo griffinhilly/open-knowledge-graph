@@ -17,61 +17,92 @@ status: draft
 # Unreliable Narrators: When Narrators Deceive or Misunderstand
 
 ## Core Idea
-An unreliable narrator misleads readers through lies, misunderstanding, mental illness, trauma, or bias. The narrator might believe what they're saying but be factually wrong, or they might deliberately deceive. Readers must read between the lines, find contradictions, and construct their own understanding of what really happened.
+An unreliable narrator tells you something that clashes with what the story itself shows. The narrator may tell an event wrongly, judge it wrongly or leave out what matters. It can be done on purpose, or the narrator may honestly believe it. You notice it by facts that slip out: a thing, a date or what others do. From these facts you work out what most likely happened, and stop where they stop.
 
 ## How It's Best Learned
-Read a story with an obvious or subtle unreliable narrator (e.g., an unreliable character's memoir or confession). Identify moments where the narration seems off or contradicts itself. What is the narrator hiding or misunderstanding? What is the real story?
+You can do this alone or with any partner.
+
+1. Write down what the narrator claims.
+2. Write down what is shown: things, dates and what others say and do.
+3. Put a mark where the two clash.
+4. Name the way: an event told wrongly, a wrong judgment or something left out.
+5. Tell in two sentences what most likely happened.
+6. Check each word of it. Which fact stands behind it?
+7. Read the text once more. Where did the first fact slip out?
+
+If you are stuck, ask what somebody else in the scene would tell.
 
 ## Common Misconceptions
-- Thinking unreliable narration is a trick that makes reading difficult; it can be richly rewarding when readers engage actively.
-- Assuming you must catch unreliability on a first read; some works reward rereading with the unreliability in mind.
-- Confusing unreliable with bad writing; unreliable narration is a deliberate sophisticated technique.
+- “Unreliable means lying.” Many such narrators believe what they say.
+- “Every sentence is false then.” A lot is true, and the true things give the narrator away.
+- “An ill, sad or young narrator is unreliable.” The kind of person is no sign. A clash in the text is.
+- “If I do not like the narrator, I need not believe a word.” A boaster can be right about the date.
+- “I can make up what really happened.” Go only as far as the shown facts go.
+- “The writer has made a mistake.” It could be. If the clash is built up again and again, it is meant.
 
 ## Questions
 
 ```yaml
-- question: 'A narrator tells a story of how they were wronged: ''He was cruel to me. I never did anything to deserve it. I was always kind.'' But the narrative shows the narrator actually being cold, dismissive, and controlling toward the person they''re complaining about. Is the narrator reliable or unreliable?'
+- question: "“I am a very popular dentist. My patients run down the stairs, they are so happy.” What most likely happens?"
   type: multiple-choice
   options:
-  - The narrator is reliable
-  - 'The narrator is unreliable. They believe their own version—they genuinely think they were kind and wronged—but their actions contradict their self-assessment. This is subtle unreliability: the narrator isn''t deliberately lying, they''re misrepresenting themselves, possibly through denial or rationalization. Readers see the contradiction and understand the narrator''s blindness'
-  - The contradiction makes no sense
-  - Unreliable narrators always know they're lying
-  answer: 1
-  explanation: Unreliable narrators can genuinely believe their account while being factually wrong. The discrepancy between how they perceive themselves and how they actually behave makes them unreliable. This is often the most interesting kind of unreliability because it mirrors human self-deception.
+  - "The patients want to get away."
+  - "The patients are happy about the stairs."
+  - "The patients have come to the wrong house."
+  - "The patients are in love with the dentist."
+  answer: 0
+  explanation: "Running down the stairs is shown. That they do it from joy is only claimed. For the wrong house, or for love, there is no sign."
 
-- question: A narrator's account of events keeps changing slightly. In Chapter 1, they say they did something for one reason. In Chapter 5, they reveal they did it for a different reason. In Chapter 10, hints suggest a third possible motivation. What might this reveal?
+- question: "“I gave him the money back.” His friend: “Yes, half of it.” In which way does the narrator mislead?"
   type: multiple-choice
   options:
-  - The author can't keep track
-  - This could show the narrator gradually revealing the truth as memory becomes clearer, or it could show the narrator constructing different justifications. The shifting account suggests the narrator either doesn't fully understand their own motives or is hiding something, even from themselves. This creates the sense that understanding their true motivation is what the story is exploring
-  - The account must be accurate
-  - All narrators tell consistent stories
+  - "He tells an event that never took place."
+  - "He leaves out something that matters."
+  - "He judges the friend’s answer wrongly."
+  - "He does not mislead anybody."
   answer: 1
-  explanation: Inconsistency in a narrator's account often signals unreliability. It might be deliberate deception, unconscious self-deception, or genuine confusion about motives. Either way, it cues readers to question what's really true.
+  explanation: "He did give something back, so the event is not made up. He does not say that it was only half."
 
-- question: 'True or False: An unreliable narrator always knows they''re being deceptive.'
+- question: "An unreliable narrator may honestly believe the false story."
+  type: true-false
+  answer: true
+  explanation: "Lying is only one way. Somebody who sees only what suits him also gives an account that clashes with the facts."
+
+- question: "If a narrator is ill or very sad, that alone makes the account unreliable."
   type: true-false
   answer: false
-  explanation: Many unreliable narrators are unconsciously misrepresenting reality through denial, trauma response, rationalization, or mental illness. They genuinely believe what they're saying. Conscious deception is only one form of unreliability.
+  explanation: "The kind of person is no sign. You need a clash between what is told and what is shown."
 
-- question: 'True or False: Readers should be able to identify an unreliable narrator on a first read.'
-  type: true-false
-  answer: false
-  explanation: Some unreliable narrators are obvious (confessing criminals, clearly delusional characters). Others are subtle and only become apparent on reflection or rereading. The best unreliable narration often grows clearer over time as contradictions accumulate.
-
-- question: A narrator describes their parents as loving and supportive, yet casually mentions instances of neglect, criticism, and control. The narrator seems unaware these incidents are problematic. How does this unreliability work, and what does it reveal?
+- question: "“I am a born teacher. After my first lesson the parrot never said another word.” What does the narrator claim, what is shown, and what most likely happened?"
   type: short-answer
-  answer: 'The narrator is unreliable because they normalize abuse—they describe harmful behavior as normal or don''t recognize it as harmful. This unreliability often results from trauma response or learned acceptance of mistreatment. The gap between what the narrator claims (loving parents) and what the evidence shows (harmful behavior) reveals the narrator''s psychological state: they''ve internalized their parents'' behavior and don''t recognize it as wrong. Readers see what the narrator doesn''t—the parents'' harm. This creates complex emotional response: readers feel the narrator''s pain while seeing clearly what the narrator can''t see about themselves. Understanding this unreliability reveals how trauma and abuse affect perception and self-understanding.'
-  explanation: This tests understanding that unreliable narrators are often revealed through what they don't see or don't recognize. Their blindness to harm, injustice, or their own behavior reveals psychological truths about them. This makes unreliable narration a powerful tool for exploring trauma and psychology.
+  answer: "Claim: a born teacher. Shown: the parrot has been silent since the lesson. Most likely the lesson put the parrot off speaking."
+  explanation: "The silence is a fact, and it speaks against the claim. Why the parrot is silent, exactly, is not said."
 ```
 
 ## Explainer
 
-Unreliable narrators are fascinating because they mirror real human complexity. In real life, people often misrepresent situations—not always consciously. They rationalize their behavior, misremember events, deny unpleasant truths, or see the world through the lens of trauma or mental illness. Unreliable narrators in fiction explore this psychological reality. They show how perspective shapes truth, how people can genuinely believe false things about themselves, and how readers must actively construct meaning rather than passively receiving it.
+“I am an excellent driver. The fence is standing somewhere else today.” You have just read two stories: the one he tells, and one about a fence.
 
-Unreliable narrators come in different forms. Some deliberately lie, consciously deceiving readers. Others are genuinely mistaken, misremembering or misunderstanding events. Others have mental illness or delusion that distorts perception. Others have trauma that creates psychological blindness. Others rationalize and justify their own harmful behavior. Each form of unreliability creates different effects and explores different truths about human psychology.
+The narrator is the voice that tells a story. An unreliable narrator is one whose account clashes with what the story shows. You may have asked whether there is a reason to doubt. Now go one step further: what most likely happened?
 
-The power of unreliable narration lies in requiring active reading. Readers can't passively accept the narrator's account. They must notice contradictions, compare statements against shown behavior, identify what the narrator is avoiding, and construct their own understanding of what really happened. This active engagement is rewarding because readers feel they've solved a puzzle—they've understood not just the events but also the narrator's psychological state and why they're misrepresenting reality.
+There are three ways to mislead. An event is told wrongly: “I never touched the cake,” with icing on the chin. A right event gets a wrong meaning: “He waved because he admires me,” when he was waving away a wasp. Something true has a gap: “I returned the book,” with no word about the torn pages.
 
-Unreliable narration can be obvious (a character in an asylum telling an incredible story) or subtle (a character sincerely believing a false version of events). The best unreliable narration often accumulates slowly. Readers trust the narrator at first, but over time inconsistencies and contradictions mount. On reflection or rereading, readers realize the narrator has been misleading them—not necessarily intentionally, but through their own blindness or denial. This discovery creates a different reading experience on second reading, making rereading rewarding and revealing how skillfully the author planted clues. Understanding unreliable narration transforms reading from passive reception to active interpretation and reconstruction of truth.
+Here is an example. “My brother is jealous of my trumpet. Whenever I begin to play, he goes for a walk. Yesterday he went even though it was pouring, and he took the dog, who does not like rain, either.”
+
+Step 1: find the claim. The brother is jealous.
+
+Step 2: find what is shown. He leaves whenever the playing begins, even in rain, with the dog.
+
+Step 3: find the clash. Jealous people do not have to flee into the rain.
+
+Step 4: name the way. The walks are true, and the reason is not.
+
+Step 5: say what most likely happened. The two of them cannot bear the noise.
+
+Step 6: stop. We cannot tell whether the playing is bad or only loud.
+
+Does the narrator lie? Probably not, he believes it. Other narrators mean to deceive you. The facts show the clash, not always the reason.
+
+Be fair. An illness, a sorrow, an accent or an age is no reason to doubt somebody. Look for the clash.
+
+Writers use such tellers to make you work. You know something that the teller does not. With an advertisement too, ask what is shown and what is only claimed.

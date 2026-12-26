@@ -1,0 +1,889 @@
+{
+ "topic": "moral-authority-and-justification",
+ "learner": "self",
+ "understand": {
+  "q": "why am I bound by a moral demand at all, also when it costs me something and nobody is looking?",
+  "four answers": "from God's will; from what people have agreed on or would agree on in a fair talk; from human nature, that is, from what a human being needs to live well; from reason, which cannot make an exception for itself",
+  "joined": "the answers can be joined: Thomas Aquinas held that God gave human nature its goals and that reason can know them",
+  "doubt": "some hold that there is no such authority, only feelings and customs",
+  "not the same": "what is right (content), why it binds (authority), who punishes (enforcement), and what gets me to do it (motive) are four questions",
+  "plato": "Plato's question: is it good because God wills it, or does God will it because it is good? Many believers answer: God himself is good, and his will is neither a whim nor bound from outside",
+  "twin": "moral-motivation-internalism asks what moves me; this page asks what binds me"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "finds the source of authority that somebody names"
+  },
+  "which": {
+   "claim": "explain",
+   "does": "tells apart the four questions: what, why binding, what if not, what moves"
+  },
+  "nobody": {
+   "claim": "transfer",
+   "does": "lets each source answer the case in which nobody would know"
+  },
+  "fork": {
+   "claim": "produce",
+   "does": "states Plato's question and the best replies fairly"
+  }
+ },
+ "errors": {
+  "takes-another-source": {
+   "looks": "names another source",
+   "suggests": "may go by how sure it sounds",
+   "next": "ask: if this one thing were taken away, would the demand fall?"
+  },
+  "force-for-authority": {
+   "looks": "mixes up being bound and being punished",
+   "suggests": "what makes a rule binding and what happens to those who break it are easy to mix up",
+   "next": "ask: would the question still make sense if nobody ever found out?"
+  },
+  "motive-for-authority": {
+   "looks": "mixes up what binds and what moves",
+   "suggests": "may hear “why” and think of wishes",
+   "next": "ask: does the person want a reason or a push?"
+  },
+  "content-for-authority": {
+   "looks": "mixes up what is right and why it binds",
+   "suggests": "may hear the words right and wrong and stop there",
+   "next": "ask: does the speaker already know what is right?"
+  },
+  "push-for-penalty": {
+   "looks": "a penalty is one thing that can move people, so these two questions lie close together",
+   "suggests": "a penalty is one thing that can move people, so these two questions lie close together",
+   "next": "ask: is it about being caught or punished, or about what goes on inside people?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-authority-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "g": "from the will of God",
+     "a": "from an agreement",
+     "n": "from human nature",
+     "r": "from reason itself"
+    },
+    "items": [
+     {
+      "t": "I keep the day of rest because it was commanded by the One who made us.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "“Be merciful.” Our Maker wants it, and that is why it holds for the king too.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Whom I welcome or turn away I answer for before my Creator.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "The law of Moses was given on the mountain. No parliament can vote it away.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Honor your guests, says my grandfather. Such is the will of Allah.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "It binds me because it is the Lord who asks, and I trust that he is good.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "No human being thought up these rules. We were given them from above, and we keep them.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Even if I lived alone on an island, I would owe it to the One who sees me there.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "What makes it a duty? That God requires it of us, whatever people think.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "My yes to the poor is a yes to God, who has laid them on our hearts.",
+      "g": "g",
+      "e": {
+       "a": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "We need rules to live side by side. The ones that bind are those that each of us could sign as a free person.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "You took part in the talk and raised your hand. So it holds for you.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Imagine all human beings at one table, nobody stronger than the others. What we would settle there is binding.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Why keep to it? Because I expect the same of you, and we both gain by the deal.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "If we all sat down on equal terms, none of us would refuse to sign this. That gives it its force.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Before there were such pacts, says the old story, each feared the other. Now we are bound because we joined.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "The crew wrote it down together on the first night, and each put a name under it. That is why it holds on board.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "It would be unfair to enjoy what the pact brings and not keep it myself.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Suppose you did not know whether you will be rich or poor. The rules you would then accept are the ones that count.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Nothing fell from the sky here, and clear thinking alone did not do it either. People gave one another their word.",
+      "g": "a",
+      "e": {
+       "g": "takes-another-source",
+       "n": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "A plant needs light, and a human being needs truth and company. That is why lying to each other is wrong.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Look at what lets people flourish. The demands come from there, and nobody had to sign them.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "We are beings who cannot grow up without care. Therefore care is asked of us.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "A tree has good roots, and a full human life has courage and fairness. It cannot thrive if they are missing.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "We are made for one another, as the left hand is for the right. To harm each other goes against what we are.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Friendship is a need that all of us are born with. The duty not to betray a friend grows out of it.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Where there is no trust, people wither, in any land and in any age. We are made that way, so keep your word.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "Children everywhere need to be raised. The duty of parents rests on that, and on no contract.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "The eye is there for seeing, and our gifts have a purpose too. To live well is to live up to it.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "The measure lies in us: in what our kind needs to thrive.",
+      "g": "n",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "r": "takes-another-source"
+      }
+     },
+     {
+      "t": "If I say “others must not lie to me, but I may,” I contradict myself. That is what binds me.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "“Keep to it, all of you, only not I.” Whoever thinks that through finds that it cancels itself.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Whoever asks “what should I do?” has already accepted that reasons count, for herself as for all.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Nobody needs to command me. My excuse would have to hold for all others too, and I see that it fails.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Two and two do not make five for those who would like it. It is the same with special rights for me.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Clear thinking gives the law here. It is my own thinking, and so the law is my own too.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "You want to be believed, and you want everybody free to break promises. No clear head can will both.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Take away feelings, customs and fear. The unfair rule still falls apart as soon as one asks for its reason.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Our pain is alike. To count mine as a reason and yours as nothing is a mistake, like a sum that does not come out.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     },
+     {
+      "t": "Consistency is not a matter of taste. It obliges everyone who can think.",
+      "g": "r",
+      "e": {
+       "g": "takes-another-source",
+       "a": "takes-another-source",
+       "n": "takes-another-source"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-question-is-asked",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "c": "what is right to do? (content)",
+     "b": "why does it bind me? (authority)",
+     "e": "what happens if I do not? (enforcement)",
+     "m": "what gets people to do it? (motivation)"
+    },
+    "items": [
+     {
+      "t": "Should the finder keep a coin that nobody misses?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "Is it fair to give the younger ones a head start?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "Which comes first here, the promise or the visit?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "May I read a postcard that lies face up on the stairs?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "Do we owe the people who live here in a hundred years anything?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "Would it be wrong to laugh?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "How much should somebody who has plenty give away?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "Must one tell a friend that the plan has a hole?",
+      "g": "c",
+      "e": {
+       "b": "content-for-authority",
+       "e": "content-for-authority",
+       "m": "content-for-authority"
+      }
+     },
+     {
+      "t": "I see that cheating is wrong. But what gives this “wrong” a claim on me?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "Suppose nobody would ever know. On what does the duty rest then?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "Who or what has the right to ask this of all of us?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "You say that I am bound. By what?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "It costs me the prize. Why does the demand hold all the same?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "Would the rule still have a hold on somebody who never agreed to it?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "Is a duty more than a custom that has grown old? What stands behind it?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "From where does “you must” take its force, if no law says it?",
+      "g": "b",
+      "e": {
+       "c": "content-for-authority",
+       "e": "force-for-authority",
+       "m": "motive-for-authority"
+      }
+     },
+     {
+      "t": "How high is the fine for littering here?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Who will notice if the ticket is missing?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Do cheats lose their medals?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Is there somebody at the gate who looks into the bags?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "What would the coach do to a player who lies to him?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "After how many warnings is one sent off?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Will they throw me out of the club for this?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Does the town check whether people sort their trash?",
+      "g": "e",
+      "e": {
+       "c": "content-for-authority",
+       "b": "force-for-authority",
+       "m": "push-for-penalty"
+      }
+     },
+     {
+      "t": "What makes people jump up when an old man falls?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Why do some clean up without being asked, while others need three reminders?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Does a thank-you make it more likely that somebody helps again?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "How can I bring myself to say sorry, though I know that I should?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Which films make people want to give?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "Do people share more readily when they are in a good mood?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "What was it that kept her going, night after night, for people she did not know?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     },
+     {
+      "t": "How do children come to enjoy sharing?",
+      "g": "m",
+      "e": {
+       "c": "content-for-authority",
+       "b": "motive-for-authority",
+       "e": "push-for-penalty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-nobody-would-know",
+   "can": "nobody",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "You find a wallet with money and an address on an empty road.",
+      "x": "God sees and asks for honesty; all would agree on “give it back”; people cannot live without trust; I would want it back myself, so I cannot make an exception"
+     },
+     {
+      "c": "You could look at the answers of the test, and no one is in the room.",
+      "x": "I answer to God for it; we all sat down on the same terms; I would rob myself of learning; if everybody looked, there would be no test"
+     },
+     {
+      "c": "A dead man asked you to water his roses. Nobody else heard it.",
+      "x": "my word was given before God; whoever gives a word wants words to count; loyalty belongs to a good life; a promise that dies with the hearer would be no promise"
+     },
+     {
+      "c": "The machine gives you two drinks for one coin, and the owner is far away.",
+      "x": "it is not mine, and God knows it; buyers and sellers rely on a deal; greed eats up a person; my rule “take what you can get” I would not want for all"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "nobody would ever find out: {c}",
+   "ask": "let four voices answer the question “why am I bound all the same?”, two sentences each: God's will, an agreement, human nature, reason | speak each as somebody who believes it | some thoughts: {x} | then let a doubter speak: “perhaps nothing binds me here” | which voice has the best answer to the doubter? say why others may see it differently",
+   "watch": [
+    {
+     "see": "all four say: “because it is wrong”",
+     "means": "that is the question, not the answer",
+     "next": "add “and what makes it hold for me is ...”"
+    },
+    {
+     "see": "one voice sounds like a joke",
+     "means": "people live by it",
+     "next": "ask what comfort or strength it gives them"
+    },
+    {
+     "see": "the answer speaks of being caught or feeling bad",
+     "means": "that is about force or motive",
+     "next": "ask what would be left if there were neither"
+    },
+    {
+     "see": "the doubter seems to win",
+     "means": "this is one of the oldest open questions",
+     "next": "write the sentence that a doubter would have to give up in daily life"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "platos-fork",
+   "can": "fork",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "A believer says: God himself is good. He does not make up the good like a whim, and he does not look it up. It is what he is.",
+      "x": "how do we come to know what he is like?"
+     },
+     {
+      "r": "Another believer says: God made us and knows what lets us live well. So his will and our good fit together.",
+      "x": "does the duty then rest on his will, on our good, or on both?"
+     },
+     {
+      "r": "A thinker says: the good does not depend on anybody's will. Whoever is good, also a god, loves it because it is good.",
+      "x": "what kind of thing is this good, if nobody made it?"
+     },
+     {
+      "r": "A thinker says: some things are good by themselves. God's will turns some of them into duties, as a promise turns a kind act into a duty.",
+      "x": "then why should we obey? is that a duty that was there before?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Plato let Socrates ask: is something good because it is loved from above, or is it loved from above because it is good? a reply: {r}",
+   "ask": "explain the question to somebody who has never heard it, with a wallet or a promise as the case | say why each branch looks difficult: on the first, could cruelty have been good? on the second, is there something above God? | put the reply in your own words, so that the person who gives it would nod | ask the reply one honest question | possible question: {x} | no side has to win",
+   "watch": [
+    {
+     "see": "you make fun of one side",
+     "means": "people of great learning have held each of them",
+     "next": "write it again as if your grandmother had said it"
+    },
+    {
+     "see": "you think that the question proves that there is no God",
+     "means": "it is about what the good rests on, and believers have discussed it for ages",
+     "next": "say exactly which sentence it puts in doubt"
+    },
+    {
+     "see": "your own faith or lack of it wants to speak",
+     "means": "it may, but you do not have to tell",
+     "next": "stay with the reply on the card"
+    },
+    {
+     "see": "the two branches seem to be the same",
+     "means": "ask what would change if the will changed",
+     "next": "on the first branch the good would change with it, on the second it would not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which source is the true one": "never scored",
+  "no morality at all": "a doubter speaks in a card; more in moral-facts-and-objectivity-debate",
+  "the right to govern": "political-legitimacy-consent",
+  "what moves us": "moral-motivation-internalism"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/voluntarism-theological/",
+  "https://plato.stanford.edu/entries/natural-law-ethics/",
+  "https://plato.stanford.edu/entries/contractarianism/",
+  "https://plato.stanford.edu/entries/kant-moral/",
+  "https://plato.stanford.edu/entries/constructivism-metaethics/"
+ ],
+ "lines": {
+  "source": "where does the speaker think that the demand gets its force?",
+  "source.g": "the demand stands because God asks for it",
+  "source.a": "the demand stands because people agreed on it, or would agree in a fair talk",
+  "source.n": "the demand stands because of what human beings are and need in order to live well",
+  "source.r": "the demand stands because it would make no sense to claim an exception for oneself",
+  "which": "which question is asked?",
+  "which.c": "the answer would be an act or a rule",
+  "which.b": "the answer would be a ground on which the demand rests",
+  "which.e": "the answer would be a penalty, or somebody who checks",
+  "which.m": "the answer would be a wish, a feeling or a habit"
+ }
+}

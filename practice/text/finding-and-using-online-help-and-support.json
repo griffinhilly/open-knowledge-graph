@@ -29,6 +29,22 @@
   "puts-private-things-in": {
    "means": "You may be putting private things into a search or a question.",
    "next": "Ask whether the fault depends on your name."
+  },
+  "takes-good-help-for-the-maker": {
+   "means": "You may be taking good help for the maker’s own. Other people give advice too.",
+   "next": "Ask who wrote it: the maker, or somebody else."
+  },
+  "overlooks-what-it-wants": {
+   "means": "You may have missed what it wants from you.",
+   "next": "Ask whether it wants money, a password, a code, access or a quick click."
+  },
+  "does-not-see-the-maker": {
+   "means": "You may have missed that this comes from the maker.",
+   "next": "Ask where it stands: in the program, in its box or at the maker’s address?"
+  },
+  "suspects-the-maker-too": {
+   "means": "After so many warnings, you may suspect even the maker’s own help.",
+   "next": "Ask where it stands: in the program, in its box or at the maker’s address?"
   }
  },
  "tasks": {

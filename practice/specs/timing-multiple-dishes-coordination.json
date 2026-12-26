@@ -1,0 +1,780 @@
+{
+ "topic": "timing-multiple-dishes-coordination",
+ "learner": "self",
+ "understand": {
+  "end": "fix the end, then count back",
+  "longest": "the longest chain of steps sets the length of the evening",
+  "places": "a burner, an oven and a pair of hands do one job at a time",
+  "wait": "some dishes wait well, some must be finished last, some wait in the cold",
+  "extra": "heating the oven, resting and thawing have minutes or days of their own",
+  "slack": "a few spare minutes",
+  "safe": "nobody leaves a pan that is on; hot food stays at 140°F (60°C) or more, cold food at 40°F (4°C) or less, otherwise 2 hours at most, 1 hour if it is hotter than 90°F"
+ },
+ "can": {
+  "wait": {
+   "claim": "recognize",
+   "does": "tells which dishes wait well and which do not"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "counts back from dinner to the start"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "finds clashes, critical dishes and slack in a plan"
+  },
+  "chart": {
+   "claim": "produce",
+   "does": "draws a time chart for a meal"
+  }
+ },
+ "errors": {
+  "starts-all-at-once": {
+   "looks": "starts everything together",
+   "suggests": "that feels fair and quick",
+   "next": "write the end first, then count back"
+  },
+  "end-too-early": {
+   "looks": "lets a dish finish long before it is eaten",
+   "suggests": "early feels safe",
+   "next": "ask: does it wait well?"
+  },
+  "two-in-one-place": {
+   "looks": "uses one burner, oven or pair of hands twice at the same time",
+   "suggests": "the list does not show places",
+   "next": "draw a line for each burner, the oven and each person"
+  },
+  "counts-wrong": {
+   "looks": "slips when counting back",
+   "suggests": "sixty minutes make an hour, not a hundred",
+   "next": "jump to the full hour first"
+  },
+  "warm-wait": {
+   "looks": "lets food wait in the warm for hours",
+   "suggests": "it is covered and looks fine",
+   "next": "write the 2 hours (1 hour if it is hotter than 90°F) as a limit into the plan"
+  },
+  "wrong-hour": {
+   "looks": "slips over a full hour",
+   "suggests": "the hour changes in the middle",
+   "next": "jump to the full hour first"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller minutes from the larger ones, whichever comes first",
+   "suggests": "that is easier than crossing the hour",
+   "next": "go back to the full hour first, then further"
+  },
+  "goes-the-wrong-way": {
+   "looks": "adds the minutes in place of taking them away",
+   "suggests": "the word minutes invites adding",
+   "next": "ask: is the start before or after dinner?"
+  },
+  "cold-too-soon": {
+   "looks": "sends a dish to the cold that can stand half an hour",
+   "suggests": "caution about warm food",
+   "next": "ask: is it longer than the limit, would cold spoil it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-wait",
+   "can": "wait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wai",
+    "groups": {
+     "g": "it waits well",
+     "b": "it loses at once: finish it last",
+     "c": "it waits, but in the cold"
+    },
+    "items": [
+     {
+      "t": "a big pot of chili",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "bread from the bakery",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "lentil soup",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "a thick beef roast that has to rest",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "curry with potatoes",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "roasted peppers in oil and vinegar",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "tomato sauce without the pasta",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "a pot of beans",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "vinegar slaw without mayonnaise",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "fried eggs",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "French fries",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "soufflé",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "steak for people who like it hot",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "tempura",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "pasta that is mixed with its sauce already",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "green beans that should stay bright and firm",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "toast",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "a grilled cheese sandwich",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "pancakes",
+      "g": "b",
+      "e": {
+       "g": "end-too-early",
+       "c": "end-too-early"
+      }
+     },
+     {
+      "t": "yogurt sauce with cucumber",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "cut melon",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "potato salad with mayonnaise",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "panna cotta",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "tuna salad",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "a cream pie",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "fruit salad with cut mango",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "chocolate pudding",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "egg salad for sandwiches",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     },
+     {
+      "t": "vegetable stew",
+      "g": "g",
+      "e": {
+       "b": "starts-all-at-once",
+       "c": "cold-too-soon"
+      }
+     },
+     {
+      "t": "deviled eggs",
+      "g": "c",
+      "e": {
+       "g": "warm-wait",
+       "b": "starts-all-at-once"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-back",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "timeWhen",
+   "items": 8,
+   "params": {
+    "ask": "start",
+    "step": 5,
+    "long": [
+     15,
+     55
+    ],
+    "over": 0.7
+   }
+  },
+  {
+   "id": "two-hands-four-burners",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Dinner at 6:30. Rice takes 20 minutes and rests 5.",
+      "a": "6:05",
+      "no": {
+       "6:10": "counts-wrong",
+       "6:55": "counts-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Roast: 80 minutes in the oven, 15 minutes of rest, dinner at 7:00.",
+      "a": "5:25",
+      "no": {
+       "5:40": "counts-wrong",
+       "5:35": "counts-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bread needs 400°F, a cake needs 325°F, one oven.",
+      "a": "one after the other",
+      "no": {
+       "both at once at 725°F": "two-in-one-place",
+       "both at once, each for half the time": "two-in-one-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Chicken 40 minutes, potatoes 60 minutes, beans 8 minutes. All started at 5:00.",
+      "a": "the beans",
+      "no": {
+       "the chicken": "starts-all-at-once",
+       "the potatoes": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Dinner is at 6:00. Potatoes take 60 minutes, chicken 40, beans 8.",
+      "a": "5:52",
+      "no": {
+       "5:08": "starts-all-at-once",
+       "5:20": "counts-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One cook. At 5:50 sauce needs stirring, pasta draining and eggs turning.",
+      "a": "three jobs, two hands",
+      "no": {
+       "three pots, four burners": "starts-all-at-once",
+       "the clock is ten minutes fast": "counts-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A plan has 0 minutes between any two steps.",
+      "a": "one slip moves everything",
+      "no": {
+       "it will save an hour": "starts-all-at-once",
+       "the food will be hotter": "end-too-early"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The roast needs 20 minutes more than planned. The rice is done.",
+      "a": "lid on the rice, dinner later",
+      "no": {
+       "serve the roast at 130°F": "end-too-early",
+       "cook the rice for 20 minutes more": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Potato salad was made at noon for dinner at six.",
+      "a": "in the refrigerator",
+      "no": {
+       "on the table under a cloth": "warm-wait",
+       "on the stove with a lid": "warm-wait"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Soup must stay hot for a party from five to eight.",
+      "a": "in a slow cooker at 140°F or more",
+      "no": {
+       "on a cold burner with a lid": "warm-wait",
+       "beside the sunny window": "warm-wait"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Three dishes: 15, 25 and 50 minutes.",
+      "a": "the one with 50",
+      "no": {
+       "all three added: 90": "starts-all-at-once",
+       "the one with 15": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Same three dishes, but there is only one burner for all.",
+      "a": "90 minutes",
+      "no": {
+       "50 minutes": "two-in-one-place",
+       "30 minutes": "counts-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two burners: dishes of 15, 25 and 40 minutes.",
+      "a": "40 minutes",
+      "no": {
+       "80 minutes": "starts-all-at-once",
+       "55 minutes": "counts-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A recipe says 30 minutes. It took 50 last time.",
+      "a": "50",
+      "no": {
+       "30": "counts-wrong",
+       "80": "counts-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I heat the oven when the dish is ready to go in.”",
+      "a": "10 to 15 minutes of waiting",
+      "no": {
+       "nothing, ovens are hot at once": "counts-wrong",
+       "the taste of the whole dish": "end-too-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A plan starts with the salad dressing at 4:00 for dinner at 7:00.",
+      "a": "no, it waits well",
+      "no": {
+       "yes, it takes three hours": "starts-all-at-once",
+       "yes, dressing has to be hot": "end-too-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The salad was dressed at 4:00 too.",
+      "a": "the leaves will be limp",
+      "no": {
+       "the leaves will be crisper": "end-too-early",
+       "the leaves will be safer": "warm-wait"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lee shouts: “Everything is ready but the rice!” It takes 20 minutes.",
+      "a": "the longest wait began last",
+      "no": {
+       "the rice was the wrong kind": "starts-all-at-once",
+       "the others were cooked too slowly": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook writes only starting times.",
+      "a": "who does it, and where",
+      "no": {
+       "the price of each dish": "starts-all-at-once",
+       "the taste of each dish": "end-too-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Frying oil is on, the phone rings in the hall.",
+      "a": "the burner goes off, then the phone",
+      "no": {
+       "the timer watches the oil": "warm-wait",
+       "a child watches the oil": "warm-wait"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dinner at 12:15. The dish takes 45 minutes.",
+      "a": "11:30",
+      "no": {
+       "11:70": "counts-wrong",
+       "1:00": "counts-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Guests are asked to come at 7:00.",
+      "a": "at 7:30",
+      "no": {
+       "at 6:45": "end-too-early",
+       "at 7:00 sharp": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Turkey for a holiday: it is still frozen the evening before.",
+      "a": "thawing has its own days",
+      "no": {
+       "a frozen one cooks faster": "starts-all-at-once",
+       "it can thaw on the counter": "warm-wait"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dinner is at 6:15. A gratin bakes for 50 minutes and rests for 10. The oven heats for 15.",
+      "a": "at 5:00, for all three parts count",
+      "no": {
+       "at 5:15, when the gratin goes in": "two-in-one-place",
+       "at 5:25": "counts-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two dishes need the same small pan: eggs for 5 minutes and onions for 15.",
+      "a": "onions first, eggs last, since eggs do not wait",
+      "no": {
+       "eggs first, since they are quick": "warm-wait",
+       "both together": "two-in-one-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "One dish is ready 5 minutes early, another 5 minutes late.",
+      "a": "10 minutes",
+      "no": {
+       "5 minutes": "counts-wrong",
+       "0 minutes, it evens out": "counts-wrong"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Rice takes 25 minutes in all. It was started at 5:50 for dinner at 6:00.",
+      "a": "“Dinner will be at a quarter past six.”",
+      "no": {
+       "“Dinner is at six; rice can be hard.”": "end-too-early",
+       "“It is all ready.”": "starts-all-at-once"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The potatoes are boiling, and the salad has to be washed. One helper sits at the table.",
+      "a": "the grown-up stays at the stove, the helper washes the salad",
+      "no": {
+       "the helper drains the potatoes": "two-in-one-place",
+       "nobody, one job at a time": "two-in-one-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Cookies need 12 minutes a tray, and there are 4 trays. One tray fits in the oven.",
+      "a": "48 minutes",
+      "no": {
+       "12 minutes, as on the recipe": "two-in-one-place",
+       "16 minutes": "counts-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Fish takes 10 minutes and loses at once. Beans in sauce take 30 and wait well.",
+      "a": "the fish, while the beans may be ready a little sooner",
+      "no": {
+       "the beans, because they take longer": "starts-all-at-once",
+       "neither": "end-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-from-dinner",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "dinner at 6:30: baked chicken 45 min and 5 min of rest; rice 20 min and 5 min of rest; carrots 12 min; oven heats for 15 min",
+      "key": "oven 5:25; chicken 5:40; rice 6:05; carrots 6:18"
+     },
+     {
+      "meal": "dinner at 7:15: lasagna 50 min and 10 min of rest; green salad 10 min; garlic bread 12 min in the same oven at the same heat; oven heats for 15 min",
+      "key": "oven 6:00; lasagna 6:15; bread 7:03; salad 7:05"
+     },
+     {
+      "meal": "dinner at 1:00: dal 35 min; rice 20 min and 5 min of rest; flatbreads 12 min, one after the other; yogurt sauce 5 min, waits in the cold",
+      "key": "sauce early; dal 12:25; rice 12:35; flatbreads 12:48"
+     },
+     {
+      "meal": "dinner at 5:45: pork roast 70 min and 15 min of rest; potatoes 40 min on the rack below; green beans 8 min; oven heats for 15 min",
+      "key": "oven 4:05; roast 4:20; potatoes 5:05; beans 5:37"
+     }
+    ]
+   },
+   "materials": "squared paper: one square is five minutes; a pencil, colors",
+   "setup": "the meal: {meal}",
+   "ask": "draw one bar for each dish, ending at dinner | write the start of each | color what a grown-up does at the stove, and what you do | circle the busiest five minutes | compare: {key} | what could be done an hour earlier?",
+   "watch": [
+    {
+     "see": "If all bars begin on the left",
+     "means": "You started everything at once.",
+     "next": "Push them to the right until they end together."
+    },
+    {
+     "see": "If you forgot the rest or the heating of the oven",
+     "means": "They have minutes of their own.",
+     "next": "Add a pale bar."
+    },
+    {
+     "see": "If one moment has three jobs for one person",
+     "means": "Something will burn.",
+     "next": "Move a job that waits well."
+    },
+    {
+     "see": "If your chart can be read from across the kitchen",
+     "means": "You are the caller of the evening.",
+     "next": "Hang it up and call the times from the table."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking several dishes": "hot pans: a grown-up does it; the reader calls the times",
+  "adding and counting back for several dishes at once": "no such generator; the cards do it",
+  "safe temperatures": "food-temperature-safety"
+ },
+ "lines": {
+  "wai": "it is ready 30 minutes before dinner; how does it take the wait?",
+  "wai.g": "it may even get better, or it only needs a lid",
+  "wai.b": "crisp turns soft, hot melts or sets, foam falls",
+  "wai.c": "it holds milk, egg, cut fruit or meat and is served cold",
+  "two.i1": "when does the rice start?",
+  "two.i1.why": "25 minutes before 6:30",
+  "two.i2": "when does it go in?",
+  "two.i2.why": "80 + 15 = 95 minutes, that is 1 hour 35 before 7:00",
+  "two.i3": "what is a good way?",
+  "two.i3.why": "an oven has one heat at a time; what can be eaten cold goes first",
+  "two.i4": "what is ready much too early?",
+  "two.i4.why": "they are done at 5:08 and the potatoes at 6:00",
+  "two.i5": "when do the beans start?",
+  "two.i5.why": "8 minutes before 6:00",
+  "two.i6": "what is the trouble?",
+  "two.i6.why": "spread the ends: sauce earlier, it waits; or a second cook",
+  "two.i7": "what will happen?",
+  "two.i7.why": "five spare minutes here and there keep the plan alive",
+  "two.i8": "what do you do?",
+  "two.i8.why": "safe meat comes first; rice under a lid stays hot for a while",
+  "two.i9": "where does it wait?",
+  "two.i9.why": "six hours are three times the limit",
+  "two.i10": "how does a grown-up do it?",
+  "two.i10.why": "hot food has to stay at 140°F (60°C) or hotter",
+  "two.i11": "which one sets the length of the evening?",
+  "two.i11.why": "they overlap; the longest one is the critical one",
+  "two.i12": "how long now?",
+  "two.i12.why": "without a second place nothing overlaps: 15 + 25 + 50",
+  "two.i13": "what is the shortest time?",
+  "two.i13.why": "15 and 25 follow each other on one burner, 40 runs on the other",
+  "two.i14": "which number goes into the plan?",
+  "two.i14.why": "your kitchen, your hands and your oven are what counts",
+  "two.i15": "what does it cost?",
+  "two.i15.why": "preheating has its own line in the plan",
+  "two.i16": "is that bad?",
+  "two.i16.why": "jobs that wait well go early and clear the last ten minutes",
+  "two.i17": "what about that?",
+  "two.i17.why": "acid and salt draw water out of leaves; dress them at the end",
+  "two.i18": "what was the mistake?",
+  "two.i18.why": "counting back would have put rice before the quick dishes",
+  "two.i19": "what is missing for a helper?",
+  "two.i19.why": "time, person and place make a plan that others can use",
+  "two.i20": "what does the plan say?",
+  "two.i20.why": "nobody leaves a pan that is on",
+  "two.i21": "when does it start?",
+  "two.i21.why": "15 minutes back is 12:00, 30 more is 11:30",
+  "two.i22": "for when is dinner best planned?",
+  "two.i22.why": "people arrive late and say hello; slack at the end costs nothing",
+  "two.i23": "what is wrong with the plan?",
+  "two.i23.why": "in the refrigerator it takes about a day for each 4 to 5 pounds",
+  "two.i24": "When does the oven go on?",
+  "two.i24.why": "50 + 10 + 15 = 75 minutes, and that is 1 hour 15 before 6:15.",
+  "two.i25": "What does the plan say?",
+  "two.i25.why": "The onions keep warm on a plate. The eggs get rubbery.",
+  "two.i26": "How far apart are they?",
+  "two.i26.why": "5 before and 5 after dinner make 10 minutes between them.",
+  "two.i27": "What is an honest message to the table?",
+  "two.i27.why": "5:50 and 25 minutes is 6:15.",
+  "two.i28": "Who takes which job?",
+  "two.i28.why": "Two people can do two jobs at once. Boiling water stays with the grown-up.",
+  "two.i29": "How long do all of them take?",
+  "two.i29.why": "4 × 12 = 48. With one place, the times add up.",
+  "two.i30": "Which one ends exactly at dinner?",
+  "two.i30.why": "What cannot wait gets the last minutes. What waits well gives you room."
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "thawing about a day for 4 to 5 pounds: USDA rule used by sister specs, from memory",
+  "cooking times: typical values made up for practice"
+ ]
+}

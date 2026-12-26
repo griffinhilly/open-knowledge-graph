@@ -58,6 +58,11 @@
    "looks": "says that they are the same when the digits stand in other places",
    "suggests": "may look only at which digits there are",
    "next": "write both in digits, one under the other"
+  },
+  "does-not-match-the-parts": {
+   "looks": "says that two numbers differ when both are the same",
+   "suggests": "your child says that two numbers differ when both are the same. Your child may not see the parts in the words yet",
+   "next": "ask: how many hundreds, tens and ones does each one have?"
   }
  },
  "lines": {
@@ -672,7 +677,7 @@
       "t": "800 + 30 + 5 and eight hundred thirty-five",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n04"
      },
@@ -696,7 +701,7 @@
       "t": "100 + 20 + 6 and one hundred twenty-six",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n07"
      },
@@ -704,7 +709,7 @@
       "t": "400 + 50 + 2 and four hundred fifty-two",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n08"
      },
@@ -856,7 +861,7 @@
       "t": "300 + 10 + 5 and three hundred fifteen",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n27"
      },
@@ -904,7 +909,7 @@
       "t": "700 + 80 + 9 and seven hundred eighty-nine",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n33"
      },
@@ -936,7 +941,7 @@
       "t": "500 + 10 + 4 and five hundred fourteen",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n37"
      },
@@ -944,7 +949,7 @@
       "t": "500 + 10 + 3 and five hundred thirteen",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n38"
      },
@@ -976,7 +981,7 @@
       "t": "800 + 10 + 4 and eight hundred fourteen",
       "g": "yes",
       "e": {
-       "no": "takes-the-same-for-different"
+       "no": "does-not-match-the-parts"
       },
       "w": "n42"
      },

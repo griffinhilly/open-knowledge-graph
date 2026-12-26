@@ -33,6 +33,10 @@
   "sees-no-bend": {
    "means": "You may have missed the slant or the change of speed.",
    "next": "Ask whether it meets at a slant and whether the two speeds differ."
+  },
+  "bends-without-cause": {
+   "means": "You may think that a new material always bends the path.",
+   "next": "Ask two things: does it meet at a slant, and do the speeds differ? It bends only if both are so."
   }
  },
  "tasks": {

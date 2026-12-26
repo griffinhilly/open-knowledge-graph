@@ -1,0 +1,833 @@
+{
+ "topic": "visual-communication-strategy",
+ "learner": "self",
+ "understand": {
+  "four": "four questions before any drawing: who is it for? what should they know or do afterward? where and when do they meet it? how will we know that it worked?",
+  "one": "one main message; what does not serve it goes out",
+  "who": "say who with facts that matter for the page: what they know, need, read, see; not with clichés about age or origin",
+  "where": "the place decides: seen for two seconds from a bus, or read at a table",
+  "signs": "pictures and colors mean different things to different people; so test, and say it in words as well",
+  "arrive": "success is what people understood or did, not how much they liked it",
+  "honest": "to reach people is not to trick them: a message that hides the price or frightens with false claims has a goal, and is wrong all the same"
+ },
+ "can": {
+  "q": {
+   "claim": "recognize",
+   "does": "sorts notes for a plan by the question that they answer"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans from reader, message and place, and judges success by what arrived"
+  },
+  "four": {
+   "claim": "transfer",
+   "does": "answers four questions, makes a sign and tests what arrived"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "makes the same message for two readers without clichés"
+  }
+ },
+ "errors": {
+  "starts-with-the-look": {
+   "looks": "begins with colors and pictures",
+   "suggests": "they are the fun part",
+   "next": "what should people do when they have seen it?"
+  },
+  "for-everybody": {
+   "looks": "makes it for everybody",
+   "suggests": "nobody is to be left out",
+   "next": "who needs it most? where are they?"
+  },
+  "cliche-for-people": {
+   "looks": "puts a cliché in the place of facts about people",
+   "suggests": "clichés come fast",
+   "next": "have you asked one of them?"
+  },
+  "forgets-the-place": {
+   "looks": "forgets where it will be seen",
+   "suggests": "it is made at a desk",
+   "next": "how far away, how long, what light?"
+  },
+  "liked-is-understood": {
+   "looks": "takes praise for success",
+   "suggests": "praise is easy to get",
+   "next": "what did they know or do afterward?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-what-where-arrived",
+   "can": "q",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "q",
+    "groups": {
+     "p": "who is it for?",
+     "m": "what should they know or do?",
+     "w": "where and when do they meet it?",
+     "a": "how will we know that it worked?"
+    },
+    "items": [
+     {
+      "t": "Families who are new in town and speak little English.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "People who have never used a compost bin.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "Players who already know the rules of chess.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "Some of them read slowly.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "Runners, most of them older than 60.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "They have a dog and no yard.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "Three of them use a screen reader.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "They know the lake but not the new path.",
+      "g": "p",
+      "e": {
+       "m": "for-everybody",
+       "w": "for-everybody",
+       "a": "for-everybody"
+      }
+     },
+     {
+      "t": "Bring old batteries to the blue box.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "The library is closed on Friday.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "Wash your hands before you touch the clay.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "The race starts at 9 and not at 10.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "Sign up for the garden day by May 3.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "Keep your dog on the leash until June.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "The water here is not for drinking.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "Turn the lights off when you are the last.",
+      "g": "m",
+      "e": {
+       "p": "starts-with-the-look",
+       "w": "starts-with-the-look",
+       "a": "starts-with-the-look"
+      }
+     },
+     {
+      "t": "On the back of a bus, while it drives off.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "At night, by the light of a street lamp.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "On a table where one waits for ten minutes.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "On a phone, outside in bright sun.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "Above the sink, at the height of the eyes.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "From the other side of the road.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "Two weeks before the holidays begin.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "In a stairwell; people walk past without stopping.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-place",
+       "m": "forgets-the-place",
+       "a": "forgets-the-place"
+      }
+     },
+     {
+      "t": "We count how many batteries lie in the box after a week.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "Five visitors tell us in their own words what the sign says.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "Fewer than 3 of 40 come at the wrong hour.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "We ask at the gate: How did you hear of it?",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "Eight of ten find the room without asking.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "We compare the lost gloves of this month and last.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "After five seconds, testers can name the day.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     },
+     {
+      "t": "We note how many dogs are on a leash on Sunday.",
+      "g": "a",
+      "e": {
+       "p": "liked-is-understood",
+       "m": "liked-is-understood",
+       "w": "liked-is-understood"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-the-first-line",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A club wants a poster. Its first note says: “Dark blue, with gold stars.”",
+      "a": "What should people do then?",
+      "no": {
+       "Which kind of gold goes with the blue?": "starts-with-the-look",
+       "How many gold stars?": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Our leaflet is for everybody.”",
+      "a": "It does not help you to decide anything.",
+      "no": {
+       "It is far too many people to print for.": "for-everybody",
+       "Leaflets are only for older people.": "cliche-for-people"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plan: “For teens, so it needs slang and neon.”",
+      "a": "ask some teens what they need",
+      "no": {
+       "use slang from ten years ago to be safe": "cliche-for-people",
+       "use more neon": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A sign at a road is read from a moving car. It has 60 words.",
+      "a": "where and when it is met",
+      "no": {
+       "which color suits a road": "starts-with-the-look",
+       "who printed the last sign": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "30 people say that the poster is beautiful. No one knows what day the meeting is.",
+      "a": "no: the day did not arrive",
+      "no": {
+       "yes: 30 of 30 liked it": "liked-is-understood",
+       "yes: beauty was the goal": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A plain sheet with large print; nobody praises it. 9 of 10 bring the right form.",
+      "a": "yes: they did what was needed",
+      "no": {
+       "no: nobody has praised it": "liked-is-understood",
+       "no: it had no picture at all": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "White stands for weddings in some places and for mourning in others.",
+      "a": "ask people from there, and use words as well",
+      "no": {
+       "use white, as it is neutral everywhere": "cliche-for-people",
+       "use no color at all on any such card": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A leaflet has five messages: save water, join the club, park elsewhere, thank you, new hours.",
+      "a": "choose one and give the rest a place elsewhere",
+      "no": {
+       "print all five in the same large type": "for-everybody",
+       "add a sixth that sums up the other five": "for-everybody"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An ad says “FREE” in large letters. In tiny pale print: “for the first week, then 30 dollars a month”.",
+      "a": "It hides what people need to decide.",
+      "no": {
+       "The word FREE is not printed large enough.": "liked-is-understood",
+       "Nothing: people signed.": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A sign with a skull is to keep small children away from a cupboard.",
+      "a": "pirates!",
+      "no": {
+       "poison, of course": "cliche-for-people",
+       "nothing: they cannot read": "cliche-for-people"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The notes say: “Readers: older people, so they are slow and do not like new things.”",
+      "a": "It is a cliché and not a fact.",
+      "no": {
+       "It should be printed in a larger type size.": "cliche-for-people",
+       "It is too precise.": "for-everybody"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A notice is to reach people who moved here last month.",
+      "a": "where they go first",
+      "no": {
+       "at the old club": "forgets-the-place",
+       "where the wall is prettiest": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Version A and B of a sign were hung for a week each. In week A it rained every day.",
+      "a": "little: the weather may have done it",
+      "no": {
+       "B is better: the numbers are clear": "liked-is-understood",
+       "A is better: it had a harder week": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A video without words explains how to fold a box. A blind user opens it.",
+      "a": "only the music",
+      "no": {
+       "the same as all others": "for-everybody",
+       "the steps, a bit later": "for-everybody"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A theater wants more visitors between 12 and 15.",
+      "a": "40 tickets for this age by March",
+      "no": {
+       "a poster that this age finds cool": "liked-is-understood",
+       "a much younger look for the theater": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A designer shows her sign to five neighbors and asks: “Do you understand it?” All say yes.",
+      "a": "asking what it says",
+      "no": {
+       "asking if they are really sure": "liked-is-understood",
+       "asking if they like her signs": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The same news, “Pool closed”, goes on the door of the pool and into a letter to families.",
+      "a": "length and detail",
+      "no": {
+       "the day it is closed": "for-everybody",
+       "the aim": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ada wants to show “quiet” on a sign for a reading room.",
+      "a": "show it to others and ask them what it means",
+      "no": {
+       "look at it until she is sure herself": "liked-is-understood",
+       "write under it that it is a good picture": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sign shows a crossed-out fish, a bottle and a sun. Six testers give six different readings.",
+      "a": "add plain words",
+      "no": {
+       "add a fish": "starts-with-the-look",
+       "look for cleverer testers": "cliche-for-people"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A school wants fewer lost jackets. A poster is planned.",
+      "a": "Is a poster the right means for this at all?",
+      "no": {
+       "Which jacket should be drawn on it?": "starts-with-the-look",
+       "How large should the poster be?": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A sentence in a plan: “They shall feel great about our park.”",
+      "a": "Nobody can tell when it is met.",
+      "no": {
+       "People never feel anything in a park.": "cliche-for-people",
+       "The word park does not say which one.": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "For the same trail, one map is made for hikers and one for the crew that mends the path.",
+      "a": "They need different facts.",
+      "no": {
+       "Two look better.": "starts-with-the-look",
+       "Hikers cannot read real maps.": "cliche-for-people"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An emergency sign was tested in a bright room.",
+      "a": "whether it works in smoke or darkness",
+      "no": {
+       "whether the testers found it beautiful": "liked-is-understood",
+       "whether the printer had enough ink": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Someone says: “First the look, then we find out who it is for.”",
+      "a": "The look will have to be redone.",
+      "no": {
+       "The right people will turn up on their own.": "for-everybody",
+       "Nothing bad at all.": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Somebody lost their keys at the lake. The note about it hangs in the sports hall.",
+      "a": "hang it at the lake",
+      "no": {
+       "write it on brighter paper": "starts-with-the-look",
+       "hang it higher in the hall": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Goal: “People in our house know which bin takes glass.”",
+      "a": "ask some of them which bin takes glass",
+      "no": {
+       "ask some of them if the bins look nice": "liked-is-understood",
+       "count how many colors the sign has": "starts-with-the-look"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A flyer for people who have never run before is full of words that only runners know.",
+      "a": "who it is for",
+      "no": {
+       "which color it needs": "starts-with-the-look",
+       "how many like it": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sign will be read at night by the light of one lamp. The designer checks it on a bright screen.",
+      "a": "look at it by lamplight",
+      "no": {
+       "make the screen brighter still": "forgets-the-place",
+       "ask if people like its colors": "liked-is-understood"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A notice is for a choir of people over 70. Somebody says: “They do not use phones.”",
+      "a": "ask them how they get their news",
+      "no": {
+       "leave the phone number out": "cliche-for-people",
+       "print it in an old-time style": "cliche-for-people"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two first notes for a poster. One: “It should look fresh.” Two: “Riders should use the back door.”",
+      "a": "the second: it says what to do",
+      "no": {
+       "the first: the look decides all the rest": "starts-with-the-look",
+       "neither: a poster is for everybody": "for-everybody"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-answers-one-sign",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the paper bin takes no milk cartons",
+      "p": "people in a hurry with full hands",
+      "w": "above the bin, seen for two seconds"
+     },
+     {
+      "x": "the side door is locked from 6 on",
+      "p": "visitors who come for the first time",
+      "w": "on the door, at dusk"
+     },
+     {
+      "x": "this puzzle has a piece missing",
+      "p": "whoever takes it from the shelf",
+      "w": "on the box, at arm’s length"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "message: {x} | for: {p} | place: {w}",
+   "ask": "write four lines: who, what they should know or do, where and when, how you will know | make the sign in five minutes, by hand | hang it or hold it where it would be; look at it as this reader, for as long as this reader has | show it to someone who does not know the plan and ask: What does it say? What would you do now? | write their words down as they are | change one thing; ask someone else | last: how does the message reach a person who cannot see the sign?",
+   "watch": [
+    {
+     "see": "asks: Do you understand it?",
+     "means": "a polite yes tells nothing",
+     "next": "ask: What does it say?"
+    },
+    {
+     "see": "the tester says something else than you meant",
+     "means": "the most useful thing that can happen",
+     "next": "which word or picture led there?"
+    },
+    {
+     "see": "the sign holds three messages",
+     "means": "all seemed important",
+     "next": "which one would you keep, if you had two words?"
+    }
+   ],
+   "safety": "hang signs only where you are allowed to, and take them down again"
+  },
+  {
+   "id": "one-message-two-readers",
+   "can": "twice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the playground gets a new swing; it stays closed until Friday",
+      "a": "small children who cannot read yet",
+      "b": "the parents who bring them"
+     },
+     {
+      "x": "the clocks change tonight",
+      "a": "somebody who has just moved here from a country without clock change",
+      "b": "a night nurse"
+     },
+     {
+      "x": "the soup today contains nuts",
+      "a": "somebody with a nut allergy",
+      "b": "the person who hands out the soup"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "message: {x} | reader A: {a} | reader B: {b}",
+   "ask": "write down three facts about each reader that matter for this message; cross out what is only a cliché | make two small pages, one for each | what stays the same on both? what differs, and because of which fact? | exchange the pages in your mind: what would go wrong? | write one sentence each that says how you would know that it arrived",
+   "watch": [
+    {
+     "see": "a fact is a cliché",
+     "means": "they are close at hand",
+     "next": "how do you know that? whom could you ask?"
+    },
+    {
+     "see": "both pages differ only in color",
+     "means": "the look came before the need",
+     "next": "what does B have to do that A does not?"
+    },
+    {
+     "see": "a page for small children without a person who helps",
+     "means": "a picture may be read in another way",
+     "next": "who stands beside them and says it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "order of importance": "visual-hierarchy-in-design",
+  "brief and rounds of testing": "design-process-and-iteration",
+  "arranging parts": "composition-and-visual-organization"
+ },
+ "sources": [
+  "plain reasoning",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+ ],
+ "lines": {
+  "q": "which question does this note answer?",
+  "q.p": "It tells something about the people who shall understand it.",
+  "q.m": "It tells what is to be in their heads or hands afterward.",
+  "q.w": "It tells place, distance, light or time.",
+  "q.a": "It names something that can be counted or asked afterward.",
+  "plan.i1": "What should be asked first?",
+  "plan.i1.why": "As long as nobody knows the aim, no color can be right or wrong.",
+  "plan.i2": "What is the trouble with that?",
+  "plan.i2.why": "Whoever is meant tells which words, which size and which place are needed.",
+  "plan.i3": "What would be better than this guess?",
+  "plan.i3.why": "Teens differ from one another; a few questions beat a cliché.",
+  "plan.i4": "Which question was forgotten?",
+  "plan.i4.why": "A driver has a second or two and must watch the road.",
+  "plan.i5": "Has the poster worked?",
+  "plan.i5.why": "People were to come on the right day; for that they must know it.",
+  "plan.i6": "Has the sheet worked?",
+  "plan.i6.why": "The goal was the right form, not applause. It may still become nicer.",
+  "plan.i7": "What follows for a card that goes to many countries?",
+  "plan.i7.why": "The meaning of a color is learned and differs; words and a test make it safer.",
+  "plan.i8": "What would you do?",
+  "plan.i8.why": "Each message takes attention from the other four.",
+  "plan.i9": "What is wrong here, though many people sign up?",
+  "plan.i9.why": "Reaching a goal by misleading people is not good communication.",
+  "plan.i10": "What may a small child think?",
+  "plan.i10.why": "Signs are learned. The cupboard must be locked; no picture can replace that.",
+  "plan.i11": "What is wrong?",
+  "plan.i11.why": "What helps are facts such as: many of them want larger type. Ask them.",
+  "plan.i12": "Where should it hang?",
+  "plan.i12.why": "A good notice in the wrong place is not seen by those who need it.",
+  "plan.i13": "What can you say about B, where more people came?",
+  "plan.i13.why": "Two things differed; try both under the same conditions.",
+  "plan.i14": "What does this user get?",
+  "plan.i14.why": "The steps must be spoken or written as well.",
+  "plan.i15": "Which goal can be checked?",
+  "plan.i15.why": "A number and a date can be compared; cool and young cannot be counted.",
+  "plan.i16": "What would tell more?",
+  "plan.i16.why": "A yes is quickly said; their own words show what has arrived.",
+  "plan.i17": "What will differ?",
+  "plan.i17.why": "At the door two words do; in the letter there is room for why and until when. The facts stay the same.",
+  "plan.i18": "How can she find out whether her picture says it?",
+  "plan.i18.why": "She knows what is meant; only someone who does not know can tell her what the picture says.",
+  "plan.i19": "What is the best next step?",
+  "plan.i19.why": "Six readings mean that the pictures alone do not carry the message.",
+  "plan.i20": "Which question comes even before the poster?",
+  "plan.i20.why": "Hooks with names may do more than any picture.",
+  "plan.i21": "What makes this goal hard to use?",
+  "plan.i21.why": "Better: “They know the new entrance and use it.” That can be seen.",
+  "plan.i22": "Why two?",
+  "plan.i22.why": "Hikers ask how far and where to drink; the crew asks where the drains and the tools are.",
+  "plan.i23": "What is still not known?",
+  "plan.i23.why": "Test it as it will be met; an emergency is not a bright room.",
+  "plan.i24": "What will probably happen?",
+  "plan.i24.why": "What the readers need decides on words, size and pictures, so it comes first.",
+  "plan.i25": "What would help most?",
+  "plan.i25.why": "Those who may find the keys are at the lake, so that is where they must meet the note.",
+  "plan.i26": "How can you check it?",
+  "plan.i26.why": "Their answer shows whether the message has arrived.",
+  "plan.i27": "Which question was forgotten?",
+  "plan.i27.why": "The words would suit runners. Beginners need other ones.",
+  "plan.i28": "What should be done next?",
+  "plan.i28.why": "A page has to be tested as it will be met: same place, same light.",
+  "plan.i29": "What would you do?",
+  "plan.i29.why": "The sentence is a cliché. A question to the choir gives facts.",
+  "plan.i30": "Which note comes first, and why?",
+  "plan.i30.why": "Only when the aim is known can one judge whether a fresh look serves it."
+ }
+}

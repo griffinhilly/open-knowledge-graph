@@ -33,6 +33,10 @@
   "opens-it": {
    "means": "One wants to see how it works, so your child may want to open a light-up toy or card.",
    "next": "Say, \"It stays shut. The small battery in it is very dangerous if swallowed.\""
+  },
+  "overlooks-the-short-way": {
+   "means": "Your child may have missed that nothing holds the current back here.",
+   "next": "Ask, \"What does the current pass on its way from plus to minus?\""
   }
  },
  "tasks": {

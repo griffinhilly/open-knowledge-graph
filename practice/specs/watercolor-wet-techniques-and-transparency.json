@@ -1,0 +1,767 @@
+{
+ "topic": "watercolor-wet-techniques-and-transparency",
+ "learner": "self",
+ "understand": {
+  "clear": "watercolor is transparent: light goes through the paint to the paper and back, so the paper is your white",
+  "add": "each dry layer (a glaze) can only make a place darker; no layer makes it lighter",
+  "plan": "work from light to dark: leave whites free, then pale and wide washes, then darker and smaller shapes",
+  "wet": "soft shapes go into wet paper, crisp ones onto dry paper; a glaze needs a layer that is dry all through",
+  "order": "two clear layers look much the same in either order; real paints are never quite clear, so a small difference can show",
+  "dark": "strong darks are possible: more paint, less water",
+  "model": "tracing paper or pencil layers show the same rule without paint"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "sorts parts of a scene into leave free, early pale wash and late dark"
+  },
+  "layers": {
+   "claim": "explain",
+   "does": "counts clear layers and finds the wrong step in a plan"
+  },
+  "stack": {
+   "claim": "produce",
+   "does": "makes a layer chart and measures its steps"
+  },
+  "white": {
+   "claim": "transfer",
+   "does": "plans and makes a picture whose lightest place is bare paper"
+  }
+ },
+ "errors": {
+  "paints-the-white": {
+   "looks": "wants to paint white places",
+   "suggests": "with other paints white comes last",
+   "next": "ask: what is the lightest thing on this sheet?"
+  },
+  "dark-too-early": {
+   "looks": "puts dark and small things first",
+   "suggests": "they catch the eye",
+   "next": "ask: could a pale wash still go round it afterward?"
+  },
+  "pale-too-late": {
+   "looks": "puts wide pale washes last",
+   "suggests": "they seem unimportant",
+   "next": "what happens to a dark line when a wet wash runs over it?"
+  },
+  "lighter-by-layers": {
+   "looks": "thinks that a pale layer makes a dark one lighter",
+   "suggests": "it does with opaque paint",
+   "next": "a clear layer is like a second pane of colored glass"
+  },
+  "miscounts-layers": {
+   "looks": "miscounts the layers",
+   "suggests": "overlaps are easy to overlook",
+   "next": "put a finger on the place and name every shape that covers it"
+  },
+  "forgets-to-wait": {
+   "looks": "lays a glaze on a damp wash",
+   "suggests": "the shine is already gone",
+   "next": "touch the corner with the back of a finger: cool means damp"
+  }
+ },
+ "tasks": [
+  {
+   "id": "free-early-or-late",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "w": "never: leave the paper free",
+     "e": "early: a pale, wide wash",
+     "l": "late: dark or crisp on top"
+    },
+    "items": [
+     {
+      "t": "snow on a roof in full sun",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the white sail in front of a storm",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "foam on the crest of a wave",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the glint on a wet cherry",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the pages of an open book in bright light",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a white cat’s back in the sun",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the lamp in a lit window, white-hot in the middle",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "the moon, plain white, in a painted night",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "white stripes on a beach umbrella",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a chalk-white gull against a gray cliff",
+      "g": "w",
+      "e": {
+       "e": "pale-too-late",
+       "l": "dark-too-early"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a pale blue sky over the whole upper half",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the light yellow under all the leaves of a tree in the sun",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a thin gray over the far hills, which nearer hills will cover in part",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the first warm tint over a whole sandy beach",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the faint pink over all petals, before their veins",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "the lightest green of a wide meadow",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a watery cream over a whole old wall whose bricks are drawn later",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the pale reflection of the sky on the whole lake",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "a light orange over the pumpkin, before its grooves",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the pale lilac haze behind a city",
+      "g": "e",
+      "e": {
+       "w": "paints-the-white",
+       "l": "dark-too-early"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "thin black wires across a pale sky",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the pupil of a frog’s eye",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "dark cracks in a pale wall",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the deep green shadows between the leaves",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "bare winter twigs in front of fog",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the name on the bow of a pale boat",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "dark window openings in a cream house",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the black spots of a ladybug",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a dark fence in front of a light meadow",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "the shadow of a post on pale sand",
+      "g": "l",
+      "e": {
+       "w": "paints-the-white",
+       "e": "pale-too-late"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "clear-layers",
+   "can": "layers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three clear blue strips, all alike, cross like a star.",
+      "a": "3",
+      "no": {
+       "2": "miscounts-layers",
+       "6": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A clear wash covers the whole sheet. On it lies a square, on the square a circle. All are the same gray.",
+      "a": "3",
+      "no": {
+       "1": "miscounts-layers",
+       "2": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Four gray panes lie in a row, each half over the next.",
+      "a": "3",
+      "no": {
+       "4": "miscounts-layers",
+       "2": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A dry wash is dark blue. You want it lighter and lay pale yellow over it.",
+      "a": "a darker, changed color",
+      "no": {
+       "a lighter blue": "lighter-by-layers",
+       "a clean yellow": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bare paper sends back 100 parts of light. One clear layer lets half of it come back.",
+      "a": "12 1/2 parts",
+      "no": {
+       "50 parts": "miscounts-layers",
+       "0 parts": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bare paper sends back 100 parts of light. Each layer lets 80 of 100 through.",
+      "a": "64 parts",
+      "no": {
+       "60 parts": "miscounts-layers",
+       "80 parts": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Plan: 1 dark tree. 2 pale sky, but not over the snow. 3 pale hills.",
+      "a": "step 1",
+      "no": {
+       "step 2": "pale-too-late",
+       "none": "dark-too-early"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Plan: 1 sky wash over all. 2 leave the white boat free. 3 dark water.",
+      "a": "The sky covers the boat.",
+      "no": {
+       "The water should come first.": "dark-too-early",
+       "The boat needs a second wash.": "paints-the-white"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The sky wash no longer shines but feels cool. You lay a crisp roof on it.",
+      "a": "The roof gets soft edges.",
+      "no": {
+       "The roof gets paler than the sky.": "lighter-by-layers",
+       "Nothing, since it is dry.": "forgets-to-wait"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Clear yellow under clear blue, clear blue under clear yellow.",
+      "a": "nearly the same green",
+      "no": {
+       "yellow in one, blue in the other": "miscounts-layers",
+       "white where they meet": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Watercolor is always pale.”",
+      "a": "a strong dark",
+      "no": {
+       "a pale wash with much water": "lighter-by-layers",
+       "a white place left free": "paints-the-white"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You planned a white moon, but the sky ran over it. All is dry. You have no white paint.",
+      "a": "make it a dim moon",
+      "no": {
+       "paint it with pale yellow": "lighter-by-layers",
+       "paint it with clear water only": "paints-the-white"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You stack sheets of tracing paper on a letter: with 1 sheet you read it, with 5 you do not.",
+      "a": "Many clear layers add up.",
+      "no": {
+       "The fifth sheet is thicker.": "miscounts-layers",
+       "Paper gets lighter in a stack.": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The leaf is to have light veins on a dark ground. You have clear paint only.",
+      "a": "light green first, dark between the veins",
+      "no": {
+       "dark green first, light veins on top": "lighter-by-layers",
+       "veins with white paint at the end": "paints-the-white"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You paint two layers of the same green. In one place you wait until it is dry, in the other you do not.",
+      "a": "where the first was dry",
+      "no": {
+       "where the first was wet": "forgets-to-wait",
+       "in both places alike": "forgets-to-wait"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A picture shows 5 grays: paper, 1, 2, 3 and 4 layers. You add one layer to everything except the paper.",
+      "a": "5",
+      "no": {
+       "6": "miscounts-layers",
+       "4": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want a red that looks deep but not muddy. You have laid six layers of six colors.",
+      "a": "too many colors",
+      "no": {
+       "too much white paper": "paints-the-white",
+       "too few layers of paint": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A friend uses white paint for the glint in an eye.",
+      "a": "It is another way, with opaque paint.",
+      "no": {
+       "It is cheating and spoils the picture.": "paints-the-white",
+       "White paint is as clear as a wash.": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You have no paint. Pencil layers: one, two and three light coats of gray.",
+      "a": "Each coat makes the place darker.",
+      "no": {
+       "Each coat makes the place lighter.": "lighter-by-layers",
+       "The last coat hides the first.": "miscounts-layers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A mountain range: far hills pale, near hills dark.",
+      "a": "far, middle, near",
+      "no": {
+       "near, middle, far": "dark-too-early",
+       "middle, near, far": "pale-too-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your test strip shows that this blue dries paler than it looks when wet.",
+      "a": "mix it a little stronger",
+      "no": {
+       "mix it a little weaker": "lighter-by-layers",
+       "paint it with less paint": "lighter-by-layers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Paper A is white, paper B is light brown. The same yellow wash goes on both.",
+      "a": "the wash on A",
+      "no": {
+       "the wash on B": "lighter-by-layers",
+       "both the same": "miscounts-layers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-chart-of-layers",
+   "can": "stack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "watercolor, one thin gray or blue",
+      "h": "let each coat dry until the paper is no longer cool"
+     },
+     {
+      "m": "a pencil held flat, always the same light hand",
+      "h": "no waiting needed"
+     },
+     {
+      "m": "strips of tracing paper or baking paper on a dark letter",
+      "h": "lay strip over strip instead of painting"
+     }
+    ]
+   },
+   "materials": "{m}; paper, ruler, pencil",
+   "setup": "you work with: {m}",
+   "ask": "rule a strip of five boxes; number them 0 to 4 | coat 1 over boxes 1 to 4, coat 2 over boxes 2 to 4, coat 3 over boxes 3 and 4, coat 4 over box 4; {h} | now box 0 has no coat and box 4 has four | guess: are the steps from box to box equally large? | look through a hole in a paper strip at two neighbors at a time: between which two is the step easiest to see? | find something in the room that is as dark as box 2 | finally: can any coat make box 3 lighter again? try it with your palest color or lightest pencil | write the rule: a clear layer ...",
+   "watch": [
+    {
+     "see": "box 3 and box 4 look alike",
+     "means": "late steps are harder to see",
+     "next": "use thinner coats, and make six boxes"
+    },
+    {
+     "see": "the coats have run into one another",
+     "means": "the coat below was damp",
+     "next": "wait longer, and test a corner with the back of a finger"
+    },
+    {
+     "see": "a pale coat seems to make it lighter",
+     "means": "perhaps the paint has white in it and is not clear",
+     "next": "lay it over a black line: does the line get milky?"
+    },
+    {
+     "see": "the strip is even from 0 to 4",
+     "means": "then your hand or your mix was steady",
+     "next": "use the strip to plan a picture with five grays"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner"
+  },
+  {
+   "id": "the-white-that-nobody-paints",
+   "can": "white",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a white boat on a gray lake",
+      "w": "the boat"
+     },
+     {
+      "s": "a snowy roof at dusk",
+      "w": "the roof"
+     },
+     {
+      "s": "a mug of milk on a dark table",
+      "w": "the milk"
+     },
+     {
+      "s": "birch trunks in front of a wood",
+      "w": "the trunks"
+     }
+    ]
+   },
+   "materials": "paper, pencil; with paint: watercolor, brush, water; without paint: a pencil held flat, and no eraser",
+   "setup": "the picture: {s}; its white is bare paper: {w}",
+   "ask": "draw the scene small and light; mark every place that stays bare with a tiny cross | make a list: 1 wide and pale, 2 middle, 3 dark and small; write each part into it | only now begin with 1; go round the crosses | wait until it is dry, or go on at once with pencil; then 2, then 3 | no white paint and no eraser: what is covered stays covered | check: put a scrap of the same paper beside your white: is it as bright? | cover the darkest place with a finger: does the white look less bright? why? | write down one place that you would leave free next time",
+   "watch": [
+    {
+     "see": "the white has a gray veil",
+     "means": "a wash or a hand has gone over it",
+     "next": "mark it more clearly, and lay a scrap over it while you work"
+    },
+    {
+     "see": "there is a hard ring round the white",
+     "means": "you stopped there with a full brush",
+     "next": "go on quickly past the edge, or call it an outline and keep it"
+    },
+    {
+     "see": "the white does not stand out",
+     "means": "its neighbors are too pale",
+     "next": "add one more dark layer beside it"
+    },
+    {
+     "see": "you want to use white paint",
+     "means": "many painters do",
+     "next": "try it on a second sheet and compare the two whites"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner"
+  }
+ ],
+ "left_out": {
+  "wet, damp, dry and lifting": "watercolor-lifting-and-water-control",
+  "blooms and shine of the paper": "wet-on-wet-watercolor-technique and watercolor-lifting-and-water-control",
+  "opaque white": "used by many painters; named on the page, not scored as wrong"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Watercolor_painting",
+  "own trial plan with pencil and tracing paper"
+ ],
+ "lines": {
+  "when": "You paint with clear watercolor only, no white paint, from light to dark. When does this part get its color?",
+  "when.w": "Bare paper is the only white here.",
+  "when.e": "Wide and pale things go down first, and darker ones can lie over them.",
+  "when.l": "Dark and small things go over the dry pale wash.",
+  "when.w1": "Sunlit snow is the brightest thing in this scene.",
+  "when.w2": "You paint the storm round the sail.",
+  "when.w3": "White foam is paper that you left out.",
+  "when.w4": "The glint is a tiny gap in the red.",
+  "when.w5": "The page is as white as your paper.",
+  "when.w6": "Only its shadow side gets a pale gray.",
+  "when.w7": "Its center is lighter than any wash.",
+  "when.w8": "The night goes round the moon.",
+  "when.w9": "You paint the colored stripes and leave the others.",
+  "when.w10": "The cliff gets the color, and the gull stays free.",
+  "when.w11": "Wide and pale comes first. Trees go over it later.",
+  "when.w12": "Yellow below, green shadows on top.",
+  "when.w13": "What lies behind and is pale comes before what lies in front.",
+  "when.w14": "Pebbles and steps can lie on it later.",
+  "when.w15": "Veins need a petal to lie on.",
+  "when.w16": "Single blades come later, over the green.",
+  "when.w17": "The wall is wide and pale, the bricks are small and darker.",
+  "when.w18": "Dark reflections lie over it.",
+  "when.w19": "Grooves are darker and go on top.",
+  "when.w20": "The towers stand in front of it and are darker.",
+  "when.w21": "Dark, thin and crisp: last, on dry paper.",
+  "when.w22": "The darkest dot comes at the end.",
+  "when.w23": "They lie over the dry wall color.",
+  "when.w24": "They go over the light green when it is dry.",
+  "when.w25": "Dark twigs go over the dry pale fog.",
+  "when.w26": "Letters have to be crisp, so they wait for dry paper.",
+  "when.w27": "The house is painted first, the openings go over it.",
+  "when.w28": "Black goes over dry red.",
+  "when.w29": "It stands in front and is darker.",
+  "when.w30": "It is a second, darker layer over the dry sand.",
+  "layer.i1": "How many layers lie where all three meet?",
+  "layer.i1.why": "Each strip adds one layer there.",
+  "layer.i2": "How many layers does the circle show?",
+  "layer.i2.why": "Wash, square and circle lie over one another.",
+  "layer.i3": "How many places have two layers?",
+  "layer.i3.why": "Between four panes there are three overlaps.",
+  "layer.i4": "What do you get?",
+  "layer.i4.why": "A clear layer takes away some more light. It never gives light back.",
+  "layer.i5": "How much comes back after three such layers?",
+  "layer.i5.why": "Half of 100 is 50, half of that is 25, half of that is 12 1/2.",
+  "layer.i6": "How much is left after two layers?",
+  "layer.i6.why": "80 of 100, and then 80 of 100 of that: 64.",
+  "layer.i7": "Which step comes too early?",
+  "layer.i7.why": "A wet sky over a dark tree can smear it. The sky goes first, but not over the snow.",
+  "layer.i8": "What is wrong?",
+  "layer.i8.why": "White has to be planned before the first wash.",
+  "layer.i9": "What may happen?",
+  "layer.i9.why": "Cool paper is still damp, and the paint spreads.",
+  "layer.i10": "What do you expect?",
+  "layer.i10.why": "Light passes both layers in either order. Real paints are not quite clear, so a small difference can show.",
+  "layer.i11": "What breaks this rule?",
+  "layer.i11.why": "Water makes it pale, not the kind of paint.",
+  "layer.i12": "What is the best rescue?",
+  "layer.i12.why": "Full white is gone. You can lift out a little or change the plan.",
+  "layer.i13": "What does this show about clear layers?",
+  "layer.i13.why": "Each sheet takes a little. Together they hide the letter.",
+  "layer.i14": "How do you work?",
+  "layer.i14.why": "Light parts stay as they were. The dark goes round them.",
+  "layer.i15": "Where can you see a crisp second shape?",
+  "layer.i15.why": "On wet paint both layers run into one.",
+  "layer.i16": "How many grays does it show now?",
+  "layer.i16.why": "Each gray moves one step on. Paper stays, so there are still five.",
+  "layer.i17": "What is a likely cause of the mud?",
+  "layer.i17.why": "Each color takes away its own part of the light. Many together leave brown or gray.",
+  "layer.i18": "What is true?",
+  "layer.i18.why": "Many painters add a little opaque white. In clear watercolor alone, the paper is the white.",
+  "layer.i19": "How is this like glazing?",
+  "layer.i19.why": "You look through one coat to the next, down to the paper.",
+  "layer.i20": "Which order saves work?",
+  "layer.i20.why": "Each darker hill can lie over the foot of the paler one behind.",
+  "layer.i21": "What do you do in the picture?",
+  "layer.i21.why": "Judge the color on a dry test strip, not on the wet brush.",
+  "layer.i22": "Which one looks brighter?",
+  "layer.i22.why": "The light comes back from the paper, and white paper sends back more."
+ }
+}

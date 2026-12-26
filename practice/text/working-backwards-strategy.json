@@ -1,0 +1,181 @@
+{
+ "title": "Working backward",
+ "intro": "You are learning to start at a known end and undo the steps one by one.",
+ "errors": {
+  "undoes-in-the-same-order": {
+   "means": "The last step must be undone first, as shoes come off before socks.",
+   "next": "Find which step came last."
+  },
+  "does-the-steps-again": {
+   "means": "The steps ran forward from the end, but the start is asked.",
+   "next": "Ask what the number was before the last step."
+  },
+  "undoes-one-step-only": {
+   "means": "There is another step before this one.",
+   "next": "Check forward from your answer."
+  },
+  "divides-one-part-only": {
+   "means": "Whoever divides first must divide every part, the added number too.",
+   "next": "Or undo the last step first, and then divide."
+  },
+  "multiplies-one-part-only": {
+   "means": "Every part must be multiplied, not only the first.",
+   "next": "Or undo the last step first."
+  },
+  "takes-the-part-of-the-wrong-whole": {
+   "means": "Half of what was left is not half of the start.",
+   "next": "Ask how much there was just before this step."
+  },
+  "uses-it-where-it-does-not-fit": {
+   "means": "This plan needs one known end and steps that can be undone.",
+   "next": "Ask whether you know exactly where it ends."
+  },
+  "adds-where-it-should-subtract": {
+   "means": "Going back in time or number means subtracting.",
+   "next": "Ask whether the start is before or after."
+  },
+  "counts-the-last-slip-too": {
+   "means": "Once the frog is at the top, it is done.",
+   "next": "Draw the last day."
+  },
+  "leaves-out-the-slips": {
+   "means": "Two nights lie between the three climbs.",
+   "next": "Write day and night one after the other."
+  },
+  "takes-half-the-time": {
+   "means": "One week back halves the number only once.",
+   "next": "Find what there was one week before."
+  },
+  "undoes-with-the-wrong-step": {
+   "means": "Taking half does not undo squaring.",
+   "next": "Find which number times itself gives it."
+  },
+  "misses-that-both-change": {
+   "means": "What one gives, the other gets.",
+   "next": "Write both numbers for before and after."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Try the other direction, or the other sign."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "undoes-one-step-the-wrong-way": {
+   "means": "One step was not turned into its opposite.",
+   "next": "Undo each plus with a minus, and each minus with a plus."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  }
+ },
+ "tasks": {
+  "undo-the-steps": {
+   "title": "Undo the steps",
+   "about": "This checks that you can undo two steps in the right order."
+  },
+  "stories-from-the-end": {
+   "title": "From the end",
+   "about": "This checks that you can solve stories from a known end."
+  },
+  "make-a-number-puzzle": {
+   "title": "Make a number puzzle",
+   "materials": "paper and a pencil",
+   "setup": "Think of a number from 1 to 10 and keep it hidden.\nUse these steps: {s}.",
+   "say": "1. Write each step with its result on a sheet and fold it over.\n2. On the front, write only the steps and the end.\n3. Go back from the end, step by step: {b}.\n4. If it does not come out, compare with the folded part line by line.\n5. Why undo the last step first? What comes out in the wrong order? Check: {w}.\n6. Make a puzzle with a step that cannot be undone clearly. What goes wrong?",
+   "watch": [
+    {
+     "see": "If you undo the steps from the top down:",
+     "means": "The order of reading was kept.",
+     "next": "Think which comes off first, shoes or socks."
+    },
+    {
+     "see": "If you undo “minus 5” with “divide”:",
+     "means": "Each step has its own opposite.",
+     "next": "Say them in pairs: plus and minus, times and divide."
+    },
+    {
+     "see": "If your puzzle with a step that cannot be undone still works:",
+     "means": "Try a step such as times 0, or squaring.",
+     "next": "Find another number that gives the same end."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "back.i1": "Which number was it? Tap one. Then tap the check mark.",
+  "back.i1.why": "First 17 − 5 = 12, and then 12 ÷ 2 = 6.",
+  "back.i2": "Which number was it? Tap one. Then tap the check mark.",
+  "back.i2.why": "First 20 + 4 = 24, and then 24 ÷ 3 = 8.",
+  "back.i3": "Which number was it? Tap one. Then tap the check mark.",
+  "back.i3.why": "First 30 ÷ 2 = 15, and then 15 − 7 = 8.",
+  "back.i4": "Which number was it? Tap one. Then tap the check mark.",
+  "back.i4.why": "First 10 − 3 = 7, and then 7 × 4 = 28.",
+  "back.i5": "What do you undo first? Tap one. Then tap the check mark.",
+  "back.i5.why": "The last step forward is the first one back.",
+  "back.i6": "Which way leads back? Tap one. Then tap the check mark.",
+  "back.i6.why": "Take opposite steps in the opposite order, as 10, 5, 12, 5, 10 shows.",
+  "back.i7": "When must you get up at the latest? Tap one. Then tap the check mark.",
+  "back.i7.why": "Count 25 + 15 + 10 = 50 minutes back from 8:00.",
+  "back.i8": "When did it begin? Tap one. Then tap the check mark.",
+  "back.i8.why": "One hour back is 8:20, and 45 more minutes back is 7:35.",
+  "back.i9": "When must the dough be ready to rise? Tap one. Then tap the check mark.",
+  "back.i9.why": "Count 90 + 40 + 20 = 150 minutes back from 6:00.",
+  "back.i10": "How much did she have at first? Tap one. Then tap the check mark.",
+  "back.i10.why": "Before the pen she had 8 dollars. That is the other half.",
+  "back.i11": "How many did he have? Tap one. Then tap the check mark.",
+  "back.i11.why": "Before the second step 12, before the first 24.",
+  "back.i12": "How deep is the well? Tap one. Then tap the check mark.",
+  "back.i12.why": "Three climbs and two slips give 9 − 2.",
+  "back.i13": "How many points were there at first? Tap one. Then tap the check mark.",
+  "back.i13.why": "First 45 − 30 = 15, and then 15 + 12 = 27.",
+  "back.i14": "How many were there at first? Tap one. Then tap the check mark.",
+  "back.i14.why": "First 19 + 4 = 23, and then 23 − 6 = 17.",
+  "back.i15": "Which way leads you back step by step? Tap one. Then tap the check mark.",
+  "back.i15.why": "The last step first, and each one in the opposite direction.",
+  "back.i16": "When did it have 32? Tap one. Then tap the check mark.",
+  "back.i16.why": "One week back means half as many.",
+  "back.i17": "How many did it have at the start? Tap one. Then tap the check mark.",
+  "back.i17.why": "Six halvings give 64, 32, 16, 8, 4, 2, 1.",
+  "back.i18": "How many stones should be left for the other one after your turn? Tap one. Then tap the check mark.",
+  "back.i18.why": "From 3, the other player can only leave 2 or 1, and you take the rest.",
+  "back.i19": "What is the first? Tap one. Then tap the check mark.",
+  "back.i19.why": "First 50 − 20 = 30, and then 30 − 10 = 20.",
+  "back.i20": "What must the fourth be? Tap one. Then tap the check mark.",
+  "back.i20.why": "The sum must be 4 × 8 = 32, and 32 − 22 = 10.",
+  "back.i21": "What was the price at first? Tap one. Then tap the check mark.",
+  "back.i21.why": "First 21 − 2 = 19, and then 19 + 6 = 25.",
+  "back.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "back.i22.why": "Undo the last step first: 40 − 8 = 32, and 32 ÷ 4 = 8.",
+  "back.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "back.i23.why": "The opposite of “minus 9” is “plus 9”, which gives 31.",
+  "back.i24": "What do you find when you go back? Tap one. Then tap the check mark.",
+  "back.i24.why": "Both squares are 49. Some steps have two ways back.",
+  "back.i25": "What do you find when you go back? Tap one. Then tap the check mark.",
+  "back.i25.why": "This step wipes out where you came from. It cannot be undone.",
+  "back.i26": "Which problem fits best to working backward? Tap one. Then tap the check mark.",
+  "back.i26.why": "You need a known end to start from.",
+  "back.i27": "Which plan fits better than working backward? Tap one. Then tap the check mark.",
+  "back.i27.why": "No end is known here, and counting in order gives 9 + 4 + 1 = 14.",
+  "back.i28": "What do you do before you write it down as the answer? Tap one. Then tap the check mark.",
+  "back.i28.why": "Only the way forward shows that it leads to the known end.",
+  "back.i29": "How many did Jo have at first? Tap one. Then tap the check mark.",
+  "back.i29.why": "The number of Ty doubled, so Ty had 6, and Jo had 12 + 6.",
+  "back.i30": "What do you find when you go back? Tap one. Then tap the check mark.",
+  "back.i30.why": "Both 5 + 7 and 10 + 2 give 12. With both numbers unknown, the step cannot be undone."
+ }
+}

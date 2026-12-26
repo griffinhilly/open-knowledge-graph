@@ -87,6 +87,11 @@
    "looks": "follows a rule of thumb that does not fit here",
    "suggests": "has probably heard it often",
    "next": "read the label, the manual or the estimate for this very case"
+  },
+  "sees-damage-in-a-sound-bead": {
+   "looks": "takes a mark for damage",
+   "suggests": "a mark, a color or a wavy line may look like damage, but the edges and the middle hold",
+   "next": "check two things: do both edges sit tight, and is the middle whole?"
   }
  },
  "tasks": [
@@ -292,8 +297,8 @@
       "t": "The bead has turned a little yellow. It is soft, and both edges sit tight.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w21"
      },
@@ -301,8 +306,8 @@
       "t": "The bead is wavy, because somebody had an unsteady hand. No gap at either side.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w22"
      },
@@ -310,8 +315,8 @@
       "t": "It is six years old, stretches under a fingertip and holds on both sides.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w23"
      },
@@ -319,8 +324,8 @@
       "t": "A drop of paint sits on the bead. Edges and middle are whole.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w24"
      },
@@ -328,8 +333,8 @@
       "t": "Dust lies on it. After a wipe it is smooth from edge to edge.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w25"
      },
@@ -337,8 +342,8 @@
       "t": "One end is thicker than the other. Water runs off at both ends.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w26"
      },
@@ -346,8 +351,8 @@
       "t": "The bead is gray, and the tile is white. No crack, no gap.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w27"
      },
@@ -355,8 +360,8 @@
       "t": "A dark spot on top wipes off with soap and does not come back.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w28"
      },
@@ -364,8 +369,8 @@
       "t": "It gives when the door slams and goes back to its shape.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w29"
      },
@@ -373,8 +378,8 @@
       "t": "The log says: checked last spring, no change to the photo this spring.",
       "g": "k",
       "e": {
-       "e": "too-careful",
-       "m": "too-careful"
+       "e": "sees-damage-in-a-sound-bead",
+       "m": "sees-damage-in-a-sound-bead"
       },
       "w": "w30"
      }

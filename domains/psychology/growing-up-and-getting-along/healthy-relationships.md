@@ -25,63 +25,98 @@ status: draft
 # Healthy Relationships
 
 ## Core Idea
-A healthy relationship — whether friendship, family, or romantic — is built on mutual respect, trust, honest communication, and the freedom to be yourself. In healthy relationships, both people feel safe expressing their feelings, setting boundaries, and making their own choices. Recognizing the difference between healthy and unhealthy relationship patterns protects you from manipulation and helps you build connections that make both people stronger.
+In a good relationship, with a friend, in a family or in love, both have room. Each may say no, disagree and have other friends. Quarrels belong to it, but control does not: threats, shaming, checking your messages, deciding whom you see. Hitting, threats and forced touch are wrong the first time. If somebody does that to you, it is not your fault; tell a grown-up you trust until somebody helps.
 
 ## How It's Best Learned
-Create a two-column chart comparing healthy relationship signs (trust, respect, support, honesty) with unhealthy ones (control, jealousy, guilt-tripping, isolation). Analyze relationship dynamics in books or media and discuss what makes them healthy or unhealthy. Develop personal 'relationship standards' — what you need from a relationship and what you will not accept.
+Work alone or with any partner.
+
+1. Take two people from a book or a film.
+2. Write three things that they do, not what they are.
+3. Ask of each: may the other one say no?
+4. Ask: is it one bad day, or does it go on?
+5. Ask: does somebody have to be afraid? Then once is enough.
+6. Swap the two. Is it still fair?
+
+If you are stuck, put another name in and read it again. You need not judge your own family or friends.
+
+If somebody hurts you or makes you afraid, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking that jealousy or possessiveness is a sign of love; in healthy relationships, trust means giving each other freedom.
-- Believing that healthy relationships never involve conflict; healthy relationships have conflict but handle it with respect and communication.
-- Assuming that you should stay in an unhealthy relationship because you care about the person; caring about yourself is equally important.
+- "Jealousy proves love." Jealousy is a feeling; checking and forbidding are acts.
+- "Good friends never quarrel." They do, and both can speak.
+- A common idea is "it only counts if it happens often." Hitting and threats are wrong the first time.
+- "Whoever stays wants it." People stay for fear, love, money or because they are children. It is never a yes to being hurt.
+- "It only happens to girls." It happens to boys too, and with two girls or two boys as well.
+- "In love there are no secrets left." Your password stays yours.
+- "If I loved better, it would stop." Whoever hurts has to stop it.
 
 ## Questions
 
 ```yaml
-- question: "What's a sign of a healthy relationship?"
+- question: "Which of these is control, even if it is meant as love?"
   type: multiple-choice
   options:
-    - "Both people have to agree on everything"
-    - "Both people can be themselves, respect each other, and talk about problems"
-    - "One person controls what the other does"
-    - "There's never any conflict"
+    - "Being hurt about a forgotten birthday"
+    - "Wanting to read all of your messages"
+    - "Asking you to call when you get home"
+    - "Not liking your new haircut"
   answer: 1
-  explanation: "Healthy relationships include mutual respect, acceptance, honesty, and the ability to work through disagreements together."
+  explanation: "Reading somebody’s messages takes a private room away from them. What only annoys still leaves you free."
 
-- question: "In a healthy friendship or relationship, it's okay to have different opinions from the other person."
+- question: "Two people can shout at each other in a quarrel and still have a good relationship."
   type: true-false
   answer: true
-  explanation: "True. Real relationships can include disagreement and difference. The key is respecting each other even when you don't agree."
+  explanation: "It can be, if both may speak, nobody has to be afraid, and they put it right. Threats, hitting and shaming are something else."
 
-- question: "If someone really loves you, they should want to know your password and see all your messages."
+- question: "If somebody hits you only once and says sorry, it does not count yet."
   type: true-false
   answer: false
-  explanation: "False. Healthy relationships include boundaries and privacy. Love includes trusting someone, not controlling them."
+  explanation: "It counts the first time. You are not to blame, and you may tell a grown-up today. If you are in danger now, call 911."
 
-- question: "Your friend constantly puts you down, makes you feel bad about yourself, and acts like they're better than you. This is:"
+- question: "“If you tell anybody, we are done.” What does this sentence do?"
   type: multiple-choice
   options:
-    - "A healthy friendship"
-    - "A sign you should think about whether this friendship is good for you"
-    - "Your fault"
-    - "Just how some friendships are"
-  answer: 1
-  explanation: "This is not okay. Healthy relationships build you up, not tear you down. You deserve friends who respect and value you."
+    - "It asks for a small favor"
+    - "It says a real sorry"
+    - "It tells a feeling"
+    - "It presses with a threat"
+  answer: 3
+  explanation: "It names a punishment for telling. Secrets that make you afraid are there to be told."
 
-- question: "List two qualities you want in your close relationships."
+- question: "A father wants to know where his 12-year-old son is in the evening. A boyfriend wants to know the same of his girlfriend. Why is it not the same?"
   type: short-answer
-  answer: "Examples: trust, honesty, respect, acceptance, fun, support, loyalty, someone who listens, someone who makes me feel good about myself."
-  explanation: "Good answers show understanding that healthy relationships are based on mutual respect and care, not control or pressure."
+  answer: "The father is responsible for the son’s safety. The boyfriend is not in charge of his girlfriend; if she has to report to him, he controls her. A father also has limits: he may not hit, shame or frighten."
+  explanation: "A good answer names the responsibility, not only the love."
 ```
 
 ## Explainer
 
-**Healthy relationships make you feel good about yourself**. Whether it's a friendship, family relationship, or romantic relationship, the people closest to you should make you feel valued, accepted, and safe. That doesn't mean they're perfect or that there's never conflict. It means you can disagree and still respect each other, you can be honest, and you work through problems together instead of pretending they don't exist.
+A **relationship** here means how two people are with each other: friends, family or love.
 
-**Healthy relationships include boundaries**. Boundaries are not walls — they're the lines that keep relationships respectful. They might be: 'I'm okay with you borrowing my homework, not my diary.' Or 'I like hanging out, but I also need time alone.' Or 'Don't share my secrets with others.' Good friends *respect* your boundaries. If someone is constantly violating them, pressuring you, or controlling you, that's not a healthy relationship.
+A good one has room. You may say no. You may have other friends and secrets. You may be of another opinion.
 
-**You can disagree and still be close**. You don't have to think exactly alike, like the same music, believe the same things, or want the same future. Healthy relationships can actually include real disagreement. The key is that you can talk about it respectfully, you listen to each other's perspective, and you accept that you're different people. That's where tolerance and understanding come in.
+Quarrels are normal. People shout, sulk and forget birthdays. What counts is that both can speak and that it is put right.
 
-**Red flags matter**. If someone is constantly critical of you, makes you feel bad about yourself, tries to control who you spend time with, pressures you to do things you don't want to do, or makes you feel unsafe — that's not a healthy relationship, even if they say it's because they care. Love doesn't look like control. Care doesn't look like criticism. Trust your instincts if something doesn't feel right.
+**Control** is something else. One person decides whom you see or what you wear. They read your messages, threaten you, or make you doubt your own memory.
 
-**The healthiest relationships are mutual**. Both people matter. Both people's feelings count. Both people get a say. You're not responsible for managing someone else's emotions or making them happy. You're also not less-than in a relationship — you have equal worth and equal voice. Healthy relationships are built on that foundation of mutual respect and equality.
+**An example.** Ida and Kwame are friends. Ida asks to read his messages and says, “You can read mine too.”
+
+First test: swap them. It is the same for both.
+
+Second test: may Kwame say no? He tries: “I do not want that.” Perhaps Ida is hurt, and then says, “All right.” Or she says, “Then we are done.” In that case it was never a request.
+
+A rule can sound fair and still not be free. A fair rule needs two people who may say no.
+
+**Once is enough** for hitting, threats and forced touch.
+
+**Family** is different. You did not choose it and cannot simply leave. The grown-ups are responsible for your safety. You are not responsible for their moods. If home is not safe, somebody outside has to know.
+
+People stay with someone who hurts them out of fear, love or hope, or because they are a child. It is never their fault.
+
+**Help.** A partner who hurts, threatens or controls: call love is respect, 1-866-331-9474, or text LOVEIS to 22522.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO.
+
+If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night.
+
+In danger now, call 911. You can do each of these yourself.

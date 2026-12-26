@@ -1,0 +1,165 @@
+{
+ "title": "Creation accounts",
+ "intro": "You are learning how creation accounts tell of the world’s beginning. You will compare them fairly, without judging which one is true.",
+ "errors": {
+  "picks-way-w": {
+   "means": "Something in this account may come to be without a word or a thought.",
+   "next": "Ask: is anything used up to make it?"
+  },
+  "picks-way-b": {
+   "means": "The parts of a body may not be what makes this.",
+   "next": "Ask whose body is used, if any."
+  },
+  "picks-way-e": {
+   "means": "There may be no shell and no hatching here.",
+   "next": "Look for a shell, a yolk or something that hatches."
+  },
+  "picks-way-g": {
+   "means": "Nobody may be born here.",
+   "next": "Ask who the parents are."
+  },
+  "picks-count-a": {
+   "means": "At least one of the four may not have it.",
+   "next": "Go through the four one by one."
+  },
+  "picks-count-s": {
+   "means": "It may be in all four, or in none.",
+   "next": "Name one that has it and one that has not."
+  },
+  "picks-count-n": {
+   "means": "One of the four may have it after all.",
+   "next": "Think through the four accounts again, one at a time."
+  }
+ },
+ "tasks": {
+  "how-does-it-come": {
+   "title": "How does it come?",
+   "about": "This checks that you can tell in which way something comes to be."
+  },
+  "all-some-or-none": {
+   "title": "All, some or none?",
+   "about": "This checks that you can test a sentence against four creation accounts."
+  },
+  "begin-a-world": {
+   "title": "Begin a world",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your way:\n{w}.",
+   "say": "Write 100 to 130 words about the beginning of a world that you invent. Keep this in mind: {f}. Use no gods or figures from a real religion. Let your last sentence say what is there now. Under your text, answer this question: “{q}” What kind of world is it: orderly, risky, a family, a piece of work?",
+   "watch": [
+    {
+     "see": "If it sounds like Genesis or like a film:",
+     "means": "These are strong patterns.",
+     "next": "Change who acts, or let nobody act."
+    },
+    {
+     "see": "If everything is there at once:",
+     "means": "Then there is no story.",
+     "next": "Let one thing be missing and come last."
+    },
+    {
+     "see": "If you ask what was before:",
+     "means": "Many old accounts leave that open as well.",
+     "next": "Leave it open in a beautiful sentence."
+    }
+   ]
+  },
+  "fair-words": {
+   "title": "Fair words",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence from a school essay:\n{s}",
+   "say": "Underline the word that hurts or is wrong. Think about this: {h}. Rewrite the sentence with this help: {m}. Read it as if somebody of this faith sat beside you. Which rule did you use? Write it down for the next sentence.",
+   "watch": [
+    {
+     "see": "If your sentence says nothing any more:",
+     "means": "Respect does not mean being vague.",
+     "next": "Put back who, where and what."
+    },
+    {
+     "see": "If you wrote “they believe, but in truth”:",
+     "means": "This judges as well.",
+     "next": "Stop after what they say."
+    },
+    {
+     "see": "If you do not know the right name:",
+     "means": "The people’s own pages can tell you.",
+     "next": "Look it up there, and write less until then."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "How does something come to be here?",
+  "way.w": "It is said or thought, and it is there.",
+  "way.b": "A being’s body becomes parts of the world.",
+  "way.e": "Something hatches or a shell breaks.",
+  "way.g": "Somebody has children, and gods or parts of the world come to be.",
+  "way.w1": "God speaks, and it is there.",
+  "way.w2": "One word is enough.",
+  "way.w3": "Thought and name bring it about.",
+  "way.w4": "The word stands at the beginning.",
+  "way.w5": "The name makes the river.",
+  "way.w6": "A thought becomes the sky.",
+  "way.w7": "The spoken word is suddenly there.",
+  "way.w8": "Counting aloud brings the stars.",
+  "way.w9": "The skull becomes the sky.",
+  "way.w10": "Her body is divided.",
+  "way.w11": "His breath goes on as wind.",
+  "way.w12": "The sun comes from the eye of a cosmic being.",
+  "way.w13": "The parts of the giant are used.",
+  "way.w14": "The eyes stand in the sky now.",
+  "way.w15": "The turtle has become land.",
+  "way.w16": "She herself becomes the water.",
+  "way.w17": "The shell becomes land.",
+  "way.w18": "The world is inside with him.",
+  "way.w19": "All lies closed in it.",
+  "way.w20": "The parts of the egg are placed.",
+  "way.w21": "He breaks out of a shell.",
+  "way.w22": "Something wants to hatch.",
+  "way.w23": "The shell opens in two halves.",
+  "way.w24": "All lies closed and warm.",
+  "way.w25": "Day is born of night.",
+  "way.w26": "The sky is her son.",
+  "way.w27": "The two waters are the parents.",
+  "way.w28": "Earth and sky are brother and sister.",
+  "way.w29": "Odin has a father and a mother.",
+  "way.w30": "The desert is their son.",
+  "way.w31": "The coasts are a family.",
+  "way.w32": "Rain is a daughter.",
+  "count": "Four accounts: Genesis 1, Enuma Elish, Hesiod’s Theogony, the Norse account. For how many is this true?",
+  "count.a": "Each of the four has it.",
+  "count.s": "One, two or three have it.",
+  "count.n": "It is in none of the four.",
+  "count.w1": "Spoken, split, born, made of a skull.",
+  "count.w2": "God, Marduk, Gaia, Odin and others.",
+  "count.w3": "Seas, Tiamat, Pontus, Ymir’s blood.",
+  "count.w4": "Each has an order of events.",
+  "count.w5": "Made, set up, born, thrown up as sparks.",
+  "count.w6": "People come late or are not told of.",
+  "count.w7": "Scroll, clay tablet and book.",
+  "count.w8": "Each speaks of darkness and light.",
+  "count.w9": "No land, mixed water, a gap, ice and fire.",
+  "count.w10": "The lesser light, Marduk’s moon, Selene, Mani.",
+  "count.w11": "Only in Genesis 1.",
+  "count.w12": "Babylon and the North have it, the other two do not.",
+  "count.w13": "The seven days belong to Genesis 1.",
+  "count.w14": "Only in Hesiod.",
+  "count.w15": "Genesis 1 says so, the other three do not.",
+  "count.w16": "Only in the Norse account.",
+  "count.w17": "Three have it; the Theogony tells only of the first woman.",
+  "count.w18": "Only in Enuma Elish.",
+  "count.w19": "This line comes back again and again in Genesis 1 alone.",
+  "count.w20": "In three of them; not in Genesis 1.",
+  "count.w21": "The North tells of Ask and Embla, the others of nothing similar.",
+  "count.w22": "That is told in China and Finland, for example.",
+  "count.w23": "Nowhere among the four.",
+  "count.w24": "Each of them tells of a beginning.",
+  "count.w25": "None of the four has a fish like that.",
+  "count.w26": "Light, waters, a gap or ice come before it.",
+  "count.w27": "No bird sings here.",
+  "count.w28": "Land comes first in each.",
+  "count.w29": "Nobody makes it asleep.",
+  "count.w30": "People do not make the sea.",
+  "count.w31": "All four tell of several steps.",
+  "count.w32": "At the end each of them has one."
+ }
+}

@@ -94,6 +94,11 @@
    "looks": "gives the number of another bar",
    "suggests": "may lose track of which bar is asked for",
    "next": "put a finger on the name first, then go from there to the end of the bar"
+  },
+  "sees-a-loss-where-none-is": {
+   "looks": "calls a quiet day a day of losing water",
+   "suggests": "may have missed that the body stays quiet and cool here",
+   "next": "ask: where does water leave the body here?"
   }
  },
  "lines": {
@@ -191,49 +196,49 @@
       "t": "reading on the sofa",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "watching a film about the desert",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "drawing at a table",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "a slow card game in the shade",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "listening to a story about a race",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "doing homework in a cool room",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "sitting in a cool bus",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
@@ -261,21 +266,21 @@
       "t": "playing the piano at home",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "doing a puzzle on the rug",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      },
      {
       "t": "painting a picture of the sun",
       "g": "usual",
       "e": {
-       "more": "misses-lost-water"
+       "more": "sees-a-loss-where-none-is"
       }
      }
     ]

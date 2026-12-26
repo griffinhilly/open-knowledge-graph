@@ -21,63 +21,90 @@ status: draft
 # Values and Decision-Making
 
 ## Core Idea
-Values are the principles that matter most to you — things like honesty, loyalty, fairness, creativity, family, or independence. When you know your values clearly, decisions become easier because you have a compass to guide you. Values-based decision-making means checking your choices against what you truly believe is important, rather than reacting to pressure, emotion, or impulse. Your values may evolve as you grow, and that is a sign of thoughtful development, not inconsistency.
+A value is something that matters to you beyond this moment, such as honesty, fairness, loyalty, faith or freedom. Values tell you what to look at in a decision, but they do not decide for you. Two good values can pull apart; then you weigh them or find a third way. People order values differently, and your order may change. But a promise or loyalty never means keeping quiet when somebody is hurt.
 
 ## How It's Best Learned
-Create a personal values ranking: from a list of 20 values, choose your top 5 and explain why. Analyze a difficult decision from your life and examine which values were in tension. Discuss how values conflicts arise (loyalty vs. honesty, for example) and how to navigate them. Practice applying your values to hypothetical scenarios and discuss how different value sets lead to different reasonable choices.
+Work alone or with any partner. A promise about somebody being hurt is not a hard case: tell a grown-up.
+
+1. Take an invented case in which two good things pull.
+2. Name both values.
+3. Write the best case for each, as somebody who holds it would.
+4. Write what each choice costs, and whom.
+5. Sort your sentences: what matters, what can be checked, what is a feeling of the moment.
+6. Look for a third way.
+7. Choose, and write what would change your mind.
+
+If you are stuck, ask what the person will wish in a year.
 
 ## Common Misconceptions
-- Thinking everyone shares the same values or should; values vary across people and cultures, and diversity of values is not a defect.
-- Believing that once you define your values, every decision becomes easy; values sometimes conflict with each other, and navigating those tensions is part of ethical maturity.
-- Assuming that acting against your values once means you do not really hold them; everyone falls short sometimes — what matters is the pattern and the effort to realign.
+- "A value is a strong feeling." A feeling passes; a value still counts next month.
+- "Whoever knows their values finds every choice easy." Two good values can clash.
+- A common idea is that "my family’s values must be mine, or must not be mine." You may keep some, change some, and take your time.
+- "Whoever chooses differently has no values." They may put the same values in another order.
+- "One slip proves that I never meant it." Everybody slips, and you can put things right.
+- "Loyalty means keeping quiet." Not when somebody is being hurt.
 
 ## Questions
 
 ```yaml
-- question: "What are values?"
+- question: "Which sentence says what matters to somebody?"
   type: multiple-choice
   options:
-    - "Your grades and test scores"
-    - "The things you believe matter most — what's right, what's important, who you want to be"
-    - "What your parents want you to do"
-    - "Rules from society"
-  answer: 1
-  explanation: "Values are your personal beliefs about what matters. They guide your choices and help you understand who you are."
+    - "“The ticket costs nine dollars.”"
+    - "“I am so tired today.”"
+    - "“A promise should be kept.”"
+    - "“Most of us voted for the museum.”"
+  answer: 2
+  explanation: "It says what should count. The price and the vote can be checked, and being tired is a feeling of the moment."
 
-- question: "Your values should always match your parents' values exactly."
+- question: "Two people can share the same values and still choose differently."
+  type: true-false
+  answer: true
+  explanation: "They may put them in another order. One keeps a promise first, the other looks after a sick aunt first; both care about both."
+
+- question: "If you have promised silence, you must keep a secret about a friend who is being hit at home."
   type: true-false
   answer: false
-  explanation: "False. You inherit some values from your family, but as you grow, you figure out what you actually believe — which might be different."
+  explanation: "A promise does not cover harm. Tell a grown-up you trust, and tell your friend that you will."
 
-- question: "If making a decision based on your values means you're different from your friends, you shouldn't follow your values."
-  type: true-false
-  answer: false
-  explanation: "False. Sometimes doing what you believe is right means being different from others. That's integrity, and it's worth it."
-
-- question: "You're offered something you don't think is right, but everyone is doing it. How do values help?"
+- question: "Farid will not lie for his friend, but does not want to betray him either. Which way saves most of both values?"
   type: multiple-choice
   options:
-    - "Values don't matter in this situation"
-    - "Knowing what you believe helps you say no even though it's hard"
-    - "You should do what everyone else does"
-    - "Values are only for when it's easy"
+    - "He says that he saw nothing at all"
+    - "He says: “Please ask him yourself”"
+    - "He tells the story to the whole class"
+    - "He does not come to school that week"
   answer: 1
-  explanation: "Values are most important when it's hard, when you have to choose between fitting in and being true to yourself."
+  explanation: "He does not lie and does not speak behind his friend’s back. Lying would give up honesty, and telling on him in secret would give up loyalty."
 
-- question: "List 2-3 values that matter to you and how they affect your decisions."
+- question: "“Always stand by your friends.” Find a case that breaks this rule, and mend the rule."
   type: short-answer
-  answer: "Examples: Honesty — I don't cheat or spread rumors. Kindness — I stick up for people being bullied. Fairness — I speak up if something's unfair. Loyalty — I'm there for my friends even when it's inconvenient."
-  explanation: "Good answers show personal values and concrete ways those values influence what you do."
+  answer: "If a friend hurts somebody, standing by would make it worse. Mended: stand by the person, not by everything that they do."
+  explanation: "A good answer gives one clear case and a rule that fits both the old cases and the new one."
 ```
 
 ## Explainer
 
-**Your values are your compass**. They're the things you believe matter — kindness, honesty, fairness, family, creativity, adventure, whatever. Your values guide your big decisions (what friends to have, what activities to pursue) and your small ones (whether to laugh at a mean joke, whether to be honest about a mistake). When you make decisions aligned with your values, you feel good. When you go against them, you feel conflict.
+A **value** is something that matters to you beyond this moment. Honesty, fairness, loyalty, faith and freedom are examples.
 
-**Some values come from your family, some you choose**. You grew up with certain messages about what matters: maybe your family values education, or honesty, or taking care of each other. Those values are part of you. But as you grow, you also decide what *you* believe. Maybe you agree with everything your family values. Maybe you question some things. Maybe you adopt new values from friends, experiences, or things you learn. That's normal and healthy.
+Values come from family, faith, friends, books and what you live through. Some stay and some change.
 
-**Values change over time**. A value that matters at 12 might feel different at 16, or at 25. That's not betrayal or flip-flopping. That's learning and growing. But your *core* values usually stay pretty stable. If kindness matters to you now, it probably will later. If you believe in standing up for what's right, that probably doesn't change.
+Values do not decide by themselves. They tell you what to look at. Two good values can pull in different ways, and then you weigh them or look for a third way. People order them differently, and serious people of every belief do so. That alone makes nobody bad.
 
-**Values make hard decisions easier**. When everyone is pressuring you to do something, knowing your values helps. 'My friends want me to be mean, but I value kindness, so I won't.' 'Everyone is cheating, but I value honesty, so I won't.' It's still hard — you might feel left out or different. But at least you know what you're choosing and *why*. That matters.
+A decision holds three kinds of sentences. One says what matters: “A promise should be kept.” One can be checked: “The bus leaves at nine.” One tells how you feel right now: “I am scared.”
 
-**Living your values is integrity**. It means your actions match your beliefs, even when nobody's watching, even when it costs you something, even when it's unpopular. It's not about being perfect — everyone messes up. It's about trying to be the person you actually believe in. That takes courage, especially as a teen when fitting in feels so important. But it's worth it.
+**An example.** Greta has promised to help at the club on Saturday. Her grandmother falls ill and asks for her.
+
+The two values are keeping a promise and caring for family. The facts: the club needs six helpers and has seven, and the bus goes at nine. The feeling: she is afraid they will be cross.
+
+For the promise: others rely on her. For family: her grandmother has nobody else that day.
+
+Then she finds a third way. She calls the club today, says why, and offers next Saturday.
+
+The facts changed the weight. The feeling was real but did not decide. Somebody else might have chosen differently with good reasons. If the club had only three helpers, the choice might change.
+
+**Some things are not weighed.** If somebody is being hurt, you tell, also if you promised not to.
+
+Everybody acts against a value at times. What you did under threat is not your fault.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

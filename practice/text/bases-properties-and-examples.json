@@ -57,6 +57,14 @@
   "takes-it-for-neutral": {
    "means": "You may think that harmless or clear means neutral.",
    "next": "Look for the pH, the ion or the litmus color."
+  },
+  "not-an-acid-so-a-base": {
+   "means": "You may think that whatever is not an acid must be a base.",
+   "next": "Ask whether H⁺ or OH⁻ is ahead, or neither."
+  },
+  "sees-an-acid-in-the-balance": {
+   "means": "You may have missed that nothing is left over on either side.",
+   "next": "Ask whether H⁺ or OH⁻ is ahead, or neither."
   }
  },
  "tasks": {

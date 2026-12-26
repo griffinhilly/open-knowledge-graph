@@ -27,64 +27,90 @@ status: draft
 # The Hero's Journey: Campbell's Monomyth Structure
 
 ## Core Idea
-Joseph Campbell proposed that heroic narratives worldwide follow a common structure: the hero receives a call to adventure, crosses a threshold into the unknown, faces trials, meets mentors, obtains a reward or insight, and returns transformed. Though Campbell claimed universality, the monomyth better describes certain traditions than others, and feminist critics have challenged its framing of the hero as universally masculine.
+Joseph Campbell claimed in 1949 that hero stories all over the world share one pattern. In it, a hero leaves home, is tested far away, wins something and comes back changed. Many writers use this pattern as a plan. Many scholars of folklore reject the claim. They say that Campbell chose the stories that fit, and took a man’s road for everybody’s.
 
 ## How It's Best Learned
-Map the monomyth structure onto a myth you know well, noting where it fits and where it doesn't. Compare multiple heroes across cultures to assess whether the monomyth captures universal patterns or imposes a specific narrative shape.
+1. Learn the three parts: departure, tests, return. Departure means leaving home.
+2. Take a hero whom you know well and make three columns.
+3. Write “missing” where nothing fits. Do not stretch a word to fill a gap.
+4. Do the same with a hero who stays at home, for example Penelope.
+5. Take five stories and count. How many of them have all three parts?
+6. Write one sentence for Campbell and one for his critics.
+
+If you are stuck, begin with a film, since many films were planned with the pattern. You can work alone or talk it over with a partner.
 
 ## Common Misconceptions
-The monomyth is a universal narrative law found in all heroic narratives. (The monomyth describes some traditions well but reflects specific cultural values.) Identifying the monomyth structure explains a narrative's meaning. (Structure is one dimension; cultural context and individual innovation remain essential.)
+- “It is proven that all hero stories have this pattern.” It is Campbell’s claim, and many scholars reject it.
+- A story without the pattern is not badly made. Penelope never leaves, and her part of the “Odyssey” is as tense as her husband’s.
+- “Campbell says that every story has all 17 stages.” He says himself that many have only some.
+- “Star Wars” does not prove that Campbell was right. Its maker used the book.
+- Finding the pattern is not yet understanding the story. You have still to ask who told it, to whom and why.
+- “The hero is always a man.” The tale of Psyche has a woman with four tasks.
 
 ## Questions
 
 ```yaml
-- question: "Campbell's monomyth describes the hero's journey as:"
+- question: "Which sentence reports Campbell’s idea in a fair way?"
   type: multiple-choice
   options:
-    - "Unique to each culture with no recurring pattern"
-    - "A recurring structural pattern: departure, threshold crossing, trials, transformation, and return with new knowledge"
-    - "Pure fantasy invented by Campbell"
-    - "Only found in Western narratives"
-  answer: 1
-  explanation: "Campbell described a pattern in which the hero leaves ordinary life, passes through trials and transformation, and returns with something gained. He drew it from myths of many cultures, so it is not unique to each culture, not his own invention, and not limited to Western stories."
+    - "Hero stories share one pattern because they must"
+    - "Scholars agree that hero stories share one pattern"
+    - "Campbell claimed that hero stories share one pattern"
+    - "Research has proven that hero stories share one pattern"
+  answer: 2
+  explanation: "It is his claim, and the sentence says so. Many scholars of folklore do not agree with him."
 
-- question: "The hero's refusal of the call serves to:"
+- question: "“I left out the myths in which the hero does not return.” What would a critic object?"
   type: multiple-choice
   options:
-    - "Prove the hero is weak"
-    - "Establish that transformation is difficult—making eventual acceptance meaningful"
-    - "Waste narrative time"
-    - "Show the call is unimportant"
-  answer: 1
-  explanation: "Hesitation shows how strong the pull of the familiar world is and what the hero stands to lose by leaving. When the hero finally answers the call, the departure becomes a real choice rather than an automatic step. In Campbell's account, a refusal that is never overcome leaves the hero stuck."
+    - "The stories are too short"
+    - "The stories have no gods in them"
+    - "The stories are too old"
+    - "The stories were picked to fit"
+  answer: 3
+  explanation: "Whoever leaves out the cases that do not fit will always find the pattern."
 
-- question: "The monomyth structure appears identically in all cultural myths."
+- question: "Campbell says that every hero story contains all 17 stages."
   type: true-false
   answer: false
-  explanation: "Campbell built the monomyth as a composite drawn from many stories, and few single myths contain every stage in order. Individual myths skip, reorder or expand stages, and critics argue the pattern fits some traditions much better than others."
+  explanation: "He says himself that many stories have only some of them, or have them in another order."
 
-- question: "The hero's return brings new knowledge or power that benefits the community."
+- question: "“Star Wars” was made with Campbell’s pattern in mind."
   type: true-false
   answer: true
-  explanation: "In the monomyth the adventure is complete only when the hero comes back and shares what was won, such as wisdom, healing or a gift, with the community. Campbell treats the return as the step that gives the private adventure public value."
+  explanation: "George Lucas has said so. That shows that the pattern is a useful plan; it does not show that old myths follow it."
 
-- question: "Explain how the monomyth pattern reveals what heroic narratives accomplish beyond entertainment."
+- question: "Name one hero whom the pattern does not cover well, and say why."
   type: short-answer
-  answer: "The monomyth is a template for transformation through ordeal. By mapping departure, trials, and return, Campbell reveals that hero narratives enact psychological and social growth. The hero departs ordinary, undergoes transformation through challenge, and returns changed. This pattern mirrors human experience of growth through difficulty. Heroes return to use new capacity for community benefit, showing transformation has external significance. This explains why hero stories move us—they enact meaningful transformation."
-  explanation: "The structural insight shows that recurring patterns have psychological and social functions."
+  answer: "Penelope, for example. She has tests, a plan and a victory, but she does not leave home and does not come back."
+  explanation: "A good answer names the missing part and does not stretch a word to fill it."
 ```
 
 ## Explainer
 
 
-Campbell's **monomyth** (hero's journey) identifies a recurring structural pattern in heroic narratives across cultures. The pattern includes: departure from ordinary life, crossing a threshold into danger, undergoing trials and transformation, gaining new knowledge or power, and returning to ordinary life to apply that capacity for community benefit.
+Joseph Campbell, an American teacher of literature, published “The Hero with a Thousand Faces” in 1949. He claimed that hero stories share one pattern. He called it the **monomyth**, “one story,” a word taken from the writer James Joyce. Campbell had read Carl Jung, who thought that people are born with such patterns.
 
-**The pattern recurs across mythologies despite cultural variation.** Norse, Greek, Hindu, Aboriginal traditions feature recognizable hero journeys. This recurrence suggests something meaningful about how narratives enact transformation.
+The pattern has three parts and 17 smaller stages: 5 in the first part, 6 in the second and 6 in the third. Those named here are only some of them. **Departure** holds the call, the refusal, the helper and the first threshold, or doorway. **Initiation** holds a road of tests, the hardest test and the prize. **Return** holds the flight home, the threshold again and the gift for all.
 
-**Refusal of the call establishes that transformation is difficult.** The hero initially resists, making acceptance a meaningful choice. This internal struggle parallels external ordeals.
+**A worked example** is Odysseus.
 
-**Trials and threshold guardians test and transform.** Challenges force growth. The hero emerges changed with new knowledge or wisdom, not merely physically successful.
+1. Departure: he leaves for Troy. The poem hardly tells it.
+2. Tests: he meets the Cyclops, Circe and the Sirens.
+3. Return: a whole half of the poem is about it.
+4. Gift for all: there is none. He comes home alone.
+5. Result: two parts fit well, one is thin, and one stage is missing.
 
-**Return integrates transformation into community.** The hero brings back what was gained—knowledge, healing, cultural benefit. This shows heroic transformation has social significance.
+Now take Penelope. She has tests, a plan and a victory. She has no departure and no return. So the pattern does not cover every hero.
 
-**The pattern reveals what hero narratives do.** They enact transformation through ordeal in ways that mirror human experience of growth through challenge. They address universal concerns about growth, challenge, and meaningful contribution.
+**Critics** raise three objections.
+
+The first is that the stories were picked. The folklorist Barre Toelken wrote that Campbell could build his pattern only by citing stories that fit. He left out equally good ones that did not.
+
+The second is that it is a man’s road. Women mostly appear as goddess, mother or temptress.
+
+The third is that the setting is lost. One critic called the result a soup of myths without local flavor.
+
+**What is left?** The pattern is a good tool for writers and a good question for readers. Who leaves? What is the test? Who comes back? The gaps are as interesting as the matches.
+
+Give the claim an owner. Write “Campbell claims,” not “all myths have.”

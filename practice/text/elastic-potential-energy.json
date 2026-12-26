@@ -41,6 +41,10 @@
   "takes-it-for-motion": {
    "means": "You may be thinking of what happens next.",
    "next": "Freeze the picture and ask whether anything is moving."
+  },
+  "overlooks-the-motion": {
+   "means": "You may have missed that it is moving right now.",
+   "next": "Freeze the picture and ask whether it is waiting or on its way."
   }
  },
  "tasks": {

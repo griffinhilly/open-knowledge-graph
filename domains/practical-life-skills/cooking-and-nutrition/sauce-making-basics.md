@@ -27,61 +27,96 @@ status: validated
 # Sauce Making Basics
 
 ## Core Idea
-Sauces concentrate and deliver flavor, transforming simple proteins and vegetables into complete dishes. The three fundamental sauce techniques are reduction (simmering a liquid to intensify flavor and thicken by evaporation), roux-based thickening (cooking flour in fat to create a starch-thickened base for gravies and béchamel), and emulsification (suspending fat in liquid, as in vinaigrettes and hollandaise). Pan sauces — built by deglazing fond (the browned bits stuck to a pan) with wine, stock, or acid — are the most practical everyday application, turning a weeknight chicken breast into a restaurant-quality meal.
+A sauce gives taste and keeps food moist. There are four ways to make it thick: starch swells, tiny drops are held apart, water leaves or crushed food fills it. Know the way, and you can repair it. Many good sauces are thin on purpose. Hot pans, hot fat and flames are a grown-up’s job, but you can shake cold sauces in a jar.
 
 ## How It's Best Learned
-After searing any protein, leave the fond in the pan and deglaze with a splash of wine or stock to make a simple pan sauce. Practice making a basic roux by cooking equal parts butter and flour, then whisking in milk for béchamel. Shake a jar of oil and vinegar to observe how emulsions form and break.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Name three sauces from home and say what makes each one thick.
+2. Shake oil and lemon juice in one jar. In another, add a little mustard too. Watch both for ten minutes.
+3. Write a repair list: too thick, too thin, too salty and lumpy.
+4. Plan one white sauce for 4 people and for 6.
+5. A grown-up cooks it, and you read out the steps from the table.
+6. Taste it from a clean spoon when it has cooled.
+
+Ask about allergies before the first spoon. If you are stuck, ask: what holds the water here?
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- Sauces require rare ingredients or advanced skills — a pan sauce uses only what is already in the pan plus a liquid and takes under five minutes.
-- A roux should be made quickly — rushing a roux can burn the flour, producing a bitter taste; low-to-medium heat with constant stirring is essential.
-- Lumpy sauces are ruined — most lumps can be whisked out vigorously or strained through a sieve to recover a smooth texture.
+- “Lumps come from too little heat.” They come from dry flour in hot liquid.
+- “A potato pulls the salt out.” It soaks up salty water. Only more of the rest helps.
+- “Thick means good.” Fish sauce with lime is thin and wonderful.
+- “If it splits, it is spoiled.” It has only come apart. Often a shake or a spoon of water brings it back.
+- “Sauce keeps for days on the stove.” Milk, egg and meat sauces stand for 2 hours at most. It is 1 hour if it is hotter than 90°F.
 
 ## Questions
 
 ```yaml
-- question: "After searing a chicken breast and building a pan sauce, you taste it and it's perfect. You continue reducing it for another two minutes and now it's too salty. What caused this?"
+- question: "Dry flour is thrown into hot gravy. What happens?"
   type: multiple-choice
   options:
-    - "The butter added at the end introduced excess salt from the dairy"
-    - "Reduction concentrates all dissolved compounds including salt, so a well-seasoned sauce will become over-seasoned if reduced further"
-    - "The fond released more salt as it continued to dissolve over time"
-    - "Reducing a sauce neutralizes its acid, which makes salt more perceptible"
+    - "it melts and vanishes"
+    - "it clumps with dry flour inside"
+    - "it sinks and stays raw as sand"
+    - "it turns the gravy to jelly"
   answer: 1
-  explanation: "Reduction works by evaporating water — flavor compounds, sugars, proteins, and salt all remain in solution but become more concentrated as volume decreases. A sauce that is perfectly seasoned before further reduction will taste over-salted after, because the same amount of salt is now distributed in less liquid. This is why you taste continuously and anticipate where the sauce is heading, adjusting before it arrives."
+  explanation: "The outside of each clump swells and closes. Water cannot get in any more. Mixed with cold water or fat first, the grains stay apart."
 
-- question: "A chef wants to make a thick béchamel. She uses the same amount of roux but doubles the liquid compared to a thinner sauce recipe. What will result?"
+- question: "Oil and vinegar part after a minute. What keeps them together for longer?"
   type: multiple-choice
   options:
-    - "Thicker — more liquid requires more starch to thicken it, increasing viscosity"
-    - "Thinner — the same amount of roux now has to thicken twice as much liquid"
-    - "The same — the roux-to-liquid ratio does not affect final thickness in a cooked sauce"
-    - "Lumpy — more liquid makes it impossible for the starch to hydrate evenly"
-  answer: 1
-  explanation: "The roux-to-liquid ratio determines final thickness because starch can only absorb so much liquid. A fixed amount of roux thickening twice the liquid will produce a thinner sauce — the starch is spread too thin to create the same viscosity. To achieve the original thick consistency with doubled liquid, you would need doubled roux."
+    - "a pinch of salt"
+    - "a longer rest"
+    - "a little mustard"
+    - "more vinegar"
+  answer: 2
+  explanation: "Mustard sits around the tiny drops of oil and keeps them from joining. Egg yolk does the same in mayonnaise."
 
-- question: "An emulsion achieves its thick, silky texture by driving off water through prolonged simmering, similar to a reduction."
+- question: "A sauce that simmers without a lid gets thicker and tastes stronger."
+  type: true-false
+  answer: true
+  explanation: "Water leaves as steam. The taste and the salt stay in less liquid."
+
+- question: "A potato takes the salt out of a sauce that is too salty."
   type: true-false
   answer: false
-  explanation: "An emulsion achieves its texture through a completely different mechanism: mechanical energy that suspends tiny fat droplets in a liquid base, held apart by emulsifiers (like egg yolk lecithin). No evaporation or heat reduction is required — in fact, emulsions like hollandaise are fragile and break under excess heat. Confusing emulsification with reduction is a fundamental conceptual error: they are separate techniques with opposite relationships to heat."
+  explanation: "It soaks up salty water, and the rest is as salty as before. More sauce without salt helps."
 
-- question: "A pan sauce requires special ingredients beyond what is left in the pan after cooking a protein."
-  type: true-false
-  answer: false
-  explanation: "The fond (browned bits stuck to the pan) plus a deglazing liquid (wine, stock, or even water) and a finishing fat are the only requirements. The fond concentrates all the flavor from searing; the liquid dissolves and lifts it; a quick reduction and butter finish create a sauce with restaurant-quality depth. No rare ingredients are needed — everything is already in the pan, and the whole process takes under five minutes."
-
-- question: "Why does whisking cold butter into a pan sauce off the heat — rather than adding it while the sauce is still boiling — produce a better result?"
+- question: "White sauce for 4 needs 2 spoons of flour and 1 cup of milk. How much for 6, and what do you do if it gets too thick?"
   type: short-answer
-  answer: "Adding cold butter off the heat creates a temporary emulsion: the butter melts slowly and its milk solids act as emulsifiers, suspending the butterfat in the liquid to create a glossy, rich, slightly thickened sauce. If you add butter to a boiling sauce, the emulsion breaks — the heat is too high for the fat droplets to remain suspended, and the butter separates into greasy puddles on the surface. The technique of finishing 'off the heat' exploits the temperature sensitivity of emulsions."
-  explanation: "This illustrates why emulsions are temperature-sensitive: the mechanical suspension of fat in liquid depends on keeping temperature within a range where emulsifiers can function. Excess heat disrupts the structure and causes the sauce to 'break' — a common error with hollandaise and butter-finished pan sauces."
+  answer: "3 spoons of flour and 1½ cups of milk. If it is too thick, a splash of milk goes in."
+  explanation: "Six is one and a half times four. Swollen starch only needs more water."
 ```
 
 ## Explainer
 
-You already know how to sear and sauté — applying dry heat to build a browned crust on proteins and vegetables. **Sauces** are the extension of that technique: they capture and concentrate the flavors that would otherwise stay behind in the pan, then deliver them as a coating or companion to the food on the plate. A great sauce does not just add flavor on top; it integrates the dish. The three fundamental techniques divide by how they achieve thickness and texture.
+A table holds four plates with four sauces: gravy, mayonnaise, teriyaki and hummus. All are thick, and each for another reason.
 
-A **reduction** thickens by evaporation: simmering a liquid — wine, stock, cream — drives off water and concentrates flavor compounds, sugars, and proteins until the liquid coats a spoon. No starch or added fat is needed; patience and controlled heat do the work. This is the simplest technique and the most directly connected to your sautéing skills, because pan juices and deglazing liquids are natural starting points for a reduction. A **roux**-based sauce uses starch: equal parts fat and flour cooked together form a paste that, when whisked into hot liquid, hydrates and swells to thicken it. Béchamel — the classic white sauce — is just a roux thinned with milk. Gravy is roux thinned with meat drippings and stock. The ratio of roux to liquid determines the final thickness. An **emulsion** uses neither evaporation nor starch but mechanical energy: whisking oil slowly into an acid base (vinaigrette) or into egg yolks (hollandaise) creates a stable suspension where fat droplets are held apart by emulsifiers. Emulsions are fragile — excess heat or agitation breaks them — but they produce rich, silky textures no other technique can replicate.
+There are four ways.
 
-The most immediately practical technique is the **pan sauce**, which synthesizes elements of all three. After searing any protein, leave the fond — the concentrated browned bits on the pan bottom — and add aromatics. Deglaze with wine or stock: the hot liquid dissolves the fond and picks up all its concentrated flavor. Reduce by half, add more stock, reduce again, then whisk in cold butter off the heat (a mini-emulsification that adds gloss and richness). The entire process takes under five minutes and transforms what would be discarded waste into a restaurant-quality result. This is the everyday application of sauce-making.
+Starch: tiny grains from flour or cornstarch swell in hot liquid. Gravy works like this.
 
-Ratios matter throughout because they determine texture and concentration. Too much liquid in a roux produces a thin, watery sauce; too little yields a starchy paste. The seasoning principle you already know — taste continuously and adjust — applies here in real time, because sauce flavor intensifies as it reduces and can quickly become over-salty or acidic if you are not monitoring it. A sauce that tastes right before reduction will often need adjusting after. Learning to anticipate where the sauce is heading — and adjusting before it arrives — is one of the core practiced skills that separates confident cooks from those who follow recipes passively.
+Emulsion: tiny drops are held apart in another liquid. In mayonnaise, egg yolk keeps drops of oil apart.
+
+Reduce: simmer without a lid and let water leave. Teriyaki gets thicker this way, and its sugar helps.
+
+Crushed food: ground chickpeas and sesame fill hummus, so it holds its shape.
+
+**One example.** A cook has a bad evening: the gravy is lumpy, thin and too salty. A grown-up pours it through a sieve to catch the lumps. Then stock without salt goes in, which spreads the salt. Last comes cornstarch stirred into cold water, which thickens it. Boiling the gravy down would make it saltier.
+
+For a white sauce for 4, take 2 spoons of flour and 1 cup of milk. For 6, take 3 spoons and 1½ cups.
+
+Each repair follows from the way. Lumps form when dry flour meets hot liquid. The outside of each clump swells and closes, so the middle stays dry. Mixing flour with cold water or fat first keeps the grains apart. A starch sauce that is too thick only needs a splash of liquid.
+
+A split sauce has only come apart. Often a shake or a spoon of water brings it back.
+
+A sauce that simmers gets saltier, since the water leaves and the salt stays. A potato will not help, because it soaks up salty water and leaves the rest as salty as before.
+
+Some sauces are thin on purpose, such as nuoc cham (a Vietnamese dipping sauce) or soy sauce with ginger.
+
+Cheese, yogurt and egg like gentle heat.
+
+Ask about allergies first: wheat, milk, egg, soy, sesame, nuts and mustard can all be in a sauce.
+
+A sauce may stand in the warm for 2 hours at most, 1 hour if it is hotter than 90°F.

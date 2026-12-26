@@ -1,0 +1,141 @@
+{
+ "title": "Vices and slips",
+ "intro": "You are learning what a vice is: a settled bad habit, not one bad act.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "It can feel bad without your seeing what exactly goes wrong.",
+   "next": "Ask: what does this person want, and what does the person fail to see?"
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new to you.",
+   "next": "Look the word up in the lesson and make an example of your own."
+  },
+  "one-slip-makes-a-vice": {
+   "means": "You may have passed over a word that shows how often.",
+   "next": "Look for a sign of time: always, each week, for years, or one day."
+  },
+  "trait-for-fault": {
+   "means": "A trait that is only different and a real fault can look alike.",
+   "next": "Ask: does it wrong somebody, and could the person be asked to change it?"
+  }
+ },
+ "tasks": {
+  "name-the-vice": {
+   "title": "Name the vice",
+   "about": "This checks whether you can name the vice that a habit shows."
+  },
+  "vice-slip-or-no-fault": {
+   "title": "Vice, slip or neither?",
+   "about": "This checks whether you can tell a vice from a slip and from a trait that is no fault."
+  },
+  "the-path-of-a-habit": {
+   "title": "The path of a habit",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The end of a made-up story:\n{e}",
+   "say": "Tell the story backward in four steps. How did it begin?\nMake each step so small that nobody would notice it.\nGive the person an excuse for each step.\nMark the step where turning would have been easiest.\nWrite what a friend could have said there, kindly.\nOne possible path:\n{x}",
+   "watch": [
+    {
+     "see": "If the first step is already terrible:",
+     "means": "Most habits begin with something small.",
+     "next": "Make it so small that you could understand it."
+    },
+    {
+     "see": "If no excuses turn up:",
+     "means": "Excuses are what lets a habit grow.",
+     "next": "Finish this sentence: “It does not matter, because ...”"
+    },
+    {
+     "see": "If your friend’s words sound like a sermon:",
+     "means": "Few people turn round for a sermon.",
+     "next": "Try one question instead."
+    },
+    {
+     "see": "If the story reminds you of somebody:",
+     "means": "Real names should stay out of it.",
+     "next": "Change the place and the age, and stay with the made-up person."
+    }
+   ],
+   "values": {
+    "Nobody in the village lends Aron anything any more.": "Nobody in the village lends Aron anything any more.",
+    "Whatever Selma tells, people first ask somebody else.": "Whatever Selma tells, people first ask somebody else.",
+    "At the club no new player ever stays longer than a month. The captain says that they are too soft.": "At the club no new player ever stays longer than a month. The captain says that they are too soft.",
+    "Mr. Kern has a full house and has had no guest for ten years.": "Mr. Kern has a full house and has had no guest for ten years.",
+    "one late return; “they do not need it anyway”; a broken rake that he hides; then he stops thinking about it": "One late return. “They do not need it anyway.” A broken rake that he hides. Then he stops thinking about it.",
+    "a story made a bit better; the laugh felt good; a second story; soon she no longer knows which one was true": "A story made a bit better. The laugh felt good. A second story. Soon she no longer knows which one was true.",
+    "he was shouted at himself; he shouts once, and it works; then each week; now he takes it for strength": "He was shouted at himself. He shouts once, and it works. Then each week. Now he takes it for strength.",
+    "one feast was too dear; next time he found a reason; saving felt safe; at last every knock was a bother": "One feast was too dear. Next time he found a reason. Saving felt safe. At last every knock was a bother."
+   }
+  },
+  "from-a-label-to-a-fact": {
+   "title": "From label to fact",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says about a made-up person:\n“{l}”",
+   "say": "What do we know from this? Very little.\nWrite what might have been seen or heard: an act, a time, a place.\nThen ask: how often? Did it wrong somebody? Could the person change it?\nWrite a fair sentence, for example:\n{x}\nIs it a vice, a slip or no fault at all, or can you not tell yet?",
+   "watch": [
+    {
+     "see": "If your sentence still holds a judging word:",
+     "means": "Words such as “rude” or “mean” hide what happened.",
+     "next": "Write what a camera would show."
+    },
+    {
+     "see": "If you find an excuse for everything:",
+     "means": "Fair does not mean blind.",
+     "next": "Ask who was wronged, and how often."
+    },
+    {
+     "see": "If you say that people never change:",
+     "means": "A habit was learned, and another can be learned.",
+     "next": "Add one small act that would be a first step."
+    }
+   ],
+   "values": {
+    "Tilda is a liar.": "Tilda is a liar.",
+    "Rob is lazy.": "Rob is lazy.",
+    "Kaya is cold.": "Kaya is cold.",
+    "Mr. Finch is greedy.": "Mr. Finch is greedy.",
+    "“On Monday Tilda said that she had paid, and she had not.” One act; we cannot tell yet": "“On Monday Tilda said that she had paid, and she had not.” That is one act, and we cannot tell yet.",
+    "“Rob has not finished the last three reports.” He may be tired or stuck; ask first": "“Rob has not finished the last three reports.” He may be tired or stuck, so ask first.",
+    "“Kaya did not say hello at the feast.” She may be shy; then it is no fault": "“Kaya did not say hello at the feast.” She may be shy, and then it is no fault.",
+    "“Mr. Finch has raised the rent four times this year and let nobody see the bills.” Again and again, and others pay; here the word may fit": "“Mr. Finch has raised the rent four times this year and let nobody see the bills.” It happens again and again, and others pay. Here the word may fit."
+   }
+  }
+ },
+ "lines": {
+  "name": "Which vice does this habit show? Tap one. Then tap the check mark.",
+  "name.why": "The habit in the text fits this word and none of the others.",
+  "name.p1": "He runs from every risk, also from risks worth taking.",
+  "name.p2": "Fear decides for her each time, although little is at stake.",
+  "name.p3": "He takes risks without measure, which misses courage on the other side.",
+  "name.p4": "She counts no danger as too great, not even for others.",
+  "name.p5": "He cannot let go of what he could easily spare.",
+  "name.p6": "She gives far too little, again and again.",
+  "name.p7": "He gives and spends without sense, which is too much of giving.",
+  "name.p8": "She uses up good things for nothing.",
+  "name.p9": "He lives for being admired.",
+  "name.p10": "Her own looks and effect come first in all she does.",
+  "name.p11": "He holds himself above everybody else.",
+  "name.p12": "She thinks that others have nothing to teach her.",
+  "name.p13": "Another’s good fortune feels to him like a loss.",
+  "name.p14": "She cannot bear that others have good things.",
+  "name.p15": "He says what pleases, for his own gain.",
+  "name.p16": "Her praise is a tool and not her opinion.",
+  "name.p17": "He makes himself bigger than he is, in words.",
+  "name.p18": "She adds to her deeds each time.",
+  "name.p19": "He leaves undone what is his to do, from comfort.",
+  "name.p20": "She lets others carry what she could do.",
+  "name.p21": "He wants to hurt, even at a cost to himself.",
+  "name.p22": "The other’s trouble is her only gain.",
+  "name.p23": "For him, enough is never enough.",
+  "name.p24": "She always wants more than her part.",
+  "name.p25": "He asks of others what he does not do himself.",
+  "name.p26": "Her words and her life do not match, and she knows it.",
+  "name.p27": "He trusts without looking, although trust needs good sense.",
+  "name.p28": "She takes everything as true, and others pay for it.",
+  "limit": "What does the text show? Tap one. Then tap the check mark.",
+  "limit.v": "The act comes again and again, wrongs somebody, and no longer bothers the person.",
+  "limit.s": "The act happens once, can be wrong and tells little about the person.",
+  "limit.n": "The trait is how somebody is, feels or learns, and wrongs nobody.",
+  "name.p29": "He takes much help and never gives thanks for it.",
+  "name.p30": "She treats gifts as if they were owed to her, and forgets the givers."
+ }
+}

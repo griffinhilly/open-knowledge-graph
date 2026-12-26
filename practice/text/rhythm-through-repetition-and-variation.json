@@ -1,0 +1,218 @@
+{
+ "title": "Regular, alternating, progressive",
+ "intro": "You are learning three kinds of visual rhythm. You find their rules and the one place that breaks a rule.",
+ "errors": {
+  "takes-turns-for-steps": {
+   "means": "This row goes up and down. You may have looked at the first two only.",
+   "next": "Ask: does it always go in one direction?"
+  },
+  "takes-steps-for-turns": {
+   "means": "These things change in one direction. You may have seen only that they differ.",
+   "next": "Ask: does anything come back?"
+  },
+  "hears-no-rule": {
+   "means": "There is a rule here. You may need to look at more of the row.",
+   "next": "Say the row aloud: one, gap of one, and so on."
+  },
+  "finds-a-rule-in-a-jumble": {
+   "means": "Two places that fit are not yet a rule.",
+   "next": "Test your rule on every place."
+  },
+  "takes-the-neighbor": {
+   "means": "One wrong term spoils two steps, so its neighbor can look guilty.",
+   "next": "Which one must change so that all the steps fit?"
+  },
+  "takes-the-largest": {
+   "means": "This one fits the rule. Its size or its place may have caught your eye.",
+   "next": "Check the step, not the size."
+  },
+  "sees-a-change-that-is-not-there": {
+   "means": "Every shape and every gap here is the same.",
+   "next": "Compare the first gap with the last one."
+  }
+ },
+ "tasks": {
+  "which-kind-of-rhythm": {
+   "title": "Which kind of rhythm?",
+   "about": "This checks that you can name the kind of rhythm in a row."
+  },
+  "which-one-breaks-the-rule": {
+   "title": "Which one breaks the rule?",
+   "about": "This checks that you can find the one term that breaks a rule of steps or turns."
+  },
+  "one-motif-three-rhythms": {
+   "title": "One motif, three rhythms",
+   "materials": "long strips of paper, pencil",
+   "setup": "Your motif is {m}. These strips are sketches for {d}.",
+   "say": "A motif is a small shape that you repeat. Make three strips: regular, alternating and progressive. In the progressive one, change {c} by steps. Tap or hum each strip. Then ask a partner to say what comes next at the end of each. Alone, cover the last third and draw it from the rule. Choose the strip for your purpose and say why. Then break it once, on purpose.",
+   "watch": [
+    {
+     "see": "If nobody can say what comes next:",
+     "means": "The rule is not yet clear.",
+     "next": "Repeat it once more, or make the steps even."
+    },
+    {
+     "see": "If the alternating strip has only one change:",
+     "means": "It has not yet taken turns.",
+     "next": "Go back and forth at least three times."
+    },
+    {
+     "see": "If the accent is lost:",
+     "means": "It is too small beside the other changes.",
+     "next": "Change a second feature at that place."
+    }
+   ]
+  },
+  "write-down-a-real-rhythm": {
+   "title": "Write down a real rhythm",
+   "materials": "paper, pencil",
+   "setup": "Find {o}.",
+   "say": "Draw the row as simple marks, at least eight. Put numbers for widths or gaps if you can estimate them, in your own units such as hands or steps. An example of a score: {h}. Say which kind it is, or that it has no fixed rule. Mark the places that break it. Read your score aloud or tap it for a partner, who guesses what you looked at. Alone, compare the score with the thing again tomorrow.",
+   "watch": [
+    {
+     "see": "If real gaps are uneven:",
+     "means": "Built and grown things rarely match exactly.",
+     "next": "Write what you see and say how close it is."
+    },
+    {
+     "see": "If two rhythms run at once:",
+     "means": "That is common on buildings.",
+     "next": "Write two lines, one for each."
+    },
+    {
+     "see": "If you cannot find a unit:",
+     "means": "Perhaps there is none.",
+     "next": "Call it free and describe what does come back."
+    }
+   ],
+   "safety": "Look from a safe place, never from the roadway."
+  }
+ },
+ "lines": {
+  "kind": "Each dot in the row is one step of empty space. Which rhythm is it?",
+  "kind.r": "Same shape, same gap.",
+  "kind.a": "Two shapes or two gaps take turns in a fixed order.",
+  "kind.p": "The gap changes in one direction, step by step.",
+  "kind.n": "Nothing stays, takes turns or changes steadily.",
+  "kind.w1": "One shape, and a gap of 2 each time.",
+  "kind.w2": "The shape stays; the gaps 1 and 3 take turns.",
+  "kind.w3": "Each gap is 1 wider than the one before.",
+  "kind.w4": "The gaps are 2, 4, 3, 4, 1: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w5": "One shape, and a gap of 2 each time.",
+  "kind.w6": "One circle, two triangles, again and again.",
+  "kind.w7": "Each gap is 2 wider than the one before.",
+  "kind.w8": "The gaps are 4, 2, 1, 2, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w9": "One shape, and a gap of 1 each time.",
+  "kind.w10": "Two squares and one star, again and again.",
+  "kind.w11": "Each gap is 1 narrower than the one before.",
+  "kind.w12": "The gaps are 2, 2, 3, 1, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w13": "One shape, and a gap of 2 each time.",
+  "kind.w14": "Square and triangle take turns.",
+  "kind.w15": "Each gap is 2 wider than the one before.",
+  "kind.w16": "The gaps are 2, 4, 5, 1, 5: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w17": "One shape, and a gap of 2 each time.",
+  "kind.w18": "Two stars and one circle, again and again.",
+  "kind.w19": "Each gap is half as wide as the one before.",
+  "kind.w20": "The gaps are 3, 5, 1, 5, 2: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w21": "One shape, and a gap of 4 each time.",
+  "kind.w22": "One star, two circles, again and again.",
+  "kind.w23": "Each gap is 2 wider than the one before.",
+  "kind.w24": "The gaps are 2, 2, 1, 3, 3: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w25": "One shape, and a gap of 4 each time.",
+  "kind.w26": "Triangle and square take turns.",
+  "kind.w27": "Each gap is 1 wider than the one before.",
+  "kind.w28": "The gaps are 1, 3, 2, 4, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w29": "One shape, and a gap of 3 each time.",
+  "kind.w30": "Two stars and one square, again and again.",
+  "kind.w31": "Each gap is 2 narrower than the one before.",
+  "kind.w32": "The gaps are 2, 3, 3, 5, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w33": "One shape, and a gap of 1 each time.",
+  "kind.w34": "Triangle and star take turns.",
+  "kind.w35": "Each gap is 1 narrower than the one before.",
+  "kind.w36": "The gaps are 5, 3, 2, 3, 1: they neither stay, nor take turns, nor go steadily one way.",
+  "kind.w37": "One shape, and a gap of 3 each time.",
+  "kind.w38": "The shape stays; the gaps 1 and 4 take turns.",
+  "kind.w39": "Each gap is twice as wide as the one before.",
+  "kind.w40": "The gaps are 4, 5, 3, 1, 4: they neither stay, nor take turns, nor go steadily one way.",
+  "break.i1": "All but one follow a rule. Which one breaks it?",
+  "break.i1.why": "The rule is: each one is 2 more than the last. In the second place there should be 5.",
+  "break.i2": "All but one follow a rule. Which one breaks it?",
+  "break.i2.why": "The rule is: each one is 3 less than the last. In the fifth place there should be 33.",
+  "break.i3": "All but one follow a rule. Which one breaks it?",
+  "break.i3.why": "The rule is: 14 and 7 take turns. In the sixth place there should be 7.",
+  "break.i4": "All but one follow a rule. Which one breaks it?",
+  "break.i4.why": "The rule is: 9, 2, 4 comes back. In the fourth place there should be 9.",
+  "break.i5": "All but one follow a rule. Which one breaks it?",
+  "break.i5.why": "The rule is: each one is 2 more than the last. In the third place there should be 12.",
+  "break.i6": "All but one follow a rule. Which one breaks it?",
+  "break.i6.why": "The rule is: each one is 6 less than the last. In the fifth place there should be 16.",
+  "break.i7": "All but one follow a rule. Which one breaks it?",
+  "break.i7.why": "The rule is: 14 and 11 take turns. In the fourth place there should be 11.",
+  "break.i8": "All but one follow a rule. Which one breaks it?",
+  "break.i8.why": "The rule is: 3, 9, 11 comes back. In the fourth place there should be 3.",
+  "break.i9": "All but one follow a rule. Which one breaks it?",
+  "break.i9.why": "The rule is: each one is 6 more than the last. In the second place there should be 7.",
+  "break.i10": "All but one follow a rule. Which one breaks it?",
+  "break.i10.why": "The rule is: each one is 2 less than the last. In the second place there should be 56.",
+  "break.i11": "All but one follow a rule. Which one breaks it?",
+  "break.i11.why": "The rule is: 11 and 14 take turns. In the fourth place there should be 14.",
+  "break.i12": "All but one follow a rule. Which one breaks it?",
+  "break.i12.why": "The rule is: 3, 3, 8 comes back. In the seventh place there should be 3.",
+  "break.i13": "All but one follow a rule. Which one breaks it?",
+  "break.i13.why": "The rule is: each one is 3 more than the last. In the fifth place there should be 14.",
+  "break.i14": "All but one follow a rule. Which one breaks it?",
+  "break.i14.why": "The rule is: each one is 2 less than the last. In the fifth place there should be 39.",
+  "break.i15": "All but one follow a rule. Which one breaks it?",
+  "break.i15.why": "The rule is: 12 and 6 take turns. In the third place there should be 12.",
+  "break.i16": "All but one follow a rule. Which one breaks it?",
+  "break.i16.why": "The rule is: 11, 5, 6 comes back. In the third place there should be 6.",
+  "break.i17": "All but one follow a rule. Which one breaks it?",
+  "break.i17.why": "The rule is: each one is 4 more than the last. In the second place there should be 5.",
+  "break.i18": "All but one follow a rule. Which one breaks it?",
+  "break.i18.why": "The rule is: each one is 5 less than the last. In the third place there should be 46.",
+  "break.i19": "All but one follow a rule. Which one breaks it?",
+  "break.i19.why": "The rule is: 7 and 14 take turns. In the second place there should be 14.",
+  "break.i20": "All but one follow a rule. Which one breaks it?",
+  "break.i20.why": "The rule is: 9, 9, 10 comes back. In the fourth place there should be 9.",
+  "break.i21": "All but one follow a rule. Which one breaks it?",
+  "break.i21.why": "The rule is: each one is 5 more than the last. In the third place there should be 19.",
+  "break.i22": "All but one follow a rule. Which one breaks it?",
+  "break.i22.why": "The rule is: each one is 2 less than the last. In the fifth place there should be 36.",
+  "break.i23": "All but one follow a rule. Which one breaks it?",
+  "break.i23.why": "The rule is: 9 and 5 take turns. In the fifth place there should be 9.",
+  "break.i24": "All but one follow a rule. Which one breaks it?",
+  "break.i24.why": "The rule is: 11, 11, 10 comes back. In the third place there should be 10.",
+  "break.i25": "All but one follow a rule. Which one breaks it?",
+  "break.i25.why": "The rule is: each one is 5 more than the last. In the third place there should be 12.",
+  "break.i26": "All but one follow a rule. Which one breaks it?",
+  "break.i26.why": "The rule is: each one is 4 less than the last. In the second place there should be 26.",
+  "break.i27": "All but one follow a rule. Which one breaks it?",
+  "break.i27.why": "The rule is: 10 and 4 take turns. In the first place there should be 10.",
+  "break.i28": "All but one follow a rule. Which one breaks it?",
+  "break.i28.why": "The rule is: 5, 5, 6 comes back. In the ninth place there should be 6.",
+  "break.i29": "All but one follow a rule. Which one breaks it?",
+  "break.i29.why": "The rule is: each one is 2 more than the last. In the second place there should be 6.",
+  "break.i30": "All but one follow a rule. Which one breaks it?",
+  "break.i30.why": "The rule is: each one is 5 less than the last. In the second place there should be 30.",
+  "break.i31": "All but one follow a rule. Which one breaks it?",
+  "break.i31.why": "The rule is: 4 and 11 take turns. In the sixth place there should be 11.",
+  "break.i32": "All but one follow a rule. Which one breaks it?",
+  "break.i32.why": "The rule is: 6, 6, 10 comes back. In the first place there should be 6.",
+  "break.i33": "All but one follow a rule. Which one breaks it?",
+  "break.i33.why": "The rule is: each one is 4 more than the last. In the second place there should be 6.",
+  "break.i34": "All but one follow a rule. Which one breaks it?",
+  "break.i34.why": "The rule is: each one is 3 less than the last. In the fourth place there should be 39.",
+  "break.i35": "All but one follow a rule. Which one breaks it?",
+  "break.i35.why": "The rule is: 9 and 3 take turns. In the fifth place there should be 9.",
+  "break.i36": "All but one follow a rule. Which one breaks it?",
+  "break.i36.why": "The rule is: 11, 10, 5 comes back. In the ninth place there should be 5.",
+  "break.i37": "All but one follow a rule. Which one breaks it?",
+  "break.i37.why": "The rule is: each one is 3 more than the last. In the fourth place there should be 12.",
+  "break.i38": "All but one follow a rule. Which one breaks it?",
+  "break.i38.why": "The rule is: each one is 3 less than the last. In the third place there should be 39.",
+  "break.i39": "All but one follow a rule. Which one breaks it?",
+  "break.i39.why": "The rule is: 5 and 6 take turns. In the second place there should be 6.",
+  "break.i40": "All but one follow a rule. Which one breaks it?",
+  "break.i40.why": "The rule is: 3, 3, 9 comes back. In the fifth place there should be 3."
+ }
+}

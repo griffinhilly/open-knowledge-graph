@@ -1,0 +1,121 @@
+{
+ "title": "Rules for everybody?",
+ "intro": "You are learning to ask whom a moral rule holds for: all people, or only a group.",
+ "errors": {
+  "report-for-verdict": {
+   "means": "To say what people think and to say what is right can sound alike.",
+   "next": "Ask: could a traveler write this down without having an opinion?"
+  },
+  "group-for-all": {
+   "means": "A word such as “everywhere” or “among us” can slip past.",
+   "next": "Ask: would the speaker say it about people far away too?"
+  },
+  "custom-for-value": {
+   "means": "You may be stopping at what people do.",
+   "next": "Ask what each side wants to reach or to avoid."
+  },
+  "fact-for-circumstance": {
+   "means": "You may see that something differs, and not yet what.",
+   "next": "Ask: do they live differently, or do they think that the world is different?"
+  }
+ },
+ "tasks": {
+  "for-whom-does-it-hold": {
+   "title": "For whom?",
+   "about": "This checks whether you can tell a claim for all, a claim for a group and a report apart."
+  },
+  "why-do-the-customs-differ": {
+   "title": "Why do they differ?",
+   "about": "This checks whether you can find out why two customs differ."
+  },
+  "a-rule-for-everybody": {
+   "title": "A rule for everybody",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says that this holds for all people, everywhere:\n“{p}”",
+   "say": "Say what speaks for it. Whom does it protect?\nThen try to break it with a place, a time or a case where it seems wrong. Some thoughts:\n{x}\nMend it in twenty words or fewer, and test it again.\nIs it not for all, or was it only said badly?\nWhat would you ask somebody from a place you know little about?",
+   "watch": [
+    {
+     "see": "If you broke the rule with one odd case:",
+     "means": "The case may hit the wording and not the idea.",
+     "next": "Say what the rule was meant to protect."
+    },
+    {
+     "see": "If your mended rule has five exceptions:",
+     "means": "Then the idea behind it is not found yet.",
+     "next": "Look for one sentence from which the exceptions follow."
+    },
+    {
+     "see": "If you believe that no rule holds for all:",
+     "means": "Relativists think so.",
+     "next": "Try to find a land in which betraying a friend for fun would be right."
+    },
+    {
+     "see": "If you believe that it holds for all as it stands:",
+     "means": "Universalists may think so.",
+     "next": "Ask what somebody who breaks it for a good reason would say."
+    }
+   ],
+   "values": {
+    "Always tell the truth.": "Always tell the truth.",
+    "Do not do to others what you do not want done to you.": "Do not do to others what you do not want done to you.",
+    "Guests come first.": "Guests come first.",
+    "Respect the old.": "Respect the old.",
+    "a surprise party, a joke, a secret that belongs to a friend; perhaps: “do not deceive people who rely on you”": "A surprise party, a joke, a secret that belongs to a friend. Perhaps better: “Do not deceive people who rely on you.”",
+    "somebody who loves being teased; perhaps: what you would not want if you were they": "Somebody who loves being teased. Perhaps better: “what you would not want if you were in their place”.",
+    "the guest wants the last medicine of the house; perhaps: a guest must not come to harm under your roof": "The guest wants the last medicine of the house. Perhaps better: “A guest must not come to harm under your roof.”",
+    "an old man who gives cruel orders; perhaps: respect everybody, and thank those who came before": "An old man who gives cruel orders. Perhaps better: “Respect everybody, and thank those who came before.”"
+   }
+  },
+  "customs-differ-so-what": {
+   "title": "Customs differ, so?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody concludes:\n“{c}”",
+   "say": "Write the reason and the conclusion, which is what is said to follow, on two lines.\nWhat would a universalist say about the step? What would a relativist say? Both may find fault. Some thoughts:\n{x}\nWrite the best argument you can for the same conclusion.\nThen write the best one against it.",
+   "watch": [
+    {
+     "see": "If you defend only the side that you like:",
+     "means": "The task is about the step, not the side.",
+     "next": "Find the fault first, whatever you think of the ending."
+    },
+    {
+     "see": "If you say that relativists allow everything:",
+     "means": "They hold that the rules of a group do bind its members.",
+     "next": "Say it so that a relativist would nod."
+    },
+    {
+     "see": "If you say that universalists want to rule others:",
+     "means": "One can hold a principle for all and still listen and not interfere.",
+     "next": "Say it so that a universalist would nod."
+    },
+    {
+     "see": "If both best arguments look good:",
+     "means": "The debate is thousands of years old.",
+     "next": "Write what each side still owes the other."
+    }
+   ],
+   "values": {
+    "Customs differ from land to land. So nothing is right for all.": "Customs differ from land to land. So nothing is right for all.",
+    "All peoples forbid theft in some form. So it is wrong for all.": "All peoples forbid theft in some form. So it is wrong for all.",
+    "Right and wrong depend on the culture. So nobody may ever judge or interfere.": "Right and wrong depend on the culture. So nobody may ever judge or interfere.",
+    "Our people used to do it. Today we call it wrong. So we have become better.": "Our people used to do it. Today we call it wrong. So we have become better.",
+    "views about medicine differ too; a relativist needs more: for example, that there is no way at all to settle the dispute": "Views about medicine differ too. A relativist needs more, for example that there is no way at all to settle the dispute.",
+    "all could be mistaken, or have the same need for order; a universalist needs more: a reason that holds for each person": "All could be mistaken, or have the same need for order. A universalist needs more: a reason that holds for each person.",
+    "“nobody may ever” is a rule for all cultures; what if a culture finds interfering right?": "“Nobody may ever” is a rule for all cultures. What if a culture finds interfering right?",
+    "a relativist asks: better by which measure? a universalist has one and must say how we know it": "A relativist asks: better by which measure? A universalist has one, and must say how we know it."
+   }
+  }
+ },
+ "lines": {
+  "scope": "What does the speaker say? Tap one. Then tap the check mark.",
+  "scope.u": "The speaker makes a moral claim and lets no border limit it.",
+  "scope.r": "The speaker says that right and wrong depend on the group.",
+  "scope.d": "The speaker tells what people do or think, and judges nothing.",
+  "below": "Two groups act differently. What differs underneath? Tap one. Then tap the check mark.",
+  "below.s": "Both want the same, and their situation asks for another way.",
+  "below.b": "Both care about the same thing and disagree about what is so or will happen.",
+  "below.v": "Both know the same facts and put different things first."
+ },
+ "words": {
+  "Herodotus tells of a people who burned their dead and of another that was shocked by it.": "An old story tells of one people shocked that another burned its dead."
+ }
+}

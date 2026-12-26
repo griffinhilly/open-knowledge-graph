@@ -1,0 +1,187 @@
+{
+ "title": "Pasta water and sauce",
+ "intro": "You are learning what makes pasta water cloudy and when a splash of it helps a sauce.",
+ "errors": {
+  "thinks-oil-helps": {
+   "means": "Oil is often said to stop sticking.",
+   "next": "Ask yourself: does a slippery noodle hold sauce?"
+  },
+  "sees-only-water": {
+   "means": "The water may look dirty, so its use is hard to see.",
+   "next": "Ask yourself: what makes it cloudy?"
+  },
+  "does-not-fit-the-sauce": {
+   "means": "A good trick can feel right for every sauce.",
+   "next": "Ask yourself: is this sauce too thick, split or already thin?"
+  },
+  "hands-in-the-steam": {
+   "means": "Dipping takes only seconds, so the steam is easy to forget.",
+   "next": "Write a grown-up’s name beside every step with hot water."
+  },
+  "counts-wrong": {
+   "means": "Three amounts change at once.",
+   "next": "Write one line for each amount."
+  },
+  "salt-forgotten": {
+   "means": "Starch would help here, but the salt comes along with it.",
+   "next": "Ask yourself: how salty are the water and the sauce already?"
+  }
+ },
+ "tasks": {
+  "add-some-or-not": {
+   "title": "Add some or not?",
+   "about": "This checks that you can decide whether a sauce needs pasta water."
+  },
+  "noodle-lab": {
+   "title": "Noodle lab",
+   "about": "This checks that you can explain cloudy water and work out amounts."
+  },
+  "cold-starch-test": {
+   "title": "Cold starch test",
+   "materials": "Two small plastic jars with tight lids, tap water, oil, a teaspoon, a clock and one extra from the card",
+   "setup": "The extra:\n{mix}\nIn jar one, put 6 teaspoons of cold tap water and 1 of oil.\nIn jar two, put the same, with the extra. Pasta or potato water takes the place of the tap water.",
+   "say": "Say what you expect.\nShake both for 20 seconds.\nDraw them after 1 and after 5 minutes.\nWrite one sentence with “starch” and “drops” in it.\nCompare with this answer:\n{why}\nPour it all away afterward. Nobody drinks it.",
+   "watch": [
+    {
+     "see": "If both jars look the same:",
+     "means": "That is a result too.",
+     "next": "Write it down and ask what was different in a hot pan."
+    },
+    {
+     "see": "If you wrote what you expected before you shook:",
+     "means": "You can be surprised honestly.",
+     "next": "Say what surprised you."
+    },
+    {
+     "see": "If the oil in jar two stays in small drops:",
+     "means": "Something holds them apart.",
+     "next": "Name it and find it in a real sauce."
+    },
+    {
+     "see": "If you want hot water for the test:",
+     "means": "Hot water is a grown-up’s job.",
+     "next": "Stay with the cooled one."
+    }
+   ],
+   "safety": "Cold water only: no stove, no kettle, no blade. Wipe oil from the floor at once.",
+   "values": {
+    "cornstarch, a quarter teaspoon": "Cornstarch, a quarter teaspoon.",
+    "starch thickens hot water, but in cold water it sinks; the oil rises: cold starch hardly helps, so the heat of cooking matters": "Starch thickens hot water, but in cold water it sinks.\nThe oil rises: cold starch hardly helps, so the heat of cooking matters.",
+    "cooled water from a pasta pot, kept in the cold since yesterday": "Cooled water from a pasta pot, kept in the cold since yesterday.",
+    "cooked starch is spread in it: the oil stays cloudy for longer than in plain water": "Cooked starch is spread in it: the oil stays cloudy for longer than in plain water.",
+    "cooled water in which potatoes were boiled": "Cooled water in which potatoes were boiled.",
+    "potatoes give starch too: compare it with plain water": "Potatoes give starch too: compare it with plain water.",
+    "a little mashed potato, cooked and cooled": "A little mashed potato, cooked and cooled.",
+    "cooked starch and bits hold the oil in place best": "Cooked starch and bits hold the oil in place best."
+   }
+  },
+  "who-does-what": {
+   "title": "Who does what",
+   "materials": "Paper, a pencil and colors",
+   "setup": "Dinner:\n{dish}",
+   "say": "Write the plan with minutes.\nUse one color for the grown-up’s steps: hot water, draining and pan.\nUse another for yours: timing, calling out, table and cheese that is grated already.\nWhere does the splash come in?\nCompare with this answer:\n{key}\nRead it aloud as if it were happening.",
+   "watch": [
+    {
+     "see": "If your color stands beside the pot:",
+     "means": "Boiling water and steam burn at once.",
+     "next": "Move that step to the grown-up."
+    },
+    {
+     "see": "If nobody keeps the water:",
+     "means": "Most cooks remember it too late.",
+     "next": "Give yourself the job of calling it out."
+    },
+    {
+     "see": "If your plan has a call one minute before the end:",
+     "means": "The cook can rely on you.",
+     "next": "Try it at the next pasta dinner, from the table."
+    },
+    {
+     "see": "If all the water goes in at once:",
+     "means": "The sauce may turn to soup.",
+     "next": "Write splash by splash."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "spaghetti with garlic, oil and chili for 4; the box says 10 minutes": "Spaghetti with garlic, oil and chili for 4.\nThe box says 10 minutes.",
+    "keep a mug of water at minute 9; drain; mix with the oil and a splash for a minute": "Keep a mug of water at minute 9.\nDrain.\nMix with the oil and a splash for a minute.",
+    "linguine with pesto for 6; the box says 9 minutes": "Linguine with pesto for 6.\nThe box says 9 minutes.",
+    "keep a mug at minute 8; pesto needs no heat: mix it off the burner with a splash": "Keep a mug at minute 8.\nPesto needs no heat: mix it off the burner with a splash.",
+    "macaroni with cheese for 5; the box says 8 minutes": "Macaroni with cheese for 5.\nThe box says 8 minutes.",
+    "keep a mug at minute 7; pan off the heat, cheese in, splash by splash": "Keep a mug at minute 7.\nPan off the heat, cheese in, splash by splash.",
+    "penne with lentil sauce for 8; the box says 12 minutes": "Penne with lentil sauce for 8.\nThe box says 12 minutes.",
+    "keep a mug at minute 11; loosen the sauce with a splash, then mix": "Keep a mug at minute 11.\nLoosen the sauce with a splash, then mix."
+   }
+  }
+ },
+ "lines": {
+  "add": "Would a splash of the cloudy pasta water help here? Tap one. Then tap the check mark.",
+  "add.y": "The sauce is too thick, too dry or its fat runs apart; starchy water loosens and binds.",
+  "add.n": "The sauce is thin already, or it has to stay cold, crisp or without wheat.",
+  "add.c": "The starch would be welcome; the salt would not, so plain hot water or stock is better.",
+  "add.w1": "Starch helps the oil to hang on in small drops.",
+  "add.w2": "A splash, off the heat, makes it creamy.",
+  "add.w3": "Water from wheat pasta carries wheat; the guest’s food gets its own pot.",
+  "noo.i1": "What makes it so? Tap one. Then tap the check mark.",
+  "noo.i1.why": "Grains of starch come off the noodles into the water.",
+  "noo.i2": "Whose water is cloudier? Tap one. Then tap the check mark.",
+  "noo.i2.why": "The same starch sits in half the water.",
+  "noo.i3": "Where does the oil go? Tap one. Then tap the check mark.",
+  "noo.i3.why": "And when the pasta is drained it coats the noodles, so sauce slips off.",
+  "noo.i4": "What helps? Tap one. Then tap the check mark.",
+  "noo.i4.why": "Starch is sticky at the start; the cook stirs with a long spoon.",
+  "noo.i5": "Why? Tap one. Then tap the check mark.",
+  "noo.i5.why": "Rinsing is right for cold noodle dishes, not for sauce.",
+  "noo.i6": "Is that wrong? Tap one. Then tap the check mark.",
+  "noo.i6.why": "Without the starch they stay loose and do not clump.",
+  "noo.i7": "How is it done safely? Tap one. Then tap the check mark.",
+  "noo.i7.why": "Water at 212°F (100°C) and its steam burn at once; you keep away and remind them.",
+  "noo.i8": "What is second best? Tap one. Then tap the check mark.",
+  "noo.i8.why": "It loosens, though it does not bind as well; a pinch of cornstarch can help.",
+  "noo.i9": "How much is kept for 10? Tap one. Then tap the check mark.",
+  "noo.i9.why": "10 ÷ 4 = 2½, and 2½ × ½ = 1¼.",
+  "noo.i10": "What now? Tap one. Then tap the check mark.",
+  "noo.i10.why": "Water leaves as steam; next time it goes in by the spoon.",
+  "noo.i11": "What is a counterexample? Tap one. Then tap the check mark.",
+  "noo.i11.why": "There is water enough.",
+  "noo.i12": "Why? Tap one. Then tap the check mark.",
+  "noo.i12.why": "It takes up sauce while it finishes.",
+  "noo.i13": "Which change helps most? Tap one. Then tap the check mark.",
+  "noo.i13.why": "Too much heat makes cheese clump; starch helps to keep it smooth.",
+  "noo.i14": "What does that show? Tap one. Then tap the check mark.",
+  "noo.i14.why": "Rice, potato, corn and bean noodles carry starch as well.",
+  "noo.i15": "How many pounds? Tap one. Then tap the check mark.",
+  "noo.i15.why": "20 ÷ 5 = 4; people who want more or less can say so.",
+  "noo.i16": "And for 6 quarts? Tap one. Then tap the check mark.",
+  "noo.i16.why": "6 is one and a half times 4.",
+  "noo.i17": "What works better? Tap one. Then tap the check mark.",
+  "noo.i17.why": "Foam comes from starch; space and less heat help.",
+  "noo.i18": "Is that a good idea? Tap one. Then tap the check mark.",
+  "noo.i18.why": "Starchy water is food for germs. It may stay in the warm 2 hours at most, 1 hour if it is hotter than 90°F.",
+  "noo.i19": "What did the second cook do? Tap one. Then tap the check mark.",
+  "noo.i19.why": "Starch, heat and stirring bring water and fat together.",
+  "noo.i20": "What keeps them from becoming one block? Tap one. Then tap the check mark.",
+  "noo.i20.why": "Here a slippery noodle is wanted. They go into the cold within 2 hours, 1 hour if it is hotter than 90°F.",
+  "noo.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "noo.i21.why": "For someone with celiac disease a new pot and a clean colander are needed.",
+  "noo.i22": "What is the easiest fix? Tap one. Then tap the check mark.",
+  "noo.i22.why": "A splash loosens it again when the pasta is done.",
+  "noo.i23": "What do you expect? Tap one. Then tap the check mark.",
+  "noo.i23.why": "The starch stays when the water is gone; let the water get cold first.",
+  "noo.i24": "What is that water good for? Tap one. Then tap the check mark.",
+  "noo.i24.why": "Some cooks do it on purpose, and then they salt less.",
+  "noo.i25": "How much is kept? Tap one. Then tap the check mark.",
+  "noo.i25.why": "¾ ÷ 6 = ⅛ for each person, and 8 × ⅛ = 1.",
+  "noo.i26": "What was missing? Tap one. Then tap the check mark.",
+  "noo.i26.why": "Starch thickens hot water and slows the drops down. So they do not join so soon.",
+  "noo.i27": "What loosens it? Tap one. Then tap the check mark.",
+  "noo.i27.why": "Starch would help, but the salt would spoil the sauce.",
+  "noo.i28": "Where is the right place for the helper? Tap one. Then tap the check mark.",
+  "noo.i28.why": "Boiling water and a cloud of steam come out at once. 3 feet (1 meter) is the least.",
+  "noo.i29": "What can be learned from that? Tap one. Then tap the check mark.",
+  "noo.i29.why": "Beans and lentils hold starch. Some of it goes into the water.",
+  "noo.i30": "What brings both together? Tap one. Then tap the check mark.",
+  "noo.i30.why": "Warmth makes the sauce soft, and the splash lets it spread over the noodles."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "title": "Pacing over pages and rooms",
+ "intro": "You are learning to plan a rhythm over pages, panels, screens or rooms. You also learn who decides how long each one is seen.",
+ "errors": {
+  "misses-the-direction": {
+   "means": "The numbers move one way. You may be comparing neighbors only.",
+   "next": "Compare the first, the middle and the last."
+  },
+  "misses-the-one-break": {
+   "means": "One part differs a lot. Small ups and downs may have hidden it.",
+   "next": "Which number would you circle?"
+  },
+  "sees-an-event-in-small-changes": {
+   "means": "These changes are small. Not every number says something.",
+   "next": "Ask: is the difference large beside the others?"
+  },
+  "misses-the-turns": {
+   "means": "Two kinds take turns here. You may have stopped at the first drop.",
+   "next": "Read every second number."
+  },
+  "gives-the-clock-to-the-maker": {
+   "means": "A plan can feel like a command, but here the maker does not set the time.",
+   "next": "Can the viewer stop, go back or skip?"
+  },
+  "gives-the-clock-to-the-viewer": {
+   "means": "This work runs by itself as it is shown here.",
+   "next": "Read again how it is shown."
+  },
+  "forgets-the-live-person": {
+   "means": "Somebody else sets the time here, at this very moment.",
+   "next": "Ask: who could slow down or wait right now?"
+  }
+ },
+ "tasks": {
+  "read-the-plan": {
+   "title": "Read the plan",
+   "about": "This checks that you can name a pacing plan from the number of things on each part."
+  },
+  "who-holds-the-clock": {
+   "title": "Who holds the clock?",
+   "about": "This checks that you can say who decides how long each part is seen."
+  },
+  "one-story-two-paces": {
+   "title": "One story, two paces",
+   "materials": "two sheets folded into eight boxes each, pencil",
+   "setup": "Story: {t}. The moment to stretch: {p}.",
+   "say": "On sheet one, give every box about the same amount. On sheet two, build the same story with a slower part at the chosen moment: several quiet boxes, or one large one with almost nothing in it. Stick figures are enough. Give each sheet to a partner and watch where they stop, without saying anything. Alone, read each the next day. Say what the second sheet gained and what it cost.",
+   "watch": [
+    {
+     "see": "If both sheets take the same time:",
+     "means": "The reader sets the time, and yours is only an invitation.",
+     "next": "Make the change bigger and try again."
+    },
+    {
+     "see": "If the empty box confuses:",
+     "means": "It may look unfinished.",
+     "next": "Keep one small sign of the place in it."
+    },
+    {
+     "see": "If the story no longer fits in eight boxes:",
+     "means": "Slow parts use room.",
+     "next": "Cut something that the reader can guess."
+    }
+   ]
+  },
+  "measure-do-not-guess": {
+   "title": "Time it, do not guess",
+   "materials": "two pages you may look at, a timer, a partner or yourself",
+   "setup": "Compare {a} with {b}.",
+   "say": "Guess first: which one is looked at longer? Write it down. Time how long your partner looks before turning away, without hurrying them. Then ask how many things they can name from each. Alone, time yourself on two pages you have not seen. One person and two pages are a small test. Say what you found in one careful sentence, starting “This time …”. What would you do to test it better?",
+   "watch": [
+    {
+     "see": "If your guess was wrong:",
+     "means": "That is why one measures.",
+     "next": "Say what you had assumed."
+    },
+    {
+     "see": "If the times are almost equal:",
+     "means": "This test shows no clear difference.",
+     "next": "Do not call one faster."
+    },
+    {
+     "see": "If the partner knows your guess:",
+     "means": "They may look longer to please you.",
+     "next": "Try another person and tell nothing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "shape": "How much stands on each of eight parts? Which plan is it?",
+  "shape.s": "The amounts hardly change.",
+  "shape.b": "The amounts go in one direction.",
+  "shape.p": "One part is nearly empty, the others are full.",
+  "shape.t": "Full and nearly empty come one after the other.",
+  "shape.w1": "All numbers lie between 11 and 12. No part stands apart.",
+  "shape.w2": "From 3 to 15, each number is larger than the one before.",
+  "shape.w3": "The fourth has only 2; all others have 11 or more.",
+  "shape.w4": "Full and nearly empty take turns, every time.",
+  "shape.w5": "All numbers lie between 5 and 6. No part stands apart.",
+  "shape.w6": "From 15 to 1, each number is smaller than the one before.",
+  "shape.w7": "The third has only 1; all others have 6 or more.",
+  "shape.w8": "Full and nearly empty take turns, every time.",
+  "shape.w9": "All numbers lie between 4 and 6. No part stands apart.",
+  "shape.w10": "From 1 to 12, each number is larger than the one before.",
+  "shape.w11": "The sixth has only 1; all others have 7 or more.",
+  "shape.w12": "Full and nearly empty take turns, every time.",
+  "shape.w13": "All numbers lie between 8 and 10. No part stands apart.",
+  "shape.w14": "From 2 to 17, each number is larger than the one before.",
+  "shape.w15": "The seventh has only 1; all others have 8 or more.",
+  "shape.w16": "Full and nearly empty take turns, every time.",
+  "shape.w17": "All numbers lie between 11 and 13. No part stands apart.",
+  "shape.w18": "From 16 to 3, each number is smaller than the one before.",
+  "shape.w19": "The seventh has only 1; all others have 11 or more.",
+  "shape.w20": "Full and nearly empty take turns, every time.",
+  "shape.w21": "All numbers lie between 10 and 12. No part stands apart.",
+  "shape.w22": "From 17 to 2, each number is smaller than the one before.",
+  "shape.w23": "The sixth has only 1; all others have 10 or more.",
+  "shape.w24": "Full and nearly empty take turns, every time.",
+  "shape.w25": "All numbers lie between 5 and 7. No part stands apart.",
+  "shape.w26": "From 20 to 3, each number is smaller than the one before.",
+  "shape.w27": "The sixth has only 1; all others have 5 or more.",
+  "shape.w28": "Full and nearly empty take turns, every time.",
+  "shape.w29": "All numbers lie between 5 and 6. No part stands apart.",
+  "shape.w30": "From 13 to 3, each number is smaller than the one before.",
+  "shape.w31": "The seventh has only 1; all others have 6 or more.",
+  "shape.w32": "Full and nearly empty take turns, every time.",
+  "shape.w33": "All numbers lie between 4 and 6. No part stands apart.",
+  "shape.w34": "From 3 to 16, each number is larger than the one before.",
+  "shape.w35": "The seventh has only 1; all others have 7 or more.",
+  "shape.w36": "Full and nearly empty take turns, every time.",
+  "shape.w37": "All numbers lie between 9 and 11. No part stands apart.",
+  "shape.w38": "From 1 to 12, each number is larger than the one before.",
+  "shape.w39": "The fourth has only 1; all others have 10 or more.",
+  "shape.w40": "Full and nearly empty take turns, every time.",
+  "clock": "Who decides how long each part is seen, if the thing is used as described?",
+  "clock.m": "It runs at its own speed, and here nobody can stop it.",
+  "clock.v": "The viewer can stay, go back or skip at any moment.",
+  "clock.o": "A third person sets the time while it happens.",
+  "clock.w2": "The painter chose what comes next, but your hands set the time.",
+  "clock.w10": "The gardener set the order of the views. How long you stand is up to you.",
+  "clock.w22": "You may look away, but you cannot hold the names still.",
+  "clock.w24": "The reader aloud turns the page."
+ }
+}

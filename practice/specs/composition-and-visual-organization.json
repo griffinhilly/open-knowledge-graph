@@ -1,0 +1,828 @@
+{
+ "topic": "composition-and-visual-organization",
+ "learner": "self",
+ "understand": {
+  "what": "composition: how the parts are arranged inside the frame",
+  "choices": "five choices that can be told apart: frame (what is in, what is cut off), place, size, overlap (what is in front), turn",
+  "news": "the same parts, arranged in another way, can tell something else: who is near whom, who is large, who is cut off",
+  "test": "change one choice and ask what the picture says now; that shows what the choice did",
+  "thirds": "cutting the frame into thirds is a helper for trying places off the middle; it is not a law, and the middle is no mistake",
+  "studies": "viewers of paintings found the main places, but in different orders"
+ },
+ "can": {
+  "chc": {
+   "claim": "recognize",
+   "does": "names the one choice that was changed"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "says what an arrangement tells and what it does not"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "arranges the same parts for three different messages"
+  },
+  "frame": {
+   "claim": "transfer",
+   "does": "finds three pictures in one by moving the frame"
+  }
+ },
+ "errors": {
+  "names-another-choice": {
+   "looks": "names another choice than the one that was changed",
+   "suggests": "two choices often change together",
+   "next": "lay the two pictures side by side: what is the same?"
+  },
+  "wrong-frame": {
+   "looks": "mixes cutting the frame with changing the size",
+   "suggests": "a tight frame makes a thing look larger",
+   "next": "has the thing changed, or the edge around it?"
+  },
+  "rule-as-law": {
+   "looks": "takes a helper such as thirds for a law",
+   "suggests": "it is taught early and works often",
+   "next": "find one picture with its main thing in the middle"
+  },
+  "taste-as-reason": {
+   "looks": "gives liking as a reason",
+   "suggests": "may not have asked what the picture has to say",
+   "next": "say: it shows that ..., because ..."
+  },
+  "mixes-parts-and-arrangement": {
+   "looks": "takes what is shown for how it is arranged",
+   "suggests": "the things are noticed first",
+   "next": "would it still be true if the parts were moved?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-choice-was-changed",
+   "can": "chc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "chc",
+    "groups": {
+     "f": "the frame",
+     "p": "the place",
+     "s": "the size",
+     "o": "what is in front"
+    },
+    "items": [
+     {
+      "t": "Now the picture ends at the boy’s shoulders; before, one saw his feet.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "The photo is trimmed on the left, and the second runner is gone.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "There is a strip of sky more above the same roofs.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "The right side of the picture was trimmed, and now the edge cuts the bicycle in half.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "The upright picture became a level one: the same tree, with more field at both sides.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "We see the whole table; before, only the end with the bread.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "The crowd behind the singer is gone, since the edge now runs close to her.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "Below, the river has come into view.",
+      "g": "f",
+      "e": {
+       "p": "wrong-frame",
+       "s": "wrong-frame",
+       "o": "wrong-frame"
+      }
+     },
+     {
+      "t": "The cat sat at the left; now it sits at the right.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The moon was above the tower; now it is above the lake.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The chair has gone from the middle to the lower corner.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The two friends stood side by side; now one stands at each end.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The boat is an inch farther up, no larger than before.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The bird has changed from the first branch to the third.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The lamp and the clock have changed places on the wall.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The child was near the door and is now near the window.",
+      "g": "p",
+      "e": {
+       "f": "names-another-choice",
+       "s": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The mouse is now as big as the cat.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The key was a detail; now it is as high as the door beside it.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "All fish are equal, but one has grown to twice its length.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The house next to the tree has shrunk to a toy.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The word on the sign is three times as high; the sign is as before.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The king is now drawn smaller than his dog; before, he was larger.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The hand in the picture is now larger than the face beside it.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "One of the five apples is half as large as it was.",
+      "g": "s",
+      "e": {
+       "f": "wrong-frame",
+       "p": "names-another-choice",
+       "o": "names-another-choice"
+      }
+     },
+     {
+      "t": "The vase hid part of the book; now the book hides part of the vase.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The dog was behind the fence and is now before it.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The drum’s rim hid the drummer’s knee; now the knee hides the rim.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The girl stands behind her brother now, in the same spot of the picture.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The moon is no longer covered by the cloud; it covers the cloud.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The red card lies on the blue one; it was the other way round.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The tree trunk now runs across the wall; before, the wall hid it.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     },
+     {
+      "t": "The piano hid the curtain’s edge; now the curtain hides the piano’s edge.",
+      "g": "o",
+      "e": {
+       "f": "names-another-choice",
+       "p": "names-another-choice",
+       "s": "names-another-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-say-now",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "say",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo of a school play shows ten children. You want people to see that one of them is alone.",
+      "a": "leave wide room around her",
+      "no": {
+       "print the photo on much better paper": "taste-as-reason",
+       "add an eleventh child": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two drawings show the same dog and the same boy. In A the dog is as large as the boy, in B as small as his shoe.",
+      "a": "how strong or near the dog seems",
+      "no": {
+       "what kind of animal it is": "mixes-parts-and-arrangement",
+       "which drawing is more beautiful": "taste-as-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A news photo shows a man who falls. The full photo shows that he is jumping into a pool with friends.",
+      "a": "the frame",
+      "no": {
+       "the size of the man": "wrong-frame",
+       "the place of the man": "names-another-choice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The main thing never belongs in the middle.”",
+      "a": "a clock in the middle of a sign",
+      "no": {
+       "a lighthouse at the left edge of a photo": "rule-as-law",
+       "a bird high in the right corner": "rule-as-law"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A frame is 30 inches wide and 18 inches high. You cut it into thirds.",
+      "a": "at 10 and 20 inches",
+      "no": {
+       "at 6 and 12 inches": "names-another-choice",
+       "at 15 and 30 inches": "rule-as-law"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A frame is 24 inches wide and 12 inches high, cut into thirds.",
+      "a": "8 from the left, 4 from below",
+      "no": {
+       "4 from the left, 8 from below": "names-another-choice",
+       "12 from the left, 6 from below": "rule-as-law"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ira: “I put the horse on the thirds line, so the picture is good.”",
+      "a": "what the place does there",
+      "no": {
+       "a second horse on the other line": "rule-as-law",
+       "the exact number of inches": "rule-as-law"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Four chairs in a circle, seen from above. In version B, one chair is turned outward.",
+      "a": "One of the four turns away.",
+      "no": {
+       "There are now five chairs.": "mixes-parts-and-arrangement",
+       "The chairs cost more now.": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In picture A a hill covers the feet of a house. In B the house covers the foot of the hill.",
+      "a": "which of the two is nearer",
+      "no": {
+       "which of the two is older": "mixes-parts-and-arrangement",
+       "which of the two is larger": "names-another-choice"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "The boat stands left of the tower.",
+      "no": {
+       "The boat is made of very old wood.": "mixes-parts-and-arrangement",
+       "The tower was built long ago.": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "Leaves cover half of the face.",
+      "no": {
+       "The leaves are from an oak tree.": "mixes-parts-and-arrangement",
+       "The face belongs to my uncle.": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "To find out what the size of the sun does in your poster, you make a second version.",
+      "a": "the size of the sun only",
+      "no": {
+       "the sun, the title and the color": "names-another-choice",
+       "nothing: one looks twice": "taste-as-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Version A: a small figure under a huge sky. Version B: the same figure fills the frame.",
+      "a": "“Alone on the wide plain”",
+      "no": {
+       "“What her face tells us”": "wrong-frame",
+       "“The buttons on her coat”": "wrong-frame"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A shop sign shows shoe, key and clock, all of one size, in one row with equal gaps.",
+      "a": "All count the same.",
+      "no": {
+       "The key matters most of all.": "taste-as-reason",
+       "The clock is the farthest away.": "names-another-choice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "People say: “A composition must be symmetrical.”",
+      "a": "a sign with a slanting arrow",
+      "no": {
+       "a face seen straight from the front": "rule-as-law",
+       "a round plate seen from above": "rule-as-law"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a family photo, the grandmother is cut off at the edge.",
+      "a": "She is not fully in the frame.",
+      "no": {
+       "The others do not like her.": "taste-as-reason",
+       "She came late to the photo.": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two posters use the same five things. Viewers of A name the bike first, viewers of B the phone number.",
+      "a": "the arrangement",
+      "no": {
+       "the things": "mixes-parts-and-arrangement",
+       "the taste of the viewers": "taste-as-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You describe a photo to a friend who cannot see it.",
+      "a": "A small dog, far left, looks at an empty beach.",
+      "no": {
+       "It is a photo of a dog, taken in summer on a beach.": "mixes-parts-and-arrangement",
+       "It is a lovely photo, and very well composed.": "taste-as-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A photographer wants less clutter behind a cook, without moving anything in the kitchen.",
+      "a": "step closer or to the side",
+      "no": {
+       "ask for a cleaner apron": "mixes-parts-and-arrangement",
+       "print the photo smaller": "names-another-choice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You turn a photo of a sleeping cat by 90 degrees.",
+      "a": "which parts are neighbors",
+      "no": {
+       "which part is on top of the photo": "names-another-choice",
+       "which way the cat’s head points": "names-another-choice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A tight frame shows only two hands and a letter.",
+      "a": "whose hands they are",
+      "no": {
+       "that somebody holds the letter": "wrong-frame",
+       "how the hands hold it": "wrong-frame"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Lou moves the title from the top to the bottom of a poster, and fewer people come to the concert than last year.",
+      "a": "nothing for certain yet",
+      "no": {
+       "that titles belong at the top": "rule-as-law",
+       "that people dislike posters": "taste-as-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A map shows the school in the middle. The school is really at the edge of town.",
+      "a": "The frame was laid around the school.",
+      "no": {
+       "The map is wrong about the town.": "mixes-parts-and-arrangement",
+       "The school was moved on the map.": "names-another-choice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In a study, 65 people looked at paintings while a camera followed their eyes. They found the main places in different orders.",
+      "a": "that the main place is found",
+      "no": {
+       "that all follow one route": "rule-as-law",
+       "that nobody looks elsewhere": "rule-as-law"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A frame is 36 inches wide and 24 inches high, cut into thirds.",
+      "a": "8 inches",
+      "no": {
+       "12 inches": "names-another-choice",
+       "16 inches": "names-another-choice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Version A: the tree is partly hidden by the house. Version B: the house is partly hidden by the tree. Place and size are the same.",
+      "a": "what is in front",
+      "no": {
+       "the place of the house": "names-another-choice",
+       "the size of the tree": "names-another-choice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A chess king fills almost the whole sheet. In the corner stands a tiny castle.",
+      "a": "The king matters more in this picture.",
+      "no": {
+       "Real chess pieces are larger than castles.": "mixes-parts-and-arrangement",
+       "The castle was drawn by somebody else.": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Raj asks Tess: “What should people notice in your sketch?”",
+      "a": "“The broken cup, so I left room around it.”",
+      "no": {
+       "“Nothing special, but I like the whole sketch.”": "taste-as-reason",
+       "“It has a table, a cup, a spoon and a window.”": "mixes-parts-and-arrangement"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In version A the dog faces the boy. In version B the dog stands at the same spot and faces away.",
+      "a": "the turn",
+      "no": {
+       "the frame": "wrong-frame",
+       "the overlap": "names-another-choice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“The picture shows a bus, a bench and a man.”",
+      "a": "how the parts are arranged",
+      "no": {
+       "which parts are in the picture": "mixes-parts-and-arrangement",
+       "whether the picture is a good one": "taste-as-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-parts-three-stories",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a house, a tree, a girl, a dog, the sun",
+      "a": "the girl is lost",
+      "b": "the dog guards the house",
+      "c": "it is a hot day"
+     },
+     {
+      "p": "a table, two chairs, a cup, a window",
+      "a": "somebody is waiting",
+      "b": "two people had a quarrel",
+      "c": "the view is what counts"
+     },
+     {
+      "p": "a boat, an island, a cloud, a bird, a bottle",
+      "a": "help is far away",
+      "b": "a storm is coming",
+      "c": "the bottle holds a message"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "parts: {p}",
+   "ask": "cut or tear the parts from paper, or draw them on slips in two sizes each | lay them in a frame of folded paper so that they say: {a} | sketch it in one minute | then with the same parts: {b} | then: {c} | under each sketch write which choice did the most: frame, place, size, overlap or turn | show the sketches without titles; which message does a partner, or you next week, match to which?",
+   "watch": [
+    {
+     "see": "new things are added",
+     "means": "may not trust the arrangement",
+     "next": "take them out and try size or distance"
+    },
+    {
+     "see": "all three look alike",
+     "means": "only the title differs",
+     "next": "change the largest thing or cut something off at the edge"
+    },
+    {
+     "see": "a sketch is matched to another message",
+     "means": "news about the sketch",
+     "next": "ask: what made you think so? change that one thing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "move-the-frame",
+   "can": "frame",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a printed photo with many people or things"
+     },
+     {
+      "x": "a drawing of a street that you make in five minutes"
+     },
+     {
+      "x": "the view from a window, through a frame of paper"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "scene: {x}",
+   "ask": "fold two paper corners, shaped like an L, and lay them as a frame that you can make larger and smaller | find three frames that tell three different things | for each write: what is in, what is cut off, what one believes now | which frame would be unfair to somebody in the picture? why? | describe one of them in two sentences for somebody who cannot see it",
+   "watch": [
+    {
+     "see": "all frames have their thing in the middle",
+     "means": "a habit, no fault",
+     "next": "try one with the thing at the edge: what fills the rest?"
+    },
+    {
+     "see": "says that a frame lies",
+     "means": "a frame leaves out; that can mislead",
+     "next": "what caption would make it fair?"
+    },
+    {
+     "see": "the pictures differ only in size",
+     "means": "the edge was moved in or out, never sideways",
+     "next": "keep the frame small and wander with it"
+    }
+   ],
+   "safety": "at a window, stay inside with the window closed"
+  }
+ ],
+ "left_out": {
+  "balance and weight": "batch 26",
+  "levels of importance": "visual-hierarchy-in-design",
+  "cues that point": "visual-movement-directing-the-eye",
+  "which arrangement is more beautiful": "taste, not scored"
+ },
+ "sources": [
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://en.wikipedia.org/wiki/Rule_of_thirds",
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html (address from an earlier batch, not opened again)"
+ ],
+ "lines": {
+  "chc": "The scene is the same. What was changed?",
+  "chc.f": "The edge of the picture was moved: more or less of the scene is inside. The things stay as they were.",
+  "chc.p": "A thing stands somewhere else in the picture; its size is as before.",
+  "chc.s": "One thing is now larger or smaller next to the others.",
+  "chc.o": "Two things overlap, and the order of near and far has changed.",
+  "say.i1": "Which change says that best?",
+  "say.i1.why": "Room between her and the others shows the distance; paper and more children do not.",
+  "say.i2": "What news differs?",
+  "say.i2.why": "Only the size next to the boy has changed, so only what size tells has changed.",
+  "say.i3": "Which choice changed the story?",
+  "say.i3.why": "Cutting off the pool took away what explains the jump.",
+  "say.i4": "Which picture breaks that rule and works?",
+  "say.i4.why": "Only the clock stands in the middle; the other two keep the rule and say nothing against it.",
+  "say.i5": "Where do the two upright lines stand?",
+  "say.i5.why": "30 ÷ 3 = 10; 6 and 12 are the level lines, since 18 ÷ 3 = 6.",
+  "say.i6": "Where do the lines cross in the lower left?",
+  "say.i6.why": "24 ÷ 3 = 8 and 12 ÷ 3 = 4; 12 and 6 would be the middle.",
+  "say.i7": "What is missing?",
+  "say.i7.why": "A rule kept is no reason yet; say what the viewer gets from it.",
+  "say.i8": "What can version B tell?",
+  "say.i8.why": "The parts are the same; the turn is the news.",
+  "say.i9": "What does the change tell?",
+  "say.i9.why": "What covers is in front. Size and age are not shown by it.",
+  "say.i10": "Which sentence is about the arrangement?",
+  "say.i10.why": "Move the boat and the sentence is false; the other two would still be true.",
+  "say.i11": "Which sentence is about the arrangement?",
+  "say.i11.why": "Covering is a relation between two parts.",
+  "say.i12": "What do you change in it?",
+  "say.i12.why": "If three things change, nobody can tell which one made the difference.",
+  "say.i13": "Which text fits version A better?",
+  "say.i13.why": "In A one sees the space; face and buttons are too small there to be seen.",
+  "say.i14": "What does the arrangement say?",
+  "say.i14.why": "Same size, same line, same gap: no part is set apart.",
+  "say.i15": "Which picture is a counterexample that still does its job?",
+  "say.i15.why": "With the slanting arrow, the left half of the sign does not mirror the right half, and people still understand it. Face and plate are nearly symmetrical, so they break nothing.",
+  "say.i16": "What can you be sure of?",
+  "say.i16.why": "The frame is a fact; why it is so, the picture does not tell.",
+  "say.i17": "What made the difference?",
+  "say.i17.why": "The things are the same in both, so they cannot be the reason; if the groups of viewers were alike, only the arrangement is left.",
+  "say.i18": "Which sentence gives the composition?",
+  "say.i18.why": "It says where, how large and what is empty.",
+  "say.i19": "What can the photographer do?",
+  "say.i19.why": "Where the camera stands decides what is inside the frame and what covers what.",
+  "say.i20": "What stays the same?",
+  "say.i20.why": "Turning moves top and direction; neighbors remain neighbors.",
+  "say.i21": "What does the viewer not learn?",
+  "say.i21.why": "The face is outside the frame; what is inside can be seen better than before.",
+  "say.i22": "What can Lou conclude?",
+  "say.i22.why": "Another band, another day, rain: compare both posters at the same time with similar people.",
+  "say.i23": "What is true?",
+  "say.i23.why": "Every map has a middle that somebody chose; the distances can still be right.",
+  "say.i24": "What may a painter hope for?",
+  "say.i24.why": "Places were found by most; the route differed.",
+  "say.i25": "How far above the lower edge is the first level line?",
+  "say.i25.why": "24 ÷ 3 = 8. The second level line is at 16, and 12 is a third of the width.",
+  "say.i26": "What was changed?",
+  "say.i26.why": "Only the overlap has changed: now the tree covers the house.",
+  "say.i27": "What does the size tell here?",
+  "say.i27.why": "Size beside size is a choice of the maker; it tells what counts here, not how large things are in life.",
+  "say.i28": "Which answer gives a reason from the arrangement?",
+  "say.i28.why": "It names what should be noticed and the choice that serves it.",
+  "say.i29": "Which choice was changed?",
+  "say.i29.why": "Place, size and edge are as before; only the way the dog faces is new.",
+  "say.i30": "What does this sentence leave out?",
+  "say.i30.why": "It lists the parts. Composition is how they stand: what is near, large, cut off or in front."
+ }
+}

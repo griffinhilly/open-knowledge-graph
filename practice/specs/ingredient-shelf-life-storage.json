@@ -1,0 +1,838 @@
+{
+ "topic": "ingredient-shelf-life-storage",
+ "learner": "self",
+ "understand": {
+  "five": "warmth, water, air, light and time wear food out; germs and insects need some of them",
+  "cold": "refrigerator 40°F (4°C) or below slows germs, freezer 0°F (-18°C) stops their growth but does not kill them all",
+  "days": "raw poultry, ground meat and fish 1 to 2 days; raw steaks, chops, roasts 3 to 5; leftovers and soup 3 to 4; eggs in shell 3 to 5 weeks, boiled 1 week; opened lunch meat 3 to 5 days",
+  "date": "best by is about quality; only infant formula has a safety date by federal rule in the US",
+  "nose": "smell and taste do not show whether food is safe; never taste to find out",
+  "mold": "soft moldy food is thrown out; bulging cans are not opened",
+  "neighbors": "bananas, apples, pears and avocados give off ethylene, which ripens and ages others",
+  "garlic": "garlic or herbs in oil: in the cold, up to 4 days, or frozen"
+ },
+ "can": {
+  "keep": {
+   "claim": "transfer",
+   "does": "decides from days, place and signs"
+  },
+  "spoil": {
+   "claim": "explain",
+   "does": "explains what wears a food out and what slows it"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts a shelf in order by the next day of use"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "draws where things go in a kitchen, with reasons"
+  }
+ },
+ "errors": {
+  "takes-the-date-for-danger": {
+   "looks": "reads best by as unsafe after",
+   "suggests": "the date looks like an order",
+   "next": "ask: does it speak of taste or of safety?"
+  },
+  "trusts-the-nose": {
+   "looks": "thinks that smell or taste shows whether food is safe",
+   "suggests": "spoiled food often smells",
+   "next": "ask: how long, and how cold?"
+  },
+  "cold-stops-everything": {
+   "looks": "believes that cold ends all change",
+   "suggests": "nothing moves in the refrigerator",
+   "next": "say slows, not stops, and count the days"
+  },
+  "wrong-place": {
+   "looks": "puts a food where it spoils sooner",
+   "suggests": "one place seems good for all",
+   "next": "ask: does it need cold, dry, dark or air?"
+  },
+  "throws-out-too-soon": {
+   "looks": "throws away food that is still good",
+   "suggests": "being careful feels right",
+   "next": "ask: what exactly is wrong with it?"
+  },
+  "opened-is-new": {
+   "looks": "forgets that an opened pack has a new clock",
+   "suggests": "the date on the pack has not changed",
+   "next": "write the day of opening on it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "keep-look-or-throw",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "keep",
+    "groups": {
+     "k": "use it: nothing speaks against it",
+     "f": "use it today or freeze it now",
+     "t": "throw it out, no tasting"
+    },
+    "items": [
+     {
+      "t": "Yogurt, closed, cold all the time, two days past best by.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Dry rice, two years old, no insects, dry jar.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Hard cheese in the cold, no mold, a dry corner.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Ground beef, frozen solid for eight months.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Honey that has turned to crystals.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Eggs in their box, two weeks in the refrigerator.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Canned tomatoes, whole can, a year past best by.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Wilted celery, no slime.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An apple with a small brown bruise.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Hard-boiled eggs in the cold since the day before yesterday.",
+      "g": "k",
+      "e": {
+       "f": "throws-out-too-soon",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Raw chicken, bought yesterday, second day in the refrigerator.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Cooked beans, day four in the cold.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ground turkey on its second day.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Raw fish, bought yesterday.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Vegetable soup, day four, cold all the time.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Pork chops, raw, day five in the cold.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Roast chicken from Sunday. Today is Thursday.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Beef stew, day three. Nobody will be home for the next two days.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Raw sausage from the butcher, second day.",
+      "g": "f",
+      "e": {
+       "k": "cold-stops-everything",
+       "t": "throws-out-too-soon"
+      }
+     },
+     {
+      "t": "Leftover curry, day eight. It smells wonderful.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A can that bulges at both ends.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Bread with one green spot on one slice, soft loaf.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Milk that stood on the counter from breakfast to supper.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      }
+     },
+     {
+      "t": "Strawberries with gray fur, and the ones that touch them.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      }
+     },
+     {
+      "t": "Home-made garlic oil, two weeks on the counter.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Cut melon, five hours on the picnic table.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Raw shrimp, day six in the refrigerator.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      }
+     },
+     {
+      "t": "Potatoes, green and full of sprouts.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Soft cheese with blue spots that were not there before.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      }
+     },
+     {
+      "t": "Power out since yesterday; the ham is warm.",
+      "g": "t",
+      "e": {
+       "k": "trusts-the-nose",
+       "f": "trusts-the-nose"
+      },
+      "w": "w18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-spoils-it",
+   "can": "spoil",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Chips go soft in an open bag.",
+      "a": "water from the air",
+      "no": {
+       "light from the lamp": "wrong-place",
+       "germs from hands": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Olive oil by the window smells like old crayons.",
+      "a": "light, warmth and air",
+      "no": {
+       "water from the air": "wrong-place",
+       "the date on the bottle": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Flour with small moths.",
+      "a": "a tight jar",
+      "no": {
+       "a warmer shelf": "wrong-place",
+       "a bag left open for air": "wrong-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Brown rice keeps for months, white rice for years.",
+      "a": "brown rice still has its oil",
+      "no": {
+       "brown rice is wetter": "wrong-place",
+       "white rice is newer": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“In the refrigerator nothing happens.”",
+      "a": "spoiling goes on, only slower",
+      "no": {
+       "it stops at 40°F": "cold-stops-everything",
+       "it stops when the lid is shut": "cold-stops-everything"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Food was frozen in time.",
+      "a": "they stop growing, most survive",
+      "no": {
+       "they are all killed by the ice": "cold-stops-everything",
+       "they go on growing, but slowly": "cold-stops-everything"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Jar of tomato sauce: best by next year. Opened nine days ago.",
+      "a": "days since it was opened",
+      "no": {
+       "the date on the lid": "opened-is-new",
+       "neither, it smells fine": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Bananas lie beside green avocados.",
+      "a": "the avocados ripen sooner",
+      "no": {
+       "the bananas turn green": "wrong-place",
+       "nothing, fruit is fruit": "wrong-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lettuce lies in one drawer with apples and pears.",
+      "a": "the leaves turn brown sooner",
+      "no": {
+       "the leaves stay fresh for longer": "wrong-place",
+       "the apples turn to mush at once": "wrong-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tomatoes: hard and pale.",
+      "a": "on the counter",
+      "no": {
+       "in the refrigerator": "wrong-place",
+       "in the freezer": "wrong-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Potatoes under the sink, in the light, near the warm pipe.",
+      "a": "a dark, cool, airy box",
+      "no": {
+       "a closed plastic bag": "wrong-place",
+       "the sunny window sill": "wrong-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bag of spinach, opened, a dry paper towel put in.",
+      "a": "it takes up drops of water",
+      "no": {
+       "it keeps all the light off": "wrong-place",
+       "it kills the germs on leaves": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Berries were washed on Monday for Friday.",
+      "a": "water on the skin feeds mold",
+      "no": {
+       "they needed soap as well": "wrong-place",
+       "they missed the warm shelf": "wrong-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Milk stands in the door of the refrigerator.",
+      "a": "it warms up at every opening",
+      "no": {
+       "it gets too cold there": "cold-stops-everything",
+       "it takes the smell of eggs": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“It smells fine, so it is safe.”",
+      "a": "harmful germs may have no smell",
+      "no": {
+       "a cold nose cannot smell anything": "trusts-the-nose",
+       "only the date on the pack can tell": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Someone wants to taste a bit to see whether it is still good.",
+      "a": "never taste to find out",
+      "no": {
+       "taste only the edge": "trusts-the-nose",
+       "taste only after the date": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Use by” on baby formula.",
+      "a": "it is about safety, and it is obeyed",
+      "no": {
+       "it is about taste, like all other dates": "takes-the-date-for-danger",
+       "it only counts from the day of opening": "opened-is-new"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A store sells yogurt cheaply on its last best-by day.",
+      "a": "yes, if it was kept cold",
+      "no": {
+       "no, tomorrow it is poison": "takes-the-date-for-danger",
+       "no, cheap food is old food": "throws-out-too-soon"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Food from a food bank: cans one year past best by, whole and clean.",
+      "a": "use them",
+      "no": {
+       "throw them out": "throws-out-too-soon",
+       "open them and sniff": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Bread for five days, then it gets moldy at this family’s home.",
+      "a": "freeze half on day one",
+      "no": {
+       "keep it in the refrigerator door": "wrong-place",
+       "leave the bag open": "wrong-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Basil and cilantro go limp in two days.",
+      "a": "stand them in a glass of water",
+      "no": {
+       "lay them in the sun for a while": "wrong-place",
+       "wash them and shut the bag tight": "wrong-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Garlic cloves in oil, made at home.",
+      "a": "in the cold, up to 4 days",
+      "no": {
+       "in the pantry, up to a year": "wrong-place",
+       "on the counter till it smells": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Nuts were bought in a big bag for a year.",
+      "a": "in the freezer, well closed",
+      "no": {
+       "by the stove, in a bowl": "wrong-place",
+       "in the sun, to stay dry": "wrong-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two packs of cheese: sliced and in one piece.",
+      "a": "the piece",
+      "no": {
+       "the slices": "wrong-place",
+       "both, they have one date": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Soup was cooked on Tuesday and kept cold.",
+      "a": "Saturday",
+      "no": {
+       "next Tuesday": "cold-stops-everything",
+       "Wednesday": "throws-out-too-soon"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Raw ground beef was bought on Friday. The family wants burgers on Tuesday.",
+      "a": "freeze it on Friday, thaw it in the refrigerator",
+      "no": {
+       "keep it in the coldest corner until Tuesday": "cold-stops-everything",
+       "smell it on Tuesday and then decide": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Frozen peas have ice crystals and look pale. They were frozen all the time.",
+      "a": "yes, they may only taste of less",
+      "no": {
+       "no, ice crystals are a kind of mold": "throws-out-too-soon",
+       "no, all frozen food is bad after a month": "takes-the-date-for-danger"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Whole spices keep their smell longer than ground ones.",
+      "a": "less of them touches the air",
+      "no": {
+       "whole ones are always newer in the shop": "takes-the-date-for-danger",
+       "ground ones have more water in them": "wrong-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two jars of peanut butter: one opened, one closed. Same date on the lid.",
+      "a": "the opened one",
+      "no": {
+       "the closed one, it is the safer of the two": "opened-is-new",
+       "either one, since the dates are the same": "opened-is-new"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Onions and potatoes lie in one damp plastic bag.",
+      "a": "air, a dry place and two boxes",
+      "no": {
+       "a tighter bag, so that nothing gets in": "wrong-place",
+       "a place in the freezer": "wrong-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-in-first-out",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shelf": "today is Monday: raw ground beef bought today; cooked rice from yesterday; soup from Saturday; opened lunch meat from Sunday; carrots",
+      "key": "cooked rice today; soup by Tuesday or Wednesday; ground beef by Wednesday or into the freezer; lunch meat within 3 to 5 days; carrots have weeks"
+     },
+     {
+      "shelf": "today is Friday: raw fish bought today; leftover chicken from Wednesday; boiled eggs from Tuesday; opened tomato sauce; apples",
+      "key": "chicken by Saturday or Sunday; fish by Sunday or into the freezer; eggs by Tuesday; sauce as its label says; apples have weeks"
+     },
+     {
+      "shelf": "today is Wednesday: raw chicken from yesterday; bean stew from Sunday; cut melon from today; yogurt with best by yesterday; onions",
+      "key": "chicken today or into the freezer; stew today or tomorrow; melon in 3 to 4 days; yogurt is fine; onions have weeks"
+     }
+    ]
+   },
+   "materials": "paper slips, a pencil",
+   "setup": "the shelf: {shelf}",
+   "ask": "write one slip for each food | lay them in a row: which one is used first? | write the last day on each | mark what could go into the freezer today | compare: {key} | plan two dinners from the front of the row",
+   "watch": [
+    {
+     "see": "If you sorted by the day of buying",
+     "means": "Each food runs at its own speed.",
+     "next": "Sort by the last day."
+    },
+    {
+     "see": "If you put the yogurt first because of its date",
+     "means": "Best by speaks of quality.",
+     "next": "Move it behind the raw food."
+    },
+    {
+     "see": "If two dinners use up the front of the row",
+     "means": "You have saved food and money.",
+     "next": "Write them on the refrigerator door."
+    },
+    {
+     "see": "If you want to sniff or taste to decide",
+     "means": "Germs may have no smell.",
+     "next": "Count the days again."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "storage-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a small room with a tiny refrigerator and one shelf",
+      "key": "cold place for milk, meat, cooked food; shelf for cans, rice, oil in the dark; buy small packs"
+     },
+     {
+      "home": "a kitchen shared by three families",
+      "key": "a name and a day on every box; raw meat closed, on the lowest shelf; one drawer for each family"
+     },
+     {
+      "home": "a house in a hot, damp place",
+      "key": "tight jars for rice, flour and nuts; bread in the freezer; fruit eaten sooner"
+     },
+     {
+      "home": "a camp for a week: one ice box",
+      "key": "raw meat at the bottom in a closed bag, eaten first; cans and dry food for the last days"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the kitchen: {home}",
+   "ask": "draw it: cold, freezer, dark shelf, counter | place 12 foods, and write one word beside each: cold, dry, dark or air | which three spoil first? | what is the coldest and what is the warmest spot? | compare: {key}",
+   "watch": [
+    {
+     "see": "If raw meat lies above salad",
+     "means": "Drops fall down.",
+     "next": "Move it to the lowest shelf in a closed box."
+    },
+    {
+     "see": "If everything went into the refrigerator",
+     "means": "Bread, potatoes, onions and green tomatoes do better outside.",
+     "next": "Find four that can move out."
+    },
+    {
+     "see": "If each food has its one word",
+     "means": "You know why, not only where.",
+     "next": "Test a partner: cover the words."
+    },
+    {
+     "see": "If the kitchen has very little space",
+     "means": "Many good cooks work like that.",
+     "next": "Plan more trips or smaller packs, and say which one fits."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "apples beside potatoes": "the page says they sprout faster; research shows ethylene can also hold sprouts back; dropped",
+  "cutting mold from hard cheese": "a grown-up’s decision, one inch around; not in a game",
+  "what keeps food: drying, salting, jars": "food-storage-and-preservation"
+ },
+ "lines": {
+  "keep": "what is right for this one?",
+  "keep.k": "place, days and look all fit",
+  "keep.f": "the last safe day is here; the freezer stops the clock for safety",
+  "keep.t": "the days, the warm hours, the mold or the can say no; a taste can already make you ill",
+  "keep.w1": "best by speaks of quality",
+  "keep.w2": "frozen food stays safe; the taste may be weaker",
+  "keep.w3": "crystals are only sugar; honey is never for babies under one",
+  "keep.w4": "eggs keep 3 to 5 weeks in the cold",
+  "keep.w5": "a can without dents, bulge or rust keeps for years",
+  "keep.w6": "it has only lost water",
+  "keep.w7": "a grown-up cuts the bruise away",
+  "keep.w8": "raw poultry keeps 1 to 2 days",
+  "keep.w9": "leftovers keep 3 to 4 days",
+  "keep.w10": "raw fish keeps 1 to 2 days",
+  "keep.w11": "chops and roasts keep 3 to 5 days",
+  "keep.w12": "germs that make people ill often have no smell",
+  "keep.w13": "do not open it; tell a grown-up: it may hold the poison of botulism",
+  "keep.w14": "mold threads run through soft food",
+  "keep.w15": "garlic under oil can make the poison of botulism; it belongs in the cold for a few days or in the freezer",
+  "keep.w16": "cut melon has to stay cold: 2 hours at most, 1 hour if it is hotter than 90°F",
+  "keep.w17": "green and sprouted potatoes can make you ill",
+  "keep.w18": "above 40°F (4°C) for more than 2 hours, 1 hour if it is hotter than 90°F, or more than 4 hours without power, and it goes",
+  "spo.i1": "what got in?",
+  "spo.i1.why": "dry food takes up water; a tight clip keeps it out",
+  "spo.i2": "what did it?",
+  "spo.i2.why": "fat turns rancid; dark and cool slows it",
+  "spo.i3": "what would have kept them out?",
+  "spo.i3.why": "insects also hide in new bags; a tight jar keeps them from moving on",
+  "spo.i4": "why?",
+  "spo.i4.why": "the bran holds oil, and oil turns rancid; the cold slows it",
+  "spo.i5": "what is true?",
+  "spo.i5.why": "that is why leftovers have a last day",
+  "spo.i6": "what does the freezer do to germs?",
+  "spo.i6.why": "after thawing they wake up; so food thaws in the cold",
+  "spo.i7": "which clock counts now?",
+  "spo.i7.why": "air and germs got in; the label often says how many days",
+  "spo.i8": "what will happen?",
+  "spo.i8.why": "ripe bananas give off a gas, ethylene, that ripens others",
+  "spo.i9": "what is likely?",
+  "spo.i9.why": "ethylene from the fruit ages leaves; two drawers help",
+  "spo.i10": "where do they ripen best?",
+  "spo.i10.why": "cold stops ripening; once ripe they may go into the cold for a few days",
+  "spo.i11": "what is better?",
+  "spo.i11.why": "light turns them green, warmth makes them sprout",
+  "spo.i12": "what is the towel for?",
+  "spo.i12.why": "wet leaves turn to slime sooner",
+  "spo.i13": "what went wrong?",
+  "spo.i13.why": "berries are washed right before they are eaten",
+  "spo.i14": "why is that a poor place?",
+  "spo.i14.why": "the back of a shelf is colder and steadier",
+  "spo.i15": "what is wrong with that?",
+  "spo.i15.why": "smell shows some spoiling, not the germs that make you ill",
+  "spo.i16": "what is the rule?",
+  "spo.i16.why": "a small bite can be enough to make you ill",
+  "spo.i17": "how is this date different?",
+  "spo.i17.why": "in the US infant formula has a date fixed by federal rule",
+  "spo.i18": "is it a fair buy?",
+  "spo.i18.why": "the date speaks of quality; people save good money this way",
+  "spo.i19": "what do you do?",
+  "spo.i19.why": "food banks check cans; no bulge, no rust, no deep dents, and it is fine",
+  "spo.i20": "what helps most?",
+  "spo.i20.why": "slices thaw in minutes; the refrigerator turns bread stale faster",
+  "spo.i21": "what helps?",
+  "spo.i21.why": "cut stems drink; basil likes the room, cilantro the cold",
+  "spo.i22": "where and how long?",
+  "spo.i22.why": "under oil there is no air, and botulism germs like that; the freezer keeps it longer",
+  "spo.i23": "where do they keep best?",
+  "spo.i23.why": "nuts hold much oil; cold and dark slow it",
+  "spo.i24": "which one keeps longer?",
+  "spo.i24.why": "slices have more surface for air and mold",
+  "spo.i25": "Which is its last day?",
+  "spo.i25.why": "Cooked food keeps 3 to 4 days in the cold. Four days after Tuesday is Saturday.",
+  "spo.i26": "What is the plan?",
+  "spo.i26.why": "Raw ground meat keeps 1 to 2 days in the cold. The freezer stops the clock.",
+  "spo.i27": "Are they safe?",
+  "spo.i27.why": "At 0°F (-18°C) food stays safe. Dry, pale spots change taste and bite.",
+  "spo.i28": "Why?",
+  "spo.i28.why": "Grinding makes many small surfaces, and the smell leaves through each of them.",
+  "spo.i29": "Which one is used first?",
+  "spo.i29.why": "Air reaches the opened jar, so its clock runs faster.",
+  "spo.i30": "What do they need?",
+  "spo.i30.why": "Damp makes them rot and sprout. They keep longer dry, airy and apart."
+ },
+ "sources": [
+  "https://www.fda.gov/media/74435/download (storage chart, read)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://extension.uconn.edu/publication/handling-food-with-mold/",
+  "https://www.epa.gov/recycle/preventing-wasted-food-home",
+  "https://extension.psu.edu/how-to-safely-make-infused-oils",
+  "https://www.fda.gov/food/buy-store-serve-safe-food (dates and food waste, read)",
+  "power cuts: 4 hours, sister specs and FDA pages",
+  "rancid oil, brown rice, bread in the refrigerator: the page and general knowledge, from memory"
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "topic": "percent-concept",
+ "learner": "self",
+ "understand": {
+  "hundred": "percent means out of 100: 45% = 45/100 = 0.45",
+  "whole": "a percent always belongs to a whole; 30% of 50 and 30% of 200 are different amounts",
+  "beyond": "100% is the whole; 150% is one and a half times it; 0.5% is less than one hundredth",
+  "compare": "percents put scores with different totals on one scale",
+  "add": "percents of different wholes cannot simply be added"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "changes a fraction or a decimal to a percent and back"
+  },
+  "rate": {
+   "claim": "produce",
+   "does": "finds what percent one number is of another"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "says which whole a percent belongs to, estimates, tests claims, finds slips"
+  },
+  "grid": {
+   "claim": "explain",
+   "does": "shows a percent on a grid and names the whole"
+  }
+ },
+ "errors": {
+  "puts-the-digits-side-by-side": {
+   "looks": "writes the two numbers of the fraction side by side",
+   "suggests": "a fraction is a division",
+   "next": "how many hundredths are equal to it?"
+  },
+  "takes-the-percent-for-the-amount": {
+   "looks": "reads 30% as 30 things or 30 dollars",
+   "suggests": "true only when the whole is 100",
+   "next": "30% of what?"
+  },
+  "forgets-the-whole": {
+   "looks": "compares or adds percents and does not look at the wholes",
+   "suggests": "each percent has a whole of its own",
+   "next": "write “of ...” after each percent"
+  },
+  "thinks-percent-ends-at-100": {
+   "looks": "takes 100% for the largest percent",
+   "suggests": "true for a part of a whole; a growth can go beyond",
+   "next": "what is twice the whole, in percent?"
+  },
+  "reads-half-a-percent-as-a-half": {
+   "looks": "takes 0.5% for one half",
+   "suggests": "0.5% is half of one hundredth",
+   "next": "how many boxes of 100 is it?"
+  },
+  "compares-the-counts-only": {
+   "looks": "looks at the number of right answers only",
+   "suggests": "the totals differ",
+   "next": "how many would it be out of 100?"
+  },
+  "subtracts-the-percent-as-a-number": {
+   "looks": "subtracts the percent from the amount",
+   "suggests": "20% is not the number 20",
+   "next": "find the part first"
+  },
+  "goes-back-by-the-same-percent": {
+   "looks": "goes back by the same percent",
+   "suggests": "the whole has changed",
+   "next": "100, then 120: what is 20% of 120?"
+  },
+  "gives-the-part": {
+   "looks": "gives only the amount taken off or added",
+   "suggests": "the new amount is asked",
+   "next": "put the part and the old amount together, or take it away"
+  },
+  "compares-with-the-other-part": {
+   "looks": "compares one part with the other part",
+   "suggests": "the whole is all trees, also the oak",
+   "next": "how many of 100 trees are oaks?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "percent-and-decimal",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "convert",
+   "items": 8,
+   "params": {
+    "forms": [
+     "toPercent",
+     "fromPercent"
+    ]
+   }
+  },
+  {
+   "id": "what-percent-is-it",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "percent-of-what",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pct",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A jacket costs 200 dollars. It is now 30% off.",
+      "a": "60",
+      "no": {
+       "30": "takes-the-percent-for-the-amount",
+       "6": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cap costs 20 dollars. It is now 10% off.",
+      "a": "18 dollars",
+      "no": {
+       "10 dollars": "subtracts-the-percent-as-a-number",
+       "2 dollars": "gives-the-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Quiz 1: 17 of 20 right. Quiz 2: 39 of 50 right.",
+      "a": "quiz 1, with 85%",
+      "no": {
+       "quiz 2, with 39 right answers": "compares-the-counts-only",
+       "Both are equal.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ava missed 3 of 12 questions. Ben missed 4 of 20.",
+      "a": "Ben",
+      "no": {
+       "Ava": "compares-the-counts-only",
+       "Both got the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A plant was 40 cm high. Now it is at 150% of that.",
+      "a": "60 cm",
+      "no": {
+       "190 cm": "takes-the-percent-for-the-amount",
+       "100 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Mo: 150% cannot exist, because 100% is everything.",
+      "a": "when something is 1.5 times as large as before",
+      "no": {
+       "when 150 of 100 questions are right": "thinks-percent-ends-at-100",
+       "when 1.5 of 100 things are counted": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "0.5%",
+      "no": {
+       "50%": "reads-half-a-percent-as-a-half",
+       "5%": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "0.9%",
+      "no": {
+       "0.09": "decimal-point-off",
+       "9%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Milk with 3% fat",
+      "a": "3 grams of fat in 100 grams of milk",
+      "no": {
+       "3 grams of fat in each carton": "takes-the-percent-for-the-amount",
+       "3 grams of fat in 97 grams of milk": "forgets-the-whole"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "0.06",
+      "no": {
+       "3/5": "puts-the-digits-side-by-side",
+       "60%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lin writes 3/8 = 38%.",
+      "a": "37.5%",
+      "no": {
+       "83%": "puts-the-digits-side-by-side",
+       "24%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A phone shows 25% battery left. A full one lasts 12 hours.",
+      "a": "3 hours",
+      "no": {
+       "25 minutes": "takes-the-percent-for-the-amount",
+       "9 hours": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a class 40% walk to school, 35% take the bus, and the others ride a bike.",
+      "a": "25%",
+      "no": {
+       "75%": "gives-the-rest",
+       "5%": "compares-with-the-other-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A price goes up from 100 to 120 dollars. Then it goes down by 20%.",
+      "a": "96 dollars",
+      "no": {
+       "100 dollars": "goes-back-by-the-same-percent",
+       "80 dollars": "forgets-the-whole"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "First 20% off, then 10% off the new price. The coat was 100 dollars.",
+      "a": "72 dollars",
+      "no": {
+       "70 dollars": "forgets-the-whole",
+       "98 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "50% of the 6th graders and 30% of the 7th graders sing in a choir.",
+      "a": "You need to know how many are in each grade.",
+      "no": {
+       "in the 6th, since 50 is more than 30": "forgets-the-whole",
+       "in the 7th, since they are older": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "All 100 boxes of a square are one whole. 7 boxes are gray.",
+      "a": "93%",
+      "no": {
+       "7%": "gives-the-rest",
+       "0.93%": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A strip has 20 equal boxes. 7 are gray.",
+      "a": "35%",
+      "no": {
+       "7%": "takes-the-amount-as-the-percent",
+       "13%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Without a calculator: 49% of 802",
+      "a": "400",
+      "no": {
+       "49": "gives-the-percent-itself",
+       "4,000": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Without a calculator: 11% of 58",
+      "a": "6",
+      "no": {
+       "11": "gives-the-percent-itself",
+       "60": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "12 of the 30 books on a shelf are comics.",
+      "a": "40%",
+      "no": {
+       "12%": "takes-the-amount-as-the-percent",
+       "60%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A town grows from 5,000 to 10,000 people.",
+      "a": "by 100%",
+      "no": {
+       "by 200%": "forgets-the-whole",
+       "by 50%": "goes-back-by-the-same-percent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A box says “20% more”. The old box had 500 grams.",
+      "a": "600 grams",
+      "no": {
+       "520 grams": "takes-the-percent-for-the-amount",
+       "100 grams": "gives-the-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An ad says: 200% of children like our game.",
+      "a": "A part of a group cannot be more than 100%.",
+      "no": {
+       "Percents may never go above 100.": "thinks-percent-ends-at-100",
+       "Nothing, 200 children were asked.": "takes-the-percent-for-the-amount"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "80% of a number is 40.",
+      "a": "50",
+      "no": {
+       "120": "adds-the-percent-instead",
+       "32": "takes-the-percent-of-the-part"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1% of a number is 7.",
+      "a": "280",
+      "no": {
+       "47": "may-be-guessing",
+       "700": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Seven of 700 light bulbs are broken.",
+      "a": "1%",
+      "no": {
+       "7%": "takes-the-amount-as-the-percent",
+       "10%": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Every fourth tree in a park is an oak.",
+      "a": "25%",
+      "no": {
+       "4%": "takes-the-amount-as-the-percent",
+       "20%": "compares-with-the-other-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The chance of rain rises from 10% to 20%.",
+      "a": "The chance is now twice as high.",
+      "no": {
+       "The chance has grown by one half.": "does-not-test-the-claim",
+       "It will rain on 20 days.": "takes-the-percent-for-the-amount"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "3 of 4 friends have a dog, and 6 of 8 cousins have one.",
+      "a": "It is the same in both.",
+      "no": {
+       "in the group of cousins": "compares-the-counts-only",
+       "in the group of friends": "compares-the-counts-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hundred-boxes",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "20",
+      "p": "35",
+      "m": "7",
+      "f": "35/100 = 7/20, 0.35",
+      "g": "1% of the square, 5% of the strip",
+      "b": "150%",
+      "h": "the whole strip and half of a second one, 30 boxes"
+     },
+     {
+      "n": "50",
+      "p": "12",
+      "m": "6",
+      "f": "12/100 = 3/25, 0.12",
+      "g": "1% of the square, 2% of the strip",
+      "b": "120%",
+      "h": "the whole strip and 10 more boxes"
+     },
+     {
+      "n": "40",
+      "p": "45",
+      "m": "18",
+      "f": "45/100 = 9/20, 0.45",
+      "g": "1% of the square, 2.5% of the strip",
+      "b": "110%",
+      "h": "the whole strip and 4 more boxes"
+     },
+     {
+      "n": "25",
+      "p": "8",
+      "m": "2",
+      "f": "8/100 = 2/25, 0.08",
+      "g": "1% of the square, 4% of the strip",
+      "b": "200%",
+      "h": "two whole strips, 50 boxes"
+     }
+    ]
+   },
+   "materials": "squared paper, two pencils of different colors",
+   "setup": "draw a square of 10 by 10 boxes and a strip of {n} boxes; both are one whole",
+   "ask": "color {p}% of the square; how many boxes are that? | color {p}% of the strip; how many boxes now? ({m}) | the percent is the same: why is the number of boxes not? | write {p}% as a fraction and as a decimal ({f}) | color one more box in both: how many percent of the whole is that box? ({g}) | how would you show {b} of the strip? ({h}) | finish the sentence for somebody who thinks {p}% is always {p} things: “It depends on ...”",
+   "watch": [
+    {
+     "see": "{p} boxes are colored in the strip as well",
+     "means": "the percent was taken as a count",
+     "next": "how many of 100 boxes does one box of the strip stand for?"
+    },
+    {
+     "see": "the decimal has its point in another place",
+     "means": "one box of 100 is one hundredth, 0.01",
+     "next": "say it aloud: “hundredths”"
+    },
+    {
+     "see": "more than 100% seems impossible",
+     "means": "it is, for a part of one strip",
+     "next": "draw a second strip: how much is that in percent of the first?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing the whole in a fresh story": "no form; the list has it",
+  "percent of a number, growth and discount as drill": "topics percent-of-a-number and percent-increase-decrease"
+ },
+ "sources": [
+  "https://dergipark.org.tr/tr/download/article-file/4470808 (a study of 255 seventh graders; summary and first pages read)"
+ ],
+ "lines": {
+  "pct.i1": "How many dollars are taken off?",
+  "pct.i1.why": "30 of every 100 dollars, and there are two hundreds.",
+  "pct.i2": "What does it cost now?",
+  "pct.i2.why": "10% of 20 is 2, and 20 − 2 = 18.",
+  "pct.i3": "Which result is better?",
+  "pct.i3.why": "17/20 = 85/100, but 39/50 = 78/100.",
+  "pct.i4": "Who got the higher percent right?",
+  "pct.i4.why": "Ava 9/12 = 75%, Ben 16/20 = 80%.",
+  "pct.i5": "How high is it now?",
+  "pct.i5.why": "100% is 40 cm and 50% is 20 cm.",
+  "pct.i6": "When does 150% make sense?",
+  "pct.i6.why": "A part of a whole ends at 100%. A comparison with an earlier amount does not.",
+  "pct.i7": "Which percent means one half of one hundredth?",
+  "pct.i7.why": "1% is one hundredth, and half of that is 0.5%.",
+  "pct.i8": "Which one is the least?",
+  "pct.i8.why": "0.9% = 0.009. The other two are 0.09.",
+  "pct.i9": "What does 3% mean here?",
+  "pct.i9.why": "The whole is the milk, and 3 of every 100 parts are fat.",
+  "pct.i10": "Which one is not equal to the others: 3/5, 0.6, 60%, 0.06?",
+  "pct.i10.why": "3/5 = 60/100 = 0.6. 0.06 is only 6%.",
+  "pct.i11": "What is right?",
+  "pct.i11.why": "3 ÷ 8 = 0.375.",
+  "pct.i12": "How long will it last, if you use it as before?",
+  "pct.i12.why": "25% is one fourth, and a fourth of 12 is 3.",
+  "pct.i13": "What percent ride a bike?",
+  "pct.i13.why": "All together are 100%.",
+  "pct.i14": "What is the price now?",
+  "pct.i14.why": "20% of 120 is 24, and 120 − 24 = 96.",
+  "pct.i15": "What do you pay?",
+  "pct.i15.why": "80 dollars after the first step. 10% of 80 is 8.",
+  "pct.i16": "In which grade do more children sing?",
+  "pct.i16.why": "50% of 20 is 10, but 30% of 100 is 30.",
+  "pct.i17": "What percent is white?",
+  "pct.i17.why": "100 − 7 = 93 boxes of 100.",
+  "pct.i18": "What percent is gray?",
+  "pct.i18.why": "Each box is 5 of 100, and 7 × 5 = 35.",
+  "pct.i19": "Which number is close?",
+  "pct.i19.why": "49% is almost one half, and half of 802 is 401.",
+  "pct.i20": "Which number is close?",
+  "pct.i20.why": "10% of 58 is 5.8.",
+  "pct.i21": "What percent are comics?",
+  "pct.i21.why": "12/30 = 4/10 = 40/100.",
+  "pct.i22": "By what percent did it grow?",
+  "pct.i22.why": "It grew by 5,000, and that is as much as there was before.",
+  "pct.i23": "How much is in the new one?",
+  "pct.i23.why": "20% of 500 is 100.",
+  "pct.i24": "What is wrong?",
+  "pct.i24.why": "Children who like it are a part of all children. All of them would be 100%.",
+  "pct.i25": "What is 100% of it?",
+  "pct.i25.why": "10% is 5, so 100% is 50.",
+  "pct.i26": "What is 40% of it?",
+  "pct.i26.why": "40 times as much as 1%: 40 × 7.",
+  "pct.i27": "What percent is that?",
+  "pct.i27.why": "7 of 700 is 1 of 100.",
+  "pct.i28": "What percent of the trees are oaks?",
+  "pct.i28.why": "1 of 4 is 25 of 100.",
+  "pct.i29": "Which sentence is right?",
+  "pct.i29.why": "The number 20 is twice 10.",
+  "pct.i30": "In which group is the percent higher?",
+  "pct.i30.why": "3/4 = 6/8 = 75%."
+ }
+}

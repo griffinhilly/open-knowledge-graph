@@ -41,6 +41,10 @@
   "thinks-visitors-want-to-help": {
    "means": "This is the most usual idea, that insects do it on purpose.",
    "next": "Ask, \"What does the bee get there?\""
+  },
+  "overlooks-the-visitor": {
+   "means": "Your child may know that wind can carry pollen, and think so of this flower too.",
+   "next": "Ask, \"What could draw a visitor here: color, scent or nectar?\""
   }
  },
  "tasks": {

@@ -1,0 +1,210 @@
+{
+ "title": "Light inside a shadow",
+ "intro": "You are learning why a shadow is seldom without light. Then you can tell where a glow comes from and how light it should be.",
+ "errors": {
+  "forgets-the-bounce": {
+   "means": "Shadow may sound to you like no light at all.",
+   "next": "Ask what lit thing the dark side faces."
+  },
+  "makes-it-as-light-as-the-light-side": {
+   "means": "Beside the dark band, the glow looks lighter than it is.",
+   "next": "Compare it directly with the light side."
+  },
+  "takes-the-things-own-color": {
+   "means": "You may be going by the color of the thing itself.",
+   "next": "Ask which light gets to this side."
+  },
+  "looks-on-the-wrong-side": {
+   "means": "The bright spot and the glow are both light, so you may have mixed them.",
+   "next": "Look on the side away from the lamp."
+  },
+  "takes-it-for-a-lamp": {
+   "means": "It can look as if the thing shines from inside.",
+   "next": "Cover what is beside it and see if the glow goes."
+  },
+  "takes-the-studio-rule-for-a-law": {
+   "means": "The rule is repeated in many drawing books.",
+   "next": "Ask: dull thing, one lamp, something lit nearby?"
+  },
+  "says-fits": {
+   "means": "You may have checked one pair only.",
+   "next": "Check the light side and the band as well."
+  },
+  "says-too-light": {
+   "means": "You may have turned the scale round.",
+   "next": "Remember that 1 is white and 9 is black."
+  },
+  "says-no-glow": {
+   "means": "You may have compared with the light side.",
+   "next": "Compare the lower edge with the darkest band."
+  }
+ },
+ "tasks": {
+  "who-lights-the-shadow": {
+   "title": "Who lights the shadow?",
+   "about": "This checks that you can tell where a glow in a shadow comes from and what changes it."
+  },
+  "does-the-glow-fit": {
+   "title": "Does the glow fit?",
+   "about": "This checks that you can judge the values of a shaded thing."
+  },
+  "swap-the-ground": {
+   "title": "Swap the ground",
+   "materials": "a dull white thing, such as a ball of paper or a table tennis ball; three sheets or covers: {g}; a window or one lamp at the side; a sheet with a small hole",
+   "setup": "Put the white thing on the first ground, near the window or lamp. Turn all other lamps off. Your grounds: {g}.",
+   "say": "Find the darkest band. What lies below it, near the ground? Give it a number from 1 (white) to 9 through the small hole. Swap the ground and keep all else. Which ground makes the lower edge lightest, and which darkest? Which one tints it? Hold a sheet upright close to the dark side, then move it away slowly. Write the rule with these words: light, large, near, lit. The light and dark part works without telling hues apart.",
+   "watch": [
+    {
+     "see": "If there is no glow at all:",
+     "means": "The light is too flat, or another lamp is on.",
+     "next": "Lay a white sheet close by, on the dark side."
+    },
+    {
+     "see": "If the tint is very faint:",
+     "means": "That is normal.",
+     "next": "Bring the colored sheet closer and compare with it away."
+    },
+    {
+     "see": "If the glow seems as light as the lit side:",
+     "means": "Its dark neighbor lifts it.",
+     "next": "Compare both through two holes."
+    },
+    {
+     "see": "If the foil makes a sharp bright spot:",
+     "means": "It mirrors the lamp.",
+     "next": "Note this: shiny things follow other rules."
+    }
+   ],
+   "safety": "Never look into a lamp or at the Sun, and do not shine a flashlight into eyes. Do not touch a lamp that gets hot.",
+   "values": {
+    "white, black, red": "white, black, red",
+    "white, dark blue, yellow": "white, dark blue, yellow",
+    "shiny foil, dull gray, green": "shiny foil, dull gray, green"
+   }
+  },
+  "one-egg-two-tables": {
+   "title": "One egg, two tables",
+   "materials": "paper, pencil, eraser",
+   "setup": "Draw the same egg twice, lit from the upper left: once on or above {a}, once on or above {b}.",
+   "say": "Write the plan first, four numbers for each egg: light side, turning, darkest band, lower edge. Put in the whole dark side as one even tone. Darken the band a little. Do not rub out the lower edge; just leave it. Compare it with the light side: is it darker? Then draw the second egg. Cover the grounds with your hand. Can a partner tell from the eggs alone which is which?",
+   "watch": [
+    {
+     "see": "If both eggs look the same:",
+     "means": "Your plan had the same last number.",
+     "next": "Ask what each ground sends up."
+    },
+    {
+     "see": "If the egg looks like glass:",
+     "means": "The glow is too light or has a hard edge.",
+     "next": "Shade over it softly."
+    },
+    {
+     "see": "If a black outline runs round the dark side:",
+     "means": "That is a habit.",
+     "next": "Let the lower edge meet the ground by tone."
+    },
+    {
+     "see": "If your partner cannot tell:",
+     "means": "The difference is small in real life too.",
+     "next": "Make it one step stronger."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bounce.i1": "Where on the ball will you look for a reddish glow? Tap one. Then tap the check mark.",
+  "bounce.i1.why": "The lit cloth sends red light up, and it shows best where the lamp does not reach.",
+  "bounce.i2": "On which one is the dark side of the ball lighter? Tap one. Then tap the check mark.",
+  "bounce.i2.why": "White sends back much of the light, black sends back little.",
+  "bounce.i3": "What color will creep into its shaded side? Tap one. Then tap the check mark.",
+  "bounce.i3.why": "The wall catches light from the window and returns yellowish light.",
+  "bounce.i4": "What changes on the cheek? Tap one. Then tap the check mark.",
+  "bounce.i4.why": "The hint came from the sheet. Without it there is no green light.",
+  "bounce.i5": "How does the underside look, compared with a stone on dark soil? Tap one. Then tap the check mark.",
+  "bounce.i5.why": "Snow returns nearly all the light that falls on it.",
+  "bounce.i6": "What does its dark side look like? Tap one. Then tap the check mark.",
+  "bounce.i6.why": "Without a surface that sends light back there is no bounce.",
+  "bounce.i7": "What does the ball look like? Tap one. Then tap the check mark.",
+  "bounce.i7.why": "The difference between light side and dark side is gone.",
+  "bounce.i8": "What is true? Tap one. Then tap the check mark.",
+  "bounce.i8.why": "Cover the lit cloth, and the glow is gone.",
+  "bounce.i9": "Why is the underside of the chin not black? Tap one. Then tap the check mark.",
+  "bounce.i9.why": "The shirt is a large light surface close by.",
+  "bounce.i10": "When is the glow stronger? Tap one. Then tap the check mark.",
+  "bounce.i10.why": "Close by, the wall fills more of the view from the dark side.",
+  "bounce.i11": "How strong is the red glow on the ball? Tap one. Then tap the check mark.",
+  "bounce.i11.why": "The cloth can only send on the light that reaches it.",
+  "bounce.i12": "Where is the darkest band of the ball itself? Tap one. Then tap the check mark.",
+  "bounce.i12.why": "There neither the lamp nor the table sends much light. It is called the core shadow.",
+  "bounce.i13": "Can its dark side hold a spot as bright as the sheet? Tap one. Then tap the check mark.",
+  "bounce.i13.why": "“Darker than the light side” is a rule for dull things with one lamp.",
+  "bounce.i14": "You want to be sure how light the glow is. What helps? Tap one. Then tap the check mark.",
+  "bounce.i14.why": "Beside the dark band the glow looks lighter than it is.",
+  "bounce.i15": "It suddenly looks darker. Why? Tap one. Then tap the check mark.",
+  "bounce.i15.why": "Beside dark, a gray looks lighter.",
+  "bounce.i16": "What do you expect? Tap one. Then tap the check mark.",
+  "bounce.i16.why": "Each side gets light from what lies next to it.",
+  "bounce.i17": "How can you show the bounce? Tap one. Then tap the check mark.",
+  "bounce.i17.why": "A pencil shows how light it is, not which hue it has.",
+  "bounce.i18": "Which hint of color can get into the gray? Tap one. Then tap the check mark.",
+  "bounce.i18.why": "The lawn sends green light in from the side.",
+  "bounce.i19": "You check the real egg on its white plate. What did you probably leave out? Tap one. Then tap the check mark.",
+  "bounce.i19.why": "The plate sends light back to the lower edge.",
+  "bounce.i20": "What is the gentlest way to mend it? Tap one. Then tap the check mark.",
+  "bounce.i20.why": "Then the light side stays the lightest part.",
+  "bounce.i21": "What for? Tap one. Then tap the check mark.",
+  "bounce.i21.why": "The board catches light and sends it back.",
+  "bounce.i22": "What happens to the shaded side? Tap one. Then tap the check mark.",
+  "bounce.i22.why": "Black soaks up the light that a white wall behind it would have sent.",
+  "bounce.i23": "Where do they come from? Tap one. Then tap the check mark.",
+  "bounce.i23.why": "Water mirrors part of the light, and the waves move it about.",
+  "bounce.i24": "What is going on? Tap one. Then tap the check mark.",
+  "bounce.i24.why": "Bounce works both ways: each lit thing is a small lamp for its neighbors.",
+  "bounce.i25": "What is a good first check? Tap one. Then tap the check mark.",
+  "bounce.i25.why": "The sheet makes the bounce stronger. If it shows now, you know what to look for.",
+  "bounce.i26": "For which setup is this a good rule? Tap one. Then tap the check mark.",
+  "bounce.i26.why": "With mirrors, water or two lamps it can fail.",
+  "bounce.i27": "What happens to the red glow? Tap one. Then tap the check mark.",
+  "bounce.i27.why": "The black sheet catches the red light before it gets to the ball.",
+  "bounce.i28": "How does light get under it? Tap one. Then tap the check mark.",
+  "bounce.i28.why": "Daylight falls on floor and walls first, and a part of it goes on under the table.",
+  "bounce.i29": "What happens to the glow on the statue? Tap one. Then tap the check mark.",
+  "bounce.i29.why": "The wall can only pass on what it receives.",
+  "bounce.i30": "Where may the wall look slightly yellow? Tap one. Then tap the check mark.",
+  "bounce.i30.why": "The lit petals send yellowish light to the wall beside them.",
+  "glow": "A drawing of a dull thing under one lamp, 1 white to 9 black. What about the light from below at its lower edge? Tap one. Then tap the check mark.",
+  "glow.f": "It fits.",
+  "glow.l": "It is too light.",
+  "glow.n": "It is missing.",
+  "glow.w1": "4 lies between 3 and 6: lighter than the band, darker than the light side.",
+  "glow.w2": "The edge, 3, is lighter than the band at 5 and darker than 2 on the light side.",
+  "glow.w3": "The band is 9 and the light side 3, so 8 sits between them.",
+  "glow.w4": "With 4 on the light side and 8 in the band, an edge of 6 fits.",
+  "glow.w5": "An edge of 4 is brighter than the band of 5, yet dimmer than the light side.",
+  "glow.w6": "7 lies between 5 and 9: lighter than the band, darker than the light side.",
+  "glow.w7": "The edge, 4, is lighter than the band at 9 and darker than 2 on the light side.",
+  "glow.w8": "The band is 7 and the light side 3, so 6 sits between them.",
+  "glow.w9": "With 3 on the light side and 8 in the band, an edge of 4 fits.",
+  "glow.w10": "An edge of 8 is brighter than the band of 9, yet dimmer than the light side.",
+  "glow.w11": "3 is as light as a part of the light side, which goes from 2 to 4.",
+  "glow.w12": "The light side runs from 2 to 3, and the edge reaches that with 3.",
+  "glow.w13": "An edge of 3 matches the lit side, 3 to 4.",
+  "glow.w14": "The glow at 2 falls within the values of the light side, 2 to 3.",
+  "glow.w15": "With 3, the shaded edge is no darker than parts of the lit side (3 to 5).",
+  "glow.w16": "1 is as light as a part of the light side, which goes from 1 to 3.",
+  "glow.w17": "The light side runs from 3 to 5, and the edge reaches that with 3.",
+  "glow.w18": "An edge of 4 matches the lit side, 3 to 5.",
+  "glow.w19": "The glow at 1 falls within the values of the light side, 1 to 2.",
+  "glow.w20": "With 1, the shaded edge is no darker than parts of the lit side (1 to 2).",
+  "glow.w21": "The lower edge is 8, just like the band, so nothing shows the light from below.",
+  "glow.w22": "Band and lower edge are both 9: no light from below appears.",
+  "glow.w23": "The edge stays at 9, the value of the band, so the glow is left out.",
+  "glow.w24": "Nothing gets lighter below the band, since the edge is 7 too.",
+  "glow.w25": "An edge of 9 repeats the band, and the bounce cannot be seen.",
+  "glow.w26": "The lower edge is 7, just like the band, so nothing shows the light from below.",
+  "glow.w27": "Band and lower edge are both 6: no light from below appears.",
+  "glow.w28": "The edge stays at 9, the value of the band, so the glow is left out.",
+  "glow.w29": "Nothing gets lighter below the band, since the edge is 7 too.",
+  "glow.w30": "An edge of 8 repeats the band, and the bounce cannot be seen."
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "title": "Size and what it says",
+ "intro": "You are learning that size works by comparison. You also learn that large can mean different things in different pictures.",
+ "errors": {
+  "goes-by-the-largest-number": {
+   "means": "You may be looking at the title’s number alone.",
+   "next": "Divide the title size by the next size."
+  },
+  "goes-by-the-difference": {
+   "means": "You may be subtracting. A step of 20 is much beside 10 and little beside 100.",
+   "next": "Ask: how many times as large?"
+  },
+  "reads-rank-as-distance": {
+   "means": "This size shows rank, not nearness. Photos can train us to read it as distance.",
+   "next": "Look for other signs of depth: overlap, ground or haze."
+  },
+  "reads-distance-as-rank": {
+   "means": "This size comes from nearness. A large figure can easily look important.",
+   "next": "Ask: would the size change if they walked away?"
+  },
+  "forgets-the-real-size": {
+   "means": "The thing may simply be that big. You may be hunting for a hidden meaning.",
+   "next": "How large are the two in life?"
+  },
+  "forgets-the-layout": {
+   "means": "This is a page to read, so size guides the reading.",
+   "next": "Ask: is it a page to read?"
+  },
+  "goes-by-the-smallest-line": {
+   "means": "Small text can make any title look large. You may be going by the text lines alone.",
+   "next": "Divide each title by its own next line."
+  },
+  "takes-it-for-real-size": {
+   "means": "In life the two do not differ this much. The size comes from something else.",
+   "next": "Ask how large the two are in life."
+  },
+  "takes-it-for-a-page": {
+   "means": "This is a picture, not a page of text.",
+   "next": "Ask: is there anything to read in order?"
+  }
+ },
+ "tasks": {
+  "how-many-times-as-large": {
+   "title": "How many times as large?",
+   "about": "This checks that you can find the strongest size contrast by dividing."
+  },
+  "what-does-large-mean-here": {
+   "title": "What does large mean here?",
+   "about": "This checks that you can say what size tells you in a described picture."
+  },
+  "huge-and-tiny-without-growing": {
+   "title": "Huge or tiny, same size",
+   "materials": "pencil and two sheets of paper",
+   "setup": "Draw {o} twice, exactly the same size.",
+   "say": "On sheet one, make it look huge. Add small things, for example {g}. On sheet two, make it look tiny. Add large things, for example {k}. Do not change the size of the first thing. Measure both with your fingers to be sure. Show the sheets to a partner and ask how big the thing is in each. Alone, lay them aside for an hour and look again. Then say in one sentence what you changed and what you did not.",
+   "watch": [
+    {
+     "see": "If the object grew a little on sheet one:",
+     "means": "The test is spoiled.",
+     "next": "Trace the same outline on both sheets."
+    },
+    {
+     "see": "If the small things do not read as small things:",
+     "means": "Nobody can use them as a measure.",
+     "next": "Choose something whose size everybody knows."
+    },
+    {
+     "see": "If your partner calls it a model or a toy:",
+     "means": "That is another fair reading.",
+     "next": "Ask what made them think so."
+    }
+   ]
+  },
+  "by-rank-and-by-distance": {
+   "title": "Rank or distance",
+   "materials": "pencil and paper",
+   "setup": "Your scene: {z}. Somebody to honor: {v}.",
+   "say": "Draw the scene twice with stick figures. First by rank: all stand on one line, and size says who matters most. Then by distance: the honored person stands far back and the others stand in front. Make far people smaller, place their feet higher, and let near ones cover them a little. Now the honored one is small. Find one way to lift them without making them bigger. Tell a partner, or write down, what each drawing says.",
+   "watch": [
+    {
+     "see": "If in the first drawing feet stand at different heights:",
+     "means": "It may be read as distance.",
+     "next": "Put all feet on one line."
+    },
+    {
+     "see": "If the far person is lost:",
+     "means": "Size no longer helps them.",
+     "next": "Give them tone, empty room or the place where lines meet."
+    },
+    {
+     "see": "If both drawings feel the same:",
+     "means": "The signs of depth are too weak.",
+     "next": "Add a road or a floor that narrows."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ratio.i1": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i1.why": "27 is 3 times 9. 132 is only 1.2 times 110, and 72 is 2 times 36.",
+  "ratio.i2": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i2.why": "80 is 4 times 20. 108 is only 1.2 times 90, and 15 is 1.5 times 10.",
+  "ratio.i3": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i3.why": "30 is 5 times 6. 100 is only 1.25 times 80, and 64 is 2 times 32.",
+  "ratio.i4": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i4.why": "95 is 5 times 19. 130 is only 1.25 times 104, and 9 is 1.5 times 6.",
+  "ratio.i5": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i5.why": "50 is 5 times 10. 96 is only 1.5 times 64, and 85 is 2.5 times 34.",
+  "ratio.i6": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i6.why": "60 is 5 times 12. 132 is only 1.5 times 88, and 15 is 1.5 times 10.",
+  "ratio.i7": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i7.why": "24 is 4 times 6. 87 is only 1.5 times 58, and 55 is 2.5 times 22.",
+  "ratio.i8": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i8.why": "63 is 3 times 21. 129 is only 1.5 times 86, and 18 is 2 times 9.",
+  "ratio.i9": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i9.why": "48 is 4 times 12. 120 is only 1.5 times 80, and 86 is 2 times 43.",
+  "ratio.i10": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i10.why": "36 is 3 times 12. 84 is only 1.2 times 70, and 20 is 2 times 10.",
+  "ratio.i11": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i11.why": "35 is 5 times 7. 102 is only 1.5 times 68, and 65 is 2.5 times 26.",
+  "ratio.i12": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i12.why": "110 is 5 times 22. 120 is only 1.2 times 100, and 14 is 2 times 7.",
+  "ratio.i13": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i13.why": "33 is 3 times 11. 125 is only 1.25 times 100, and 80 is 2 times 40.",
+  "ratio.i14": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i14.why": "76 is 4 times 19. 105 is only 1.25 times 84, and 22 is 2 times 11.",
+  "ratio.i15": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i15.why": "36 is 4 times 9. 115 is only 1.25 times 92, and 70 is 2 times 35.",
+  "ratio.i16": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i16.why": "54 is 3 times 18. 108 is only 1.5 times 72, and 12 is 1.5 times 8.",
+  "ratio.i17": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i17.why": "44 is 4 times 11. 96 is only 1.2 times 80, and 80 is 2.5 times 32.",
+  "ratio.i18": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i18.why": "42 is 3 times 14. 75 is only 1.5 times 50, and 12 is 1.5 times 8.",
+  "ratio.i19": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i19.why": "18 is 3 times 6. 110 is only 1.1 times 100, and 46 is 2 times 23.",
+  "ratio.i20": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i20.why": "75 is 5 times 15. 99 is only 1.1 times 90, and 20 is 2 times 10.",
+  "ratio.i21": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i21.why": "52 is 4 times 13. 105 is only 1.5 times 70, and 95 is 2.5 times 38.",
+  "ratio.i22": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i22.why": "70 is 5 times 14. 121 is only 1.1 times 110, and 16 is 2 times 8.",
+  "ratio.i23": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i23.why": "28 is 4 times 7. 88 is only 1.1 times 80, and 60 is 2 times 30.",
+  "ratio.i24": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i24.why": "45 is 3 times 15. 85 is only 1.25 times 68, and 12 is 1.5 times 8.",
+  "ratio.i25": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i25.why": "32 is 4 times 8. 93 is only 1.5 times 62, and 80 is 2.5 times 32.",
+  "ratio.i26": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i26.why": "60 is 3 times 20. 120 is only 1.25 times 96, and 18 is 2 times 9.",
+  "ratio.i27": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i27.why": "45 is 5 times 9. 123 is only 1.5 times 82, and 95 is 2.5 times 38.",
+  "ratio.i28": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i28.why": "100 is 5 times 20. 117 is only 1.5 times 78, and 16 is 2 times 8.",
+  "ratio.i29": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i29.why": "24 is 3 times 8. 72 is only 1.5 times 48, and 70 is 2 times 35.",
+  "ratio.i30": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i30.why": "68 is 4 times 17. 95 is only 1.25 times 76, and 12 is 2 times 6.",
+  "ratio.i31": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i31.why": "21 is 3 times 7. 77 is only 1.1 times 70, and 68 is 2 times 34.",
+  "ratio.i32": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i32.why": "64 is 4 times 16. 90 is only 1.25 times 72, and 14 is 2 times 7.",
+  "ratio.i33": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i33.why": "30 is 3 times 10. 84 is only 1.5 times 56, and 80 is 2 times 40.",
+  "ratio.i34": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i34.why": "39 is 3 times 13. 66 is only 1.1 times 60, and 12 is 1.5 times 8.",
+  "ratio.i35": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i35.why": "40 is 4 times 10. 114 is only 1.5 times 76, and 94 is 2 times 47.",
+  "ratio.i36": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i36.why": "57 is 3 times 19. 69 is only 1.5 times 46, and 15 is 1.5 times 10.",
+  "ratio.i37": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i37.why": "48 is 3 times 16. 111 is only 1.5 times 74, and 96 is 2 times 48.",
+  "ratio.i38": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i38.why": "66 is 3 times 22. 80 is only 1.25 times 64, and 20 is 2 times 10.",
+  "ratio.i39": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i39.why": "55 is 5 times 11. 110 is only 1.25 times 88, and 95 is 2.5 times 38.",
+  "ratio.i40": "Three posters, letter sizes given. In which one is the title the most times larger than the next line?",
+  "ratio.i40.why": "56 is 4 times 14. 126 is only 1.5 times 84, and 15 is 1.5 times 10.",
+  "meaning": "Two things in a picture differ in size. What does the size tell you here?",
+  "meaning.r": "The picture gives the more important person more size. Nobody is nearer or really a giant.",
+  "meaning.d": "The larger one stands nearer to us.",
+  "meaning.s": "One is really larger than the other in life.",
+  "meaning.l": "Size tells the reader what to read first.",
+  "meaning.w8": "No grandmother is taller than a house. The child gave her size for what she means.",
+  "meaning.w11": "A church is larger than a man, so only nearness can explain it.",
+  "meaning.w13": "The mountain is far off. The boats in the water show how near we are to the wave.",
+  "meaning.w20": "The mules stand right at the cliff, so distance does not explain it. The cliff really is that large."
+ }
+}

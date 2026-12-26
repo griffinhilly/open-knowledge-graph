@@ -69,6 +69,11 @@
    "looks": "chooses the inches, though that one is shorter",
    "suggests": "may think that inches always win, because an inch is longer",
    "next": "change the inches to centimeters first, then compare the numbers"
+  },
+  "sees-a-gap-but-not-which": {
+   "looks": "sees that something is open, but not that the unit is gone",
+   "suggests": "may see that something is open, but not that the word for the unit is gone",
+   "next": "ask: 6 what? 6 steps, or 6 inches?"
   }
  },
  "lines": {
@@ -231,7 +236,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -239,7 +244,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -247,7 +252,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -255,7 +260,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -263,7 +268,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -271,7 +276,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -279,7 +284,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      },
      {
@@ -287,7 +292,7 @@
       "g": "miss",
       "e": {
        "yes": "overlooks-the-missing-unit",
-       "dep": "overlooks-the-missing-unit"
+       "dep": "sees-a-gap-but-not-which"
       }
      }
     ]

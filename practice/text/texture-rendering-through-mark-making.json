@@ -1,0 +1,171 @@
+{
+ "title": "Drawing textures with marks",
+ "intro": "You are learning to suggest rough, soft and smooth surfaces with many small marks. You also learn to change one thing at a time.",
+ "errors": {
+  "mixes-the-marks": {
+   "means": "You may be mixing up the kinds of marks, since their names are close.",
+   "next": "Ask: dots or lines? One set or two? Straight or in loops?"
+  },
+  "changes-another-thing": {
+   "means": "You may be naming a property that did not change, because several often change together.",
+   "next": "Compare size, spacing, direction and pressure one by one."
+  },
+  "draws-every-detail": {
+   "means": "You may want every hair or grain drawn, as if more detail looked more real.",
+   "next": "Half close your eyes. What is left?"
+  },
+  "one-mark-one-thing": {
+   "means": "You may be tying one mark to one surface as a law, because lists in books look like laws.",
+   "next": "Find a second mark that works too."
+  }
+ },
+ "tasks": {
+  "name-the-mark": {
+   "title": "Name the mark",
+   "about": "This checks that you can tell four kinds of marks apart."
+  },
+  "change-one-thing": {
+   "title": "Change one thing",
+   "about": "This checks that you can name what changed and choose a change that helps."
+  },
+  "three-patches-no-names": {
+   "title": "Three patches, no names",
+   "materials": "three things you may touch, pencil, paper, blunt scissors, scrap paper",
+   "setup": "Lay out {a}.",
+   "say": "1. Rule three three-finger squares. Draw surfaces only, no outlines.\n2. Look first: which way do marks run, what shape are they, how sharp are bright spots?\n3. Fill each with its own marks.\n4. Name it on the back, cut out and mix.\n5. A partner matches patch to thing. Alone, try tomorrow from three steps.\n6. How many of three?\n7. Change one thing in the hardest patch: spacing, direction, pressure or size.\n8. Test again.",
+   "watch": [
+    {
+     "see": "If two patches look alike:",
+     "means": "They share direction and spacing.",
+     "next": "Change only the direction of one."
+    },
+    {
+     "see": "If the spoon is full of marks:",
+     "means": "Smooth things need few marks.",
+     "next": "Leave big white places and one sharp dark line."
+    },
+    {
+     "see": "If all three are placed right:",
+     "means": "The marks carry enough.",
+     "next": "Make the next set half as large, with half the marks."
+    },
+    {
+     "see": "If somebody guesses a name that you did not mean:",
+     "means": "Marks can fit two things.",
+     "next": "Ask which mark led there."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nSit down to cut with blunt scissors. Leave glass whole and on the table, and do not touch broken glass."
+  },
+  "let-the-light-rub-it-out": {
+   "title": "Let the light wash it out",
+   "materials": "the thing or a memory of it, pencil, paper, a lamp or window",
+   "setup": "Draw {b}, with light from one side.",
+   "say": "1. Draw the shape lightly.\n2. Half close your eyes. Mark where texture still shows, often between light and dark.\n3. Put {r} there.\n4. Toward the light, leave out every second mark, then most.\n5. In shadow, let marks run into one dark.\n6. Count marks in coin-sized circles: light, middle, shadow. Do they differ?\n7. Cover the middle zone. How much texture is left?",
+   "watch": [
+    {
+     "see": "If the marks are equally dense everywhere:",
+     "means": "That shows a flat pattern.",
+     "next": "Take marks out on the light side with the eraser."
+    },
+    {
+     "see": "If the light side looks empty and unfinished:",
+     "means": "There is no hint left.",
+     "next": "Put back three marks near the rim."
+    },
+    {
+     "see": "If the outline does all the work:",
+     "means": "The texture stops at a line.",
+     "next": "Let a few marks break the outline."
+    },
+    {
+     "see": "If it takes very long:",
+     "means": "You may be drawing every detail.",
+     "next": "Set a limit of 60 marks for the whole thing."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "mark": "Which kind of mark is described? Tap one. Then tap the check mark.",
+  "mark.h": "Lines lie side by side and do not cross.",
+  "mark.c": "A second set of lines crosses the first.",
+  "mark.d": "The gray is made from separate dots.",
+  "mark.s": "The line curls and wanders without a fixed direction.",
+  "mark.w1": "One direction, one set: hatching.",
+  "mark.w2": "The lines run alongside each other and never cross.",
+  "mark.w3": "Hatching may bend. The lines still do not cross.",
+  "mark.w4": "Lines beside lines, no crossing.",
+  "mark.w5": "The gaps change, but it is still one set of lines.",
+  "mark.w6": "Pressure changes along each line. The set stays one.",
+  "mark.w7": "One pull gives one set of lines side by side.",
+  "mark.w8": "Two sets cross, and that makes a net.",
+  "mark.w9": "Diamonds appear where two sets of lines cross.",
+  "mark.w10": "The new set runs across the old one.",
+  "mark.w11": "A wire fence is two sets of slanting lines.",
+  "mark.w12": "Upright and level lines cross.",
+  "mark.w13": "More than two sets still count as cross-hatching.",
+  "mark.w14": "Bent lines can cross as well.",
+  "mark.w15": "A pen that does not slide leaves dots.",
+  "mark.w16": "Specks are dots, and their number makes the gray.",
+  "mark.w17": "Separate points, no lines.",
+  "mark.w18": "A mark that is no longer than it is wide is a dot.",
+  "mark.w19": "Taps leave dots.",
+  "mark.w20": "Points that thin out make a lighter gray.",
+  "mark.w21": "Tiny round specks are dots.",
+  "mark.w22": "Curling without a direction is scribbling.",
+  "mark.w23": "Loops that lie over one another at random: scumbling.",
+  "mark.w24": "One wandering line, no order.",
+  "mark.w25": "Little circles at random make an even, cloudy gray.",
+  "mark.w26": "Round, loose movement: scumbling.",
+  "mark.w27": "Steel wool is a tangle of curls.",
+  "mark.w28": "Curls without order.",
+  "change.i1": "What changed? Tap one. Then tap the check mark.",
+  "change.i1.why": "Same dots, wider gaps. B looks lighter.",
+  "change.i2": "What changed? Tap one. Then tap the check mark.",
+  "change.i2.why": "B can look like stubble or felt, A more like combed hair.",
+  "change.i3": "What changed? Tap one. Then tap the check mark.",
+  "change.i3.why": "The lines stand where they stood. They are only darker and wider.",
+  "change.i4": "What do you try first? Tap one. Then tap the check mark.",
+  "change.i4.why": "In the light the eye fills in what is missing.",
+  "change.i5": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "change.i5.why": "Dots that lie in long rows can show grain too. The rule is a tip.",
+  "change.i6": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "change.i6.why": "Smooth metal has slow changes of gray beside sharp bright spots.",
+  "change.i7": "What will viewers notice? Tap one. Then tap the check mark.",
+  "change.i7.why": "Direction tells how hair lies.",
+  "change.i8": "Which plan gives the most for the time? Tap one. Then tap the check mark.",
+  "change.i8.why": "The eye goes on with a pattern that has been started.",
+  "change.i9": "What would help? Tap one. Then tap the check mark.",
+  "change.i9.why": "The strokes fit both. The form below tells them apart.",
+  "change.i10": "Which change can do that? Tap one. Then tap the check mark.",
+  "change.i10.why": "Strokes that jump from pale to dark look rougher than even ones.",
+  "change.i11": "Where do you expect the sharper bright spots? Tap one. Then tap the check mark.",
+  "change.i11.why": "Smooth, shiny things mirror the light in small sharp spots. Wool scatters it.",
+  "change.i12": "What is missing? Tap one. Then tap the check mark.",
+  "change.i12.why": "Marks have to show texture and light at once.",
+  "change.i13": "What does that tell you? Tap one. Then tap the check mark.",
+  "change.i13.why": "Marks melt together with distance.",
+  "change.i14": "What did the rubbing take away? Tap one. Then tap the check mark.",
+  "change.i14.why": "Dark marks beside white gaps made it rough.",
+  "change.i15": "Why can you not say what did it? Tap one. Then tap the check mark.",
+  "change.i15.why": "Length and pressure both changed. Change one at a time.",
+  "change.i16": "What change makes it look twisted? Tap one. Then tap the check mark.",
+  "change.i16.why": "The strands wind round, so slanting marks that repeat tell the twist.",
+  "change.i17": "What can the marks do there? Tap one. Then tap the check mark.",
+  "change.i17.why": "A worn place is smoother than its surroundings.",
+  "change.i18": "How do the leaves differ in a drawing? Tap one. Then tap the check mark.",
+  "change.i18.why": "From far away the single leaf cannot be seen.",
+  "change.i19": "Which way does the patch get darker? Tap one. Then tap the check mark.",
+  "change.i19.why": "More dots leave less white.",
+  "change.i20": "Did the artist forget the rest? Tap one. Then tap the check mark.",
+  "change.i20.why": "A few marks are enough for the eye to go on.",
+  "change.i21": "What would look smoother? Tap one. Then tap the check mark.",
+  "change.i21.why": "A visible net looks like coarse threads.",
+  "change.i22": "What makes the drop look wet? Tap one. Then tap the check mark.",
+  "change.i22.why": "A drop is smooth and shows the light as a small sharp spot.",
+  "change.i23": "What do you change first? Tap one. Then tap the check mark.",
+  "change.i23.why": "Look for one difference each: sharp stones, round holes, soft tufts."
+ }
+}

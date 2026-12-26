@@ -1,0 +1,196 @@
+{
+ "title": "Clues to depth",
+ "intro": "You are learning how a flat picture shows depth with several clues at once. Then you can find a clue that disagrees and mend the picture.",
+ "errors": {
+  "takes-an-agreeing-clue": {
+   "means": "You may not have asked each clue in turn.",
+   "next": "Write A or B beside each clue."
+  },
+  "color-beats-covering": {
+   "means": "You may have learned that warm is near, so color decided.",
+   "next": "Look first at what covers what."
+  },
+  "reads-it-the-wrong-way": {
+   "means": "Which way the clue points may have got lost.",
+   "next": "Think of a real meadow: where do near things stand?"
+  },
+  "one-clue-is-enough": {
+   "means": "A picture has many clues, and you may have stopped at one.",
+   "next": "Go through covering, size, place and haze."
+  },
+  "says-near": {
+   "means": "You may be going by strength of color.",
+   "next": "Ask whether this happens only with near things."
+  },
+  "says-far": {
+   "means": "You may be going by the color blue, or by height.",
+   "next": "Ask whether a near thing could look like that too."
+  },
+  "says-nothing": {
+   "means": "You may be too careful here.",
+   "next": "Ask what the usual reason for this look is."
+  }
+ },
+ "tasks": {
+  "which-clue-disagrees": {
+   "title": "Which clue disagrees?",
+   "about": "This checks that you can find the clue that speaks against the others."
+  },
+  "near-far-or-nothing": {
+   "title": "Near, far or nothing?",
+   "about": "This checks that you can say what a clue tells about distance."
+  },
+  "three-layers-two-color-plans": {
+   "title": "Three layers, two plans",
+   "materials": "found paper in warm and cool colors, some pale and some dark; blunt scissors",
+   "setup": "Build a small stage of {s} on a flat sheet, without glue: {l}.",
+   "say": "Plan 1 has warm in front and cool behind. Plan 2 uses the same shapes, sizes, covering and places, with cool in front and warm behind. Which looks deeper to you? Write it down before you ask others. Now make the far layer of plan 2 paler. What changed more, swapping warm and cool or making it pale? Then let the far shape cover the near one. What happens to all your colors? If hues look alike to you, compare pale and dark, the stronger clue.",
+   "watch": [
+    {
+     "see": "If both plans look equally deep:",
+     "means": "Covering and size do most of the work.",
+     "next": "Write that down, since it is a finding."
+    },
+    {
+     "see": "If the back jumps forward in plan 2:",
+     "means": "It may be darker or stronger, not only warmer.",
+     "next": "Swap in a paler warm paper."
+    },
+    {
+     "see": "If all falls apart when the far shape covers the near one:",
+     "means": "Covering wins.",
+     "next": "Put it back and say why."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand.",
+   "values": {
+    "a near hill, a middle hill, a far hill": "a near hill, a middle hill, a far hill"
+   }
+  },
+  "the-picture-that-cannot-be": {
+   "title": "The picture that cannot be",
+   "materials": "paper and pencil",
+   "setup": "Draw two trees and a house whose clues disagree on purpose. Your two clues: {a} and {b}.",
+   "say": "First write what is near by the first clue and what is near by the second. Draw it lightly, then make both clues stronger. Show it to a partner, or look again after an hour. Which clue wins? Mend it with one single change, so that all clues agree. Write one sentence: what you changed, and what the picture now says.",
+   "watch": [
+    {
+     "see": "If one clue wins at once:",
+     "means": "Covering often does that.",
+     "next": "Try two weaker clues against each other."
+    },
+    {
+     "see": "If the picture just looks unfinished:",
+     "means": "The disagreement is too small.",
+     "next": "Make the size or the haze extreme."
+    },
+    {
+     "see": "If somebody finds a story that explains it:",
+     "means": "People look for sense, such as a giant tree.",
+     "next": "Add a thing whose size everybody knows."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "clash.i1": "Two clues agree on which one is nearer. Which clue speaks against them? Tap one. Then tap the check mark.",
+  "clash.i1.why": "Color temperature alone points to tree B. It is a weak clue.",
+  "clash.i2": "Which clue disagrees with the other two? Tap one. Then tap the check mark.",
+  "clash.i2.why": "For house B there is just the warm color, which counts least here.",
+  "clash.i3": "Two clues say the same. Find the one that does not. Tap one. Then tap the check mark.",
+  "clash.i3.why": "Boat A is the hazy one, against what the other clues say. Haze alone favors boat B.",
+  "clash.i4": "One clue argues against the rest. Which one? Tap one. Then tap the check mark.",
+  "clash.i4.why": "Haze alone speaks for tent B: pale things seem far, and tent A is the pale one.",
+  "clash.i5": "Who is near? Find the clue that says otherwise. Tap one. Then tap the check mark.",
+  "clash.i5.why": "Sheep B has just its place on the ground. The rest favor sheep A.",
+  "clash.i6": "Two clues agree on which one is nearer. Which clue speaks against them? Tap one. Then tap the check mark.",
+  "clash.i6.why": "Only size speaks for post B; the other two clues put post A in front.",
+  "clash.i7": "Which clue disagrees with the other two? Tap one. Then tap the check mark.",
+  "clash.i7.why": "Covering puts car B in front. It is the surest clue, so change the two that favor car A.",
+  "clash.i8": "Two clues say the same. Find the one that does not. Tap one. Then tap the check mark.",
+  "clash.i8.why": "Person B wins on size only, and the others say person A.",
+  "clash.i9": "One clue argues against the rest. Which one? Tap one. Then tap the check mark.",
+  "clash.i9.why": "Only size speaks for rock B; the other two clues put rock A in front.",
+  "clash.i10": "Who is near? Find the clue that says otherwise. Tap one. Then tap the check mark.",
+  "clash.i10.why": "Two clues show cow A as nearer. Where it stands helps only cow B.",
+  "clash.i11": "Two clues agree on which one is nearer. Which clue speaks against them? Tap one. Then tap the check mark.",
+  "clash.i11.why": "Bench B has just its place on the ground. The rest favor bench A.",
+  "clash.i12": "Which clue disagrees with the other two? Tap one. Then tap the check mark.",
+  "clash.i12.why": "Haze alone speaks for tower B: pale things seem far, and tower A is the pale one.",
+  "clash.i13": "Two clues say the same. Find the one that does not. Tap one. Then tap the check mark.",
+  "clash.i13.why": "Two clues show tree A as nearer. Where it stands helps only tree B.",
+  "clash.i14": "One clue argues against the rest. Which one? Tap one. Then tap the check mark.",
+  "clash.i14.why": "Only the haze favors house B, because house A looks far and faded.",
+  "clash.i15": "Who is near? Find the clue that says otherwise. Tap one. Then tap the check mark.",
+  "clash.i15.why": "Only size speaks for boat B; the other two clues put boat A in front.",
+  "clash.i16": "Two clues agree on which one is nearer. Which clue speaks against them? Tap one. Then tap the check mark.",
+  "clash.i16.why": "Haze alone speaks for tent B: pale things seem far, and tent A is the pale one.",
+  "clash.i17": "Which clue disagrees with the other two? Tap one. Then tap the check mark.",
+  "clash.i17.why": "Sheep B has just its place on the ground. The rest favor sheep A.",
+  "clash.i18": "Two clues say the same. Find the one that does not. Tap one. Then tap the check mark.",
+  "clash.i18.why": "For post B there is just the warm color, which counts least here.",
+  "clash.i19": "One clue argues against the rest. Which one? Tap one. Then tap the check mark.",
+  "clash.i19.why": "Covering puts car B in front. It is the surest clue, so change the two that favor car A.",
+  "clash.i20": "Who is near? Find the clue that says otherwise. Tap one. Then tap the check mark.",
+  "clash.i20.why": "Only warm and cool speaks for person B, and it is the weakest of the three.",
+  "clash.i21": "Two clues agree on which one is nearer. Which clue speaks against them? Tap one. Then tap the check mark.",
+  "clash.i21.why": "Color temperature alone points to rock B. It is a weak clue.",
+  "clash.i22": "Which clue disagrees with the other two? Tap one. Then tap the check mark.",
+  "clash.i22.why": "Two clues favor cow A. Size alone points to cow B.",
+  "clash.i23": "Two clues say the same. Find the one that does not. Tap one. Then tap the check mark.",
+  "clash.i23.why": "Bench A has two clues, but bench B covers it. Trust the covering and mend the rest.",
+  "clash.i24": "Which one is read as nearer? Tap one. Then tap the check mark.",
+  "clash.i24.why": "Whatever covers is in front.",
+  "clash.i25": "Which one is read as nearer by most? Tap one. Then tap the check mark.",
+  "clash.i25.why": "Strong, sharp contrast speaks for near, and haze for far.",
+  "clash.i26": "Which one is read as nearer? Tap one. Then tap the check mark.",
+  "clash.i26.why": "Size and place both speak for the blue post.",
+  "clash.i27": "Which clue is left? Tap one. Then tap the check mark.",
+  "clash.i27.why": "All other clues are equal here, so the weak one has its chance.",
+  "clash.i28": "What is the surest way? Tap one. Then tap the check mark.",
+  "clash.i28.why": "Covering is the most reliable clue.",
+  "clash.i29": "What helps most? Tap one. Then tap the check mark.",
+  "clash.i29.why": "Small and hazy both say far, and red does not prevent it.",
+  "clash.i30": "Does the higher one have to be farther away? Tap one. Then tap the check mark.",
+  "clash.i30.why": "Height tells distance only for things that stand on level ground.",
+  "clash.i31": "Must the child be farther away? Tap one. Then tap the check mark.",
+  "clash.i31.why": "You know how big children and cats are.",
+  "clash.i32": "What will most people see? Tap one. Then tap the check mark.",
+  "clash.i32.why": "One weak clue does not outvote the rest.",
+  "clash.i33": "What is missing? Tap one. Then tap the check mark.",
+  "clash.i33.why": "Color says far, but sharp dark edges say near. Bring them into agreement.",
+  "clue": "A landscape picture on level ground. What does this tell you about a thing? Tap one. Then tap the check mark.",
+  "clue.n": "It speaks for near.",
+  "clue.f": "It speaks for far.",
+  "clue.x": "Alone it tells nothing sure.",
+  "clue.w1": "Nearer than the barn, that is certain.",
+  "clue.w2": "Fine detail survives only over a short way.",
+  "clue.w3": "On level ground the lowest place is the nearest.",
+  "clue.w4": "You know their sizes, so the mouse must be close.",
+  "clue.w5": "Haze has not lightened them.",
+  "clue.w6": "Equal posts look larger and wider apart when they are near.",
+  "clue.w7": "A road seems to narrow with distance.",
+  "clue.w8": "Farther off, pebbles shrink and run together.",
+  "clue.w9": "The person must be behind it.",
+  "clue.w10": "Only something close takes so much room.",
+  "clue.w11": "It is behind the hedge.",
+  "clue.w12": "Houses are bigger than hands, so it is far off.",
+  "clue.w13": "Haze has filled up the darks.",
+  "clue.w14": "On level ground, things near the horizon are farthest.",
+  "clue.w15": "Small things vanish first with distance.",
+  "clue.w16": "Much hazy air lies in front of it.",
+  "clue.w17": "Rails seem to meet far away.",
+  "clue.w18": "Cows are bigger than hens.",
+  "clue.w19": "Equal waves look smaller and closer together far off.",
+  "clue.w20": "Each of them covers a part.",
+  "clue.w21": "A red barn can stand anywhere.",
+  "clue.w22": "A near blue bucket is still near.",
+  "clue.w23": "Left and right say nothing about distance.",
+  "clue.w24": "Height counts only for things that stand on the ground.",
+  "clue.w25": "Liking is no clue to distance.",
+  "clue.w26": "Round things can be near or far.",
+  "clue.w27": "Size helps only if you know the real size.",
+  "clue.w28": "Hue alone does not settle distance.",
+  "clue.w29": "The middle is a place on paper, not a distance.",
+  "clue.w30": "The order of work leaves no sure sign."
+ }
+}

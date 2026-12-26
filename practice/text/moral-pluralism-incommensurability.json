@@ -25,6 +25,14 @@
   "scale-overlooked": {
    "means": "You may be going by the difference between the two things.",
    "next": "Look for a number or a unit that fits both."
+  },
+  "expects-a-reason": {
+   "means": "You may expect that every comparison ends in a reasoned choice.",
+   "next": "Look whether the speaker gives a reason for one side, or says that there is none."
+  },
+  "it-depends-hides-one-good": {
+   "means": "You may hear “it depends” where the speaker lets everything serve one good.",
+   "next": "Ask: does the good behind it change from group to group?"
   }
  },
  "tasks": {

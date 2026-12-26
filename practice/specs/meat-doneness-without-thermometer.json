@@ -1,0 +1,846 @@
+{
+ "topic": "meat-doneness-without-thermometer",
+ "learner": "self",
+ "understand": {
+  "line": "look, touch, juice and minutes tell about texture; they do not tell whether meat is safe",
+  "number": "safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "none": "no thermometer: choose food that is ready to eat, or food whose sure sign can be seen: soup that boils, eggs firm in white and yolk, fish that is opaque and flakes, soft beans and vegetables",
+  "wait": "poultry, ground meat, thick, stuffed or rolled pieces wait until there is a thermometer",
+  "red": "red juice is water with the pigment myoglobin, not blood",
+  "miss": "a sign is judged by how often it was wrong"
+ },
+ "can": {
+  "plan": {
+   "claim": "transfer",
+   "does": "picks what can be cooked safely when there is no thermometer"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges a sign by how often it was wrong"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "sorts measured pieces into a table of four fields and counts the misses"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers a cook who trusts the touch"
+  }
+ },
+ "errors": {
+  "trusts-the-senses": {
+   "looks": "takes a look, a touch or clear juice as proof",
+   "suggests": "cooks on videos do it",
+   "next": "ask: how often would this sign have been wrong in the table?"
+  },
+  "thinks-time-is-proof": {
+   "looks": "counts minutes in place of degrees",
+   "suggests": "recipes give minutes",
+   "next": "ask: how thick was it, and how cold at the start?"
+  },
+  "sees-danger-everywhere": {
+   "looks": "will not cook anything without a thermometer",
+   "suggests": "may have learned the rule without its reason",
+   "next": "ask: is it a food whose safe sign you can see?"
+  },
+  "forgets-the-cold": {
+   "looks": "does not see that ready food must have been kept cold",
+   "suggests": "nothing has to be cooked",
+   "next": "ask: where did it lie until now?"
+  },
+  "sees-blood": {
+   "looks": "takes the red juice for blood",
+   "suggests": "it is red",
+   "next": "look up the word myoglobin"
+  },
+  "draws-too-much": {
+   "looks": "reads more out of the numbers than they say",
+   "suggests": "a table looks like proof of everything",
+   "next": "say only what was counted"
+  },
+  "skips-the-heat": {
+   "looks": "takes food that must be cooked for ready food",
+   "suggests": "the finished dish is easy to picture",
+   "next": "ask: does it still have to get hot first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "tonight-without-one",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ton",
+    "groups": {
+     "r": "ready to eat as it is",
+     "c": "cook it: a sure sign can be seen",
+     "w": "wait until there is a thermometer"
+    },
+    "items": [
+     {
+      "t": "canned tuna on bread",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "chickpeas from a can, in a salad",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "cheddar and crackers",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "hummus from the refrigerator, sealed until now",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "yogurt with oats and a banana",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "eggs boiled hard yesterday and kept cold",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "peanut butter on toast, nobody has an allergy",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "sliced bread with bean spread from a jar opened today",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "canned sardines with lemon",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "silken tofu from a sealed cold pack, with soy sauce",
+      "g": "r",
+      "e": {
+       "c": "sees-danger-everywhere",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "lentil soup at a full boil",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a cod fillet, thin",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "scrambled eggs, cooked until nothing is runny",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "canned chicken soup, brought to a full boil",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "pasta with tomato sauce",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "potatoes, boiled until a fork slides in",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "fried eggs with white and yolk firm",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "dry rice, with black beans from a can",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "trout that is opaque and falls into flakes",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "vegetable curry with chickpeas",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "yesterday’s bean soup, boiled again and stirred",
+      "g": "c",
+      "e": {
+       "r": "skips-the-heat",
+       "w": "sees-danger-everywhere"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "a tray of chicken drumsticks",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "homemade beef burgers",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "a thick pork roast for eight",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "a meat loaf of beef and pork",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "turkey patties from the freezer",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "a stuffed chicken breast",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "raw pork sausages",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "a whole duck",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "lamb kofta on skewers",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "breaded chicken cutlets, raw inside",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "a leftover lasagna, five inches deep",
+      "g": "w",
+      "e": {
+       "r": "trusts-the-senses",
+       "c": "trusts-the-senses"
+      },
+      "w": "w12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-good-is-the-sign",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Twenty burgers looked brown inside. A thermometer showed 160°F in 14 of them.",
+      "a": "6",
+      "no": {
+       "14": "draws-too-much",
+       "20": "draws-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Of 10 chicken pieces with clear juice, 3 were under 165°F.",
+      "a": "clear juice is no proof",
+      "no": {
+       "clear juice is right, 7 of 10 is most": "trusts-the-senses",
+       "clear juice is always wrong": "draws-too-much"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ten steaks felt firm. All ten were at 160°F.",
+      "a": "ten steaks are too few to say",
+      "no": {
+       "yes, ten out of ten is a proof": "draws-too-much",
+       "yes, for every kind of meat": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Red juice runs out of a steak.",
+      "a": "water with a red pigment",
+      "no": {
+       "blood that is left in the animal": "sees-blood",
+       "a sign that the meat is spoiled": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A roast is pink inside and showed 148°F, then it rested.",
+      "a": "nothing about safety",
+      "no": {
+       "that it is still raw inside": "trusts-the-senses",
+       "that blood is left in it": "sees-blood"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A burger is brown inside at 135°F.",
+      "a": "some meat browns early",
+      "no": {
+       "the thermometer is wrong": "trusts-the-senses",
+       "brown means at least 160°F": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Press the ball of your thumb, then the meat.”",
+      "a": "only that both can feel firm",
+      "no": {
+       "the temperature inside, more or less": "trusts-the-senses",
+       "the germs that live on both": "draws-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I have cooked for thirty years. I feel it.”",
+      "a": "how often the feeling was wrong",
+      "no": {
+       "whether the meat was tender": "draws-too-much",
+       "how old the cook is": "draws-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cook has a thermometer with a dead battery.",
+      "a": "cook beans or eggs tonight",
+      "no": {
+       "go by the color just this once": "trusts-the-senses",
+       "cook the chicken twice as long": "thinks-time-is-proof"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Forty minutes at 400°F is always enough for thighs.”",
+      "a": "size and how cold they were",
+      "no": {
+       "the name of the oven": "draws-too-much",
+       "nothing, a recipe is a recipe": "thinks-time-is-proof"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A family has little money. Chicken is on sale, there is no thermometer.",
+      "a": "freeze it, borrow or save for one",
+      "no": {
+       "cook it today and go by color": "trusts-the-senses",
+       "throw it out to be safe": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A grown-up cuts a thigh open to look: white all through.",
+      "a": "the color",
+      "no": {
+       "the temperature": "trusts-the-senses",
+       "that it needs no rest": "draws-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A turkey has a plastic button that pops up.",
+      "a": "it checks one spot only",
+      "no": {
+       "yes, it is made for that": "trusts-the-senses",
+       "no, the button is poison": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A grown-up cooks fish and may judge it by eye.",
+      "a": "opaque and flaking",
+      "no": {
+       "brown on the outside": "trusts-the-senses",
+       "a strong smell": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Cook A guessed by touch, cook B measured. They agreed on 8 of 10 steaks.",
+      "a": "touch was off there",
+      "no": {
+       "the thermometer was off": "trusts-the-senses",
+       "nothing, 8 is enough": "draws-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Microwave soup: hot at the edge, cool in the middle.",
+      "a": "stir, then boil it all through",
+      "no": {
+       "serve the edge only": "trusts-the-senses",
+       "wait until it steams once": "thinks-time-is-proof"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Clear juice was wrong once, so nothing you see is ever useful.”",
+      "a": "looks do tell about texture",
+      "no": {
+       "looks tell the degrees": "trusts-the-senses",
+       "juice is always right": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A camp kitchen has no thermometer. It rains. Forty people are hungry.",
+      "a": "pasta, beans, canned tomatoes",
+      "no": {
+       "chicken legs in foil": "trusts-the-senses",
+       "burgers, well pressed": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A table: feels soft, 5 pieces, 4 below 145°F. Feels firm, 15 pieces, 3 below 145°F.",
+      "a": "firm was wrong 3 times in 15",
+      "no": {
+       "soft meat is the safe meat": "draws-too-much",
+       "firm means safe every time": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A friend sends a photo: “Is this chicken done?”",
+      "a": "a photo cannot show it",
+      "no": {
+       "yes, it looks white": "trusts-the-senses",
+       "no, it looks pink": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A burger pan smokes, the patties are black outside.",
+      "a": "nobody knows yet",
+      "no": {
+       "yes, black is well done": "trusts-the-senses",
+       "no, black is always raw": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The gauge on the grill lid shows 400°F.",
+      "a": "the air under the lid",
+      "no": {
+       "the middle of the meat": "trusts-the-senses",
+       "the fat in the meat": "draws-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cook says: “Overcooked is at least safe.”",
+      "a": "often, if the middle got there",
+      "no": {
+       "yes, dry always means safe": "trusts-the-senses",
+       "no, dry means spoiled": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An old chicken recipe says: cook it until the juices run clear.",
+      "a": "few homes had a thermometer",
+      "no": {
+       "juice was different then": "draws-too-much",
+       "it was tested by the FDA": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Of 12 patties, 9 looked brown. Of these 9, 3 were below 160°F.",
+      "a": "3 times in 9",
+      "no": {
+       "3 times in 12": "draws-too-much",
+       "9 times in 12": "draws-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A tray holds one thick and four thin chicken pieces. The thin ones are white inside.",
+      "a": "nothing yet",
+      "no": {
+       "it is white as well, so it is done": "trusts-the-senses",
+       "it will never be done": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Frozen, fully cooked meatballs are heated in tomato sauce. There is no thermometer.",
+      "a": "stir, and let the sauce boil until they are hot all through",
+      "no": {
+       "warm them until the ice is gone": "forgets-the-cold",
+       "press one with a spoon": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cook borrows a thermometer from a neighbor.",
+      "a": "into the thickest part, away from bone",
+      "no": {
+       "just under the skin": "draws-too-much",
+       "into the hot juice in the pan": "sees-blood"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Someone says: “The chicken smells wonderful, so it is ready.”",
+      "a": "that the outside is browning",
+      "no": {
+       "that the middle has reached 165°F": "trusts-the-senses",
+       "that all the germs are gone": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A cook has eggs, rice, canned beans and raw pork sausage, but no thermometer.",
+      "a": "the sausage",
+      "no": {
+       "the eggs, for they are the most risky": "sees-danger-everywhere",
+       "the beans, for they come from a can": "sees-danger-everywhere"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-by-two",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "brown inside",
+      "data": "brown: 165, 150, 162, 155, 161, 148; not brown: 158, 163, 140, 152 (burgers, line at 160°F)",
+      "key": "brown and safe 3, brown and not safe 3, not brown and safe 1, not brown and not safe 3; brown was wrong every second time"
+     },
+     {
+      "sign": "clear juice",
+      "data": "clear: 170, 160, 166, 168, 159; pink: 167, 150, 171, 155, 148 (chicken, line at 165°F)",
+      "key": "clear and safe 3, clear and not safe 2, pink and safe 2, pink and not safe 3"
+     },
+     {
+      "sign": "firm to the touch",
+      "data": "firm: 150, 146, 139, 155, 148, 143; soft: 135, 147, 140, 130 (pork chops, line at 145°F)",
+      "key": "firm and safe 4, firm and not safe 2, soft and safe 1, soft and not safe 3"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the sign: {sign} | made-up readings in °F: {data}",
+   "ask": "draw a box with four fields: sign yes or no, safe yes or no | put each reading into a field | which field is the dangerous one? | which field only wastes food? | compare: {key} | write one sentence for a cook who trusts this sign",
+   "watch": [
+    {
+     "see": "If you counted every wrong case as equally bad",
+     "means": "One field makes people ill, the other only dries the meat.",
+     "next": "Color the dangerous field."
+    },
+    {
+     "see": "If you used one line for all meats",
+     "means": "Each kind has its own number.",
+     "next": "Read the line in the brackets again."
+    },
+    {
+     "see": "If your four fields add up to 10",
+     "means": "No reading got lost.",
+     "next": "Say the misses as so many out of so many."
+    },
+    {
+     "see": "If you wrote that the sign is useless",
+     "means": "It can hint at something, but it never shows that meat is safe.",
+     "next": "Say how often it was wrong."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "message-to-the-cook",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cook": "an uncle at the grill: “I press it. I always know.”",
+      "turn": "ask to compare: press, guess a number, then measure; count the misses"
+     },
+     {
+      "cook": "a neighbor: “Only blood is dangerous, and this has none.”",
+      "turn": "the red is pigment, not blood; germs have no color"
+     },
+     {
+      "cook": "an older cousin: “We have no thermometer, so what?”",
+      "turn": "lentils, fish that flakes, firm eggs or a pasta dish tonight; a thermometer on the shopping list"
+     },
+     {
+      "cook": "a cook on a video: “When it is brown, it is done.”",
+      "turn": "burgers can be brown well before 160°F"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you write to {cook}",
+   "ask": "three sentences, friendly and short | one reason, one number, one thing to do instead | an idea: {turn} | read it as the cook: would you feel laughed at?",
+   "watch": [
+    {
+     "see": "If you began with something the cook does well",
+     "means": "People read on.",
+     "next": "Keep it to one sentence."
+    },
+    {
+     "see": "If you wrote only a rule",
+     "means": "A reason lasts longer.",
+     "next": "Add what the sign cannot show."
+    },
+    {
+     "see": "If your message tells the cook to test burgers by feel",
+     "means": "That is the habit you want to end.",
+     "next": "Put the number in its place."
+    },
+    {
+     "see": "If you offered another dinner",
+     "means": "That solves the evening.",
+     "next": "Name one dish more."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "the thumb test": "taken off the page: it teaches doneness by touch",
+  "cooking": "raw meat and heat: a grown-up does it",
+  "numbers in the tables": "made up for practice and said to be so"
+ },
+ "lines": {
+  "ton": "there is no food thermometer in this kitchen; a grown-up cooks; what is right for this food?",
+  "ton.r": "it is cooked or safe already and only had to be stored as the label says",
+  "ton.c": "boiling all through, firm eggs, flaking fish or soft plants can be seen",
+  "ton.w": "for poultry, ground meat and thick or stuffed pieces no look and no touch shows the safe number",
+  "ton.w1": "canned fish was cooked inside the can",
+  "ton.w2": "they were cooked in the can",
+  "ton.w3": "boiled eggs keep a week in the cold",
+  "ton.w4": "tofu in a pack is made with heat; it only has to stay cold",
+  "ton.w5": "lentils are done when they are soft, and boiling can be seen",
+  "ton.w6": "fish may be judged by eye: opaque all through and it flakes",
+  "ton.w7": "eggs are done when white and yolk are firm",
+  "ton.w8": "soup is stirred and boiled all through",
+  "ton.w9": "eggs are done when white and yolk are firm",
+  "ton.w10": "fish may be judged by eye",
+  "ton.w11": "soups are heated until they boil",
+  "ton.w12": "the edge steams while the middle can still be cold; it needs 165°F (74°C)",
+  "sign.i1": "how many would have fooled the eye?",
+  "sign.i1.why": "20 − 14 = 6 were brown and not yet safe",
+  "sign.i2": "what follows?",
+  "sign.i2.why": "three meals out of ten would have been a risk",
+  "sign.i3": "does touch work, then?",
+  "sign.i3.why": "other cuts, fat and thickness feel different; and a burger was not tested",
+  "sign.i4": "what is it?",
+  "sign.i4.why": "the pigment is called myoglobin; nearly all blood is gone before the meat is sold",
+  "sign.i5": "what does the pink tell?",
+  "sign.i5.why": "the number was reached; color goes its own way",
+  "sign.i6": "how can that be?",
+  "sign.i6.why": "the pigment can change before the meat is hot enough",
+  "sign.i7": "what do the two have in common?",
+  "sign.i7.why": "firmness depends on cut, fat, thickness and the hand that presses",
+  "sign.i8": "what has nobody checked?",
+  "sign.i8.why": "without numbers a miss is not noticed; people often do not know which meal made them ill",
+  "sign.i9": "what now?",
+  "sign.i9.why": "a change of menu costs nothing",
+  "sign.i10": "what does it leave out?",
+  "sign.i10.why": "a thick piece from the refrigerator needs longer than a thin one",
+  "sign.i11": "what is a fair plan?",
+  "sign.i11.why": "the freezer gives time; simple food thermometers cost about as much as a small meal out",
+  "sign.i12": "what is known?",
+  "sign.i12.why": "a cut shows color and lets juice out, not degrees",
+  "sign.i13": "is that enough?",
+  "sign.i13.why": "a food thermometer checks breast and thigh",
+  "sign.i14": "by which sign?",
+  "sign.i14.why": "the FDA gives this sign beside the 145°F (63°C)",
+  "sign.i15": "what does it say about the other 2?",
+  "sign.i15.why": "and nobody can tell beforehand which two it will be",
+  "sign.i16": "what helps when nobody can measure?",
+  "sign.i16.why": "soup can be stirred and boiled; a drumstick cannot",
+  "sign.i17": "where does this go too far?",
+  "sign.i17.why": "crust, softness and flaking are real; they just are not degrees",
+  "sign.i18": "which menu?",
+  "sign.i18.why": "everything on it is safe when it boils or was cooked before",
+  "sign.i19": "what is true?",
+  "sign.i19.why": "firm did better, but every fifth firm piece was still too cool",
+  "sign.i20": "what is the honest answer?",
+  "sign.i20.why": "the only useful reply is a question: what does the thermometer say?",
+  "sign.i21": "are they safe inside?",
+  "sign.i21.why": "fast heat burns the outside long before the middle is hot",
+  "sign.i22": "what does it measure?",
+  "sign.i22.why": "a food thermometer is another tool, with a tip that goes in",
+  "sign.i23": "is that right?",
+  "sign.i23.why": "a thin edge can be dry while the thick part is still cool",
+  "sign.i24": "why does it say so?",
+  "sign.i24.why": "juice can run clear too early; the rest of the recipe may be fine",
+  "sign.i25": "How often was brown wrong?",
+  "sign.i25.why": "Only the brown ones test this sign. 3 of 9 is one in three.",
+  "sign.i26": "What does that say about the thick one?",
+  "sign.i26.why": "The thick piece gets hot last. And white is not a safe number, not even for the thin ones.",
+  "sign.i27": "What is a sure way?",
+  "sign.i27.why": "They were cooked before. Small pieces in boiling, stirred sauce get hot all through.",
+  "sign.i28": "Where does the tip go?",
+  "sign.i28.why": "The thickest part gets hot last. Bone and pan can show a higher number than the meat.",
+  "sign.i29": "What does the smell show?",
+  "sign.i29.why": "Browning smells good long before the middle is hot.",
+  "sign.i30": "Which one waits?",
+  "sign.i30.why": "Firm eggs and hot rice show their point. Sausage is ground meat and needs 160°F (71°C)."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety (not opened here; from the sister specs)",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "myoglobin: the page and general knowledge, from memory",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety (opened by the checker)"
+ ]
+}

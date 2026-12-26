@@ -68,6 +68,11 @@
    "looks": "chooses an answer that does not follow from the text",
    "suggests": "may have read too fast",
    "next": "read the text again and point to the words that decide"
+  },
+  "mixes-up-the-three-stars": {
+   "looks": "mixes up the three kinds of star",
+   "suggests": "may be mixing up how heavy, how bright or how long-lived the three kinds are",
+   "next": "put the three in a row by mass. Which one is meant?"
   }
  },
  "tasks": [
@@ -93,8 +98,8 @@
       "t": "About three of four stars in our galaxy are of this kind.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w1"
      },
@@ -102,7 +107,7 @@
       "t": "None of them has died of old age yet; the universe is too young for that.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
+       "s": "thinks-more-fuel-lasts-longer",
        "b": "thinks-more-fuel-lasts-longer"
       },
       "w": "w2"
@@ -111,8 +116,8 @@
       "t": "It has a tenth of the mass of the Sun and glows at under 3,000 degrees Celsius.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w3"
      },
@@ -120,7 +125,7 @@
       "t": "It uses its fuel so slowly that it outlives all the others.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
+       "s": "thinks-more-fuel-lasts-longer",
        "b": "thinks-more-fuel-lasts-longer"
       },
       "w": "w4"
@@ -129,8 +134,8 @@
       "t": "The star nearest to us after the Sun is one, and you cannot see it without a telescope.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w5"
      },
@@ -138,8 +143,8 @@
       "t": "Of the three it has the least mass and the least light.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w6"
      },
@@ -147,8 +152,8 @@
       "t": "A planet would have to circle very close to it to be warm.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w7"
      },
@@ -156,7 +161,7 @@
       "t": "It is still in its first long stage after 100 billion years.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
+       "s": "thinks-more-fuel-lasts-longer",
        "b": "thinks-more-fuel-lasts-longer"
       },
       "w": "w8"
@@ -165,8 +170,8 @@
       "t": "It shines steadily for about 10 billion years in all.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w9"
      },
@@ -192,8 +197,8 @@
       "t": "Its surface is about 5,500 degrees Celsius.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w12"
      },
@@ -201,8 +206,8 @@
       "t": "About 6 in 100 stars in our galaxy are of its kind.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w13"
      },
@@ -219,8 +224,8 @@
       "t": "It is brighter than most stars, but far from the brightest.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w15"
      },
@@ -228,8 +233,8 @@
       "t": "It is the only one of the three kinds beside which we know of life.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w16"
      },
@@ -238,7 +243,7 @@
       "g": "b",
       "e": {
        "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w17"
      },
@@ -246,7 +251,7 @@
       "t": "It ends in a supernova.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
+       "r": "mixes-up-the-ends",
        "s": "mixes-up-the-ends"
       },
       "w": "w18"
@@ -255,7 +260,7 @@
       "t": "Its core can become a black hole.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
+       "r": "mixes-up-the-ends",
        "s": "mixes-up-the-ends"
       },
       "w": "w19"
@@ -264,8 +269,8 @@
       "t": "Its surface is over 25,000 degrees Celsius.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w20"
      },
@@ -274,7 +279,7 @@
       "g": "b",
       "e": {
        "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w21"
      },
@@ -282,8 +287,8 @@
       "t": "Thousands of times brighter than the Sun, it can be seen from very far away.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w22"
      },
@@ -291,8 +296,8 @@
       "t": "In its core heavier and heavier elements are fused, up to iron.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w23"
      },
@@ -300,7 +305,7 @@
       "t": "It leaves a neutron star that is as wide as a city.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
+       "r": "mixes-up-the-ends",
        "s": "mixes-up-the-ends"
       },
       "w": "w24"
@@ -309,8 +314,8 @@
       "t": "Its gas is stirred all through, so it can use nearly all of its hydrogen.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w25"
      },
@@ -318,8 +323,8 @@
       "t": "Even close by, it would look dim and deep orange.",
       "g": "r",
       "e": {
-       "s": "mixes-up-the-ends",
-       "b": "thinks-more-fuel-lasts-longer"
+       "s": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w26"
      },
@@ -336,8 +341,8 @@
       "t": "Of the three, its surface is neither the hottest nor the coolest.",
       "g": "s",
       "e": {
-       "r": "mixes-up-the-ends",
-       "b": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "b": "mixes-up-the-three-stars"
       },
       "w": "w28"
      },
@@ -345,8 +350,8 @@
       "t": "It is the rarest of the three kinds.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
-       "s": "mixes-up-the-ends"
+       "r": "mixes-up-the-three-stars",
+       "s": "mixes-up-the-three-stars"
       },
       "w": "w29"
      },
@@ -354,7 +359,7 @@
       "t": "When it dies, it can shine like a whole galaxy for some weeks.",
       "g": "b",
       "e": {
-       "r": "thinks-more-fuel-lasts-longer",
+       "r": "mixes-up-the-ends",
        "s": "mixes-up-the-ends"
       },
       "w": "w30"

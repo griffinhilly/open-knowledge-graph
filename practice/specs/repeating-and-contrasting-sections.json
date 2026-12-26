@@ -185,14 +185,14 @@
       "t": "They go back and play the first part just as before.",
       "g": "s",
       "e": {
-       "c": "takes-changed-for-same"
+       "c": "wrong-group"
       }
      },
      {
       "t": "Words and tune are as they were at the start.",
       "g": "s",
       "e": {
-       "c": "takes-changed-for-same"
+       "c": "wrong-group"
       }
      },
      {

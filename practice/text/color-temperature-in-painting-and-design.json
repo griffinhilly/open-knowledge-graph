@@ -1,0 +1,204 @@
+{
+ "title": "Warm and cool colors",
+ "intro": "You are learning to name colors as warmer or cooler by comparing them. Then you can plan which side leads in a picture and what stands out.",
+ "errors": {
+  "goes-the-other-way": {
+   "means": "You may have lost which way the scale runs.",
+   "next": "Ask whether it is nearer to orange or to blue."
+  },
+  "goes-by-the-family-name": {
+   "means": "You may be treating a color family as one point.",
+   "next": "Ask which neighbor on the wheel it leans to."
+  },
+  "takes-the-word-for-heat": {
+   "means": "The word is borrowed from fire and ice, so you may think of heat.",
+   "next": "Ask whether a thermometer would notice."
+  },
+  "no-comparison": {
+   "means": "You may have learned a fixed list of warm and cool colors.",
+   "next": "Ask: warmer than what?"
+  },
+  "forgets-the-amount": {
+   "means": "You may be going by strength.",
+   "next": "Count how much of the picture each color covers."
+  },
+  "turns-kelvin-round": {
+   "means": "The K scale and the everyday words run in opposite ways.",
+   "next": "Remember that a candle has a low number."
+  },
+  "leans-warm": {
+   "means": "You may be going by the family name.",
+   "next": "Ask whether it holds more orange or more blue than its plain neighbor."
+  },
+  "leans-cool": {
+   "means": "The family name may have led you to the cool side.",
+   "next": "Ask which color you would add to get it."
+  }
+ },
+ "tasks": {
+  "warmer-than-what": {
+   "title": "Warmer than what?",
+   "about": "This checks that you can put colors in order by the wheel rule."
+  },
+  "which-way-does-it-lean": {
+   "title": "Which way does it lean?",
+   "about": "This checks that you can tell which way a named color leans."
+  },
+  "one-family-in-a-row": {
+   "title": "One family in a row",
+   "materials": "found colors: magazines, packages, paint cards, cloth; blunt scissors, glue, paper; or colored pencils",
+   "setup": "Collect {f} from paper and packages ({e}).",
+   "say": "Lay them in a row from the warmest to the coolest. Defend each place in half a sentence: it leans toward … Give each one a name that tells the lean. Take one from the middle and lay it at each end: how does its look change? Mark with a question mark any pair where two honest people could disagree. If hues are hard to tell apart, sort by names a partner gives you, or by a list of words. Then explain the order.",
+   "watch": [
+    {
+     "see": "If you sorted from light to dark:",
+     "means": "Lightness got in first.",
+     "next": "Pick two of the same lightness and compare only the lean."
+    },
+    {
+     "see": "If two pieces can stand either way:",
+     "means": "Some neighbors are too close.",
+     "next": "Leave the question mark, since that is an answer."
+    },
+    {
+     "see": "If you call all greens cool:",
+     "means": "A family is wide.",
+     "next": "Lay the most yellow one beside the bluest one."
+    },
+    {
+     "see": "When the piece from the middle seems to change:",
+     "means": "Its neighbor changed, not the piece.",
+     "next": "Write: cooler than …, warmer than …"
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand.",
+   "values": {
+    "moss, mint, olive, lime": "moss, mint, olive, lime",
+    "cement, oat, ash, slate": "cement, oat, ash, slate",
+    "tomato, raspberry, salmon, rose": "tomato, raspberry, salmon, rose"
+   }
+  },
+  "turn-the-scene-round": {
+   "title": "Turn the scene round",
+   "materials": "paper; colored pencils, or a pencil and written color names",
+   "setup": "Plan {s} twice, as a small sketch with four or five large areas.",
+   "say": "In sketch 1, warm colors cover most of it and one small thing is cool. In sketch 2, cool colors cover most of it and one small thing is warm. In every area, write which color it is and which way it leans. That is enough if you have no colors. For each sketch, say where the light comes from: lamp, low sun or gray sky. Write what the accent, the small part that differs, is for. “Pretty” is no reason.",
+   "watch": [
+    {
+     "see": "If both sides are equally large:",
+     "means": "Then nothing dominates.",
+     "next": "Turn two areas over to one side."
+    },
+    {
+     "see": "If the accent is spread everywhere:",
+     "means": "It has become a second main color.",
+     "next": "Keep it in one place."
+    },
+    {
+     "see": "If everything is pure orange in sketch 1:",
+     "means": "Lamp light only leans colors.",
+     "next": "Keep the green thing green, with some yellow in it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "warm.i1": "By the wheel rule, which one is the warmest here? Tap one. Then tap the check mark.",
+  "warm.i1.why": "Count from orange on the twelve-part wheel: red 2, yellow-green 3, blue-violet 5.",
+  "warm.i2": "Count from orange. Which of these is coolest? Tap one. Then tap the check mark.",
+  "warm.i2.why": "The distances to orange are violet 4, red-orange 1, yellow 2.",
+  "warm.i3": "Count from orange. Which of these is warmest? Tap one. Then tap the check mark.",
+  "warm.i3.why": "Fewer steps from orange means warmer: red-orange 1, green 4, blue-green 5.",
+  "warm.i4": "Which of these colors lies farthest from orange? Tap one. Then tap the check mark.",
+  "warm.i4.why": "Compare the step counts: blue-green 5, red-orange 1, yellow 2.",
+  "warm.i5": "Which of these colors leans closest to orange? Tap one. Then tap the check mark.",
+  "warm.i5.why": "Steps from orange: yellow 2, violet 4, blue-green 5.",
+  "warm.i6": "On the wheel of twelve, which is the coolest? Tap one. Then tap the check mark.",
+  "warm.i6.why": "Count from orange on the twelve-part wheel: blue-green 5, red-orange 1, green 4.",
+  "warm.i7": "On the wheel of twelve, which is the warmest? Tap one. Then tap the check mark.",
+  "warm.i7.why": "The distances to orange are orange 0, red-orange 1, green 4.",
+  "warm.i8": "By the wheel rule, which one is the coolest here? Tap one. Then tap the check mark.",
+  "warm.i8.why": "Fewer steps from orange means warmer: blue-violet 5, yellow 2, violet 4.",
+  "warm.i9": "By the wheel rule, which one is the warmest here? Tap one. Then tap the check mark.",
+  "warm.i9.why": "Compare the step counts: yellow-green 3, green 4, blue 6.",
+  "warm.i10": "Count from orange. Which of these is coolest? Tap one. Then tap the check mark.",
+  "warm.i10.why": "Steps from orange: blue 6, yellow-orange 1, yellow 2.",
+  "warm.i11": "Count from orange. Which of these is warmest? Tap one. Then tap the check mark.",
+  "warm.i11.why": "Count from orange on the twelve-part wheel: yellow 2, red-violet 3, green 4.",
+  "warm.i12": "Which of these colors lies farthest from orange? Tap one. Then tap the check mark.",
+  "warm.i12.why": "The distances to orange are red 2, orange 0, red-orange 1.",
+  "warm.i13": "Which of these colors leans closest to orange? Tap one. Then tap the check mark.",
+  "warm.i13.why": "Fewer steps from orange means warmer: yellow-orange 1, red 2, violet 4.",
+  "warm.i14": "On the wheel of twelve, which is the coolest? Tap one. Then tap the check mark.",
+  "warm.i14.why": "Compare the step counts: green 4, yellow 2, red-violet 3.",
+  "warm.i15": "On the wheel of twelve, which is the warmest? Tap one. Then tap the check mark.",
+  "warm.i15.why": "Steps from orange: red-orange 1, red-violet 3, blue-violet 5.",
+  "warm.i16": "By the wheel rule, which one is the coolest here? Tap one. Then tap the check mark.",
+  "warm.i16.why": "Count from orange on the twelve-part wheel: blue-violet 5, yellow 2, yellow-green 3.",
+  "warm.i17": "Where is it the warmer one of the two? Tap one. Then tap the check mark.",
+  "warm.i17.why": "Orange is warmer than yellow-green, and blue is cooler. The neighbor decides.",
+  "warm.i18": "Where is it the cooler one of the two? Tap one. Then tap the check mark.",
+  "warm.i18.why": "Violet stands between red and blue on the wheel.",
+  "warm.i19": "Which one is warmer? Tap one. Then tap the check mark.",
+  "warm.i19.why": "Inside one family the lean decides.",
+  "warm.i20": "Which one is cooler? Tap one. Then tap the check mark.",
+  "warm.i20.why": "Green lies nearer to blue than orange does.",
+  "warm.i21": "Which one is warmer? Tap one. Then tap the check mark.",
+  "warm.i21.why": "A trace of orange is enough to lean a gray to the warm side.",
+  "warm.i22": "What do you do? Tap one. Then tap the check mark.",
+  "warm.i22.why": "Painters do not agree on blues. “Leans toward green” is clear to everybody.",
+  "warm.i23": "Which one gives the more orange light? Tap one. Then tap the check mark.",
+  "warm.i23.why": "The K scale runs the other way from the painters’ words: low numbers are orange, high numbers bluish.",
+  "warm.i24": "You want the lamp to look bluish. Where to? Tap one. Then tap the check mark.",
+  "warm.i24.why": "High K means bluish light.",
+  "warm.i25": "What would a thermometer show? Tap one. Then tap the check mark.",
+  "warm.i25.why": "Warm and cool are words for a look.",
+  "warm.i26": "Which temperature dominates? Tap one. Then tap the check mark.",
+  "warm.i26.why": "Dominant means that it covers the most.",
+  "warm.i27": "Which temperature dominates? Tap one. Then tap the check mark.",
+  "warm.i27.why": "Equal amounts, equally spread, so no side covers more.",
+  "warm.i28": "What is the boat in this plan? Tap one. Then tap the check mark.",
+  "warm.i28.why": "A small part that differs from everything around it is called an accent.",
+  "warm.i29": "Which list fits? Tap one. Then tap the check mark.",
+  "warm.i29.why": "Three warm colors cover most of it, and one cool thing stands alone.",
+  "warm.i30": "Which side of the cup looks cooler? Tap one. Then tap the check mark.",
+  "warm.i30.why": "Each side sends back the light that reaches it.",
+  "warm.i31": "How does it look there? Tap one. Then tap the check mark.",
+  "warm.i31.why": "Beige is a dull orange or yellow. The strong orange beside it is warmer.",
+  "warm.i32": "Which step fits? Tap one. Then tap the check mark.",
+  "warm.i32.why": "Lamp light tints all things but does not wipe out their own colors.",
+  "lean": "Compared with the plain color, which way was this one pushed? Tap one. Then tap the check mark.",
+  "lean.w": "To the warm side.",
+  "lean.c": "To the cool side.",
+  "lean.w1": "Yellow pulls green toward orange on the wheel.",
+  "lean.w2": "Orange is the warm end itself.",
+  "lean.w3": "Red lies nearer to orange than violet does.",
+  "lean.w4": "Red moves yellow toward orange.",
+  "lean.w5": "Rust is a dull orange.",
+  "lean.w6": "The drop leans the white toward yellow.",
+  "lean.w7": "More orange, so nearer to the warm end.",
+  "lean.w8": "Candlelight is orange, so all colors shift that way.",
+  "lean.w9": "Salmon has some orange in it.",
+  "lean.w10": "Straw yellow pulls it away from blue.",
+  "lean.w11": "Low sunlight is more orange than noon light.",
+  "lean.w12": "Brown is a dark orange.",
+  "lean.w13": "Olive green holds much yellow.",
+  "lean.w14": "Its white has moved toward yellow.",
+  "lean.w15": "The red side lies nearer to orange.",
+  "lean.w16": "Blue is the cool end itself.",
+  "lean.w17": "Violet lies nearer to blue than red does.",
+  "lean.w18": "Green lies nearer to blue than yellow does.",
+  "lean.w19": "The drop leans the gray toward blue.",
+  "lean.w20": "It moves toward the blue end.",
+  "lean.w21": "Lilac has some blue in it.",
+  "lean.w22": "Even a trace of blue leans the white.",
+  "lean.w23": "The shadow is lit mostly by the blue sky.",
+  "lean.w24": "Blue pulls the brown away from orange.",
+  "lean.w25": "Blue skylight reaches the shade, direct sun does not.",
+  "lean.w26": "Both lean toward blue.",
+  "lean.w27": "The cast is blue.",
+  "lean.w28": "A higher K number means more bluish light.",
+  "lean.w29": "Raspberry red has a trace of violet.",
+  "lean.w30": "Dusk light from the sky is bluish."
+ }
+}

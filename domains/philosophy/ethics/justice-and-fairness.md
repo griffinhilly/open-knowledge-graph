@@ -18,56 +18,86 @@ status: validated
 # Justice and Fairness
 
 ## Core Idea
-Justice is the virtue of giving people what they are due—distributing goods, opportunities, and burdens fairly. Central questions include: What is the fair distribution of resources (equality, meeting needs, rewarding merit, compensating luck)? Who counts as a subject of justice? How do we balance competing claims and handle scarcity? Justice is pursued through institutions, laws, and social practices; fairness often names the procedural dimension (fair process, fair rules) while justice names the outcome dimension.
+Justice means that each person gets what he or she is due. But what is due: the same for all, more for those in need, more for those who did more, or what was agreed on? You can ask about the shares: who gets what? You can ask about the way: was it decided by fair rules, and was everybody heard? And when a wrong was done, you can ask whether it was made good.
 
 ## How It's Best Learned
-Consider the difference principle debate: is inequality fair if it benefits the worst-off (allowing incentives for productive talent), or must distribution be equal to respect equal moral status?
+You can do this alone or with any partner.
+
+1. Collect three times when somebody in a story says, “That is not fair.”
+2. Ask of each: is it about the way, the shares, or a wrong that was not made good?
+3. If it is about shares, name the measure: equal shares, need, desert (what somebody earned by effort or merit), or how it came about.
+4. Try the other three measures on the same case.
+5. Write a rule for the case without knowing who you would be.
+6. Ask who might still complain, and what you would answer.
+
+If you are stuck, change the case a little. If the complaint goes away, you have found what it was about.
+
+## Common Misconceptions
+
+- “Fair means the same for all.” It can, but need, effort and agreements are measures too.
+- “The rules were kept, so the result is just.” The way was fair, and the shares are another question.
+- “I lost, so it was unfair.” A fair way has losers too.
+- “Justice is only about punishment.” It is also about sharing, deciding and making good.
+- “Whoever has more must have cheated.” Not always. Ask how it came about.
 
 ## Questions
 
 ```yaml
-- question: "A city allocates scarce affordable housing units by lottery among all medically eligible applicants. A resident objects that applicants with the most urgent housing need don't receive priority. What kind of justice complaint is this?"
+- question: "The flats were given out by lot, and the lot was clean. Now the largest family has the smallest flat, and people complain. About what?"
   type: multiple-choice
   options:
-    - "Procedural justice — the lottery procedure itself is unfair"
-    - "Distributive justice — the outcome doesn't reflect morally relevant differences in need"
-    - "Neither — lotteries are inherently just because everyone has equal probability"
-    - "Rawlsian justice — the lottery doesn't satisfy the difference principle"
-  answer: 1
-  explanation: "The resident is making a distributive justice complaint: the *outcome* of the allocation doesn't track need, which they believe is a morally relevant factor. The lottery may be procedurally fair (equal probability for all eligible applicants) while producing distributively arbitrary results. This illustrates the key insight that procedural and distributive justice are distinct dimensions that can come apart."
+    - "the shares that came out"
+    - "the way it was decided"
+    - "a wrong that was not made good"
+    - "the person who drew the lot"
+  answer: 0
+  explanation: "Nobody says that the drawing was unfair. They say that need should have counted. So the complaint is about the shares."
 
-- question: "Rawls's difference principle permits economic inequalities. Which position most directly rejects this, and on what grounds?"
+- question: "“If nobody was cheated and all gave freely, the result is just, however unequal.” What does this speaker look at?"
   type: multiple-choice
   options:
-    - "Utilitarianism — inequalities are only permitted when they maximize total welfare, not just benefit to the worst-off"
-    - "Libertarianism — distributions arising from voluntary exchange are just regardless of resulting patterns, so inequality-correcting redistribution is itself unjust"
-    - "Egalitarianism — all inequalities violate equal moral status, making the difference principle too permissive"
-    - "Global justice theory — the difference principle is limited to a single society and ignores global inequality"
-  answer: 1
-  explanation: "Libertarians (like Nozick) reject the difference principle not because it allows too much inequality, but because they reject the idea that outcomes must satisfy any distributive pattern at all. If people voluntarily transact and trade, the resulting distribution is just regardless of its pattern — redistributive taxation to benefit the worst-off violates individual entitlements. This is a more direct rejection of Rawls's approach than utilitarian or egalitarian objections."
+    - "at who needs most"
+    - "at who has least in the end"
+    - "at who worked hardest"
+    - "at how it came about"
+  answer: 3
+  explanation: "This is the idea of Robert Nozick: the history counts, not the pattern of the shares."
 
-- question: "According to Rawls, any society where some members are wealthier than others is unjust."
-  type: true-false
-  answer: false
-  explanation: "Rawls explicitly permits inequalities — but only if they benefit the least advantaged members of society (the difference principle). His argument from the veil of ignorance leads to principles that protect against the worst outcomes, not to strict equality. A doctor earning more than average is permissible if the incentive draws talented people into medicine, improving healthcare for everyone including the worst-off. Strict equality is not Rawls's position."
-
-- question: "A hiring process can be procedurally fair while still producing distributively unjust outcomes."
+- question: "John Rawls thought that some may have more, if that also helps those who have least."
   type: true-false
   answer: true
-  explanation: "This is the core insight about the two dimensions of justice. A meritocratic hiring system that applies its own rules impartially may be procedurally fair yet produce outcomes that entrench historical disadvantages — for instance, if the 'merit' criteria systematically favor candidates from privileged backgrounds. Diagnosing a justice complaint requires identifying which dimension is at issue, since procedural and distributive justice can come apart significantly."
+  explanation: "He asked which rules people would choose if they did not know their own place. He did not ask for equal shares in everything."
 
-- question: "Why might two philosophers who both accept utilitarianism as their normative framework reach different conclusions about who counts as a subject of justice?"
+- question: "A decision can be made in a fair way and still lead to shares that some find unfair."
+  type: true-false
+  answer: true
+  explanation: "The way and the shares are two questions. A clean lot can give the stove to the one who has two already."
+
+- question: "A flute: Ada plays best, Bo made it, Cem has no other toy. Give one reason for each of them, and name the measure."
   type: short-answer
-  answer: "Even within a shared framework, the question of who counts as a subject of justice depends on prior commitments about whose welfare matters and how far the scope of moral concern extends. Utilitarians are committed to counting welfare wherever it exists — which logically extends the scope of justice to global inequality (all humans), future generations (their welfare counts), and possibly non-human animals (their capacity to suffer is morally relevant). But two utilitarians could reasonably disagree about how to weigh distant or uncertain future welfare, or about whether animal welfare rises to the level of justice rather than mere protection from cruelty."
-  explanation: "The scope question — who counts as a subject of justice — is as contested as the distribution question. It depends on metaethical and normative commitments: the more one values welfare impartially, the broader the scope of justice. Recognizing that 'justice' is a cluster of questions (what is owed, to whom, by whom, through which institutions) prevents treating it as a single problem with one correct answer."
+  answer: "Ada: she makes the best use of it (merit). Bo: he made it (how it came about, or desert). Cem: he lacks it most (need)."
+  explanation: "Three good reasons, three measures. Justice is hard because each of them has something to it."
 ```
 
 ## Explainer
 
-From normative and metaethical inquiry, you know that ethics involves both first-order questions (what should we do?) and second-order questions (what makes something right or wrong?). **Justice** is primarily a first-order concept — a virtue, a property of institutions, and a standard for evaluating how goods, opportunities, and burdens are allocated. But the answers to justice questions depend partly on which normative framework you apply, making justice a place where ethical theory meets practical institutional design.
+There is one flute and there are three claims. Ada plays it best. Bo made it. Cem has nothing else to play with. To whom should it go?
 
-The concept divides into two dimensions worth keeping distinct. **Distributive justice** concerns outcomes: is the allocation of resources, goods, and opportunities across persons fair? **Procedural justice** concerns processes: were the rules applied impartially, did everyone have adequate participation, was the procedure designed without favoritism? These dimensions can come apart significantly. A lottery for organ transplants is procedurally fair — everyone with the right medical criteria has an equal chance — but its outcome is distributively arbitrary, giving no weight to who needs the organ most urgently or who has waited longest. A meritocratic hiring system may be procedurally fair by its own rules while producing distributive outcomes that entrench historical disadvantages. Diagnosing a justice complaint requires identifying which dimension is at issue.
+An old Roman law book says that **justice** gives each person what he or she is due. Fine, but what is due?
 
-The central tension in distributive justice is between **equality** and other distribution principles. Strict equality — everyone receives the same share — treats persons as moral equals but ignores differences in need, effort, talent, and circumstance. **Utilitarian** approaches maximize total welfare, which can justify large inequalities if concentrating resources on productive individuals generates more overall good. **Rawlsian justice** offers a distinctive middle position: inequalities are permissible only if they benefit the least advantaged members of society — the **difference principle**. Rawls's argument is that behind a "veil of ignorance" (not knowing what position you'll occupy in society), rational agents would choose principles that protect against the worst outcomes, since any of them might end up at the bottom. The competing **libertarian** position (associated with Robert Nozick) holds that distributions are just if they arise from voluntary exchange and free agreement, regardless of the resulting pattern — redistributive taxation is unjust because it violates individual entitlements even if it would produce more equal outcomes.
+Take it step by step.
 
-The question of **who counts as a subject of justice** is as contested as the question of what justice requires. Standard liberal accounts focus on individual humans within a political community. But the scope is under active pressure from multiple directions: **global justice** asks whether principles of distribution extend across national borders (if so, existing global inequality is a massive injustice); **intergenerational justice** asks what current generations owe to future ones; and whether non-human animals make claims of justice — whether they are owed something, not just protected from cruelty — remains a live question. Each extension depends on prior metaethical and normative commitments: consequentialists tend to extend the scope of justice more broadly (welfare matters wherever it exists), while contractualists often tie justice specifically to the capacity for rational agreement. Justice, in the end, is not a single question but a cluster — what is owed, to whom, by whom, enforced through which institutions, according to what procedures — and answering any one of them requires taking positions on the others.
+1. **Name the measures.** Ada points to **merit**, which means how good somebody is at it. The Greek thinker Aristotle thought like that: the best flutes go to the best players. Bo points to how the flute came about: he made it. Cem points to **need**. A fourth voice might say that all are equal, so they should take turns.
+2. **Try each measure elsewhere.** Should water in the desert go by merit? Should medals go by need? Hardly. So many people use one measure here and another there.
+3. **Ask about the way.** Who decides? Were all three heard? If Ada’s father decides alone, something is wrong, even if Ada is the right one.
+4. **Ask about before.** If Ada had broken Bo’s first flute, she would owe him one.
+
+Questions about shares are called **distributive justice**. Questions about the way are **procedural justice**, and making a wrong good is **corrective justice**.
+
+How can you judge fairly if you are one of the parties? The American thinker John Rawls proposed a test. Choose the rules as if you did not know who you will be, rich or poor, gifted or not. He thought that people would then let some have more only if that also helps those who have least.
+
+Robert Nozick disagreed. If Bo made the flute and nobody was cheated, it is Bo’s, and Bo alone may give it away. No pattern of shares can change that.
+
+Others would keep shares as equal as possible, because all people are worth the same.
+
+So “That is not fair!” can be about the shares, about the way, or about a wrong that was not made good.

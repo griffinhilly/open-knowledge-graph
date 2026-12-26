@@ -1,0 +1,779 @@
+{
+ "topic": "golden-ratio-in-design",
+ "learner": "self",
+ "understand": {
+  "def": "cut a line so that the whole is to the long part as the long part is to the short part; the ratio is about 1.618, called phi",
+  "square": "cut a square off a golden rectangle, and the rest is a golden rectangle again; for other rectangles that fails",
+  "rival": "other ratios have their own trick: a sheet of A4 (1 to 1.414) keeps its shape when it is cut in half",
+  "claim": "finding a number near 1.6 on a building or picture proves no plan: you may choose where to measure, and many ratios lie near it",
+  "liking": "some careful tests find a liking near it, others do not: weak evidence and no law; it is one ratio among many"
+ },
+ "can": {
+  "phi": {
+   "claim": "explain",
+   "does": "finds the golden ratio by sums and judges claims about it"
+  },
+  "claim": {
+   "claim": "recognize",
+   "does": "tells what is mathematics, what is a design choice, and what is a claim without support"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "tests by folding whether a rectangle is golden, and shows a counterexample"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "shows how easily a match is found when the points may be chosen"
+  }
+ },
+ "errors": {
+  "finds-phi-by-sight": {
+   "looks": "calls a ratio golden because it looks close",
+   "suggests": "may think that near is enough",
+   "next": "divide long by short; then test: does the rest after the square have the same ratio?"
+  },
+  "divides-the-wrong-pair": {
+   "looks": "divides two lengths that do not belong together",
+   "suggests": "the definition has three lengths",
+   "next": "write whole, long, short next to the numbers"
+  },
+  "mixes-two-ratios": {
+   "looks": "takes another known ratio for the golden one",
+   "suggests": "there are several famous ones",
+   "next": "say what each one can do: halve it, or cut a square off"
+  },
+  "takes-a-match-for-a-plan": {
+   "looks": "takes a measured match as proof of a plan",
+   "suggests": "a match feels like a discovery",
+   "next": "ask: who measured, from where to where, and what did the maker write?"
+  },
+  "takes-liking-for-a-law": {
+   "looks": "takes the ratio as a law of beauty",
+   "suggests": "it is often told that way",
+   "next": "ask: who was asked, and what else could they choose?"
+  },
+  "throws-the-tool-away": {
+   "looks": "says that it is of no use at all",
+   "suggests": "may swing from one side to the other",
+   "next": "a tool may be handy without being magic"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-ratio-is-it",
+   "can": "phi",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "phi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The short side of a rectangle is 100 millimeters.",
+      "a": "about 162 millimeters",
+      "no": {
+       "about 141 millimeters": "mixes-two-ratios",
+       "about 150 millimeters": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The short side of a rectangle is 200 millimeters.",
+      "a": "about 324 millimeters",
+      "no": {
+       "about 360 millimeters": "mixes-two-ratios",
+       "about 400 millimeters": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The short side of a rectangle is 300 millimeters.",
+      "a": "about 485 millimeters",
+      "no": {
+       "about 424 millimeters": "mixes-two-ratios",
+       "about 540 millimeters": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The short side of a rectangle is 500 millimeters.",
+      "a": "about 809 millimeters",
+      "no": {
+       "about 875 millimeters": "mixes-two-ratios",
+       "about 1000 millimeters": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The short side of a rectangle is 50 millimeters.",
+      "a": "about 81 millimeters",
+      "no": {
+       "about 65 millimeters": "mixes-two-ratios",
+       "about 75 millimeters": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page is 1000 pixels wide. It is cut into a wide part and a narrow part in the golden ratio.",
+      "a": "about 618 pixels",
+      "no": {
+       "about 500 pixels": "mixes-two-ratios",
+       "about 382 pixels": "divides-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A page is 600 pixels wide. It is cut into a wide part and a narrow part in the golden ratio.",
+      "a": "about 371 pixels",
+      "no": {
+       "about 400 pixels": "mixes-two-ratios",
+       "about 450 pixels": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A page is 800 pixels wide. It is cut into a wide part and a narrow part in the golden ratio.",
+      "a": "about 494 pixels",
+      "no": {
+       "about 533 pixels": "mixes-two-ratios",
+       "about 600 pixels": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A page is 900 pixels wide. It is cut into a wide part and a narrow part in the golden ratio.",
+      "a": "about 556 pixels",
+      "no": {
+       "about 450 pixels": "mixes-two-ratios",
+       "about 344 pixels": "divides-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A page is 1200 pixels wide. It is cut into a wide part and a narrow part in the golden ratio.",
+      "a": "about 742 pixels",
+      "no": {
+       "about 800 pixels": "mixes-two-ratios",
+       "about 458 pixels": "divides-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A rectangle is 89 by 55.",
+      "a": "golden, about 1.618",
+      "no": {
+       "the A4 ratio, about 1.414": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A rectangle is 144 by 89.",
+      "a": "golden, about 1.618",
+      "no": {
+       "the A4 ratio, about 1.414": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A rectangle is 55 by 34.",
+      "a": "golden, about 1.618",
+      "no": {
+       "the A4 ratio, about 1.414": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A rectangle is 99 by 70.",
+      "a": "the A4 ratio, about 1.414",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A rectangle is 297 by 210.",
+      "a": "the A4 ratio, about 1.414",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A rectangle is 140 by 99.",
+      "a": "the A4 ratio, about 1.414",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "three to two, 1.5": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A rectangle is 90 by 60.",
+      "a": "three to two, 1.5",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "the A4 ratio, about 1.414": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A rectangle is 120 by 80.",
+      "a": "three to two, 1.5",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "the A4 ratio, about 1.414": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A rectangle is 150 by 100.",
+      "a": "three to two, 1.5",
+      "no": {
+       "golden, about 1.618": "mixes-two-ratios",
+       "the A4 ratio, about 1.414": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A line of 13 is cut into 8 and 5.",
+      "a": "13 ÷ 8 and 8 ÷ 5",
+      "no": {
+       "13 ÷ 5 and 8 ÷ 5": "divides-the-wrong-pair",
+       "13 ÷ 8 and 13 ÷ 5": "divides-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You cut a square off a 10 by 6 rectangle. What is left is 6 by 4.",
+      "a": "no: 10 ÷ 6 and 6 ÷ 4 differ",
+      "no": {
+       "yes: a rectangle was left again": "finds-phi-by-sight",
+       "yes: 10 ÷ 6 is more than 1.6": "finds-phi-by-sight"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A sheet of A4 is 297 by 210 millimeters. You cut it in half and get 210 by 148.",
+      "a": "The shape stays: both give about 1.41.",
+      "no": {
+       "A4 is golden, since the shape stays.": "mixes-two-ratios",
+       "The half is longer and thinner.": "divides-the-wrong-pair"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fan draws a golden rectangle over a photo of a temple. One edge leaves out the steps; another runs through the air above the roof.",
+      "a": "The fan chose the edges until it fitted.",
+      "no": {
+       "The photo should have been sharper.": "takes-a-match-for-a-plan",
+       "Nothing: the rectangle does fit.": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Somebody measures 40 distances in a painting. Two of them have the ratio 1.62.",
+      "a": "little: with so many pairs, some will match",
+      "no": {
+       "that the painter used the golden ratio": "takes-a-match-for-a-plan",
+       "that the painter avoided the ratio": "throws-the-tool-away"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "a note or plan of the builder that uses it",
+      "no": {
+       "a golden rectangle that fits a photo": "takes-a-match-for-a-plan",
+       "many visitors who find it beautiful": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a study, students chose between two versions of an abstract picture. They liked golden better than 1 to 6, but not better than 1 to 2.",
+      "a": "Golden beat one rival, not the other.",
+      "no": {
+       "Golden is the most beautiful ratio.": "takes-liking-for-a-law",
+       "Nobody likes the golden ratio at all.": "throws-the-tool-away"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A studio sets its text at 16 pixels, the subheads at 26 and the headline at 42.",
+      "a": "multiply by about 1.6 each time",
+      "no": {
+       "add 10 pixels each time": "divides-the-wrong-pair",
+       "double the size each time": "mixes-two-ratios"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The sidebar needs 320 pixels for its longest word. A golden cut of the page gives it 230.",
+      "a": "give it 320: the content comes first",
+      "no": {
+       "keep 230: the ratio comes first": "takes-liking-for-a-law",
+       "make the sidebar golden in height": "finds-phi-by-sight"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "It is one handy ratio among several.",
+      "no": {
+       "It makes any layout look right.": "takes-liking-for-a-law",
+       "It is a hoax and of no use at all.": "throws-the-tool-away"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shell is said to grow in the golden ratio. Someone measures it.",
+      "a": "They do not support the claim.",
+      "no": {
+       "They support it to three decimals.": "takes-a-match-for-a-plan",
+       "They show no spiral at all.": "throws-the-tool-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sum-find-or-legend",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "m": "a sum or proof can settle it",
+     "d": "somebody made a choice",
+     "c": "a claim that needs evidence"
+    },
+    "items": [
+     {
+      "t": "A golden rectangle minus a square leaves a golden rectangle.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "34 divided by 21 is close to 1.618.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "The ratio cannot be written exactly as a fraction of whole numbers.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "1 divided by 1.618 is about 0.618.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "A 16 by 9 screen is wider than a golden one.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "A square is not golden.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Halving an A4 sheet keeps its shape.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "3 to 2 is a little less than the golden ratio.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "If the long part is 62 percent, the short part is 38 percent.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "A 3 by 5 card comes nearer to the ratio than a 4 by 6 card.",
+      "g": "m",
+      "e": {
+       "d": "takes-a-match-for-a-plan",
+       "c": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "We cut the page at 62 percent.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "We chose to make the headline 1.6 times as large as the subhead.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "The client wished for a poster in the shape of a golden rectangle.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "I put the horizon on the golden cut.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "For this book we decided on pages of 2 to 3.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "We gave up the ratio, because the table needed more room.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "She set the margins at one eighth of the width.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "For the next logo we start from a square.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "The team tried thirds first, then the golden cut.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "He made the picture wider than golden to fit all the players.",
+      "g": "d",
+      "e": {
+       "m": "takes-liking-for-a-law",
+       "c": "takes-liking-for-a-law"
+      }
+     },
+     {
+      "t": "Most people like golden rectangles best.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "The builders of that temple planned it with the golden ratio.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "A face with golden proportions is judged more beautiful.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Golden layouts sell more.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "This painter used the ratio in secret.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Readers find golden pages easier to read.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Egyptian masons knew the ratio.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Shells grow by the golden ratio.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Children notice golden shapes sooner than squares.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     },
+     {
+      "t": "Designs without the ratio feel wrong to viewers.",
+      "g": "c",
+      "e": {
+       "m": "takes-a-match-for-a-plan",
+       "d": "takes-a-match-for-a-plan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-a-square-off",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "8 by 13 centimeters",
+      "b": "8 by 12 centimeters"
+     },
+     {
+      "a": "5 by 8 inches",
+      "b": "5 by 7 inches"
+     },
+     {
+      "a": "10 by 16.2 centimeters",
+      "b": "10 by 20 centimeters"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; tear along the ruler, no blade needed",
+   "setup": "first rectangle: {a} | second rectangle: {b}",
+   "ask": "draw both rectangles and cut or tear them out along a ruler | in each, fold the short side onto the long side: that marks a square; crease and tear it off | divide long by short, before and after, for the rest | which one kept its ratio? | do it again with the rest | then a sheet of paper: fold it in half instead; what happens to its ratio?",
+   "watch": [
+    {
+     "see": "the ratio of the rest is a little off for the first one",
+     "means": "whole numbers come near phi and never hit it",
+     "next": "that is a correct result; compare with how far off the second one is"
+    },
+    {
+     "see": "the sheet of letter paper changes from about 1.29 to about 1.55 when it is halved",
+     "means": "only paper with a ratio of 1 to 1.41, such as A4, keeps its shape",
+     "next": "halve it once more: it goes back to 1.29"
+    },
+    {
+     "see": "somebody asks for a proof",
+     "means": "the definition holds it: whole to long is long to short",
+     "next": "call the short side 1 and the long side x: the rest is 1 by x minus 1, and x divided by 1 must equal 1 divided by (x minus 1)"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hunt-with-honest-rules",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the front of a closed book",
+      "y": "title, picture, name, edges"
+     },
+     {
+      "x": "a page of a magazine or of a web site, printed or on the screen",
+      "y": "headline, picture, column, margins"
+     },
+     {
+      "x": "a door or a window, seen from the front",
+      "y": "frame, glass, handle, height, width"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "object: {x} | possible points: {y}",
+   "ask": "round one: measure any ten lengths you like; divide pairs until you find a ratio between 1.55 and 1.68 | note how many pairs you tried | round two: decide first on three lengths only, write them down, then measure and divide | compare: how many matches in each round? | write two sentences: what does round one prove about the maker?",
+   "watch": [
+    {
+     "see": "round one finds a match quickly",
+     "means": "that is what free choice does",
+     "next": "look for a ratio of 1.41 or 1.5 among the same lengths; it will turn up too"
+    },
+    {
+     "see": "round two finds a match as well",
+     "means": "one match can be chance, or a real plan",
+     "next": "what would show the plan? a note, a template, the same ratio again and again"
+    },
+    {
+     "see": "no match in either round",
+     "means": "also a result",
+     "next": "write it down; people seldom report it, and that is why the legend lives"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to test what people like": "proportion-and-human-perception-preference",
+  "temples, famous paintings and shells as examples": "left out as proof: the claims are discredited or never supported",
+  "spirals in plants": "one line in the lesson: the golden angle does occur in many plants"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Golden_ratio",
+  "https://www.uv.es/revispsi/articulos2.16/5Vico.pdf",
+  "https://pubmed.ncbi.nlm.nih.gov/8848362/ (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/31254398/ (summary only)"
+ ],
+ "lines": {
+  "phi.i1": "How long is the long side, if the rectangle is golden?",
+  "phi.i1.why": "100 × 1.618 is about 162.",
+  "phi.i2": "How long is the long side, if the rectangle is golden?",
+  "phi.i2.why": "200 × 1.618 is about 324.",
+  "phi.i3": "How long is the long side, if the rectangle is golden?",
+  "phi.i3.why": "300 × 1.618 is about 485.",
+  "phi.i4": "How long is the long side, if the rectangle is golden?",
+  "phi.i4.why": "500 × 1.618 is about 809.",
+  "phi.i5": "How long is the long side, if the rectangle is golden?",
+  "phi.i5.why": "50 × 1.618 is about 81.",
+  "phi.i6": "How wide is the wide part?",
+  "phi.i6.why": "The whole divided by the long part is 1.618: 1000 ÷ 1.618 is about 618.",
+  "phi.i7": "How wide is the wide part?",
+  "phi.i7.why": "The whole divided by the long part is 1.618: 600 ÷ 1.618 is about 371.",
+  "phi.i8": "How wide is the wide part?",
+  "phi.i8.why": "The whole divided by the long part is 1.618: 800 ÷ 1.618 is about 494.",
+  "phi.i9": "How wide is the wide part?",
+  "phi.i9.why": "The whole divided by the long part is 1.618: 900 ÷ 1.618 is about 556.",
+  "phi.i10": "How wide is the wide part?",
+  "phi.i10.why": "The whole divided by the long part is 1.618: 1200 ÷ 1.618 is about 742.",
+  "phi.i11": "Which ratio does it have?",
+  "phi.i11.why": "89 ÷ 55 is about 1.618.",
+  "phi.i12": "Which ratio does it have?",
+  "phi.i12.why": "144 ÷ 89 is about 1.618.",
+  "phi.i13": "Which ratio does it have?",
+  "phi.i13.why": "55 ÷ 34 is about 1.618.",
+  "phi.i14": "Which ratio does it have?",
+  "phi.i14.why": "99 ÷ 70 is about 1.414.",
+  "phi.i15": "Which ratio does it have?",
+  "phi.i15.why": "297 ÷ 210 is about 1.414.",
+  "phi.i16": "Which ratio does it have?",
+  "phi.i16.why": "140 ÷ 99 is about 1.414.",
+  "phi.i17": "Which ratio does it have?",
+  "phi.i17.why": "90 ÷ 60 is exactly 1.5.",
+  "phi.i18": "Which ratio does it have?",
+  "phi.i18.why": "120 ÷ 80 is exactly 1.5.",
+  "phi.i19": "Which ratio does it have?",
+  "phi.i19.why": "150 ÷ 100 is exactly 1.5.",
+  "phi.i20": "Which two divisions show that it is nearly golden?",
+  "phi.i20.why": "Whole to long is 1.625, long to short is 1.6; they are almost equal.",
+  "phi.i21": "Was the first one golden?",
+  "phi.i21.why": "10 ÷ 6 is about 1.67 and 6 ÷ 4 is 1.5; in a golden one both are the same.",
+  "phi.i22": "What does the sum show?",
+  "phi.i22.why": "297 ÷ 210 and 210 ÷ 148 are both about 1.41; the golden ratio stays when a square is cut off, not when it is halved.",
+  "phi.i23": "What is weak here?",
+  "phi.i23.why": "Whoever may choose where to measure will find a match somewhere; choose the points first, then measure.",
+  "phi.i24": "What follows?",
+  "phi.i24.why": "40 distances give 780 pairs; a few near 1.62 are to be expected by chance.",
+  "phi.i25": "Which find would be good evidence that a builder planned with the golden ratio?",
+  "phi.i25.why": "A plan shows a purpose; a fit or a feeling after the fact does not.",
+  "phi.i26": "What does it show?",
+  "phi.i26.why": "It says that 1 to 6 was liked less; it does not crown one ratio.",
+  "phi.i27": "Which rule gives these numbers?",
+  "phi.i27.why": "16 × 1.618 is about 26, and 26 × 1.618 is about 42.",
+  "phi.i28": "What should the designer do?",
+  "phi.i28.why": "No reader gains from a ratio that cuts off words.",
+  "phi.i29": "Which sentence is a fair summary?",
+  "phi.i29.why": "The mathematics is sound, the ratio can be used, and the promise of beauty rests on weak evidence.",
+  "phi.i30": "What do real measurements of nautilus shells say?",
+  "phi.i30.why": "The shell is a spiral, but its growth is not the golden one; the story is told far more often than it is measured.",
+  "claim": "what kind of sentence is this?",
+  "claim.m": "Anybody can check it by calculating or by a proof.",
+  "claim.d": "It tells what a designer decided to do; another choice was open.",
+  "claim.c": "It says something about people, makers or nature; a sum alone cannot settle it."
+ }
+}

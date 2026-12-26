@@ -1,0 +1,600 @@
+{
+ "topic": "angle-basics-and-classification",
+ "learner": "self",
+ "understand": {
+  "turn": "an angle measures how far one ray is turned from the other; the length of the rays does not matter",
+  "names": "acute is under 90, right is 90, obtuse is between 90 and 180, straight is 180, reflex is between 180 and 360 degrees",
+  "letters": "in ∠ABC the vertex is the middle letter, B",
+  "add": "a ray inside an angle cuts it into two parts that add up to the whole"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "finds the largest or smallest opening, whatever the length of the sides"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "names a drawn angle"
+  },
+  "part": {
+   "claim": "produce",
+   "does": "finds a missing part of an angle"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads names with three letters, uses angles on a clock, tests claims, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "makes angles by folding and explains sums"
+  }
+ },
+ "errors": {
+  "calls-it-square": {
+   "looks": "calls another angle a right angle",
+   "suggests": "may go by a rough look",
+   "next": "hold the corner of a sheet in it"
+  },
+  "mixes-the-two-names": {
+   "looks": "mixes up acute, obtuse and straight",
+   "suggests": "may know the difference, not yet the words",
+   "next": "compare with a corner of paper: narrower is acute, wider is obtuse, no bend is straight"
+  },
+  "misses-the-square-corner": {
+   "looks": "does not see a right angle",
+   "suggests": "may know it only upright",
+   "next": "turn a corner of paper until it fits"
+  },
+  "goes-by-the-gap": {
+   "looks": "picks the angle whose ends are farthest apart, or nearest",
+   "suggests": "the gap grows with the length of the sides",
+   "next": "cover the far ends: how wide is it at the corner?"
+  },
+  "goes-by-the-side-length": {
+   "looks": "goes by the length of the sides",
+   "suggests": "longer rays do not turn any farther",
+   "next": "make all the sides equally long in your mind"
+  },
+  "picks-another-angle": {
+   "looks": "takes another angle",
+   "suggests": "two of them may look close, or largest and smallest were mixed up",
+   "next": "compare two at a time with a folded corner"
+  },
+  "takes-straight-for-obtuse": {
+   "looks": "calls a straight angle obtuse",
+   "suggests": "an obtuse angle still has a bend",
+   "next": "is there a bend at the vertex, or one single line?"
+  },
+  "puts-the-vertex-first": {
+   "looks": "takes the first letter for the vertex",
+   "suggests": "the middle letter is the corner",
+   "next": "trace the letters in order with a finger"
+  },
+  "takes-the-border-for-inside": {
+   "looks": "counts 90 as acute or obtuse, or 180 as obtuse",
+   "suggests": "the borders have names of their own",
+   "next": "exactly 90 is right, exactly 180 is straight"
+  },
+  "takes-the-other-side": {
+   "looks": "gives the other of the two openings",
+   "suggests": "two rays leave a small and a large opening",
+   "next": "which one is marked or asked?"
+  },
+  "takes-one-hour-for-10-degrees": {
+   "looks": "takes a wrong step for one hour",
+   "suggests": "a full turn is 360 degrees for 12 hours",
+   "next": "360 ÷ 12"
+  },
+  "adds-where-it-should-subtract": {
+   "looks": "adds the whole and a part",
+   "suggests": "the part lies inside",
+   "next": "draw it"
+  },
+  "forgets-that-the-hour-hand-moves": {
+   "looks": "leaves the hour hand on the full hour",
+   "suggests": "it moves on while the minutes pass",
+   "next": "where is it at half past?"
+  },
+  "claims-too-much": {
+   "looks": "says always where it is only sometimes",
+   "suggests": "one example fits, others do not",
+   "next": "look for an example that breaks it"
+  },
+  "takes-minutes-for-degrees": {
+   "looks": "takes one minute for one degree",
+   "suggests": "60 minutes make 360 degrees",
+   "next": "how many degrees belong to one minute?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "89 degrees look like 90",
+   "next": "is it marked or measured?"
+  },
+  "leaves-out-the-start": {
+   "looks": "reads the end only",
+   "suggests": "the first ray does not lie on 0",
+   "next": "count from the first ray to the second"
+  },
+  "gives-x-and-not-the-angle": {
+   "looks": "stops at x",
+   "suggests": "the larger part was asked",
+   "next": "put x back in"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "reads-the-wrong-row": {
+   "looks": "reads the other row of numbers on the protractor",
+   "suggests": "the two rows run opposite ways",
+   "next": "which row starts with 0 at this ray?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-opening",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleMore",
+   "items": 9,
+   "params": {
+    "gap": 12
+   }
+  },
+  {
+   "id": "name-the-angle",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleKind",
+   "items": 9,
+   "params": {
+    "gap": 8,
+    "straight": true
+   }
+  },
+  {
+   "id": "the-missing-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "complement",
+     "supplement",
+     "bisector"
+    ]
+   }
+  },
+  {
+   "id": "names-clocks-and-claims",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ang",
+    "items": [
+     {
+      "id": "i1",
+      "show": "∠PQR",
+      "a": "Q",
+      "no": {
+       "P": "puts-the-vertex-first",
+       "R": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "∠CBA",
+      "no": {
+       "∠BAC": "puts-the-vertex-first",
+       "∠ACB": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An angle has 90.5 degrees.",
+      "a": "obtuse",
+      "no": {
+       "right": "calls-it-square",
+       "acute": "mixes-the-two-names"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An angle has 180 degrees.",
+      "a": "straight",
+      "no": {
+       "obtuse": "takes-the-border-for-inside",
+       "reflex": "takes-the-border-for-inside"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An angle has 200 degrees.",
+      "a": "reflex",
+      "no": {
+       "obtuse": "takes-the-border-for-inside",
+       "straight": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two rays make an angle of 130 degrees.",
+      "a": "230 degrees",
+      "no": {
+       "50 degrees": "uses-the-wrong-total",
+       "130 degrees": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You double the length of both rays of a 40-degree angle.",
+      "a": "40 degrees",
+      "no": {
+       "80 degrees": "goes-by-the-side-length",
+       "20 degrees": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A clock shows 3:00.",
+      "a": "90 degrees",
+      "no": {
+       "30 degrees": "takes-one-hour-for-10-degrees",
+       "15 degrees": "takes-minutes-for-degrees"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A clock shows 5:00.",
+      "a": "obtuse",
+      "no": {
+       "acute": "mixes-the-two-names",
+       "right": "calls-it-square"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A clock shows 6:30.",
+      "a": "15 degrees",
+      "no": {
+       "0 degrees": "forgets-that-the-hour-hand-moves",
+       "30 degrees": "forgets-that-the-hour-hand-moves"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "How far does the minute hand turn in 20 minutes?",
+      "a": "120 degrees",
+      "no": {
+       "20 degrees": "takes-minutes-for-degrees",
+       "60 degrees": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ray BD lies inside ∠ABC. ∠ABD is 35 degrees and ∠DBC is 48 degrees.",
+      "a": "83 degrees",
+      "no": {
+       "13 degrees": "subtracts-the-sizes",
+       "97 degrees": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ray BD lies inside ∠ABC. ∠ABC is 110 degrees and ∠ABD is 42 degrees.",
+      "a": "68 degrees",
+      "no": {
+       "152 degrees": "adds-where-it-should-subtract",
+       "55 degrees": "thinks-the-parts-are-equal"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ray BD lies inside ∠ABC. The parts are x and x + 20 degrees, the whole is 90.",
+      "a": "55 degrees",
+      "no": {
+       "35 degrees": "gives-x-and-not-the-angle",
+       "45 degrees": "thinks-the-parts-are-equal"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Jon: two acute angles together are always obtuse.",
+      "a": "20 and 30 degrees",
+      "no": {
+       "80 and 60 degrees": "does-not-test-the-claim",
+       "46 and 45 degrees": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Jon: half of an obtuse angle is always acute.",
+      "a": "He is right: half of less than 180 is less than 90.",
+      "no": {
+       "He is wrong: half of 100 is 50.": "does-not-test-the-claim",
+       "He is right only for angles under 120.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "another acute angle, if it is large enough",
+      "no": {
+       "a right angle only": "claims-too-much",
+       "nothing, acute stays acute": "claims-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A protractor has two rows of numbers. One ray lies on 0. The other crosses both 60 and 120, and the opening is clearly narrower than a corner of paper.",
+      "a": "60 degrees",
+      "no": {
+       "120 degrees": "reads-the-wrong-row",
+       "180 degrees": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mia measures an angle. One ray lies on 20, the other on 75, in the same row of numbers.",
+      "a": "55 degrees",
+      "no": {
+       "75 degrees": "leaves-out-the-start",
+       "95 degrees": "adds-where-it-should-subtract"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Four rays start at one point.",
+      "a": "∠B, with B as the common point",
+      "no": {
+       "∠ABC, with B as the common point": "may-be-guessing",
+       "∠CBD, with B as the common point": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A slice of pizza is one eighth of the round.",
+      "a": "45 degrees",
+      "no": {
+       "80 degrees": "may-be-guessing",
+       "22.5 degrees": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A larger pizza is cut into eight equal slices too.",
+      "a": "the same as in the small pizza",
+      "no": {
+       "larger than in the small pizza": "goes-by-the-side-length",
+       "You need to know its size.": "goes-by-the-side-length"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A door is open by 70 degrees. You open it 35 degrees farther.",
+      "a": "obtuse",
+      "no": {
+       "acute": "mixes-the-two-names",
+       "right": "calls-it-square"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Facing north, you turn to the right until you face south-east.",
+      "a": "135 degrees",
+      "no": {
+       "90 degrees": "stops-one-step-early",
+       "225 degrees": "takes-the-other-side"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You turn 90 degrees to the right three times.",
+      "a": "90 degrees to the left",
+      "no": {
+       "90 degrees to the right": "goes-the-wrong-way",
+       "180 degrees to the left": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two angles share the vertex B and the ray BC. ∠ABC is 70 degrees, ∠CBD is 30 degrees.",
+      "a": "100 or 40 degrees",
+      "no": {
+       "only 100 degrees": "finds-one-side-only",
+       "70 or 30 degrees": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A straight angle is cut into three equal parts.",
+      "a": "acute",
+      "no": {
+       "right": "calls-it-square",
+       "obtuse": "mixes-the-two-names"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "one marked with a small square",
+      "no": {
+       "one that looks like an L": "goes-by-the-look",
+       "one that has a level side": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Kim: an acute and an obtuse angle together are always more than 180 degrees.",
+      "a": "30 and 100 degrees",
+      "no": {
+       "80 and 120 degrees": "does-not-test-the-claim",
+       "60 and 130 degrees": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two straight sticks cross at one point. One of the four angles is 35 degrees.",
+      "a": "145 degrees",
+      "no": {
+       "35 degrees": "thinks-the-parts-are-equal",
+       "55 degrees": "uses-the-wrong-total"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "folded-protractor",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "135",
+      "k": "obtuse",
+      "h": "90 and 45 side by side",
+      "o": "225"
+     },
+     {
+      "a": "22.5",
+      "k": "acute",
+      "h": "fold the 45 once more",
+      "o": "337.5"
+     },
+     {
+      "a": "67.5",
+      "k": "acute",
+      "h": "45 and half of 45 side by side",
+      "o": "292.5"
+     },
+     {
+      "a": "112.5",
+      "k": "obtuse",
+      "h": "90 and half of 45 side by side",
+      "o": "247.5"
+     }
+    ]
+   },
+   "materials": "a sheet of paper with one square corner, scissors with round tips if you like, a pencil",
+   "setup": "the corner of the sheet is 90 degrees; fold it so that both edges meet: 45 degrees; open it and you have a tool for 45 and 90; the angle to build is {a} degrees",
+   "ask": "which kind of angle is {a} degrees? ({k}) say it before you build | build it with your tool: {h} | draw it with long sides and once more with short sides: what is equal, what is not? | mark the vertex B and one point on each ray, A and C; write its name in two ways (∠ABC, ∠CBA) | how large is the opening on the other side? ({o}) | draw a ray inside and say how large both parts are together | find something in the room with an angle close to {a} degrees; check it with your tool",
+   "watch": [
+    {
+     "see": "the drawing with long sides is called larger",
+     "means": "the figure is larger, the angle is not",
+     "next": "lay your tool into both corners"
+    },
+    {
+     "see": "A or C stands in the middle of the name",
+     "means": "the middle letter must be the vertex",
+     "next": "trace the name with a finger: A, B, C"
+    },
+    {
+     "see": "both parts together do not make {a}",
+     "means": "they were guessed one by one",
+     "next": "measure one part, then subtract"
+    }
+   ],
+   "safety": "scissors with round tips; you can do it all by folding, without them"
+  }
+ ],
+ "left_out": {
+  "typing the measure of a drawn angle read from a protractor": "no form; two items here",
+  "naming a drawn angle with three letters": "no form; four items here"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_4th/pdlg/3.5-misconceptions-related-to-angles.pdf"
+ ],
+ "lines": {
+  "ang.i1": "Which point is the vertex?",
+  "ang.i1.why": "The vertex always stands in the middle.",
+  "ang.i2": "Which name means the same angle as ∠ABC?",
+  "ang.i2.why": "B stays in the middle. The other two letters may trade places.",
+  "ang.i3": "What kind is it?",
+  "ang.i3.why": "Right means exactly 90. This one is a little more.",
+  "ang.i4": "What kind is it?",
+  "ang.i4.why": "Both rays make one line.",
+  "ang.i5": "What kind is it?",
+  "ang.i5.why": "It is between 180 and 360 degrees.",
+  "ang.i6": "How large is the other opening, on the far side?",
+  "ang.i6.why": "Both together are a full turn of 360 degrees.",
+  "ang.i7": "How large is the angle now?",
+  "ang.i7.why": "The rays are longer, but they are not turned any farther.",
+  "ang.i8": "What angle do the hands make?",
+  "ang.i8.why": "One hour on the face is 360 ÷ 12 = 30 degrees. Three of them.",
+  "ang.i9": "What kind of angle is the smaller one between the hands?",
+  "ang.i9.why": "5 × 30 = 150 degrees.",
+  "ang.i10": "How large is the smaller angle between the hands?",
+  "ang.i10.why": "The minute hand is on 6. The hour hand is halfway from 6 to 7.",
+  "ang.i11": "What is the angle?",
+  "ang.i11.why": "20 minutes are a third of 360 degrees.",
+  "ang.i12": "How large is ∠ABC?",
+  "ang.i12.why": "Both parts make the whole.",
+  "ang.i13": "How large is ∠DBC?",
+  "ang.i13.why": "110 − 42 = 68.",
+  "ang.i14": "How large is the larger part?",
+  "ang.i14.why": "2x + 20 = 90, so x = 35.",
+  "ang.i15": "Which pair shows that he is wrong?",
+  "ang.i15.why": "50 degrees is still acute.",
+  "ang.i16": "What is true?",
+  "ang.i16.why": "Every obtuse angle is under 180 degrees, so its half is under 90.",
+  "ang.i17": "What can you add to an acute angle to make it obtuse?",
+  "ang.i17.why": "60 + 40 = 100 degrees. A right angle works as well, but it is not the only way.",
+  "ang.i18": "How large is the angle?",
+  "ang.i18.why": "Narrower than a right angle means less than 90.",
+  "ang.i19": "How large is it?",
+  "ang.i19.why": "75 − 20 = 55.",
+  "ang.i20": "Which name is not clear enough for one angle there?",
+  "ang.i20.why": "Several angles have their vertex at B. Three letters tell which one is meant.",
+  "ang.i21": "How large is the angle at its tip?",
+  "ang.i21.why": "360 ÷ 8 = 45.",
+  "ang.i22": "How large is the angle at the tip now?",
+  "ang.i22.why": "An eighth of a full turn is an eighth, however long the sides are.",
+  "ang.i23": "What kind of angle is it now?",
+  "ang.i23.why": "70 + 35 = 105 degrees.",
+  "ang.i24": "How far have you turned?",
+  "ang.i24.why": "90 degrees to the east and 45 more.",
+  "ang.i25": "Which single turn brings you to the same direction?",
+  "ang.i25.why": "270 to the right and 90 to the left make a full turn.",
+  "ang.i26": "How large can ∠ABD be?",
+  "ang.i26.why": "D can lie on the far side of BC, or inside ∠ABC.",
+  "ang.i27": "What kind of angle is each part?",
+  "ang.i27.why": "180 ÷ 3 = 60 degrees.",
+  "ang.i28": "Which one is a right angle for certain?",
+  "ang.i28.why": "A drawing can be a little off. The small square says: exactly 90 degrees.",
+  "ang.i29": "Which pair shows that this is wrong?",
+  "ang.i29.why": "Together they make 130 degrees, which is less than 180.",
+  "ang.i30": "How large is the angle right beside it?",
+  "ang.i30.why": "Both together make a straight angle: 180 − 35 = 145."
+ }
+}

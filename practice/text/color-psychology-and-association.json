@@ -1,0 +1,197 @@
+{
+ "title": "What colors mean",
+ "intro": "You are learning where color meanings come from and what a study allows you to say. Then you can choose colors for a message with care.",
+ "errors": {
+  "makes-it-hold-for-all": {
+   "means": "A short rule is easy to keep, so you may apply it to everybody.",
+   "next": "Add who was asked and where."
+  },
+  "takes-link-for-cause": {
+   "means": "Matching a word and changing a mood can sound alike.",
+   "next": "Ask whether anybody’s feeling was measured."
+  },
+  "throws-it-all-away": {
+   "means": "Big promises may have made you throw out the whole finding.",
+   "next": "Keep the small part that is true."
+  },
+  "forgets-the-context": {
+   "means": "You may think the meaning sits in the color.",
+   "next": "Ask where the color stands."
+  },
+  "builds-on-too-little": {
+   "means": "One story is easy to believe.",
+   "next": "Ask how many there were, and compared with what."
+  },
+  "reads-it-as-custom": {
+   "means": "Many meanings are customs, so this one may seem like one too.",
+   "next": "Check for a written rule, or a likeness to the thing."
+  },
+  "reads-it-as-rule": {
+   "means": "A strong custom can feel like a rule.",
+   "next": "Ask whether anybody could be fined or corrected for it."
+  },
+  "reads-it-as-likeness": {
+   "means": "A likeness is often found afterward.",
+   "next": "Ask whether the color looks like the thing itself."
+  }
+ },
+ "tasks": {
+  "what-may-you-say": {
+   "title": "What may you say?",
+   "about": "This checks that you can tell what a result about color allows you to say."
+  },
+  "where-does-the-meaning-come-from": {
+   "title": "Where is it from?",
+   "about": "This checks that you can tell likeness, custom and rule apart."
+  },
+  "one-color-ten-places": {
+   "title": "One color, ten places",
+   "materials": "paper and pencil; packages, the view from your window, books, signs at home",
+   "setup": "Collect ten places where {c} says something.",
+   "say": "Write each one down: where it is and what it says there. Mark each with L, C or R: looks like the thing, custom, or rule. Which meaning would a visitor from far away not guess? Does one meaning fit all ten? If you like, ask someone older or from another place what this color said where they grew up. Nobody has to answer. If you do not see the color well, collect from words: sayings, brand names, signs described in books.",
+   "watch": [
+    {
+     "see": "If all ten come from shops:",
+     "means": "That is one kind of place.",
+     "next": "Look for a rule, a map and a saying."
+    },
+    {
+     "see": "If one item fits two letters:",
+     "means": "Many have a history of both.",
+     "next": "Write what came first, as far as you know."
+    },
+    {
+     "see": "If you find one meaning for all:",
+     "means": "It is probably very vague.",
+     "next": "Test it on the traffic light and on a jar of jam."
+    }
+   ],
+   "safety": "Look from a window or a sidewalk, not from the street."
+  },
+  "one-message-two-rooms": {
+   "title": "One message, two rooms",
+   "materials": "paper and pencil; color names are enough",
+   "setup": "Your message: {m}.",
+   "say": "Write who will see it, as two groups. For each, write what you know, what you only guess and whom you would ask. Choose colors for the parts. Add a word or a picture, so that the message does not hang on color. Write which colors you left out, and why. Finish with one honest sentence: “I do not know yet whether …”",
+   "watch": [
+    {
+     "see": "If you chose a color from a list on the web:",
+     "means": "Such lists seldom say who was asked.",
+     "next": "Write where the list got it from."
+    },
+    {
+     "see": "If you described the two groups by clichés:",
+     "means": "You may know little about them.",
+     "next": "Turn each claim into a question to ask."
+    },
+    {
+     "see": "If your message hangs on color alone:",
+     "means": "Somebody will miss it.",
+     "next": "Add a word."
+    }
+   ],
+   "values": {
+    "“We are sorry for your loss”, a card for a shop in two countries": "“We are sorry for your loss”, a card for a shop in two countries",
+    "“Good luck!”, a poster for a school with families from many places": "“Good luck!”, a poster for a school with families from many places",
+    "“This way is closed”, a sign for a museum": "“This way is closed”, a sign for a museum",
+    "“New here? Welcome!”, a door sign for a club": "“New here? Welcome!”, a door sign for a club"
+   }
+  }
+ },
+ "lines": {
+  "say.i1": "What may you say? Tap one. Then tap the check mark.",
+  "say.i1.why": "People matched words. Nobody measured what a red room does to them.",
+  "say.i2": "What does this show? Tap one. Then tap the check mark.",
+  "say.i2.why": "In China white is worn at funerals, so the extra link makes sense.",
+  "say.i3": "What would a poster maker learn from it? Tap one. Then tap the check mark.",
+  "say.i3.why": "A link in the mind is not an effect on the mood, and it differs by place.",
+  "say.i4": "What is missing? Tap one. Then tap the check mark.",
+  "say.i4.why": "Shops copy one another, and red is easy to notice. That does not show hunger.",
+  "say.i5": "What may you conclude? Tap one. Then tap the check mark.",
+  "say.i5.why": "You counted signs. You did not test trust.",
+  "say.i6": "What may you conclude? Tap one. Then tap the check mark.",
+  "say.i6.why": "With twelve in each group, chance can easily do that.",
+  "say.i7": "What is unclear? Tap one. Then tap the check mark.",
+  "say.i7.why": "Two things were changed at once.",
+  "say.i8": "What fits best? Tap one. Then tap the check mark.",
+  "say.i8.why": "Pale red and glaring red are not the same thing to people.",
+  "say.i9": "What is wrong with that? Tap one. Then tap the check mark.",
+  "say.i9.why": "Differences in some places do not wipe out what is alike in many.",
+  "say.i10": "What does green mean? Tap one. Then tap the check mark.",
+  "say.i10.why": "Go, plants, a rise in price: the place gives the meaning.",
+  "say.i11": "What should a traveler do? Tap one. Then tap the check mark.",
+  "say.i11.why": "Boards differ, so only the key tells you which is which.",
+  "say.i12": "What did the pink do? Tap one. Then tap the check mark.",
+  "say.i12.why": "Two things changed in the same month.",
+  "say.i13": "What may you write? Tap one. Then tap the check mark.",
+  "say.i13.why": "The sentence names who was asked.",
+  "say.i14": "What gives black its meaning each time? Tap one. Then tap the check mark.",
+  "say.i14.why": "The dye is the same, and the occasions differ.",
+  "say.i15": "What does the orange say? Tap one. Then tap the check mark.",
+  "say.i15.why": "It works because the others share a habit that can be broken.",
+  "say.i16": "How good is it as a proof? Tap one. Then tap the check mark.",
+  "say.i16.why": "Ask who was asked, how, and how many.",
+  "say.i17": "What is the risk? Tap one. Then tap the check mark.",
+  "say.i17.why": "Expecting something shapes the answers.",
+  "say.i18": "What should follow for advice such as “paint your room blue to learn better”? Tap one. Then tap the check mark.",
+  "say.i18.why": "Weak evidence means “we do not know yet”, not “the opposite is true”.",
+  "say.i19": "What does this show about white and red? Tap one. Then tap the check mark.",
+  "say.i19.why": "Each color does the same job for the people who chose it.",
+  "say.i20": "What may it say? Tap one. Then tap the check mark.",
+  "say.i20.why": "A fair and large test, but of one page only.",
+  "say.i21": "Why might the red button have won? Tap one. Then tap the check mark.",
+  "say.i21.why": "On a red page a green one might have won. The surroundings matter.",
+  "say.i22": "What does this show? Tap one. Then tap the check mark.",
+  "say.i22.why": "Shared links leave room for personal ones.",
+  "say.i23": "What is tested by this name? Tap one. Then tap the check mark.",
+  "say.i23.why": "A name can suggest a mood without any test.",
+  "say.i24": "What is the best first step? Tap one. Then tap the check mark.",
+  "say.i24.why": "Luck has different colors in different places, and nobody knows them all by heart.",
+  "say.i25": "What else could explain this, apart from red? Tap one. Then tap the check mark.",
+  "say.i25.why": "People have learned what the dot stands for. A blue dot with the same job might do as well.",
+  "say.i26": "What may you write? Tap one. Then tap the check mark.",
+  "say.i26.why": "The saying belongs to a language, and other people were not asked.",
+  "say.i27": "What may explain the longer stay? Tap one. Then tap the check mark.",
+  "say.i27.why": "A bench is a good reason to stay. Red and benches came together.",
+  "say.i28": "What is a good reason? Tap one. Then tap the check mark.",
+  "say.i28.why": "One thinks of blood, one of a rose. A patch is the same for all.",
+  "say.i29": "What does it show about red? Tap one. Then tap the check mark.",
+  "say.i29.why": "You would need many matches, with shirts handed out by chance.",
+  "say.i30": "What do you do with it? Tap one. Then tap the check mark.",
+  "say.i30.why": "Who pays is a reason to look closely, not a proof of a mistake.",
+  "from": "Where does this meaning mainly come from? Tap one. Then tap the check mark.",
+  "from.l": "The color looks like the thing.",
+  "from.c": "It is a custom of a group or an occasion.",
+  "from.r": "A written rule or standard fixes it.",
+  "from.w1": "Water often looks blue under the sky.",
+  "from.w2": "Woods are green from above.",
+  "from.w3": "Ripe lemons are yellow.",
+  "from.w4": "Flames look orange.",
+  "from.w5": "Chocolate is brown.",
+  "from.w6": "Snow is white.",
+  "from.w7": "Ripe strawberries are red.",
+  "from.w8": "The clear sky after dusk looks dark blue.",
+  "from.w9": "Rain clouds look gray.",
+  "from.w10": "Tea leaves are green on the bush.",
+  "from.w11": "People there have long done so.",
+  "from.w12": "Other places wear white.",
+  "from.w13": "Not every bride wears white.",
+  "from.w14": "Red stands for luck there.",
+  "from.w15": "It is a habit of shops, and it has changed over time.",
+  "from.w16": "The dye was once rare and costly.",
+  "from.w17": "People wear it for the day.",
+  "from.w18": "“Green with envy” is a saying of the language.",
+  "from.w19": "Another fair could pick another color.",
+  "from.w20": "The club chose it, and the fans took it up.",
+  "from.w21": "The law says that you stop.",
+  "from.w22": "A standard for safety signs keeps blue for “must”.",
+  "from.w23": "The same standard keeps yellow for warnings.",
+  "from.w24": "The standard keeps green for safe ways.",
+  "from.w25": "Red is kept for “must not” on safety signs.",
+  "from.w26": "The rule book says what it means.",
+  "from.w27": "The rules of the sea fix which side is which.",
+  "from.w28": "The rules of the race say what yellow means.",
+  "from.w29": "Technical rules tell makers to mark them.",
+  "from.w30": "The electrical code fixes at least some of them."
+ }
+}

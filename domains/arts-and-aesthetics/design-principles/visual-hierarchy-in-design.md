@@ -39,43 +39,70 @@ status: validated
 # Visual Hierarchy in Design
 
 ## Core Idea
-Visual hierarchy is the arrangement of elements so that the viewer understands their relative importance and processes them in the intended sequence. It is established through six primary tools: scale (larger = more important), contrast (greater contrast draws the eye first), color (saturated or unusual colors attract attention), typography weight and style, spatial positioning (top-left first in Western reading cultures), and whitespace (isolated elements gain prominence). Every layout has a hierarchy whether designed intentionally or not — the designer's job is to make the hierarchy serve the communication goal. A flat hierarchy forces the viewer to decide what matters; a clear hierarchy does that cognitive work for them.
+Visual hierarchy means levels that can be seen: first, second and third. The order comes from what the reader has to do. Size, thickness, contrast, place and room make a thing stronger or quieter. If everything is strong, nothing is first. Quiet things must still be easy to read.
 
 ## How It's Best Learned
-Conduct a squint test on your layouts: partially close your eyes so detail blurs and only the boldest elements remain visible — those are your hierarchy level 1. Redesign until the squint test reveals the intended reading order.
+1. Write down what the reader wants to do with the page.
+2. Number the facts 1, 2 and 3. Use no more than three levels.
+3. Draw the page. Make level one clearly larger or darker.
+4. Half-close your eyes or step back. What is left? If it is not level one, quiet its neighbors.
+5. Give the page to somebody with a task and see how long it takes.
+6. Read it aloud in the order of the levels, as a listener would get it.
+
+If you are stuck, do not make the main thing louder. Make two other things quieter.
 
 ## Common Misconceptions
-- Making everything big and bold creates emphasis — it destroys hierarchy by creating noise where nothing stands out.
-- Hierarchy only applies to typographic elements; spatial and color hierarchies are equally powerful in image-heavy and UI contexts.
+- “Important things must be large, and everything is important.” Then nothing is first.
+- “The largest thing is the most important.” It looks that way, so a huge logo over a tiny date is a fault.
+- “Color makes the levels.” In black and white, or for a person who sees colors differently, those levels are gone.
+- “If it passes the squint test, it works.” Half-closing your eyes shows contrast. Only readers show whether they find what they need.
 
 ## Questions
 
 ```yaml
-- question: "A designer wants to create a strong visual hierarchy on a landing page. They make the headline large and bold, the subheadline medium weight, and the body copy small and light. Then they also make the call-to-action button bright red, all secondary links orange, and the footer text dark blue. What problem have they introduced?"
+- question: "A flyer has a bold title, a red button, five orange links and a blue box. Readers do not know where to begin. What helps most?"
   type: multiple-choice
-  options: ["The hierarchy is too subtle — more contrast is needed between levels", "Too many competing emphasis cues are working against each other, flattening the hierarchy", "The color choices violate WCAG contrast requirements", "Body copy should never be smaller than subheadline text"]
-  answer: 1
-  explanation: "The designer has correctly established a typographic hierarchy through scale and weight, but then introduced a competing color hierarchy that fights it. When multiple elements are strongly emphasized through different channels simultaneously, the viewer's attention is pulled in several directions at once. Hierarchy requires a clear ordering of visual weight, not maximum stimulation at every level — each additional high-emphasis element dilutes the emphasis of the others."
+  options:
+    - "Make the other things quieter."
+    - "Make the title larger."
+    - "Add an arrow to the title."
+    - "Give each part its own color."
+  answer: 0
+  explanation: "A thing is strong only when it is stronger than its neighbors. More size, arrows and colors add to the noise."
 
-- question: "In Western reading cultures, placing an element in the upper-left region of a layout gives it a natural hierarchy advantage even before any scale, contrast, or color differences are applied."
+- question: "On every page in the world, the upper left is seen first."
   type: true-false
-  answer: true
-  explanation: "Western readers are conditioned by years of reading left-to-right, top-to-bottom. The eye therefore arrives at the upper-left region first, giving elements placed there an inherent priority in the reading sequence before any other visual cues take effect. Designers can use or subvert this default, but they must account for it. A large bold element placed at the lower-right will compete against spatial positioning; a modest element at the upper-left may punch above its visual weight."
+  answer: false
+  explanation: "Readers of Hebrew and Arabic begin at the upper right. A strong picture can also win from any place."
 
-- question: "Explain why the 'squint test' is an effective diagnostic tool for evaluating visual hierarchy, and what a designer should do if the squint test reveals the wrong element at the top of the hierarchy."
+- question: "A sign at a lake says “Your town cares for you” in huge letters and “Thin ice” in small ones. What is wrong? Repair it with words such as larger, smaller, darker, farther apart, and say how you test it."
   type: short-answer
-  answer: "The squint test works by reducing visual acuity so that only the highest-contrast, highest-weight elements remain perceptible, revealing the actual hierarchy the viewer's visual system processes first. If the wrong element dominates, the designer should either increase the visual weight of the intended primary element (through larger scale, higher contrast, or stronger color) or reduce the weight of the competing element that is incorrectly dominating."
-  explanation: "The squint test is a practical application of the concept that hierarchy is perceived pre-attentively — before conscious reading begins, the visual system assigns priority to high-contrast, high-scale elements. A hierarchy that only becomes apparent when you read carefully is a textual hierarchy, not a visual one. The designer's job is to make the intended sequence legible at the pre-attentive level."
+  answer: "The wrong thing is loud. Make “Thin ice. Keep off” large and dark with room around it, and the greeting small or gone. Test it from the distance at which people arrive: can they say what the sign wants?"
+  explanation: "The reader has to understand the danger before the first step. Half-closing your eyes is a first check, and asking people is the test."
 ```
 
 ## Explainer
 
-You have already studied emphasis and focal point — the idea that a composition draws the eye toward one element first. Visual hierarchy in design is the systematic extension of that principle across an entire layout, where the goal is not just to create a single focal point but to establish a complete reading sequence: this first, then this, then this, in service of a communication goal. Hierarchy is design's answer to the reader's implicit question: where do I start?
+Hierarchy means levels that you can see. One thing comes first, another second, another third.
 
-The six tools of hierarchy — scale, contrast, color, typographic weight, spatial position, and whitespace — rarely work alone. A well-designed layout uses several of them in concert, reinforcing the same reading order through multiple channels. The headline is large (scale), bold (typographic weight), dark on a light background (contrast), and positioned at the top (spatial position). The body copy is smaller, lighter, and lower. The call-to-action button is brightly colored and isolated by whitespace. Each tool contributes to the same message: this goes first, then this, then this. When tools contradict each other — a large element at low contrast fighting a small element at high contrast — the hierarchy becomes ambiguous and the viewer has to work harder.
+The order comes from the reader’s task. It does not come from what the maker is proud of. So ask first what your reader has to do.
 
-The relationship between emphasis and its opposite is critical and easily misunderstood. Emphasis is always relative: an element is emphasized because it stands out from the elements around it. If everything in a layout is large and bold, nothing is large and bold — you have created a flat hierarchy, which is visually loud and cognitively taxing. This is why subtraction is one of the most powerful design moves: reducing the visual weight of non-primary elements often creates more effective emphasis than increasing the weight of the primary element. Hierarchy is created by contrast between levels, not by absolute magnification.
+Here is a worked example. You are drawing a sign for a bus stop. The facts are the company, the line, the times, the price and a year. Your reader arrives running.
 
-The concept of whitespace as a hierarchy tool connects directly to what you may have studied about negative space. An element surrounded by empty space becomes more prominent because it is visually isolated — spatial isolation signals significance. This is why a short pull quote in generous whitespace can anchor the eye more powerfully than surrounding body text, even at the same font size. It is the design equivalent of a dramatic pause before an important statement.
+Level one is the line and the next time. Level two is the price and the last bus. Level three is the company.
 
-In UI and interactive design contexts, visual hierarchy has behavioral consequences, not just aesthetic ones. A hierarchy that correctly places the primary action (e.g., "Submit") above secondary actions (e.g., "Cancel") reduces error rates and improves task completion. A hierarchy that buries important information at low visual weight directly correlates with lower engagement. This is why hierarchy is not decorative — it is functional. Every layout is an argument about what matters, and visual hierarchy is the means by which that argument is made before the viewer reads a single word.
+In your first sketch, the company name is the largest thing. Half-close your eyes. Only the company name is left, and that does not help the runner.
+
+In your second sketch, you make the name small and change nothing else. Now the line and the times are left. A tester finds the next bus in 4 seconds. That number is made up for this example.
+
+Your tools are size, thickness, contrast, place and room. Let two of them agree, for example large and dark.
+
+Make the steps clear. Type of 40, 22 and 12 points makes three levels. Type of 40 and 39 points looks like one level.
+
+Equal things should look equal. If three rooms open together, give their names the same size.
+
+Quiet things must still be readable. The web standard asks for a contrast of at least 4.5 to 1 for normal text. So make quiet things small or thin, not pale.
+
+Do not show levels by color alone. In a file, mark your headings as headings. Then a program can read them aloud and jump from one to the next.
+
+If everything is strong, nothing is first. When your page feels noisy, quiet some things before you make anything stronger.

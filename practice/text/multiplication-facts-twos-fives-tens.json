@@ -19,8 +19,8 @@
    "next": "Write the total so far after each group. Then count the groups."
   },
   "goes-by-the-first-digit": {
-   "means": "Your child put a number with the 5s because it begins with 5, such as 52. They may look at the first digit.",
-   "next": "Count by 5s to 50 and one further: 55, not 52."
+   "means": "Your child may put a number with the 5s because it begins with 5, such as 52, or with the 2s because it begins with 2 or 4. They may look at the first digit.",
+   "next": "Cover the first digit and look at the last one."
   },
   "forgets-a-table": {
    "means": "Your child put a number that ends in 0 into one table only. They may stop at the first table that fits.",

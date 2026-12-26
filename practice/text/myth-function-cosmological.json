@@ -1,0 +1,159 @@
+{
+ "title": "What a myth does",
+ "intro": "You are learning to ask what work a myth does: about the world, about living together and for a listener. Each answer needs evidence.",
+ "errors": {
+  "picks-lens-w": {
+   "means": "The speaker may be talking about rules or feelings, not the world.",
+   "next": "Look for sky, earth, death, animals or seasons."
+  },
+  "picks-lens-s": {
+   "means": "The speaker may not be talking about a group or its rules.",
+   "next": "Ask who may do what because of the story."
+  },
+  "picks-lens-i": {
+   "means": "The speaker may not be talking about one listener’s feelings.",
+   "next": "Ask who feels something here."
+  },
+  "picks-check-t": {
+   "means": "The claim may be about people, not about words.",
+   "next": "Imagine that you had only the book. Could you decide?"
+  },
+  "picks-check-p": {
+   "means": "The claim may stand in the text, or only a listener can say it.",
+   "next": "Ask: which court, feast or field would show it?"
+  },
+  "picks-check-l": {
+   "means": "The claim may not be about a feeling or a thought.",
+   "next": "If you could film it at a feast, it is not a feeling."
+  }
+ },
+ "tasks": {
+  "which-question": {
+   "title": "Which question?",
+   "about": "This checks that you can tell which kind of work a speaker is talking about."
+  },
+  "where-would-you-check": {
+   "title": "Where would you check?",
+   "about": "This checks that you can say where the evidence for a claim would be."
+  },
+  "three-readings-of-one": {
+   "title": "Three readings of one",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The story, in short:\n{m}",
+   "say": "Write what the story says about the world, about living together and for a listener. After each answer, write “I see this in …” and finish it. Mark the answer with the weakest evidence. Then compare:\n“{k}”\nWrite one thing that none of the three questions catches.",
+   "watch": [
+    {
+     "see": "If you find only one of the three:",
+     "means": "This one may be the strongest here.",
+     "next": "Write why the others are weak. That is an answer."
+    },
+    {
+     "see": "If you wrote “the story exists in order to”:",
+     "means": "Nobody can look into the head of the first teller.",
+     "next": "Write “it can be used to” or “it was used to”."
+    },
+    {
+     "see": "If your third answer is about you:",
+     "means": "That is allowed, and you need not share it.",
+     "next": "Write “a listener might”."
+    }
+   ]
+  },
+  "who-gains": {
+   "title": "Who gains?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The story and the rule:\n{c}",
+   "say": "Write who gains by the rule and who loses. Write the best speech for those who gain, in 60 words. Let {o} answer in 60 words. Think about this: {h} Change the story in one place so that another rule follows. Does a good story make a good rule? Write one sentence.",
+   "watch": [
+    {
+     "see": "If you laugh at the story:",
+     "means": "Those who live by it do not.",
+     "next": "Write their speech so that they would nod."
+    },
+    {
+     "see": "If your answer only says “that is not true”:",
+     "means": "Then nobody moves.",
+     "next": "Show that the rule does not follow even if the story is true."
+    },
+    {
+     "see": "If your new version favors the others just as much:",
+     "means": "A story can be turned round.",
+     "next": "Write who would tell each version, and why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lens": "Which work of the story is this speaker talking about?",
+  "lens.w": "How things came to be and how they are ordered.",
+  "lens.s": "Rules, rights, ranks and belonging.",
+  "lens.i": "Fear, comfort, courage, growing up.",
+  "lens.w1": "A feature of the world gets its reason.",
+  "lens.w2": "It says what the world was like at first.",
+  "lens.w3": "It gives the order of beginnings.",
+  "lens.w4": "A picture of how the world is built.",
+  "lens.w5": "Day and night are explained.",
+  "lens.w6": "It orders the levels of the world.",
+  "lens.w7": "The largest question about the world.",
+  "lens.w8": "The seasons get a cause.",
+  "lens.w9": "Animals and death are given a reason.",
+  "lens.w10": "A view of time itself.",
+  "lens.w11": "The plants get an origin.",
+  "lens.w12": "The story gives a right.",
+  "lens.w13": "It holds up a rank.",
+  "lens.w14": "It binds a group.",
+  "lens.w15": "The descent supports a ruler.",
+  "lens.w16": "It gives a rule for guests.",
+  "lens.w17": "The story is used in a quarrel over rights.",
+  "lens.w18": "It divides the work.",
+  "lens.w19": "It guards the oath.",
+  "lens.w20": "A custom rests on it.",
+  "lens.w21": "It sets the order in the group.",
+  "lens.w22": "A story can also be used against the rulers.",
+  "lens.w23": "A listener finds courage.",
+  "lens.w24": "It comforts one person.",
+  "lens.w25": "He sees himself in it.",
+  "lens.w26": "A feeling finds words.",
+  "lens.w27": "It depends on where a listener stands in life.",
+  "lens.w28": "A listener learns about herself.",
+  "lens.w29": "Mixed feelings are allowed.",
+  "lens.w30": "It calms the listener.",
+  "lens.w31": "Shame grows smaller.",
+  "lens.w32": "The reader’s age changes it.",
+  "lens.w33": "The picture helps with fear.",
+  "check": "Where would you have to look first to check this claim?",
+  "check.t": "It is about what is told.",
+  "check.p": "It is about customs, laws, feasts, rulers.",
+  "check.l": "It is about what somebody feels or thinks.",
+  "check.w1": "Read who comes first.",
+  "check.w2": "Count her sentences.",
+  "check.w3": "Go through the scenes.",
+  "check.w4": "Find both places.",
+  "check.w5": "Check the order of the scenes.",
+  "check.w6": "Search for the word.",
+  "check.w7": "Open the oldest version.",
+  "check.w8": "Look through the names.",
+  "check.w9": "Look at the river’s lines.",
+  "check.w10": "List the winds in the text.",
+  "check.w11": "Reports of the crowning would show it.",
+  "check.w12": "Look into court records.",
+  "check.w13": "Ask who told it and who did not.",
+  "check.w14": "The calendar of the farmers tells it.",
+  "check.w15": "Tax lists and orders are needed.",
+  "check.w16": "The walls and their dates show it.",
+  "check.w17": "The coins can be found.",
+  "check.w18": "One needs cases from village life.",
+  "check.w19": "Letters and chronicles of the towns help.",
+  "check.w20": "Look at what was done on that day.",
+  "check.w21": "Only they can say so.",
+  "check.w22": "Ask those who heard it as children.",
+  "check.w23": "A feeling is not in the ink.",
+  "check.w24": "The girls would have to tell you.",
+  "check.w25": "The ill person knows.",
+  "check.w26": "Ask today’s readers.",
+  "check.w27": "That happens in the listener.",
+  "check.w28": "Both would have to tell you.",
+  "check.w29": "How long it seems only the hearer can tell.",
+  "check.w30": "Each one has to look into himself."
+ }
+}

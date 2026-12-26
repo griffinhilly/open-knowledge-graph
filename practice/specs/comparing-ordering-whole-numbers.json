@@ -242,7 +242,7 @@
       "t": "First: 1,242. Second: twelve thousand forty-two.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -258,7 +258,7 @@
       "t": "First: thirty thousand ninety. Second: 3,090.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -290,7 +290,7 @@
       "t": "First: 442. Second: four thousand forty-two.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -314,7 +314,7 @@
       "t": "First: 12,020. Second: twelve thousand two hundred.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -330,7 +330,7 @@
       "t": "First: sixty thousand six hundred. Second: 60,060.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -362,7 +362,7 @@
       "t": "First: 30,550. Second: three hundred five thousand fifty.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -386,7 +386,7 @@
       "t": "First: 26,009. Second: twenty-six thousand ninety.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -434,7 +434,7 @@
       "t": "First: 30,515. Second: three hundred five thousand fifteen.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -458,7 +458,7 @@
       "t": "First: 1,300. Second: seven thousand six hundred.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -474,7 +474,7 @@
       "t": "First: four thousand fifty. Second: 450.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -482,7 +482,7 @@
       "t": "First: 403. Second: four thousand three.",
       "g": "second",
       "e": {
-       "first": "turns-more-and-less-round",
+       "first": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -498,7 +498,7 @@
       "t": "First: seven thousand twenty. Second: 7,002.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -522,7 +522,7 @@
       "t": "First: twelve thousand forty-two. Second: 1,242.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -546,7 +546,7 @@
       "t": "First: sixty thousand ninety. Second: 6,090.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },
@@ -570,7 +570,7 @@
       "t": "First: five thousand fifteen. Second: 515.",
       "g": "first",
       "e": {
-       "second": "turns-more-and-less-round",
+       "second": "loses-a-place",
        "same": "loses-a-place"
       }
      },

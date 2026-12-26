@@ -25,6 +25,10 @@
   "anything-odd-breaks-it": {
    "means": "You may be looking for bad style or a surprise.",
    "next": "Can the watching character know this? Then it may stay."
+  },
+  "so-close-it-feels-like-i": {
+   "means": "We stand so close to this person that it may feel like “I.”",
+   "next": "Look for “I” or “we” in the telling. Is there one?"
   }
  },
  "tasks": {

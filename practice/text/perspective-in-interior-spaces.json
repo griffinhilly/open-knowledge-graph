@@ -1,0 +1,148 @@
+{
+ "title": "Rooms in perspective",
+ "intro": "You are learning to draw a room as a box and to use your eye height as a measuring stick.",
+ "errors": {
+  "sees-the-wrong-side": {
+   "means": "You may be thinking of the thing, not of your eye.",
+   "next": "Hold a book flat below your eyes, then above them."
+  },
+  "ties-the-horizon-to-the-room": {
+   "means": "You may see the horizon line as a line of the wall.",
+   "next": "Sit down and look again. What is level with your eyes now?"
+  },
+  "measures-on-the-paper": {
+   "means": "You may be forgetting that the scale changes with depth.",
+   "next": "Compare with the distance from the floor to the horizon line at that place."
+  },
+  "sends-the-edge-the-wrong-way": {
+   "means": "You may not be asking where the horizon line is.",
+   "next": "Every such edge aims at the line. Is the line above or below it?"
+  },
+  "own-horizon-for-furniture": {
+   "means": "You may be drawing each thing by itself.",
+   "next": "Lengthen its level edges. Do they reach the line of the room?"
+  }
+ },
+ "tasks": {
+  "top-edge-or-underside": {
+   "title": "Top, edge or underside?",
+   "about": "This checks that you can tell from eye height which side of a level board you see."
+  },
+  "eye-height-as-a-stick": {
+   "title": "Eye height as a measure",
+   "about": "This checks that you can measure heights by the horizon line and find what does not fit."
+  },
+  "room-from-the-wall-out": {
+   "title": "Room from the wall",
+   "materials": "paper with the wide side at the bottom, a pencil and a centimeter ruler",
+   "setup": "Draw the back wall in the middle, 20 cm wide and 16 cm high, for 10 by 8 feet. So 1 foot is 2 cm. Your eyes: {e}.",
+   "say": "Draw the horizon line {c} cm above the floor line of the wall.\nPut one point on it, not quite in the middle.\nFrom the point, draw light lines outward through each corner of the wall: floor, ceiling and side walls.\nPut in {x}, twice: near the wall and close to you. Which part of the way from floor to horizon does it take?\nAdd a door in a side wall.\nWhat would change if you stood on a chair in a story?",
+   "watch": [
+    {
+     "see": "If you think the floor edges fall from the wall to the front:",
+     "means": "You are right: seen from far to near they go down.",
+     "next": "Say the direction the other way: toward the point they climb."
+    },
+    {
+     "see": "If your near table is as high as the far one:",
+     "means": "It was measured with one ruler length.",
+     "next": "Measure from its own foot to the horizon line."
+    },
+    {
+     "see": "If you put the point in the exact middle:",
+     "means": "That is allowed, and then both side walls look alike.",
+     "next": "Move it and watch the walls change."
+    },
+    {
+     "see": "If the sheet is too small:",
+     "means": "The lines may end at the edge of the paper.",
+     "next": "Make the wall 10 by 8 cm and halve all numbers."
+    }
+   ]
+  },
+  "one-chair-is-wrong": {
+   "title": "Which chair is wrong?",
+   "materials": "the picture or a tracing of it, a pencil and a long ruler",
+   "setup": "Your picture: {r}.",
+   "say": "Find edges that are level and run back: shelves, tables, floor or window.\nLengthen them lightly. At which height do they meet? That is the eye height. Mark the line right across.\nTest each piece of furniture against it.\nWhich one does not fit? Prove it with two lines.\nMend it, or write why the maker may have wanted it so.\nIs it the eye of a sitting, a standing or a flying person?",
+   "watch": [
+    {
+     "see": "If the lines of a turned chair meet beside the room point:",
+     "means": "That is right, as long as they meet on the same line.",
+     "next": "Check the height only."
+    },
+    {
+     "see": "If you used a climbing edge such as a stair rail:",
+     "means": "Only level edges reach the line.",
+     "next": "Choose another edge."
+    },
+    {
+     "see": "If a picture book has several eye heights:",
+     "means": "That may be a choice, with each thing shown from its best side.",
+     "next": "Say what the picture gains."
+    },
+    {
+     "see": "If no edge is long enough:",
+     "means": "Short edges give loose results.",
+     "next": "Use two or three and take the middle."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "side": "The board is flat and level. What do you see of it? Tap one. Then tap the check mark.",
+  "side.t": "The board lies lower than your eyes.",
+  "side.n": "The board lies higher than your eyes.",
+  "side.e": "The board lies exactly as high as your eyes.",
+  "stick.i1": "You face the back wall of a room. Which way do the side edges of the floor run on the paper, from near to far? Tap one. Then tap the check mark.",
+  "stick.i1.why": "The floor lies below your eyes, so its edges climb to the point at eye height.",
+  "stick.i2": "You face the back wall of a room. Which way do the side edges of the ceiling run on the paper, from near to far? Tap one. Then tap the check mark.",
+  "stick.i2.why": "The ceiling lies above your eyes, so its edges fall to the same point.",
+  "stick.i3": "Your eyes are 5 feet up. A table is 2.5 feet high and stands at the far wall. How far up does it reach on the paper there? Tap one. Then tap the check mark.",
+  "stick.i3.why": "2.5 is half of 5, and this holds at every place in the room.",
+  "stick.i4": "Your eyes are 5 feet up. A boy stands at the back, and the horizon line runs just over his hair. How tall is he? Tap one. Then tap the check mark.",
+  "stick.i4.why": "What ends on the line is as high as your eyes.",
+  "stick.i5": "Your eyes are 4 feet up. A door frame reaches twice as high as the horizon line, measured from its foot. How high is it? Tap one. Then tap the check mark.",
+  "stick.i5.why": "From the floor to the line is 4 feet at this place; twice that is 8.",
+  "stick.i6": "You stand up and draw the same room again. What happens to the ceiling edges beside the back wall? Tap one. Then tap the check mark.",
+  "stick.i6.why": "Your eyes are closer to the ceiling now, so less of it is seen.",
+  "stick.i7": "A chair is turned in a room that you see with one point. Where do the points of its seat edges lie? Tap one. Then tap the check mark.",
+  "stick.i7.why": "The seat is level, so its points are at eye height; its direction is not that of the walls.",
+  "stick.i8": "A chair looks as if it slid down out of the picture. Its seat edges run to a line far above the horizon line. What is wrong? Tap one. Then tap the check mark.",
+  "stick.i8.why": "Level edges must all reach the one horizon line.",
+  "stick.i9": "Which part of a room drawn with one point keeps its true form? Tap one. Then tap the check mark.",
+  "stick.i9.why": "It is parallel to the paper; the others run away from you.",
+  "stick.i10": "A square picture hangs on the left side wall. How does it look when you face the back wall? Tap one. Then tap the check mark.",
+  "stick.i10.why": "Top and bottom edges run together toward the point, so the far side is shorter.",
+  "stick.i11": "A photo shows the undersides of all tables in a room. Where was the camera? Tap one. Then tap the check mark.",
+  "stick.i11.why": "Undersides show only above the eye, so the camera was lower than the table tops.",
+  "stick.i12": "Which sentence about this room cannot be true? Tap one. Then tap the check mark.",
+  "stick.i12.why": "If the higher table shows its top, the lower seat must show its top too.",
+  "stick.i13": "A lamp hangs from the ceiling. Where do you begin to find the shadow of a chair on the floor? Tap one. Then tap the check mark.",
+  "stick.i13.why": "Seen from above, light spreads from that spot, so the shadows run away from it.",
+  "stick.i14": "A window in the left wall is the only light. Which side of a box on the floor is dark? Tap one. Then tap the check mark.",
+  "stick.i14.why": "The right side is turned away from the window.",
+  "stick.i15": "What should be drawn first, if a room with much furniture has to fit together? Tap one. Then tap the check mark.",
+  "stick.i15.why": "All other edges and heights are measured from these two.",
+  "stick.i16": "The back wall is drawn smaller, and the horizon line and the outer frame stay. What changes? Tap one. Then tap the check mark.",
+  "stick.i16.why": "A smaller back wall stands farther away; eye height is the same part of the wall as before.",
+  "stick.i17": "Why is this no mistake? Tap one. Then tap the check mark.",
+  "stick.i17.why": "The plan is to tell a story, not to copy what one eye sees from the door.",
+  "stick.i18": "Your eyes are 5 feet up. Two tables, each 2.5 feet high, stand near and far. What is the same for both on the paper? Tap one. Then tap the check mark.",
+  "stick.i18.why": "The scale changes with depth, the part of eye height does not.",
+  "stick.i19": "A cat’s view of the room is drawn, eyes 1 foot up. What do you see most of? Tap one. Then tap the check mark.",
+  "stick.i19.why": "Nearly everything is above eyes that are 1 foot up.",
+  "stick.i20": "A shelf hangs exactly at your eye height. How is it drawn? Tap one. Then tap the check mark.",
+  "stick.i20.why": "At eye height neither top nor underside can be seen.",
+  "stick.i21": "Your eyes are 5 feet up. A lamp disk hangs 7.5 feet up, near or far. Where is it drawn, measured from the floor below it? Tap one. Then tap the check mark.",
+  "stick.i21.why": "7.5 divided by 5 is one and a half, and this part stays the same at every distance.",
+  "stick.i22": "How high on the drawn back wall does the horizon line lie? Tap one. Then tap the check mark.",
+  "stick.i22.why": "16 cm stand for 8 feet, so 1 foot is 2 cm, and 5 feet are 10 cm.",
+  "stick.i23": "How high on the drawn back wall does the horizon line lie? Tap one. Then tap the check mark.",
+  "stick.i23.why": "15 cm stand for 10 feet, so 1 foot is 1.5 cm, and 4 feet are 6 cm.",
+  "stick.i24": "How high on the drawn back wall does the horizon line lie? Tap one. Then tap the check mark.",
+  "stick.i24.why": "18 cm stand for 9 feet, so 1 foot is 2 cm, and 3 feet are 6 cm.",
+  "stick.i25": "How high on the drawn back wall does the horizon line lie? Tap one. Then tap the check mark.",
+  "stick.i25.why": "12 cm stand for 8 feet, so 1 foot is 1.5 cm, and 2 feet are 3 cm."
+ }
+}

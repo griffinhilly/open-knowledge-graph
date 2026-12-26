@@ -1,0 +1,766 @@
+{
+ "topic": "fairy-tales-and-folklore",
+ "learner": "self",
+ "understand": {
+  "what": "folklore is what a community passes on by telling and doing: tales, songs, sayings, customs; folktales are its stories, and nobody knows who told them first",
+  "fairy": "a fairy tale has magic that nobody in it wonders about, and it plays nowhere in particular: “once upon a time”; it does not need a fairy",
+  "legend": "a legend is told as if it had happened, at a named place or to a named person",
+  "fable": "a fable is short and built to show a lesson",
+  "change": "since tales were told aloud, there are many versions and no single right one; writers such as Charles Perrault and the brothers Grimm wrote down and reshaped them",
+  "motif": "a building block that turns up in many tales is called a motif: three tries, a forbidden door, an impossible task",
+  "borders": "the borders between the kinds are not sharp, and scholars draw them differently"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts short openings and summaries by features: fairy tale, legend, fable"
+  },
+  "motif": {
+   "claim": "recognize",
+   "does": "recognizes a motif in a new scene"
+  },
+  "versions": {
+   "claim": "explain",
+   "does": "compares two printed tellings of one tale and says what changed"
+  },
+  "retell": {
+   "claim": "produce",
+   "does": "tells a tale of three motifs aloud and passes it on"
+  }
+ },
+ "errors": {
+  "magic-overlooked": {
+   "looks": "overlooks magic that is taken for granted",
+   "suggests": "it may be told in passing",
+   "next": "does something impossible happen, and nobody wonders?"
+  },
+  "place-overlooked": {
+   "looks": "overlooks the named place or time",
+   "suggests": "may look only at the wonder",
+   "next": "is it told as something that happened there?"
+  },
+  "lesson-overlooked": {
+   "looks": "overlooks that all of it leads to a lesson",
+   "suggests": "may see only the animals or the magic",
+   "next": "what is the last sentence for?"
+  },
+  "animals-mean-fable": {
+   "looks": "takes a tale for a fable because an animal talks",
+   "suggests": "talking animals are in fairy tales as well",
+   "next": "is it short, and does it end in a lesson?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two related motifs",
+   "suggests": "they turn up together in many tales",
+   "next": "what exactly is asked, forbidden or given?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a motif that does not fit",
+   "suggests": "the names may be new",
+   "next": "say in your own words what happens, then look for the name"
+  }
+ },
+ "jobs": [
+  "counterexample: a tale with talking animals that is no fable, in game which-kind-of-old-tale",
+  "find the error: card two-tellings, the claims about the “original”",
+  "new use: card pass-it-on"
+ ],
+ "left_out": {
+  "how a fable carries its lesson": "the page on fables",
+  "myths of gods and the beginning of the world": "the pages on mythology",
+  "comparing two stories in general": "the page on comparing two stories"
+ },
+ "sources": [
+  "https://sites.pitt.edu/~dash/type0410.html",
+  "https://sites.pitt.edu/~dash/type0510a.html",
+  "https://www.gutenberg.org/files/11339/11339-h/11339-h.htm",
+  "https://en.wikipedia.org/wiki/Fairy_tale (summary only)"
+ ],
+ "lines": {
+  "kind": "which kind of tale has these features?",
+  "kind.w1": "A shadow that sews and talks, and the son simply sets off. Which king, and where, is not said.",
+  "kind.f": "fairy tale: magic, at no place in particular",
+  "kind.w2": "Beyond seven rivers is nowhere on a map, and a daughter who is a pike is magic.",
+  "kind.w3": "A folded horse in a nut, a third brother, and no place named.",
+  "kind.w4": "The cat talks, but there is no lesson at the end; magic helps the boy to his castle.",
+  "kind.w5": "A name that can be sold: magic, and nobody in the tale is surprised.",
+  "kind.w6": "A mouth that disappears is a spell; it is some prince or other, in no named land.",
+  "kind.w7": "The bear talks, yet no lesson follows; a house of glass and a ban belong to a fairy tale.",
+  "kind.w8": "To marry the wind is impossible here, and quite normal in the tale.",
+  "kind.w9": "Morning behind a cellar door is magic, and no place is named.",
+  "kind.w10": "A comb becomes a forest: magic, and it happens anywhere and nowhere.",
+  "kind.w11": "A place, a year, even a mark that can be shown: it is told as something that happened.",
+  "kind.l": "legend: told as if it had happened, at a named place",
+  "kind.w12": "A named man, a named place, and people who swear to it.",
+  "kind.w13": "It explains a real place, and the grandfather “knew” it.",
+  "kind.w14": "The name of the place serves as the proof.",
+  "kind.w15": "The inn and the stair can be visited; so it is told.",
+  "kind.w16": "A town, an event and a rope to look at: it is told as true.",
+  "kind.w17": "There is a giant in it, but the farmers point to a certain stone at a certain place.",
+  "kind.w18": "It names a witness and a place, and it wants to be believed.",
+  "kind.w19": "There is a wonder in it, told of a named man at a named river.",
+  "kind.w20": "Place, date, custom: it is told as the reason for something that people really do.",
+  "kind.w21": "Three short sentences, and the last one says what to learn from them.",
+  "kind.b": "fable: short, built to show a lesson",
+  "kind.w22": "All of it is built for the last sentence.",
+  "kind.w23": "One scene, one mistake, one lesson.",
+  "kind.w24": "It is short, and the last sentence draws the lesson.",
+  "kind.w25": "The scene serves the lesson at the end.",
+  "kind.w26": "The mouse is in it only to show what the last sentence says.",
+  "kind.w27": "Water speaks, but all of it leads to the lesson.",
+  "kind.w28": "A small scene that is told for its last sentence.",
+  "kind.w29": "It is short and pointed, and the lesson comes at the end.",
+  "kind.w30": "The candle acts so that the lesson can be seen.",
+  "motif": "which motif do you see in this scene?",
+  "motif.why": "say what happens in one sentence, then compare it with the name",
+  "motif.p1": "Nobody can bring such a sound; it is asked in order to be impossible.",
+  "motif.p2": "No one can count them in one night.",
+  "motif.p3": "Water cannot be woven; that is why it is demanded.",
+  "motif.p4": "One room is not allowed, so we know that somebody will look in.",
+  "motif.p5": "Looking back is not allowed.",
+  "motif.p6": "One tree is not allowed.",
+  "motif.p7": "Two fail, and the third does it in another way.",
+  "motif.p8": "Twice it fails; the third night is different.",
+  "motif.p9": "Two doors stay shut, and the third one opens.",
+  "motif.p10": "The beggar is really the king.",
+  "motif.p11": "The poor hen turns out to be strong.",
+  "motif.p12": "She seems deaf and weak, and she knows everything.",
+  "motif.p13": "The wolf pays back the help.",
+  "motif.p14": "The ants return the favor.",
+  "motif.p15": "The fish was spared, and it helps in turn.",
+  "motif.p16": "A person becomes an animal.",
+  "motif.p17": "She is a tree by day and a woman by night.",
+  "motif.p18": "He turns into a donkey.",
+  "motif.p19": "He says yes before he knows what he has promised.",
+  "motif.p20": "The price comes to light too late.",
+  "motif.p21": "What he has sold, he learns only afterward.",
+  "motif.p22": "The two halves fit, so it is the lost son.",
+  "motif.p23": "Only the daughter can do it, so it is she.",
+  "motif.p24": "The scar shows who is the right one."
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-old-tale",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "f": "fairy tale: magic, at no place in particular",
+     "l": "legend: told as if it had happened, at a named place",
+     "b": "fable: short, built to show a lesson"
+    },
+    "items": [
+     {
+      "t": "Once there was a miller’s son whose shadow could sew. “Take me to the king,” it said, and they set off.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In a land beyond seven rivers lived a queen who had wept a lake. In the lake lived her lost daughter, as a pike.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An old woman gave the third brother a nut. “Crack it only when you are in need,” she said. In it lay a folded horse.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The cat put on the boy’s coat and said, “Leave the talking to me.” By evening the boy had a castle.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A girl was so poor that she had only her name. She sold it to a stranger, and from then on nobody could call her.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "When the prince had laughed at the beggar, his mouth disappeared. For seven years he had to serve without a word.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The bear took the stepdaughter on his back and carried her to a house of glass. “Ask me nothing,” said the bear.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Once upon a time a tailor married the wind. She was a good wife, but no candle would burn in the house.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "There were three doors in the giant’s cellar. Behind the first it was morning, behind the second it was evening, and the third was forbidden.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The youngest threw her comb behind her, and it became a forest. The witch had to walk around it for a year.",
+      "g": "f",
+      "e": {
+       "l": "magic-overlooked",
+       "b": "animals-mean-fable"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The people of Holmby will show you the dent in the church step. There, they say, the devil stamped his foot in the winter of 1612.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Captain Merrow of Saltby went down with his ship in 1788. On foggy nights fishermen still hear his bell off the pier.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Why is the lake at Tarn End so black? My grandfather knew: a coach and four horses drove into it on the night of the great frost.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The outlaw Red Joan is said to have jumped across the gorge at Kestle on her horse. The place is still called Joan’s Leap.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "In the inn at Dunmere the third stair is never repaired. A bride vanished there on her wedding day, and the stair creaks each June.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "When the plague came to Oberau, the watchman rang the bell for three days without sleep. The rope with the marks of his hands hangs in the tower.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The great stone on Harrow Down was thrown by a giant, at the church, say the farmers there. You can see his thumbprint.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "My aunt’s neighbor in Porto met the gray lady herself, on the stairs by the river, on the night before the bridge fell.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Saint Odo is said to have crossed the river Lenn on his cloak. That is why the ferry there carries his name.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Nobody in Vik goes out on the ice on the first of February. In 1840 a whole wedding party did, and their music can be heard under the ice.",
+      "g": "l",
+      "e": {
+       "f": "place-overlooked",
+       "b": "place-overlooked"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A frog wanted to be heard above the choir and croaked until he was hoarse. When his turn came, he had no voice. Keep your strength for your turn.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The moth praised the lamp, and the beetle praised the moon. The lamp went out at ten. Choose what lasts.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A heron stood on one leg to look wise. The fish swam between his legs, for he was thinking about his pose. Who watches himself misses the rest.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two goats shared a rope and pulled, each to its own bush. At night both were hungry. Next morning they went to one bush, then to the other. Taking turns feeds two.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The snail laughed at the bird, who had no house. Then the garden burned, and the bird flew off. What you are proud of can hold you.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A mouse borrowed a lion’s skin and was feared all day. In the evening no mouse would let him in. Who plays another pays with his friends.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The brook asked the lake, “Why are you so quiet?” “Because I am deep,” said the lake. The brook babbled on. Those who know least can be the loudest.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "An ox was asked to judge a singing contest. He gave the prize to the frog, who sounded most like him. Ask who the judge is before you trust the prize.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The hen counted her friends when the corn was given out, and again when it was gone. The second time took less long. Need shows who your friends are.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A candle was ashamed of its small light and hid in a drawer. That night the whole house stumbled in the dark. A small help is still a help.",
+      "g": "b",
+      "e": {
+       "f": "lesson-overlooked",
+       "l": "lesson-overlooked"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-motif-is-it",
+   "can": "motif",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "motif",
+    "pairs": [
+     {
+      "q": "“I will marry the one who brings me the sound of a falling snowflake,” said the princess.",
+      "a": "the impossible task",
+      "w": "p1",
+      "near": [
+       "the three tries"
+      ]
+     },
+     {
+      "q": "Before sunrise he was to count all the grains of sand in the yard.",
+      "a": "the impossible task",
+      "w": "p2",
+      "near": [
+       "the forbidden thing"
+      ]
+     },
+     {
+      "q": "“Weave me a cloak out of water, or you will never leave this tower.”",
+      "a": "the impossible task",
+      "w": "p3",
+      "near": [
+       "the bargain with a hidden price"
+      ]
+     },
+     {
+      "q": "“Every room in the house is yours,” said the bride’s new sister, “except for the one with the silver key.”",
+      "a": "the forbidden thing",
+      "w": "p4",
+      "near": [
+       "the impossible task"
+      ]
+     },
+     {
+      "q": "“You may ride the horse, but do not look back at the bridge.”",
+      "a": "the forbidden thing",
+      "w": "p5",
+      "near": [
+       "the bargain with a hidden price"
+      ]
+     },
+     {
+      "q": "Of all the fruit in the garden they might eat, only not from the tree with the blue leaves.",
+      "a": "the forbidden thing",
+      "w": "p6",
+      "near": [
+       "the impossible task"
+      ]
+     },
+     {
+      "q": "The first brother rode against the glass wall and slid down, and so did the second. The youngest took off his shoes.",
+      "a": "the three tries",
+      "w": "p7",
+      "near": [
+       "the impossible task"
+      ]
+     },
+     {
+      "q": "On the first night he fell asleep, on the second as well. On the third he put a thorn into his shirt.",
+      "a": "the three tries",
+      "w": "p8",
+      "near": [
+       "the forbidden thing"
+      ]
+     },
+     {
+      "q": "She knocked at the house of the wind, then at the house of the rain. Only at the house of the moon was she let in.",
+      "a": "the three tries",
+      "w": "p9",
+      "near": [
+       "the helper who is not what he seems"
+      ]
+     },
+     {
+      "q": "He asked the beggar at the gate for the way. The beggar led him to the throne room and sat down on the throne.",
+      "a": "the helper who is not what he seems",
+      "w": "p10",
+      "near": [
+       "the grateful animal"
+      ]
+     },
+     {
+      "q": "The lame hen that everybody laughed at said, “Climb on,” and carried him over the sea in one night.",
+      "a": "the helper who is not what he seems",
+      "w": "p11",
+      "near": [
+       "the grateful animal"
+      ]
+     },
+     {
+      "q": "The deaf old woman at the well knew every word of the secret, and she told only the kitchen maid.",
+      "a": "the helper who is not what he seems",
+      "w": "p12",
+      "near": [
+       "the sign that proves who it is"
+      ]
+     },
+     {
+      "q": "He pulled the thorn out of the wolf’s paw. A year later nine wolves stood between him and the robbers.",
+      "a": "the grateful animal",
+      "w": "p13",
+      "near": [
+       "the helper who is not what he seems"
+      ]
+     },
+     {
+      "q": "She had carried the ants over the puddle. Now they sorted the peas for her, all night long.",
+      "a": "the grateful animal",
+      "w": "p14",
+      "near": [
+       "the impossible task"
+      ]
+     },
+     {
+      "q": "“You threw me back into the sea,” said the fish. “Here is your ring.”",
+      "a": "the grateful animal",
+      "w": "p15",
+      "near": [
+       "the sign that proves who it is"
+      ]
+     },
+     {
+      "q": "When the moon rose, the stern judge grew feathers and flew off as an owl.",
+      "a": "the change of shape",
+      "w": "p16",
+      "near": [
+       "the helper who is not what he seems"
+      ]
+     },
+     {
+      "q": "By day she was a birch tree in front of the house, and by night she came in and rocked the child.",
+      "a": "the change of shape",
+      "w": "p17",
+      "near": [
+       "the grateful animal"
+      ]
+     },
+     {
+      "q": "At the first lie his ears grew long and gray, and he could only bray.",
+      "a": "the change of shape",
+      "w": "p18",
+      "near": [
+       "the forbidden thing"
+      ]
+     },
+     {
+      "q": "“You shall have your harvest,” said the little man, “and I shall have whatever greets you first at home.” It was his daughter.",
+      "a": "the bargain with a hidden price",
+      "w": "p19",
+      "near": [
+       "the forbidden thing"
+      ]
+     },
+     {
+      "q": "The witch lent her a voice for one summer. What she took in return, the girl found out in the fall.",
+      "a": "the bargain with a hidden price",
+      "w": "p20",
+      "near": [
+       "the change of shape"
+      ]
+     },
+     {
+      "q": "“Sign here,” said the stranger. “It is only a little thing that you will not miss.” It was his laugh.",
+      "a": "the bargain with a hidden price",
+      "w": "p21",
+      "near": [
+       "the forbidden thing"
+      ]
+     },
+     {
+      "q": "Nobody knew the ragged boy. Then he laid half a coin on the table, and the king took the other half out of his robe.",
+      "a": "the sign that proves who it is",
+      "w": "p22",
+      "near": [
+       "the helper who is not what he seems"
+      ]
+     },
+     {
+      "q": "“My daughter could whistle this tune backward,” said the queen. The goose girl began to whistle.",
+      "a": "the sign that proves who it is",
+      "w": "p23",
+      "near": [
+       "the impossible task"
+      ]
+     },
+     {
+      "q": "Three women claimed to be his nurse. Only one of them knew where he had the scar.",
+      "a": "the sign that proves who it is",
+      "w": "p24",
+      "near": [
+       "the three tries"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-tellings",
+   "can": "versions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Sleeping Beauty",
+      "a": "Charles Perrault, France, 1697: the prince kneels down beside her, and she wakes because the spell has run out.",
+      "b": "The brothers Grimm, Germany, 1812: he kisses her, and at that moment she wakes.",
+      "c": "“The kiss is as old as the tale.”",
+      "n": "no: in the older of these two printed tellings nobody kisses her"
+     },
+     {
+      "t": "The Frog King",
+      "a": "The brothers Grimm, Germany, 1812: the princess throws the frog against the wall, and he becomes a prince.",
+      "b": "Many later picture books: she kisses the frog, and he becomes a prince.",
+      "c": "“In the old book she kisses the frog.”",
+      "n": "no: in the Grimms’ book she throws him; the kiss was put in later"
+     },
+     {
+      "t": "Little Red Riding Hood",
+      "a": "Charles Perrault, France, 1697: the wolf wins, the tale stops there, and a moral in verse follows.",
+      "b": "The brothers Grimm, Germany, 1812: a hunter comes, and the girl and her grandmother are saved.",
+      "c": "“The hunter has always been part of it.”",
+      "n": "no: in Perrault’s book there is no hunter"
+     },
+     {
+      "t": "Cinderella",
+      "a": "Charles Perrault, France, 1697: a fairy godmother, a pumpkin that becomes a coach, and a slipper of glass.",
+      "b": "The brothers Grimm, Germany, 1812: a tree on her mother’s grave that gives her the dresses, and no pumpkin.",
+      "c": "“Without a pumpkin it is not the real tale.”",
+      "n": "no: the tale is told in many lands, and many tellings have no pumpkin"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the tale: {t} | telling 1: {a} | telling 2: {b}",
+   "ask": "write two columns: what stays the same, what is different | what does the change do: who acts more, who is braver, what is the reward for? | which of the two was printed first? printed first does not mean invented first: the tale was told aloud before | somebody says: {c} What do you answer? One answer: {n} | the hard question: which parts can you change before it is no longer this tale? | if you know this tale from home in another form, that is one more telling, as good as these",
+   "watch": [
+    {
+     "see": "one of the two is called the right one",
+     "means": "many of us know one version best",
+     "next": "who told it to whom, and when?"
+    },
+    {
+     "see": "the change is called a mistake",
+     "means": "tellers change tales on purpose, for their listeners",
+     "next": "what did this listener want to hear?"
+    },
+    {
+     "see": "finds a third version",
+     "means": "very likely; there are dozens",
+     "next": "add a third column"
+    },
+    {
+     "see": "everything is allowed to change",
+     "means": "then the tale has lost its core",
+     "next": "take out one block after another: when does nobody recognize it any more?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pass-it-on",
+   "can": "retell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a ferryman’s daughter",
+      "m": "an impossible task, a grateful animal, three tries"
+     },
+     {
+      "w": "a cook who cannot taste anything",
+      "m": "a bargain with a hidden price, a helper who is not what he seems, a sign that proves who it is"
+     },
+     {
+      "w": "twins, one of whom is a fox by night",
+      "m": "a change of shape, a forbidden thing, a sign that proves who it is"
+     },
+     {
+      "w": "a boy who has never lied",
+      "m": "a forbidden thing, a bargain with a hidden price, three tries"
+     }
+    ]
+   },
+   "materials": "nothing; a phone or recorder if you like",
+   "setup": "the hero: {w} | the building blocks: {m}",
+   "ask": "do not write; tell it aloud, as it was done for centuries | start with “Once upon a time” or with an opening of your own | nobody in the tale is surprised by the magic | tell it a second time: what have you changed without wanting to? | tell it to a partner, who tells it back or to somebody else: what stays, what gets lost, what is added? | alone: record it, listen to it the next day, and tell it again without the recording",
+   "watch": [
+    {
+     "see": "the second telling is shorter",
+     "means": "tellers drop what does not matter",
+     "next": "what did you never drop? that is the core"
+    },
+    {
+     "see": "the second telling has new parts",
+     "means": "this is how versions come about",
+     "next": "which of the two do you like to tell more?"
+    },
+    {
+     "see": "somebody in the tale says, “That is impossible!”",
+     "means": "then it moves toward fantasy or a joke",
+     "next": "let the hero simply go along"
+    },
+    {
+     "see": "the tale is cruel in one place",
+     "means": "old tales can be hard",
+     "next": "you decide how much your listener needs"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

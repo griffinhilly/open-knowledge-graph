@@ -1,0 +1,890 @@
+{
+ "topic": "grimm-brothers-collection-preservation",
+ "learner": "self",
+ "jobs": {
+  "what-did-the-editor-do": "compare two versions; use on made-up pairs",
+  "saved-lost-or-changed": "weigh what print does",
+  "edit-it-twice": "produce; same notes, two editors",
+  "defend-the-brothers": "argue the other side; find the claim that goes too far"
+ },
+ "understand": {
+  "who": "Jacob and Wilhelm Grimm, two German scholars, printed “Children’s and Household Tales” in 1812 (volume 1) and 1815 (volume 2)",
+  "how": "they took tales from books and from people they knew; many tellers were educated, some came from families with French roots",
+  "why": "they wanted to save old German stories, at a time when there was no single German state and French troops had taken much of the land; this love of the people’s own language and past is called Romantic nationalism",
+  "edit": "they wrote the tales down in their own words and went on changing them; the seventh edition of 1857 is the best known",
+  "both": "the book saved tales that might be lost, and it also fixed and changed them; both are true"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "says what kind of change an editor has made"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "tells apart what a printed collection saves, what it loses and what its editor adds"
+  },
+  "edit": {
+   "claim": "produce",
+   "does": "edits one passage for two different aims and names each change"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "makes a fair case for and against the brothers’ way of working"
+  }
+ },
+ "errors": {
+  "picks-change-h": {
+   "looks": "thinks something was taken out",
+   "suggests": "look for a matter that is missing in the later version",
+   "next": "ask: what can I no longer learn from it?"
+  },
+  "picks-change-g": {
+   "looks": "thinks religion or a lesson was brought in",
+   "suggests": "look for the new words: is there a prayer, a rule or advice?",
+   "next": "underline what only the later version has"
+  },
+  "picks-change-b": {
+   "looks": "thinks the blame was moved",
+   "suggests": "ask who does the bad deed in each version",
+   "next": "write the two names side by side"
+  },
+  "picks-change-s": {
+   "looks": "thinks that only words were added",
+   "suggests": "the later version may also change who acts or what it teaches",
+   "next": "cross out the ornaments and compare what is left"
+  },
+  "picks-print-s": {
+   "looks": "thinks the book saves it",
+   "suggests": "ask whether it can be printed at all",
+   "next": "try to find it on a printed page"
+  },
+  "picks-print-l": {
+   "looks": "thinks the page cannot hold it",
+   "suggests": "perhaps words alone are enough for it",
+   "next": "write it down and see what is missing"
+  },
+  "picks-print-c": {
+   "looks": "thinks the editor changed it",
+   "suggests": "ask whether a person made a choice here",
+   "next": "name the choice"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-editor-do",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "h": "taken out something thought unfit",
+     "g": "brought in religion or a lesson",
+     "b": "moved the blame",
+     "s": "told the same with more words"
+    },
+    "items": [
+     {
+      "t": "“Hansel and Gretel”\nFirst: their mother wants to leave the children in the woods.\nLater: it is their stepmother.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Snow White”\nFirst: the jealous queen is her own mother.\nLater: she is a stepmother.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A made-up tale\nFirst: the father sends his son away.\nLater: the uncle does it while the father is at sea.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Hansel and Gretel”\nFirst: “Don’t worry, Gretel. Sleep well.”\nLater: “Sleep well. God will not forsake us.”",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Rapunzel”\nFirst: finally the woman was going to have a child.\nLater: she believed that the good Lord would fulfill her wish.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Hansel and Gretel”\nFirst: he jumped out.\nLater: he jumped out, like a bird from its cage when someone opens its door.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Rapunzel”\nFirst: she scolds him fiercely for stealing from her garden.\nLater: “How can you dare to climb into my garden and like a thief to steal my rapunzel?”",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Rapunzel”\nFirst: he saw her at the window and heard her sing.\nLater: he heard a song so beautiful that he stopped to listen; it was Rapunzel, passing the time.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A made-up tale\nFirst: the drunken king falls off his chair at the feast.\nLater: the king is tired and goes to bed early.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A made-up tale\nFirst: the soldier swears loudly at the door.\nLater: the soldier says a few angry words.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A made-up tale\nFirst: the bride is already expecting a baby.\nLater: nothing is said about a baby.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A made-up tale\nFirst: the ogre’s kitchen is described, with everything in his pots.\nLater: the ogre has a kitchen.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A made-up tale\nFirst: the donkey answers the king with a rude noise.\nLater: the donkey says nothing.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A made-up tale\nFirst: the priest cheats at cards.\nLater: there is no card game in the tale.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A made-up tale\nFirst: the two girls share one bed with fleas and lice.\nLater: the two girls share one bed.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A made-up tale\nFirst: the wolf’s end is told in five bloody lines.\nLater: the wolf never came back.",
+      "g": "h",
+      "e": {
+       "g": "picks-change-g",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A made-up tale\nFirst: the boy finds his way home.\nLater: he says a prayer, and then he finds his way home.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A made-up tale\nFirst: the lazy sister gets no gold.\nLater: she gets no gold, for idle hands earn nothing.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A made-up tale\nFirst: the girl gives her bread away.\nLater: she gives it away, as every good child should.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A made-up tale\nFirst: the storm stops.\nLater: the storm stops, because heaven has heard the widow.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A made-up tale\nFirst: the brothers share the inheritance.\nLater: they share it, and learn that peace is worth more than land.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A made-up tale\nFirst: “Good night,” says the miller.\nLater: “Good night, and thank the Lord for this day,” says the miller.",
+      "g": "g",
+      "e": {
+       "h": "picks-change-h",
+       "b": "picks-change-b",
+       "s": "picks-change-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A made-up tale\nFirst: the king breaks his promise.\nLater: a false adviser talks the king into breaking it.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A made-up tale\nFirst: the brother pushes the hero into the well.\nLater: a stranger does it.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A made-up tale\nFirst: the girl lets the fire go out because she is dreaming.\nLater: the cat puts it out with her tail.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A made-up tale\nFirst: the villagers drive the old man away.\nLater: only the rich innkeeper drives him away.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A made-up tale\nFirst: the prince forgets his bride.\nLater: a witch’s kiss makes him forget her.",
+      "g": "b",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "s": "picks-change-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A made-up tale\nFirst: it was winter.\nLater: it was winter, and the snow lay on the roofs like thick white fur.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A made-up tale\nFirst: she was sad.\nLater: she sat on the stone steps, wept, and would not eat.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A made-up tale\nFirst: he knocked, and they let him in.\nLater: he knocked: tap, tap, tap. “Who is there?” they called, and let him in.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A made-up tale\nFirst: they walked for three days.\nLater: they walked over hill and valley, one day, two days, three days.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A made-up tale\nFirst: the castle was large.\nLater: the castle had a hundred rooms, and in each room a hundred candles.",
+      "g": "s",
+      "e": {
+       "h": "picks-change-h",
+       "g": "picks-change-g",
+       "b": "picks-change-b"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "saved-lost-or-changed",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "print",
+    "groups": {
+     "s": "something the book saves",
+     "l": "something the page cannot hold",
+     "c": "something the editor changed"
+    },
+    "items": [
+     {
+      "t": "A girl in Japan can read what was told in a kitchen in Kassel.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The last person who knew the tale has died, and we still know how it ends.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A rare word for a kind of basket stands in the tale; nobody uses it today.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Two hundred years later you can put two editions side by side.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A teller learns the plot from the book and tells it to her grandchildren.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The notes say which region a tale was heard in.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The verse that the pigeons speak can be learned by heart by anybody.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A scholar finds the same plot in a Norwegian collection and in a German one.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The order of events is clear, even for somebody who never heard the tale.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A library keeps a copy after the village has been given up.",
+      "g": "s",
+      "e": {
+       "l": "picks-print-l",
+       "c": "picks-print-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "She pointed at the real forest behind the house when the wolf came.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The listeners joined in at the third knock.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She stopped, looked round and waited until nobody breathed.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He told it shorter that night because the baby was crying.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The witch had a voice like a rusty hinge.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Everybody knew which neighbor the foolish king was meant to be.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Hands kept shelling beans all the time, and the tale had the same beat.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A boy asked: “And the horse?” She made up a horse at once.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "At the sad part her voice became very soft.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The same tale was a little different every winter.",
+      "g": "l",
+      "e": {
+       "s": "picks-print-s",
+       "c": "picks-print-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Of four endings he prints the one he likes best.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "He takes the first half from one teller and the second half from another.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Her dialect becomes the German of schoolbooks.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A saying is put in that the teller never used.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The mother is turned into a stepmother.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "He leaves out a tale because it is also in Perrault’s French book.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Once upon a time” is set before a tale that began in the middle.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A joke that he does not find proper is missing.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "He gives the tale a title; the teller had none.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Short, plain sentences become long ones full of pictures.",
+      "g": "c",
+      "e": {
+       "s": "picks-print-s",
+       "l": "picks-print-l"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "edit-it-twice",
+   "can": "edit",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "“So there’s this fellow, his boots are gone, stolen, and he’s mad, he is, and he goes to the inn. And the landlady, she laughs. And then, well, the boots, they’re walking. On the roof. By themselves.”",
+      "q": "which of your two versions would the teller know again?"
+     },
+     {
+      "n": "“My aunt had it that the fox wins. Others say the goose. Me, I leave it open. You ask the little ones: who do you want? And then that one wins.”",
+      "q": "what happened to the open ending in your two versions?"
+     },
+     {
+      "n": "“There was a well, not deep. Deep enough. And a voice in it, and it said your name. Whose name? Yours. That’s how he told it, he looked at you.”",
+      "q": "what did you do with “your name”?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "notes from a teller, made up for this card: {n}",
+   "ask": "write version one as an editor who wants a beautiful book for families, 60 to 80 words | write version two as a researcher who wants to keep what was said; put every addition of yours in square brackets | list your changes: taken out, added, joined, put into other words | answer: {q} | write one honest sentence for the foreword of version one",
+   "watch": [
+    {
+     "see": "version two is smoother than the notes",
+     "means": "you may have edited without noticing",
+     "next": "put the broken sentences back"
+    },
+    {
+     "see": "version one has nothing left of the teller’s way of speaking",
+     "means": "this is what often happened in print",
+     "next": "save one phrase and see whether the book can bear it"
+    },
+    {
+     "see": "the foreword says “exactly as told”",
+     "means": "your own list says the opposite",
+     "next": "write what you did: chose, joined, rewrote"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "defend-the-brothers",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“The Grimms ruined the tales. They should have printed every word as it was spoken.”",
+      "k": "there were no sound recorders; without the brothers many versions might be lost; but they could have said more clearly what they changed"
+     },
+     {
+      "c": "“The Grimms saved the pure voice of the German people.”",
+      "k": "many tellers were educated townspeople, some from families with French roots; the texts were rewritten; tales of the same types were told in other countries too"
+     },
+     {
+      "c": "“The Grimms made it all up.”",
+      "k": "for many tales their notes name the teller, the region or an older book; rewriting is not the same as inventing"
+     },
+     {
+      "c": "“The Grimms only wanted to amuse children.”",
+      "k": "the first edition came with notes for scholars; a small edition for children followed in 1825"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: {c}",
+   "ask": "write the strongest reason for this sentence, as if you believed it | write the strongest reason against it | underline the word that goes too far | compare: {k} | write a better sentence of 30 words at most",
+   "watch": [
+    {
+     "see": "your two reasons are “good” and “bad”",
+     "means": "a verdict is not a reason yet",
+     "next": "add a fact after “because”"
+    },
+    {
+     "see": "you judge them by the rules of today",
+     "means": "that is allowed if you say so",
+     "next": "write one sentence about what they could know in 1812"
+    },
+    {
+     "see": "you kept the word “pure”, “only” or “all”",
+     "means": "this is often the word that goes too far",
+     "next": "put “some” or “many” in its place and read again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Rapunzel’s tight clothes of 1812": "a hint at a pregnancy; the lesson says only that the brothers took out hints that were thought unfit for children",
+  "cruel endings and the anti-Jewish tale in the book": "the lesson says in one line that some tales are cruel or show hatred of Jews; no plot is told",
+  "use of the tales by the Nazis": "a matter for a history lesson",
+  "Little Red Riding Hood in three versions": "fairy-tale-oral-literary-roots has it"
+ },
+ "sources": [
+  "https://sites.pitt.edu/~dash/grimm012a.html (Rapunzel, 1812 and 1857 side by side)",
+  "https://sites.pitt.edu/~dash/grimm015a.html (Hansel and Gretel, 1812 and 1857 side by side)",
+  "https://en.wikipedia.org/wiki/Grimms%27_Fairy_Tales",
+  "https://en.wikipedia.org/wiki/Brothers_Grimm"
+ ],
+ "lines": {
+  "change": "what has the editor mainly done between the first and the later version?",
+  "change.h": "a matter that readers might object to is gone or covered up",
+  "change.g": "God, prayer or good advice is new",
+  "change.b": "Another person is now the guilty one.",
+  "change.s": "the event stays; pictures, feelings and speech are added",
+  "change.w1": "the bad deed goes from a mother to a stepmother",
+  "change.w2": "a mother who hates her child was too much; a stepmother takes the role",
+  "change.w3": "the father is excused, and the uncle is guilty",
+  "change.w4": "only the later version has the words about God",
+  "change.w5": "the wish is now in God’s hands",
+  "change.w6": "the same jump, now with a comparison",
+  "change.w7": "the same scolding, now spoken aloud",
+  "change.w8": "the song was there before; now it has more color",
+  "change.w9": "a drunken king was not wanted in a book for families",
+  "change.w10": "the swearing itself is gone",
+  "change.w11": "the matter has left the page",
+  "change.w12": "the cruel details have disappeared",
+  "change.w13": "the rude joke has been cut",
+  "change.w14": "a cheating priest might offend, so the scene is out",
+  "change.w15": "the bugs were not thought fit to print",
+  "change.w16": "the blood is covered by a short sentence",
+  "change.w17": "the prayer is the new part",
+  "change.w18": "a rule for life has been put at the end",
+  "change.w19": "the storyteller now tells you how to behave",
+  "change.w20": "heaven is now the cause",
+  "change.w21": "the tale now names its own lesson",
+  "change.w22": "the thanks to God is new",
+  "change.w23": "the king is excused; the adviser is guilty",
+  "change.w24": "the family stays clean, and a stranger is guilty",
+  "change.w25": "now it is the cat’s fault",
+  "change.w26": "one man carries what the whole village did",
+  "change.w27": "the prince can no longer help it",
+  "change.w28": "still winter, now with a picture",
+  "change.w29": "the sadness is shown instead of named",
+  "change.w30": "sounds and speech, but the same event",
+  "change.w31": "the same three days, told more slowly",
+  "change.w32": "the size is now something you can see",
+  "print": "an evening of tales becomes a printed book: what is this an example of?",
+  "print.s": "people far away or much later still have it",
+  "print.l": "it lived in the voice, the room or the moment",
+  "print.c": "the editor chose, joined or rewrote",
+  "print.w1": "print carries the plot around the world",
+  "print.w2": "the ending would have died too",
+  "print.w3": "the page keeps the old word",
+  "print.w4": "without the prints there would be nothing to compare",
+  "print.w5": "the plot goes from the page back into the mouth",
+  "print.w6": "the note keeps the place",
+  "print.w7": "a verse in print stays the same for all",
+  "print.w8": "he can compare because both were printed",
+  "print.w9": "order can be written down",
+  "print.w10": "the book stays when the place is gone",
+  "print.w11": "no page can point out of your window",
+  "print.w12": "the crowd’s part was in the room",
+  "print.w13": "a silence like this is not in the words",
+  "print.w14": "the reason was in that one evening",
+  "print.w15": "you would have to hear it",
+  "print.w16": "the joke needs those listeners",
+  "print.w17": "the beat of the work is gone from the page",
+  "print.w18": "the tale could answer; a page cannot",
+  "print.w19": "ink has one loudness",
+  "print.w20": "the book holds one winter only",
+  "print.w21": "choosing one ending is a decision",
+  "print.w22": "nobody ever told it exactly like that",
+  "print.w23": "he has put it into another kind of language",
+  "print.w24": "the new saying comes from the desk",
+  "print.w25": "this is a new person in the plot",
+  "print.w26": "leaving out shapes the collection as well",
+  "print.w27": "the frame is the editor’s",
+  "print.w28": "his taste decides what we read",
+  "print.w29": "a title tells you what to look at",
+  "print.w30": "the style is now the editor’s"
+ }
+}

@@ -37,6 +37,10 @@
   "takes-a-fact-for-an-opinion": {
    "means": "You may think that nothing in music can be checked.",
    "next": "Ask: could two people count it and agree?"
+  },
+  "takes-taste-for-advice": {
+   "means": "You may hear a wish in it, but it gives no rule to follow.",
+   "next": "Ask: does it tell you what to do, or what somebody likes?"
   }
  },
  "tasks": {

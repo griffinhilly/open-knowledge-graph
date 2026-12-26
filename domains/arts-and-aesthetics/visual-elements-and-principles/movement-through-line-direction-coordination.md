@@ -30,59 +30,82 @@ status: validated
 # Movement and Direction: Creating Visual Flow Through Line
 
 ## Core Idea
-Lines have inherent directional energy: horizontal lines feel stable, vertical lines feel powerful, diagonal lines feel active and dynamic. By coordinating multiple lines' directions, artists create visual movement and guide the viewer's eye through the composition. Line direction is a fundamental tool for controlling visual flow and creating compositional coherence.
+A single line has a direction: level, upright or slanting. Several lines have a relation: they run the same way, aim at one point, cross, or one breaks the row. The point where lines meet and the line that breaks the row are places that the lines mark. Many people call level lines calm and slanting ones lively. Use that as a rule of thumb and test it.
 
 ## How It's Best Learned
-Create abstract compositions using only lines of different directions and lengths, observing how they guide eye movement.
+1. Draw ten level lines. They have a common direction.
+2. Draw them again and turn one. Ask somebody which one is different.
+3. Draw ten slanting lines and one level line. Now the level one is the odd one.
+4. Draw six lines that aim at one point and stop before it. Ask where they would meet.
+5. Lay thin paper over a photo and draw its five longest lines. Name their relation.
+
+If you are stuck, put a pencil on one line and slide it to the next. Do they run the same way, or does it turn?
 
 ## Common Misconceptions
-Assuming all lines function equally; not recognizing that line direction is independent of subject matter.
+- “A slanting line always stands out.” In slanting rain, a level line does.
+- “Lines that do not touch have nothing to do with each other.” Make them longer in your mind. They may meet in one point.
+- “Level means calm.” Many people feel it so, yet a level line can also show a speeding train.
+- “Lines force the eye to follow.” In a test with paintings, people found the main things, but in different orders.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants to convey a sense of calm and expansiveness in a landscape composition. Which approach to line direction best supports this goal?"
+- question: "In a drawing nine lines slant to the right and one runs level. Which line stands out by its direction?"
   type: multiple-choice
   options:
-    - "Dominant use of diagonals to suggest the vastness of open terrain"
-    - "Dominant use of vertical lines to evoke the height and power of the landscape"
-    - "Dominant use of horizontal lines that echo the ground and horizon, reinforcing stillness"
-    - "A random mix of all directions to create richness and complexity"
-  answer: 2
-  explanation: "Horizontal lines carry inherent associations with rest, stability, and the ground — they echo a body lying down or the flat horizon. Calm and expansiveness are emotional registers that map directly onto this directional quality. Diagonals suggest motion and instability (the opposite of calm). Verticals feel alert and powerful, not restful. The emotional content of line direction operates even in purely abstract compositions."
+    - "the first slanting line"
+    - "all the slanting lines"
+    - "no line at all"
+    - "the level line"
+  answer: 3
+  explanation: "It is the only one that runs another way. Slanting lines do not stand out when they are the crowd."
 
-- question: "A composition is built primarily from energetic diagonal lines. The artist places one prominent horizontal line across the lower third of the image. What is the most likely visual effect?"
+- question: "The edges of a road, a wall and a roof in a photo all aim at one spot. What are they doing?"
   type: multiple-choice
   options:
-    - "The horizontal line will be visually ignored because diagonals dominate the composition"
-    - "The horizontal creates a moment of visual rest and becomes a focal point through directional contrast"
-    - "The horizontal cancels the energy of the diagonals, flattening the entire composition"
-    - "The horizontal line creates additional diagonal energy by providing a baseline for the other lines to push against"
+    - "They run parallel."
+    - "They converge."
+    - "They cross at random."
+    - "They stand upright."
   answer: 1
-  explanation: "Directional contrast is a compositional tool: the dominant direction establishes a baseline, and departures from it draw the eye. In a field of diagonals, a calm horizontal stands out and provides a visual pause — the eye is drawn to it precisely because it is different. This is the principle in action: the contrast creates a focal point, not a cancellation. The composition becomes more dynamic because the horizontal gives the viewer's eye somewhere to land."
+  explanation: "Lines that aim at one point converge. On the ground the edges may be parallel, but on the paper they come together."
 
-- question: "The emotional associations of line direction — horizontal feels calm, diagonal feels dynamic — operate even in purely abstract compositions with no recognizable subject matter."
+- question: "In a picture without people or things, one can still say which lines run the same way."
   type: true-false
   answer: true
-  explanation: "Line direction carries inherent directional energy rooted in physical experience, not in representation. Our response to horizontal lines as stable and diagonal lines as dynamic comes from their relationship to gravity and bodily experience — resting vs. falling — not from what they depict. An abstract painting of nothing but diagonal marks still feels more energetic than one of horizontal marks. This is why the topic notes that line direction is 'independent of subject matter.'"
+  explanation: "Direction and relation are on the sheet, whatever the lines stand for."
 
-- question: "The directional energy of lines in a composition depends largely on what objects those lines represent."
+- question: "Lines have to touch to mark a common point."
   type: true-false
   answer: false
-  explanation: "Line direction has inherent perceptual energy that is independent of subject matter. A diagonal line in an abstract composition still feels dynamic whether or not it 'represents' anything. A horizontal line in a portrait still communicates calm even if it represents something specific. The emotional effect of line direction comes from the direction itself — its relationship to gravity and our physical experience — not from the narrative content of what is depicted."
+  explanation: "Six lines may stop an inch before a lamp and still aim at it. Make them longer, and they run through it."
 
-- question: "Why do diagonal lines feel more dynamic than horizontal or vertical lines, and how can an artist use this to guide the viewer's eye?"
+- question: "Describe a drawing of ten lines in which exactly one stands out, and say why it does. Then change the drawing so that none stands out."
   type: short-answer
-  answer: "Diagonal lines suggest instability — they are neither resting (horizontal) nor standing (vertical), but falling or rising. Our visual system reads this implied motion immediately, making diagonals feel energetic and active. An artist can exploit this by using diagonals to create directional flow: arranging diagonal lines so they point toward areas of importance, or using a single diagonal to break a calm horizontal composition and pull the eye to a focal point. The contrast between directions is the mechanism — where dominant directions are broken, the eye is drawn."
-  explanation: "The physical-experience basis for directional associations is key: horizontal = ground/rest, vertical = standing/alert, diagonal = falling/rising. Artists use this vocabulary consciously. Guiding the eye means arranging lines so their directions create a path — a current the viewer follows through the composition. Planning the directional structure before adding detail is the practice recommendation: the emotional and kinetic content of the composition is set by direction before any other element."
+  answer: "For example: nine upright lines and one at 45 degrees; the one at 45 stands out because the others share a direction. Turn it upright, or turn each line another way, and none stands out."
+  explanation: "Without a common direction there is nothing to break, so no line stands out."
 ```
 
 ## Explainer
 
-You already know that lines come in different types and qualities — thick, thin, curved, jagged — and that visual compositions have rhythm and flow. This topic connects those ideas: the **direction** a line travels is one of the most powerful tools you have for controlling how a viewer's eye moves through your work, and it operates whether the subject is a landscape, a portrait, or a completely abstract composition.
+A line has a direction. Three words are enough to name it: level, upright and slanting.
 
-Our response to line direction is deeply rooted in physical experience. **Horizontal lines** echo the ground, the horizon, a body at rest — they feel calm, stable, and expansive. **Vertical lines** echo standing figures, trees, columns — they feel strong, alert, and dignified. **Diagonal lines** are the most dynamic because they suggest instability: a diagonal is neither resting nor standing, it is falling or rising, and our visual system reads that implied motion immediately. This is why action scenes in comics use heavy diagonals, while serene landscapes emphasize horizontals. The emotional content of line direction works even when the viewer is not consciously aware of it.
+Several lines have a relation. There are four cases to know. They can run the same way, which is called parallel. They can aim at one point, which is called converging. They can cross. Or one can run against the rest.
 
-**Coordinating** multiple line directions within a composition is where this becomes a design tool rather than just an observation. If every line in a composition is horizontal, the result feels static — perhaps peacefully so, but with no visual movement. If you introduce a single strong diagonal among those horizontals, the eye snaps to it because of the contrast. This is the principle of **directional contrast**: the dominant line direction establishes a baseline, and departures from it create focal points and movement. A composition of mostly diagonals with one calm horizontal creates a moment of rest. A composition of gentle curves interrupted by a sharp angular line creates tension.
+Here is a worked example. You are drawing a poster for a night walk. Your first sketch has eight level lines for the street and the houses. Nothing stands out.
 
-Think of line direction as a current in a river. You can guide the viewer's eye along a path by arranging lines so their directions flow into one another — a diagonal leads to a curve that sweeps into a horizontal that points toward the focal point. This is **visual flow**, and it is how experienced artists keep viewers engaged with a composition rather than letting their attention wander off the edge. The key practice is to sketch simplified line diagrams of compositions you admire — reduce everything to directional marks and notice how the lines work together to create a journey through the image. Then apply the same thinking to your own work: before adding detail, plan the directional structure, and the composition will feel purposeful and alive.
+In your second sketch, you add a lamp post as one upright line. Now one line runs against the rest.
+
+In your third sketch, you draw the edges of the street so that they aim at the foot of the lamp. Two relations now mark the same place. So you write the time of the walk there.
+
+Then check it. Ask three people where they would look for the time.
+
+Why be so careful? In a test, 65 people looked at paintings while a camera followed their eyes. They mostly found the main places. But their order differed from the one the painter was said to have planned. Guiding lines worked less well than things that stand out.
+
+You will often hear that level lines are calm and slanting lines are lively. This is a common rule of thumb. It fits many pictures, but what is shown can turn it around.
+
+Can you describe lines for somebody who cannot see the picture? Say the number, direction, relation and place. For example: “Two street edges run from both lower corners to the foot of a lamp.”
+
+That sentence can be pictured without seeing, and it can be checked with a ruler.
+
+A mood such as lively cannot be checked that way. So say first what is on the sheet. Then say what it does to you.

@@ -22,42 +22,69 @@ status: validated
 # Simple Probability
 
 ## Core Idea
-Probability measures how likely an event is to occur, expressed as a number from 0 (impossible) to 1 (certain). The probability of an event is the number of favorable outcomes divided by the total number of equally likely outcomes: P(event) = favorable / total. For example, the probability of rolling a 3 on a fair six-sided die is 1/6. Probability can be expressed as a fraction, decimal, or percent. This topic introduces students to reasoning under uncertainty, which is essential for statistics, data science, game theory, and everyday decision-making.
+A probability says how likely something is, from 0 (impossible) to 1 (certain).
+When all outcomes are equally likely, divide the ones you want by all of them.
+If 3 of 8 equal parts of a spinner are green, that is 3/8, 0.375 or 37.5%.
+What happens and what does not happen together make 1.
 
 ## How It's Best Learned
-Use physical experiments: dice, coins, spinners, colored marbles in a bag. Have students predict probabilities, then run experiments and compare theoretical to experimental results. Emphasize listing all possible outcomes (sample space) before computing the probability. Practice expressing probabilities in all three forms (fraction, decimal, percent).
+1. Put 4 red, 3 blue and 3 green bits of paper into a bag. List what you can draw, bit by bit: 10 outcomes.
+2. Count the red ones: 4 of 10. That is 4/10 = 2/5 = 0.4 = 40%.
+3. Ask for the opposite. Not red is 6/10, and together they make 1.
+4. Try it. Draw one, write it down and put it back, 20 times. Compare the share of red with 0.4.
+5. Look for a case where counting fails. A thrown paper cup has three ways to land, but they are not equally likely.
+
+If you are stuck, ask two things. What can happen, one by one? Is each just as likely as the others?
 
 ## Common Misconceptions
-- Thinking probability of 1/6 means the event will happen exactly once in six tries (that is the long-run average, not a guarantee).
-- Confusing "unlikely" with "impossible" or "likely" with "certain."
-- Not listing all outcomes in the sample space, leading to incorrect counts.
+- “A chance of 1/6 means once in six tries.” It says what to expect over very many tries. In six tries it can come 0, 1, 2 or more times.
+- “It happens or it does not, so the chance is 1/2.” Only if both are equally likely.
+- “Unlikely means impossible.” Only the probability 0 means impossible.
+- “Tails five times, so heads is due.” The coin does not remember.
+- “With 4 red and 6 blue, red is 4/6.” Divide by all ten: 4/10.
 
 ## Questions
 
 ```yaml
-- question: "A bag contains 4 red, 3 blue, and 3 green marbles. You pick one at random. What is the probability of picking a red marble?"
+- question: "A bag has 4 red, 3 blue and 3 green marbles. You take one without looking. What is the probability of red?"
   type: multiple-choice
-  options: ["4/3", "3/10", "4/10", "1/4"]
+  options: ["4/6", "3/10", "2/5", "1/3"]
   answer: 2
-  explanation: "There are 4 + 3 + 3 = 10 total equally likely outcomes and 4 favorable ones (the red marbles), so P(red) = 4/10 = 2/5. The option 1/4 is wrong because the denominator must count all 10 marbles, not 4; 3/10 is the probability for blue, not red."
+  explanation: "Red is 4 of 10, and 4/10 = 2/5. The answer 4/6 compares red with the others. The answer 1/3 counts colors, not marbles. The answer 3/10 is for blue."
 
-- question: "If you flip a fair coin 5 times and get heads most of the time, the probability of getting tails on the 6th flip is greater than 1/2."
+- question: "A fair coin has shown heads five times in a row. So tails is now more likely than heads."
   type: true-false
   answer: false
-  explanation: "Each coin flip is an independent event — the coin has no memory of past results. The probability of tails on any fair flip is always exactly 1/2, regardless of what came before. The belief that past results influence future independent outcomes is called the gambler's fallacy."
+  explanation: "The coin has no memory, so each side has 1/2 on every throw. Five heads in a row are rare, but they are already over."
 
-- question: "A fair six-sided die is rolled. What is the sample space, and what is the probability of rolling an even number?"
+- question: "A fair number cube has the numbers 1 to 6. List all the outcomes. Then find the probability of rolling an even number."
   type: short-answer
-  answer: "Sample space: {1, 2, 3, 4, 5, 6}. P(even) = 3/6 = 1/2."
-  explanation: "Listing all possible outcomes first — the sample space — is the essential first step. There are 6 equally likely outcomes. Three of them are even (2, 4, 6), so the probability is 3/6, which simplifies to 1/2. Expressing this as a decimal (0.5) or percent (50%) are equally valid."
+  answer: "The outcomes are 1, 2, 3, 4, 5 and 6. Of these, 2, 4 and 6 are even. The probability is 3/6 = 1/2."
+  explanation: "First list all the outcomes. This list is called the sample space. All 6 are equally likely, and 3 of them fit. So the probability is 3/6 = 1/2, which is also 0.5 or 50%."
 ```
 
 ## Explainer
 
-Probability is the mathematics of uncertainty. It gives you a precise, numerical way to answer the question: "How likely is this to happen?" The answer is always a number between 0 and 1. A probability of 0 means impossible — the event cannot occur. A probability of 1 means certain — the event always occurs. Everything in between represents varying degrees of likelihood.
+A forecast says there is a 30% chance of rain. That number is a **probability**.
 
-The formula for simple probability is P(event) = (number of favorable outcomes) / (total number of equally likely outcomes). The critical phrase is "equally likely" — the formula only works cleanly when every outcome in the sample space has the same chance. Rolling a fair die satisfies this: each face (1 through 6) is equally likely, so the sample space is {1, 2, 3, 4, 5, 6} and each outcome has probability 1/6. If the die were weighted, this formula would not apply directly. Always ask: are these outcomes truly equally likely?
+A probability runs from 0 to 1. The value 0 means impossible, and 1 means certain. You can write it as a fraction, a decimal or a percent. So 3/10, 0.3 and 30% are the same.
 
-The sample space — the complete list of all possible outcomes — is worth constructing explicitly before computing anything. It is easy to miscount outcomes by guessing rather than listing. For a coin flip, the sample space is {H, T}. For two coin flips, it is {HH, HT, TH, TT} — four outcomes, not three, because HT and TH are distinct. Students who list "both same" and "one of each" have collapsed two distinct outcomes into one and will get the wrong probability for "at least one head."
+When all outcomes are equally likely, there is a simple rule:
+probability = outcomes you want ÷ all outcomes
 
-Probability connects directly to ratios, which you studied as a prerequisite. A probability of 4/10 is a ratio of favorable to total, exactly like any other part-to-whole ratio. You can simplify it (2/5), convert it to a decimal (0.4), or express it as a percent (40%) — the three forms are interchangeable. The ratio framing also makes it clear why probabilities of all outcomes in a sample space must add to 1: the favorable counts for all outcomes together equal the total, so their probabilities sum to total/total = 1.
+First list all the outcomes. Toss two coins, and you can get HH, HT, TH or TT, where H is heads and T is tails. That is four outcomes, not three. HT and TH are two different cases.
+
+The rule fails when the outcomes are not equally likely. The parts of a spinner may differ in size. A thrown paper cup can land on its side, base or rim, and these are not equally likely.
+
+Here is a worked example. A class has 24 slips with names in a box. Nine belong to group A and 15 to group B. One slip is drawn.
+
+There are 24 outcomes, each equally likely. For group A:
+9/24 = 3/8 = 0.375 = 37.5%
+For “not group A”:
+15/24 = 5/8 = 62.5%
+Check that both together make one:
+3/8 + 5/8 = 1
+
+A probability is not a promise. Draw 8 times, and put the slip back each time. Group A need not come exactly 3 times. It could come once or six times. Over thousands of draws, though, its share comes close to 3/8.
+
+So a probability tells you what to expect in the long run. It does not tell you what the next draw will be. The box has no memory of the draws before. A forecast of 30% rain does not say for sure what today brings. It may rain, or it may stay dry.

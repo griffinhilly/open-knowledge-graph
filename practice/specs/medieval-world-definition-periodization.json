@@ -57,6 +57,11 @@
    "looks": "mixes up false and too wide",
    "suggests": "both fail, for different reasons",
    "next": "would it be true if you added in Western Europe? then it was too wide"
+  },
+  "false-passes": {
+   "looks": "lets a false sentence pass as fair",
+   "suggests": "the names or dates in it are real, so the sentence may sound right. It is true nowhere",
+   "next": "ask who, where and when, and check each one"
   }
  },
  "tasks": [
@@ -530,7 +535,7 @@
       "t": "In 476 people noticed that the Middle Ages had begun.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r25"
@@ -539,7 +544,7 @@
       "t": "The name Middle Ages was invented by knights.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r26"
@@ -548,7 +553,7 @@
       "t": "Constantinople fell to the Mongols in 1453.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r27"
@@ -557,7 +562,7 @@
       "t": "The Song dynasty ruled in Japan.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r28"
@@ -566,7 +571,7 @@
       "t": "Baghdad was founded by the Romans.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r29"
@@ -575,7 +580,7 @@
       "t": "Mansa Musa was an emperor of China.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r30"
@@ -584,7 +589,7 @@
       "t": "Medieval sailors proved that the earth is flat.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r31"
@@ -593,7 +598,7 @@
       "t": "The printing of books was invented in Paris in 1100.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r32"
@@ -602,7 +607,7 @@
       "t": "The Inca Empire ended in the year 500.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r33"
@@ -611,7 +616,7 @@
       "t": "Petrarch used the word dark as praise for his own time.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r34"
@@ -620,7 +625,7 @@
       "t": "The Ottoman Empire ended in 1500.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r35"
@@ -629,7 +634,7 @@
       "t": "The University of Bologna was founded after 1492.",
       "g": "false",
       "e": {
-       "fair": "too-wide-passes",
+       "fair": "false-passes",
        "wide": "wrong-or-wide"
       },
       "w": "r36"

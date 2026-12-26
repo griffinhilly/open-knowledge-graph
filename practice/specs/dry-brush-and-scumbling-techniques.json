@@ -1,0 +1,782 @@
+{
+ "topic": "dry-brush-and-scumbling-techniques",
+ "learner": "self",
+ "understand": {
+  "dry": "dry brush: little paint and hardly any water on the brush; the stroke catches the bumps of the paper and skips the hollows, so gaps stay open",
+  "scumble": "scumbling: a thin, broken coat of opaque paint rubbed loosely over a dry layer, often light over dark; the lower color shows through",
+  "drytime": "the layer below must be dry; on a wet layer the brush smears and mixes",
+  "levers": "three things decide how broken a stroke is: how much paint, how much pressure, how rough the paper",
+  "eye": "where two colors stay side by side in small pieces, the eye mixes them from far away",
+  "pencil": "the side of a soft pencil on rough paper follows the same rule: high places turn gray, hollows stay white",
+  "stop": "each extra pass closes more gaps, so stop early"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "says whether a stroke stays broken, closes up or smears"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "finds which one thing to change, and which step of a plan is wrong"
+  },
+  "skip": {
+   "claim": "produce",
+   "does": "makes a broken tone with a pencil and measures what closes it"
+  },
+  "veil": {
+   "claim": "transfer",
+   "does": "lays a broken light layer over a dark one"
+  }
+ },
+ "errors": {
+  "expects-gaps": {
+   "looks": "expects gaps where the paint fills everything",
+   "suggests": "may think that the brush alone makes the gaps",
+   "next": "ask: how much paint, how much push, how rough is the paper?"
+  },
+  "expects-full-cover": {
+   "looks": "expects full cover where gaps stay",
+   "suggests": "may think that every stroke of paint covers",
+   "next": "ask: what reaches the hollows of the paper?"
+  },
+  "forgets-the-wet-layer": {
+   "looks": "overlooks whether the layer below is dry",
+   "suggests": "may look only at the brush",
+   "next": "ask first: is the layer below wet or dry?"
+  },
+  "changes-the-wrong-thing": {
+   "looks": "changes something that does not cause the fault",
+   "suggests": "may know the rule but not the cause here",
+   "next": "name paint, pressure, paper and dryness, and test them one by one"
+  },
+  "mixes-up-the-two": {
+   "looks": "mixes up dry brush and scumbling, or one of them with a glaze",
+   "suggests": "both leave the lower layer visible",
+   "next": "ask: is it separate skips, or a thin rubbed veil?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-will-the-stroke-do",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stroke",
+    "groups": {
+     "b": "stay broken, with gaps",
+     "s": "close up, with no gaps",
+     "m": "smear the layer below"
+    },
+    "items": [
+     {
+      "t": "Brush wiped almost dry, rough dry paper, light hand",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A stiff brush with a trace of thick paint skims over canvas",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The side of a soft pencil slides lightly over rough paper",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Thick white on a nearly dry brush, rubbed lightly over dry dark blue",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A fast, flat stroke with a blotted brush across bumpy paper",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You blot the brush until a test stroke on scrap paper looks scratchy. Then you paint dry rough paper.",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A trace of yellow, dragged over dry, lumpy paint",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A wax crayon held flat, hardly pressed, on a rough paper bag",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Two light passes with a wiped brush, both in the same direction, on very rough paper",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Pale gray on a blotted brush, one loose circle over a dry brown wall",
+      "g": "b",
+      "e": {
+       "s": "expects-full-cover",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Brush full of runny paint, rough dry paper",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Brush half full of paint, pressed down hard on slightly rough paper",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A full brush on paper as smooth as glass",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Twelve passes over the same spot, in every direction",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Thick paint pushed into the canvas with small, hard scrubs",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A soft pencil ground hard into the paper, back and forth",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You load the brush again before every stroke and never wipe it",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A sponge soaked with paint, squeezed out on dry paper",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Three thick coats of the same red, each one dry before the next",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Watery ink from a big round brush, on dry rough paper",
+      "g": "s",
+      "e": {
+       "b": "expects-gaps",
+       "m": "forgets-the-wet-layer"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Wiped brush, but the blue below was painted a minute ago and still shines",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "White rubbed over oil paint that is one hour old",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You scumble over acrylic that still feels cool and sticky",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Light strokes over a watercolor wash that still has puddles",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A dry brush dragged through a thick, soft ridge of fresh paint",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Yellow on a stiff brush, over green that comes off on your fingertip",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The surface has a skin, but below it the thick paint is soft. You scrub.",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You brush over poster paint while the paper is still dark with water",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A blotted brush goes back and forth over a wash that has just lost its puddles",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Loose circles of cream over brown that you painted during the same song",
+      "g": "m",
+      "e": {
+       "b": "expects-gaps",
+       "s": "expects-full-cover"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-to-change",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want gaps. The brush is wet and full, the paper rough and dry.",
+      "a": "the paint on the brush",
+      "no": {
+       "the roughness of the paper": "changes-the-wrong-thing",
+       "the size of the picture": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You wiped the brush well. The paper is as smooth as a plate. No gaps appear.",
+      "a": "bumps for the paint to catch on",
+      "no": {
+       "more water in the brush": "changes-the-wrong-thing",
+       "a stronger color": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A light veil over a dark wall turns muddy. The wall was painted five minutes before.",
+      "a": "The wall was still wet.",
+      "no": {
+       "The veil was too light in color.": "changes-the-wrong-thing",
+       "The brush was too stiff.": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your first pass looks good. You go over it six more times.",
+      "a": "They close a little with each pass.",
+      "no": {
+       "They grow a little wider with each pass.": "expects-gaps",
+       "They stay just as they were.": "expects-gaps"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One stroke starts solid and ends scratchy.",
+      "a": "The brush runs out of paint.",
+      "no": {
+       "The paper gets rougher at the end.": "changes-the-wrong-thing",
+       "The paint dries inside the paper.": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Plan: 1 paint the wall dark. 2 rub pale gray over it. 3 let it dry.",
+      "a": "Let it dry between steps 1 and 2.",
+      "no": {
+       "Rub the gray on before the dark.": "mixes-up-the-two",
+       "Add water to the gray in step 2.": "expects-gaps"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: “A wiped brush always leaves gaps.”",
+      "a": "a wiped brush pressed hard on smooth paper",
+      "no": {
+       "a wiped brush held lightly on rough paper": "expects-full-cover",
+       "a wiped brush skimming over canvas": "expects-full-cover"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: “The rougher the paper, the more gaps.”",
+      "a": "very rough paper and a dripping brush",
+      "no": {
+       "rough paper and a nearly dry brush": "expects-full-cover",
+       "smooth paper and a nearly dry brush": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Trial A: wiped brush, light hand. Trial B: full brush, heavy hand. A has more gaps.",
+      "a": "Paint or pressure matters. We cannot tell which.",
+      "no": {
+       "Only the pressure makes the gaps.": "changes-the-wrong-thing",
+       "Only the paint makes the gaps.": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want to know what pressure does.",
+      "a": "same paint, same paper, light and heavy hand",
+      "no": {
+       "little and much paint, same paper, light and heavy hand": "changes-the-wrong-thing",
+       "rough and smooth paper, same light hand": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Thin, dark, see-through paint is laid over a dry pale layer.",
+      "a": "No, a dark clear layer is a glaze.",
+      "no": {
+       "Yes, every second layer is a scumble.": "mixes-up-the-two",
+       "Yes, because the layer below is dry.": "mixes-up-the-two"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Separate scratchy lines of thick paint cross a dry sky.",
+      "a": "dry brush",
+      "no": {
+       "glaze": "mixes-up-the-two",
+       "wet-on-wet": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A thin, pale, cloudy layer is rubbed over a dry dark hill.",
+      "a": "scumble",
+      "no": {
+       "wash": "mixes-up-the-two",
+       "wet-on-wet": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "From three steps away you see one soft gray. Close up you see white specks on black.",
+      "a": "in the eye of the viewer",
+      "no": {
+       "in the wet paint": "forgets-the-wet-layer",
+       "inside the brush": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You own a pencil and a rough paper bag, no paint.",
+      "a": "rub lightly with the side of the lead",
+      "no": {
+       "press hard with the sharp point of the lead": "expects-gaps",
+       "wet the bag and draw on it": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Your scratchy grass looks good, but one spot has closed up. All is dry now.",
+      "a": "light strokes of the lower color",
+      "no": {
+       "more of the same grass color": "expects-gaps",
+       "a very wet brush of clean water": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An old brush has bent hairs that point everywhere.",
+      "a": "It works, but you steer it less.",
+      "no": {
+       "It is the only right brush for this.": "changes-the-wrong-thing",
+       "It cannot make any broken mark.": "expects-full-cover"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Paper 1: 40 of 100 small squares stay white. Paper 2: 10 of 100 stay white. Same brush, same hand.",
+      "a": "paper 1",
+      "no": {
+       "paper 2": "expects-full-cover",
+       "Both are equally rough.": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You wipe the brush, make a stroke, and it is still too solid.",
+      "a": "Wipe again and test on scrap paper.",
+      "no": {
+       "Press harder and go more slowly over the wall.": "expects-gaps",
+       "Dip the brush in water and go on.": "expects-gaps"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Painted light on waves: broken white strokes over dry blue.",
+      "a": "They split the white into glints.",
+      "no": {
+       "White paint gets stronger when it has many gaps.": "changes-the-wrong-thing",
+       "Blue paint dries faster under the gaps.": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You painted acrylic at 3:00. At 3:01 it looks dull at the rim and shiny in the middle.",
+      "a": "when the middle is dull and dry too",
+      "no": {
+       "as soon as the rim is dull and no longer shines": "forgets-the-wet-layer",
+       "at once, before the rim is dry": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You press lightly with a pencil on rough paper, then heavily on the same place.",
+      "a": "The heavy push flattens the bumps.",
+      "no": {
+       "The light tone fills the hollows.": "expects-full-cover",
+       "The light tone flattens the bumps.": "expects-full-cover"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone says: “My scumble hides the whole layer below. That is the aim.”",
+      "a": "A scumble lets the lower layer show.",
+      "no": {
+       "A scumble must be darker than the lower layer.": "mixes-up-the-two",
+       "A scumble needs a wet lower layer.": "forgets-the-wet-layer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want a stone wall: rough, with dark cracks showing. The dark layer is dry.",
+      "a": "light hand, trace of paint",
+      "no": {
+       "heavy hand, trace of paint": "expects-gaps",
+       "light hand, dripping brush": "expects-gaps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-white",
+   "can": "skip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "pressure",
+      "how": "press as lightly as you can on the first patch, a little more on the second, firmly on the third"
+     },
+     {
+      "v": "number of passes",
+      "how": "go over the first patch once, over the second three times, over the third eight times, always with the same light hand"
+     },
+     {
+      "v": "paper",
+      "how": "use three papers, such as a paper bag, copy paper and the back of a cereal box, always with the same light hand"
+     }
+    ]
+   },
+   "materials": "a soft pencil or a wax crayon, a pencil sharpener, rough paper such as drawing paper or a paper bag, a ruler",
+   "setup": "today you change one thing only: {v}",
+   "ask": "draw three squares, 1 inch (2.5 cm) wide | hold the pencil flat, so that the side of the lead rubs, and fill them: {how} | guess before you count: in which square will the most paper still show? | rule a grid of 4 by 4 small boxes over each square; count the boxes in which you can still see white specks | write the three numbers in a row; do they rise or fall? | say your rule in one sentence that begins with: The more ... | then draw a patch of old wall, bark or stone, and use your rule to keep the gaps where you want them",
+   "watch": [
+    {
+     "see": "all three numbers are 16",
+     "means": "the hand was light everywhere, or the paper is very rough",
+     "next": "make the third square much stronger, and count again"
+    },
+    {
+     "see": "all three numbers are 0",
+     "means": "the paper is too smooth, or the hand too heavy",
+     "next": "try a paper bag and hold the pencil at its far end"
+    },
+    {
+     "see": "the numbers jump up and down",
+     "means": "something else may have changed too, such as the angle of the pencil",
+     "next": "repeat one square and see if you get the same number"
+    },
+    {
+     "see": "the numbers follow your rule",
+     "means": "you can now plan the gaps",
+     "next": "use the lightest setting for one thing and the strongest for its shadow"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "a-light-veil-over-the-dark",
+   "can": "veil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a foggy hill",
+      "k": "the fog is thick below and thin above"
+     },
+     {
+      "p": "an old wall",
+      "k": "the paint has worn off at the corners"
+     },
+     {
+      "p": "light on moving water",
+      "k": "the lights lie in short flat strokes"
+     }
+    ]
+   },
+   "materials": "with paint: white and one dark color, stiff brush, paper towel, rough paper; without paint: a dark crayon or a pencil and a white or pale crayon, or pencil and eraser",
+   "setup": "your picture: {p}; {k}",
+   "ask": "fill a patch as big as your hand with the dark color and let it dry until it no longer feels cool; crayon and pencil need no waiting | wipe the brush on the paper towel until a stroke on scrap paper looks scratchy | rub the light color loosely over the dark; with crayon use the flat side; with pencil only, lift broken lights out with the edge of an eraser | stop after two passes, and lay the picture on the floor | look from close by and from five steps away: write one word for each | hold a sheet of paper with a hole as big as a coin over three places: does the dark show through in each? | make a second patch in which you do not stop: go on for ten passes; lay the two side by side and say what was lost",
+   "watch": [
+    {
+     "see": "no dark shows through the hole",
+     "means": "too much paint, too many passes or too much push",
+     "next": "make the next patch with half the paint"
+    },
+    {
+     "see": "the light color has turned into a middle color",
+     "means": "the dark was still wet",
+     "next": "wait until it is dry all through, then rub again"
+    },
+    {
+     "see": "from five steps the two colors look like one",
+     "means": "your eye mixes what it cannot part",
+     "next": "find the distance at which it happens"
+    },
+    {
+     "see": "you like the ten-pass patch better",
+     "means": "that is your choice as a painter",
+     "next": "say what each patch would be good for"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner"
+  }
+ ],
+ "left_out": {
+  "how a broken stroke should look in a finished picture": "a matter of taste; card",
+  "thick paint that stands up": "impasto-thick-paint-application",
+  "rubbing-in with a scribble pencil line, also called scumbling": "texture-rendering-through-mark-making"
+ },
+ "sources": [
+  "https://nationalgallery.org.uk/paintings/glossary/scumble",
+  "https://en.wikipedia.org/wiki/Drybrush",
+  "https://www.merriam-webster.com/dictionary/scumble (summary only)",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (from SAFETY-FACTS)"
+ ],
+ "lines": {
+  "stroke": "What will this stroke do?",
+  "stroke.b": "Little paint and light pressure reach only the bumps.",
+  "stroke.s": "Enough paint or enough push fills the hollows too.",
+  "stroke.m": "The layer below is still wet, so the brush moves it.",
+  "stroke.w1": "Hardly any paint is there, and it touches only the bumps.",
+  "stroke.w2": "The threads of the canvas catch the trace of paint, and the holes stay free.",
+  "stroke.w3": "A pencil follows the same rule: the bumps turn gray, the hollows stay white.",
+  "stroke.w4": "A light rub leaves a thin veil, and the dry blue shows through.",
+  "stroke.w5": "A flat, fast brush has no time to press paint into the hollows.",
+  "stroke.w6": "The scratchy test shows that the brush holds just a trace.",
+  "stroke.w7": "Old lumps work like rough paper: only their tops catch the yellow.",
+  "stroke.w8": "The wax rubs off on the high places only.",
+  "stroke.w9": "Two light passes touch the same bumps twice; deep hollows stay free.",
+  "stroke.w10": "One loose circle with a trace of paint cannot cover the brown.",
+  "stroke.w11": "Runny paint flows down into the hollows.",
+  "stroke.w12": "Pressure pushes the bristles down into the hollows.",
+  "stroke.w13": "Smooth paper has no hollows to skip, and there is plenty of paint.",
+  "stroke.w14": "Each pass from a new side reaches gaps that the last one left.",
+  "stroke.w15": "Hard scrubbing works the paint into every hole of the cloth.",
+  "stroke.w16": "Hard pressure flattens the bumps and fills the hollows with gray.",
+  "stroke.w17": "A full load each time brings more paint than the bumps can hold.",
+  "stroke.w18": "Squeezing sets the paint free, and it runs everywhere.",
+  "stroke.w19": "Every coat fills some of the gaps that were left.",
+  "stroke.w20": "Water carries the ink down into the hollows.",
+  "stroke.w21": "The shine says wet: the brush picks the blue up.",
+  "stroke.w22": "Oil paint stays wet for days, so the white mixes with it.",
+  "stroke.w23": "Sticky paint is not a dry layer yet: it tears and moves.",
+  "stroke.w24": "The brush lands in water and pushes the color about.",
+  "stroke.w25": "Fresh ridges give way, and the brush takes paint along.",
+  "stroke.w26": "Paint that comes off on a finger will come off on a brush.",
+  "stroke.w27": "Scrubbing breaks the thin skin and stirs the soft paint.",
+  "stroke.w28": "Dark, damp paper means that the paint has not set.",
+  "stroke.w29": "No puddles is not yet dry: the color still moves.",
+  "stroke.w30": "A few minutes are too short for most layers, so the brown comes along.",
+  "fix.i1": "What do you change first?",
+  "fix.i1.why": "The paper is rough already. The full brush floods it.",
+  "fix.i2": "What is missing?",
+  "fix.i2.why": "Gaps need high and low places. Smooth paper has none.",
+  "fix.i3": "What went wrong?",
+  "fix.i3.why": "On a wet layer the brush mixes both colors.",
+  "fix.i4": "What happens to the gaps?",
+  "fix.i4.why": "Every pass can reach a hollow that the last one missed.",
+  "fix.i5": "Why does it change on the way?",
+  "fix.i5.why": "The first part of the stroke takes most of the paint.",
+  "fix.i6": "Which repair makes the plan work?",
+  "fix.i6.why": "The lower layer has to be dry before anything is rubbed over it.",
+  "fix.i7": "Which case breaks this rule?",
+  "fix.i7.why": "Pressure and smooth paper can close the gaps in spite of the wiping.",
+  "fix.i8": "Which case breaks this rule?",
+  "fix.i8.why": "With enough runny paint even very rough paper fills up.",
+  "fix.i9": "What does this trial show?",
+  "fix.i9.why": "Two things changed at once. A fair test changes one.",
+  "fix.i10": "Which pair of strokes is a fair test?",
+  "fix.i10.why": "Only the hand may differ, or you cannot tell the cause.",
+  "fix.i11": "Is this a scumble?",
+  "fix.i11.why": "In a scumble the upper paint is thin, opaque and usually lighter. A glaze is clear and darkens.",
+  "fix.i12": "Which name fits best?",
+  "fix.i12.why": "Separate skips from a nearly dry brush are dry brush.",
+  "fix.i13": "Which name fits best?",
+  "fix.i13.why": "A light, loosely rubbed veil over a dry layer is a scumble.",
+  "fix.i14": "Where do the two mix?",
+  "fix.i14.why": "The specks stay separate on the paper. From far away the eye cannot part them.",
+  "fix.i15": "How can you study the same effect?",
+  "fix.i15.why": "The side of the lead rides over the bumps, just as a dry brush does.",
+  "fix.i16": "What can open that spot again?",
+  "fix.i16.why": "New specks of the lower color bring its look back. More green closes it further.",
+  "fix.i17": "What is true about it for dry brush?",
+  "fix.i17.why": "Some painters like the wild marks. A stiff, whole brush is easier to steer.",
+  "fix.i18": "Which paper is rougher, most likely?",
+  "fix.i18.why": "With equal paint and pressure, rougher paper keeps more hollows free.",
+  "fix.i19": "What is the next small step?",
+  "fix.i19.why": "A test on scrap costs nothing and tells how much paint is left.",
+  "fix.i20": "Why do the gaps help here?",
+  "fix.i20.why": "The blue gaps part the white strokes. The eye sees many small lights, not one white patch.",
+  "fix.i21": "When can you scumble over it?",
+  "fix.i21.why": "The slowest part decides. Shine means that there is still water.",
+  "fix.i22": "Which change can you not undo well?",
+  "fix.i22.why": "Paper that has been pressed flat stays flat, and the gaps are gone.",
+  "fix.i23": "What is wrong with this?",
+  "fix.i23.why": "If nothing shows through, it is simply a new coat.",
+  "fix.i24": "Which hand and brush fit?",
+  "fix.i24.why": "Only little paint and a light hand together keep the dark cracks open."
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "title": "Unit rates",
+ "intro": "You are learning to find how much of one thing goes with one of another, so that you can compare.",
+ "errors": {
+  "takes-the-other-rate": {
+   "means": "The number is right, but it answers another question.",
+   "next": "Ask which thing the rate is for one of."
+  },
+  "compares-totals-only": {
+   "means": "The packs differ in size, so totals do not compare.",
+   "next": "Find what one costs in each."
+  },
+  "forgets-to-change-the-unit": {
+   "means": "Both amounts need units that fit the question.",
+   "next": "Change the minutes, ounces or inches first."
+  },
+  "reads-the-comparison-backward": {
+   "means": "A low price is good, but a high speed is fast.",
+   "next": "Say in words what each number means."
+  },
+  "adds-the-rates-and-halves": {
+   "means": "Adding the two speeds, or taking their mean, misleads when the times differ.",
+   "next": "Divide the whole way by the whole time."
+  },
+  "takes-a-mean-for-every-moment": {
+   "means": "A mean rate spreads the way evenly over the time.",
+   "next": "Ask whether the car could have stopped once."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "for-one-item-or-hour": {
+   "title": "For one",
+   "about": "This checks that you can find a price or speed for one."
+  },
+  "for-one-in-a-table": {
+   "title": "One from a table",
+   "about": "This checks that you can find the unit rate from a table."
+  },
+  "which-one-and-which-rate": {
+   "title": "Which rate?",
+   "about": "This checks that you can choose and compare unit rates."
+  },
+  "two-offers": {
+   "title": "Two offers",
+   "materials": "paper, a pencil and a calculator if you like",
+   "setup": "Two made-up offers for {x}:\nA: {a}\nB: {b}",
+   "say": "1. Guess which is cheaper before you write.\n2. Find the price for one {u} in both: {p}.\n3. Now find how much you get for one dollar in both: {q}.\n4. Do both ways choose the same offer? Must they always? Why?\n5. Why might somebody still take the dearer one?\n6. Write a third offer with a price for one {u} between A and B.",
+   "watch": [
+    {
+     "see": "If your two ways choose different offers:",
+     "means": "In one of them a larger number was taken as better both times.",
+     "next": "A low price and a large amount for one dollar are good."
+    },
+    {
+     "see": "If your numbers have no units:",
+     "means": "Then nobody can say what they mean.",
+     "next": "Write “dollars for one” or “for one dollar” beside each."
+    },
+    {
+     "see": "If you choose the bigger pack without working it out:",
+     "means": "That is often right, but not always.",
+     "next": "Look at both offers with numbers."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rate.i1": "What is the price of one pound? Tap one. Then tap the check mark.",
+  "rate.i1.why": "Divide: 4.50 ÷ 3 = 1.50.",
+  "rate.i2": "How much do you get for one dollar? Tap one. Then tap the check mark.",
+  "rate.i2.why": "Now one dollar is the one, so take 3 ÷ 4.50.",
+  "rate.i3": "Which rate tells how far it goes on one gallon? Tap one. Then tap the check mark.",
+  "rate.i3.why": "Divide: 240 ÷ 8 = 30.",
+  "rate.i4": "Where is one bottle cheaper? Tap one. Then tap the check mark.",
+  "rate.i4.why": "In shop A one bottle is 90 cents, in shop B 85 cents.",
+  "rate.i5": "Where is one pound cheaper? Tap one. Then tap the check mark.",
+  "rate.i5.why": "In shop A a pound is 1.50 dollars, in shop B 1.60, though the pack is larger.",
+  "rate.i6": "Who runs faster? Tap one. Then tap the check mark.",
+  "rate.i6.why": "Both need 1.5 minutes for one lap.",
+  "rate.i7": "Who is faster? Tap one. Then tap the check mark.",
+  "rate.i7.why": "Less time for the same lap is faster.",
+  "rate.i8": "Which one runs faster? Tap one. Then tap the check mark.",
+  "rate.i8.why": "Tap A gives 4 liters a minute, and tap B gives 5.",
+  "rate.i9": "How far does it get in one hour at this pace? Tap one. Then tap the check mark.",
+  "rate.i9.why": "It crawls 2.5 inches a minute, and one hour has 60 minutes.",
+  "rate.i10": "What is its speed in kilometers per hour? Tap one. Then tap the check mark.",
+  "rate.i10.why": "Since 45 minutes are 3/4 of an hour, take 90 ÷ 3/4.",
+  "rate.i11": "What is your speed over both hours? Tap one. Then tap the check mark.",
+  "rate.i11.why": "You walk 4 miles in 2 hours.",
+  "rate.i12": "What is your mean speed? Tap one. Then tap the check mark.",
+  "rate.i12.why": "You go 120 miles in 2 + 1 = 3 hours.",
+  "rate.i13": "How much is that for one person? Tap one. Then tap the check mark.",
+  "rate.i13.why": "Divide: 300 ÷ 4 = 75.",
+  "rate.i14": "One person needs 75 grams of pasta. How much do 7 people need? Tap one. Then tap the check mark.",
+  "rate.i14.why": "Multiply: 7 × 75 = 525.",
+  "rate.i15": "How long does it need for 120 pages? Tap one. Then tap the check mark.",
+  "rate.i15.why": "It prints 15 pages a minute, and 120 ÷ 15 = 8.",
+  "rate.i16": "What does it cost? Tap one. Then tap the check mark.",
+  "rate.i16.why": "Multiply: 12 × 0.25 = 3.",
+  "rate.i17": "Which one is cheaper? Tap one. Then tap the check mark.",
+  "rate.i17.why": "Offer B is 16 × 8 = 128 cents, or 1.28 dollars per pound.",
+  "rate.i18": "What is missing? Tap one. Then tap the check mark.",
+  "rate.i18.why": "On its own, 50 could be hours, miles or dollars.",
+  "rate.i19": "What did he find? Tap one. Then tap the check mark.",
+  "rate.i19.why": "The amount you divide by becomes the one.",
+  "rate.i20": "Which rate helps you at once? Tap one. Then tap the check mark.",
+  "rate.i20.why": "Ten times the oranges for one dollar gives the answer.",
+  "rate.i21": "What is the way in one hour? Tap one. Then tap the check mark.",
+  "rate.i21.why": "Divide 12 by 4 to get 3, and the line also passes (1, 3).",
+  "rate.i22": "What is y for x = 1? Tap one. Then tap the check mark.",
+  "rate.i22.why": "Each row gives 15: 30 ÷ 2, 75 ÷ 5 and 135 ÷ 9.",
+  "rate.i23": "What do you know for certain? Tap one. Then tap the check mark.",
+  "rate.i23.why": "It may have stopped and then gone faster.",
+  "rate.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rate.i24.why": "The number 0.67 is pens for one dollar, and one pen costs 1.50.",
+  "rate.i25": "Which statement can be true for the same apples? Tap one. Then tap the check mark.",
+  "rate.i25.why": "The two rates must multiply to 1, as 2 × 1/2 does.",
+  "rate.i26": "How much does it fill in one hour? Tap one. Then tap the check mark.",
+  "rate.i26.why": "Two half hours make 2 × 3/4.",
+  "rate.i27": "Which one is sweeter? Tap one. Then tap the check mark.",
+  "rate.i27.why": "The rates are 1.5 and 1.8 spoons for one cup.",
+  "rate.i28": "Where do people live closer together? Tap one. Then tap the check mark.",
+  "rate.i28.why": "Town A has 3,000 people per square mile, town B 2,000.",
+  "rate.i29": "Who types more words? Tap one. Then tap the check mark.",
+  "rate.i29.why": "Ali types 6 × 40 = 240 words, and Bea types 8 × 35 = 280.",
+  "rate.i30": "In which offer is one cup cheaper? Tap one. Then tap the check mark.",
+  "rate.i30.why": "One cup costs 80 cents in offer A and 75 cents in offer B."
+ },
+ "words": {
+  "x: 2, 5, 9 hours\ny: 30, 75, 135 dollars": "x, hours: 2, 5, 9\ny, dollars: 30, 75, 135"
+ }
+}

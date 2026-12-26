@@ -1,0 +1,122 @@
+{
+ "title": "Your own people and everybody else",
+ "intro": "You are learning when you may do more for people close to you, and when everybody must count the same.",
+ "errors": {
+  "tie-for-self-interest": {
+   "means": "Care for your own people and care for yourself can look alike.",
+   "next": "Ask: who gains by it, the speaker or the friend?"
+  },
+  "near-for-everyone": {
+   "means": "You may be looking only at whether help is given, not at the reason.",
+   "next": "Cross out “my”. Does the reason still work?"
+  },
+  "misses-the-second-step": {
+   "means": "A view with two steps can sound like a view with one.",
+   "next": "Ask: does the speaker allow special care? If so, is it because of the tie, or because it is good for everybody?"
+  },
+  "takes-one-side-for-the-other": {
+   "means": "One side may sound warmer, and that can pull the choice.",
+   "next": "Ask: does closeness count as a reason here?"
+  },
+  "gain-for-reason": {
+   "means": "A reason that holds for anybody and a reason of one’s own gain can ask for the same act.",
+   "next": "Ask: would the reason still stand if the speaker got nothing out of it?"
+  }
+ },
+ "tasks": {
+  "what-kind-of-reason": {
+   "title": "What kind of reason?",
+   "about": "This checks whether you can tell an impartial reason, a reason from a tie and self-interest apart."
+  },
+  "which-voice-in-the-debate": {
+   "title": "Which voice?",
+   "about": "This checks whether you can tell which of three views is speaking."
+  },
+  "hat-off-hat-on": {
+   "title": "Two roles, one person",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One person, two moments:\n{m}",
+   "say": "For each moment, say whether closeness may count, and why.\nName the person’s role in each moment.\nWho would be wronged if closeness counted? Who would be wronged if it did not?\nSome thoughts:\n{x}\nThen find a third moment that is hard to decide, and say what makes it hard.",
+   "watch": [
+    {
+     "see": "If you say no to closeness in both moments:",
+     "means": "Then a father may not cook for his own child first.",
+     "next": "Ask whether anybody is cheated by it."
+    },
+    {
+     "see": "If you say yes to closeness in both moments:",
+     "means": "One of them also touches people outside the family.",
+     "next": "Let a parent of another child speak."
+    },
+    {
+     "see": "If you found that it depends on whose money or time it is:",
+     "means": "That is a useful test.",
+     "next": "Try it on your third moment."
+    },
+    {
+     "see": "If your third moment is still open:",
+     "means": "A hard case should stay open for a while.",
+     "next": "Write what each side would need to know."
+    }
+   ],
+   "values": {
+    "On Saturday Mr. Adu is the referee in his daughter's match. In the evening he cooks her favorite dish.": "On Saturday Mr. Adu is the referee in his daughter’s match. In the evening he cooks her favorite dish.",
+    "Ms. Lind grades thirty essays, one by her niece. On Sunday she helps the niece with a poem.": "Ms. Lind grades thirty essays, one by her niece. On Sunday she helps the niece with a poem.",
+    "Kofi hands out the club's ten free tickets. He also has one ticket of his own to give away.": "Kofi hands out the club’s ten free tickets. He also has one ticket of his own to give away.",
+    "A mayor decides which street is repaired first. At noon she shovels the snow in front of her neighbor's door.": "A mayor decides which street is repaired first. At noon she shovels the snow in front of her neighbor’s door.",
+    "as a referee he owes both teams the same eye; as a father he may cook for one": "As a referee he owes both teams the same eye. As a father he may cook for one.",
+    "grades: the others would be cheated; Sunday: nobody loses; hard: may she help with the next essay?": "With the grades, the others would be cheated. On Sunday nobody loses. A hard question: may she help with the next essay?",
+    "the ten belong to the club; the one is his": "The ten tickets belong to the club, and the one is his.",
+    "the street money is everybody's; the shovel and the noon hour are hers": "The street money is everybody’s. The shovel and the noon hour are hers."
+   }
+  },
+  "mozi-and-mencius": {
+   "title": "Mozi and Mencius",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "In old China, the followers of Mozi said to care for all alike. Mencius said that care rightly begins with family and reaches outward. Today’s case:\n{c}",
+   "say": "Speak first for Mozi’s side, then for Mencius, four sentences each, as if each view were yours.\nSome thoughts:\n{x}\nLet each side ask the other one question, and write the best answer to each.\nWith a partner, change sides after the first round.",
+   "watch": [
+    {
+     "see": "If one side sounds heartless:",
+     "means": "Its holders would not know themselves in it.",
+     "next": "Begin with what that side is worried about."
+    },
+    {
+     "see": "If you are looking for the winner:",
+     "means": "The task is to make both sides strong.",
+     "next": "Mark the best sentence of each side."
+    },
+    {
+     "see": "If both sides want to help the stranger in some way:",
+     "means": "Mencius wants care to reach outward too.",
+     "next": "Say where they still differ: in the order or in the weight."
+    },
+    {
+     "see": "If you thought of a middle way:",
+     "means": "Many thinkers have looked for one.",
+     "next": "Say whether its ground is the tie or the good of all."
+    }
+   ],
+   "values": {
+    "You have one free Saturday. A cousin wants help with a move, and a shelter far away needs hands.": "You have one free Saturday. A cousin wants help with a move, and a shelter far away needs hands.",
+    "Two families are flooded, your friend's and one that you do not know. You have one pump.": "Two families are flooded, your friend’s and one that you do not know. You have one pump.",
+    "A village has little rice. The headman's own brother asks for a second bowl.": "A village has little rice. The headman’s own brother asks for a second bowl.",
+    "You won a hundred dollars and want to give it away: to the club you grew up in, or to people in another country who have much less.": "You won a hundred dollars and want to give it away: to the club you grew up in, or to people in another country who have much less.",
+    "Mozi's side: where is the need greater? Mencius: if you do not learn to care here, where will you learn it?": "Mozi’s side: where is the need greater? Mencius: if you do not learn to care here, where will you learn it?",
+    "Mozi's side: look at the water, not at the name; Mencius: your friend counts on you, and the others have friends too": "Mozi’s side: look at the water, not at the name. Mencius: your friend counts on you, and the others have friends too.",
+    "Mozi's side: this is how quarrels begin; Mencius: he may love his brother more, and still he has a duty to the whole village": "Mozi’s side: this is how quarrels begin. Mencius: he may love his brother more, and he still has a duty to the whole village.",
+    "Mozi's side: the same money does more there; Mencius: thankfulness to those who raised you is no small thing": "Mozi’s side: the same money does more there. Mencius: thanks to those who raised you is no small thing."
+   }
+  }
+ },
+ "lines": {
+  "reason": "What kind of reason is this? Tap one. Then tap the check mark.",
+  "reason.i": "The reason would hold for anybody, near or far.",
+  "reason.p": "The reason comes from who the other person is to the speaker, or from a promise.",
+  "reason.s": "The reason is what the speaker gets out of it.",
+  "voice": "Which view speaks? Tap one. Then tap the check mark.",
+  "voice.i": "For this view, closeness is no reason at all.",
+  "voice.p": "For this view, the tie itself gives the reason.",
+  "voice.b": "For this view, special care is allowed because it is good for everybody."
+ }
+}

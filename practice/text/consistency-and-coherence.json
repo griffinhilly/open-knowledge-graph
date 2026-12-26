@@ -1,0 +1,149 @@
+{
+ "title": "Consistency and coherence",
+ "intro": "You are learning to give the same job the same look and name, and to make all the parts serve one aim.",
+ "errors": {
+  "two-looks-for-one-job": {
+   "means": "Each one looks fine on its own, so the two can slip past.",
+   "next": "List what each thing does, then what it looks like."
+  },
+  "one-look-for-two-jobs": {
+   "means": "Sameness can feel tidy even when the jobs differ.",
+   "next": "Picture pressing each one and say what happens."
+  },
+  "same-means-identical": {
+   "means": "You may take “consistent” to mean equal in every way.",
+   "next": "Ask: do they do the same job?"
+  },
+  "inside-for-outside": {
+   "means": "Rules inside one product and habits from outside are both called consistency.",
+   "next": "Ask where the user learned it: here or elsewhere."
+  },
+  "even-means-coherent": {
+   "means": "An even look is what one sees first.",
+   "next": "Finish the sentence: all of this is there so that ..."
+  }
+ },
+ "tasks": {
+  "same-job-same-look": {
+   "title": "Does it hold?",
+   "about": "This checks that you can tell when one job has two looks, or one look has two jobs."
+  },
+  "keep-it-or-change-it": {
+   "title": "Keep it or change it?",
+   "about": "This checks that you can judge what a difference or a sameness does to a user."
+  },
+  "list-of-names-and-looks": {
+   "title": "A list of names and looks",
+   "materials": "pencil and paper",
+   "setup": "Thing to check: {x}.\nJobs to look for: {j}.",
+   "say": "Make a table with three columns: job, name used and look. Fill in at least ten rows. Mark A where one job has two names or looks. Mark B where one look has two jobs.\nFor each mark, ask: could a stranger go wrong, and how? Mend the two worst and write the rule in one line. Read your table aloud. Do the names alone tell a listener enough?",
+   "watch": [
+    {
+     "see": "If you found no break:",
+     "means": "The set may be small, or you compared only the looks.",
+     "next": "Add the names, and include a part somebody else made."
+    },
+    {
+     "see": "If you marked everything that differs:",
+     "means": "A difference for a different job is fine.",
+     "next": "Ask of each pair: is it the same job?"
+    },
+    {
+     "see": "If your rule is three sentences long:",
+     "means": "Nobody will follow it.",
+     "next": "Start it with “Same job, same ...” and keep it short."
+    }
+   ],
+   "safety": "Signs in a building: look from places where you are allowed to be; touch no switches."
+  },
+  "one-sentence-above-it-all": {
+   "title": "One sentence above it all",
+   "materials": "pencil and paper",
+   "setup": "Set: {x}.\nAim: {a}.",
+   "say": "Sketch the parts in ten minutes. Give them two things in common that help the aim, not only the look. Hold each word and drawing against the aim. Does it help? Cross out what does not.\nSwap with a partner, or wait a day, and guess the aim from the parts alone. What would make the set look even but be useless?",
+   "watch": [
+    {
+     "see": "If all your parts have the same frame and nothing else in common:",
+     "means": "They look even, but no aim shows.",
+     "next": "Find which word or picture tells what the set is for."
+    },
+    {
+     "see": "If you crossed out nothing:",
+     "means": "The set may be lean, or parting with things is hard.",
+     "next": "Ask of each part: who would miss it?"
+    },
+    {
+     "see": "When the guess is far from the aim:",
+     "means": "The parts tell another story.",
+     "next": "Ask which part gave that idea."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "Same job, same look: does it hold? Tap one. Then tap the check mark.",
+  "job.a": "The same thing is done or meant, but it looks or is called different from place to place.",
+  "job.b": "Two different things look or are called the same, so one cannot tell what will happen.",
+  "job.k": "What does the same looks the same, and a difference in look stands for a difference in job.",
+  "keep.i1": "What would you change? Tap one. Then tap the check mark.",
+  "keep.i1.why": "A step that cannot be undone should look different, and that same difference should hold on every screen.",
+  "keep.i2": "What kind of trouble does that make? Tap one. Then tap the check mark.",
+  "keep.i2.why": "Inside, all her underlines may mean the same; visitors bring another meaning with them.",
+  "keep.i3": "What kind of trouble is that? Tap one. Then tap the check mark.",
+  "keep.i3.why": "Users learned the place here, on five screens, and the sixth breaks it.",
+  "keep.i4": "What is missing? Tap one. Then tap the check mark.",
+  "keep.i4.why": "It is consistent but not coherent: the parts match and serve nothing in common.",
+  "keep.i5": "Is that a fault? Tap one. Then tap the check mark.",
+  "keep.i5.why": "Consistent need not mean identical; each name fits its place.",
+  "keep.i6": "What do you think of the exception? Tap one. Then tap the check mark.",
+  "keep.i6.why": "The aim is to help the reader; a joke would work against it here.",
+  "keep.i7": "What can happen to a user? Tap one. Then tap the check mark.",
+  "keep.i7.why": "The user trusts what the bin meant in the first half.",
+  "keep.i8": "Is the Arabic version inconsistent? Tap one. Then tap the check mark.",
+  "keep.i8.why": "Where text runs from right to left, back is to the right; the job counts, not the drawing.",
+  "keep.i9": "What does a user who mixes up red and green get? Tap one. Then tap the check mark.",
+  "keep.i9.why": "The rule is consistent, but it is told by color only; add a word or a sign.",
+  "keep.i10": "What would a visitor who is learning English gain from one name? Tap one. Then tap the check mark.",
+  "keep.i10.why": "Three names look like three places.",
+  "keep.i11": "Which example shows that this is wrong? Tap one. Then tap the check mark.",
+  "keep.i11.why": "A change made everywhere at once keeps the rule; one new sign among forty breaks it.",
+  "keep.i12": "Does it matter? Tap one. Then tap the check mark.",
+  "keep.i12.why": "Nobody has to carry a habit from one paper to the next in the same minute; one form would still save questions.",
+  "keep.i13": "What does it save its visitors? Tap one. Then tap the check mark.",
+  "keep.i13.why": "They bring the habit from elsewhere; that is external consistency.",
+  "keep.i14": "What may readers look for in vain? Tap one. Then tap the check mark.",
+  "keep.i14.why": "A difference in look promises a difference in job; here there is none.",
+  "keep.i15": "What must be done? Tap one. Then tap the check mark.",
+  "keep.i15.why": "One word has two values; the reader cannot see it.",
+  "keep.i16": "What is the smallest repair? Tap one. Then tap the check mark.",
+  "keep.i16.why": "Five looks for one job; one is enough.",
+  "keep.i17": "What would you change? Tap one. Then tap the check mark.",
+  "keep.i17.why": "Same sign, two jobs; a thumb or a word for the second would do.",
+  "keep.i18": "Which part does not serve this aim? Tap one. Then tap the check mark.",
+  "keep.i18.why": "The posters may be nice, but they do not help anybody to find the way; the aim lets you decide.",
+  "keep.i19": "What did A lose? Tap one. Then tap the check mark.",
+  "keep.i19.why": "The new app is even in itself, but not with what A knew; so change rarely and with a reason.",
+  "keep.i20": "Which question comes first? Tap one. Then tap the check mark.",
+  "keep.i20.why": "If it means nothing, make them alike; the difference only makes readers wonder.",
+  "keep.i21": "Who will be misled? Tap one. Then tap the check mark.",
+  "keep.i21.why": "One look, two jobs; the line itself does not say which.",
+  "keep.i22": "What would you ask him? Tap one. Then tap the check mark.",
+  "keep.i22.why": "Looking alike is consistency; coherence needs a common aim.",
+  "keep.i23": "How do you find such cases? Tap one. Then tap the check mark.",
+  "keep.i23.why": "Side by side in one list, three names for one thing are easy to see.",
+  "keep.i24": "What will happen again and again? Tap one. Then tap the check mark.",
+  "keep.i24.why": "The first pair teaches “up is above”; the second breaks it.",
+  "keep.i25": "What should be changed? Tap one. Then tap the check mark.",
+  "keep.i25.why": "One look has two jobs, so a player cannot tell what red will bring.",
+  "keep.i26": "What can happen now? Tap one. Then tap the check mark.",
+  "keep.i26.why": "The same dot now has two jobs, and it does not say which one is meant.",
+  "keep.i27": "Which part breaks the rule? Tap one. Then tap the check mark.",
+  "keep.i27.why": "Saving has two names. The links are alike, and they do the same kind of job.",
+  "keep.i28": "What kind of trouble is that? Tap one. Then tap the check mark.",
+  "keep.i28.why": "Inside, the rule holds. But people have learned elsewhere that a cloud stands for other things.",
+  "keep.i29": "Which change keeps them consistent? Tap one. Then tap the check mark.",
+  "keep.i29.why": "If all nine change in the same way, the same job still has the same look.",
+  "keep.i30": "Which part hurts the coherence? Tap one. Then tap the check mark.",
+  "keep.i30.why": "The quiz does not help anybody to find the way. A matching frame does not give it a job."
+ }
+}

@@ -1,0 +1,764 @@
+{
+ "topic": "depth-and-spatial-illusion",
+ "learner": "self",
+ "understand": {
+  "cues": "cues to depth in a flat picture: overlap, size, place against the horizon, detail, air (paler, less contrast), converging lines, light and shadow",
+  "agree": "cues can agree or quarrel; when they agree, viewers tend to read the depth faster and in the same way; when they quarrel, the picture can look strange, which may be the plan",
+  "strength": "overlap tells the order and nothing about how far; size tells only if you know or assume the real size",
+  "others": "pictures can order space in other ways: a scroll is seen piece by piece, with a viewpoint that moves; Persian miniatures put distant figures higher, often with little change of size and with even light; Egyptian painters used size for rank",
+  "choice": "flatness can be a goal; deep is not better than flat"
+ },
+ "can": {
+  "agree": {
+   "claim": "explain",
+   "does": "compares the cues in one picture"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "reads how a picture orders space and judges claims about it fairly"
+  },
+  "quarrel": {
+   "claim": "produce",
+   "does": "builds depth from three cues, then sets one against them"
+  },
+  "systems": {
+   "claim": "transfer",
+   "does": "draws one place in two systems and says what each can tell"
+  }
+ },
+ "errors": {
+  "overlooks-a-quarrel": {
+   "looks": "misses that two cues say different things",
+   "suggests": "may stop at the first cue",
+   "next": "ask each cue alone: who is nearer? then compare"
+  },
+  "sees-a-quarrel-that-is-none": {
+   "looks": "finds a conflict where the cues agree or do not speak",
+   "suggests": "may count every difference as a cue",
+   "next": "ask: which rule links this difference with distance?"
+  },
+  "finds-depth-in-any-difference": {
+   "looks": "takes a difference in color or form for a cue",
+   "suggests": "may think that unlike means far",
+   "next": "check the list of cues: is it on it?"
+  },
+  "measures-all-with-one-rule": {
+   "looks": "calls a picture wrong because it has no vanishing point",
+   "suggests": "may take one tradition as the measure",
+   "next": "ask what this picture wants to tell, and whether it does"
+  },
+  "mixes-the-systems": {
+   "looks": "mixes what size, height or view means in different traditions",
+   "suggests": "may carry a rule from one tradition into another",
+   "next": "name the tradition first, then its rule"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-the-clues-agree",
+   "can": "agree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "agree",
+    "groups": {
+     "a": "yes, all clues agree",
+     "q": "no, two clues quarrel",
+     "n": "there is no clue to distance"
+    },
+    "items": [
+     {
+      "t": "One tree covers part of another tree of the same kind and is drawn larger.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "Of two equal cars, the smaller one stands higher on the road, below the horizon.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The near hill is dark green; the hill that it covers is pale and bluish.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "Of two equal fence posts, the lower one is longer and shows the grain of its wood.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "A cow hides the legs of a second cow, which is smaller.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The road is wide at the bottom and narrow at the top, and the cars at the top are small.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The front row of sunflowers shows every petal and covers the next row, which is only dots.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "Of two equal boats, the small one is pale and lies just under the horizon.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The big lantern hides part of a small one of the same make.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The nearer house shows its bricks; the house behind it is smaller, and its wall is one plain tone.",
+      "g": "a",
+      "e": {
+       "q": "sees-a-quarrel-that-is-none",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The small sheep covers part of the big sheep; both are fully grown.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Of two equal cars, the larger one stands higher on the road, near the horizon.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The far mountain is painted darker and with sharper detail than the near one, which covers it.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The post at the bottom edge is the shortest, though all posts are said to be equal.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The pale, hazy house covers part of the dark, sharp one.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The road gets wider toward the horizon, while the people on it get smaller.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "Of two equal boats, the one near the horizon hides part of the one at the lower edge.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The last tree of an even row is the largest, and it stands highest on the page.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "The front tile is drawn smaller than the tiles behind it, and all tiles are equal.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "A figure stands lower on the ground than her twin and is only half as tall.",
+      "g": "q",
+      "e": {
+       "a": "overlooks-a-quarrel",
+       "n": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "t": "One flag is red, the other is blue; same size, same height, side by side.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Two jars of equal height stand side by side; one is round, one is square.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "One of two equal doors is open.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Two cats of equal size sit at the same height, not touching; one looks left.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "One of two equal hats has a feather.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Two equal shirts hang side by side, one with stripes.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Two equal cups stand at the same height; a name is written on one.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Of two equal lamps side by side, one is switched on.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "Two equal birds sit on one wire, a foot apart, facing each other.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     },
+     {
+      "t": "One of two equal chairs, side by side, is painted green.",
+      "g": "n",
+      "e": {
+       "a": "finds-depth-in-any-difference",
+       "q": "sees-a-quarrel-that-is-none"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "other-ways-to-order-space",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "a": "how far apart the two are",
+      "no": {
+       "which of the two is nearer": "overlooks-a-quarrel",
+       "that both are in one picture": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A Persian miniature shows people farther away higher up, with little change in size and with even light.",
+      "a": "Without a vanishing point no picture can show near and far.",
+      "no": {
+       "Many pictures that show near and far use one vanishing point for it.": "mixes-the-systems",
+       "Some pictures show near and far by height.": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "their place higher in the picture",
+      "no": {
+       "their shadows, which are darker and longer": "mixes-the-systems",
+       "their smaller size": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "rank",
+      "no": {
+       "distance": "mixes-the-systems",
+       "age": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "piece by piece, from right to left",
+      "no": {
+       "all at once, from the other side of the room": "mixes-the-systems",
+       "from the middle to both ends": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "The viewer’s place keeps moving.",
+      "no": {
+       "Paper cannot show straight lines.": "measures-all-with-one-rule",
+       "Its painters did not look at nature.": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "seeing the peak and the valley floor as if you walked there",
+      "no": {
+       "seeing exactly what a camera sees": "measures-all-with-one-rule",
+       "seeing nothing but the nearest rock": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“This picture is from the 14th century, so the painter could not do depth yet.”",
+      "a": "First ask what the picture was made to show.",
+      "no": {
+       "Right, for pictures get better with time.": "measures-all-with-one-rule",
+       "Right, for depth is the aim of all painting.": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "The picture looks flat.",
+      "no": {
+       "The picture looks very deep.": "overlooks-a-quarrel",
+       "The picture looks dark.": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A street in the picture has small, pale houses far back.",
+      "a": "painting the far houses as dark and sharp as the near ones",
+      "no": {
+       "making the far houses a little smaller than the near houses are": "overlooks-a-quarrel",
+       "letting the near houses cover more of the far ones": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "overlap, since real sizes may differ",
+      "no": {
+       "size, since big things are always near": "overlooks-a-quarrel",
+       "neither, since pictures have no order": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "the one just over the horizon",
+      "no": {
+       "the one high up": "mixes-the-systems",
+       "both alike": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "Near and far trees have the same detail.",
+      "no": {
+       "The picture would be better with some haze.": "measures-all-with-one-rule",
+       "Deep pictures are more beautiful.": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "Near things would look more important.",
+      "no": {
+       "Posters are flat, so they cannot show depth.": "measures-all-with-one-rule",
+       "Depth needs a vanishing point.": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "a story with a giant mouse",
+      "no": {
+       "a man who is very far away": "overlooks-a-quarrel",
+       "a mouse that is very far away": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A row of equal lamps gets smaller and paler and rises toward the horizon. No lamp hides another.",
+      "a": "overlap",
+      "no": {
+       "size": "overlooks-a-quarrel",
+       "air": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A big dark rock covers part of a smaller dark rock of the same kind, on level ground.",
+      "a": "air",
+      "no": {
+       "overlap": "overlooks-a-quarrel",
+       "size": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "Paleness depends on the air as well as on distance.",
+      "no": {
+       "Paleness has nothing to do with distance.": "finds-depth-in-any-difference",
+       "The barn is as far away as the hill.": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The red ball is in front, since warm colors always come forward.”",
+      "a": "always: many pictures show red things far back.",
+      "no": {
+       "ball: balls are always in front.": "finds-depth-in-any-difference",
+       "front: pictures have no front.": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "the full shape of the pool",
+      "no": {
+       "how the garden looks from the gate": "mixes-the-systems",
+       "which tree hides another": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "How does this picture show who or what matters?",
+      "no": {
+       "Where did the painter go wrong with the vanishing point?": "measures-all-with-one-rule",
+       "Why are the far people not smaller?": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "how many trees stand on each side",
+      "no": {
+       "how the pool looks from a bench": "mixes-the-systems",
+       "how far the painter stood from it": "measures-all-with-one-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "that it has a square top and four legs",
+      "no": {
+       "how far away the table stands from you": "mixes-the-systems",
+       "how the light falls on the table top": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“In this Egyptian picture the king is nearest, for he is the largest.”",
+      "a": "Size may show rank here, not distance.",
+      "no": {
+       "The largest person is always the farthest.": "mixes-the-systems",
+       "Egyptian pictures show everybody in one size.": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "near and far, from size, air and place",
+      "no": {
+       "nothing, since the road must get narrow": "measures-all-with-one-rule",
+       "only that the far houses are older": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "a near branch that covers part of a far hill",
+      "no": {
+       "a brighter frame around the whole picture": "finds-depth-in-any-difference",
+       "the same sharp detail in near and far trees": "overlooks-a-quarrel"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "Let A hide a part of B.",
+      "no": {
+       "Give A a bright red label.": "finds-depth-in-any-difference",
+       "Leave a wider gap between them.": "finds-depth-in-any-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "Near things would hide things behind them.",
+      "no": {
+       "Maps have to be printed without any color.": "finds-depth-in-any-difference",
+       "A low viewpoint can never show near and far.": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "The picture tells the steps of a journey.",
+      "no": {
+       "The painter could not choose one place.": "measures-all-with-one-rule",
+       "The three figures show three distances.": "mixes-the-systems"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "The near hill has paler rock.",
+      "no": {
+       "The pale hill must be farther away.": "overlooks-a-quarrel",
+       "The dark hill stands in front of it.": "overlooks-a-quarrel"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-clues-then-a-quarrel",
+   "can": "quarrel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "a road with lamps"
+     },
+     {
+      "v": "a lake with boats"
+     },
+     {
+      "v": "a field with tents"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw four equal frames, as wide as your hand. the subject: {v}, always three equal things",
+   "ask": "frame one: only overlap | frame two: only size | frame three: overlap, size and place agree | frame four: as in three, but turn one cue around | ask a viewer, or yourself after a day: which thing is nearest in each? | where did the answer come fast, where slowly? | write one line about a story or poster in which frame four would be just right",
+   "watch": [
+    {
+     "see": "frame two says nothing to the viewer",
+     "means": "size alone may be read as small things, not far things",
+     "next": "say that all three are equal, and ask again"
+    },
+    {
+     "see": "in frame four nobody notices anything",
+     "means": "one strong cue can win",
+     "next": "let the quarrel sit at the biggest thing"
+    },
+    {
+     "see": "says that frame four is ruined",
+     "means": "it is strange, and strange can be the plan",
+     "next": "think of a dream or a riddle picture"
+    },
+    {
+     "see": "overlap in frame one shows no distance",
+     "means": "right: it gives only the order",
+     "next": "write that beside the frame"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-garden-two-systems",
+   "can": "systems",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a room with a table, a rug and three people"
+     },
+     {
+      "s": "a garden with a pool, four trees and a bench"
+     },
+     {
+      "s": "a market with two stalls and five people"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "the place: {s}",
+   "ask": "picture one: from one standing point, as a camera would | picture two: each thing from its clearest side, with the most important person largest or in the middle, and distant people higher | list for each picture two things that it tells better | now argue for the one you like less, in three sentences, so that its friends would agree | last: which of the two would you choose for a map, for a memory, for a story?",
+   "watch": [
+    {
+     "see": "the second one looks childish to you",
+     "means": "you may be measuring it with the rule of the first",
+     "next": "ask only: what can I learn from it?"
+    },
+    {
+     "see": "both have small people at the back",
+     "means": "the camera habit is strong",
+     "next": "give the back people the same size and move them up"
+    },
+    {
+     "see": "the list says only prettier or better",
+     "means": "that is taste",
+     "next": "write facts: all seats can be counted, the pool has five sides"
+    },
+    {
+     "see": "the argument makes fun of the picture",
+     "means": "then its friends would not sign it",
+     "next": "begin with: this way lets you see"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "each cue for itself": "spatial-recession-and-perspective-intro",
+  "layers on a screen": "depth-and-spatial-illusion-2d",
+  "how to construct lines": "perspective pages",
+  "which picture is the deeper or better one": "not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception",
+  "https://en.wikipedia.org/wiki/Aerial_perspective",
+  "https://en.wikipedia.org/wiki/Persian_miniature",
+  "https://en.wikipedia.org/wiki/Guo_Xi",
+  "https://en.wikipedia.org/wiki/Handscroll",
+  "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt"
+ ],
+ "lines": {
+  "agree": "two things in one picture on level ground. do the clues agree about which one is nearer?",
+  "agree.a": "every clue that speaks here points to the same thing",
+  "agree.q": "one clue says one thing is nearer, another clue says the opposite",
+  "agree.n": "the difference named here has no rule that links it with distance",
+  "agree.w1": "overlap puts the small one in front, size puts the big one nearer",
+  "agree.w2": "overlap puts the pale house in front, air puts it far away",
+  "order.i1": "an overlap shows that a fence stands in front of a barn. what does it not show?",
+  "order.i1.why": "covering gives an order; the barn may be one foot or one mile behind the fence",
+  "order.i2": "which claim can be broken by one example?",
+  "order.i2.why": "the miniature shows near and far by height, without a vanishing point; one such picture is enough",
+  "order.i3": "in many Persian miniatures the people at the top are nearly as large as those at the bottom. what tells you that they are farther away?",
+  "order.i3.why": "distance is shown by height; the light is even, without cast shadows",
+  "order.i4": "in an old Egyptian wall painting the owner is three times as tall as the workers. what does the size tell?",
+  "order.i4.why": "size shows importance here; the workers are not farther away",
+  "order.i5": "a Chinese handscroll is several yards long. how was it meant to be seen?",
+  "order.i5.why": "it is unrolled in sections, so the view moves along with the hands",
+  "order.i6": "A Chinese handscroll is several yards long. Why would one single vanishing point fit it badly?",
+  "order.i6.why": "a vanishing point belongs to one fixed eye; the scroll takes the viewer along the way",
+  "order.i7": "the painter Guo Xi, who worked in China in the 11th century, painted mountains from several viewpoints in one picture. what does this allow?",
+  "order.i7.why": "several viewpoints join what no single eye could see at once",
+  "order.i8": "which reply is fair?",
+  "order.i8.why": "a picture without a vanishing point may serve another goal, such as rank, story or a view of many places",
+  "order.i9": "a painter gives all things sharp edges, one brightness and no overlap. what is the likely effect?",
+  "order.i9.why": "three cues to depth are missing; whether that is wanted is up to the painter",
+  "order.i10": "which change makes the space look shallower?",
+  "order.i10.why": "the air cue then no longer says far; the other two changes speak for depth",
+  "order.i11": "size speaks for A being nearer, overlap for B. on which cue can you rely more, and why?",
+  "order.i11.why": "a big thing may stand far away, but what covers another solid thing is in front of it",
+  "order.i12": "a picture shows a cloud above and a cloud just over the horizon. which one looks farther away?",
+  "order.i12.why": "in the sky things near the horizon look farther; on the ground too, so there higher means farther",
+  "order.i13": "which statement is about the picture and not about taste?",
+  "order.i13.why": "equal detail can be checked; better and more beautiful are judgments",
+  "order.i14": "a poster should show five sports as equally important. why might its designer avoid depth?",
+  "order.i14.why": "the near and big figure takes the first place; side by side all five are equal",
+  "order.i15": "a tiny man leans against a huge mouse, and both stand at one height. which reading is possible without any mistake in the picture?",
+  "order.i15.why": "they touch, so they are at the same distance; then the sizes must be real in this story",
+  "order.i16": "which cue is missing here?",
+  "order.i16.why": "smaller is size, paler is air, rising is place; nothing is covered",
+  "order.i17": "which cue is missing here?",
+  "order.i17.why": "both rocks are equally dark; covering and size are named",
+  "order.i18": "in fog a barn 200 feet away looks as pale as a hill far away in clear air. what does this show?",
+  "order.i18.why": "the more haze between you and the thing, the paler it looks",
+  "order.i19": "what is the weak point in this reason?",
+  "order.i19.why": "a red roof on the horizon is still far; overlap, size and place can outweigh color",
+  "order.i20": "two pictures of one garden: one from a single standpoint, one with the pool seen from above and the trees from the side. what does the second tell better?",
+  "order.i20.why": "from above the pool shows all its sides; the first picture shows the view of one visitor",
+  "order.i21": "which question fits every tradition?",
+  "order.i21.why": "the other two take one system for granted and ask only what is missing",
+  "order.i22": "An Egyptian painting shows a pool from above, and the trees around it lie flat to all four sides. What can you read from it easily?",
+  "order.i22.why": "Each tree shows its full side, and none hides another. The picture keeps no single standpoint.",
+  "order.i23": "A table top is drawn from above, and its four legs stick out to the sides. What does this drawing tell better than a photo from one side?",
+  "order.i23.why": "A photo from the side bends the square and may hide a leg.",
+  "order.i24": "What is the weak point in this reason?",
+  "order.i24.why": "In Egyptian pictures a large figure can be the important one, at any distance.",
+  "order.i25": "In a picture the road does not get narrow. But the equal houses along it get smaller and paler, and stand higher. What can a viewer still read?",
+  "order.i25.why": "Three clues agree. Lines that run together are only one more clue.",
+  "order.i26": "Which change makes a landscape look deeper?",
+  "order.i26.why": "Overlap puts the branch in front. Equal detail takes a clue away.",
+  "order.i27": "Two equal bottles are drawn at one height. How can overlap show that bottle A is nearer?",
+  "order.i27.why": "What covers is in front. A label or a gap says nothing about the order.",
+  "order.i28": "A park map shows benches, paths and ponds from straight above. Why would a low viewpoint serve this map badly?",
+  "order.i28.why": "A map should show every path. From above, nothing on the ground covers the next thing.",
+  "order.i29": "One scroll shows the same traveler three times: at a gate, on a bridge, at an inn. What is the likeliest reason?",
+  "order.i29.why": "One picture can hold several moments. The viewer follows the traveler along the way.",
+  "order.i30": "In clear air, a pale hill covers part of a dark hill. What explains this without any mistake in the picture?",
+  "order.i30.why": "What covers is in front. Rock can be pale by itself, so paleness does not decide here."
+ }
+}

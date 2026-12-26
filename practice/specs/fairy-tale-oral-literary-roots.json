@@ -62,6 +62,16 @@
    "looks": "says the evidence speaks against it",
    "suggests": "it may only be too weak",
    "next": "ask: can both be true at once?"
+  },
+  "misses-the-contradiction": {
+   "looks": "says too weak where the evidence speaks against it",
+   "suggests": "may have missed that evidence and claim cannot both be true",
+   "next": "ask whether both can be true at once"
+  },
+  "doubts-a-sound-claim": {
+   "looks": "sees a quarrel where evidence and claim agree",
+   "suggests": "may be looking for a contradiction where the two agree",
+   "next": "ask whether both can be true at once"
   }
  },
  "tasks": [
@@ -379,7 +389,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w1"
      },
@@ -388,7 +398,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w2"
      },
@@ -397,7 +407,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w3"
      },
@@ -406,7 +416,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w4"
      },
@@ -415,7 +425,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w5"
      },
@@ -424,7 +434,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w6"
      },
@@ -433,7 +443,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w7"
      },
@@ -442,7 +452,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w8"
      },
@@ -451,7 +461,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w25"
      },
@@ -460,7 +470,7 @@
       "g": "y",
       "e": {
        "m": "finds-it-too-weak",
-       "x": "sees-a-contradiction"
+       "x": "doubts-a-sound-claim"
       },
       "w": "w26"
      },
@@ -559,7 +569,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w17"
      },
@@ -568,7 +578,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w18"
      },
@@ -577,7 +587,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w19"
      },
@@ -586,7 +596,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w20"
      },
@@ -595,7 +605,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w21"
      },
@@ -604,7 +614,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w22"
      },
@@ -613,7 +623,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w23"
      },
@@ -622,7 +632,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w24"
      },
@@ -631,7 +641,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w29"
      },
@@ -640,7 +650,7 @@
       "g": "x",
       "e": {
        "y": "takes-it-as-proven",
-       "m": "finds-it-too-weak"
+       "m": "misses-the-contradiction"
       },
       "w": "w30"
      }

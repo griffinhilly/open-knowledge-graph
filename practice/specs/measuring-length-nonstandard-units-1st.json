@@ -42,7 +42,7 @@
   },
   "sees-a-slip-that-is-not-there": {
    "looks": "says a fair count is wrong",
-   "suggests": "may think that color or the starting side matters",
+   "suggests": "may think that the color, the starting side or who lays the strips matters",
    "next": "count the same row from both ends"
   },
   "goes-by-the-number": {

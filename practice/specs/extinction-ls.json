@@ -77,6 +77,11 @@
    "looks": "chooses an answer that does not follow from the text",
    "suggests": "may have read too fast",
    "next": "read the text again and point to the words that decide"
+  },
+  "thinks-a-few-are-left": {
+   "looks": "calls an extinct kind alive",
+   "suggests": "may think that a few are still alive somewhere",
+   "next": "ask whether anybody has seen a living one since"
   }
  },
  "tasks": [
@@ -103,7 +108,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w1"
      },
@@ -112,7 +117,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w2"
      },
@@ -121,7 +126,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w3"
      },
@@ -130,7 +135,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w4"
      },
@@ -139,7 +144,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w5"
      },
@@ -148,7 +153,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w6"
      },
@@ -157,7 +162,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w7"
      },
@@ -166,7 +171,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w8"
      },
@@ -175,7 +180,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w9"
      },
@@ -184,7 +189,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w10"
      },
@@ -193,7 +198,7 @@
       "g": "x",
       "e": {
        "h": "wrong-group",
-       "r": "thinks-rare-is-extinct"
+       "r": "thinks-a-few-are-left"
       },
       "w": "w11"
      },

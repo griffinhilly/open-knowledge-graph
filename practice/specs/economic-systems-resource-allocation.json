@@ -75,6 +75,16 @@
    "looks": "claims more than the text says",
    "suggests": "may add from memory",
    "next": "point to the words that show it"
+  },
+  "expects-buyers-everywhere": {
+   "looks": "sees a market where an office decides",
+   "suggests": "may expect buyers and sellers wherever goods or jobs are given out",
+   "next": "ask who decides: one office, or many buyers and sellers"
+  },
+  "takes-an-everyday-deal-for-custom": {
+   "looks": "takes a decision about price for a custom",
+   "suggests": "may take an everyday deal for a custom",
+   "next": "ask what decides: habit, or price"
   }
  },
  "tasks": [
@@ -190,7 +200,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c1"
      },
@@ -208,7 +218,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c3"
      },
@@ -217,7 +227,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c4"
      },
@@ -226,7 +236,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c5"
      },
@@ -235,7 +245,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c6"
      },
@@ -244,7 +254,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c7"
      },
@@ -253,7 +263,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c8"
      },
@@ -262,7 +272,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c9"
      },
@@ -271,7 +281,7 @@
       "g": "c",
       "e": {
        "t": "wrong-group",
-       "m": "money-is-market"
+       "m": "expects-buyers-everywhere"
       },
       "w": "c10"
      },
@@ -279,7 +289,7 @@
       "t": "A bakery bakes more rye bread because it sells out by ten.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m1"
@@ -288,7 +298,7 @@
       "t": "Rents rise, and a builder puts up new houses.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m2"
@@ -297,7 +307,7 @@
       "t": "The band raises its fee, and fewer people book it.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m3"
@@ -315,7 +325,7 @@
       "t": "Two shops lower the price of umbrellas after a dry month.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m5"
@@ -324,7 +334,7 @@
       "t": "Steel gets dearer, so a maker of bikes turns to aluminum.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m6"
@@ -342,7 +352,7 @@
       "t": "A phone nobody wants is no longer made.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m8"
@@ -351,7 +361,7 @@
       "t": "A nurse takes a job in the next town because it pays more.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m9"
@@ -360,7 +370,7 @@
       "t": "The last ticket goes to the person who offers the most.",
       "g": "m",
       "e": {
-       "t": "old-is-traditional",
+       "t": "takes-an-everyday-deal-for-custom",
        "c": "wrong-group"
       },
       "w": "m10"

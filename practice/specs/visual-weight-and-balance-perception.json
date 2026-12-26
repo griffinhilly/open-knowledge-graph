@@ -1,0 +1,988 @@
+{
+ "topic": "visual-weight-and-balance-perception",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: how to find out what pulls more: fair pairs, neutral questions, careful conclusions",
+  "pair": "a fair pair differs in one thing only; then a difference in the answers can be put down to it",
+  "many": "several small parts together can hold one large one; whether they do, viewers tell you",
+  "claim": "a result speaks for these pictures and these people",
+  "study": "rules of thumb can fail: researchers found that people do not simply balance pictures at their center of weight"
+ },
+ "can": {
+  "fair": {
+   "claim": "recognize",
+   "does": "says what a pair of pictures tests, or that it tests nothing cleanly"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "draws a careful conclusion from a small viewer test"
+  },
+  "run": {
+   "claim": "produce",
+   "does": "runs a small test with one difference"
+  },
+  "cluster": {
+   "claim": "transfer",
+   "does": "finds out how many small parts hold one large one for a viewer"
+  }
+ },
+ "errors": {
+  "misses-the-second-difference": {
+   "looks": "overlooks that two things differ",
+   "suggests": "may stop at the first difference",
+   "next": "go through the list: size, tone, surface, room; tick each that differs"
+  },
+  "names-the-wrong-difference": {
+   "looks": "names something that is equal in both",
+   "suggests": "may have read only one of the pictures",
+   "next": "cross out every word that stands in both lines"
+  },
+  "sees-trouble-in-a-fair-pair": {
+   "looks": "calls a fair pair unfair",
+   "suggests": "may think that equal parts are a fault",
+   "next": "equal is what we want: count only the differences"
+  },
+  "goes-beyond-the-test": {
+   "looks": "says more than the test can carry",
+   "suggests": "a clear number feels like a law",
+   "next": "add: for these people and these pictures"
+  },
+  "blames-the-viewers": {
+   "looks": "explains the result by faulty viewers",
+   "suggests": "an unexpected answer feels wrong",
+   "next": "their answer is the result; look at the pictures again"
+  },
+  "ignores-a-second-cause": {
+   "looks": "overlooks something else that differed",
+   "suggests": "the planned difference takes all the attention",
+   "next": "ask: what else was not the same?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-pair-test",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "groups": {
+     "size": "only size",
+     "tone": "only light and dark",
+     "room": "only the room around it",
+     "bad": "no single thing: two differ"
+    },
+    "items": [
+     {
+      "t": "Picture 1: a small, dark, smooth square, in a crowd\nPicture 2: a large, dark, smooth square, in a crowd",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Picture 1: a large, dark, rough stone, alone\nPicture 2: a large, pale, rough stone, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough house, alone\nPicture 2: a small, dark, rough house, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Picture 1: a small, pale, smooth vase, alone\nPicture 2: a small, dark, smooth vase, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "misses-the-second-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough circle, alone\nPicture 2: a large, dark, rough circle, alone",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Picture 1: a large, pale, smooth house, alone\nPicture 2: a large, dark, smooth house, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth bird, alone\nPicture 2: a large, dark, smooth bird, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Picture 1: a small, pale, rough star, alone\nPicture 2: a small, dark, rough star, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "misses-the-second-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Picture 1: a small, pale, smooth boat, alone\nPicture 2: a large, pale, smooth boat, alone",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Picture 1: a large, dark, rough star, in a crowd\nPicture 2: a large, pale, rough star, in a crowd",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Picture 1: a small, pale, rough bird, alone\nPicture 2: a small, pale, rough bird, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Picture 1: a large, pale, smooth stone, alone\nPicture 2: a small, pale, rough stone, alone",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Picture 1: a small, pale, smooth square, in a crowd\nPicture 2: a large, pale, smooth square, in a crowd",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Picture 1: a small, dark, smooth circle, alone\nPicture 2: a small, pale, smooth circle, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Picture 1: a small, pale, rough bird, in a crowd\nPicture 2: a small, pale, rough bird, alone",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Picture 1: a small, dark, smooth bird, in a crowd\nPicture 2: a large, dark, smooth bird, alone",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth leaf, in a crowd\nPicture 2: a small, dark, smooth leaf, in a crowd",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough stone, alone\nPicture 2: a small, pale, rough stone, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Picture 1: a small, dark, smooth stone, alone\nPicture 2: a small, dark, smooth stone, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Picture 1: a large, pale, rough star, in a crowd\nPicture 2: a small, pale, smooth star, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Picture 1: a large, pale, rough triangle, alone\nPicture 2: a small, pale, rough triangle, alone",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough triangle, alone\nPicture 2: a small, pale, rough triangle, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough vase, alone\nPicture 2: a small, dark, rough vase, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Picture 1: a small, dark, rough bird, alone\nPicture 2: a large, dark, smooth bird, alone",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth bird, alone\nPicture 2: a small, dark, smooth bird, alone",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Picture 1: a small, dark, smooth vase, alone\nPicture 2: a small, pale, smooth vase, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Picture 1: a large, pale, rough leaf, in a crowd\nPicture 2: a large, pale, rough leaf, alone",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Picture 1: a large, pale, smooth boat, alone\nPicture 2: a large, dark, smooth boat, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "misses-the-second-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth vase, alone\nPicture 2: a small, dark, smooth vase, alone",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Picture 1: a large, pale, rough bird, in a crowd\nPicture 2: a large, dark, rough bird, in a crowd",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Picture 1: a large, dark, rough square, alone\nPicture 2: a large, dark, rough square, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Picture 1: a large, dark, rough house, in a crowd\nPicture 2: a large, pale, rough house, alone",
+      "g": "bad",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "misses-the-second-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Picture 1: a small, pale, rough boat, in a crowd\nPicture 2: a large, pale, rough boat, in a crowd",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth stone, in a crowd\nPicture 2: a large, pale, smooth stone, in a crowd",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Picture 1: a small, pale, rough star, in a crowd\nPicture 2: a small, pale, rough star, alone",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth circle, alone\nPicture 2: a small, dark, smooth circle, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Picture 1: a large, dark, smooth triangle, in a crowd\nPicture 2: a small, dark, smooth triangle, in a crowd",
+      "g": "size",
+      "e": {
+       "tone": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Picture 1: a small, pale, smooth boat, alone\nPicture 2: a small, dark, smooth boat, alone",
+      "g": "tone",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "room": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Picture 1: a small, dark, smooth house, alone\nPicture 2: a small, dark, smooth house, in a crowd",
+      "g": "room",
+      "e": {
+       "size": "names-the-wrong-difference",
+       "tone": "names-the-wrong-difference",
+       "bad": "sees-trouble-in-a-fair-pair"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Picture 1: a large, pale, rough vase, alone\nPicture 2: a small, pale, rough vase, in a crowd",
+      "g": "bad",
+      "e": {
+       "size": "misses-the-second-difference",
+       "tone": "names-the-wrong-difference",
+       "room": "misses-the-second-difference"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-we-conclude",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two equal circles, one black, one pale gray, on white. 17 of 20 people call the black one heavier.",
+      "a": "On white, dark seemed heavier to most of them",
+      "no": {
+       "Dark things weigh more on any ground and in any shape": "goes-beyond-the-test",
+       "Three people did not look properly": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two equal circles, one dark gray, one pale gray. On white, most people call the dark one heavier. On black paper, 15 of 20 call the pale one heavier.",
+      "a": "The ground makes a difference",
+      "no": {
+       "The first group must have made a mistake": "blames-the-viewers",
+       "Pale is the heavier tone after all": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A big gray square against a small red one. 11 of 20 choose the red.",
+      "a": "It is close to a tie",
+      "no": {
+       "Red beats size": "goes-beyond-the-test",
+       "Nine of them have trouble seeing red": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The dark square was always shown on the right. 16 of 20 chose it.",
+      "a": "Tone or side may be the reason",
+      "no": {
+       "The dark tone is what made them choose it": "ignores-a-second-cause",
+       "It was chosen because it was right": "ignores-a-second-cause"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The tester asked: “The dark one is heavier, isn’t it?” All 20 said yes.",
+      "a": "The question pushed them",
+      "no": {
+       "Dark is heavier for all people": "goes-beyond-the-test",
+       "These 20 are easy to fool": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Four small dots against one big dot of the same gray: 6 of 12 choose the four, 6 the one.",
+      "a": "For these twelve they held each other",
+      "no": {
+       "Four small always equal one big": "goes-beyond-the-test",
+       "The test failed, so it belongs in the bin": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ten people from one family agree about a picture.",
+      "a": "Ask people outside the family too",
+      "no": {
+       "So the whole town would agree as well": "goes-beyond-the-test",
+       "Families cannot judge pictures": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Three friends call an uneven poster calm, although your book says uneven means lively.",
+      "a": "The rule does not fit this poster",
+      "no": {
+       "Your friends have read no books": "blames-the-viewers",
+       "Uneven posters are always calm": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A star stood alone; the other star stood among nine others and was a bit smaller. The lone star won.",
+      "a": "Room and size both differed",
+      "no": {
+       "Room was the reason": "ignores-a-second-cause",
+       "Size was the reason": "ignores-a-second-cause"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You guessed that the vase would win. The boat won, 18 to 2.",
+      "a": "Your guess was wrong for these people",
+      "no": {
+       "They mixed up the two pictures, so ask them again": "blames-the-viewers",
+       "Boats are heavier than vases in all art": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In a real study, balls of equal weight differed only in color. By looking alone, people judged the darker ones heavier.",
+      "a": "Tone can change how heavy things look",
+      "no": {
+       "Darker balls weigh more": "goes-beyond-the-test",
+       "The people should have used a scale instead": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In a real study, darker balls looked heavier to people. Then they lifted the balls, all of equal weight. Now the darker ones felt lighter.",
+      "a": "Looking and lifting gave different answers",
+      "no": {
+       "The people had changed their minds in between": "blames-the-viewers",
+       "Dark things are lighter": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a real study, researchers shifted the tones of photos so that they balanced at the middle. People liked the originals better.",
+      "a": "Exact balance alone did not please them",
+      "no": {
+       "People dislike balance": "goes-beyond-the-test",
+       "The photos were too bad for a test like this": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One child says the empty corner “pulls”.",
+      "a": "Emptiness can be noticed too",
+      "no": {
+       "A corner cannot pull, so the child is wrong": "blames-the-viewers",
+       "Empty corners pull everybody": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Test one had 20 people, test two 6. They point in different directions.",
+      "a": "Repeat the smaller one with more people",
+      "no": {
+       "The last result always counts": "goes-beyond-the-test",
+       "Take the one you like better": "ignores-a-second-cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A detailed bird beat a plain bird. The detailed one was also drawn in darker pencil.",
+      "a": "Draw both in the same pencil and repeat",
+      "no": {
+       "So the detail is what made it heavier for them": "ignores-a-second-cause",
+       "So darkness is what counts": "ignores-a-second-cause"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You asked 12 people in a hurry at a bus stop.",
+      "a": "It shows a first quick impression",
+      "no": {
+       "Slow looking would give the same": "goes-beyond-the-test",
+       "Answers in a hurry are worthless": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "People should show the heavier side with a hand. A third showed “level”.",
+      "a": "Count “level” as an answer",
+      "no": {
+       "Ask them until they choose a side": "blames-the-viewers",
+       "So the picture is level for all": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A blurred copy of a poster was judged like the sharp one by 9 of 10.",
+      "a": "Here the large shapes were enough",
+      "no": {
+       "Detail never matters": "goes-beyond-the-test",
+       "The tenth should have worn glasses": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In your class test, those who sat near the window all chose picture 2.",
+      "a": "The light may have changed the look",
+      "no": {
+       "Picture 2 is the heavier one": "ignores-a-second-cause",
+       "Window seats make people choose badly": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Five viewers point to the red hat first. You ask only what they noticed.",
+      "a": "They say that they noticed the hat first",
+      "no": {
+       "Their eyes went to the hat first": "goes-beyond-the-test",
+       "They did not see the rest": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your two drawings differ only in size. 14 of 15 choose the larger one.",
+      "a": "Here size probably did it",
+      "no": {
+       "Size always decides": "goes-beyond-the-test",
+       "The fifteenth person cheated": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After the third pair a tester changes the question from “heavier” to “nicer”.",
+      "a": "Count the two questions apart",
+      "no": {
+       "Add all answers together": "ignores-a-second-cause",
+       "Nice and heavy are the same": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A paper says: “Our main results did not support the theory.”",
+      "a": "The theory needs to be changed or tested again",
+      "no": {
+       "The researchers must have worked carelessly somewhere": "blames-the-viewers",
+       "Nothing in the theory can be true": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two testers got different results with the same pair.",
+      "a": "Compare how each of them asked",
+      "no": {
+       "One of them lied": "blames-the-viewers",
+       "This pair is of no use for a test": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You showed the same six pairs in the same order to everybody. All were bored by pair six.",
+      "a": "Mix the order and ask again",
+      "no": {
+       "Pair one has the heaviest shapes of all": "ignores-a-second-cause",
+       "The bored ones should be left out": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "On a phone 8 of 10 chose the dotted shape. On paper 5 of 10 did.",
+      "a": "The screen may matter",
+      "no": {
+       "The dotted shape is the heavier one": "goes-beyond-the-test",
+       "The paper group looked badly": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One person said “left” every time, for all twelve pairs.",
+      "a": "This person may have a habit of saying left",
+      "no": {
+       "All the left shapes were heavier": "ignores-a-second-cause",
+       "This person wanted to spoil the test": "blames-the-viewers"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You tested only triangles. A friend asks about circles.",
+      "a": "Circles were not tested",
+      "no": {
+       "Circles will give the same result": "goes-beyond-the-test",
+       "Circles are never as heavy": "goes-beyond-the-test"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Of 40 people, 39 called the black square heavier than the pale one, on white paper.",
+      "a": "For these people the result is very clear",
+      "no": {
+       "Black is heavier for everyone": "goes-beyond-the-test",
+       "The one person was not looking well": "blames-the-viewers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-difference-five-people",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "tone",
+      "p": "two equal circles, one filled dark, one filled pale"
+     },
+     {
+      "d": "size",
+      "p": "two circles of the same gray, one twice as wide"
+     },
+     {
+      "d": "detail",
+      "p": "two equal leaves in the same pencil, one plain, one with all its veins"
+     },
+     {
+      "d": "room",
+      "p": "two equal stars, one alone, one among eight others"
+     }
+    ]
+   },
+   "materials": "four sheets of paper, pencil",
+   "setup": "you test: {d}. Your pair: {p}.",
+   "ask": "draw the pair on two sheets; then hunt for a second difference and remove it | write your bet and hide it | ask five people one at a time: “Which one seems heavier, or are they equal?” | swap left and right for every second person | write the numbers, and one sentence that begins: “For these five people and these drawings ...” | alone: test yourself today and tomorrow with the sheets shuffled, and say why this is weaker | with a partner who does not see: cut the shapes from cardboard and test which feels heavier in the hand by its size",
+   "watch": [
+    {
+     "see": "there is a second difference",
+     "means": "hand drawings always differ a little",
+     "next": "make it so small that nobody names it, or trace both"
+    },
+    {
+     "see": "people ask what you mean by heavier",
+     "means": "a fair question: it is a way of speaking",
+     "next": "say: “Which side would tip, if this were a tray?” and say it to all of them"
+    },
+    {
+     "see": "the result is 3 to 2",
+     "means": "with five people that says little",
+     "next": "write “no clear result” or ask ten more"
+    }
+   ],
+   "safety": "ask only people you know; blunt scissors, sitting down, if you cut"
+  },
+  {
+   "id": "how-many-small-ones",
+   "can": "cluster",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a circle as wide as your palm",
+      "k": "circles as wide as your thumb"
+     },
+     {
+      "b": "a dark square as wide as three fingers",
+      "k": "squares as wide as one finger"
+     },
+     {
+      "b": "one long thick line",
+      "k": "short thin lines"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, pencil, small torn paper pieces",
+   "setup": "on the left: {b}. For the right you have {k}.",
+   "ask": "draw the large part on the left half | lay small ones on the right, one more each time, until the page seems level to you; write the number | push the same small ones close together: still level? then spread them: and now? | ask somebody to do it without telling them your number | compare the two numbers: neither is the right answer; what did each of you look at? | then work out: do your small ones cover as much paper as the large one? more? less?",
+   "watch": [
+    {
+     "see": "your number and theirs are far apart",
+     "means": "weight in a picture is judged, not measured",
+     "next": "let each explain, then try once more"
+    },
+    {
+     "see": "you stop as soon as the areas are equal",
+     "means": "you may have calculated instead of looked",
+     "next": "look with half-closed eyes and trust the first answer"
+    },
+    {
+     "see": "spread out they seem lighter, or heavier",
+     "means": "both answers occur",
+     "next": "write down which, and whether it stays so tomorrow"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the seesaw rule with numbers; levelling": "visual-weight-distribution-and-balance",
+  "claims about moods and customs": "balance-symmetry-asymmetry-dynamics",
+  "whether the squint test works": "a studio habit; told, not scored",
+  "where eyes go": "needs an eye tracker; asking tells what people say they noticed"
+ },
+ "sources": [
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3485801/fullTextXML",
+  "https://eprints.lancs.ac.uk/id/eprint/49952/ (abstract opened)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5678963 (summary only)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5937629/fullTextXML"
+ ],
+ "lines": {
+  "fair": "People will be asked which of the two shapes seems heavier. What does this pair test?",
+  "fair.size": "Everything but the size is the same.",
+  "fair.tone": "Everything but the tone is the same.",
+  "fair.room": "Everything but the neighbors is the same.",
+  "fair.bad": "Two things differ at the same time.",
+  "fair.w1": "“Small” against “large”: all other words are the same.",
+  "fair.w2": "“Dark” against “pale”: all other words are the same.",
+  "fair.w3": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w4": "Tone and room differ at the same time. You could not tell which one did it.",
+  "fair.w5": "“Small” against “large”: all other words are the same.",
+  "fair.w6": "“Pale” against “dark”: all other words are the same.",
+  "fair.w7": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w8": "Tone and room differ at the same time. You could not tell which one did it.",
+  "fair.w9": "“Small” against “large”: all other words are the same.",
+  "fair.w10": "“Dark” against “pale”: all other words are the same.",
+  "fair.w11": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w12": "Size and surface differ at the same time. You could not tell which one did it.",
+  "fair.w13": "“Small” against “large”: all other words are the same.",
+  "fair.w14": "“Dark” against “pale”: all other words are the same.",
+  "fair.w15": "“In a crowd” against “alone”: all other words are the same.",
+  "fair.w16": "Room around it and size differ at the same time. You could not tell which one did it.",
+  "fair.w17": "“Large” against “small”: all other words are the same.",
+  "fair.w18": "“Dark” against “pale”: all other words are the same.",
+  "fair.w19": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w20": "Size and surface differ at the same time. You could not tell which one did it.",
+  "fair.w21": "“Large” against “small”: all other words are the same.",
+  "fair.w22": "“Dark” against “pale”: all other words are the same.",
+  "fair.w23": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w24": "Size and surface differ at the same time. You could not tell which one did it.",
+  "fair.w25": "“Large” against “small”: all other words are the same.",
+  "fair.w26": "“Dark” against “pale”: all other words are the same.",
+  "fair.w27": "“In a crowd” against “alone”: all other words are the same.",
+  "fair.w28": "Room and tone differ at the same time. You could not tell which one did it.",
+  "fair.w29": "“Large” against “small”: all other words are the same.",
+  "fair.w30": "“Pale” against “dark”: all other words are the same.",
+  "fair.w31": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w32": "Tone and room differ at the same time. You could not tell which one did it.",
+  "fair.w33": "“Small” against “large”: all other words are the same.",
+  "fair.w34": "“Dark” against “pale”: all other words are the same.",
+  "fair.w35": "“In a crowd” against “alone”: all other words are the same.",
+  "fair.w36": "Size and room around it differ at the same time. You could not tell which one did it.",
+  "fair.w37": "“Large” against “small”: all other words are the same.",
+  "fair.w38": "“Pale” against “dark”: all other words are the same.",
+  "fair.w39": "“Alone” against “in a crowd”: all other words are the same.",
+  "fair.w40": "Size and room around it differ at the same time. You could not tell which one did it.",
+  "read.i1": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i1.why": "The test had one ground, one shape and twenty people. The three gave honest answers too.",
+  "read.i2": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i2.why": "Both results can stand: what counts seems to be the difference from the ground.",
+  "read.i3": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i3.why": "Eleven against nine can easily come by chance.",
+  "read.i4": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i4.why": "Two things went together. Swap the sides for every second person.",
+  "read.i5": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i5.why": "A question that holds the answer cannot test it.",
+  "read.i6": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i6.why": "Half and half is a result: for this group neither side won.",
+  "read.i7": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i7.why": "People who live together may share habits of seeing.",
+  "read.i8": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i8.why": "The answers count. The book gives a rule of thumb, and here is a case against it.",
+  "read.i9": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i9.why": "The pair was not fair, so the test cannot decide.",
+  "read.i10": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i10.why": "A clear answer against a guess is the most useful kind.",
+  "read.i11": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i11.why": "All balls weighed the same. The study was about what the look suggests.",
+  "read.i12": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i12.why": "What seems heavy to the eye need not feel heavy in the hand.",
+  "read.i13": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i13.why": "A plain rule about the center of weight was not enough to explain what they liked.",
+  "read.i14": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i14.why": "One answer shows that it is possible, not how common it is.",
+  "read.i15": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i15.why": "With six people chance plays a large part.",
+  "read.i16": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i16.why": "Make the tones equal, then only the detail differs.",
+  "read.i17": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i17.why": "For a street poster a quick impression is just what you want to know.",
+  "read.i18": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i18.why": "If they are pushed to choose, the result shows your pushing.",
+  "read.i19": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i19.why": "For this poster the detail changed little. Another may live by its detail.",
+  "read.i20": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i20.why": "Where they sat went with what they chose. Show both in the same light.",
+  "read.i21": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i21.why": "What people report is not a recording of their eyes. For that you need a camera.",
+  "read.i22": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i22.why": "The pair was fair and the result clear, for this drawing.",
+  "read.i23": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i23.why": "Two questions, two results.",
+  "read.i24": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i24.why": "A prediction that fails is a finding.",
+  "read.i25": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i25.why": "Other people, another order or other words may explain it.",
+  "read.i26": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i26.why": "The last pair always met tired people. A new order for each person spreads this evenly.",
+  "read.i27": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i27.why": "The way of showing differed. With such small groups it could also be chance.",
+  "read.i28": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i28.why": "Twelve times the same side points to a habit, or to a question that was misunderstood. You can ask.",
+  "read.i29": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i29.why": "A test speaks for what was in it. For circles you need a new pair.",
+  "read.i30": "Each test here is invented unless it says “real study”. Which conclusion is careful enough?",
+  "read.i30.why": "Thirty-nine of forty is hardly chance. It is still one pair on one ground."
+ }
+}

@@ -1,0 +1,926 @@
+{
+ "topic": "value-scale-and-tonal-range",
+ "learner": "self",
+ "understand": {
+  "ruler": "a value scale is a ruler for light and dark: even steps from white to black; nine or ten steps are common; here 1 is white and 9 is black, and some books count the other way",
+  "range": "the tonal range of a drawing is the distance from its lightest to its darkest value",
+  "even": "steps should look even; equal drops of paint or equal pressure do not give even steps",
+  "limits": "paper white is the lightest you have, and each pencil has a darkest tone; so a scene must often be squeezed into a smaller range, with the order kept",
+  "finder": "a gray strip held against a drawing vanishes where the values are equal",
+  "choice": "a small range is not a fault",
+  "twin": "this page: making, reading and shifting the ruler; the first scale by halving is on light-to-dark-value-scale; edges are on value-tone-and-contrast; the key of a picture is on value-structure-and-compositional-organization"
+ },
+ "can": {
+  "use": {
+   "claim": "transfer",
+   "does": "reads a range, turns a scale round, squeezes a scene into a smaller range"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "finds what is wrong with a scale"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a scale with own pencils and tests it"
+  },
+  "squeeze": {
+   "claim": "produce",
+   "does": "draws one scene in a full and in a small range"
+  }
+ },
+ "errors": {
+  "counts-the-steps-not-the-gaps": {
+   "looks": "counts the patches, not the steps between them",
+   "suggests": "patches can be seen, gaps cannot",
+   "next": "from 3 to 5 it is two steps"
+  },
+  "one-off": {
+   "looks": "is a little off, or guesses",
+   "suggests": "may have lost count",
+   "next": "use the row 1 to 9 and move a finger"
+  },
+  "reads-one-end": {
+   "looks": "gives one end of the range",
+   "suggests": "may have read darkest as range",
+   "next": "a range needs both ends"
+  },
+  "counts-the-tones-used": {
+   "looks": "counts how many tones were used",
+   "suggests": "range sounds like how many",
+   "next": "it is the distance between the ends"
+  },
+  "does-not-turn-the-scale": {
+   "looks": "keeps the number, though the scale runs the other way",
+   "suggests": "the same number feels safe",
+   "next": "find white on both scales first"
+  },
+  "breaks-the-order": {
+   "looks": "breaks the order of light and dark",
+   "suggests": "one patch was treated alone",
+   "next": "read the whole row again"
+  },
+  "runs-out-of-the-range": {
+   "looks": "goes beyond what paper or plan allow",
+   "suggests": "may have kept the old numbers",
+   "next": "write the two ends of the new range first"
+  },
+  "darker-is-better": {
+   "looks": "takes darker for better",
+   "suggests": "dark looks strong",
+   "next": "ask what the scene needs"
+  },
+  "says-even": {
+   "looks": "calls it even",
+   "suggests": "may have looked at the ends only",
+   "next": "say the difference for each pair"
+  },
+  "says-gap": {
+   "looks": "says that one jump is too wide",
+   "suggests": "may have misread a pair",
+   "next": "say the difference for each pair"
+  },
+  "says-twin": {
+   "looks": "says that two are alike",
+   "suggests": "may have misread a pair",
+   "next": "look for the same number twice"
+  },
+  "says-order": {
+   "looks": "says that the order is broken",
+   "suggests": "may read from the other end",
+   "next": "does it always go the same way?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-and-turn-the-ruler",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ruler",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo of fog uses these values: 4, 1, 2, 4.",
+      "a": "3",
+      "no": {
+       "4": "reads-one-end",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A charcoal sketch uses these values: 5, 6, 6, 3, 3.",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "6": "reads-one-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A poster uses these values: 4, 3, 7, 1, 5, 5.",
+      "a": "6",
+      "no": {
+       "1": "reads-one-end",
+       "5": "counts-the-tones-used"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pencil drawing uses these values: 3, 8, 3, 4, 1, 4.",
+      "a": "7",
+      "no": {
+       "8": "reads-one-end",
+       "9": "one-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A photo of fog uses these values: 2, 8, 2, 5, 4.",
+      "a": "6",
+      "no": {
+       "4": "counts-the-tones-used",
+       "8": "reads-one-end"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A charcoal sketch uses these values: 8, 4, 8, 7.",
+      "a": "4",
+      "no": {
+       "2": "one-off",
+       "3": "counts-the-tones-used"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A poster uses these values: 5, 5, 8, 5, 5.",
+      "a": "3",
+      "no": {
+       "4": "counts-the-steps-not-the-gaps",
+       "8": "reads-one-end"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On this page 1 is white and 9 is black. In another book 1 is black and 9 is white. That book says “value 2”.",
+      "a": "8",
+      "no": {
+       "2": "does-not-turn-the-scale",
+       "9": "one-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A friend counts the other way: 1 black, 9 white. The friend’s note says “wall: 3”.",
+      "a": "7",
+      "no": {
+       "3": "does-not-turn-the-scale",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On this page 1 is white and 9 is black. In another book 1 is black and 9 is white. That book says “value 4”.",
+      "a": "6",
+      "no": {
+       "4": "does-not-turn-the-scale",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A friend counts the other way: 1 black, 9 white. The friend’s note says “wall: 6”.",
+      "a": "4",
+      "no": {
+       "5": "one-off",
+       "6": "does-not-turn-the-scale"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On this page 1 is white and 9 is black. In another book 1 is black and 9 is white. That book says “value 7”.",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "7": "does-not-turn-the-scale"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend counts the other way: 1 black, 9 white. The friend’s note says “wall: 8”.",
+      "a": "2",
+      "no": {
+       "3": "one-off",
+       "8": "does-not-turn-the-scale"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A scene has the values 1, 5, 9. You want to draw it with 3 to 7 only.",
+      "a": "3, 5, 7",
+      "no": {
+       "5, 3, 7": "breaks-the-order",
+       "1, 5, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A scene has the values 2, 4, 9. You want to draw it with 4 to 8 only.",
+      "a": "4, 5, 8",
+      "no": {
+       "5, 4, 8": "breaks-the-order",
+       "2, 4, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A scene has the values 1, 4, 9. You want to draw it with 2 to 5 only.",
+      "a": "2, 3, 5",
+      "no": {
+       "3, 2, 5": "breaks-the-order",
+       "1, 4, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A scene has the values 1, 6, 9. You want to draw it with 5 to 8 only.",
+      "a": "5, 7, 8",
+      "no": {
+       "7, 5, 8": "breaks-the-order",
+       "1, 6, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A scene has the values 3, 6, 9. You want to draw it with 2 to 4 only.",
+      "a": "2, 3, 4",
+      "no": {
+       "3, 2, 4": "breaks-the-order",
+       "3, 6, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A scene has the values 1, 4, 7, 9. You want to draw it with 3 to 8 only.",
+      "a": "3, 5, 7, 8",
+      "no": {
+       "5, 3, 7, 8": "breaks-the-order",
+       "1, 4, 7, 9": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You press as hard as you can, and the patch gets shiny but hardly darker.",
+      "a": "a softer pencil or more layers",
+      "no": {
+       "pressing harder still": "darker-is-better",
+       "wetting the paper": "one-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your scale has nine steps. Between 6 and 7 you see a wide jump, between 7 and 8 no difference.",
+      "a": "7: make it lighter",
+      "no": {
+       "8: make it lighter": "breaks-the-order",
+       "6: make it lighter": "breaks-the-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You begin a scale of nine steps. White paper is 1, the darkest you can make is 9.",
+      "a": "5, halfway between",
+      "no": {
+       "8, the second darkest": "darker-is-better",
+       "2, the second lightest": "one-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pencil A reaches 7 at its darkest, pencil B reaches 9. A scene has a coal-black cellar door. You have only pencil A.",
+      "a": "Let 7 stand for black and keep the rest lighter.",
+      "no": {
+       "The scene cannot be drawn.": "runs-out-of-the-range",
+       "Draw the door in value 9 all the same.": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "White paper is value 1. You draw a lamp and the paper it lights.",
+      "a": "No, white paper is the lightest you have.",
+      "no": {
+       "Yes, leave it blank twice.": "runs-out-of-the-range",
+       "Yes, press less on it.": "runs-out-of-the-range"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The darker, the better a drawing.” A drawing of a white rabbit in snow lives between 1 and 4.",
+      "a": "It can be right for this scene.",
+      "no": {
+       "It is unfinished without a 9.": "darker-is-better",
+       "Its rabbit must turn black.": "darker-is-better"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You cover a drawing with a strip of gray paper, value 5, and slide it along.",
+      "a": "The drawing is 5 there.",
+      "no": {
+       "The drawing is white there.": "one-off",
+       "The strip has got lighter.": "one-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A gray card sends back 18 percent of the light. Most people place it about halfway between black and white.",
+      "a": "Seeing does not count light evenly.",
+      "no": {
+       "The card is wrongly made.": "one-off",
+       "18 is half of 100.": "one-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You mix black paint into white, one equal drop at a time.",
+      "a": "They darken it a lot.",
+      "no": {
+       "They do nothing yet.": "one-off",
+       "They change it as much as the tenth drop.": "one-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two scales lie on the desk: one with five steps, one with eleven. Both go from white to black.",
+      "a": "neither: the ends are the same",
+      "no": {
+       "the one with eleven steps": "counts-the-tones-used",
+       "the one with five steps": "counts-the-steps-not-the-gaps"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A photo has the values 4, 5 and 6 only. You stretch it on a computer to 1, 5 and 9.",
+      "a": "The steps are wider, the order is the same.",
+      "no": {
+       "The order has turned round.": "breaks-the-order",
+       "New things appear in the photo.": "counts-the-tones-used"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-wrong-with-this-scale",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scale",
+    "groups": {
+     "even": "Nothing: the steps are even.",
+     "gap": "One jump is too wide.",
+     "twin": "Two neighbors are alike.",
+     "order": "It turns back on its way."
+    },
+    "items": [
+     {
+      "t": "8, 7, 6, 5",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "8, 7, 6, 2",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "2, 3, 3, 4, 5, 6",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "9, 5, 7, 3, 1",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1, 3, 5, 7, 9",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "2, 3, 6, 7, 8, 9",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "5, 3, 3, 1",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "4, 5, 6, 8, 7, 9",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "4, 5, 6, 7, 8, 9",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "2, 3, 4, 7, 8",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "1, 1, 3, 5",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "3, 5, 4, 6",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "1, 3, 5, 7",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "1, 5, 6, 7",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "1, 3, 5, 5",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "2, 6, 4, 8",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "8, 6, 4, 2",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "1, 4, 5, 6",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "2, 2, 3, 4, 5",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "5, 4, 2, 3, 1",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "3, 4, 5, 6, 7",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "7, 6, 2, 1",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "1, 2, 3, 4, 4",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "6, 5, 3, 4, 2, 1",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "9, 7, 5, 3",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "7, 6, 5, 2",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "2, 3, 4, 4, 5",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "9, 5, 7, 3",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "8, 7, 6, 5, 4",
+      "g": "even",
+      "e": {
+       "gap": "says-gap",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "1, 4, 5, 6, 7",
+      "g": "gap",
+      "e": {
+       "even": "says-even",
+       "twin": "says-twin",
+       "order": "says-order"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "6, 5, 4, 4, 3, 2",
+      "g": "twin",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "order": "says-order"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "5, 6, 8, 7, 9",
+      "g": "order",
+      "e": {
+       "even": "says-even",
+       "gap": "says-gap",
+       "twin": "says-twin"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-pencil-has-an-end",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "one ordinary pencil, layer over layer"
+     },
+     {
+      "p": "two pencils, a harder and a softer one"
+     },
+     {
+      "p": "a ballpoint pen, only with lines closer and closer"
+     }
+    ]
+   },
+   "materials": "paper, {p}, blunt scissors; a sheet with a hole as wide as a finger",
+   "setup": "make a scale of seven steps with {p}",
+   "ask": "first find the ends: bare paper, and the darkest you can make without tearing it | then the middle, then the middles between | cut the seven patches apart, shuffle them, and lay them in order with your eyes nearly shut | which two did you mix up? mend one of them | lay the hole over each pair of neighbors: is each jump about as large? | write on the back which pencil, how many layers | slide one patch along a gray photo: where does it vanish?",
+   "watch": [
+    {
+     "see": "steps 5, 6 and 7 look alike",
+     "means": "the pencil has reached its end",
+     "next": "lighten the middle ones, not darken the last"
+    },
+    {
+     "see": "the patches shine",
+     "means": "graphite, pressed hard, reflects the lamp",
+     "next": "more light layers, less pressure"
+    },
+    {
+     "see": "the middle is much too dark",
+     "means": "most people start too dark",
+     "next": "leave it and make a new middle"
+    },
+    {
+     "see": "a perfect order at once",
+     "means": "then make it harder",
+     "next": "add a step between two neighbors"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "one-scene-two-ranges",
+   "can": "squeeze",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a window with a plant on the sill",
+      "r": "2 to 5"
+     },
+     {
+      "s": "a shoe on the floor",
+      "r": "5 to 9"
+     },
+     {
+      "s": "three boxes, one inside the shadow of another",
+      "r": "3 to 6"
+     }
+    ]
+   },
+   "materials": "paper, pencil, the scale you made or a row of numbers 1 to 9",
+   "setup": "draw {s} twice, small",
+   "ask": "write down the values you see at six places, from 1 to 9 | first drawing: use the full range | second drawing: only {r}; before you draw, write the new number beside each old one | check the order: what was lighter must stay lighter | hold both at arm’s length: what does each say about the light: fog, noon, night, a dim room? | nobody has to like one better; write what each one is good for",
+   "watch": [
+    {
+     "see": "the order is broken at one place",
+     "means": "that patch was changed alone",
+     "next": "write the six numbers in a row, old over new"
+    },
+    {
+     "see": "the second one is as dark as the first",
+     "means": "the hand goes where it is used to",
+     "next": "keep the scale beside it and compare"
+    },
+    {
+     "see": "the small range looks empty",
+     "means": "it is quiet, not wrong",
+     "next": "see whether all six places can still be told apart"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which charcoal or paper to buy": "drawing-materials-selection-and-properties",
+  "high and low key": "value-structure-and-compositional-organization",
+  "planning a picture": "value-studies-and-tonal-range"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lightness"
+ ],
+ "lines": {
+  "ruler.i1": "How many steps is it from the lightest to the darkest?",
+  "ruler.i1.why": "The darkest is 4, the lightest 1: 4 − 1 = 3.",
+  "ruler.i2": "How many steps is it from the lightest to the darkest?",
+  "ruler.i2.why": "The darkest is 6, the lightest 3: 6 − 3 = 3.",
+  "ruler.i3": "How many steps is it from the lightest to the darkest?",
+  "ruler.i3.why": "The darkest is 7, the lightest 1: 7 − 1 = 6.",
+  "ruler.i4": "How many steps is it from the lightest to the darkest?",
+  "ruler.i4.why": "The darkest is 8, the lightest 1: 8 − 1 = 7.",
+  "ruler.i5": "How many steps is it from the lightest to the darkest?",
+  "ruler.i5.why": "The darkest is 8, the lightest 2: 8 − 2 = 6.",
+  "ruler.i6": "How many steps is it from the lightest to the darkest?",
+  "ruler.i6.why": "The darkest is 8, the lightest 4: 8 − 4 = 4.",
+  "ruler.i7": "How many steps is it from the lightest to the darkest?",
+  "ruler.i7.why": "The darkest is 8, the lightest 5: 8 − 5 = 3.",
+  "ruler.i8": "Which value is that on this page?",
+  "ruler.i8.why": "Turn the scale round: 10 − 2 = 8. Both scales have 5 in the middle.",
+  "ruler.i9": "Which value is that on this page?",
+  "ruler.i9.why": "Turn the scale round: 10 − 3 = 7. Both scales have 5 in the middle.",
+  "ruler.i10": "Which value is that on this page?",
+  "ruler.i10.why": "Turn the scale round: 10 − 4 = 6. Both scales have 5 in the middle.",
+  "ruler.i11": "Which value is that on this page?",
+  "ruler.i11.why": "Turn the scale round: 10 − 6 = 4. Both scales have 5 in the middle.",
+  "ruler.i12": "Which value is that on this page?",
+  "ruler.i12.why": "Turn the scale round: 10 − 7 = 3. Both scales have 5 in the middle.",
+  "ruler.i13": "Which value is that on this page?",
+  "ruler.i13.why": "Turn the scale round: 10 − 8 = 2. Both scales have 5 in the middle.",
+  "ruler.i14": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i14.why": "The lightest becomes 3, the darkest 7, and what was lighter stays lighter.",
+  "ruler.i15": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i15.why": "The lightest becomes 4, the darkest 8, and what was lighter stays lighter.",
+  "ruler.i16": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i16.why": "The lightest becomes 2, the darkest 5, and what was lighter stays lighter.",
+  "ruler.i17": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i17.why": "The lightest becomes 5, the darkest 8, and what was lighter stays lighter.",
+  "ruler.i18": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i18.why": "The lightest becomes 2, the darkest 4, and what was lighter stays lighter.",
+  "ruler.i19": "Which row keeps the order of light and dark and stays in that range?",
+  "ruler.i19.why": "The lightest becomes 3, the darkest 8, and what was lighter stays lighter.",
+  "ruler.i20": "What helps more?",
+  "ruler.i20.why": "Each pencil has a darkest tone. After that the paper only gets smooth and shiny.",
+  "ruler.i21": "Which patch do you change?",
+  "ruler.i21.why": "A lighter 7 closes the jump to 6 and opens a step to 8.",
+  "ruler.i22": "Which patch is a good one to do next?",
+  "ruler.i22.why": "Halving keeps the jumps even: first 5, then 3 and 7, then the rest.",
+  "ruler.i23": "What can you do?",
+  "ruler.i23.why": "If 7 is the darkest thing in the picture, it can stand for black.",
+  "ruler.i24": "Can the lamp be lighter than the paper?",
+  "ruler.i24.why": "So make the lit paper a little gray, and the lamp stays the lightest.",
+  "ruler.i25": "What is true of this drawing?",
+  "ruler.i25.why": "The range is chosen for the scene. It is no measure of quality.",
+  "ruler.i26": "Where the strip vanishes, what do you know?",
+  "ruler.i26.why": "Two equal values melt together. That is how a value finder works.",
+  "ruler.i27": "What does this show?",
+  "ruler.i27.why": "Half of the light looks much lighter than halfway. The eye is keen on dark steps.",
+  "ruler.i28": "What do the first drops do?",
+  "ruler.i28.why": "Black is strong in white. So even drops give uneven steps.",
+  "ruler.i29": "Which one has the larger range?",
+  "ruler.i29.why": "More steps cut the same distance into finer pieces.",
+  "ruler.i30": "What has changed?",
+  "ruler.i30.why": "Stretching spreads the values. It cannot show what the photo did not hold.",
+  "scale": "a scale should go one way, in even steps. first see whether it ever turns back, then check the steps. what is wrong with this one?",
+  "scale.even": "Nothing: the steps are even.",
+  "scale.gap": "One jump is too wide.",
+  "scale.twin": "Two neighbors are alike.",
+  "scale.order": "It turns back on its way.",
+  "scale.w1": "Each step is 1.",
+  "scale.w2": "From 6 to 2 it jumps by 4, elsewhere by 1.",
+  "scale.w3": "3 stands there twice.",
+  "scale.w4": "After 5 comes 7, so the row turns back.",
+  "scale.w5": "Each step is 2.",
+  "scale.w6": "From 3 to 6 it jumps by 3, elsewhere by 1.",
+  "scale.w7": "3 stands there twice.",
+  "scale.w8": "After 8 comes 7, so the row turns back.",
+  "scale.w9": "Each step is 1.",
+  "scale.w10": "From 4 to 7 it jumps by 3, elsewhere by 1.",
+  "scale.w11": "1 stands there twice.",
+  "scale.w12": "After 5 comes 4, so the row turns back.",
+  "scale.w13": "Each step is 2.",
+  "scale.w14": "From 1 to 5 it jumps by 4, elsewhere by 1.",
+  "scale.w15": "5 stands there twice.",
+  "scale.w16": "After 6 comes 4, so the row turns back.",
+  "scale.w17": "Each step is 2.",
+  "scale.w18": "From 1 to 4 it jumps by 3, elsewhere by 1.",
+  "scale.w19": "2 stands there twice.",
+  "scale.w20": "After 2 comes 3, so the row turns back.",
+  "scale.w21": "Each step is 1.",
+  "scale.w22": "From 6 to 2 it jumps by 4, elsewhere by 1.",
+  "scale.w23": "4 stands there twice.",
+  "scale.w24": "After 3 comes 4, so the row turns back.",
+  "scale.w25": "Each step is 2.",
+  "scale.w26": "From 5 to 2 it jumps by 3, elsewhere by 1.",
+  "scale.w27": "4 stands there twice.",
+  "scale.w28": "After 5 comes 7, so the row turns back.",
+  "scale.w29": "Each step is 1.",
+  "scale.w30": "From 1 to 4 it jumps by 3, elsewhere by 1.",
+  "scale.w31": "4 stands there twice.",
+  "scale.w32": "After 8 comes 7, so the row turns back."
+ }
+}

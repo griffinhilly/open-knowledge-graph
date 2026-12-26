@@ -17,6 +17,10 @@
   "takes-color-for-an-edge": {
    "means": "Your child may be following every change of color.",
    "next": "Ask, \"Could you feel it with closed eyes?\""
+  },
+  "overlooks-an-overlap": {
+   "means": "Your child may think that a contour is only the outline.",
+   "next": "Trace the place where one part lies over the other."
   }
  },
  "tasks": {

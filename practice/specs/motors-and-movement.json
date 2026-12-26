@@ -76,6 +76,11 @@
    "looks": "takes a gasoline engine for an electric motor",
    "suggests": "both are called motor",
    "next": "ask: what does it take in, fuel or current?"
+  },
+  "round-not-seen": {
+   "looks": "misses that the part goes round",
+   "suggests": "may look at what the tool does, not at how the part itself moves",
+   "next": "ask: does one point of it go round and come back to the same place?"
   }
  },
  "lines": {
@@ -126,96 +131,96 @@
       "t": "The blades of a fan",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The drum of a dryer",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The plate in a microwave",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The beaters of a mixer",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The blade of a blender",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The brush roll of a vacuum cleaner",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The bit of a drill",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The drum of a cement truck",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The wheel of a toy car, as seen from the car",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "A shop sign that shows all its sides",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The disc in a disc player",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {
       "t": "The propeller of a model boat",
       "g": "r",
       "e": {
-       "t": "mixes-the-moves",
-       "l": "mixes-the-moves"
+       "t": "round-not-seen",
+       "l": "round-not-seen"
       }
      },
      {

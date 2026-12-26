@@ -25,60 +25,88 @@ status: validated
 # Value Scale and Tonal Range
 
 ## Core Idea
-Value refers to the lightness or darkness of a tone, independent of color. A full value range from pure white through light grays, mid-tones, dark grays, to black creates the illusion of dimension, light source, and form. Understanding and controlling value is more important than color for convincing representation; many powerful drawings are monochromatic.
+A value scale is a ruler for light and dark, with even steps from white to black. The range of a drawing is the distance from its lightest to its darkest place. Bare paper is the lightest you have, and your pencil has a darkest tone. If a scene has more range than your pencil, squeeze it. Keep the order of light and dark when you do.
 
 ## How It's Best Learned
-Create a value scale with your chosen medium (pencil, charcoal, paint). Practice rendering simple spheres and cubes using value alone. Observe and squint at subjects to identify light, mid, and dark values.
+1. Find the two ends: bare paper, and the darkest your pencil can do.
+2. Make the middle, then the middles between the neighbors.
+3. Cut the steps apart, shuffle them and put them in order.
+4. Mend the pair you mix up.
+5. Use the scale: hold it against a photo and see where a step vanishes.
+6. Write the lightest and the darkest number of the photo and subtract.
+
+You need no color vision for this. Some books count from black, so check where white is before you compare. If you are stuck, use five steps first. A partner can shuffle the patches for you.
 
 ## Common Misconceptions
-- Using darker is always better; empty whites are powerful and must be protected.
-- Value is just shading; it's the primary tool for suggesting form, light, and atmosphere.
+- “1 is always white.” Some books start from black, so look for white first.
+- “Press harder for the darkest tone.” After a point the paper only shines. Add layers or take a softer pencil.
+- “A drawing must use all steps.” The range is chosen for the scene.
+- “Even drops of black give even steps.” The first drops darken white paint a lot.
+- “Range means how many tones there are.” It is the distance from the lightest to the darkest.
 
 ## Questions
 
 ```yaml
-- question: "A student's drawing uses only values 3 through 7 on a 10-step scale. The drawing looks flat and lacks a convincing sense of light. What is the most likely cause?"
+- question: "1 is white, 9 is black. A drawing uses the values 3, 4, 4, 6 and 7. How large is its range?"
   type: multiple-choice
   options:
-    - "The student chose the wrong drawing medium"
-    - "The student drew from imagination instead of observation"
-    - "The student compressed the tonal range into mid-tones, avoiding both the light and dark extremes"
-    - "The student used too many different values rather than simplifying to three or four"
+    - "7 steps"
+    - "5 steps"
+    - "4 steps"
+    - "3 steps"
   answer: 2
-  explanation: "Compressing values into a narrow mid-tone band is the most common beginner error — it produces drawings that look hazy or flat because there is no contrast to suggest a light source or define form. A convincing sense of dimension requires pushing toward the extremes: near-white highlights and near-black darks. The value scale exercise specifically trains students to reach those extremes, because they feel 'too much' until practiced."
+  explanation: "Count from the lightest, 3, to the darkest, 7: 7 minus 3 is 4. How many tones there are does not matter."
 
-- question: "An artist wants to paint a portrait that evokes delicacy and soft morning light. They choose a 'high-key' value approach. What does this mean for the composition?"
+- question: "Your scene has the values 1, 5 and 9. Your pencil reaches only 7. Which row keeps the scene readable?"
   type: multiple-choice
   options:
-    - "Most values cluster in the dark range, with just a few highlights for contrast"
-    - "Values are distributed evenly across the full range from white to black"
-    - "Most values cluster in the light range, with a single dark shape providing accent and commanding attention"
-    - "Strong equal contrast between light and dark is applied throughout the painting"
-  answer: 2
-  explanation: "A high-key composition clusters values in the light range (steps 1–4 on a ten-step scale), which creates the mood of brightness and delicacy. The power of a single dark accent in a high-key work is enormous precisely because it breaks the prevailing lightness — the eye is drawn to it immediately. A low-key composition does the opposite, living in the darks. The key choice is a deliberate compositional decision, not just a reflection of subject matter."
+    - "1, 7, 5"
+    - "1, 4, 7"
+    - "7, 4, 1"
+    - "1, 5, 5"
+  answer: 1
+  explanation: "The order stays and all three can be told apart. The other rows swap two places, turn light into dark or make two alike."
 
-- question: "Squinting at a subject while drawing helps reveal its underlying value structure by suppressing fine detail."
+- question: "A strip of gray paper held against a drawing seems to vanish where the drawing has the same value."
   type: true-false
   answer: true
-  explanation: "Squinting reduces visual acuity, which collapses texture, color, and small detail into broader masses of light and dark. This makes it much easier to identify the big shapes of highlight, mid-tone, and shadow that organize the image before any detail is added. Artists use this technique as a quick check to see whether their value structure is reading clearly as simplified shapes — if it doesn't hold up when squinted at, it won't hold up at normal viewing distance either."
+  explanation: "Two equal values make no edge, so the strip tells you the value of that place."
 
-- question: "Adding more dark values to a drawing always improves its sense of form and dimension."
+- question: "In all books value 1 means white."
   type: true-false
   answer: false
-  explanation: "Indiscriminate darkening does not improve form — it can muddy the image and destroy the contrast that creates dimension. What matters is the deliberate placement of darks in service of the composition. Empty whites (preserved highlights) are just as powerful as deep darks; both require protection. A low-key drawing can feel heavy and oppressive if the darks are not balanced by deliberate light accents. The principle is intentional range and contrast, not simply 'darker is better.'"
+  explanation: "Some books count from black to white. Check where white stands before you compare numbers."
 
-- question: "What is 'value keying,' and why does deliberately protecting your lightest lights and darkest darks matter compositionally?"
+- question: "Your scale has seven patches, and the last three look the same. What went wrong, and how can you mend it?"
   type: short-answer
-  answer: "Value keying means choosing which portion of the value scale dominates a composition — high-key (clustered in the lights), low-key (clustered in the darks), or full range. Protecting the extremes matters because the eye is drawn to the greatest contrast. In a high-key painting, a single dark accent immediately commands attention. In a low-key painting, a single light accent does the same. Scattering lights and darks randomly dilutes their power. Reserving them as deliberate accents — placed where you want the viewer to look — transforms value from incidental shading into a compositional tool."
-  explanation: "This is the distinction between controlled rendering and aimless shading: the artist decides in advance what the lightest light and darkest dark will be, then keeps everything else within that intended range. Beginners often add darks reactively and lose their lightest areas; the result is a compressed, muddy image. Planning the key before beginning preserves the full expressive range of the medium."
+  answer: "The pencil had already reached its darkest tone. Make the patches before it lighter, or take a softer pencil for the last ones."
+  explanation: "More pressure only makes the paper shiny."
 ```
 
 ## Explainer
 
-You already understand that light striking an object creates predictable zones of brightness and shadow, and that value describes where any tone falls on the spectrum from light to dark. The value scale takes that understanding and turns it into a practical tool — a graduated strip running from pure white through a series of grays to pure black, typically divided into nine or ten discrete steps. Think of it as a ruler for darkness: just as a ruler lets you measure length precisely, a value scale lets you measure and compare how light or dark any area in your drawing actually is.
+A ruler measures length in centimeters. A value scale measures light and dark. Value means how light or dark something is.
 
-The reason this matters more than it might seem is that **tonal range** — the span of values you use in a given work — controls the entire mood and spatial logic of the image. A drawing that uses only middle grays (values 4 through 6 on a ten-step scale) will feel flat and hazy, like looking through fog. A drawing that pushes from near-white to near-black creates dramatic contrast and a strong sense of light direction. Neither approach is wrong, but the choice must be deliberate. Squinting at your subject collapses detail and reveals the underlying value structure — the big shapes of light, mid-tone, and dark that organize the image before any detail is added.
+Here the scale has nine steps: 1 is white and 9 is black. Some books use ten steps, or put black first.
 
-Building a value scale by hand with your chosen medium is the foundational exercise here. With graphite, you learn that light pressure and few layers produce high values, while heavy pressure, soft pencils, and many overlapping layers push toward the dark end. With charcoal, the scale is wider — you can reach deeper blacks — but controlling the mid-tones requires careful blending and lifting. The physical act of graduating smoothly from one step to the next trains your hand and eye to see value distinctions you previously overlooked. Most beginners compress their range into a narrow band of mid-tones; the scale exercise forces you to explore the extremes.
+To make even steps, start with the two ends. Then make the middle, and then the middles between neighbors. Test your scale by shuffling the patches and putting them back in order.
 
-Once you can see and produce a full range, the next skill is **value keying** — choosing which portion of the scale dominates a composition. A **high-key** image clusters most values in the light range (steps 1–4), suggesting bright daylight or delicacy. A **low-key** image lives in the darks (steps 7–10), evoking mystery or drama. The key you choose determines which values become your accents — in a high-key painting, a single dark shape commands enormous attention precisely because it breaks the prevailing lightness. Protecting your lightest lights and your darkest darks as deliberate compositional accents, rather than scattering them randomly, is what separates controlled rendering from aimless shading.
+Why not just count drops of paint or pencil strokes? Your eye does not count light evenly. A gray card that sends back less than a fifth of the light can look about halfway to white.
+
+The range of a drawing is its darkest value minus its lightest.
+
+Sometimes a scene has more range than your pencil. Say a cellar scene has the values 1, 3, 6 and 9, and your pencil ends at 7. Here is how to squeeze it.
+
+1. Write the ends first: 1 stays 1, and 9 becomes 7.
+2. Move the ones between: 3 becomes 2 or 3, and 6 becomes 5.
+3. Your row is now, for example, 1, 3, 5, 7.
+4. Check the order: what was lighter is still lighter.
+5. The 7 now stands for black, since nothing in the picture is darker.
+
+A lamp is harder, because paper is the lightest you have. So make the lit wall a little gray, and the lamp stays the lightest.
+
+A small range is no fault. Fog, snow and dusk often have one.
+
+A strip of gray paper can be your finder. Where it seems to vanish against a drawing, the two values are equal.
+
+With this ruler in hand, you can plan a picture. That is the job of a value study, a small sketch made before you start.

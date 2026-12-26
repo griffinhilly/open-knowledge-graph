@@ -1,0 +1,149 @@
+{
+ "title": "Four tools of design",
+ "intro": "You are learning four design principles: contrast, alignment, repetition and nearness.",
+ "errors": {
+  "names-another-principle": {
+   "means": "Several principles often work at once, so you may have named another.",
+   "next": "Ask what was changed: a difference, a line, a sameness or a nearness."
+  },
+  "half-hearted-contrast": {
+   "means": "A small difference can look like the careful choice.",
+   "next": "Look from far away and ask whether it still looks like another size."
+  },
+  "all-four-equally": {
+   "means": "The four are taught as a list, so all can seem due everywhere.",
+   "next": "Ask which one this reader needs first."
+  },
+  "rule-as-law": {
+   "means": "A rule of thumb that has often helped can start to feel like a law.",
+   "next": "Ask what the reader would lose if you broke it."
+  },
+  "decoration-for-job": {
+   "means": "The results are often pretty, so they can look like decoration.",
+   "next": "Ask what the reader can do faster."
+  }
+ },
+ "tasks": {
+  "which-of-the-four": {
+   "title": "Which of the four?",
+   "about": "This checks that you can name the principle that a change used."
+  },
+  "which-one-comes-first": {
+   "title": "Which one comes first?",
+   "about": "This checks that you can choose a principle for a reader’s task."
+  },
+  "four-steps-one-notice": {
+   "title": "Four steps, one notice",
+   "materials": "pencil and paper",
+   "setup": "Text: {x}.",
+   "say": "Write the text as one block in one size: version 0. In version 1, make groups with gaps. In version 2, also start every line at one left edge. In version 3, also give the same kind of fact the same look. In version 4, also make one thing clearly larger.\nAfter each version, ask somebody, or yourself after a break: when, and where? Count the seconds. Which step helped most? Read version 4 aloud. Does the order help a listener too?",
+   "watch": [
+    {
+     "see": "If you did all the steps at once:",
+     "means": "You saw the goal and ran to it, so nobody knows what helped.",
+     "next": "Take one step back."
+    },
+    {
+     "see": "If you used contrast in five places:",
+     "means": "All five seemed important.",
+     "next": "Ask which one word may be seen first."
+    },
+    {
+     "see": "If the version with groups was the biggest jump:",
+     "means": "That is common with many small facts.",
+     "next": "Try a text with only two facts."
+    }
+   ]
+  },
+  "break-it-on-purpose": {
+   "title": "Break it on purpose",
+   "materials": "pencil and paper",
+   "setup": "Principle: {p}.\nPage: {x}.",
+   "say": "Draw the page so that the principle holds. Draw it again and break it at one place so that the break says something. Write down what it says. Draw it a third time and break it by a hair, as if by accident.\nShow the last two without a word and ask: what do you notice, and what does it mean? Does the reader find your reason? If not, is the break too small, or is there no reason?",
+   "watch": [
+    {
+     "see": "If your reason is “because it looks better”:",
+     "means": "Taste is allowed, but the reader cannot read it.",
+     "next": "Ask what the broken place says about its content."
+    },
+    {
+     "see": "If nobody notices the break by a hair:",
+     "means": "That is good news about small slips.",
+     "next": "Make it larger until somebody notices."
+    },
+    {
+     "see": "If everybody reads another meaning into it:",
+     "means": "A break calls for a meaning, though not for one certain one.",
+     "next": "Add a word."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "four": "Which principle did the change use? Tap one. Then tap the check mark.",
+  "four.c": "Something was made clearly different from the rest.",
+  "four.a": "Edges or middles were brought onto one line.",
+  "four.r": "The same job got the same look again.",
+  "four.p": "Gaps were changed: near for what belongs together, far for what does not.",
+  "first.i1": "Which two principles pull against each other? Tap one. Then tap the check mark.",
+  "first.i1.why": "Repetition says: like the other warnings. Contrast says: this one must stand out.",
+  "first.i2": "Decide for the reader. Tap one. Then tap the check mark.",
+  "first.i2.why": "Overlooking it would be worst; all the others may go on looking alike.",
+  "first.i3": "What is the trouble? Tap one. Then tap the check mark.",
+  "first.i3.why": "If two things are to differ, let them differ clearly.",
+  "first.i4": "What would you do? Tap one. Then tap the check mark.",
+  "first.i4.why": "Small jumps look like carelessness and give no meaning.",
+  "first.i5": "Choose for this task. Tap one. Then tap the check mark.",
+  "first.i5.why": "If the numbers end at one edge, equal places stand below each other.",
+  "first.i6": "Which principle should come first? Tap one. Then tap the check mark.",
+  "first.i6.why": "The reader first has to see what belongs together.",
+  "first.i7": "Which principle has hardly anything to do here? Tap one. Then tap the check mark.",
+  "first.i7.why": "With a single word there is nothing to group; but it must stand out from its ground.",
+  "first.i8": "What speaks against it? Tap one. Then tap the check mark.",
+  "first.i8.why": "Each principle works against a background where it is not used.",
+  "first.i9": "When is this a good break of the rule? Tap one. Then tap the check mark.",
+  "first.i9.why": "A break that marks the news has a job; without a reason it is an accident.",
+  "first.i10": "Which part has been studied in tests for about a hundred years? Tap one. Then tap the check mark.",
+  "first.i10.why": "Grouping was a subject of the Gestalt psychologists; the other two are habits.",
+  "first.i11": "Which check settles whether it is strong enough? Tap one. Then tap the check mark.",
+  "first.i11.why": "Contrast is one of the few things here for which a standard gives a number.",
+  "first.i12": "Which principle was hurt? Tap one. Then tap the check mark.",
+  "first.i12.why": "What belongs to one table lies too far apart.",
+  "first.i13": "Which principle was hurt? Tap one. Then tap the check mark.",
+  "first.i13.why": "Same job, other look: readers will search for a meaning in the green.",
+  "first.i14": "Which of the four does the listener get only if words or marks carry it as well? Tap one. Then tap the check mark.",
+  "first.i14.why": "Size, edges, look and gaps are for the eye; headings, lists and names tell the same to the ear.",
+  "first.i15": "Which principle would you use? Tap one. Then tap the check mark.",
+  "first.i15.why": "Same job, same look.",
+  "first.i16": "A cook has to turn back and forth. Which principle helps? Tap one. Then tap the check mark.",
+  "first.i16.why": "What is needed together should stand together.",
+  "first.i17": "What does a reader lose? Tap one. Then tap the check mark.",
+  "first.i17.why": "With one left edge the eye finds the next line faster; for two lines on a card, centering does no harm.",
+  "first.i18": "What would you ask? Tap one. Then tap the check mark.",
+  "first.i18.why": "A reason from use can justify it; the wish to break something cannot.",
+  "first.i19": "What would you try? Tap one. Then tap the check mark.",
+  "first.i19.why": "One or two clear differences do it; the rest is noise around the word.",
+  "first.i20": "What does the repetition do for you in the kitchen? Tap one. Then tap the check mark.",
+  "first.i20.why": "What stays the same can be ignored; the eye goes to what differs, the word.",
+  "first.i21": "What do the gaps tell the reader? Tap one. Then tap the check mark.",
+  "first.i21.why": "Only different gaps make groups.",
+  "first.i22": "Which kind of contrast should be added? Tap one. Then tap the check mark.",
+  "first.i22.why": "A difference in pattern can be seen without telling red from green; add the names too.",
+  "first.i23": "Visitors ask whether it has slipped. What does this show? Tap one. Then tap the check mark.",
+  "first.i23.why": "If it were clearly lower, or clearly different, people would take it as meant.",
+  "first.i24": "What is a sensible start? Tap one. Then tap the check mark.",
+  "first.i24.why": "The task tells which of the four helps most.",
+  "first.i25": "Which principle shows it to the reader? Tap one. Then tap the check mark.",
+  "first.i25.why": "One entry was made clearly different from the other nine.",
+  "first.i26": "Which change gives a clear title? Tap one. Then tap the check mark.",
+  "first.i26.why": "Twice the size is seen at once; a step of one or two points looks like a slip.",
+  "first.i27": "Which principle was hurt? Tap one. Then tap the check mark.",
+  "first.i27.why": "What belongs together must be nearer than what does not.",
+  "first.i28": "What holds the row together? Tap one. Then tap the check mark.",
+  "first.i28.why": "The edges meet on one line. That is alignment.",
+  "first.i29": "What have the principles done here? Tap one. Then tap the check mark.",
+  "first.i29.why": "The principles serve the reader’s task; a page can be plain and do its job.",
+  "first.i30": "What would you use first? Tap one. Then tap the check mark.",
+  "first.i30.why": "The reader first has to see which tips belong together."
+ }
+}

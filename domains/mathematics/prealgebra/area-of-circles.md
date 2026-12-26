@@ -22,61 +22,88 @@ status: validated
 # Area of Circles
 
 ## Core Idea
-The area of a circle is A = pi * r², where r is the radius. This formula can be motivated by cutting a circle into many thin wedges and rearranging them into an approximate parallelogram with height r and base pi * r, giving area pi * r². The squaring of the radius means that doubling the radius quadruples the area — a key insight about how area scales differently from length. Circle area is used in calculating the cross-sections of cylinders, the area of sectors, and countless applications in science and engineering.
+The area of a circle is how much flat surface it covers.
+You find it as pi times the radius times the radius: A = πr².
+The radius goes from the center to the edge, half of the way across.
+Pi is a little more than 3, and 3.14 is close to it but not exact.
+A circle with twice the radius has four times the area.
 
 ## How It's Best Learned
-Show the wedge-rearrangement demonstration (physically or with animation). Emphasize that you must use the radius, not the diameter, in the formula. If given the diameter, first divide by 2. Practice computing areas for given radii, and also working backward — given the area, find the radius. Compare with circumference to help students distinguish the two formulas.
+1. Draw around a mug on squared paper. Mark the center and the radius.
+2. Draw a square with the radius as its side. How often would it fit into the circle? A little more than 3 times.
+3. Find an area. With a radius of 3 cm, 3 × 3 = 9, so the area is 9π. With 3.14 that is about 28.26 square centimeters.
+4. Now start with the way across, 10 cm. Halve it first: 5. The area is 25π.
+5. Go backward from 49π. Which number times itself is 49? The radius is 7.
+6. Each time, say what is asked: the surface (the area) or the way around (the circumference).
+
+If you are stuck, draw the radius and write its length on it before you use a rule.
 
 ## Common Misconceptions
-- Using the diameter instead of the radius in the formula (computing pi * d² instead of pi * r²).
-- Forgetting to square the radius (computing pi * r instead of pi * r²).
-- Mixing up area and circumference formulas.
+- “A circle 10 cm across has the area 100π.” The radius is 5 cm, so the area is 25π.
+- “5² is 10.” It means 5 × 5 = 25.
+- “πr² is the way around.” That is the area, in square units. The way around is 2πr.
+- “Twice the radius, twice the area.” The area becomes four times as large.
+- “The area is exactly 78.5.” With 3.14 for pi, it is only about 78.5.
 
 ## Questions
 
 ```yaml
-- question: "Circle A has a radius of 3 cm. Circle B has a radius of 6 cm. How many times larger is Circle B's area than Circle A's?"
+- question: "Circle A has a radius of 3 cm and circle B a radius of 6 cm. The area of B is how many times the area of A?"
   type: multiple-choice
   options:
-    - "2 times larger — the radius doubled, so the area doubles"
-    - "3 times larger — corresponding to the ratio of their radii"
-    - "4 times larger — area scales with the square of the radius"
-    - "6 times larger — because pi multiplies the squared difference"
+    - "2 times"
+    - "3 times"
+    - "4 times"
+    - "6 times"
   answer: 2
-  explanation: "Area scales with the square of the radius: A = πr². Circle A has area π(3²) = 9π. Circle B has area π(6²) = 36π. The ratio is 36π ÷ 9π = 4. When the radius doubles, area quadruples — not doubles. This is because area is two-dimensional: it grows in both directions simultaneously. The tempting wrong answer (2 times) treats area as if it scales linearly with radius, like circumference does. The r² in the formula is the key: doubling r multiplies area by 2² = 4."
+  explanation: "The areas are 9π and 36π, and 36 ÷ 9 = 4. Circle B is twice as long and twice as wide. The factor 2 is true only for the way around."
 
-- question: "A circle has a diameter of 10 cm. Which calculation correctly finds its area?"
+- question: "A circle has a diameter of 10 cm. Which calculation gives its area?"
   type: multiple-choice
   options:
-    - "π × 10² = 100π cm² — applying the formula directly to the given measurement"
-    - "π × 5² = 25π cm² — dividing the diameter by 2 to get the radius first"
-    - "2π × 10 = 20π cm² — using the circumference formula"
-    - "π × (10/2) = 5π cm² — dividing diameter by 2 but not squaring"
+    - "π × 10² = 100π square cm"
+    - "π × 5² = 25π square cm"
+    - "2π × 10 = 20π square cm"
+    - "π × 5 = 5π square cm"
   answer: 1
-  explanation: "The formula A = πr² requires the radius, not the diameter. A diameter of 10 cm means the radius is 5 cm (half the diameter). The correct area is π × 5² = 25π ≈ 78.5 cm². Using the diameter directly — π × 10² = 100π — gives an answer exactly four times too large. This is the most common computational error with circle area: failing to halve the diameter before squaring. Always ask 'Is this the radius or the diameter?' before substituting into the formula."
+  explanation: "The diameter is 10 cm, so the radius is 5 cm. The area is π × 5² = 25π, about 78.5 square cm. With 10 in place of 5, the answer is four times too large. The answer 5π forgets to square the radius, and 20π mixes up two rules."
 
 - question: "Doubling the radius of a circle doubles its area."
   type: true-false
   answer: false
-  explanation: "Doubling the radius quadruples the area. If the original radius is r, the original area is πr². If the radius doubles to 2r, the new area is π(2r)² = π × 4r² = 4πr² — exactly four times the original. Circumference scales linearly (C = 2πr), so doubling the radius does double the circumference. Confusing the two formulas leads to the intuition that area also doubles, but the r² in the area formula means area grows much faster than radius."
+  explanation: "Take radius 3. The area is 9π. Now take radius 6. The area is 36π, which is four times as much. The distance around does double, from 6π to 12π."
 
-- question: "The formula A = πr² can be derived by rearranging a circle's wedge-shaped slices into an approximate rectangle with height r and base πr."
+- question: "Cut a circle into many thin wedges and lay them side by side, points up and down in turn. The shape is nearly a rectangle with height r and length πr."
   type: true-false
   answer: true
-  explanation: "This is the standard geometric motivation for the formula. Slice a circle into many thin wedges (like a pizza), then alternate them pointing up and down. As the wedges become infinitely thin, the resulting shape becomes a rectangle: its height equals the radius r (the length of each wedge), and its base equals half the circumference = πr (half the perimeter wraps along the top, half along the bottom). Area of rectangle = r × πr = πr². This derivation shows where the formula comes from rather than treating it as an arbitrary rule."
+  explanation: "The more wedges you cut, the closer the shape comes to a rectangle. Its height is the radius r. Its length is half of the way around the circle, which is πr. So the area is r × πr = πr²."
 
-- question: "Why does doubling a circle's radius quadruple its area rather than double it?"
+- question: "Why does a circle with twice the radius have four times the area, and not twice?"
   type: short-answer
-  answer: "Because area is two-dimensional and the formula A = πr² squares the radius. When the radius doubles, the squared term grows by a factor of 2² = 4. The circle grows in both length and width simultaneously when the radius increases, so area grows as the product of two doublings."
-  explanation: "This contrasts with circumference (C = 2πr), which scales linearly — double the radius, double the circumference. Area's quadratic dependence on radius appears throughout science and engineering: a pipe twice as wide carries four times the flow, a photograph blown up to twice the linear size needs four times the ink. Recognizing that area and length scale differently is one of the most important and frequently applied geometric insights."
+  answer: "The radius is multiplied by itself: 2r × 2r = 4 × r × r."
+  explanation: "The circle grows in two directions. The way around has the radius only once, so it only doubles. In the same way, a picture printed twice as wide and twice as high needs four times the ink."
 ```
 
 ## Explainer
 
-You already know that the circumference of a circle is C = 2πr — the total distance around the edge. Area asks a different question: how much flat space does the circle cover? To see where A = πr² comes from, imagine slicing a circle like a pizza into many thin wedges. Now fan those wedges out and lay them alternately pointing up and down, fitting them together like teeth on two combs. The resulting shape is nearly a rectangle. As you cut into thinner and thinner slices, the bumpy top and bottom edges become smoother, and the shape approaches a true rectangle. The height of that rectangle is the radius r, and the length is half the circumference — πr. Area of the rectangle = height × length = r × πr = πr². That is where the formula comes from.
+You can measure a circle in two ways. The way around it, called the **circumference**, tells how long the edge is. The **area** tells how much flat surface is inside.
 
-Notice what the formula tells you about **scaling**. Circumference scales with r (double the radius, double the circumference), but area scales with r² (double the radius, quadruple the area). If one circle has radius 3 cm and another has radius 6 cm, the bigger one is not twice as large in area — it is four times as large. This is because area is two-dimensional: it grows in both length and width when the radius increases. This square relationship appears constantly in science and engineering — why a pipe twice as wide can carry four times the flow, why a photograph blown up to twice the size needs four times the ink.
+The **radius** goes from the center of the circle to its edge. Pi, written π, is a little more than 3. The number 3.14 is close to it, but it is only an approximation. The rule for the area is pi times the radius times the radius. You write it A = πr².
 
-The most common error is using the diameter instead of the radius. If you are given a diameter of 10, your radius is 5, and A = π(5²) = 25π ≈ 78.5 square units. Using the diameter directly would give π(10²) = 100π — exactly four times too large. Before substituting into A = πr², always ask: "Is this number the radius or the diameter?" If it is the diameter, divide by 2 first. A helpful memory trick: the radius goes to the center, and the formula uses the radius because we defined the circle by how far we reach out from the center.
+Here is why it works. Picture a circle cut into many thin wedges, like slices of pie. Lay them side by side, one point up, the next point down. Together they make nearly a rectangle. Its height is the radius r. Half of the circle’s edge lies along the top and half along the bottom. So its length is half the way around, which is πr. The area is r × πr = πr². The thinner the wedges, the closer the shape comes to a rectangle.
 
-You can also work backward: given the area, find the radius. If A = 50π, then πr² = 50π, so r² = 50, and r = √50 ≈ 7.07. This uses your knowledge of exponents and square roots from earlier topics. The two-way fluency — plugging in to find area, and unpacking area to find radius — prepares you for surface area and volume work ahead, where circular cross-sections appear inside cylinders, cones, and spheres.
+Always use the radius, not the way across. If you know the way across, halve it first.
+
+Here is a worked example. A round table is 80 cm across. How large is its top?
+
+Halve the distance across to get the radius:
+80 ÷ 2 = 40 cm
+Multiply the radius by itself:
+40 × 40 = 1,600
+So the area is exactly 1,600π square centimeters. With 3.14 for pi, it is about 5,024 square centimeters. Check it with a square around the table. That square has 80 × 80 = 6,400 square centimeters. The circle must be smaller, and it is.
+
+You can go backward too. If the area is 49π, then r × r = 49, so r = 7.
+
+Circles grow fast. A radius of 3 cm gives 9π, and a radius of 6 cm gives 36π. That is four times as much. The way around only doubles, from 6π to 12π.
+
+Watch the units. Area is in square centimeters, and the circumference is in centimeters.

@@ -1,0 +1,934 @@
+{
+ "topic": "rhythm-through-brushwork-and-gestural-mark",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: rhythm made by strokes: their direction, length, pressure and spacing; zones with different strokes",
+  "field": "a field of strokes can keep one direction, turn step by step, or change from zone to zone",
+  "trace": "a stroke shows how it was made: pressure, amount of paint, direction, speed",
+  "meant": "free marks can be planned; a neat row can be empty habit; you cannot read a mood off a stroke",
+  "works": "Van Gogh’s Starry Night: curving strokes in the sky; Cézanne: parallel strokes in patches; ink painters of East Asia: bamboo in single strokes",
+  "study": "a computer study found van Gogh’s strokes regular in shape and close together, more so than those of other painters it looked at"
+ },
+ "can": {
+  "field": {
+   "claim": "recognize",
+   "does": "reads the order in a field of strokes"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "finds what the maker did from the trace of a stroke"
+  },
+  "zones": {
+   "claim": "produce",
+   "does": "draws a scene only with strokes, one rhythm for each zone"
+  },
+  "hand": {
+   "claim": "explain",
+   "does": "tests what can be read from a stroke and what cannot"
+  }
+ },
+ "errors": {
+  "misses-the-border": {
+   "looks": "does not see that there are two zones",
+   "suggests": "may look at one row only",
+   "next": "compare the first row with the last, and the left end with the right"
+  },
+  "misses-the-turning": {
+   "looks": "does not see that the strokes turn step by step",
+   "suggests": "may see only that they differ",
+   "next": "say the directions aloud from left to right"
+  },
+  "finds-order-in-a-jumble": {
+   "looks": "finds order where there is none",
+   "suggests": "a few equal neighbors are enough for the eye",
+   "next": "test the second and third row as well"
+  },
+  "misses-the-order": {
+   "looks": "sees a jumble where there is order",
+   "suggests": "many strokes look wild at first",
+   "next": "read one row, then compare it with the next"
+  },
+  "mixes-up-pressure-and-paint": {
+   "looks": "mixes up pressure and amount of paint",
+   "suggests": "both change how dark a line is",
+   "next": "does the line get wider, or do gaps appear in it?"
+  },
+  "mixes-up-path-and-pressure": {
+   "looks": "mixes up the path of the hand and its pressure",
+   "suggests": "both belong to one movement",
+   "next": "did the line change its course, or its width?"
+  },
+  "reads-a-mood": {
+   "looks": "looks for a mood",
+   "suggests": "wild strokes suggest a wild painter",
+   "next": "what did the hand do? leave the heart out"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "finds zones or a turning in an even field",
+   "suggests": "every stroke here runs the same way.",
+   "next": "Look for one stroke that differs."
+  },
+  "overlooks-the-paint": {
+   "looks": "says the hand turned when the paint ran low or pooled",
+   "suggests": "the paint made this trace, not a turn of the hand.",
+   "next": "Look for gaps, drops or a color that fades."
+  },
+  "overlooks-the-course": {
+   "looks": "says pressure or paint when the hand turned",
+   "suggests": "the line or the strokes took a new direction here. Width and paint stayed as they were.",
+   "next": "Follow the trace with a finger. Where does it turn?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-field-of-strokes",
+   "can": "field",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "field",
+    "groups": {
+     "o": "one direction all over",
+     "z": "two zones, each with its own direction",
+     "t": "the direction turns step by step",
+     "n": "no steady order"
+    },
+    "items": [
+     {
+      "t": "/ / / / / / /\n/ / / / / / /\nIn words: 2 rows of 7, each stroke leaning right",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "/ / / / – – – –\n/ / / / – – – –\n/ / / / – – – –\nIn words: 3 rows, each: 4 strokes leaning right, then 4 flat",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "– – / / │ │ \\ \\\n– – / / │ │ \\ \\\n– – / / │ │ \\ \\\nIn words: 3 equal rows, each: flat, flat, leaning right, leaning right, upright, upright, leaning left, leaning left",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "/ │ \\ \\ │ /\n\\ – │ │ │ /\n– │ │ / – \\\nIn words: row 1: leaning right, upright, leaning left, leaning left, upright, leaning right; row 2: leaning left, flat, upright, upright, upright, leaning right; row 3: flat, upright, upright, leaning right, flat, leaning left",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\\n\\ \\ \\ \\ \\\n\\ \\ \\ \\ \\\n\\ \\ \\ \\ \\\nIn words: 4 rows of 5, each stroke leaning left",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "│ │ │ / / / / /\n│ │ │ / / / / /\n│ │ │ / / / / /\nIn words: 3 rows, each: 3 strokes upright, then 5 leaning right",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "│ │ / / – – \\ \\\n│ │ / / – – \\ \\\n│ │ / / – – \\ \\\nIn words: 3 equal rows, each: upright, upright, leaning right, leaning right, flat, flat, leaning left, leaning left",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "/ / \\ │ \\ /\n– / / \\ / \\\n– │ \\ \\ │ –\nIn words: row 1: leaning right, leaning right, leaning left, upright, leaning left, leaning right; row 2: flat, leaning right, leaning right, leaning left, leaning right, leaning left; row 3: flat, upright, leaning left, leaning left, upright, flat",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "– – – – – – –\n– – – – – – –\n– – – – – – –\nIn words: 3 rows of 7, each stroke flat",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "│ │ │ │ │ │ │ │\n/ / / / / / / /\n/ / / / / / / /\nIn words: row 1: 8 strokes upright; row 2: 8 strokes leaning right; row 3: 8 strokes leaning right",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "\\ \\ │ │ / / – –\n\\ \\ │ │ / / – –\n\\ \\ │ │ / / – –\nIn words: 3 equal rows, each: leaning left, leaning left, upright, upright, leaning right, leaning right, flat, flat",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "/ – │ \\ │ │\n│ / \\ │ \\ /\n│ │ – / / /\nIn words: row 1: leaning right, flat, upright, leaning left, upright, upright; row 2: upright, leaning right, leaning left, upright, leaning left, leaning right; row 3: upright, upright, flat, leaning right, leaning right, leaning right",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "│ │ │ │ │\n│ │ │ │ │\n│ │ │ │ │\nIn words: 3 rows of 5, each stroke upright",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "│ │ │ │ │ │ │ │\n\\ \\ \\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\ \\ \\\nIn words: row 1: 8 strokes upright; row 2: 8 strokes leaning left; row 3: 8 strokes leaning left",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "/ / │ │ \\ \\ – –\n/ / │ │ \\ \\ – –\n/ / │ │ \\ \\ – –\nIn words: 3 equal rows, each: leaning right, leaning right, upright, upright, leaning left, leaning left, flat, flat",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "\\ │ \\ \\ / –\n– – / │ │ –\n– │ \\ / │ /\nIn words: row 1: leaning left, upright, leaning left, leaning left, leaning right, flat; row 2: flat, flat, leaning right, upright, upright, flat; row 3: flat, upright, leaning left, leaning right, upright, leaning right",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "│ │ │ │ │\n│ │ │ │ │\n│ │ │ │ │\n│ │ │ │ │\nIn words: 4 rows of 5, each stroke upright",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\ \\ \\ \\\n– – – – – – – –\n– – – – – – – –\nIn words: row 1: 8 strokes leaning left; row 2: 8 strokes flat; row 3: 8 strokes flat",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "│ \\ – / │\n│ \\ – / │\n│ \\ – / │\nIn words: 3 equal rows, each: upright, leaning left, flat, leaning right, upright",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "│ \\ \\ / │ \\\n/ \\ – │ │ –\n\\ │ \\ \\ / /\nIn words: row 1: upright, leaning left, leaning left, leaning right, upright, leaning left; row 2: leaning right, leaning left, flat, upright, upright, flat; row 3: leaning left, upright, leaning left, leaning left, leaning right, leaning right",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "│ │ │ │ │ │\n│ │ │ │ │ │\n│ │ │ │ │ │\nIn words: 3 rows of 6, each stroke upright",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\ \\ \\\n│ │ │ │ │ │ │ │\nIn words: row 1: 8 strokes leaning left; row 2: 8 strokes leaning left; row 3: 8 strokes upright",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "/ – \\ │ / –\n/ – \\ │ / –\n/ – \\ │ / –\nIn words: 3 equal rows, each: leaning right, flat, leaning left, upright, leaning right, flat",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "│ / – – – /\n\\ \\ – │ │ –\n│ \\ – – / \\\nIn words: row 1: upright, leaning right, flat, flat, flat, leaning right; row 2: leaning left, leaning left, flat, upright, upright, flat; row 3: upright, leaning left, flat, flat, leaning right, leaning left",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\\nIn words: 2 rows of 6, each stroke leaning left",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "– – – – – – – –\n│ │ │ │ │ │ │ │\n│ │ │ │ │ │ │ │\nIn words: row 1: 8 strokes flat; row 2: 8 strokes upright; row 3: 8 strokes upright",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "/ – \\ │ / – \\ │\n/ – \\ │ / – \\ │\n/ – \\ │ / – \\ │\nIn words: 3 equal rows, each: leaning right, flat, leaning left, upright, leaning right, flat, leaning left, upright",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "– / – – │ –\n│ / │ / – /\n│ \\ \\ – / –\nIn words: row 1: flat, leaning right, flat, flat, upright, flat; row 2: upright, leaning right, upright, leaning right, flat, leaning right; row 3: upright, leaning left, leaning left, flat, leaning right, flat",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "│ │ │ │ │ │ │\n│ │ │ │ │ │ │\nIn words: 2 rows of 7, each stroke upright",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "│ │ │ │ \\ \\ \\ \\\n│ │ │ │ \\ \\ \\ \\\n│ │ │ │ \\ \\ \\ \\\nIn words: 3 rows, each: 4 strokes upright, then 4 leaning left",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "\\ │ / – \\ │\n\\ │ / – \\ │\n\\ │ / – \\ │\nIn words: 3 equal rows, each: leaning left, upright, leaning right, flat, leaning left, upright",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "/ │ │ – – /\n│ – │ │ \\ │\n– / / │ \\ –\nIn words: row 1: leaning right, upright, upright, flat, flat, leaning right; row 2: upright, flat, upright, upright, leaning left, upright; row 3: flat, leaning right, leaning right, upright, leaning left, flat",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\ \\ \\ \\\n\\ \\ \\ \\ \\ \\ \\ \\ \\\nIn words: 4 rows of 9, each stroke leaning left",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "\\ \\ \\ \\ \\ │ │ │\n\\ \\ \\ \\ \\ │ │ │\n\\ \\ \\ \\ \\ │ │ │\nIn words: 3 rows, each: 5 strokes leaning left, then 3 upright",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "– \\ │ / – \\ │ /\n– \\ │ / – \\ │ /\n– \\ │ / – \\ │ /\nIn words: 3 equal rows, each: flat, leaning left, upright, leaning right, flat, leaning left, upright, leaning right",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "│ │ │ – │ \\\n/ │ – │ / /\n– / \\ │ – /\nIn words: row 1: upright, upright, upright, flat, upright, leaning left; row 2: leaning right, upright, flat, upright, leaning right, leaning right; row 3: flat, leaning right, leaning left, upright, flat, leaning right",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "/ / / / /\n/ / / / /\n/ / / / /\n/ / / / /\nIn words: 4 rows of 5, each stroke leaning right",
+      "g": "o",
+      "e": {
+       "z": "sees-a-change-that-is-not-there",
+       "t": "sees-a-change-that-is-not-there",
+       "n": "misses-the-order"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "– – – – – \\ \\ \\\n– – – – – \\ \\ \\\n– – – – – \\ \\ \\\nIn words: 3 rows, each: 5 strokes flat, then 3 leaning left",
+      "g": "z",
+      "e": {
+       "o": "misses-the-border",
+       "t": "misses-the-border",
+       "n": "misses-the-border"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "/ / – – \\ \\ │ │\n/ / – – \\ \\ │ │\n/ / – – \\ \\ │ │\nIn words: 3 equal rows, each: leaning right, leaning right, flat, flat, leaning left, leaning left, upright, upright",
+      "g": "t",
+      "e": {
+       "o": "misses-the-turning",
+       "z": "misses-the-turning",
+       "n": "misses-the-turning"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "– – \\ \\ – /\n/ / / \\ – –\n– │ / / – /\nIn words: row 1: flat, flat, leaning left, leaning left, flat, leaning right; row 2: leaning right, leaning right, leaning right, leaning left, flat, flat; row 3: flat, upright, leaning right, leaning right, flat, leaning right",
+      "g": "n",
+      "e": {
+       "o": "finds-order-in-a-jumble",
+       "z": "finds-order-in-a-jumble",
+       "t": "finds-order-in-a-jumble"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-hand-do",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trace",
+    "groups": {
+     "p": "the pressure changed",
+     "a": "the paint ran low, or there was much of it",
+     "d": "the hand changed its direction"
+    },
+    "items": [
+     {
+      "t": "A brush line begins as thin as a hair, swells and closes to a hair again",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "A bamboo leaf in one stroke: pointed, broad in the middle, pointed",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "Pen with a split tip: every line downward is thick, every line upward thin",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A row of dots with a soft brush: small, larger, largest, all equally black",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "An evenly dark line, broader at one place where the brush hairs spread",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "Crayon line: pale and thin at first, then broad and waxy where it dug into the paper",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A long stroke that narrows to a point as the brush leaves the paper",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "Pencil line with a deep groove you can feel from the back",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "A full, black line that gets broader exactly at each beat of a drum",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "Three strokes side by side with one brush, equally wet: narrow, middle, broad",
+      "g": "p",
+      "e": {
+       "a": "mixes-up-pressure-and-paint",
+       "d": "mixes-up-path-and-pressure"
+      }
+     },
+     {
+      "t": "A broad line that breaks up into fine parallel streaks toward its end",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "White paper shows through a dry stroke like combed hair",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "A bead of wet ink has collected at the lower end of the line",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "The first of five equal strokes is deep blue, the fifth hardly blue",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "The edge of a stroke has crept outward into the damp paper",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "Thick ridges of oil paint stand up on both sides of the stroke",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "A drop has run down from the stroke all by itself",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Same width from end to end, but the second half is full of tiny gaps",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "An ink line of one width: full at first, then gray, then gone",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "After a dip into the pot the next stroke is dark again",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-pressure-and-paint",
+       "d": "overlooks-the-paint"
+      }
+     },
+     {
+      "t": "An even marker line runs right, then sharply down",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "One line of equal width curls into a spiral",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "Zigzag with a felt pen: ten corners, one thickness",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "A wave of even ink: up, over, down, up again",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "Grass strokes lean left on one side of the path, right on the other",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "A line doubles back and crosses itself once",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "Rows of short strokes fan out from one point like rays",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "An even line bends around a cup and closes behind it",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "Short dabs, all equal, each turned a little further than the last",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     },
+     {
+      "t": "A straight line has one small hook at its end, no thicker than the rest",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-path-and-pressure",
+       "a": "overlooks-the-course"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-scene-of-strokes-only",
+   "can": "zones",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "a field, a tree and the sky",
+      "a": "field: short, all leaning one way; tree: long and upright; sky: turning step by step"
+     },
+     {
+      "z": "rain, a roof and a puddle",
+      "a": "rain: long and slanted; roof: short and flat, in rows; puddle: rings"
+     },
+     {
+      "z": "a road, a wall and smoke",
+      "a": "road: long and flat; wall: short, upright; smoke: curls that widen"
+     },
+     {
+      "z": "a river, stones and reeds",
+      "a": "river: long waves; stones: short curved strokes; reeds: upright, thin to thick"
+     }
+    ]
+   },
+   "materials": "paper, pencil or a brush with water color or ink; a finger dipped in water on dark paper works too",
+   "setup": "the scene: {z}",
+   "ask": "no outlines today: only strokes | give each zone its own rule for direction, length and gap; for example: {a} | write the three rules first, then draw | where two zones meet: a hard border, or strokes that change over slowly? choose | now let one stroke in a calm zone break the rule: what happens? | show it without telling what it is, or look again tomorrow: do the zones hold together? | without sight: press strokes into soft clay or dough with the edge of a card, and read the zones with a finger",
+   "watch": [
+    {
+     "see": "all zones look alike",
+     "means": "your hand has one favorite stroke",
+     "next": "change length or direction a lot, not a little"
+    },
+    {
+     "see": "it looks like a mess",
+     "means": "a zone may have lost its rule",
+     "next": "cover the rest and check one zone: same direction, same gap?"
+    },
+    {
+     "see": "outlines have crept in",
+     "means": "the hand is used to them",
+     "next": "go over them with strokes of the zone"
+    }
+   ],
+   "safety": "put paper under wet paint, wash your hands afterward, and keep paint out of mouth and eyes"
+  },
+  {
+   "id": "what-a-stroke-cannot-tell",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "slow and calm",
+      "n": "fast and wild"
+     },
+     {
+      "m": "with a tight grip",
+      "n": "with a loose arm"
+     },
+     {
+      "m": "with your usual hand",
+      "n": "with your other hand"
+     }
+    ]
+   },
+   "materials": "paper, pencil or brush",
+   "setup": "two ways to draw: {m}, and {n}",
+   "ask": "fill a sheet with one rhythm of strokes, {m} | fill a second one, {n} | then a third: move as in the second way, but try to make it look like the first | mix the sheets; a partner says how each was made; alone: look at them after two days | which guess was right, and by which trace: width, edge, gaps, course? | now somebody says: “This painter was angry; you can see it in the strokes.” What can you really see? what would you need to know: a letter, a witness, other works? | write one sentence that begins with “The strokes show ...” and one that begins with “The strokes do not show ...”",
+   "watch": [
+    {
+     "see": "the third sheet fools your partner",
+     "means": "then the look alone does not prove how it was made",
+     "next": "look at the edges and ends of the strokes under good light"
+    },
+    {
+     "see": "all guesses are right",
+     "means": "some traces are reliable",
+     "next": "write down which trace gave it away"
+    },
+    {
+     "see": "the answer is “art is feeling anyway”",
+     "means": "you may feel a lot in front of it",
+     "next": "keep your feeling and the painter’s feeling apart"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kinds of rhythm in a row of shapes": "rhythm-through-repetition-and-variation",
+  "what the painter felt": "cannot be read from strokes; not scored",
+  "gesture drawing of people": "gesture-drawing-capturing-movement"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "https://katalog.dhi-paris.fr/vufind/Record/NLM21713548X (summary only)",
+  "https://www.metmuseum.org/toah/hd/pcez/hd_pcez.html (summary only)",
+  "https://philamuseum.org/collection/curated/paul-cezanne (summary only)",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+ ],
+ "lines": {
+  "field": "Each sign is one brush stroke. What order do you find?",
+  "field.o": "All strokes run the same way.",
+  "field.z": "Each zone keeps one direction, and there is a border.",
+  "field.t": "Each stroke or pair of strokes turns a little further than the last.",
+  "field.n": "No direction holds, neither all over nor in a zone.",
+  "field.w1": "Every stroke is leaning right.",
+  "field.w2": "Left all leaning right, right all flat, with a clear border.",
+  "field.w3": "From left to right the stroke turns a little further each time: flat, leaning right, upright, leaning left.",
+  "field.w4": "No direction holds, and no row repeats another.",
+  "field.w5": "Every stroke is leaning left.",
+  "field.w6": "Left all upright, right all leaning right, with a clear border.",
+  "field.w7": "From left to right the stroke turns a little further each time: upright, leaning right, flat, leaning left.",
+  "field.w8": "No direction holds, and no row repeats another.",
+  "field.w9": "Every stroke is flat.",
+  "field.w10": "Above all upright, below all leaning right, with a clear border.",
+  "field.w11": "From left to right the stroke turns a little further each time: leaning left, upright, leaning right, flat.",
+  "field.w12": "No direction holds, and no row repeats another.",
+  "field.w13": "Every stroke is upright.",
+  "field.w14": "Above all upright, below all leaning left, with a clear border.",
+  "field.w15": "From left to right the stroke turns a little further each time: leaning right, upright, leaning left, flat.",
+  "field.w16": "No direction holds, and no row repeats another.",
+  "field.w17": "Every stroke is upright.",
+  "field.w18": "Above all leaning left, below all flat, with a clear border.",
+  "field.w19": "From left to right the stroke turns a little further each time: upright, leaning left, flat, leaning right.",
+  "field.w20": "No direction holds, and no row repeats another.",
+  "field.w21": "Every stroke is upright.",
+  "field.w22": "Above all leaning left, below all upright, with a clear border.",
+  "field.w23": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w24": "No direction holds, and no row repeats another.",
+  "field.w25": "Every stroke is leaning left.",
+  "field.w26": "Above all flat, below all upright, with a clear border.",
+  "field.w27": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w28": "No direction holds, and no row repeats another.",
+  "field.w29": "Every stroke is upright.",
+  "field.w30": "Left all upright, right all leaning left, with a clear border.",
+  "field.w31": "From left to right the stroke turns a little further each time: leaning left, upright, leaning right, flat.",
+  "field.w32": "No direction holds, and no row repeats another.",
+  "field.w33": "Every stroke is leaning left.",
+  "field.w34": "Left all leaning left, right all upright, with a clear border.",
+  "field.w35": "From left to right the stroke turns a little further each time: flat, leaning left, upright, leaning right.",
+  "field.w36": "No direction holds, and no row repeats another.",
+  "field.w37": "Every stroke is leaning right.",
+  "field.w38": "Left all flat, right all leaning left, with a clear border.",
+  "field.w39": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
+  "field.w40": "No direction holds, and no row repeats another.",
+  "trace": "A trace on paper. Which of the three best explains it?",
+  "trace.p": "A soft tip spreads when you press and closes when you lift, so the width changes.",
+  "trace.a": "The width of the tool stays; what changes is how fully the paint covers.",
+  "trace.d": "The line takes another course.",
+  "trace.w3": "Pushed down, the two halves of the tip spread. Going up they stay closed.",
+  "trace.w6": "The broad, dug-in part shows a heavy hand.",
+  "trace.w17": "The hand had gone already. Too much thin paint ran down."
+ }
+}

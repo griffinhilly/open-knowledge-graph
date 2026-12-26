@@ -1,0 +1,788 @@
+{
+ "topic": "figure-anatomy-skeletal-structure",
+ "learner": "self",
+ "understand": {
+  "frame": "the skeleton is the frame inside; it holds, protects and lets us move; an adult has about 206 bones",
+  "masses": "three stiff parts, head, rib cage and pelvis, are joined by the bendable spine",
+  "joints": "hinge: mainly bends and stretches (elbow, knee, finger); ball in a cup: turns in many directions (shoulder, hip); in the forearm one bone turns round the other",
+  "landmarks": "places where bone lies close under the skin help you to find the frame: elbow tip, kneecap, shin, ankle bumps, collarbone",
+  "simple": "egg for the rib cage, bucket for the pelvis, sticks for the limbs",
+  "limits": "joints limit poses; how far they go differs from person to person",
+  "heads": "head counts such as seven and a half are averages for drawing; children have larger heads for their height"
+ },
+ "can": {
+  "joint": {
+   "claim": "recognize",
+   "does": "says which joint makes a movement possible"
+  },
+  "pose": {
+   "claim": "explain",
+   "does": "finds what is impossible in a drawn pose and reckons with head lengths"
+  },
+  "puppet": {
+   "claim": "produce",
+   "does": "builds a paper skeleton and poses it"
+  },
+  "clothed": {
+   "claim": "transfer",
+   "does": "finds the frame inside a clothed figure"
+  }
+ },
+ "errors": {
+  "hinge-for-ball": {
+   "looks": "lets a hinge turn in all directions",
+   "suggests": "elbow and shoulder often move together",
+   "next": "hold the upper arm still in your mind: what can still move?"
+  },
+  "ball-for-hinge": {
+   "looks": "takes a wide swing for a bend",
+   "suggests": "may look only at the hand or foot",
+   "next": "ask: did the whole limb swing, or did it fold?"
+  },
+  "forgets-the-twist": {
+   "looks": "overlooks that the forearm turns",
+   "suggests": "the turn looks like a wrist movement",
+   "next": "think of turning a key: the elbow stays, the thumb goes over"
+  },
+  "bends-a-bone": {
+   "looks": "bends the limb where there is no joint",
+   "suggests": "may draw limbs like rubber",
+   "next": "mark the joints first, draw straight bones between them"
+  },
+  "takes-average-for-law": {
+   "looks": "takes a head count as a law",
+   "suggests": "the number is often taught as a rule",
+   "next": "say: about, for a drawn adult"
+  },
+  "counts-heads-wrong": {
+   "looks": "miscounts head lengths",
+   "suggests": "may forget that the head itself is counted, or uses the wrong part",
+   "next": "write: height divided by heads"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-joint-does-it",
+   "can": "joint",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "joint",
+    "groups": {
+     "h": "a hinge: folds and stretches",
+     "b": "a ball in a cup: swings many ways",
+     "t": "the forearm: one bone turns round the other"
+    },
+    "items": [
+     {
+      "t": "You bring a sandwich from the plate to your mouth. The upper arm stays still.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You sit on a chair and pull one heel back under the seat.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You curl one finger to beckon.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Sitting on a high wall, you let your lower legs dangle and kick.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You open your folded arm until it is straight.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You stand and lift one heel behind you. The thigh still points straight down.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You press the key of a piano, and only the finger tip bends.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You lift a small weight from thigh to shoulder, elbow at your side.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A runner’s shin swings forward from under the bent thigh.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You fold your fingers round a rail.",
+      "g": "h",
+      "e": {
+       "b": "hinge-for-ball",
+       "t": "forgets-the-twist"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You draw a huge circle in the air with a straight arm.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A dancer swings a straight leg forward, sideways and back.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You wave a flag from side to side high over your head, arm straight.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You sit on a chair, feet together, and let both knees fall out to the sides.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A swimmer’s straight arm comes over and enters the water.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You step sideways over a puddle.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You throw your arms wide open to greet a friend.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A goalkeeper lifts a stiff leg to the side to stop a ball.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You reach behind you to find the sleeve of a coat.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A skater draws a wide curve on the ice with one straight, free leg.",
+      "g": "b",
+      "e": {
+       "h": "ball-for-hinge",
+       "t": "forgets-the-twist"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You turn a key in a lock with your elbow resting on the table.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Palm up to catch the rain, palm down to feel the table.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You turn a doorknob. The upper arm hangs still.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You pour water by tipping a cup sideways, elbow at your side.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A screwdriver goes half a turn to the right and back.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You turn a playing card over on the table without lifting the elbow.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You hold a watch at your wrist to your eyes, then show its strap to a friend.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You wobble a flat hand to say “so-so”.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You turn the dial of a radio with your forearm on the armrest.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Thumb to the ceiling, then thumb to the floor, elbow bent at your side.",
+      "g": "t",
+      "e": {
+       "h": "ball-for-hinge",
+       "b": "hinge-for-ball"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-this-pose-be",
+   "can": "pose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pose",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A drawn arm bends halfway between elbow and wrist.",
+      "a": "A bone is bent where there is no joint.",
+      "no": {
+       "The arm is drawn on the wrong side.": "hinge-for-ball",
+       "The hand is missing a finger.": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A drawn knee folds sideways, like a door on a wall.",
+      "a": "The knee is mainly a hinge.",
+      "no": {
+       "The knee is a ball in a cup.": "hinge-for-ball",
+       "The knee has no bones.": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You draw a clothed figure that is 60 cm tall and 7 1/2 heads high.",
+      "a": "8 cm",
+      "no": {
+       "7 1/2 cm": "counts-heads-wrong",
+       "10 cm": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your sheet leaves 30 cm for a figure of 7 1/2 heads.",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "counts-heads-wrong",
+       "3 cm": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The head in your sketch is 3 cm high. The figure shall be 7 heads tall.",
+      "a": "21 cm",
+      "no": {
+       "24 cm": "counts-heads-wrong",
+       "18 cm": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A drawn child is 5 heads tall and 25 cm high.",
+      "a": "5 cm",
+      "no": {
+       "4 cm": "counts-heads-wrong",
+       "6 cm": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A drawn adult and a drawn child both have heads 4 cm high. The adult is 7 heads tall, the child 5.",
+      "a": "8 cm",
+      "no": {
+       "2 cm": "counts-heads-wrong",
+       "28 cm": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Every adult is exactly 7 1/2 heads tall.”",
+      "a": "It turns an average into a law.",
+      "no": {
+       "It should say 8 heads.": "takes-average-for-law",
+       "It should say 7 heads.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You bend a drawn figure forward. The rib cage is an egg.",
+      "a": "It tilts, but keeps its form.",
+      "no": {
+       "It bends like a banana.": "bends-a-bone",
+       "It gets flatter.": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A pupil draws the spine as a straight stick in every pose.",
+      "a": "bending and twisting of the trunk",
+      "no": {
+       "the length of the arms": "counts-heads-wrong",
+       "the size of the head": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In a clothed figure you see a bump at the bent elbow, under the sleeve.",
+      "a": "to place the joint",
+      "no": {
+       "to show a strong muscle": "ball-for-hinge",
+       "to end the upper arm in a curve": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Which place is a poor landmark for finding the frame?",
+      "a": "the middle of the belly",
+      "no": {
+       "the kneecap": "ball-for-hinge",
+       "the elbow tip": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A figure raises one arm straight up. The shoulder in the drawing stays exactly where it was.",
+      "a": "The shoulder rises a little too.",
+      "no": {
+       "The elbow moves up to the ear.": "hinge-for-ball",
+       "The rib cage grows on that side.": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want to check whether both upper arms are equally long in your sketch. One arm is seen from the side, neither points at you.",
+      "a": "measure from shoulder to elbow twice",
+      "no": {
+       "measure from elbow to hand twice": "counts-heads-wrong",
+       "compare the two sleeves by width": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One arm points straight at the viewer and looks short.",
+      "a": "No, things that point at us look shorter.",
+      "no": {
+       "Yes, bones keep their length in every drawing.": "bends-a-bone",
+       "Yes, the arm must be drawn longer.": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A paper puppet has one pin at the shoulder and none at the elbow.",
+      "a": "hand at the mouth",
+      "no": {
+       "arm straight up": "ball-for-hinge",
+       "arm out to the side": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A paper puppet lies flat. Its shoulder pin lets the arm swing in a circle on the table.",
+      "a": "move the arm forward and back",
+      "no": {
+       "move the arm up": "ball-for-hinge",
+       "move the arm down": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You draw from a picture of a skeleton: skull, rib cage, pelvis. The legs begin at the lowest rib.",
+      "a": "spine and pelvis",
+      "no": {
+       "kneecap and shin": "counts-heads-wrong",
+       "collarbone and shoulder": "counts-heads-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Order A: clothes, then body, then joints. Order B: joints, body, clothes. The pose is new.",
+      "a": "The frame decides where cloth can fall.",
+      "no": {
+       "Clothes are easier to draw at the end.": "ball-for-hinge",
+       "Joints are the darkest part of a drawing.": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cartoon hero has arms like noodles. The maker did it on purpose.",
+      "a": "A style may break the rule knowingly.",
+      "no": {
+       "It is wrong, since arms have bones.": "takes-average-for-law",
+       "It is right, since bones can bend.": "bends-a-bone"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A photo shows an acrobat folded flat, chest on the knees. A pupil wants to draw everybody like that.",
+      "a": "Range of movement differs between people.",
+      "no": {
+       "An acrobat has no hip joints.": "takes-average-for-law",
+       "Everybody can bend equally far.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A figure stands on one leg. Its pelvis is drawn level, like a shelf. In your reference picture it tilts.",
+      "a": "the picture in front of you",
+      "no": {
+       "the shelf, since bones are stiff": "bends-a-bone",
+       "neither, leave the pelvis out": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A baby has about 270 bones, an adult about 206.",
+      "a": "Some bones grow together.",
+      "no": {
+       "Some bones get lost.": "counts-heads-wrong",
+       "Adults have fewer joints to move.": "ball-for-hinge"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A figure is 40 cm tall. You drew a head of 8 cm. It was meant to be an adult of about 7 heads.",
+      "a": "5",
+      "no": {
+       "7": "takes-average-for-law",
+       "32": "counts-heads-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-skeleton-of-paper",
+   "can": "puppet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "waving from a hill",
+      "c": "which joint swings, and which one folds?"
+     },
+     {
+      "p": "sitting on a crate and reading",
+      "c": "where do hips and knees fold?"
+     },
+     {
+      "p": "climbing over a low fence",
+      "c": "which leg swings, and which one stands?"
+     },
+     {
+      "p": "picking up a coin",
+      "c": "how do knees, hips and spine share the work?"
+     }
+    ]
+   },
+   "materials": "stiff paper such as a cereal box, blunt scissors, pencil, a picture of a skeleton from a book, modeling clay or small bits of tape for the joints",
+   "setup": "the pose: {p}",
+   "ask": "cut out: egg for the head, large egg for the rib cage, bucket for the pelvis, four long strips for the arms, four longer ones for the legs, two small wedges for the feet | lay them on the table like the picture of the skeleton; the gap between ribs and pelvis is the spine | make each head length count: how many heads tall is your figure? an adult in a drawing is about seven and a half, but any number is allowed | now lay the pose; move parts only at the joints | think: {c} | check: is any strip bent in its middle? is every upper arm as long as the other one? | draw round the parts, then dress the figure with a few lines | let a partner, or you yourself tomorrow, name the pose without a hint",
+   "watch": [
+    {
+     "see": "the pose works only if a strip bends",
+     "means": "bones are stiff",
+     "next": "move the joint above or below it"
+    },
+    {
+     "see": "the arms are of different length",
+     "means": "a bone does not grow with the pose",
+     "next": "lay one strip on the other and trim"
+    },
+    {
+     "see": "the trunk moves as one block",
+     "means": "the spine was forgotten",
+     "next": "tilt ribs and pelvis against each other"
+    },
+    {
+     "see": "nobody can name the pose",
+     "means": "too little is folded or swung",
+     "next": "exaggerate one joint and try again"
+    }
+   ],
+   "safety": "blunt scissors, sitting down; no knife, no loose blade; no metal pins needed | small pieces away from children under 3"
+  },
+  {
+   "id": "the-frame-under-the-coat",
+   "can": "clothed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a person in a raincoat, from a comic or a painting"
+     },
+     {
+      "f": "a football player from a comic or a drawing"
+     },
+     {
+      "f": "a statue or a painting with long robes"
+     }
+    ]
+   },
+   "materials": "a printed picture of a clothed figure from a book, a magazine or a museum page, thin paper, pencil",
+   "setup": "choose: {f}; no photo of anybody you know",
+   "ask": "lay the thin paper on the picture, or copy it large and light | mark with small crosses where elbow, knee, shoulder and hip must be; use bumps and folds as clues | join the crosses with straight lines; add an egg for the ribs and a bucket for the pelvis | take the picture away: does the frame alone show the pose? | measure: are the two thighs equally long? if not, which one points toward you or away? | write down two crosses you are sure of and one you only guess, and say why | now draw the same frame in new clothes",
+   "watch": [
+    {
+     "see": "a cross sits where the sleeve is widest",
+     "means": "cloth hangs away from the bone",
+     "next": "look for the place where the sleeve folds"
+    },
+    {
+     "see": "one thigh is much shorter",
+     "means": "it may point at you",
+     "next": "look at the size of the knee: near things look larger"
+    },
+    {
+     "see": "the hips sit at the belt",
+     "means": "a belt is clothes; the leg joints lie lower",
+     "next": "see where the leg folds when somebody sits"
+    },
+    {
+     "see": "the talk turns to how the person’s body looks",
+     "means": "this is about the frame only",
+     "next": "go back to crosses and lines"
+    }
+   ],
+   "safety": "clothed figures and skeleton pictures only; nobody measures or comments on another person’s face or body; no photos of real people are needed; there is no ideal: averages are only a place to start"
+  }
+ ],
+ "left_out": {
+  "muscles, organs, real skeleton measuring": "not needed here; clothed figures and skeleton pictures only",
+  "gesture and balance": "figure-drawing-fundamentals",
+  "hands and feet": "hand-and-foot-proportions"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Human_skeleton",
+  "https://en.wikipedia.org/wiki/Forearm",
+  "https://en.wikipedia.org/wiki/Body_proportions",
+  "https://en.wikipedia.org/wiki/Malleolus"
+ ],
+ "lines": {
+  "joint": "Which kind of joint does most of this movement?",
+  "joint.h": "The limb folds in the middle and opens again.",
+  "joint.b": "The whole limb swings from its upper end.",
+  "joint.t": "The elbow stays, and the hand turns over.",
+  "joint.w1": "With the upper arm still, only the elbow can fold.",
+  "joint.w2": "The thigh rests on the seat, and the knee folds.",
+  "joint.w3": "The two outer joints of a finger only fold and stretch.",
+  "joint.w4": "The thighs rest on the wall. The knees fold and stretch.",
+  "joint.w5": "Folding and opening the arm happens at the elbow.",
+  "joint.w6": "The lower leg folds back at the knee.",
+  "joint.w7": "The last finger joint folds in one direction.",
+  "joint.w8": "The elbow stays in place and folds.",
+  "joint.w9": "Thigh still, shin moving: that is the knee opening.",
+  "joint.w10": "Each finger folds at its joints.",
+  "joint.w11": "A circle in the air needs a joint that turns every way: the shoulder.",
+  "joint.w12": "Three directions with a straight leg: only the hip can do that.",
+  "joint.w13": "The arm does not fold. It swings at the shoulder.",
+  "joint.w14": "The knees point outward because the thighs turned in the hips.",
+  "joint.w15": "The whole arm goes round at the shoulder.",
+  "joint.w16": "The leg moves out to the side, and that is the hip.",
+  "joint.w17": "Both arms move out at the shoulders.",
+  "joint.w18": "A stiff leg can move sideways only at the hip.",
+  "joint.w19": "The upper arm goes back, and that is the shoulder.",
+  "joint.w20": "The straight leg travels round the hip.",
+  "joint.w21": "The hand turns over although elbow and shoulder rest.",
+  "joint.w22": "Palm up and palm down come from the two forearm bones.",
+  "joint.w23": "The turn runs through the forearm.",
+  "joint.w24": "The cup tips because the forearm turns.",
+  "joint.w25": "The hand turns round the line of the forearm.",
+  "joint.w26": "The hand rolls over, and the elbow stays.",
+  "joint.w27": "The wrist shows first its back, then its front.",
+  "joint.w28": "The hand tips left and right as the forearm turns to and fro.",
+  "joint.w29": "The arm rests. Only the turn in the forearm is left.",
+  "joint.w30": "With the elbow at your side the thumb goes round by the forearm.",
+  "pose.i1": "What is wrong?",
+  "pose.i1.why": "Between elbow and wrist run two straight bones.",
+  "pose.i2": "Which idea was forgotten?",
+  "pose.i2.why": "The lower leg folds back. Sideways swings come from the hip.",
+  "pose.i3": "How high is the head?",
+  "pose.i3.why": "60 divided by 7 1/2 is 8.",
+  "pose.i4": "How high do you draw the head?",
+  "pose.i4.why": "30 divided by 7 1/2 is 4.",
+  "pose.i5": "How tall is the whole figure?",
+  "pose.i5.why": "3 times 7 is 21. The head itself is one of the seven.",
+  "pose.i6": "How high is the head?",
+  "pose.i6.why": "25 divided by 5 is 5.",
+  "pose.i7": "How much taller is the adult in the drawing?",
+  "pose.i7.why": "28 minus 20 is 8.",
+  "pose.i8": "What is wrong with this sentence?",
+  "pose.i8.why": "Real people differ. The number only helps to start a drawing.",
+  "pose.i9": "What happens to the egg?",
+  "pose.i9.why": "The bending happens in the spine. The rib cage stays nearly stiff.",
+  "pose.i10": "What gets lost?",
+  "pose.i10.why": "The spine is a chain of many small bones that can curve.",
+  "pose.i11": "What do you use it for?",
+  "pose.i11.why": "Elbow tip and kneecap lie close under skin and cloth, so they mark the joints.",
+  "pose.i12": "Choose one.",
+  "pose.i12.why": "At the belly no bone lies close under the skin. It changes with every breath.",
+  "pose.i13": "What would look more real?",
+  "pose.i13.why": "The shoulder blade and collarbone move with the arm.",
+  "pose.i14": "How do you check?",
+  "pose.i14.why": "Bones do not change their length. Compare the same bone on both sides.",
+  "pose.i15": "Is this a mistake?",
+  "pose.i15.why": "The bone keeps its length, but we see it from the front.",
+  "pose.i16": "Which pose is impossible?",
+  "pose.i16.why": "Without an elbow the arm cannot fold.",
+  "pose.i17": "What can a real shoulder do that the puppet cannot?",
+  "pose.i17.why": "The puppet turns in one flat plane, a ball in a cup in many.",
+  "pose.i18": "What is missing between them?",
+  "pose.i18.why": "The legs hang on the pelvis, and the spine joins it to the ribs.",
+  "pose.i19": "Why is B safer?",
+  "pose.i19.why": "If a joint sits in the wrong place, you see it before the details are done.",
+  "pose.i20": "What is the best comment?",
+  "pose.i20.why": "Rules of the skeleton are for believable poses. A cartoon may want something else.",
+  "pose.i21": "What does this say about drawing?",
+  "pose.i21.why": "Joints set limits, but not the same ones for all.",
+  "pose.i22": "What do you follow?",
+  "pose.i22.why": "The pelvis is stiff, but it can tilt as a whole.",
+  "pose.i23": "What is the reason?",
+  "pose.i23.why": "In a growing body several bones join into one.",
+  "pose.i24": "How many heads tall is it now?",
+  "pose.i24.why": "40 divided by 8 is 5. That looks more like a small child."
+ }
+}

@@ -21,6 +21,10 @@
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",
    "next": "Take two items together and say the reason aloud for each."
+  },
+  "sees-nothing-odd": {
+   "means": "You may know this look and not find it odd. Many people would wonder about it.",
+   "next": "Ask what a guest would say on seeing it."
   }
  },
  "tasks": {

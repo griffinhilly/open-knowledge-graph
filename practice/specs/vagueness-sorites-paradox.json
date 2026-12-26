@@ -52,6 +52,11 @@
    "looks": "gives the sentence to another view",
    "suggests": "two of the views sound alike",
    "next": "ask: is there a line? if so, is it hidden or does it move? if not, is there a gap or a slope?"
+  },
+  "misses-the-second-meaning": {
+   "looks": "sees one meaning only",
+   "suggests": "may have thought of one meaning only, so the sentence seems clear",
+   "next": "ask: could it mean something quite different, too?"
   }
  },
  "tasks": [
@@ -78,7 +83,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r1"
      },
@@ -87,7 +92,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r2"
      },
@@ -96,7 +101,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r3"
      },
@@ -105,7 +110,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r4"
      },
@@ -114,7 +119,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r5"
      },
@@ -123,7 +128,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r6"
      },
@@ -132,7 +137,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r7"
      },
@@ -141,7 +146,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r8"
      },
@@ -150,7 +155,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r9"
      },
@@ -321,7 +326,7 @@
       "g": "two",
       "e": {
        "soft": "takes-ambiguous-for-vague",
-       "exact": "takes-ambiguous-for-vague"
+       "exact": "misses-the-second-meaning"
       },
       "w": "r28"
      },

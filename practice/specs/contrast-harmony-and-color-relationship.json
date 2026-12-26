@@ -1,0 +1,862 @@
+{
+ "topic": "contrast-harmony-and-color-relationship",
+ "learner": "self",
+ "understand": {
+  "share": "harmony, as this page uses the word: the colors share something you can name: hue family, lightness or strength",
+  "differ": "contrast: they differ in something you can name; there are at least three kinds: hue, light and dark, vivid and dull",
+  "amount": "how much of each decides: a few that differ among many that are alike stand out",
+  "both": "most pictures use both: a link that holds, a break that points",
+  "taste": "whether you like it is a different question from whether the colors are linked; in one study similar hues were on average called more harmonious, but liking also went up with a difference in lightness",
+  "twin": "this page: naming links and breaks inside a palette; the names of schemes on the wheel are on color-relationships; contrast for reading is on color-theory-in-design"
+ },
+ "can": {
+  "link": {
+   "claim": "explain",
+   "does": "names what the colors of a palette share and where they differ"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "says which kind of contrast is described"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a palette with one link and one break"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "describes a palette without words of liking"
+  }
+ },
+ "errors": {
+  "takes-a-difference-for-a-link": {
+   "looks": "names something that changes from color to color",
+   "suggests": "three properties at once are a lot",
+   "next": "write the three colors as a table with three columns"
+  },
+  "treats-liking-as-a-rule": {
+   "looks": "mixes liking with linking",
+   "suggests": "both are often called harmony",
+   "next": "ask: can I point at what they share?"
+  },
+  "forgets-the-amount": {
+   "looks": "overlooks how much there is of each",
+   "suggests": "may look at the list of colors only",
+   "next": "draw the areas"
+  },
+  "thinks-of-hue-only": {
+   "looks": "thinks of hue only",
+   "suggests": "hue has the names, so it comes to mind first",
+   "next": "ask about lightness and strength as well"
+  },
+  "either-or": {
+   "looks": "treats harmony and contrast as rivals",
+   "suggests": "the words sound like opposites",
+   "next": "find one link and one break in the same picture"
+  },
+  "says-hue": {
+   "looks": "chooses hue",
+   "suggests": "names of colors sound like hue",
+   "next": "would it still be there in a gray copy?"
+  },
+  "says-light": {
+   "looks": "chooses light and dark",
+   "suggests": "may take strong for light",
+   "next": "squint: does one go darker?"
+  },
+  "says-strength": {
+   "looks": "chooses vivid and dull",
+   "suggests": "may take dark for dull",
+   "next": "ask how far each one is from plain gray"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-them-together",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A palette: dark dull orange; middle-light vivid orange; light vivid orange.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three yarns: light vivid green; light dull orange; light vivid violet.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A poster: dark vivid violet; light vivid green; middle-light vivid orange.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A flag for a club: light vivid violet; middle-light dull violet; dark dull violet.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three tiles: dark dull yellow; dark vivid green; dark vivid violet.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A set of cards: light vivid violet; middle-light vivid orange; dark vivid red.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One mug is light dull red, the next is middle-light vivid red, the last is dark vivid red.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A painter mixes middle-light vivid violet, then middle-light dull orange, then middle-light dull red.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "From left to right on a shelf: middle-light dull red, dark dull green, light dull yellow.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You choose three buttons. They are dark vivid violet, light dull violet and middle-light vivid violet.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Light dull blue on the door, light vivid yellow on the wall, light vivid green on the floor.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The scarf has light dull violet at one end, dark dull red in the middle and middle-light dull orange at the other end.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a tin lie chalks of dark vivid blue, middle-light dull blue and light vivid blue.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sail is light vivid orange. The hull is light dull violet, and the mast is light vivid blue.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The recipe card names three colors, light vivid green, middle-light vivid red and dark vivid violet.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Three doors in one street: middle-light vivid orange; middle-light dull green; middle-light vivid red.",
+      "a": "the lightness",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A game has pieces in middle-light dull green, in light dull orange and in dark dull yellow.",
+      "a": "the strength",
+      "no": {
+       "the hue": "takes-a-difference-for-a-link",
+       "the lightness": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Kite, tail and string: light vivid red, dark dull red, middle-light dull red.",
+      "a": "the hue",
+      "no": {
+       "the lightness": "takes-a-difference-for-a-link",
+       "the strength": "takes-a-difference-for-a-link"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Light blue and navy lie side by side.",
+      "a": "lightness",
+      "no": {
+       "hue": "thinks-of-hue-only",
+       "warm against cool": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A vivid green lies beside a grayish green of the same lightness.",
+      "a": "how vivid they are",
+      "no": {
+       "which hue they have": "thinks-of-hue-only",
+       "how light they are": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Vivid red and vivid green, equally light and vivid.",
+      "a": "hue",
+      "no": {
+       "lightness": "thinks-of-hue-only",
+       "how vivid they are": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "White and black.",
+      "a": "lightness",
+      "no": {
+       "hue": "thinks-of-hue-only",
+       "how vivid they are": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A quilt of 40 patches: 37 are browns, 3 are turquoise.",
+      "a": "They make it stand out.",
+      "no": {
+       "They hide it, being more.": "forgets-the-amount",
+       "They change its dye.": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A quilt of 40 patches in 40 strong, different colors. One of them is turquoise.",
+      "a": "It does not stand out.",
+      "no": {
+       "It stands out as before.": "forgets-the-amount",
+       "It joins the others in one hue.": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You want a palette with a strong link and one clear break.",
+      "a": "sand, rust, brown, and one bright blue",
+      "no": {
+       "red, blue, yellow, green, all vivid": "forgets-the-amount",
+       "sand, beige, straw, and one cream": "forgets-the-amount"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Harmony is good, contrast is bad.”",
+      "a": "A picture can use both.",
+      "no": {
+       "Nothing: it stands in the books.": "either-or",
+       "It should be the other way round.": "either-or"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Imagine people rate color pairs twice: “do they go together?” and “do you like the pair?”",
+      "a": "They are not the same thing.",
+      "no": {
+       "To catch people who lie.": "treats-liking-as-a-rule",
+       "One of the two is about spelling.": "treats-liking-as-a-rule"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Imagine a group of people. On average, they call pairs with similar hues more harmonious.",
+      "a": "That is a tendency among those people.",
+      "no": {
+       "Opposites never go together.": "treats-liking-as-a-rule",
+       "You have to like similar hues.": "treats-liking-as-a-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A designer calls a palette harmonious. You find it dull.",
+      "a": "Yes: one names a link, one a liking.",
+      "no": {
+       "No, one of you has bad taste.": "treats-liking-as-a-rule",
+       "No, harmony means that all like it.": "treats-liking-as-a-rule"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Orange and blue, both vivid, in equal stripes. You want less contrast but want to keep both hues.",
+      "a": "Make both duller.",
+      "no": {
+       "Make both more vivid.": "thinks-of-hue-only",
+       "Nothing: opposites stay loud.": "thinks-of-hue-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A palette is all blue and looks like one gray in a gray copy.",
+      "a": "light against dark",
+      "no": {
+       "warm against cool": "thinks-of-hue-only",
+       "red against green": "thinks-of-hue-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-kind-of-contrast",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "h": "In hue",
+     "l": "In light and dark",
+     "s": "In vivid and dull"
+    },
+    "items": [
+     {
+      "t": "a blue sock and a green sock, equally dark and equally vivid",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a vivid orange beside an equally light, vivid green",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "two pastel sweets of the same paleness: pink and mint",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "brick red and an equally dark, equally dull blue",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "two traffic cones, one yellow and one bright lime, equally light",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a violet scarf and a dark green one, equal in a gray copy, both strong",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "two markers of one brand: strong red, strong green, the same gray when copied",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a pale blue wall and an equally pale yellowish one",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "two dull tiles of one gray value, one brownish, one greenish",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "two neon stickers, pink and green, equally glaring and equally light",
+      "g": "h",
+      "e": {
+       "l": "says-light",
+       "s": "says-strength"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "sky blue and navy",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "white chalk on a black slate",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the sunny and the shaded side of one gray wall",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "cream and dark chocolate",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "pale pink and deep wine red",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "black print on white paper",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a dark green fir in front of a pale green meadow",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the light and the dark squares of a wooden chessboard",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "ash gray and coal",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a light violet blossom and its dark violet shadow",
+      "g": "l",
+      "e": {
+       "h": "says-hue",
+       "s": "says-strength"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a fresh red poster and its faded copy, equally light",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "lime and olive of the same lightness",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "a neon orange vest and a brown-gray one, equally light, both orange in hue",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a blue toy and a slate-blue stone, equally dark",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "mustard and bright yellow, the lightness made equal",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "a parrot green and a gray-green lichen of the same lightness",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "a pure red and the same red with an equally light gray stirred in",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a color photo and a copy with the color slider at one third",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a glossy violet car and a dusty one, equally light",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a rose and a dried rose, equally dark, both red",
+      "g": "s",
+      "e": {
+       "h": "says-hue",
+       "l": "says-light"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-that-share-one-that-breaks",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "one hue family",
+      "b": "a color from the other side of the wheel"
+     },
+     {
+      "l": "the same lightness",
+      "b": "one that is much darker or lighter"
+     },
+     {
+      "l": "the same strength, all dull",
+      "b": "one vivid scrap"
+     }
+    ]
+   },
+   "materials": "scraps from magazines, packages or cloth; blunt scissors, glue; pencil",
+   "setup": "the link: {l}; the break: {b}",
+   "ask": "find six scraps that share the link | lay them down so that they cover most of a small sheet | add one single scrap that breaks it: {b} | write under it: they share ..., this one differs in ... | now cut the breaking scrap to double size, then to half: when does it still work as a break? | test the lightness with your eyes nearly shut; test hues with a partner or with the names if you see some alike",
+   "watch": [
+    {
+     "see": "the six share two things",
+     "means": "that is fine, the link is only stronger",
+     "next": "name both"
+    },
+    {
+     "see": "the break differs in everything",
+     "means": "then you cannot say what does it",
+     "next": "find one that differs in one thing only"
+    },
+    {
+     "see": "the break gets lost",
+     "means": "the six differ too much among themselves",
+     "next": "make them more alike before you make it louder"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "no-nice-no-ugly",
+   "can": "talk",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a book cover"
+     },
+     {
+      "p": "a cereal box or another package"
+     },
+     {
+      "p": "a flag"
+     },
+     {
+      "p": "a page from a comic or a magazine"
+     }
+    ]
+   },
+   "materials": "{p}; paper and pencil",
+   "setup": "describe the colors of {p} to someone who cannot see it",
+   "ask": "forbidden words: nice, ugly, beautiful, matching, clashing | say what most of the colors share | say which one breaks the link, in what, and how much room it takes | say what the break points at | only now, in one last sentence, say whether you like it | give the text to a partner who makes a sketch from it with color names, or do that yourself tomorrow",
+   "watch": [
+    {
+     "see": "a forbidden word slips in",
+     "means": "it stands for something you saw",
+     "next": "ask: what exactly did I see?"
+    },
+    {
+     "see": "only hues are listed",
+     "means": "names of colors come first",
+     "next": "add light or dark, vivid or dull"
+    },
+    {
+     "see": "the sketch puts the break in the wrong place",
+     "means": "the text forgot where and how big",
+     "next": "add place and size"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "neighbors, opposites, triads on the wheel": "color-relationships",
+  "warm and cool plans": "color-temperature-in-painting-and-design",
+  "ratio for reading text": "color-theory-in-design"
+ },
+ "sources": [
+  "https://link.springer.com/article/10.3758/s13414-010-0027-0 (summary only)",
+  "https://palmerlab.berkeley.edu/pdf/Schloss&Palmer(2011).pdf (summary only)",
+  "https://en.wikipedia.org/wiki/Tints_and_shades"
+ ],
+ "lines": {
+  "link.i1": "What do all three share?",
+  "link.i1.why": "All three are orange. The other two properties change from one to the next.",
+  "link.i2": "What do all three share?",
+  "link.i2.why": "All three are light. The other two properties change from one to the next.",
+  "link.i3": "What do all three share?",
+  "link.i3.why": "All three are vivid. The other two properties change from one to the next.",
+  "link.i4": "What do all three share?",
+  "link.i4.why": "All three are violet. The other two properties change from one to the next.",
+  "link.i5": "What do all three share?",
+  "link.i5.why": "All three are dark. The other two properties change from one to the next.",
+  "link.i6": "What do all three share?",
+  "link.i6.why": "All three are vivid. The other two properties change from one to the next.",
+  "link.i7": "What do all three share?",
+  "link.i7.why": "All three are red. The other two properties change from one to the next.",
+  "link.i8": "What do all three share?",
+  "link.i8.why": "All three are middle-light. The other two properties change from one to the next.",
+  "link.i9": "What do all three share?",
+  "link.i9.why": "All three are dull. The other two properties change from one to the next.",
+  "link.i10": "What do all three share?",
+  "link.i10.why": "All three are violet. The other two properties change from one to the next.",
+  "link.i11": "What do all three share?",
+  "link.i11.why": "All three are light. The other two properties change from one to the next.",
+  "link.i12": "What do all three share?",
+  "link.i12.why": "All three are dull. The other two properties change from one to the next.",
+  "link.i13": "What do all three share?",
+  "link.i13.why": "All three are blue. The other two properties change from one to the next.",
+  "link.i14": "What do all three share?",
+  "link.i14.why": "All three are light. The other two properties change from one to the next.",
+  "link.i15": "What do all three share?",
+  "link.i15.why": "All three are vivid. The other two properties change from one to the next.",
+  "link.i16": "What do all three share?",
+  "link.i16.why": "All three are middle-light. The other two properties change from one to the next.",
+  "link.i17": "What do all three share?",
+  "link.i17.why": "All three are dull. The other two properties change from one to the next.",
+  "link.i18": "What do all three share?",
+  "link.i18.why": "All three are red. The other two properties change from one to the next.",
+  "link.i19": "What is the largest difference between them?",
+  "link.i19.why": "Both are blue; one is light and one is dark.",
+  "link.i20": "What is the difference?",
+  "link.i20.why": "Hue and lightness are the same.",
+  "link.i21": "What is the difference?",
+  "link.i21.why": "They lie across from each other on the painter’s wheel, and the rest is equal.",
+  "link.i22": "What is the difference?",
+  "link.i22.why": "Neither has a hue or any strength of color.",
+  "link.i23": "What do the browns do for the turquoise?",
+  "link.i23.why": "Among many that are alike, the few that differ are easy to find.",
+  "link.i24": "What happens to the turquoise?",
+  "link.i24.why": "If everything differs, no single one is special.",
+  "link.i25": "Which one fits?",
+  "link.i25.why": "Three share a hue family, and one leaves it.",
+  "link.i26": "What is wrong?",
+  "link.i26.why": "One holds things together, the other sets something apart.",
+  "link.i27": "Why ask two questions?",
+  "link.i27.why": "A pair can fit together well and still leave you cold.",
+  "link.i28": "What may you say?",
+  "link.i28.why": "An average says nothing certain about you or a single picture.",
+  "link.i29": "Can both be right?",
+  "link.i29.why": "The link can be shown, for example one shared hue. The liking is yours.",
+  "link.i30": "What can you change?",
+  "link.i30.why": "Hue is only one of the differences. Strength and lightness can be brought closer.",
+  "link.i31": "Which contrast can you add without a new hue?",
+  "link.i31.why": "Lighter and darker blues are still blues.",
+  "kind": "in what do the two differ most?",
+  "kind.h": "In hue",
+  "kind.l": "In light and dark",
+  "kind.s": "In vivid and dull",
+  "kind.w1": "Lightness and strength are the same.",
+  "kind.w2": "Only the place on the wheel differs.",
+  "kind.w3": "Both are pale; one is red, one green.",
+  "kind.w4": "Only the family of color differs.",
+  "kind.w5": "Both are light and vivid.",
+  "kind.w6": "The gray copy shows equal lightness.",
+  "kind.w7": "Strength and lightness match.",
+  "kind.w8": "Paleness is shared.",
+  "kind.w9": "Only the hint of hue tells them apart.",
+  "kind.w10": "Glare and lightness are shared.",
+  "kind.w11": "Both are blue; one is light, one dark.",
+  "kind.w12": "Neither has a hue.",
+  "kind.w13": "The same paint, much light and little light.",
+  "kind.w14": "Both are dull oranges, far apart in lightness.",
+  "kind.w15": "Both are reds.",
+  "kind.w16": "It could not be stronger in light and dark.",
+  "kind.w17": "Both green, one much lighter.",
+  "kind.w18": "Two browns, light and dark.",
+  "kind.w19": "Both lack hue.",
+  "kind.w20": "The hue stays.",
+  "kind.w21": "Fading took the strength, not the family.",
+  "kind.w22": "Both are yellow-greens; olive is grayish.",
+  "kind.w23": "One shouts, one is nearly gray.",
+  "kind.w24": "The stone is nearer to gray.",
+  "kind.w25": "Mustard is a dull yellow.",
+  "kind.w26": "One is far from gray, one close to it.",
+  "kind.w27": "The gray takes strength away and leaves the lightness.",
+  "kind.w28": "The slider pulls all hues toward gray.",
+  "kind.w29": "Dust lays gray over the color.",
+  "kind.w30": "Drying has made it grayish."
+ }
+}

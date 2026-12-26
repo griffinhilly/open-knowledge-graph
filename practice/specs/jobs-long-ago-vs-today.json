@@ -75,6 +75,11 @@
    "looks": "sees only those who gained, or only those who lost",
    "suggests": "one side of the story is easier to see",
    "next": "ask: who was glad about the machine, and who was not?"
+  },
+  "does-not-know-its-age": {
+   "looks": "takes old work for new",
+   "suggests": "may not know how old this work is",
+   "next": "ask: did people do this before Grandma’s grandma was born?"
   }
  },
  "tasks": [
@@ -100,7 +105,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r1"
      },
@@ -109,7 +114,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r2"
      },
@@ -118,7 +123,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r3"
      },
@@ -127,7 +132,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r4"
      },
@@ -136,7 +141,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r5"
      },
@@ -154,7 +159,7 @@
       "g": "g",
       "e": {
        "s": "nothing-ever-goes",
-       "n": "nothing-ever-goes"
+       "n": "does-not-know-its-age"
       },
       "w": "r7"
      },
@@ -163,7 +168,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r8"
      },
@@ -172,7 +177,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r9"
      },
@@ -181,7 +186,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r10"
      },
@@ -190,7 +195,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r11"
      },
@@ -199,7 +204,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r12"
      },
@@ -208,7 +213,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r13"
      },
@@ -217,7 +222,7 @@
       "g": "s",
       "e": {
        "g": "old-means-gone",
-       "n": "old-means-gone"
+       "n": "does-not-know-its-age"
       },
       "w": "r14"
      },

@@ -58,6 +58,16 @@
    "looks": "the two sides are built in different ways",
    "suggests": "many people talk like that",
    "next": "say each side alone after the same beginning: likes swimming, likes rowing"
+  },
+  "joining-makes-a-pair": {
+   "looks": "sees a pair where one word stands alone",
+   "suggests": "may think that a word joining two parts makes them a pair",
+   "next": "look for either, both, neither or whether"
+  },
+  "each-joining-word-leans": {
+   "looks": "takes a word that joins equals for one that makes a part lean",
+   "suggests": "may think that each joining word makes a part lean",
+   "next": "read the part after it alone: does it wait?"
   }
  },
  "tasks": [
@@ -82,15 +92,15 @@
       "t": "The path was steep, BUT the view was fine.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "We packed rope AND a lantern.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -98,7 +108,7 @@
       "t": "Do you want the red cup OR the green one?",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -106,23 +116,23 @@
       "t": "It got dark, SO we turned on a lamp.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "The stone is small YET heavy.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "She did not wave, NOR did she smile.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -139,7 +149,7 @@
       "t": "The fox ran left, AND the hen ran right.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -147,15 +157,15 @@
       "t": "He looked tired, BUT he told one more story.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "We can row OR sail.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -163,23 +173,23 @@
       "t": "The well was dry, SO they dug deeper.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "The tale was long, YET nobody yawned.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       }
      },
      {
       "t": "Bring a hat AND something to drink.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
+       "s": "each-joining-word-leans",
        "p": "sees-half-a-pair"
       }
      },
@@ -187,8 +197,8 @@
       "t": "They went home, FOR it was late.",
       "g": "c",
       "e": {
-       "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "s": "each-joining-word-leans",
+       "p": "joining-makes-a-pair"
       },
       "w": "r14"
      },
@@ -197,7 +207,7 @@
       "g": "c",
       "e": {
        "s": "takes-equal-for-leaning",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       },
       "w": "r15"
      },
@@ -206,7 +216,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -214,7 +224,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -222,7 +232,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -230,7 +240,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -238,7 +248,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -246,7 +256,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -254,7 +264,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -262,7 +272,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -270,7 +280,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -278,7 +288,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -286,7 +296,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -294,7 +304,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -302,7 +312,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -310,7 +320,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {
@@ -318,7 +328,7 @@
       "g": "s",
       "e": {
        "c": "takes-leaning-for-equal",
-       "p": "sees-half-a-pair"
+       "p": "joining-makes-a-pair"
       }
      },
      {

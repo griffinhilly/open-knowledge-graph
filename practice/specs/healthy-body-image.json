@@ -1,0 +1,761 @@
+{
+ "topic": "healthy-body-image",
+ "learner": "self",
+ "understand": {
+  "what": "body image: how you see your body and how you feel about it; it is not the same as how it looks",
+  "make": "pictures are chosen, lit, posed, filtered and edited, by now also made by a computer; and many of them are there to sell",
+  "time": "what counts as beautiful changes from place to place and from time to time",
+  "shame": "a study of 2,516 young people over five years: those who liked their bodies less later moved less and took more unhealthy steps, not fewer",
+  "less": "in one trial young people who were feeling low and halved their time on social media felt better about their looks after three weeks; a small, short trial",
+  "able": "a body need not be able to do much to be worth respect: people who are ill or disabled have good bodies too",
+  "remark": "remarks about bodies hurt, also when meant as praise or a joke",
+  "ill": "an eating disorder is an illness, not a choice and not vanity; it can hit anybody, also people who do not look ill; it can be treated",
+  "help": "tell a grown-up and a doctor if thoughts about food or your body take up much of the day"
+ },
+ "can": {
+  "picture": {
+   "claim": "recognize",
+   "does": "finds what lies behind a picture"
+  },
+  "voice": {
+   "claim": "recognize",
+   "does": "tells a mark for a body from something noticed and from care"
+  },
+  "behind": {
+   "claim": "explain",
+   "does": "takes a picture apart: who made it, how, and what for"
+  },
+  "answer": {
+   "claim": "produce",
+   "does": "finds a short answer to a remark about somebody’s body"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-the-tricks": {
+   "looks": "mixes up what was done to a picture, what was chosen and what is sold",
+   "suggests": "all three often happen together",
+   "next": "ask: was the picture changed, picked out, or used to sell?"
+  },
+  "takes-praise-for-harmless": {
+   "looks": "misses that a sentence gives a body a grade",
+   "suggests": "praise can be a grade too",
+   "next": "ask: is somebody being given a grade for their looks?"
+  },
+  "takes-care-for-a-mark": {
+   "looks": "takes care for the body for a judgment about looks",
+   "suggests": "many ads mix the two",
+   "next": "ask: is it about how it feels, or how it looks?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "changed-chosen-or-selling",
+   "can": "picture",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "picture",
+    "groups": {
+     "e": "it was changed or staged",
+     "c": "it was picked out",
+     "s": "it is there to sell"
+    },
+    "items": [
+     {
+      "t": "A filter has smoothed the skin.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The background has been swapped for a beach.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "A lamp from the side makes the shadows stronger.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The clothes are pinned at the back so that they fit.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "A program has made the eyes larger.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The person holds a pose that nobody can keep for long.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "Nobody in the picture exists: a computer made it.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "Scars were removed afterward.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "Two hours of makeup came before the photo.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The teeth were whitened with one click.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The legs look longer, as the camera stood on the floor.",
+      "g": "e",
+      "e": {
+       "c": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "It is the best of two hundred photos.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "He posts only on sunny days.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "She deleted the pictures in which she laughs with her mouth full.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "Of the whole vacation only one hour can be seen.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The account shows ten outfits and never the pajamas.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The magazine asked forty people and shows the three youngest.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "He shows the jump that worked, not the nineteen others.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The school picks one class for the brochure.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "She waits for a day without a pimple before she films.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The app shows first what most people liked.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "From all the class photos they chose the one in which nobody wears glasses.",
+      "g": "c",
+      "e": {
+       "e": "mixes-the-tricks",
+       "s": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "Under the video there is a code for ten percent off.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The singer is paid for wearing the shoes.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "“Tired of your skin?” asks the ad for the cream.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The post says “gift”, and the brand sent it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The before-and-after pictures belong to a course that costs money.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The app offers the prettier filters for a fee.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "“Only today!” is written across the smiling face.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The influencer has a powder of his own, and drinks it on camera.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The poster hangs in the window of the hair salon.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The doctor in the video has a clinic for noses.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     },
+     {
+      "t": "The more people stay and look, the more ads the site can show.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-tricks",
+       "c": "mixes-the-tricks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-notice-or-care",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "voice",
+    "groups": {
+     "j": "gives the body a mark",
+     "n": "says something without a mark",
+     "c": "looks after the body"
+    },
+    "items": [
+     {
+      "t": "“With those legs you should not wear shorts.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“You look better than your sister.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“Finally you look like a real man.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“Such a pretty face, if only ...”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“She has let herself go.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“I hate my nose.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“You look good for somebody in a wheelchair.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“Boys do not have such thin arms.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“Wow, you look so much better than before!”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“At your age one should not have wrinkles.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“That hair is not normal.”",
+      "g": "j",
+      "e": {
+       "n": "takes-praise-for-harmless",
+       "c": "takes-praise-for-harmless"
+      }
+     },
+     {
+      "t": "“My hair curls when it rains.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“She has freckles and a scar on her chin.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“I am the shortest in the row.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“His voice is deeper than last year.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“She uses her left hand and a stick.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“My shoes from spring have become too small.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“He has his grandfather’s ears.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“Her skin has light patches; it is called vitiligo.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“I have two different eye colors.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“She wears a hearing aid, a blue one.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“My knees are the same as my mother’s.”",
+      "g": "n",
+      "e": {
+       "j": "wrong-group"
+      }
+     },
+     {
+      "t": "“My back hurts. I will lie down.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I am hungry, so I will eat something.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“These shoes pinch. I will take the wide ones.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I stretch in the morning, because it does my back good.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I am going to bed, my eyes keep closing.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I want something warm on; I am cold.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“The brace helps my knee, so I wear it.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I am staying home until the fever is gone.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“This spot hurts. I will show it to the doctor.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I will put cream on my hands, they are cracked.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     },
+     {
+      "t": "“I need a break; my arms are tired from the wheels.”",
+      "g": "c",
+      "e": {
+       "j": "takes-care-for-a-mark"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "behind-the-picture",
+   "can": "behind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo of a swimmer: wet hair, sunset, a drink held up to the camera",
+      "h": "who took it? what was tried before? why is the label so easy to read?"
+     },
+     {
+      "p": "a “day in my life” video: tidy room, breakfast by the window, sport, homework, all in one minute",
+      "h": "who holds the camera? what is missing: dishes, waiting, a bad mood?"
+     },
+     {
+      "p": "a “before and after” picture for skin cream",
+      "h": "same light? same expression? same time of day? who earns by it?"
+     },
+     {
+      "p": "a class photo in the school brochure: five laughing pupils on the stairs",
+      "h": "who was asked, and who was not? what is it supposed to say?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented picture: {p}",
+   "ask": "write five questions to the picture: who, how, how many tries, what is missing, who gains by it | some: {h} | then write the scene one minute before the photo and one minute after | what would you have to change to tell the opposite with the same people? | last: such pictures work even on people who know the tricks. Why, do you think?",
+   "watch": [
+    {
+     "see": "you found something that is missing",
+     "means": "what one does not see is the strongest trick",
+     "next": "look for it in a school book as well"
+    },
+    {
+     "see": "you say: “I know that it is fake, and still I feel worse”",
+     "means": "that happens to very many people; knowing alone does not protect",
+     "next": "look at it less; in one trial that helped after three weeks"
+    },
+    {
+     "see": "you started to compare yourself",
+     "means": "that comes by itself",
+     "next": "put it away; look at something that has nothing to do with looks"
+    },
+    {
+     "see": "thoughts about your body or food take up much of the day, or you eat in secret, hardly eat, or feel you must make up for eating",
+     "means": "it may be an illness, and it can be treated; you are not to blame, and it can hit anybody, also somebody who does not look ill",
+     "next": "tell a grown-up you trust and ask a doctor this week; faint, very weak, or a racing or uneven heartbeat: 911 or the emergency room now; too much to bear: call or text 988 in the US, day or night"
+    }
+   ],
+   "safety": "only invented pictures; nobody photographs, measures or compares a body"
+  },
+  {
+   "id": "an-answer-to-a-remark",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "An uncle at dinner: “My, you are still so small! Are you sure that you are thirteen?”",
+      "a": "“Quite sure. How is your garden?” – or a cousin says: “Please do not talk about her body.”"
+     },
+     {
+      "r": "A teammate: “You look like a girl with those arms.”",
+      "a": "“And you talk like a poster. Pass the ball.” – or simply go; the coach should know if it goes on"
+     },
+     {
+      "r": "A friend about herself: “I look awful in every photo.”",
+      "a": "“I like having you here. Shall we take none today?” – not: “No, you are pretty!”, since that is a mark as well"
+     },
+     {
+      "r": "Somebody to a boy with a burn scar: “What happened to YOU?”",
+      "a": "“That is a story for people I know.” – nobody owes anybody an explanation"
+     },
+     {
+      "r": "In the chat: a photo of a classmate with a cruel word under it.",
+      "a": "do not pass it on; write to the classmate: “That was mean”; show it to a grown-up"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented remark: {r}",
+   "ask": "what does the remark claim, without saying it? | write three answers: one short, one with humor that hurts nobody, one without words | some: {a} | which one could a tired person still manage? | what could somebody say who sits beside them? | last: write a sentence of praise that has nothing to do with looks",
+   "watch": [
+    {
+     "see": "your answer ends the matter and hurts nobody",
+     "means": "short is mostly enough",
+     "next": "find one for somebody who overhears it"
+    },
+    {
+     "see": "your answer strikes back at the other one’s body",
+     "means": "it feels good for a moment, and it passes the hurt on",
+     "next": "aim at the remark, not at the body"
+    },
+    {
+     "see": "you say: “In our family they always talk like that”",
+     "means": "many families do; it can hurt all the same",
+     "next": "choose one person to whom you can say: “Please stop that”"
+    },
+    {
+     "see": "such remarks come again and again",
+     "means": "that is not your fault, and you need not get used to it",
+     "next": "tell a grown-up you trust; if the first does not help, tell the next"
+    },
+    {
+     "see": "somebody talks about your body in a sexual way, or touches it",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented remarks; nobody says anything about the body of anybody present"
+  }
+ ],
+ "left_out": {
+  "naming what one likes about one’s own body": "left out: hard for people who are ill, trans or have an eating disorder",
+  "weight, food rules, exercise plans": "none, on purpose"
+ },
+ "sources": [
+  "https://www.nimh.nih.gov/health/publications/eating-disorders",
+  "https://www.nemours.org/kidshealth/teens/articles/body-image.html",
+  "https://experts.umn.edu/en/publications/does-body-satisfaction-matter-five-year-longitudinal-associations/ (page refused the fetch; summary only)",
+  "https://www.apa.org/news/press/releases/2023/02/social-media-body-image (summary only: 220 people of 17 to 25)",
+  "https://www.nationaleatingdisorders.org/get-help/ (no telephone line named there)",
+  "uneven heartbeat and fainting as a reason for the emergency room: from memory",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/",
+  "https://www.eurekalert.org/news-releases/980108 (opened: 220 students of 17 to 25 with signs of depression or anxiety)",
+  "https://www.ebi.ac.uk/europepmc/ record 16857537 (abstract read: 2,516 young people, five years)"
+ ],
+ "lines": {
+  "picture": "an invented picture on the net or on a poster. what is told about it?",
+  "picture.e": "light, pose, filter or program made it look different from the moment itself",
+  "picture.c": "the picture may be real, but it is one of many, and one does not see the rest",
+  "picture.s": "somebody earns by it; that is a reason to make people feel that something is missing",
+  "picture.w1": "somebody earns by it; that is a reason to make people feel that something is missing | such powders are often not checked; ask a doctor before you take anything like that",
+  "voice": "a sentence about a body, invented. what does it do?",
+  "voice.j": "it says that a body looks good or bad, right or wrong, as if there were a grade for it",
+  "voice.n": "it tells what is there, and leaves it at that",
+  "voice.c": "it is about what does the body good, whatever it looks like",
+  "voice.w1": "it says that a body looks good or bad, right or wrong, as if there were a grade for it | many people think such things; one need not believe every thought",
+  "voice.w2": "it says that a body looks good or bad, right or wrong, as if there were a grade for it | meant as praise; it says that the body was wrong before, and the change may come from an illness"
+ }
+}

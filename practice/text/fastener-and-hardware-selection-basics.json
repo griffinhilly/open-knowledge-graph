@@ -2,10 +2,6 @@
  "title": "Screws, anchors and walls",
  "intro": "You are learning what can hang where. You ask about the load, the wall and the damp, and you plan on paper.",
  "errors": {
-  "waits-too-long": {
-   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
-   "next": "Ask what water, weight or weather will do to this in a year."
-  },
   "mixes-up-near-ones": {
    "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
    "next": "Write both down and note one thing that only one of them does."
@@ -49,6 +45,10 @@
   "does-too-much": {
    "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
    "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "expects-a-heavy-load": {
+   "means": "This does more than the load needs. You may think that everything on a wall needs a stud.",
+   "next": "Compare the weight with the number on the package."
   }
  },
  "tasks": {

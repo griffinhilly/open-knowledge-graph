@@ -57,6 +57,11 @@
    "looks": "mixes up breaking and tipping",
    "suggests": "both end on the floor",
    "next": "ask: is it in pieces, or only lying down?"
+  },
+  "lower-or-wider-missed": {
+   "looks": "misses that it is lower or wider now",
+   "suggests": "may look at the change itself, not at how low or how wide the thing is now",
+   "next": "ask: is it lower now? Is its foot wider?"
   }
  },
  "lines": {
@@ -112,28 +117,28 @@
       "t": "The heavy books go to the bottom shelf",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The wheels of a toy bus are set farther apart",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The legs of a camera stand are spread out",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The top block of a tower is taken away",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
@@ -147,21 +152,21 @@
       "t": "The dancer goes down onto bent knees",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The boat’s load is moved down below",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "A tall box is laid on its long side",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
@@ -246,35 +251,35 @@
       "t": "The heaviest box goes under the light ones",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The skater bends low, feet apart",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The tall mast of a toy boat is taken off",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "The foot of a lamp is made wider",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {
       "t": "A pile of plates becomes two low piles",
       "g": "l",
       "e": {
-       "m": "good-change-missed"
+       "m": "lower-or-wider-missed"
       }
      },
      {

@@ -1,0 +1,188 @@
+{
+ "title": "Seasoning food",
+ "intro": "You are learning what salt, sour, fat, sweet and savory do, and how to name what a dish lacks.",
+ "errors": {
+  "salt-for-all": {
+   "means": "Salt is the best-known helper, so you may reach for it first.",
+   "next": "Ask yourself: is it dull, flat, harsh or heavy?"
+  },
+  "one-sided-fix": {
+   "means": "The bottle in your hand may seem to be the fix.",
+   "next": "Name what is too strong, then what balances it."
+  },
+  "time-misread": {
+   "means": "A recipe may name it in one list with everything else.",
+   "next": "Ask yourself: is it hard and dry, or soft and fresh?"
+  },
+  "unsafe-taste": {
+   "means": "Tasting is what cooks do, so it may seem always fine.",
+   "next": "Ask yourself: is it cooked and cooled, and is the spoon clean?"
+  },
+  "counts-wrong": {
+   "means": "Spoons are small, and they add up.",
+   "next": "Write it all in teaspoons."
+  },
+  "one-right-taste": {
+   "means": "You may have chosen for everyone what each person can choose.",
+   "next": "Ask yourself: would all at the table want it?"
+  }
+ },
+ "tasks": {
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can name what a dish lacks and what to try first."
+  },
+  "when-in": {
+   "title": "When does it go in?",
+   "about": "This checks that you can tell when a seasoning goes in."
+  },
+  "taste-in-steps": {
+   "title": "Taste in steps",
+   "materials": "One cold food from the card, small bowls, clean spoons, salt, something sour, one or two extras and paper",
+   "setup": "Ask first who is allergic to what.\nThe food:\n{base}\nA grown-up opens the can or cuts.\nPut three spoons into each of three bowls.",
+   "say": "Leave bowl one plain.\nAdd in small steps:\n{steps}\nUse a clean spoon for each taste.\nWrite one word for each: dull, clear, sharp or round.\nWhich step changed the taste most?\nFor you to know:\n{note}\nAsk a second person: do they agree?",
+   "watch": [
+    {
+     "see": "If you added two things at once:",
+     "means": "You cannot tell which one did it.",
+     "next": "Go back to the plain bowl."
+    },
+    {
+     "see": "If your words are only good and bad:",
+     "means": "They do not help the next cook.",
+     "next": "Try dull, flat, sharp, round, heavy."
+    },
+    {
+     "see": "If your partner likes another bowl best:",
+     "means": "Tongues and homes differ.",
+     "next": "Write both answers down."
+    },
+    {
+     "see": "If it got too salty:",
+     "means": "It cannot be taken out.",
+     "next": "Add more of the plain food."
+    }
+   ],
+   "safety": "Cold food only: no stove, no blade. Nothing raw such as egg, meat, dough or batter is tasted.",
+   "values": {
+    "plain yogurt": "Plain yogurt.",
+    "a pinch of salt; then lemon; then cucumber or mint": "A pinch of salt.\nThen lemon.\nThen cucumber or mint.",
+    "a dip much like raita or tzatziki": "A dip much like raita or tzatziki.",
+    "mashed beans from a can": "Mashed beans from a can.",
+    "a pinch of salt; then lemon or vinegar; then a little oil and cumin": "A pinch of salt.\nThen lemon or vinegar.\nThen a little oil and cumin.",
+    "a spread like many bean dips": "A spread like many bean dips.",
+    "canned tomatoes, a few spoons": "Canned tomatoes, a few spoons.",
+    "a pinch of salt; then a pinch of sugar; then a little oil": "A pinch of salt.\nThen a pinch of sugar.\nThen a little oil.",
+    "the cold start of a sauce": "The cold start of a sauce.",
+    "mashed avocado": "Mashed avocado.",
+    "a pinch of salt; then lime; then a little chili": "A pinch of salt.\nThen lime.\nThen a little chili.",
+    "on the way to guacamole": "On the way to guacamole."
+   }
+  },
+  "advice-for-a-pot": {
+   "title": "Advice for a pot",
+   "materials": "Paper and a pencil",
+   "setup": "The pot:\n{pot}",
+   "say": "Write what is too much and what is missing.\nWrite three steps in order, each with a small amount, a stir and a taste.\nWho tastes, with which spoon and how hot?\nWhat goes on the table for each person?\nCompare with this answer:\n{key}\nWhy this order?",
+   "watch": [
+    {
+     "see": "If salt is your first step though it is salty enough:",
+     "means": "Then something else is missing.",
+     "next": "Try sour, fat or heat."
+    },
+    {
+     "see": "If your advice has no amounts:",
+     "means": "A cook may pour.",
+     "next": "Write pinch, half a spoon, a squeeze."
+    },
+    {
+     "see": "If you wrote what each person can add at the table:",
+     "means": "Everybody can enjoy the same pot.",
+     "next": "Name two small bowls."
+    },
+    {
+     "see": "If the taster takes the used spoon:",
+     "means": "Germs go back into the pot.",
+     "next": "Write clean spoon beside it."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "black bean soup, thick, 1 teaspoon of salt in it for 8 people, tastes heavy": "Black bean soup, thick, 1 teaspoon of salt in it for 8 people, tastes heavy.",
+    "sour first: lime; then taste; perhaps a pinch of salt; cilantro at the end": "Sour first: lime.\nThen taste.\nPerhaps a pinch of salt.\nCilantro at the end.",
+    "chicken broth with noodles, clear, no salt, smells good, tastes of little": "Chicken broth with noodles, clear, no salt, smells good, tastes of little.",
+    "a pinch of salt, stir, taste; then perhaps ginger or spring onion": "A pinch of salt, stir, taste.\nThen perhaps ginger or spring onion.",
+    "tomato curry, sharp, salty enough, a bit thin": "Tomato curry, sharp, salty enough, a bit thin.",
+    "fat: a little coconut milk or yogurt off the heat; then a pinch of sugar; let some water leave": "Fat: a little coconut milk or yogurt off the heat.\nThen a pinch of sugar.\nLet some water leave.",
+    "cabbage stew, sweet and mild, two hours old": "Cabbage stew, sweet and mild, two hours old.",
+    "something sour, something hot at the table, dill at the end": "Something sour, something hot at the table, dill at the end."
+   }
+  }
+ },
+ "lines": {
+  "mis.i1": "What first? Tap one. Then tap the check mark.",
+  "mis.i1.why": "Salt makes other tastes clearer; a pinch, a stir, a taste.",
+  "mis.i2": "What now? Tap one. Then tap the check mark.",
+  "mis.i2.why": "Sour wakes up a heavy dish.",
+  "mis.i3": "What softens it? Tap one. Then tap the check mark.",
+  "mis.i3.why": "Fat and sweet round off sour.",
+  "mis.i4": "What helps most? Tap one. Then tap the check mark.",
+  "mis.i4.why": "More of the rest spreads the heat, and milk foods calm it.",
+  "mis.i5": "Which two help? Tap one. Then tap the check mark.",
+  "mis.i5.why": "Salt hides bitter taste better than sugar does.",
+  "mis.i6": "What was missed? Tap one. Then tap the check mark.",
+  "mis.i6.why": "A grown-up warms ground spice in oil for a short time; many tastes dissolve in fat.",
+  "mis.i7": "What gives it an edge? Tap one. Then tap the check mark.",
+  "mis.i7.why": "Contrast is what is missing.",
+  "mis.i8": "What happened? Tap one. Then tap the check mark.",
+  "mis.i8.why": "Season at the end when a dish boils down.",
+  "mis.i9": "What adds depth? Tap one. Then tap the check mark.",
+  "mis.i9.why": "Savory taste, umami, fills the middle; soy sauce is salty, so go slowly.",
+  "mis.i10": "What is it like? Tap one. Then tap the check mark.",
+  "mis.i10.why": "Oil carries taste, but sour is missing.",
+  "mis.i11": "When is it better added? Tap one. Then tap the check mark.",
+  "mis.i11.why": "The fresh smell flies off in the heat.",
+  "mis.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "mis.i12.why": "Hard, dry leaves give taste slowly, and they are taken out before eating.",
+  "mis.i13": "What is left of it? Tap one. Then tap the check mark.",
+  "mis.i13.why": "Soft herbs go in at the end.",
+  "mis.i14": "How much salt is a good first step? Tap one. Then tap the check mark.",
+  "mis.i14.why": "10 ÷ 4 = 2½; a little less first, for you can add but not take out.",
+  "mis.i15": "How much goes in? Tap one. Then tap the check mark.",
+  "mis.i15.why": "Fine grains pack tighter, so a spoon of them holds more salt.",
+  "mis.i16": "Who is right? Tap one. Then tap the check mark.",
+  "mis.i16.why": "Cook it a little mild and put salt, lemon and chili on the table.",
+  "mis.i17": "What does that show? Tap one. Then tap the check mark.",
+  "mis.i17.why": "What tastes right is learned at home; both can be good.",
+  "mis.i18": "What is safer? Tap one. Then tap the check mark.",
+  "mis.i18.why": "A grown-up cooks a small piece to 160°F, with poultry to 165°F, and lets it cool.",
+  "mis.i19": "What is missing? Tap one. Then tap the check mark.",
+  "mis.i19.why": "A spoonful on a small plate cools in a minute.",
+  "mis.i20": "What is better? Tap one. Then tap the check mark.",
+  "mis.i20.why": "Mouths have germs, and others eat from the pot.",
+  "mis.i21": "What is the reason? Tap one. Then tap the check mark.",
+  "mis.i21.why": "Much of what we call taste is smell; ask someone else to taste.",
+  "mis.i22": "What brings taste without it? Tap one. Then tap the check mark.",
+  "mis.i22.why": "Sea salt is salt; the others wake up food in other ways.",
+  "mis.i23": "What do you try? Tap one. Then tap the check mark.",
+  "mis.i23.why": "And next time by the half spoon.",
+  "win": "A stew cooks for an hour; when does this go in for the best taste? Tap one. Then tap the check mark.",
+  "win.a": "Hard, dry, whole or raw; it needs time or warm oil to give its taste.",
+  "win.z": "Soft or fresh; long heat drives its smell away.",
+  "win.p": "It is strong or a matter of liking, and some may not want it.",
+  "mis.i24": "What is a good counterweight? Tap one. Then tap the check mark.",
+  "mis.i24.why": "Sweet needs something that pulls the other way.",
+  "mis.i25": "Why can the taste mislead? Tap one. Then tap the check mark.",
+  "mis.i25.why": "Stir, wait a moment, then taste.",
+  "mis.i26": "What will they do for the stew? Tap one. Then tap the check mark.",
+  "mis.i26.why": "Air and light have carried the smell off. Rub them and sniff before they go in.",
+  "mis.i27": "How many leaves is that? Tap one. Then tap the check mark.",
+  "mis.i27.why": "3 ÷ 12 × 8 = 2.",
+  "mis.i28": "What should happen before more chili goes in? Tap one. Then tap the check mark.",
+  "mis.i28.why": "Tongues get used to strong tastes. The guests start fresh.",
+  "mis.i29": "What is safe? Tap one. Then tap the check mark.",
+  "mis.i29.why": "You ask first and read the label. A trace can be enough for a severe reaction.",
+  "mis.i30": "What do you see in the salted one? Tap one. Then tap the check mark.",
+  "mis.i30.why": "Salt draws water out of the pieces. That juice carries much taste."
+ }
+}

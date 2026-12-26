@@ -61,6 +61,11 @@
    "looks": "does not call a grown-up",
    "suggests": "may be afraid of a scolding",
    "next": "say: I am always glad when you tell me"
+  },
+  "careful-beside-a-grown-up": {
+   "looks": "calls a tool for beside a grown-up never theirs",
+   "suggests": "your child is being careful, which is good. Together with a grown-up, this tool is allowed",
+   "next": "ask: who must stand beside you when you use it?"
   }
  },
  "lines": {
@@ -184,7 +189,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r2"
      },
@@ -193,7 +198,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r3"
      },
@@ -202,7 +207,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r4"
      },
@@ -211,7 +216,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r5"
      },
@@ -220,7 +225,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r6"
      },
@@ -229,7 +234,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r7"
      },
@@ -238,7 +243,7 @@
       "g": "b",
       "e": {
        "y": "takes-too-much",
-       "g": "own-tool-held-back"
+       "g": "careful-beside-a-grown-up"
       },
       "w": "r8"
      },

@@ -1,0 +1,760 @@
+{
+ "topic": "watercolor-lifting-and-water-control",
+ "learner": "self",
+ "understand": {
+  "two": "always ask two questions: how wet is the paper, how wet is the brush?",
+  "wetpaper": "on wet, shining paper color spreads softly",
+  "drypaper": "on dry paper it stays, with a crisp edge",
+  "bloom": "a wet brush or a drop on damp, half-dry paint pushes the color aside and leaves a rough-edged stain, called bloom or backrun",
+  "thirsty": "a brush that is less wet than the paper drinks: it lifts water and color",
+  "lift": "lifting takes color away: easiest while wet; when dry, wet the place, wait a moment, dab with a clean cloth, do not scrub",
+  "stain": "how much comes off depends on the paint (some stain the paper), the paper and the time; it seldom gets back to white"
+ },
+ "can": {
+  "happen": {
+   "claim": "recognize",
+   "does": "foretells spread, crisp edge or bloom from the wetness of brush and paper"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "chooses the next step and reads the numbers of a lifting trial"
+  },
+  "chart": {
+   "claim": "produce",
+   "does": "makes a lifting chart for own paints, or a model without paint"
+  },
+  "rescue": {
+   "claim": "transfer",
+   "does": "decides which of three slips to lift, to use or to leave"
+  }
+ },
+ "errors": {
+  "forgets-the-paper": {
+   "looks": "looks at the brush only",
+   "suggests": "the brush is in the hand",
+   "next": "touch the paper beside the picture: does it shine, is it cool, is it dry?"
+  },
+  "forgets-the-brush": {
+   "looks": "looks at the paper only",
+   "suggests": "the shine is easy to see",
+   "next": "dab the brush on a cloth: how large is the wet spot?"
+  },
+  "too-early-too-late": {
+   "looks": "works while the paint is half dry",
+   "suggests": "this is when one wants to mend",
+   "next": "either while it shines, or when it is dry all through"
+  },
+  "scrubs": {
+   "looks": "rubs hard to get color off",
+   "suggests": "it works with a pencil and an eraser",
+   "next": "wet, wait, dab"
+  },
+  "expects-white": {
+   "looks": "expects pure white after lifting",
+   "suggests": "an eraser does that with pencil",
+   "next": "compare with bare paper"
+  }
+ },
+ "tasks": [
+  {
+   "id": "spread-stay-or-bloom",
+   "can": "happen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "what",
+    "groups": {
+     "s": "it spreads softly",
+     "c": "it stays, with a crisp edge",
+     "b": "a bloom: a rough-edged stain"
+    },
+    "items": [
+     {
+      "t": "The whole paper shines evenly. You touch it with a brush full of blue.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You wet the sky with clean water and drop in gray at once.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two fresh, shining stripes, red and yellow, touch each other.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A line of ink on a sheet that has just come out of a water bath, puddles wiped off.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Strong green into a wash that you laid ten seconds ago.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You tilt a shining sheet, and the pink wanders down with a soft rim.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The paper glistens like wet stone. You dot it with brown.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You paint a cloud’s lower rim while the sky round it still shines.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Half of the sheet is wet. Your stroke lies wholly in the wet half.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Shining yellow, then a brush with thick, strong orange.",
+      "g": "s",
+      "e": {
+       "c": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The paper is dry and warm. You draw a branch with a loaded brush.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Yesterday’s wash, today a blue stripe over it.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A blotted brush makes thin lines on paper that was never wet.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You wait until the back of your finger no longer feels cool, then paint a window.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Letters in red on a dry gray sky.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Half of the sheet is wet. Your stroke lies wholly in the dry half.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A drop falls on bare dry paper and dries as a round spot with a dark rim.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "After an hour in the sun the wash is flat and dull. You set black dots.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You draw grass blades with much water in the brush on paper as dry as a cracker.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Masking tape is pulled off dry paint, and you paint beside the border.",
+      "g": "c",
+      "e": {
+       "s": "forgets-the-paper",
+       "b": "too-early-too-late"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The shine has just gone. A drop falls from your brush.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The wash is dull and cool. You mend it with a very wet brush.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A puddle at the lower edge runs back into the sky that is nearly dry.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Wet fingers have touched a painting that is still damp.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You drop clean water into half-dry blue on purpose, to get a flower.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "One side has dried faster. From the wet side water creeps into it.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The paper is no longer shiny. You lay a watery second wash beside the first, touching it.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It starts to rain on your half-dry landscape.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You wanted to even out a streak, minutes after the shine had gone, with a dripping brush.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The rim looks like a cauliflower. It grew where water ran back into damp green.",
+      "g": "b",
+      "e": {
+       "s": "forgets-the-paper",
+       "c": "forgets-the-paper"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-next",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A drop has fallen on the shining sky. It is still wet all over.",
+      "a": "soak it up with the tip of a dry brush",
+      "no": {
+       "rub it with a hard sponge": "scrubs",
+       "wait until the paint is half dry": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You see a streak in a wash that is dull and cool.",
+      "a": "leave it until it is dry",
+      "no": {
+       "go over it with a wet brush": "too-early-too-late",
+       "scrub it out now": "scrubs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Dry blue paint. You want a light spot for a lamp.",
+      "a": "wet it, wait a little, dab",
+      "no": {
+       "rub it dry with an eraser": "scrubs",
+       "paint water over it and let it dry": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gray 0 is paper, 10 is black. A spot was 7. After one lift it is 4, after a second 3, after a third 3.",
+      "a": "stop, the paint gives no more",
+      "no": {
+       "lift ten more times with a clean cloth": "expects-white",
+       "scrub until it is 0": "scrubs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Blue: from 8 to 2. Red: from 8 to 6. Same paper, same time, same cloth.",
+      "a": "the red",
+      "no": {
+       "the blue": "expects-white",
+       "both alike": "forgets-the-paper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You lifted blue on thick paper and red on thin paper. The blue came off better.",
+      "a": "No, the paper differed too.",
+      "no": {
+       "Yes, the numbers say so.": "forgets-the-paper",
+       "Yes, blue always lifts better.": "expects-white"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Your brush drips. You want to set a soft shadow into paper that shines a little.",
+      "a": "dab the brush on a cloth",
+      "no": {
+       "wet the brush once more": "forgets-the-brush",
+       "press the brush down hard": "scrubs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A thirsty, squeezed-out brush touches a shining red. The red gets paler there.",
+      "a": "The brush drank water and color.",
+      "no": {
+       "The brush added white.": "expects-white",
+       "The red dried at once.": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You need a crisp mast in front of a soft fog.",
+      "a": "when the fog is dry all through",
+      "no": {
+       "as soon as the shine on the fog is gone": "too-early-too-late",
+       "while the fog still shines": "forgets-the-paper"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bloom sits in the middle of your sky. All is dry.",
+      "a": "turn it into a cloud or a bush",
+      "no": {
+       "wait a few days for it to fade away": "expects-white",
+       "paint water into it": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You lift with a cloth. After three dabs you put blue back into the picture.",
+      "a": "The cloth was not turned to a clean side.",
+      "no": {
+       "The paper has made new blue paint of its own.": "forgets-the-paper",
+       "The blue was too dry.": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The paper gets fluffy while you lift.",
+      "a": "stop and let it dry",
+      "no": {
+       "go on lifting, but much faster": "scrubs",
+       "wet it once more": "scrubs"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Four squares, one drop of water in each: at once, after 1 minute, after 5, after 30. A bloom shows in the third.",
+      "a": "It was half dry at 5 minutes.",
+      "no": {
+       "Five drops are needed for a bloom.": "forgets-the-brush",
+       "Blooms come only after 30 minutes.": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A friend’s wash was half dry after 5 minutes. Yours still shines after 5.",
+      "a": "your own paper",
+      "no": {
+       "the 5 minutes of the friend": "forgets-the-paper",
+       "the color of the paint": "forgets-the-brush"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want soft clouds and have a wet blue sky, still shining.",
+      "a": "a crumpled dry paper towel",
+      "no": {
+       "a brush full of water": "forgets-the-brush",
+       "a hard eraser": "scrubs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A pupil lifts and says: “It is not white. I did it wrong.”",
+      "a": "Full white seldom returns.",
+      "no": {
+       "With more force the paper becomes white.": "scrubs",
+       "White comes back when it is dry.": "expects-white"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The lower edge of your sheet holds a bead of water, and the sky is getting dull.",
+      "a": "take the bead up with a cloth corner",
+      "no": {
+       "let it run back up into the sky, slowly": "too-early-too-late",
+       "add water at the top": "forgets-the-paper"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Big wet brush on damp paper gives a bloom. Damp brush on damp paper gives none.",
+      "a": "the water in the brush",
+      "no": {
+       "the size of the paper": "forgets-the-brush",
+       "the color of the paint": "forgets-the-brush"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to lift a fine light line from dry gray.",
+      "a": "two strips of paper as a mask, damp cloth between",
+      "no": {
+       "a wet sponge across all": "scrubs",
+       "a drop of water, left to dry": "too-early-too-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You have no paint, only a washable marker and a wet brush.",
+      "a": "how water carries color away",
+      "no": {
+       "how white paint covers": "expects-white",
+       "how oil dries": "forgets-the-paper"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dry paint, two lifts. First: wet and dab at once: from 8 to 7. Second place: wet, wait half a minute, dab: from 8 to 4.",
+      "a": "the waiting",
+      "no": {
+       "a stronger hand at the second place": "scrubs",
+       "a darker color": "expects-white"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A cup of paint water stands beside your drink.",
+      "a": "drink off the table, water in a marked jar",
+      "no": {
+       "nothing, since you can smell which cup is which": "forgets-the-brush",
+       "paint water into a second cup": "forgets-the-brush"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-comes-off",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "three watercolors",
+      "h": "paint three stripes of each and let them dry"
+     },
+     {
+      "m": "three washable markers",
+      "h": "draw three thick stripes of each on smooth card; this is the model without paint"
+     },
+     {
+      "m": "three pencils from hard to soft",
+      "h": "rub three patches; here an eraser takes the place of water, so you test only how much stays"
+     }
+    ]
+   },
+   "materials": "{m}; card or thick paper, clean water, brush, paper towel, gray or color strip with five steps that you make first",
+   "setup": "you test: {m}",
+   "ask": "{h} | leave stripe 1 as it is | stripe 2: wet it, count to 5, dab once with a clean corner; with pencil: one dab with the eraser | stripe 3: wet it, count to 30, dab three times, each time with a clean corner; with pencil: three dabs | compare with your strip of five steps and write a number under each stripe | table: name, before, after 5, after 30 | which one gives most away? which one holds on? | last: put bare paper beside your best lift; is it as white? | keep the chart in your paint box",
+   "watch": [
+    {
+     "see": "all numbers are the same",
+     "means": "it was too short, or the paint holds on",
+     "next": "wait a full minute, then dab"
+    },
+    {
+     "see": "the paper gets rough",
+     "means": "you rubbed",
+     "next": "press and lift, do not slide"
+    },
+    {
+     "see": "the light place has a dark rim",
+     "means": "water carried color to the edge",
+     "next": "dab from the outside to the middle"
+    },
+    {
+     "see": "your result differs from a book",
+     "means": "paint and paper differ",
+     "next": "trust your own chart for your own box"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner"
+  },
+  {
+   "id": "lift-use-or-leave",
+   "can": "rescue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a drop in the sky",
+      "b": "a bloom beside the tree"
+     },
+     {
+      "a": "a dark streak in the lake",
+      "b": "a red dot on a white house"
+     },
+     {
+      "a": "a green spot on the path",
+      "b": "a cloud with a hard rim"
+     }
+    ]
+   },
+   "materials": "a scrap with a wash that went wrong, or make one: a wash with two slips on purpose; brush, water, paper towel; without paint: draw the scene in pencil and only write the decisions",
+   "setup": "two slips: {a}; {b}",
+   "ask": "for each slip answer three questions: is it wet, half dry or dry? is there light under it that you need? could it become something? | decide: lift, use or leave; write the word beside it with a reason | if you lift: wet, wait, dab; stop when the color no longer changes | if you use it: draw round it with pencil until it is a bird, a bush, a stone | if you leave it: cover it with your thumb; does anybody miss it? | do it, let it dry, look from five steps away | ask a partner to find the two slips, or look yourself the next day: how long does it take? | note: which of the three words did you use most?",
+   "watch": [
+    {
+     "see": "you lift everything",
+     "means": "then the paper suffers in many places",
+     "next": "leave the slip that lies far from the main thing"
+    },
+    {
+     "see": "you wait too short a time",
+     "means": "half dry is the worst moment",
+     "next": "put the sheet away and do something else"
+    },
+    {
+     "see": "the bird looks like a slip with a beak",
+     "means": "the shape decided too much",
+     "next": "add a second bird, quite without a slip"
+    },
+    {
+     "see": "the slip cannot be found any more",
+     "means": "good, or you have forgotten the place",
+     "next": "look at your note"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner"
+  }
+ ],
+ "left_out": {
+  "planning whites and layers": "watercolor-wet-techniques-and-transparency",
+  "first wet-on-wet trials": "wet-on-wet-watercolor-technique",
+  "names of staining pigments": "differ by brand; own chart instead",
+  "sharp blades to scrape paint off": "left out"
+ },
+ "sources": [
+  "https://louise-demasi-4nkf.squarespace.com/tips/2024/5/21/how-to-create-or-avoid-watercolour-blooms",
+  "https://en.wikipedia.org/wiki/Watercolor_painting",
+  "https://www.watercoloraffair.com/?p=1429 (summary only)"
+ ],
+ "lines": {
+  "what": "Look at paper and brush. What happens to the color?",
+  "what.s": "The paper shines with water, and the color swims out into it.",
+  "what.c": "The paper is dry, so the paint stops where the brush stopped.",
+  "what.b": "More water comes into paint that is half dry, and pushes it aside.",
+  "what.w1": "Shine all over means water all over, so the blue swims.",
+  "what.w2": "At once means that the water is still there.",
+  "what.w3": "Both are wet, so they run into one another.",
+  "what.w4": "The sheet is full of water, and the ink runs.",
+  "what.w5": "Ten seconds are not enough for drying.",
+  "what.w6": "It can wander only in water.",
+  "what.w7": "Glistening paper lets the dots grow soft.",
+  "what.w8": "Cloud and sky are equally wet and join softly.",
+  "what.w9": "Only the wet half matters, since the stroke lies there.",
+  "what.w10": "Wet paper and strong paint: it spreads, and without much extra water no bloom forms.",
+  "what.w11": "A loaded brush does not matter here: the paper is dry.",
+  "what.w12": "One night is long enough to dry.",
+  "what.w13": "Dry on dry gives the sharpest lines.",
+  "what.w14": "Not cool means dry.",
+  "what.w15": "The gray has set, and the red stays on top.",
+  "what.w16": "There is no water where the stroke lies.",
+  "what.w17": "It stays where it fell.",
+  "what.w18": "An hour in the sun has dried it.",
+  "what.w19": "The blades can be wet. The paper between them is dry.",
+  "what.w20": "Dry paint and dry paper keep the border.",
+  "what.w21": "The drop is much wetter than the damp paint.",
+  "what.w22": "Dull and cool means half dry, the riskiest moment.",
+  "what.w23": "The puddle brings new water into damp paint.",
+  "what.w24": "The water on the fingers is enough.",
+  "what.w25": "Some painters use blooms on purpose.",
+  "what.w26": "Water creeps into the drier part and carries color to a rim.",
+  "what.w27": "The watery one flows into the damp one.",
+  "what.w28": "Every raindrop pushes the damp color aside.",
+  "what.w29": "Too late for wet, too early for dry.",
+  "what.w30": "Bloom, backrun and cauliflower are names for the same thing.",
+  "next.i1": "What do you do?",
+  "next.i1.why": "A brush less wet than the paper drinks the drop.",
+  "next.i2": "What is the calmest choice?",
+  "next.i2.why": "Half dry is the worst time. Later you can add a layer or lift.",
+  "next.i3": "Which steps lift best?",
+  "next.i3.why": "Water loosens the paint, the cloth takes it up.",
+  "next.i4": "What do you do?",
+  "next.i4.why": "The numbers no longer fall. More rubbing only roughens the paper.",
+  "next.i5": "Which one stains more?",
+  "next.i5.why": "6 is left of the red and only 2 of the blue.",
+  "next.i6": "Can you say that blue lifts better?",
+  "next.i6.why": "For a fair test only the color may differ.",
+  "next.i7": "What do you do first?",
+  "next.i7.why": "A brush with less water brings color without a flood.",
+  "next.i8": "Why?",
+  "next.i8.why": "Water goes from the wetter to the drier place, here into the brush.",
+  "next.i9": "When do you paint the mast?",
+  "next.i9.why": "Without shine it can still be damp inside. The back of a finger feels that.",
+  "next.i10": "Which idea uses it?",
+  "next.i10.why": "A dry bloom stays as it is, but it can become part of the picture.",
+  "next.i11": "What went wrong?",
+  "next.i11.why": "What the cloth took up, it can print back.",
+  "next.i12": "What do you do?",
+  "next.i12.why": "The skin of the paper is hurt. More rubbing makes a hole.",
+  "next.i13": "What does this tell?",
+  "next.i13.why": "Other paper and weather give other times. The state counts, not the clock.",
+  "next.i14": "What do you go by?",
+  "next.i14.why": "Drying depends on paper, water, air and warmth.",
+  "next.i15": "Which tool makes the cloud?",
+  "next.i15.why": "Dabbing takes the wet blue away and leaves light, soft shapes.",
+  "next.i16": "What is fair?",
+  "next.i16.why": "Some color stays in the paper. White has to be left free from the start.",
+  "next.i17": "What do you do now?",
+  "next.i17.why": "If it ran back into damp paint, a bloom would grow.",
+  "next.i18": "What made the difference?",
+  "next.i18.why": "The paper was alike. Only the brush brought more water.",
+  "next.i19": "Which way fits?",
+  "next.i19.why": "The mask keeps the sides safe while the cloth takes the gray.",
+  "next.i20": "What can you study with a marker line?",
+  "next.i20.why": "Washable ink runs in water just as wet paint does.",
+  "next.i21": "What helped?",
+  "next.i21.why": "Water needs a moment to loosen the paint.",
+  "next.i22": "What do you change?",
+  "next.i22.why": "Mixed-up cups are common. The jar is no drinking cup."
+ }
+}

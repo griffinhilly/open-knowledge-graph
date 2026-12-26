@@ -28,50 +28,72 @@ status: validated
 
 ## Core Idea
 
-The reproductive system is the only organ system whose primary function is not keeping you alive today but enabling the creation of new life. In females, the main organs are the ovaries (which produce eggs and hormones), uterus (where a baby develops during pregnancy), and fallopian tubes (which connect the ovaries to the uterus). In males, the main organs are the testes (which produce sperm and hormones) and associated structures. During puberty, the reproductive system matures and becomes functional -- this is when menstruation begins in females and sperm production begins in males. Understanding your reproductive system is an important part of understanding your own body and health.
+Your reproductive organs make the cells from which a new human being can grow. Ovaries hold egg cells and testicles make sperm, and both make hormones too. A baby can grow in the uterus; without a pregnancy, its lining leaves the body as a period. These organs begin to work fully in puberty. Bodies differ, and some develop another way from birth; ask a doctor or nurse.
 
 ## How It's Best Learned
 
-Use clear, labeled diagrams of male and female reproductive anatomy, using correct scientific terminology. Frame the system as one more organ system alongside the others already studied -- no more or less mysterious than the digestive or respiratory system. Connect to the hormones discussed in the puberty topic: estrogen and progesterone from the ovaries, testosterone from the testes. Discuss menstruation as a normal biological cycle, not a taboo topic. Use a matter-of-fact, scientific tone throughout.
+Work alone or with any partner. You need no pictures and need not look at yourself.
+
+1. Learn five words at a time, with what each part does.
+2. Cover the words. Say what each part makes, carries or holds.
+3. Tell the way of an egg cell from start to end.
+4. Tell the way of sperm.
+5. Explain in three sentences why a period comes.
+6. Find a false sentence that you have heard, and mend it with a fact.
+
+If you are stuck, begin with the two starting points: ovary and testicle.
+
+For questions about your own body, go to a doctor or nurse. You can ask to speak alone.
 
 ## Common Misconceptions
 
-- Thinking the reproductive system is completely separate from other body systems -- it interacts with the endocrine (hormonal), circulatory, and nervous systems.
-- Believing menstruation is a sign of illness or something unclean -- it is a normal, healthy biological process that occurs roughly monthly.
-- Confusing the reproductive and urinary systems -- while some structures are shared or adjacent, the two systems have different functions.
+- "A period is dirty, or an illness." It is lining and blood from the uterus.
+- "A cycle has 28 days." That is an average. In grown-ups 24 to 38 days are ordinary, and in the first years often longer.
+- Many say "vagina" and mean all of it. The outer parts are the vulva, and the vagina is the passage inside.
+- "Urine and a period come out of the same opening." Urine leaves through the urethra, a period through the vagina.
+- "Strong pain belongs to it." It can be helped. Ask a doctor or nurse.
+- A book picture does not fit every body. Sizes, shapes and timing differ, and some bodies are built another way.
 
 ## Questions
 
 ```yaml
-- question: "What is the primary function of the ovaries in the female reproductive system?"
+- question: "What do the ovaries do?"
   type: multiple-choice
   options:
-    - "To filter waste from the blood"
-    - "To produce eggs (ova) and reproductive hormones like estrogen"
-    - "To store nutrients for a developing baby"
-    - "To produce breast milk"
-  answer: 1
-  explanation: "The ovaries have two main functions: producing egg cells (ova) and producing the hormones estrogen and progesterone. These hormones drive the development of female secondary sex characteristics during puberty and regulate the menstrual cycle. The ovaries release roughly one mature egg per month during a woman's reproductive years."
+    - "They store urine"
+    - "They feed the baby until it is born, week by week"
+    - "They hold egg cells and make hormones"
+    - "They carry blood to the uterus"
+  answer: 2
+  explanation: "They let an egg cell go about once a month from puberty on, and they make estrogen and progesterone."
 
-- question: "The reproductive system is the only organ system that is not necessary for an individual's own survival."
+- question: "A person can live without reproductive organs, though a doctor may have to replace some hormones."
   type: true-false
   answer: true
-  explanation: "Unlike the circulatory, respiratory, nervous, and digestive systems -- which you need to stay alive -- the reproductive system's primary purpose is to enable the creation of new individuals, not to maintain the life of the person who has it. You can survive perfectly well without a functional reproductive system (as is the case before puberty, or after surgical removal of reproductive organs). This makes it unique among the major organ systems."
+  explanation: "Nobody needs them to breathe or digest. But ovaries and testicles make hormones that bones and other parts need."
 
-- question: "Why does menstruation (a monthly period) occur, and what does it indicate about the reproductive cycle?"
+- question: "Why does a period come, and why is it often uneven in the first years?"
   type: short-answer
-  answer: "Each month, the uterus builds up a thick lining of blood-rich tissue in preparation for a possible pregnancy. If no egg is fertilized and no pregnancy occurs, the body sheds this lining through menstruation. Menstruation indicates that the reproductive cycle completed without pregnancy and is resetting to begin again."
-  explanation: "Menstruation is the visible end of a roughly 28-day hormonal cycle. Rising estrogen causes the uterine lining to thicken. After ovulation (egg release), if the egg is not fertilized within about 24 hours, hormone levels drop, the thickened lining is no longer maintained, and it sheds over 3-7 days. The cycle then restarts. Understanding this process demystifies menstruation as a normal, predictable biological event."
+  answer: "The lining of the uterus builds up for a pregnancy. If none begins, the hormones fall and the lining leaves the body. In the first years the hormones do not yet keep an even rhythm."
+  explanation: "A good answer names the lining and says that long gaps are common at first. After 90 days without one, it is time to ask a doctor or nurse."
 ```
 
 ## Explainer
 
-You've now studied the digestive, respiratory, circulatory, skeletal, muscular, nervous, and integumentary systems. Each of those keeps you alive today. The **reproductive system** is different -- it's the only organ system whose primary purpose is not personal survival but the creation of new human beings. It's also the system that undergoes the most dramatic changes during puberty.
+The **reproductive organs** make the cells from which a new human being can grow. They also make **hormones**, chemical messengers that matter for bones and other parts.
 
-In **females**, the key reproductive organs are the **ovaries** -- two small, almond-shaped glands located in the lower abdomen. The ovaries have two jobs: producing **egg cells** (ova) and producing the hormones **estrogen** and **progesterone**. Connected to each ovary is a **fallopian tube**, a narrow tube where fertilization (the joining of egg and sperm) can occur. The fallopian tubes lead to the **uterus**, a hollow, muscular organ about the size of a pear. If an egg is fertilized, it implants in the uterine wall and develops into a baby over nine months. The lower opening of the uterus, the **cervix**, connects to the **vagina**, which is the birth canal.
+**Bodies with ovaries.** The **ovaries** hold egg cells, which are there from birth. A **fallopian tube** carries an egg cell along. The **uterus** is where a baby can grow. The **cervix** is its narrow lower end. The **vagina** is the passage to the outside. The **vulva** is all the outer parts.
 
-In **males**, the key reproductive organs are the **testes** (also called testicles) -- two glands that sit outside the body in a pouch called the **scrotum**. The testes produce **sperm cells** and the hormone **testosterone**. Sperm travel through a series of tubes and mix with fluids from the **prostate gland** and **seminal vesicles** to form semen. The **penis** is the external organ through which semen (and urine, through a shared tube called the urethra, though never at the same time) exits the body.
+**Bodies with testicles.** The **testicles** make sperm, new every day from puberty on. The **scrotum** is the pouch that holds them. Sperm ripen in the **epididymis**. The **sperm duct**, or **vas deferens**, carries them upward. The **prostate** and **seminal vesicles** add fluid. The **urethra** is the tube out, and it runs through the **penis**.
 
-During puberty, **menstruation** begins in females. Each month, the uterus prepares for a possible pregnancy by building up a thick, blood-rich lining. If no pregnancy occurs, the lining sheds and exits through the vagina over 3-7 days -- this is a menstrual period. The cycle repeats roughly every 28 days (though cycles can range from 21-35 days and be irregular for the first few years). In males, puberty triggers the testes to begin producing sperm, a process that continues throughout adulthood.
+**One cycle.** On day 1 the bleeding starts. An egg cell ripens, and new lining grows. About the middle, an ovary lets the egg cell go. It travels through the tube and lives about a day. No pregnancy begins, so the hormones fall. Then it is day 1 again. From March 3 to April 1, for example, is 29 days.
 
-These aren't just abstract biology facts -- understanding your reproductive system is a practical part of understanding your own body. Knowing what menstruation is and why it happens prevents confusion and anxiety. Knowing how the reproductive system connects to the endocrine (hormone) system helps explain the mood changes and physical shifts you're experiencing during puberty. And this foundational knowledge prepares you for more detailed anatomy and physiology study later.
+In grown-ups, 24 to 38 days are ordinary. In the first years, cycles are often longer and uneven.
+
+**A pregnancy** can begin when an egg cell and a sperm cell join, usually in the tube. Sperm get there through sex between a man and a woman, or with help from doctors. The ball of cells settles in the uterus. Pregnancy lasts about nine months.
+
+Bodies differ in size, shape and timing. Some people are born with organs, genes or hormones that develop another way, called **intersex**. It is no fault, and doctors know about it.
+
+**Ask a doctor or nurse** if there is no period by 15, or 90 days without one after they began. If a pregnancy is possible, do not wait: ask this week, also if somebody forced you. Ask too about a new pad every hour or two, more than seven days, or strong pain. Sudden strong pain in a testicle means the emergency room at once, also at night.
+
+Sexual touch by a grown-up or anybody much older is never all right, also if you said yes. It is never your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO. In danger now, call 911.

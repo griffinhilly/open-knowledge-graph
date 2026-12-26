@@ -1,0 +1,148 @@
+{
+ "title": "Whitespace",
+ "intro": "You are learning how the gaps on a page show what belongs together.",
+ "errors": {
+  "gaps-the-wrong-way-round": {
+   "means": "You may be giving all things the same room.",
+   "next": "Write both numbers down: the gap inside and the gap between."
+  },
+  "reads-the-far-one": {
+   "means": "You may be reading from left to right without looking at the gaps.",
+   "next": "Cover all but three things and ask which two are closer."
+  },
+  "more-is-better": {
+   "means": "Books praise empty space, so more can seem better.",
+   "next": "Ask what gets torn apart or pushed out of sight."
+  },
+  "small-for-large": {
+   "means": "Space inside a text and space between parts of a page are both called whitespace.",
+   "next": "Ask: is it inside one block or between blocks?"
+  },
+  "price-for-reason": {
+   "means": "Ads often show room as a sign of a high price.",
+   "next": "Ask what the reader can do more easily."
+  }
+ },
+ "tasks": {
+  "which-ones-belong-together": {
+   "title": "Which belong together?",
+   "about": "This checks that you can read groups from the gaps."
+  },
+  "too-near-or-too-far": {
+   "title": "Too near or too far?",
+   "about": "This checks that you can say how to mend the gaps."
+  },
+  "only-move-never-add": {
+   "title": "Only move, never add",
+   "materials": "pencil and paper",
+   "setup": "List: {x}.\nTwo groups: {k}.",
+   "say": "Write each entry on a slip. Lay them all with equal gaps and look. Now only move them, so that the two groups show: no color, no line, no heading.\nMeasure the gap inside and the gap between, and write both down. Shrink the gap between, step by step. Stop when a partner, or you after a break, no longer sees two groups. Write the last pair of gaps that worked. Then add two headings for a listener.",
+   "watch": [
+    {
+     "see": "If the groups show with a gap between that is only a little wider:",
+     "means": "In a small, quiet list that can be enough.",
+     "next": "Try it with fifteen entries, or from across the room."
+    },
+    {
+     "see": "If the gaps inside a group are uneven:",
+     "means": "Small false groups appear then.",
+     "next": "Use the width of a pencil as your measure."
+    },
+    {
+     "see": "When somebody groups by meaning and not by gaps:",
+     "means": "The words help, and that is fine.",
+     "next": "Test again with made-up words."
+    }
+   ]
+  },
+  "one-text-three-airs": {
+   "title": "One text, three spacings",
+   "materials": "pencil and paper",
+   "setup": "Write the same eight lines by hand three times.\nA: {a}.\nB: {b}.\nC: {c}.",
+   "say": "Copy eight lines from any book three times, in the same handwriting. Read each copy aloud and mark where you slip into a wrong line. Ask others too, somebody older if you can, and mix the order.\nAsk two questions, one after the other: which was easiest to read, and which looks best? Write both answers down. Are they always the same? Which copy would you use on a small card, on a poster, or for someone who sees badly?",
+   "watch": [
+    {
+     "see": "If nobody slips anywhere:",
+     "means": "Eight lines are few, and handwriting is large.",
+     "next": "Cover the left half while you jump to the next line."
+    },
+    {
+     "see": "If copy C is slow to read:",
+     "means": "The gaps are so wide that the text falls apart.",
+     "next": "Try half as much room."
+    },
+    {
+     "see": "When someone finds copy A the most beautiful:",
+     "means": "Taste is free.",
+     "next": "Ask the other question: where did you slip?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grp.i1": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i1.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i2": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i2.why": "The narrow gaps are 1 wide, the wide ones 5; a new group begins after each wide gap.",
+  "grp.i3": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i3.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i4": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i4.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i5": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i5.why": "The narrow gaps are 1 wide, the wide ones 5; a new group begins after each wide gap.",
+  "grp.i6": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i6.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i7": "Which gap between a label and its own box makes the pairs clear? Tap one. Then tap the check mark.",
+  "grp.i7.why": "8 is clearly less than 24, so each label is nearer to its own box.",
+  "grp.i8": "Which gap from a box down to the next label makes the pairs clear? Tap one. Then tap the check mark.",
+  "grp.i8.why": "32 is clearly more than 12, so each label is nearer to its own box.",
+  "grp.i9": "Which gap between a label and its own box makes the pairs clear? Tap one. Then tap the check mark.",
+  "grp.i9.why": "10 is clearly less than 20, so each label is nearer to its own box.",
+  "grp.i10": "Which gap from a box down to the next label makes the pairs clear? Tap one. Then tap the check mark.",
+  "grp.i10.why": "40 is clearly more than 16, so each label is nearer to its own box.",
+  "grp.i11": "Which gap between a label and its own box makes the pairs clear? Tap one. Then tap the check mark.",
+  "grp.i11.why": "10 is clearly less than 30, so each label is nearer to its own box.",
+  "grp.i12": "What does the reader have to do? Tap one. Then tap the check mark.",
+  "grp.i12.why": "Both boxes are equally near, so nearness says nothing.",
+  "grp.i13": "What shows the two groups without a new line of text? Tap one. Then tap the check mark.",
+  "grp.i13.why": "Only a difference between gaps makes groups; if all the gaps are equal, the names make one list.",
+  "grp.i14": "Which kind is that? Tap one. Then tap the check mark.",
+  "grp.i14.why": "It lies inside one block of text and helps the eye to keep the line.",
+  "grp.i15": "Which kind is that? Tap one. Then tap the check mark.",
+  "grp.i15.why": "It lies between the whole block and the edge of the page.",
+  "grp.i16": "Does that meet “at least one and a half”? Tap one. Then tap the check mark.",
+  "grp.i16.why": "1.5 × 16 = 24, and “at least” includes 24 itself.",
+  "grp.i17": "Does that meet “at least one and a half”? Tap one. Then tap the check mark.",
+  "grp.i17.why": "1.5 × 20 = 30; 24 is only 1.2 times the size.",
+  "grp.i18": "What happens to the groups? Tap one. Then tap the check mark.",
+  "grp.i18.why": "The ratio between the two gaps has not changed; the page is only longer.",
+  "grp.i19": "What will many shoppers do? Tap one. Then tap the check mark.",
+  "grp.i19.why": "They go by nearness, and the next jar is nearer.",
+  "grp.i20": "Which case breaks the sentence? Tap one. Then tap the check mark.",
+  "grp.i20.why": "If name and number are far apart, the eye slips into another row.",
+  "grp.i21": "What would you do? Tap one. Then tap the check mark.",
+  "grp.i21.why": "The sections stay apart with less room too; lines pressed together would hurt reading.",
+  "grp.i22": "Who gains most from a gap between them? Tap one. Then tap the check mark.",
+  "grp.i22.why": "A gap makes it less likely to hit the wrong one; for listeners the words count.",
+  "grp.i23": "What gives the listener the same groups? Tap one. Then tap the check mark.",
+  "grp.i23.why": "Gaps cannot be heard; headings can.",
+  "grp.i24": "What is a better reason? Tap one. Then tap the check mark.",
+  "grp.i24.why": "Whether they do can be tested; that is a reason from use.",
+  "fix": "What would mend it? Tap one. Then tap the check mark.",
+  "fix.n": "Two things that need each other lie too far apart.",
+  "fix.w": "Two things that are not a pair, or two lines, are too close.",
+  "fix.o": "What belongs together is near, and the next group is farther away.",
+  "grp.i25": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i25.why": "The narrow gaps are 1 wide, the wide one 6; a new group begins after the wide gap.",
+  "grp.i26": "Which groups do the gaps make? Tap one. Then tap the check mark.",
+  "grp.i26.why": "All gaps are equal, so nothing tells where a group could end.",
+  "grp.i27": "Does that meet “at least one and a half”? Tap one. Then tap the check mark.",
+  "grp.i27.why": "1.5 × 12 = 18, and “at least” includes 18 itself.",
+  "grp.i28": "Which kind is that? Tap one. Then tap the check mark.",
+  "grp.i28.why": "It lies between two blocks, not inside one. Its color does not matter.",
+  "grp.i29": "What shows the two parts by gaps alone? Tap one. Then tap the check mark.",
+  "grp.i29.why": "Only a difference between gaps makes groups.",
+  "grp.i30": "What helps by moving things only? Tap one. Then tap the check mark.",
+  "grp.i30.why": "Name and number are a pair. When they stand near each other, the eye does not slip into the next row."
+ }
+}

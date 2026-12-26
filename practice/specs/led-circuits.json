@@ -68,6 +68,11 @@
    "looks": "would open a light-up toy or card",
    "suggests": "one wants to see how it works",
    "next": "say: it stays shut; the small battery in it is very dangerous if swallowed"
+  },
+  "overlooks-the-short-way": {
+   "looks": "does not see that nothing holds the current back",
+   "suggests": "may have missed that nothing holds the current back here",
+   "next": "ask: what does the current pass on its way from plus to minus?"
   }
  },
  "lines": {
@@ -358,8 +363,8 @@
       "t": "Plus, closed switch, minus, with nothing else in the way",
       "g": "h",
       "e": {
-       "y": "misses-the-loop",
-       "d": "misses-the-loop"
+       "y": "overlooks-the-short-way",
+       "d": "overlooks-the-short-way"
       },
       "w": "short"
      },
@@ -367,8 +372,8 @@
       "t": "Plus, wire, minus; the LED lies beside it",
       "g": "h",
       "e": {
-       "y": "misses-the-loop",
-       "d": "misses-the-loop"
+       "y": "overlooks-the-short-way",
+       "d": "overlooks-the-short-way"
       },
       "w": "short"
      },
@@ -376,8 +381,8 @@
       "t": "Plus, foil strip, minus; resistor and LED are left out",
       "g": "h",
       "e": {
-       "y": "misses-the-loop",
-       "d": "misses-the-loop"
+       "y": "overlooks-the-short-way",
+       "d": "overlooks-the-short-way"
       },
       "w": "short"
      },

@@ -61,6 +61,16 @@
    "looks": "takes any file for dangerous",
    "suggests": "most are harmless; the question is where it comes from and what it does",
    "next": "ask: did I look for it, at the real place?"
+  },
+  "sees-a-sending": {
+   "looks": "calls it an upload though no copy is sent",
+   "suggests": "may be calling it an upload because something seems to go out",
+   "next": "ask: does another device or service keep a copy of the file now?"
+  },
+  "overlooks-that-nothing-came": {
+   "looks": "calls it a download though the file came from nowhere else",
+   "suggests": "may be calling it a download although no file came from another device",
+   "next": "ask where the file was before"
   }
  },
  "tasks": [
@@ -104,7 +114,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "w3"
      },
@@ -130,8 +140,8 @@
       "t": "You move a photo from one folder to another on your phone.",
       "g": "n",
       "e": {
-       "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "d": "overlooks-that-nothing-came",
+       "u": "sees-a-sending"
       },
       "w": "w6"
      },
@@ -158,7 +168,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "w9"
      },
@@ -184,8 +194,8 @@
       "t": "You rename a file.",
       "g": "n",
       "e": {
-       "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "d": "overlooks-that-nothing-came",
+       "u": "sees-a-sending"
       }
      },
      {
@@ -210,7 +220,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "w15"
      },
@@ -236,7 +246,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       }
      },
      {
@@ -261,7 +271,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "w21"
      },
@@ -286,8 +296,8 @@
       "t": "You take a photo while the phone is in airplane mode.",
       "g": "n",
       "e": {
-       "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "d": "overlooks-that-nothing-came",
+       "u": "sees-a-sending"
       },
       "w": "w24"
      },
@@ -332,7 +342,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "x5"
      },
@@ -341,7 +351,7 @@
       "g": "n",
       "e": {
        "d": "counts-each-loading",
-       "u": "counts-each-loading"
+       "u": "sees-a-sending"
       },
       "w": "x6"
      }

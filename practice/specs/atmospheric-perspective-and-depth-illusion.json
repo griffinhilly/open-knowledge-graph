@@ -1,0 +1,823 @@
+{
+ "topic": "atmospheric-perspective-and-depth-illusion",
+ "learner": "self",
+ "understand": {
+  "cause": "the air between you and a far thing takes away some of its light and adds light of its own; so contrast falls",
+  "share": "each stretch of the same air takes the same share of what is left, not the same amount: 80, 40, 20, 10",
+  "color": "the veil has the color of the air and its light: bluish in clean air, whitish in fog, orange in the evening, brown in dust",
+  "drift": "far dark things get lighter and drift toward the color of the haze; far white things may get a little yellowish",
+  "notblur": "losing contrast is not the same as getting blurred",
+  "limits": "over a tabletop the air does nothing you can see; without haze far things look close",
+  "twin": "this page: why it happens and how much; planning a landscape in planes is on atmospheric-recession-in-landscape; the first look at far hills is on atmospheric-perspective"
+ },
+ "can": {
+  "predict": {
+   "claim": "transfer",
+   "does": "predicts how much contrast is left and which way a color drifts"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "tells an effect of air from other causes"
+  },
+  "veil": {
+   "claim": "produce",
+   "does": "draws a strip of ridges by halving"
+  },
+  "real": {
+   "claim": "explain",
+   "does": "measures a real view or a photo with a gray strip"
+  }
+ },
+ "errors": {
+  "takes-away-the-same-amount": {
+   "looks": "takes away the same amount each time",
+   "suggests": "equal steps feel natural",
+   "next": "halve what is left, not what was there at first"
+  },
+  "turns-the-effect-round": {
+   "looks": "turns the effect round",
+   "suggests": "light and near may seem to belong together",
+   "next": "more air, less contrast"
+  },
+  "takes-pale-for-blurred": {
+   "looks": "takes pale for blurred",
+   "suggests": "both go with far",
+   "next": "cover the color: is the edge still sharp?"
+  },
+  "makes-far-always-blue": {
+   "looks": "makes far things blue in any weather",
+   "suggests": "blue hills are the best-known case",
+   "next": "ask what color the air has today"
+  },
+  "stops-one-stage-early": {
+   "looks": "stops one stage early",
+   "suggests": "may count the start as a stage",
+   "next": "count the stretches of air, not the numbers"
+  },
+  "goes-one-stage-too-far": {
+   "looks": "goes one stage too far",
+   "suggests": "may count the start as a stage",
+   "next": "count the stretches of air, not the numbers"
+  },
+  "forgets-the-air": {
+   "looks": "leaves the air out",
+   "suggests": "air cannot be seen in a room",
+   "next": "ask what lies between"
+  },
+  "blames-the-eye": {
+   "looks": "blames the eye or the thing",
+   "suggests": "small and pale come together with distance",
+   "next": "would it be the same without air?"
+  },
+  "says-air": {
+   "looks": "puts it down to the air",
+   "suggests": "far things show several effects at once",
+   "next": "would it happen on the Moon as well?"
+  },
+  "says-other": {
+   "looks": "puts it down to something else",
+   "suggests": "the veil is easy to miss",
+   "next": "is there a long stretch of air, dust or fog between?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-much-is-left",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "left",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In this mist, each 200 m of air halves the contrast. A tower against the sky has contrast 80 close up.",
+      "a": "20",
+      "no": {
+       "40": "takes-away-the-same-amount",
+       "80": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A row of trees has contrast 96 against the sky when you stand beside it. This haze takes half of it every 500 m.",
+      "a": "12",
+      "no": {
+       "6": "goes-one-stage-too-far",
+       "24": "takes-away-the-same-amount"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Contrast close up: 80, for a ship against the sky. The clear air halves it once per 30 km.",
+      "a": "40",
+      "no": {
+       "10": "goes-one-stage-too-far",
+       "20": "goes-one-stage-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In this haze, each 800 m of air halves the contrast. A dark ridge against the sky has contrast 64 close up.",
+      "a": "16",
+      "no": {
+       "32": "takes-away-the-same-amount",
+       "64": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A tower has contrast 80 against the sky when you stand beside it. This fog takes half of it every 100 m.",
+      "a": "10",
+      "no": {
+       "5": "goes-one-stage-too-far",
+       "20": "takes-away-the-same-amount"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Contrast close up: 96, for a row of trees against the sky. The clear air halves it once per 40 km.",
+      "a": "24",
+      "no": {
+       "6": "goes-one-stage-too-far",
+       "12": "goes-one-stage-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In this mist, each 300 m of air halves the contrast. A ship against the sky has contrast 64 close up.",
+      "a": "8",
+      "no": {
+       "16": "takes-away-the-same-amount",
+       "64": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A dark ridge has contrast 48 against the sky when you stand beside it. This haze takes half of it every 600 m.",
+      "a": "12",
+      "no": {
+       "6": "goes-one-stage-too-far",
+       "24": "takes-away-the-same-amount"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Contrast close up: 64, for a tower against the sky. The clear air halves it once per 25 km.",
+      "a": "4",
+      "no": {
+       "1": "goes-one-stage-too-far",
+       "2": "goes-one-stage-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In this fog, each 50 m of air halves the contrast. A row of trees against the sky has contrast 96 close up.",
+      "a": "48",
+      "no": {
+       "72": "takes-away-the-same-amount",
+       "96": "stops-one-stage-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two hills of the same dark forest. One is 2 km off, one 12 km. The day is hazy.",
+      "a": "the one 12 km off",
+      "no": {
+       "the one 2 km off": "turns-the-effect-round",
+       "neither: the forest is the same": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A dark hill lies far off, against a bright, hazy sky.",
+      "a": "toward the color of the haze behind it",
+      "no": {
+       "toward black": "turns-the-effect-round",
+       "toward white, whatever the sky is like": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A snowy peak far off, against a clear blue sky, in the late sun.",
+      "a": "It turns a little yellowish or dull.",
+      "no": {
+       "It turns whiter than nearby snow.": "turns-the-effect-round",
+       "It turns deep blue at once.": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Behind the last ridge the evening sky is orange.",
+      "a": "an orange or pinkish one",
+      "no": {
+       "blue, since far is always blue": "makes-far-always-blue",
+       "green, since trees grow there in summer": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone says, “Far hills are blue because the trees there are blue.”",
+      "a": "Go there, or look with field glasses on a clear day.",
+      "no": {
+       "Look again at dusk from the same window.": "forgets-the-air",
+       "Compare them with the blue of a clear sky at noon.": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Clean air scatters blue light more than red.",
+      "a": "It lays a bluish veil over it.",
+      "no": {
+       "It makes the forest itself grow blue.": "makes-far-always-blue",
+       "It makes the dark forest look redder.": "turns-the-effect-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Fog consists of water drops, and they scatter all colors about alike.",
+      "a": "whitish gray",
+      "no": {
+       "strong blue": "makes-far-always-blue",
+       "dark brown": "turns-the-effect-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "After rain and wind the air is very clean. A mountain 60 km away stands out sharp and dark.",
+      "a": "that it is closer than it is",
+      "no": {
+       "that it is farther than it is": "turns-the-effect-round",
+       "that it has grown since yesterday": "blames-the-eye"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On a foggy road a car ahead looks pale.",
+      "a": "as farther away than it is",
+      "no": {
+       "as closer than it is": "turns-the-effect-round",
+       "as larger than it is": "blames-the-eye"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two tins stand on a table, 20 cm and 60 cm from you.",
+      "a": "not in a way you can see",
+      "no": {
+       "about three times paler": "takes-away-the-same-amount",
+       "twice as pale": "takes-away-the-same-amount"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The Moon has no air. An astronaut looks at a hill far away.",
+      "a": "as sharp and dark as a near one",
+      "no": {
+       "pale and blue": "makes-far-always-blue",
+       "blurred by the great distance": "takes-pale-for-blurred"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A drawing has a far ridge, pale but with a crisp edge. A friend says it must be blurred.",
+      "a": "You: haze lowers contrast first.",
+      "no": {
+       "The friend: far things are always blurred.": "takes-pale-for-blurred",
+       "Neither: ridges have no edges.": "blames-the-eye"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You wipe your glasses, and the far hills stay pale.",
+      "a": "The veil is in the air.",
+      "no": {
+       "The hills themselves are pale.": "makes-far-always-blue",
+       "Your eyes are tired.": "blames-the-eye"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You look at the same ridge at 8 o’clock and at noon. The contrast has doubled.",
+      "a": "the air or the light in it",
+      "no": {
+       "the distance of the ridge": "forgets-the-air",
+       "the color of its trees": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Dust hangs in the air after a dry storm.",
+      "a": "the yellowish brown of the dust",
+      "no": {
+       "blue as on any day": "makes-far-always-blue",
+       "no color at all": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A pilot’s report says, “Visibility 3 km.”",
+      "a": "A large dark thing can just be made out at 3 km.",
+      "no": {
+       "Air ends after 3 km.": "forgets-the-air",
+       "All things look perfectly sharp up to 3 km and no farther.": "stops-one-stage-early"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The rule of halving: 80, 40, 20, 10 ...",
+      "a": "never quite, but soon too little to see",
+      "no": {
+       "after four halvings, exactly": "takes-away-the-same-amount",
+       "after two halvings, exactly": "takes-away-the-same-amount"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A painter wants a deep valley on a day with thin mist.",
+      "a": "large jumps between the near ridges, small ones far off",
+      "no": {
+       "the same jump between all the ridges": "takes-away-the-same-amount",
+       "small jumps near, large ones far off": "turns-the-effect-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two ridges at 1 km and 2 km look very different. Two at 21 km and 22 km look alike.",
+      "a": "The same kilometer takes a share of what is left.",
+      "no": {
+       "Kilometers that lie far off are shorter than near ones.": "blames-the-eye",
+       "There is no air at 21 km.": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two friends look at one far wood. One stands in the sunlight, the other in the shade of a wall.",
+      "a": "much the same for both",
+      "no": {
+       "only for the one in the sunlight": "blames-the-eye",
+       "only for the one in the shade": "blames-the-eye"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-the-air",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "air",
+    "groups": {
+     "a": "The air between causes it.",
+     "o": "Something else causes it."
+    },
+    "items": [
+     {
+      "t": "A dark ridge 20 km off looks gray-blue.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In fog the end of the street is gone.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The far hills are pale in the morning and clear after the wind has blown.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The far shore looks brownish on a day with blowing sand.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Of five ridges, each one is paler than the one before it.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "From a plane, the ground looks bluish and flat in contrast.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The beam of a lighthouse can be seen from the side in mist.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Black smoke-stacks far off look dark gray at noon.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A headlight in fog has a glow round it.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "At sunset the far ridges look orange.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The sky near the horizon is whiter than overhead.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "On a hazy day the island cannot be seen, on a clear day it can.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Snow on a far peak looks a little yellowish.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A city seems grayer from the hill than from its streets.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A far forest looks blue; close up it is green.",
+      "g": "a",
+      "e": {
+       "o": "says-other"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A far tower looks smaller than a near one of the same size.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A tree hides part of the house behind it.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A photo is blurred because the hand shook.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One side of the hill is dark in the evening.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Rails seem to meet far away.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A wall far off is pale because it is painted white.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You cannot count the leaves of a tree 500 m away on a clear day.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The background of a portrait is blurred, and the face is sharp, in one small room.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A red car looks gray at night.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A hill is darker where a cloud passes.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A poster in a shop window has lost its color over the summer.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two cups on a table: the far one looks smaller.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A straw in a glass of water looks bent.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "On the Moon a far hill looks lower than a near one of the same height.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A field is yellow in August and green in May.",
+      "g": "o",
+      "e": {
+       "a": "says-air"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "halve-it",
+   "can": "veil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "four ridges, each one stretch of air farther"
+     },
+     {
+      "k": "five masts of ships, each one stretch farther"
+     },
+     {
+      "k": "four rows of trees, each one stretch farther"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "draw a strip with {k}; the sky is bare paper",
+   "ask": "first patch: as dark as you can; call its contrast 80 | second: half of it, 40; third 20; fourth 10 | first guess with the eyes, then compare each pair: does each step look like “half as strong”? | make a second strip in which you take away 20 each time: 80, 60, 40, 20 | nearly close your eyes: which strip looks like air, which like stairs? | write below which jump is the largest in each",
+   "watch": [
+    {
+     "see": "the last ones are all too dark",
+     "means": "it is hard to press lightly",
+     "next": "hold the pencil at its end"
+    },
+    {
+     "see": "both strips look alike",
+     "means": "the first jump was too small",
+     "next": "make patch 2 of the first strip clearly lighter"
+    },
+    {
+     "see": "the lines round the ridges are as strong as the first",
+     "means": "outlines have no air in them",
+     "next": "leave the lines out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-strip-against-the-view",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "the view from a window or a hill, with something far away"
+     },
+     {
+      "v": "a photo of mountains in a book or on a screen"
+     },
+     {
+      "v": "a photo of a street in fog"
+     }
+    ]
+   },
+   "materials": "a strip of paper with five gray patches, numbered 1 light to 5 dark; {v}; a sheet with a hole as wide as a pencil",
+   "setup": "find dark things at three or more distances in {v}",
+   "ask": "look through the hole at the nearest one: which patch is it like? write the number | the same for the ones farther away | guess the distances, or write near, middle, far | does the number fall? are the first jumps larger than the last? | look at one light thing near and far: what does it do? | write what the air is like: clean, misty, foggy, dusty | come back on another day, or take another photo, and compare",
+   "watch": [
+    {
+     "see": "a far thing is darker than a near one",
+     "means": "it may be darker itself, or in shadow",
+     "next": "choose things of one kind, such as trees"
+    },
+    {
+     "see": "no change at all",
+     "means": "clean air, or too short a way",
+     "next": "note it; that is a result"
+    },
+    {
+     "see": "the patch looks different each time",
+     "means": "the light on your strip changes",
+     "next": "hold it in the same light"
+    }
+   ],
+   "safety": "keep the Sun behind you or at your side, never look at it; stay behind the window or the railing"
+  }
+ ],
+ "left_out": {
+  "brush plan of near and far": "atmospheric-recession-in-landscape",
+  "size and overlap as clues": "color-temperature-spatial-perception-depth",
+  "the word for scattering by small particles (Rayleigh)": "light pages in physics"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aerial_perspective",
+  "https://en.wikipedia.org/wiki/Visibility"
+ ],
+ "lines": {
+  "left.i1": "How much is left at 400 m?",
+  "left.i1.why": "400 m is 2 times 200 m: 80, 40, 20.",
+  "left.i2": "How much is left at 1.5 km?",
+  "left.i2.why": "1.5 km is 3 times 500 m: 96, 48, 24, 12.",
+  "left.i3": "How much is left at 30 km?",
+  "left.i3.why": "30 km is 1 time 30 km: 80, 40.",
+  "left.i4": "How much is left at 1.6 km?",
+  "left.i4.why": "1.6 km is 2 times 800 m: 64, 32, 16.",
+  "left.i5": "How much is left at 300 m?",
+  "left.i5.why": "300 m is 3 times 100 m: 80, 40, 20, 10.",
+  "left.i6": "How much is left at 80 km?",
+  "left.i6.why": "80 km is 2 times 40 km: 96, 48, 24.",
+  "left.i7": "How much is left at 900 m?",
+  "left.i7.why": "900 m is 3 times 300 m: 64, 32, 16, 8.",
+  "left.i8": "How much is left at 1.2 km?",
+  "left.i8.why": "1.2 km is 2 times 600 m: 48, 24, 12.",
+  "left.i9": "How much is left at 100 km?",
+  "left.i9.why": "100 km is 4 times 25 km: 64, 32, 16, 8, 4.",
+  "left.i10": "How much is left at 50 m?",
+  "left.i10.why": "50 m is 1 time 50 m: 96, 48.",
+  "left.i11": "Which one looks paler?",
+  "left.i11.why": "More air lies in between, and it adds light on the way.",
+  "left.i12": "Toward what does its color drift with distance?",
+  "left.i12.why": "In the end it can no longer be told from the air behind it.",
+  "left.i13": "What often happens to the white of the snow?",
+  "left.i13.why": "Light things lose light on the way, and blue is scattered out first. So far white does not turn blue the way far dark does.",
+  "left.i14": "What tint may the far ridges take on?",
+  "left.i14.why": "The air between carries the light of that sky.",
+  "left.i15": "How could you check?",
+  "left.i15.why": "Close up the trees are green. The blue comes from the air between.",
+  "left.i16": "What does this do to a far, dark forest?",
+  "left.i16.why": "The dark forest sends little light, so you see the light of the air in front of it.",
+  "left.i17": "What color does fog give to far things?",
+  "left.i17.why": "Without a favorite color the veil has the color of the light that falls on it.",
+  "left.i18": "What do people often believe then?",
+  "left.i18.why": "We are used to pale far mountains. Without the haze, one clue for distance is missing.",
+  "left.i19": "How may a driver misjudge it?",
+  "left.i19.why": "Pale means far on clear days. In fog it can be near, and that is why the wrong guess is risky.",
+  "left.i20": "How much paler does the air make the far one?",
+  "left.i20.why": "Forty centimeters of clean air do nothing that shows. A painter who makes it paler does so as a device.",
+  "left.i21": "What does it look like?",
+  "left.i21.why": "No air, no veil. The astronauts did find distances hard to judge.",
+  "left.i22": "Who is right about a hazy day?",
+  "left.i22.why": "Pale and blurred are two different things.",
+  "left.i23": "What does this tell you?",
+  "left.i23.why": "If the glass were the cause, wiping would have helped.",
+  "left.i24": "What changed most likely?",
+  "left.i24.why": "Morning mist goes, and the way is as long as before.",
+  "left.i25": "What color can far things take on?",
+  "left.i25.why": "The veil has the color of what is in the air and of the light on it.",
+  "left.i26": "What does it mean, roughly?",
+  "left.i26.why": "At that distance only about 2 to 5 percent of the contrast is left.",
+  "left.i27": "When is nothing at all left?",
+  "left.i27.why": "Below about 2 percent the eye finds no edge.",
+  "left.i28": "Which plan follows the halving?",
+  "left.i28.why": "Halving 80 takes 40 away, halving 10 takes only 5.",
+  "left.i29": "Why?",
+  "left.i29.why": "Far off little contrast is left, so its share is small.",
+  "left.i30": "For whom is the air in front of the wood brighter?",
+  "left.i30.why": "The veil is light from the air over the whole way, not from the place where you stand.",
+  "air": "does the air between cause this, or something else?",
+  "air.a": "The air between causes it.",
+  "air.o": "Something else causes it.",
+  "air.w1": "Light from the air in between lies over it.",
+  "air.w2": "Drops send the light in all directions.",
+  "air.w3": "Only the air has changed.",
+  "air.w4": "The dust colors the veil.",
+  "air.w5": "More air lies before each one.",
+  "air.w6": "You look through kilometers of air.",
+  "air.w7": "Drops send some of the light to you.",
+  "air.w8": "The air adds light to the black.",
+  "air.w9": "Drops near the beam scatter it.",
+  "air.w10": "The air carries the light of that sky.",
+  "air.w11": "There you look through much more air.",
+  "air.w12": "The island is there both times.",
+  "air.w13": "On the way blue light is scattered out first.",
+  "air.w14": "From the hill, haze lies between.",
+  "air.w15": "The way through the air makes the difference.",
+  "air.w16": "That is due to the angle at which you see it; it would be so without air.",
+  "air.w17": "One solid thing stands in front of the other.",
+  "air.w18": "The camera moved.",
+  "air.w19": "It is turned away from the Sun.",
+  "air.w20": "That follows from size and distance.",
+  "air.w21": "It would be white close up as well.",
+  "air.w22": "They are too small for the eye at that distance.",
+  "air.w23": "The lens is set to the face.",
+  "air.w24": "There is too little light to see hues.",
+  "air.w25": "The cloud’s shadow falls on it.",
+  "air.w26": "Sunlight has bleached the ink.",
+  "air.w27": "A half meter of clean air shows no effect.",
+  "air.w28": "Light changes direction between water and air at the surface.",
+  "air.w29": "There is no air; the angle does it.",
+  "air.w30": "The plants have changed."
+ }
+}

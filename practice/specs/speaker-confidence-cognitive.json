@@ -1,0 +1,735 @@
+{
+ "topic": "speaker-confidence-cognitive",
+ "learner": "self",
+ "understand": {
+  "traps": "three habits of thought make stage fright bigger: expecting the worst (catastrophizing), reading minds, all or nothing",
+  "answer": "a thought gets weaker through a fair answer with evidence, not through praise and not through scolding",
+  "less": "listeners usually notice less of the nerves than the speaker thinks",
+  "picture": "going through the steps in the mind can help: in one study students who pictured how they learned did better than those who pictured the good grade; that is one study, about a test and not about talks",
+  "excited": "saying “I am excited” made people feel more excited; judges in a newer test saw no better talks",
+  "nervous": "nervous people give good talks; calm is no duty",
+  "real": "some fears are right: people who laugh at others, a talk not prepared; then change that, not the thought",
+  "help": "fear that keeps you from school or friends can be treated"
+ },
+ "can": {
+  "trap": {
+   "claim": "recognize",
+   "does": "names the habit of thought behind a fear"
+  },
+  "reply": {
+   "claim": "recognize",
+   "does": "finds the reply that can hold up"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "compares predictions with what happened and works out how often they came true"
+  },
+  "steps": {
+   "claim": "transfer",
+   "does": "pictures the steps of a talk and not the applause"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-the-traps": {
+   "looks": "mixes up the three habits",
+   "suggests": "several can sit in one sentence",
+   "next": "ask: is it about later, about the heads of others, or about only two boxes?"
+  },
+  "takes-praise-for-evidence": {
+   "looks": "takes empty praise for a fair answer",
+   "suggests": "it sounds friendly",
+   "next": "ask: what in the sentence could one check?"
+  },
+  "takes-scolding-for-help": {
+   "looks": "takes scolding for an answer that helps",
+   "suggests": "many people talk to themselves like that",
+   "next": "ask: would you say it to a friend?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-habit-of-thought",
+   "can": "trap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trap",
+    "groups": {
+     "c": "expects the worst",
+     "m": "reads minds",
+     "a": "all or nothing"
+    },
+    "items": [
+     {
+      "t": "“If I lose the thread, I will never be able to come to this school again.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“The microphone will fail, and then everything falls apart.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“I will faint, and it will be in the paper.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“First I stutter, then I lose my friends.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The projector will catch fire, and the school will close.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They will film me, and in twenty years they will still laugh.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“I will go red, and by evening the whole town will know.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“My voice will go, and it will stay away.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“I will trip on the way up and break something.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“After this I will fail every subject.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They will ask something so hard that I am sent out of the room.”",
+      "g": "c",
+      "e": {
+       "m": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“The girl in the first row finds me embarrassing.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They have noticed that my hands are cold.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“He is yawning because I bore him.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“My teacher is sorry that she let me speak.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They are only clapping out of pity.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Everybody is thinking about my pimple.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Those two are whispering about me.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“She has written down how bad I am.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They would all rather have heard Ben.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“He is smiling: he has found a mistake.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“They think that I got help from my mother.”",
+      "g": "m",
+      "e": {
+       "c": "mixes-the-traps",
+       "a": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“One slip of the tongue, and it was a bad talk.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“If I need my cards, it does not count.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Either all of them listen, or it was for nothing.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Without a joke that works I need not even start.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Nine points out of ten is a failure.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“A good speaker is never nervous. So I am not one.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“If I cannot do it by heart, I cannot do it at all.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“I skipped one sentence. Now it is all worthless.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Second place is the same as last.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Only a perfect start is a start.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     },
+     {
+      "t": "“Whoever says ‘um’ has already lost.”",
+      "g": "a",
+      "e": {
+       "c": "mixes-the-traps",
+       "m": "mixes-the-traps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "evidence-praise-or-scolding",
+   "can": "reply",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reply",
+    "groups": {
+     "t": "an answer with evidence",
+     "e": "empty praise or a promise",
+     "s": "scolding"
+    },
+    "items": [
+     {
+      "t": "“I have said the first sentence ten times now.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“Last time I got stuck once, and it went on.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“My cards are numbered.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“In the test run it took four minutes, as planned.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“When others get stuck, I hardly remember it the next day.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“Dad understood the middle part without asking back.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“If I do not know an answer, I can say so.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“My heart was racing at the last three talks, too.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“Ravi will be sitting on the left, and he nods.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“I have read three books about owls.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“There are eleven sentences, and I know nine of them well.”",
+      "g": "t",
+      "e": {
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "“I am the best speaker in the world!”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“Nothing can go wrong.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“Everybody will love me.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“I am never nervous.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“It will be perfect.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“The universe wants me to win.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“I was born for the stage.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“They will carry me out on their shoulders.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“I need not practice, I have talent.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“From today on I am without fear.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“Whatever I say, it will be brilliant.”",
+      "g": "e",
+      "e": {
+       "t": "takes-praise-for-evidence"
+      }
+     },
+     {
+      "t": "“Do not make such a fuss.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“Others manage it. What is wrong with you?”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“You are such a coward.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“Pull yourself together at last.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“You should have started earlier, as always.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“Only babies are afraid of that.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“Stop trembling, it is ridiculous.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“You disappoint everybody.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“If you mess this up, you deserve it.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“You are too sensitive for this world.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     },
+     {
+      "t": "“Nobody wants to hear your excuses.”",
+      "g": "s",
+      "e": {
+       "t": "takes-scolding-for-help"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prediction-and-what-came",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "forgets the text; goes red; somebody laughs; the film does not start; nobody asks anything",
+      "w": "went red; the film did not start; the other three did not happen",
+      "n": "2 of 5",
+      "m": "her answer: “Going red happens, and I can go on. For the film I bring a picture.”"
+     },
+     {
+      "p": "voice trembles; too short; the teacher frowns; all are bored",
+      "w": "voice trembled in the first two sentences; the talk took 4 of 5 minutes; the teacher wrote something down; three people asked questions",
+      "n": "2 of 4, if one counts too short",
+      "m": "his answer: “It trembles at first and then stops. I will add an example.”"
+     },
+     {
+      "p": "stutters; loses the cards; somebody films; falls over a cable; is laughed at",
+      "w": "stuttered several times; nothing else happened; two people said that they had learned something",
+      "n": "1 of 5",
+      "m": "her answer: “I stutter, and they listened.”"
+     },
+     {
+      "p": "classmates in the back row mock him",
+      "w": "they did mock him, as they had the last time",
+      "n": "1 of 1",
+      "m": "his fear was right; not the thought has to change but the back row: he tells the teacher, and somebody he trusts sits in front"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what an invented person predicted before a talk: {p} | what came: {w}",
+   "ask": "put a check or a cross behind every prediction | how many came true? {n} | was it as bad as expected, where it did come true? | write a fair sentence for the next time | one way: {m} | which prediction could they prevent, which could they live with, and which does a grown-up have to stop? | last: is this fear right, partly right, or bigger than what came?",
+   "watch": [
+    {
+     "see": "you say: “It came true, and it was bearable”",
+     "means": "that is worth more than: “It will not happen”",
+     "next": "write a plan for the one thing that is likely"
+    },
+    {
+     "see": "you count only what went wrong",
+     "means": "fear does that by itself",
+     "next": "write down two things that were as planned"
+    },
+    {
+     "see": "you are often laughed at when you speak",
+     "means": "then your fear is right, and it is not your fault",
+     "next": "tell a teacher or another grown-up you trust; you can ask to speak to a smaller group"
+    },
+    {
+     "see": "fear stops you every day or for weeks",
+     "means": "more than stage fright, and it can be treated",
+     "next": "if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+    }
+   ],
+   "safety": "invented people; nobody has to give a talk for this"
+  },
+  {
+   "id": "go-through-it-in-your-mind",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "from the seat to the first word",
+      "s": "get up, cards in the left hand, walk, put the water down, look at one friendly face, first sentence"
+     },
+     {
+      "m": "from point one to point two",
+      "s": "last word of point one, pause, next card, new picture, “Now to the second”"
+     },
+     {
+      "m": "the moment when you have lost the thread",
+      "s": "stop, look at the card, breathe out, say “Let me say that again”, go on"
+     },
+     {
+      "m": "a question that you cannot answer",
+      "s": "repeat the question, think, say “I do not know that; I will look it up”, next question"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a moment in a talk: {m}",
+   "ask": "write five small steps for it, as if for a film | one version: {s} | go through them in your mind, slowly, eyes open or shut; what do you see, hear, hold? | now do them once for real, and say your first sentence, alone if you like | what was different? change your steps | a finding: students who pictured how they were studying did better in a test than those who pictured the good grade. It is one study about tests. What does it say about a talk, and what not? | last: why might picturing the applause help less?",
+   "watch": [
+    {
+     "see": "your steps could be filmed",
+     "means": "then there is something to practice",
+     "next": "go through them once more tomorrow"
+    },
+    {
+     "see": "the picture tips over and everything goes wrong in it",
+     "means": "that happens",
+     "next": "open your eyes, stop, and write the steps down instead"
+    },
+    {
+     "see": "you see no pictures in your mind",
+     "means": "quite a few people do not; it is no fault",
+     "next": "say the steps aloud, or lay out cards"
+    },
+    {
+     "see": "you say to yourself: “I am excited”",
+     "means": "many then feel more excited; judges in a newer test saw no better talks",
+     "next": "use it if you like it"
+    }
+   ],
+   "safety": "whoever would rather not picture it writes it down"
+  }
+ ],
+ "left_out": {
+  "prediction, guess or plan; ladder of small steps": "speech-anxiety-management has them",
+  "body techniques": "speech-anxiety-physical-techniques has them"
+ },
+ "sources": [
+  "https://reference-global.com/article/10.58734/plc-2025-0011 (summary only)",
+  "https://journals.sagepub.com/doi/10.1177/0146167299025002010 (summary only: Pham and Taylor)",
+  "https://en.wikipedia.org/wiki/Illusion_of_transparency (from speech-anxiety-management, not opened again)",
+  "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness (from speech-anxiety-management, not opened again)",
+  "https://988lifeline.org/faq/",
+  "https://reference-global.com/article/10.58734/plc-2025-0011 (opened)"
+ ],
+ "lines": {
+  "trap": "an invented speaker thinks this. which habit is at work most?",
+  "trap.c": "one small thing turns into a disaster to come",
+  "trap.m": "the speaker claims to know what others think",
+  "trap.a": "there are only two boxes, perfect or worthless; nothing in between",
+  "trap.w1": "one small thing turns into a disaster to come | people who stutter give good talks; the disaster is made up, the stutter is not",
+  "reply": "an invented speaker answers their own fear. what kind of answer is it?",
+  "reply.t": "it names something that has happened or that can be checked or done",
+  "reply.e": "it sounds good, but nobody can know it, and it breaks at the first slip",
+  "reply.s": "it adds a blow to the fear, and helps nobody"
+ }
+}

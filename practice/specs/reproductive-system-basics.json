@@ -1,0 +1,463 @@
+{
+ "topic": "reproductive-system-basics",
+ "learner": "self",
+ "understand": {
+  "job": "the reproductive organs make cells from which a new human being can grow; they also make hormones that matter for bones and other parts",
+  "ovaries": "ovaries hold egg cells, present from birth, and make estrogen and progesterone; fallopian tubes, uterus, cervix and vagina follow; the outer parts are the vulva",
+  "testes": "testicles make sperm from puberty on, and testosterone; the scrotum keeps them a little cooler; epididymis, sperm duct, prostate, seminal vesicles, urethra and penis follow",
+  "cycle": "the lining of the uterus builds up and leaves as bleeding if there is no pregnancy; counted from the first day of one bleeding to the first day of the next",
+  "length": "in grown-ups often 24 to 38 days, about 28 on average; in the first years often longer and uneven",
+  "join": "an egg cell and a sperm cell can join in a fallopian tube; the ball of cells settles in the uterus, and a pregnancy lasts about nine months",
+  "differ": "bodies differ in size, shape and timing; some people are born with organs that develop in another way (differences in sex development, or intersex); that is no fault, and doctors know about it",
+  "ask": "to ask a doctor or nurse: no period by 15, 90 days without one after they have begun, a new pad every hour or two, more than seven days, strong pain; sudden strong pain in a testicle: emergency room at once",
+  "safe": "who touches your body against your will, or a grown-up who wants to, does wrong; it is not your fault"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "knows the parts by what they do"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts what happens in the body in order"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "reads a cycle from dates and knows what to ask about"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "corrects a false sentence about the reproductive organs with a fact"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two organs that lie close together",
+   "suggests": "they are close, and the names are new",
+   "next": "say for each: what does it make, carry or hold?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "does not know the word yet",
+   "suggests": "many people were never told",
+   "next": "read the clue and the word aloud together three times"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "the start is right or nearly right",
+   "next": "ask: what has to be there before this can happen?"
+  },
+  "starts-at-the-end": {
+   "looks": "begins with the last step",
+   "suggests": "may think backward from the result",
+   "next": "look for the step that needs nothing before it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-is-it",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "parts",
+    "pairs": [
+     {
+      "q": "Holds the egg cells and makes estrogen.",
+      "a": "ovary",
+      "near": [
+       "fallopian tube",
+       "uterus"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Lets an egg cell go about once a month.",
+      "a": "ovary",
+      "near": [
+       "uterus",
+       "fallopian tube"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "An egg cell travels through it to the uterus.",
+      "a": "fallopian tube",
+      "near": [
+       "ovary",
+       "cervix"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "Here egg and sperm cell usually meet.",
+      "a": "fallopian tube",
+      "near": [
+       "uterus",
+       "vagina"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "A baby grows in this muscular organ.",
+      "a": "uterus",
+      "near": [
+       "ovary",
+       "vagina"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Its lining leaves the body as a period.",
+      "a": "uterus",
+      "near": [
+       "vagina",
+       "ovary"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "The narrow lower end of the uterus.",
+      "a": "cervix",
+      "near": [
+       "vagina",
+       "fallopian tube"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "A muscular passage from the cervix to the outside.",
+      "a": "vagina",
+      "near": [
+       "vulva",
+       "uterus"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "All the outer parts around the openings, taken together.",
+      "a": "vulva",
+      "near": [
+       "vagina",
+       "cervix"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "Makes sperm and testosterone.",
+      "a": "testicle",
+      "near": [
+       "epididymis",
+       "prostate"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "One of two oval organs in the scrotum.",
+      "a": "testicle",
+      "near": [
+       "scrotum",
+       "epididymis"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "A pouch of skin that keeps its contents a little cooler.",
+      "a": "scrotum",
+      "near": [
+       "testicle",
+       "penis"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A coiled tube in which sperm ripen and wait.",
+      "a": "epididymis",
+      "near": [
+       "sperm duct",
+       "testicle"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Carries sperm from the epididymis upward.",
+      "a": "sperm duct",
+      "near": [
+       "epididymis",
+       "urethra"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "A gland as big as a walnut; its fluid is part of semen.",
+      "a": "prostate",
+      "near": [
+       "testicle",
+       "bladder"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "Urine leaves the bladder through this tube in every body.",
+      "a": "urethra",
+      "near": [
+       "bladder",
+       "sperm duct"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "An outer organ through which urine and semen leave.",
+      "a": "penis",
+      "near": [
+       "scrotum",
+       "urethra"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "Collects urine; it is not a reproductive organ.",
+      "a": "bladder",
+      "near": [
+       "prostate",
+       "uterus"
+      ],
+      "w": "w18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-comes-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "cycle",
+      "steps": [
+       "Bleeding: the old lining leaves the uterus.",
+       "An egg cell ripens, and new lining grows.",
+       "An ovary lets the egg cell go.",
+       "The egg cell travels through a fallopian tube.",
+       "No pregnancy has begun, so the hormones fall."
+      ]
+     },
+     {
+      "id": "sperm",
+      "steps": [
+       "Sperm are made in a testicle.",
+       "They ripen in the epididymis.",
+       "The sperm duct carries them upward.",
+       "Fluid from glands joins them: semen.",
+       "Semen leaves through the urethra."
+      ]
+     },
+     {
+      "id": "start",
+      "steps": [
+       "An egg cell and a sperm cell join.",
+       "The new cell divides again and again.",
+       "A tiny ball of cells settles in the uterus.",
+       "The first organs begin to form.",
+       "The organs are there, and the fetus grows bigger.",
+       "The baby is born."
+      ]
+     },
+     {
+      "id": "signal",
+      "steps": [
+       "The brain sends out signal hormones.",
+       "The blood carries them to ovaries or testicles.",
+       "Ovaries or testicles make hormones of their own.",
+       "The blood carries these through the whole body.",
+       "Bones, skin and hair change."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "counting-an-invented-calendar",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "March 3, April 1, May 4",
+      "r": "29 and 33 days",
+      "t": "both ordinary"
+     },
+     {
+      "d": "January 10, February 20, March 18 (periods began last year)",
+      "r": "41 and 26 days (28 days in February; 27 days if it has 29)",
+      "t": "in the first years long and uneven gaps are common"
+     },
+     {
+      "d": "May 2, then none until August 5",
+      "r": "95 days",
+      "t": "more than 90 days: time to ask a doctor or nurse; there are many possible reasons; if a pregnancy is possible, one asks this week and does not wait 90 days"
+     },
+     {
+      "d": "June 1, June 29, July 27",
+      "r": "28 and 28 days",
+      "t": "like the example in many books; most people are not so regular"
+     }
+    ]
+   },
+   "materials": "paper and pencil, a calendar",
+   "setup": "invented first days of bleeding: {d}",
+   "ask": "count the days from each first day to the next | compare: {r} | is it ordinary, or something to ask about? {t} | why does one count from the first day and not from the last? | why is “28 days” an average and not a rule? use your numbers | last: write a question that this person could ask a nurse, in one sentence",
+   "watch": [
+    {
+     "see": "your count is one too high",
+     "means": "you counted the first day as well",
+     "next": "begin with 1 on the day after"
+    },
+    {
+     "see": "you took every number other than 28 for a fault",
+     "means": "many tables show only 28",
+     "next": "look at the longest gap: is it more than 90 days?"
+    },
+    {
+     "see": "you or somebody you know has very heavy bleeding or strong pain",
+     "means": "that can be helped, and nobody has to bear it",
+     "next": "a new pad every hour or two, more than seven days, or pain that keeps you in bed: ask a doctor or nurse; faint, dizzy or very pale with it: help now"
+    },
+    {
+     "see": "you have no periods, and wonder if this concerns you",
+     "means": "it is good to know about for everybody",
+     "next": "go on; about your own body you can ask a doctor or nurse alone"
+    }
+   ],
+   "safety": "invented dates; nobody tells about their own body or writes down their own cycle for this"
+  },
+  {
+   "id": "mend-the-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Period blood is dirty.”",
+      "f": "it is blood and lining from the uterus; it is no illness and no dirt; pads, cups and clean hands are all that is needed"
+     },
+     {
+      "s": "“Whoever has no hymen has had sex.”",
+      "f": "the hymen is a thin fold of tissue; it differs from birth and can change for many reasons; looking at it cannot show whether somebody has had sex"
+     },
+     {
+      "s": "“There are exactly two ways in which these organs can look.”",
+      "f": "most bodies follow one of two plans, and within each they differ much; some people are born with organs, genes or hormones that follow another way; that is called differences in sex development, or intersex"
+     },
+     {
+      "s": "“The egg cells are made fresh every month.”",
+      "f": "they are there from birth; one ripens at a time, as a rule; sperm, though, are made new every day from puberty on"
+     },
+     {
+      "s": "“Without these organs one cannot live.”",
+      "f": "one can; but ovaries and testicles also make hormones that bones and other parts need, so a doctor may replace them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a false or half-true sentence: {s}",
+   "ask": "what is wrong with it? use a fact | facts: {f} | write the sentence new, so that it is right and hurts nobody | whom could the old sentence have hurt? | last: how do you find out if a sentence about the body is right? name two places to look",
+   "watch": [
+    {
+     "see": "your sentence is right and calm",
+     "means": "this is how doctors talk",
+     "next": "read it aloud; the words get easier each time"
+    },
+    {
+     "see": "you have to laugh or blush at the words",
+     "means": "very common",
+     "next": "say them five times; they are names like elbow"
+    },
+    {
+     "see": "you do not know where to look",
+     "means": "then ask a nurse or doctor, or a health service such as MedlinePlus",
+     "next": "leave out sites that sell something"
+    },
+    {
+     "see": "your own body does not fit the pictures in books",
+     "means": "that is so for many people",
+     "next": "a doctor can explain what holds for you; you can ask to speak alone; you need not tell anybody else"
+    },
+    {
+     "see": "somebody touches your body against your will, or a grown-up or somebody older wants to see or touch it in secret",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "words only: no pictures of bodies, and no looking at one’s own body for this task"
+  }
+ ],
+ "left_out": {
+  "changes in puberty": "puberty-basics has them",
+  "contraception, infections": "later topics; a doctor or nurse answers at any time",
+  "drawings": "none"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/teens/articles/female-repro.html",
+  "https://www.nemours.org/kidshealth/teens/articles/male-repro.html",
+  "https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+  "https://www.nhs.uk/conditions/periods/",
+  "https://www.nhs.uk/conditions/differences-in-sex-development/",
+  "https://www.nhs.uk/conditions/testicle-pain/ (from puberty-basics, not opened again)",
+  "hymen tells nothing about sex; hormones for bones; one testicle lower: from memory",
+  "https://www.who.int/news/item/17-10-2018-interagency-statement-calls-for-the-elimination-of-virginity-testing (opened: looking at the hymen cannot show it)",
+  "https://www.contemporaryobgyn.net/view/acog-guidelines-glance-heavy-menstrual-bleeding-adolescents (opened: in young people 7 days or fewer)",
+  "https://www.nhs.uk/conditions/testicle-pain/ (opened Dec 25, 2026)",
+  "https://www.nhs.uk/conditions/periods/ (opened: a missed period after sex can mean a pregnancy)",
+  "https://www.seattlechildrens.org/conditions/a-z/menstrual-period---missed-or-late/ (opened: with sex in the last 3 months call the doctor in office hours; \"this week\" is our wording)"
+ ],
+ "lines": {
+  "parts": "which word fits the clue?",
+  "parts.why": "the clue says what this part does or where it lies; no other part does that",
+  "parts.w1": "it holds the egg cells and makes estrogen and progesterone; most bodies of this kind have two",
+  "parts.w2": "letting an egg cell go is called ovulation",
+  "parts.w3": "it is about as thin inside as a sewing needle; tiny hairs move the egg cell along",
+  "parts.w4": "they usually meet in the tube, and the uterus comes afterward",
+  "parts.w5": "its other name is womb; without a pregnancy it is about as big as a pear",
+  "parts.w6": "the lining was built up for a pregnancy that did not begin",
+  "parts.w7": "its opening is very small and becomes wide at a birth",
+  "parts.w8": "it lies inside the body; it can stretch",
+  "parts.w9": "many people say vagina for it; the vagina is only the passage inside",
+  "parts.w10": "sperm are made from puberty on",
+  "parts.w11": "that one hangs lower than the other is usual",
+  "parts.w12": "it gets smaller in the cold and looser in the heat",
+  "parts.w13": "it lies at the back of each testicle",
+  "parts.w14": "its medical name is vas deferens",
+  "parts.w15": "it lies round the beginning of the urethra",
+  "parts.w16": "in bodies with a penis semen also passes through it",
+  "parts.w17": "the urethra runs through it; with or without a foreskin it works the same",
+  "parts.w18": "it lies close by and belongs to the urinary system",
+  "cycle": "a cycle without a pregnancy, counted from the first day of bleeding. put the steps in order",
+  "cycle.why": "the count begins with the bleeding; an egg cell ripens, leaves the ovary, travels; without a pregnancy the hormones fall, and it begins anew",
+  "sperm": "the way of sperm through the body. put the steps in order",
+  "sperm.why": "they are made, ripen, are carried up, get their fluid, and leave through the urethra",
+  "start": "how a pregnancy goes on. put the steps in order",
+  "start.why": "one cell becomes many; the ball settles in the uterus; organs begin early, and most of the time is growing",
+  "signal": "how puberty begins. put the steps in order",
+  "signal.why": "the brain gives the signal; ovaries or testicles answer with hormones of their own; the blood carries them everywhere"
+ }
+}

@@ -24,60 +24,81 @@ status: validated
 # Design Process and Iteration
 
 ## Core Idea
-Design is a structured iterative process, not a single act of inspiration. The canonical phases — research and briefing, ideation and sketching, prototyping, testing, and refinement — form a cycle that loops until the design meets its objectives. Every design decision should be traceable to a brief or user need rather than personal preference alone. Critique is an essential phase: design feedback should be objective, referencing goals and audience rather than subjective taste. Professional designers produce many iterations and kill dozens of directions before committing to a final solution.
+Design goes in rounds. You find out what is needed, collect ideas, and make a quick trial piece. Then people try it, you change it and you try again. The brief says for whom, for what and within which limits. It also says when the work is good enough. Draw several different ideas before you choose one. Change one thing at a time, so that you know what helped.
 
 ## How It's Best Learned
-Undertake a complete design sprint: write a self-imposed brief, produce 20+ thumbnail sketches in one sitting, select 3 directions, prototype each, then get structured critique using a brief-referenced rubric rather than 'I like/don't like'.
+1. Write a brief in three lines: for whom, what it must do and how you will know.
+2. Draw six quite different ideas, one minute each.
+3. Make two of them from scrap paper.
+4. Let somebody use them. Keep silent and write down what they do.
+5. Change one thing, then try with somebody else.
+6. Stop when the brief is met. Write what is still open.
+
+If you are stuck, make the piece rougher. What is the cheapest way to answer the one question that you have now?
 
 ## Common Misconceptions
-- Talented designers get it right the first time — iteration is the mechanism of quality, not a sign of failure.
-- The brief constrains creativity — in practice, tight constraints produce more creative and coherent solutions than open-ended briefs.
+- “Talented people get it right the first time.” They draft and change too.
+- “A trial piece must look good.” It must answer a question, and paper often does that.
+- “More changes at once save time.” Then you do not know which one helped.
+- “Limits spoil ideas.” Some help and some hinder. At least they help you choose.
 
 ## Questions
 
 ```yaml
-- question: "A student designer produces one strong-looking concept and submits it without testing or seeking critique. Their reasoning: 'If it looks good, it is good.' What is wrong with this approach?"
+- question: "You want to know whether people find the exit on your map. What do you make first?"
   type: multiple-choice
   options:
-    - "Designs should always look rough at first and only improve through revision"
-    - "Without critique referenced against the brief, there is no way to know if the design meets its objectives, regardless of how it looks"
-    - "One concept is always too few — the rule is a minimum of five"
-    - "Personal judgment is never reliable in design"
+    - "a printed map in full color"
+    - "a rough map in pencil"
+    - "a list of all exits in town"
+    - "a frame for the map"
   answer: 1
-  explanation: "A design can look visually appealing while completely failing its brief — wrong audience, wrong message, wrong tone. The brief defines the success criteria; critique references those criteria. Skipping iteration means you have only tested the design against your own taste, not against the problem it was meant to solve. 'It looks good to me' is the least reliable measure of whether a design works for its intended audience and purpose."
+  explanation: "A rough map answers the question in minutes. If the idea is wrong, little is lost."
 
-- question: "A client gives this feedback on a logo design: 'I just don't like the typography — it feels off.' What is the problem with this critique, and how should it be reframed?"
+- question: "After a test you change the title, the color and the size. The next test goes better. What do you know?"
   type: multiple-choice
   options:
-    - "Nothing is wrong — gut reactions are valuable design data"
-    - "The designer should simply change the typography to whatever the client prefers"
-    - "The feedback is subjective and not actionable; it should reference the brief — e.g., 'The typeface does not convey the authority specified for this financial brand'"
-    - "Typography is a secondary concern and should not be critiqued at this stage"
-  answer: 2
-  explanation: "Effective design critique is objective and brief-referenced. 'I don't like X' gives the designer no actionable direction — it could mean change it to anything else. Brief-referenced feedback identifies a specific mismatch between the design and its goals. Critique that cannot be traced to the brief's criteria is preference expression, and following it produces designs that satisfy the critic's taste rather than the brief's requirements. Learning to frame feedback this way is one of the most important skills in professional design collaboration."
+    - "The color made the difference."
+    - "The size made the difference."
+    - "All three changes helped."
+    - "The new version works better."
+  answer: 3
+  explanation: "Any one of the three changes may have done it. To find out, change one at a time."
 
-- question: "Producing many iterations before settling on a solution is a sign that a designer lacks talent — skilled designers find the right answer quickly."
+- question: "If you need a second version, your first idea was a failure."
   type: true-false
   answer: false
-  explanation: "The opposite is true: iteration is the mechanism of quality, not evidence of failure. Professional designers kill dozens of directions before committing to one. The first idea is almost always the most obvious and therefore the most generic. Pushing through iteration — generating quantities of sketches, selecting promising directions, developing them, testing, refining — is exactly what separates professional work from amateur work. The 'first-idea genius' is a myth that discourages the iterative practice that produces genuinely strong solutions."
+  explanation: "Going round again is how the work is done. The first version shows what has to change."
 
-- question: "A tight, restrictive brief actually enables more creative and coherent design solutions than an open-ended one."
+- question: "In one study, people who were not professional designers and tried several versions side by side made better ads than those who improved one version."
   type: true-false
   answer: true
-  explanation: "Counterintuitive but well-supported: constraints focus creative energy. An open brief ('design something cool') provides no selection criteria — every direction is equally valid, which paradoxically makes decision-making harder and outputs more generic. A tight brief gives you criteria to test ideas against and forces creative solutions within real constraints. Professionals regularly report that their best work came from difficult, demanding briefs. The brief is not a cage — it is the target that makes good design measurable and purposeful."
+  explanation: "33 people took part, none of them professional designers, and 14 had some experience with ads or graphic design. The ads of the first group got more clicks and better marks. It is one small study."
 
-- question: "What is the purpose of the design brief, and how does it change the nature of critique?"
+- question: "Write a brief for a sign that tells people where to leave wet umbrellas: for whom, what it must do, limits, and how you know when you are done."
   type: short-answer
-  answer: "The brief defines the problem, the audience, the constraints, and the success criteria — it transforms design from personal expression into problem-solving. In critique, the brief becomes the objective reference point: feedback is valid when it identifies a mismatch between the design and the brief's criteria, and invalid when it merely expresses personal taste. Without a brief, there is no objective basis for critique, only 'I like / don't like.' The brief also protects the designer: when a client demands a change that conflicts with the brief's objectives, the designer has grounds to push back with evidence rather than opinion."
-  explanation: "The brief is not written once and forgotten — designers often spend more time refining the brief than generating initial concepts, because a well-defined problem is already half solved. A brief that misidentifies the audience or misspecifies the goal produces good-looking work that fails its actual purpose."
+  answer: "For example: for guests who come in from the rain with full hands; they put the umbrella into the stand by the door without asking; one sheet of paper, readable from ten feet; done when 8 of 10 guests do it."
+  explanation: "With such a brief you can choose between ideas, and you know when to stop."
 ```
 
 ## Explainer
 
-Design process is not a talent — it is a discipline. The difference between a novice and a professional is not that the professional has better first ideas, but that the professional has a systematic method for generating many ideas, filtering them against criteria, and refining the survivors. Understanding this process gives you a framework that applies whether you are designing a poster, an interface, a building, or a product.
+Design does not run in a straight line. It goes in rounds. You make something, learn from it and go round again.
 
-The process begins with the **design brief** — a document that defines the problem, the audience, the constraints, and the success criteria. A brief answers questions like: Who is this for? What should it accomplish? What are the technical and budgetary constraints? What existing conventions or brand guidelines must it respect? The brief is not a creative straitjacket; it is the foundation that makes creative work purposeful. Without a brief, you are decorating. With a brief, you are solving a problem. Professional designers often spend more time refining the brief than generating the first round of concepts, because a well-defined problem is already half solved.
+Start with a brief. It answers four questions. For whom is it? What must it do? Which limits are there? When is it good enough?
 
-**Ideation** follows the brief and should be deliberately expansive. The goal is quantity over quality — sketching dozens of rough concepts rapidly, without self-censorship, exploring as many directions as the brief permits. Thumbnail sketches, mind maps, word associations, and reference gathering all feed this phase. The critical discipline is to resist committing to your first idea. The first idea is usually the most obvious one, and obvious solutions tend to be generic. By pushing past the first ten or twenty ideas, you reach territory where genuine originality becomes possible. From this broad field, you select a small number of promising directions — typically three to five — and develop them further into **prototypes**: more resolved versions that can be evaluated against the brief's criteria.
+Here is a worked example. You want a box for lost gloves. The brief says: whoever has lost a glove finds it within a minute.
 
-**Critique** is the mechanism that separates productive iteration from aimless revision. Effective critique is structured and objective: each concept is evaluated against the brief, not against personal taste. "I don't like the color" is not useful feedback. "The color palette does not convey the sense of urgency specified in the brief" is actionable. Learning to give and receive critique without defensiveness is one of the most important professional design skills, because it transforms iteration from a discouraging cycle of failure into a progressive refinement toward the strongest possible solution. Each round of critique identifies what is working, what is not, and what to try next — until the design meets its objectives or the constraints require a stopping point.
+Your first idea is a box. Then you collect more: a clothesline with pegs, a table, a board with nails and a list at the door. You drop the board, because nails are sharp.
+
+Next you make two trial pieces from things at hand: the box and the clothesline. Five people each look for a certain glove. In the box it takes them two minutes. On the line it takes ten seconds. These numbers are made up for the example.
+
+Now change one thing. The line hangs lower, since a child could not reach it. Then test again with new people. The brief is met. One question is still open: what happens to gloves that nobody fetches?
+
+Why draw several ideas? In a study, 33 people made ads. None was a professional designer, though 14 had some experience with ads or graphic design. Some made several versions before they got feedback. They ended with better ads than those who improved a single one.
+
+Why run small tests? A well-known estimate says that five testers find about 85 percent of the problems. So test with five, mend, and then test with five others.
+
+Make a trial piece as rough as your question allows. Paper shows whether people find something. The real material shows whether it holds.
+
+Include people who see, hear or move in another way than you. And stop when the brief is met. Write down what is still open, so that a later round can start there.

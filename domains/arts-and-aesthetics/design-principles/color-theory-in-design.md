@@ -29,49 +29,74 @@ status: validated
 # Color Theory in Design
 
 ## Core Idea
-In design contexts, color operates simultaneously as an aesthetic, communicative, and functional tool. Beyond the painter's color wheel, designers must understand color modes: RGB for screens (additive), CMYK for print (subtractive), and HSL/HSB for precise digital control. Color palettes are chosen for harmony, brand alignment, and psychological effect — warm tones create urgency and warmth, cool tones suggest calm and trust. Contrast ratios between foreground and background colors directly affect legibility and accessibility compliance. Consistent color usage across a design system builds brand recognition and user trust.
+In design, a color has a job: it helps people read, find, group or recognize something. Text needs a clear difference in lightness from its ground, and this can be measured. Color should never carry a message alone, because some people cannot tell certain colors apart. A few colors with clear jobs work better than many.
 
 ## How It's Best Learned
-Build 5-color palettes using established harmony rules (complementary, analogous, triadic, split-complementary), then test them in real UI mockups or poster layouts to evaluate how they function under real conditions rather than isolation.
+1. Choose a sign, a page or a package.
+2. List its colors and write down the job of each.
+3. Imagine it in black and white: which message is lost?
+4. Look at the text: is it light on dark or dark on light, or are both in the middle?
+5. Redraw one weak spot with a word or a shape added.
+6. On a computer, a free contrast checker gives the ratio of two colors. Compare it with 4.5 for small text and 3 for large text.
+
+This works without color vision: use the ratios and the color names. If you are stuck, ask: “What should people do here, and which color tells them?” A partner can try your redraw.
 
 ## Common Misconceptions
-- Colors carry universal meaning: color symbolism is heavily culture-dependent.
-- Hex codes that look similar will print similarly — screen-to-print color shifts can be dramatic without proper color management.
-- More colors in a palette equals more richness; in practice, a constrained palette of 2-3 colors plus neutrals is almost always stronger.
+- “Two different hues are easy to read on each other.” Red on green can be nearly equal in lightness.
+- “Everybody sees red and green as I do.” Some people, more often men than women, have trouble telling some reds and greens apart.
+- “What looks good on the screen will print the same.” Inks cannot reach every screen color.
+- “More colors make it richer.” Each extra color is one more thing to learn.
+- “Red means danger everywhere.” Meanings differ, so add a word.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a logo using deep red (R:180, G:20, B:20) on screen. When the brochure is printed, the red appears dull and slightly orange. What is the most likely cause?"
+- question: "A web page has small gray text on white. The contrast ratio is 3.2 to 1. The standard asks for 4.5 for small text and 3 for large text. What follows?"
   type: multiple-choice
   options:
-    - "The printer used the wrong font rendering"
-    - "RGB colors are additive and cannot be reproduced exactly in CMYK subtractive printing without color management"
-    - "The hex code was entered incorrectly in the design software"
-    - "Deep reds are always lighter in print than on screen"
+    - "It passes, since 3.2 is more than 3."
+    - "It fails as small text."
+    - "It fails at any size."
+    - "It passes on phones only."
   answer: 1
-  explanation: "RGB screens mix colored light additively — more light means brighter color, and the gamut includes very saturated reds. CMYK printers mix ink subtractively — the physical gamut is smaller, and many vivid screen colors cannot be reproduced exactly. Without proper color management (a conversion profile), vibrant screen colors often print as duller, shifted versions of themselves. This is a fundamental constraint of the medium, not a file error."
+  explanation: "Small text needs 4.5. The same pair would pass for large text, where 3 is enough."
 
-- question: "Red universally signals danger or urgency, so a designer can rely on it to communicate warning across all audiences."
+- question: "A form marks its required fields only by a red label. Everybody can use it equally well."
   type: true-false
   answer: false
-  explanation: "Color symbolism is culturally contingent, not universal. In many East Asian cultures, red signifies luck, prosperity, and celebration — not danger. White, not black, is the color of mourning in several cultures. A designer working for global audiences must research cultural color associations rather than assuming Western symbolic conventions apply everywhere."
+  explanation: "Someone who cannot tell the red from the black, or prints the form in gray, does not see the mark. A star or the word “required” helps."
 
-- question: "Why does a constrained palette of 2-3 colors plus neutrals typically produce stronger design outcomes than a palette of 8-10 colors?"
+- question: "Why is a palette of four colors with clear jobs easier to use than one of ten colors?"
   type: short-answer
-  answer: "A constrained palette creates visual cohesion, hierarchy, and brand consistency. With fewer colors, each one carries more meaning and contrast relationships are clearer. A large palette competes for attention, makes it harder to establish hierarchy, and looks unintentional."
-  explanation: "Effective design uses color purposefully — primary for brand/dominant tone, secondary for accent and contrast, neutrals for breathing room and background. Each color in a small system has a job. With 8–10 colors, the system breaks down: the eye has no clear entry point, hierarchy is muddied, and the design feels chaotic rather than rich. Constraints force intentional choices."
+  answer: "People can learn what each color stands for. With ten, nobody remembers the jobs, and the important one gets lost."
+  explanation: "A job can be: ground, text, heading, or the thing to press."
 ```
 
 ## Explainer
 
-You have already learned how colors relate to each other on the wheel — complementary pairs, analogous groupings, triadic schemes — and how color temperature creates spatial and emotional effects. Design applies all of that knowledge, but it adds several layers that fine art does not require: color modes, brand logic, accessibility standards, and system consistency.
+Picture a poster with red letters on green. You can hardly read it. What went wrong?
 
-The first design-specific concept is color mode. When you paint on canvas, you mix pigments and work with subtractive color — the more you mix, the darker it gets. On a screen, you work with light, which is additive — mixing red, green, and blue light at full intensity produces white. RGB is the mode for screens; CMYK (cyan, magenta, yellow, black) is the mode for print. The critical implication is that the two systems have different color gamuts — the ranges of colors they can physically reproduce. Many vivid screen colors cannot be reproduced in print, and vice versa. A designer who ignores this will encounter colors that look completely different in the final printed piece. HSL (hue, saturation, lightness) and HSB (hue, saturation, brightness) are additional models that give designers intuitive control when making digital adjustments.
+Start by asking for the job of each color. It may be the ground, the text, a mark or a warning.
 
-Color also communicates, but not universally. Warm palettes — reds, oranges, yellows — create energy, urgency, and warmth. Cool palettes — blues, greens, purples — communicate calm, trust, and professionalism. This is why banks use navy blue and fast-food chains use red and yellow. But these associations are shaped by cultural context: red means danger in one culture and prosperity in another. A designer working globally must research rather than assume.
+Reading needs light against dark. The measure for this is the contrast ratio. It runs from 1 to 1, no difference at all, to 21 to 1, black on white. A common web standard asks for at least 4.5 for small text. It asks for 3 for large text and for signs you need.
 
-Contrast is where color becomes functional. The contrast ratio between text and its background determines whether people — especially those with low vision — can read the design at all. WCAG (Web Content Accessibility Guidelines) specifies minimum contrast ratios for readable text. A beautiful palette that fails contrast requirements is not just aesthetically questionable; it excludes a significant portion of users. Accessibility compliance is not a design constraint that limits creativity — it is a quality standard.
+Here is one example, light gray text on white.
 
-Finally, design color decisions are systematic, not individual. A brand color palette defines primary, secondary, and tertiary colors, and the system governs how they are combined across every touchpoint — website, business cards, packaging, social media. Consistency builds recognition. The goal of a color system is not variety but coherence: users should recognize a brand instantly across every medium without needing to see the logo.
+1. The gray #AAAAAA gives 2.3. That is too weak even for large text.
+2. A darker gray, #808080, gives 3.9. That is enough for large text only.
+3. #595959 gives 7.0. That is fine for all text.
+
+The hue never changed, only light and dark.
+
+A code like #595959 is a hex code. It gives red, green and blue light in three pairs of signs.
+
+Color alone is not enough. A plan of seats that shows free in green and taken in red can fail. Add a cross or a word. Some people cannot tell red from green, a print may be gray, and sunlight can wash out a screen.
+
+So look for a second way to tell: a word, a letter, a shape, a pattern or a place. If the message is still there in black and white, color is an extra help and not the only one.
+
+A screen glows with light, but a print uses ink. A screen mixes red, green and blue light, and a printer mixes inks. A bright screen green may print dull, so make a test print.
+
+Choose a few colors with one job each. Keep the rule on every page, so that people learn it.
+
+Whether a palette is pretty is a matter of taste. Whether it can be read is not.
 

@@ -66,6 +66,26 @@
    "looks": "thinks the sense has changed though it has not",
    "suggests": "may take each new word for a new claim",
    "next": "was that link in the first version already?"
+  },
+  "misses-the-joint": {
+   "looks": "sees no mark where the parts are joined well",
+   "suggests": "may miss how the parts are joined",
+   "next": "look where the parts meet: is there a mark, a joining word or a dependent clause?"
+  },
+  "hears-the-old-sentence": {
+   "looks": "calls a mended sentence not mended",
+   "suggests": "may still hear the old sentence",
+   "next": "look at the new version only; what joins or parts the two halves now?"
+  },
+  "makes-the-stop-itself": {
+   "looks": "does not see that the mark is missing",
+   "suggests": "may make the stop while reading",
+   "next": "find where the second thought begins; is there a mark before it?"
+  },
+  "trusts-another-linking-word": {
+   "looks": "takes a linking adverb for a conjunction",
+   "suggests": "may take a linking adverb for a conjunction",
+   "next": "look at the place just before that word; does a comma alone, or nothing, stand there?"
   }
  },
  "tasks": [
@@ -92,7 +112,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w1"
      },
@@ -101,7 +121,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w2"
      },
@@ -110,7 +130,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w3"
      },
@@ -119,7 +139,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w4"
      },
@@ -128,7 +148,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w5"
      },
@@ -137,7 +157,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w6"
      },
@@ -146,7 +166,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w7"
      },
@@ -155,7 +175,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w8"
      },
@@ -164,7 +184,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w9"
      },
@@ -173,7 +193,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w10"
      },
@@ -182,7 +202,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w11"
      },
@@ -191,7 +211,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w12"
      },
@@ -200,7 +220,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w13"
      },
@@ -209,7 +229,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w14"
      },
@@ -218,7 +238,7 @@
       "g": "k",
       "e": {
        "c": "suspects-each-comma",
-       "f": "suspects-each-comma"
+       "f": "misses-the-joint"
       },
       "w": "w15"
      },
@@ -235,7 +255,7 @@
       "t": "The rain began, the bus left.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "overlooks-the-second-sentence",
        "f": "mixes-the-two-names"
       }
      },
@@ -268,7 +288,7 @@
       "t": "The soup was cold, nevertheless he ate it all.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "f": "mixes-the-two-names"
       },
       "w": "w19"
@@ -293,7 +313,7 @@
       "t": "She did not call, instead she sent a drawing.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "f": "mixes-the-two-names"
       },
       "w": "w20"
@@ -310,7 +330,7 @@
       "t": "The lamp fell, luckily it did not break.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "f": "mixes-the-two-names"
       },
       "w": "w21"
@@ -335,7 +355,7 @@
       "t": "First we ate, afterward we washed up.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "f": "mixes-the-two-names"
       },
       "w": "w22"
@@ -344,7 +364,7 @@
       "t": "The hall was full, also the balcony was packed.",
       "g": "c",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "f": "mixes-the-two-names"
       },
       "w": "w23"
@@ -353,7 +373,7 @@
       "t": "The bus was late we got there anyway.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -361,7 +381,7 @@
       "t": "The film was long it was never dull.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -369,7 +389,7 @@
       "t": "It is not a dog it is a wolf.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -377,7 +397,7 @@
       "t": "My sister paints my brother breaks the frames.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -385,7 +405,7 @@
       "t": "The door was open nobody was at home.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -393,7 +413,7 @@
       "t": "Kofi knows the way he has been there twice.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -401,7 +421,7 @@
       "t": "The soup was cold nevertheless he ate it all.",
       "g": "f",
       "e": {
-       "k": "trusts-however",
+       "k": "trusts-another-linking-word",
        "c": "mixes-the-two-names"
       },
       "w": "w24"
@@ -410,7 +430,7 @@
       "t": "These plums are sour those are sweet.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -427,7 +447,7 @@
       "t": "I love this song it reminds me of my aunt.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -435,7 +455,7 @@
       "t": "The rain began we ran home.",
       "g": "f",
       "e": {
-       "k": "trusts-however",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -443,7 +463,7 @@
       "t": "The horse was tired the rider got down.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -451,7 +471,7 @@
       "t": "Nobody moved the owl flew over our heads.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -459,7 +479,7 @@
       "t": "She lost the race she won our hearts.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      },
@@ -467,7 +487,7 @@
       "t": "The moon was bright we needed no lamp.",
       "g": "f",
       "e": {
-       "k": "overlooks-the-second-sentence",
+       "k": "makes-the-stop-itself",
        "c": "mixes-the-two-names"
       }
      }
@@ -496,7 +516,7 @@
       "t": "“It rained, we stayed in for that reason.”\nbecomes\n“It rained, so we stayed in.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -504,7 +524,7 @@
       "t": "“The film was long, still it was never dull.”\nbecomes\n“The film was long, but it was never dull.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -512,7 +532,7 @@
       "t": "“The bus was late, however, we got there.”\nbecomes\n“The bus was late; however, we got there.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -520,7 +540,7 @@
       "t": "“These plums are sour, those are sweet.”\nbecomes\n“These plums are sour; those are sweet.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -528,7 +548,7 @@
       "t": "“The rain began, after that the bus left.”\nbecomes\n“The rain began. After that, the bus left.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -536,7 +556,7 @@
       "t": "“He was ill, still he sang.”\nbecomes\n“Although he was ill, he sang.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -544,7 +564,7 @@
       "t": "“It is not a dog, it is a wolf.”\nbecomes\n“It is not a dog. It is a wolf.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -552,7 +572,7 @@
       "t": "“We ate, after that we washed up.”\nbecomes\n“After we ate, we washed up.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -560,7 +580,7 @@
       "t": "“Mei found a key, it was made of brass.”\nbecomes\n“Mei found a key that was made of brass.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -568,7 +588,7 @@
       "t": "“I called, nobody came, though.”\nbecomes\n“I called, but nobody came.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -576,7 +596,7 @@
       "t": "“My sister paints, my brother cooks.”\nbecomes\n“My sister paints, and my brother cooks.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -584,7 +604,7 @@
       "t": "“We had no map, therefore we asked.”\nbecomes\n“We had no map; therefore, we asked.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -592,7 +612,7 @@
       "t": "“The bell rang, at that moment we ran out.”\nbecomes\n“When the bell rang, we ran out.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -600,7 +620,7 @@
       "t": "“Take the bus, or else you will be late, I warn you.”\nbecomes\n“Take the bus, or you will be late.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -608,7 +628,7 @@
       "t": "“Leo has a drum, he plays it at night.”\nbecomes\n“Leo has a drum. He plays it at night.”",
       "g": "y",
       "e": {
-       "n": "suspects-each-comma",
+       "n": "hears-the-old-sentence",
        "s": "sees-a-new-claim"
       }
      },
@@ -737,7 +757,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -745,7 +765,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -753,7 +773,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -761,7 +781,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -769,7 +789,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -777,7 +797,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -785,7 +805,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -793,7 +813,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -801,7 +821,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -809,7 +829,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -817,7 +837,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -825,7 +845,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -833,7 +853,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -841,7 +861,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      },
      {
@@ -849,7 +869,7 @@
       "g": "s",
       "e": {
        "y": "misses-the-new-claim",
-       "n": "suspects-each-comma"
+       "n": "hears-the-old-sentence"
       }
      }
     ]

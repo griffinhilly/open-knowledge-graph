@@ -1,0 +1,137 @@
+{
+ "title": "Comparing integers",
+ "intro": "You are learning which of two numbers is greater, also below zero, and how to put integers in order.",
+ "errors": {
+  "reads-the-sign-backward": {
+   "means": "The wide side of < or > stands beside the greater number.",
+   "next": "Check which number the wide side faces."
+  },
+  "orders-the-negatives-by-size": {
+   "means": "Below zero, a larger size means a smaller number.",
+   "next": "Ask which of the numbers is the coldest."
+  },
+  "turns-the-order-around": {
+   "means": "The list was read from the wrong end.",
+   "next": "Check whether it starts with the least or the greatest."
+  },
+  "puts-zero-first": {
+   "means": "Negative numbers lie left of zero, so zero is not the least.",
+   "next": "Look left of zero on the line."
+  },
+  "forgets-that-equal-counts": {
+   "means": "The words “less than” leave out the number itself.",
+   "next": "Ask whether the number itself may be meant."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every case.",
+   "next": "Try a case that looks quite different."
+  }
+ },
+ "tasks": {
+  "least-and-greatest": {
+   "title": "Least and greatest",
+   "about": "This checks that you can find the least and greatest integer."
+  },
+  "greatest-or-farthest": {
+   "title": "Greatest or farthest",
+   "about": "This checks that you can tell greater from farther from zero."
+  },
+  "lists-signs-and-rules": {
+   "title": "Lists and signs",
+   "about": "This checks that you can order integers, use signs and test rules."
+  },
+  "order-without-a-rule": {
+   "title": "Order without a rule",
+   "materials": "8 slips of paper and a pencil",
+   "setup": "Write one number on each slip:\n{n}\nMix them.",
+   "say": "1. Lay them from least to greatest, as fast as you can.\n2. Check left to right that each is colder than the next: {r}.\n3. Now lay them by distance from zero, nearest first. Which slips trade places? Check: {d}.\n4. Write two true statements with < and one with >.\n5. Make a ninth slip that fits between two of them: {g}.\n6. Explain in three sentences to someone who puts −3 before −9. Use a story, not a rule.",
+   "watch": [
+    {
+     "see": "If your negative slips stand in the order of their sizes:",
+     "means": "Sizes and numbers run opposite ways below zero.",
+     "next": "Ask which of two days is colder."
+    },
+    {
+     "see": "If your zero stands at the left end:",
+     "means": "Zero is the least only among counting numbers.",
+     "next": "Lay zero down first, then fill both sides."
+    },
+    {
+     "see": "If you explain that it is just the other way around:",
+     "means": "That is right, but it does not say why.",
+     "next": "Show that farther left on the line means less."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "comp.i1": "Which list goes from least to greatest? Tap one. Then tap the check mark.",
+  "comp.i1.why": "Read the line from left to right, where −7 lies farthest left.",
+  "comp.i2": "Which list goes from greatest to least? Tap one. Then tap the check mark.",
+  "comp.i2.why": "Read the line from right to left: 5 comes first and −9 last.",
+  "comp.i3": "Which number comes second, when you go from least to greatest? Tap one. Then tap the check mark.",
+  "comp.i3.why": "The order is −15, −12, 3, 7.",
+  "comp.i4": "Which sign belongs between −14 and −9? Tap one. Then tap the check mark.",
+  "comp.i4.why": "On the line −14 lies farther left, so it is less.",
+  "comp.i5": "Which sign belongs between −1 and −100? Tap one. Then tap the check mark.",
+  "comp.i5.why": "The number −1 is almost at zero, and −100 lies far to the left.",
+  "comp.i6": "Which statement is true? Tap one. Then tap the check mark.",
+  "comp.i6.why": "On the line −6 lies one step to the left of −5.",
+  "comp.i7": "Which statement is false? Tap one. Then tap the check mark.",
+  "comp.i7.why": "The number −3 lies left of zero and 1 lies right of it.",
+  "comp.i8": "Which town is the second coldest? Tap one. Then tap the check mark.",
+  "comp.i8.why": "From cold to warm the towns read −11, −6, 0 and 2.",
+  "comp.i9": "Who is higher up? Tap one. Then tap the check mark.",
+  "comp.i9.why": "The number −9 is greater than −14, so Ben is nearer the surface.",
+  "comp.i10": "Who wins? Tap one. Then tap the check mark.",
+  "comp.i10.why": "The order of the scores is −5 < −3 < 2.",
+  "comp.i11": "What did she compare? Tap one. Then tap the check mark.",
+  "comp.i11.why": "She used 8 and 2, the distances from zero.",
+  "comp.i12": "Which pair breaks the rule? Tap one. Then tap the check mark.",
+  "comp.i12.why": "The number −9 has the greater size but is the lesser number.",
+  "comp.i13": "Which one is true? Tap one. Then tap the check mark.",
+  "comp.i13.why": "Both are negative, so farther from zero means farther left, as with −9 and −4.",
+  "comp.i14": "Which one is always true? Tap one. Then tap the check mark.",
+  "comp.i14.why": "Every negative number lies left of every positive one.",
+  "comp.i15": "You know that a < b. What is true of the opposites, −a and −b? Tap one. Then tap the check mark.",
+  "comp.i15.why": "Turning over at zero turns the order around: 2 < 5, but −2 > −5.",
+  "comp.i16": "How many numbers fit? Tap one. Then tap the check mark.",
+  "comp.i16.why": "The fitting integers are −3, −2, −1 and 0.",
+  "comp.i17": "Which number is the greatest that fits? Tap one. Then tap the check mark.",
+  "comp.i17.why": "The number −7 itself is not less than −7, so take the next one left.",
+  "comp.i18": "Which number is the least that fits? Tap one. Then tap the check mark.",
+  "comp.i18.why": "The number −7 itself is not greater than −7, so take the next one right.",
+  "comp.i19": "Which reading is not all right? Tap one. Then tap the check mark.",
+  "comp.i19.why": "A reading of −15 is warmer than −18.",
+  "comp.i20": "Which number lies between −10 and −6? Tap one. Then tap the check mark.",
+  "comp.i20.why": "On the line, −10 < −8 < −6.",
+  "comp.i21": "Which number fits? Tap one. Then tap the check mark.",
+  "comp.i21.why": "The number must lie right of −9 and left of −2.",
+  "comp.i22": "What must he mend? Tap one. Then tap the check mark.",
+  "comp.i22.why": "The first three should read −9, −5, −2, while 1 and 6 stand right.",
+  "comp.i23": "Which statement says the same as 3 > −5? Tap one. Then tap the check mark.",
+  "comp.i23.why": "If you change the places, the sign turns around too.",
+  "comp.i24": "Where does zero stand? Tap one. Then tap the check mark.",
+  "comp.i24.why": "Every negative number is less than zero, every positive one is greater.",
+  "comp.i25": "Who needs the most coins to get to zero? Tap one. Then tap the check mark.",
+  "comp.i25.why": "Bo is at −35, which is 35 steps below zero.",
+  "comp.i26": "Which year came first? Tap one. Then tap the check mark.",
+  "comp.i26.why": "Farther left is earlier.",
+  "comp.i27": "What happens to the numbers? Tap one. Then tap the check mark.",
+  "comp.i27.why": "The sizes grow, so the numbers move to the left.",
+  "comp.i28": "Which number is one less than −1? Tap one. Then tap the check mark.",
+  "comp.i28.why": "One step to the left of −1.",
+  "comp.i29": "What is wrong? Tap one. Then tap the check mark.",
+  "comp.i29.why": "The wide side stands beside −3, the greater number.",
+  "comp.i30": "How many different integers fit in place of the question mark? Tap one. Then tap the check mark.",
+  "comp.i30.why": "The integers between −2 and 3 are −1, 0, 1 and 2."
+ }
+}

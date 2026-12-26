@@ -25,6 +25,10 @@
   "sorts-by-kind-only": {
    "means": "You may be sorting by kind of file instead of by topic.",
    "next": "Ask what you will need together."
+  },
+  "overlooks-what-is-gone": {
+   "means": "You may have missed that the clue already tells what is gone.",
+   "next": "Ask what is left afterward, and whether it holds everything that was there."
   }
  },
  "tasks": {

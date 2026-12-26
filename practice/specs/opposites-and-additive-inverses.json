@@ -1,0 +1,544 @@
+{
+ "topic": "opposites-and-additive-inverses",
+ "learner": "self",
+ "understand": {
+  "mirror": "opposites are equally far from zero, on different sides",
+  "sum": "a number plus its opposite is zero; that is why the opposite is also called the additive inverse",
+  "twice": "the opposite of the opposite is the number itself: −(−4) = 4",
+  "letter": "−x is the opposite of x; it is positive when x is negative",
+  "other": "the reciprocal is something else: a number times its reciprocal is 1",
+  "use": "taking away is adding the opposite; adding the opposite makes a term vanish in an equation"
+ },
+ "can": {
+  "mirror": {
+   "claim": "recognize",
+   "does": "finds the opposite and distances on the line"
+  },
+  "undo": {
+   "claim": "produce",
+   "does": "uses the opposite to free x in an equation"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "finds opposites of fractions, sums and letters, tells them from reciprocals, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "shows on a folded line why the double opposite brings you back"
+  }
+ },
+ "errors": {
+  "takes-the-reciprocal": {
+   "looks": "gives 1 over the number",
+   "suggests": "that one belongs to multiplying",
+   "next": "do the two add up to zero?"
+  },
+  "turns-only-once": {
+   "looks": "turns once and not twice",
+   "suggests": "may have read past the second “opposite”",
+   "next": "take it step by step: first the inner one"
+  },
+  "thinks-opposite-means-negative": {
+   "looks": "thinks an opposite is always below zero",
+   "suggests": "true only when the number is positive",
+   "next": "what is the opposite of −7?"
+  },
+  "thinks-zero-has-no-opposite": {
+   "looks": "says zero has none, or gives another number",
+   "suggests": "zero is its own opposite",
+   "next": "what must you add to 0 to get 0?"
+  },
+  "turns-one-part-only": {
+   "looks": "turns the sign of one part of a sum",
+   "suggests": "the whole sum is turned over",
+   "next": "put in numbers and check: do both add up to zero?"
+  },
+  "takes-the-reverse-action": {
+   "looks": "takes any other action for the opposite",
+   "suggests": "the opposite must bring you back exactly to the start",
+   "next": "where are you after both?"
+  },
+  "takes-the-whole-distance-for-each": {
+   "looks": "takes the whole distance for each number",
+   "suggests": "zero lies in the middle",
+   "next": "take half of it"
+  },
+  "mixes-up-adding-and-multiplying": {
+   "looks": "mixes up the sum and the product",
+   "suggests": "opposites belong to adding, reciprocals to multiplying",
+   "next": "try it with 5 and −5"
+  },
+  "leaves-out-the-last": {
+   "looks": "leaves a number out",
+   "suggests": "every number counts",
+   "next": "cross out each pair, see what is left"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "turns-the-first-number-too": {
+   "looks": "turns the first number over as well",
+   "suggests": "only the number taken away is turned over",
+   "next": "what do you start with?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mirror-and-distance",
+   "can": "mirror",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signedLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "opposite",
+     "absolute",
+     "apart"
+    ]
+   }
+  },
+  {
+   "id": "make-it-vanish",
+   "can": "undo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   }
+  },
+  {
+   "id": "opposites-everywhere",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "opp",
+    "items": [
+     {
+      "id": "i1",
+      "a": "12",
+      "no": {
+       "−1/12": "takes-the-reciprocal",
+       "−12": "thinks-opposite-means-negative"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "−3/4",
+      "no": {
+       "4/3": "takes-the-reciprocal",
+       "−4/3": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "0",
+      "no": {
+       "There is none.": "thinks-zero-has-no-opposite",
+       "−1": "thinks-zero-has-no-opposite"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "9",
+      "no": {
+       "−9": "turns-only-once",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "−5",
+      "no": {
+       "5": "turns-only-once",
+       "−15": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "−2.5 and 2.5",
+      "no": {
+       "5 and 1/5": "takes-the-reciprocal",
+       "−3 and −1/3": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "1/2 and −0.5",
+      "no": {
+       "1/2 and 2": "takes-the-reciprocal",
+       "1/2 and −2": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ines: the opposite of a number is always negative.",
+      "a": "−8",
+      "no": {
+       "8": "does-not-test-the-claim",
+       "1/8": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x = −6",
+      "a": "6",
+      "no": {
+       "−6": "thinks-opposite-means-negative",
+       "1/6": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−x is a positive number.",
+      "a": "x is negative.",
+      "no": {
+       "x is positive.": "thinks-opposite-means-negative",
+       "x is zero.": "thinks-zero-has-no-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two opposites are 18 steps apart.",
+      "a": "9 and −9",
+      "no": {
+       "18 and −18": "takes-the-whole-distance-for-each",
+       "0 and 18": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "7 + (−10)",
+      "no": {
+       "−7 + 10": "turns-the-first-number-too",
+       "7 + 10": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "4 + 6",
+      "no": {
+       "4 + (−6)": "turns-only-once",
+       "−4 + 6": "turns-the-first-number-too"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x + 8 = 15",
+      "a": "−8",
+      "no": {
+       "1/8": "takes-the-reciprocal",
+       "−15": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x + (−3) = 10",
+      "a": "3",
+      "no": {
+       "−3": "does-not-test-the-claim",
+       "−1/3": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "−5 + (−2)",
+      "no": {
+       "−5 + 2": "turns-one-part-only",
+       "5 − 2": "turns-one-part-only"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "9 − 6",
+      "no": {
+       "−6 − 9": "turns-one-part-only",
+       "6 + 9": "turns-one-part-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "a − b = 11",
+      "a": "−11",
+      "no": {
+       "11": "does-not-test-the-claim",
+       "1/11": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You go 40 steps north.",
+      "a": "40 steps south",
+      "no": {
+       "40 steps east": "takes-the-reverse-action",
+       "1/40 of a step south": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a game, a card says +30 points.",
+      "a": "−30 points",
+      "no": {
+       "×0 points": "takes-the-reverse-action",
+       "another +30 points": "takes-the-reverse-action"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You put 50 dollars into your savings box.",
+      "a": "taking 50 dollars out",
+      "no": {
+       "taking all the money out": "takes-the-reverse-action",
+       "putting nothing in": "takes-the-reverse-action"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "only 0",
+      "no": {
+       "1 and −1": "takes-the-reciprocal",
+       "none": "thinks-zero-has-no-opposite"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A number and its opposite are multiplied. The number is not 0.",
+      "a": "It is negative.",
+      "no": {
+       "It is 0.": "mixes-up-adding-and-multiplying",
+       "It is 1.": "takes-the-reciprocal"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "Their product is 1.",
+      "no": {
+       "Their sum is 0.": "mixes-up-adding-and-multiplying",
+       "Their distance is 1.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x + (−7) = −2\nLine 2: x + (−7) + 7 = −2 + (−7)\nLine 3: x = −9",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 3 − (−8)\nLine 2: = 3 + (−8)\nLine 3: = −5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "nowhere": "turns-only-once"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "m and n are opposites.",
+      "a": "6",
+      "no": {
+       "0": "stops-one-step-early",
+       "2m + 6": "turns-one-part-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On a number line the point P is at p, left of zero.",
+      "a": "right of zero",
+      "no": {
+       "left of P": "thinks-opposite-means-negative",
+       "at zero": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−4, 9, 4, −9, 7 are added.",
+      "a": "Cancel the opposites; 7 is left.",
+      "no": {
+       "Add up the sizes; 33 is left.": "adds-the-sizes",
+       "Take the last number away; 0 is left.": "leaves-out-the-last"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Nils: −(a + b) is always equal to −a + b.",
+      "a": "a = 2, b = 3",
+      "no": {
+       "a = 2, b = 0": "does-not-test-the-claim",
+       "a = 0, b = 0": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-at-zero",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "o": "−6",
+      "a": "2 − 9",
+      "b": "2 + (−9) = −7",
+      "q": "4",
+      "z": "−4 and 1/4"
+     },
+     {
+      "n": "−3",
+      "o": "3",
+      "a": "5 − (−4)",
+      "b": "5 + 4 = 9",
+      "q": "2",
+      "z": "−2 and 1/2"
+     },
+     {
+      "n": "8",
+      "o": "−8",
+      "a": "−1 − 6",
+      "b": "−1 + (−6) = −7",
+      "q": "10",
+      "z": "−10 and 1/10"
+     },
+     {
+      "n": "−7",
+      "o": "7",
+      "a": "−3 − (−5)",
+      "b": "−3 + 5 = 2",
+      "q": "3",
+      "z": "−3 and 1/3"
+     }
+    ]
+   },
+   "materials": "a strip of thin paper, a pencil",
+   "setup": "draw a line on the strip with zero in the middle and equal steps to 10 and to −10; the number for today is {n}",
+   "ask": "fold the strip at zero: which number meets {n}? ({o}) | which number meets zero? | fold again, starting from {o}: where are you now? say it with minus signs | write three sums that give zero, one with a fraction | now a letter: mark a point somewhere left of zero and call it p; mark −p; is −p a negative number? | work out {a} by adding the opposite ({b}) | explain the difference between the opposite and the reciprocal of {q}: which one adds up to zero, which one multiplies to 1? ({z})",
+   "watch": [
+    {
+     "see": "“−p is negative, there is a minus”",
+     "means": "the sign says opposite, and p itself is negative",
+     "next": "read it aloud: the opposite of p"
+    },
+    {
+     "see": "the numbers do not meet when you fold",
+     "means": "the steps on both sides are not equal, or the fold is beside zero",
+     "next": "draw the steps with a ruler"
+    },
+    {
+     "see": "the reciprocal is taken for the opposite",
+     "means": "both undo something: one a sum, one a product",
+     "next": "test: add them, then multiply them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typing the opposite of a fresh fraction, decimal or double minus": "no form; the line gives integers only, the list the others"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/integers/",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/absolute-value/"
+ ],
+ "lines": {
+  "opp.i1": "What is the opposite of −12?",
+  "opp.i1.why": "12 lies just as far from zero, on the other side.",
+  "opp.i2": "What is the opposite of 3/4?",
+  "opp.i2.why": "3/4 + (−3/4) = 0. Top and bottom stay where they are.",
+  "opp.i3": "What is the opposite of 0?",
+  "opp.i3.why": "0 + 0 = 0, so zero is its own opposite.",
+  "opp.i4": "What is the opposite of the opposite of 9?",
+  "opp.i4.why": "Over zero to −9, and back again to 9.",
+  "opp.i5": "−(−(−5)) = ?",
+  "opp.i5.why": "Two of the minus signs undo each other. One is left.",
+  "opp.i6": "Which pair are opposites?",
+  "opp.i6.why": "They add up to zero.",
+  "opp.i7": "Which pair has the sum 0?",
+  "opp.i7.why": "0.5 is another way to write 1/2.",
+  "opp.i8": "Which number shows that she is wrong?",
+  "opp.i8.why": "The opposite of −8 is 8, a positive number.",
+  "opp.i9": "What is −x?",
+  "opp.i9.why": "−x means the opposite of x. The opposite of −6 is 6.",
+  "opp.i10": "What do you know about x?",
+  "opp.i10.why": "The opposite lies on the other side of zero.",
+  "opp.i11": "Which numbers are they?",
+  "opp.i11.why": "Zero lies in the middle, so each is half of 18 away.",
+  "opp.i12": "7 − 10 is equal to which sum?",
+  "opp.i12.why": "Taking away 10 is adding its opposite.",
+  "opp.i13": "4 − (−6) is equal to which sum?",
+  "opp.i13.why": "The opposite of −6 is 6.",
+  "opp.i14": "What do you add on both sides, so that x stands alone?",
+  "opp.i14.why": "8 + (−8) = 0, and x is left.",
+  "opp.i15": "What do you add on both sides, so that x stands alone?",
+  "opp.i15.why": "−3 + 3 = 0, and x is left.",
+  "opp.i16": "What is the opposite of 5 + 2?",
+  "opp.i16.why": "The opposite of 7 is −7.",
+  "opp.i17": "What is the opposite of 6 − 9?",
+  "opp.i17.why": "6 − 9 = −3, and 9 − 6 = 3.",
+  "opp.i18": "What is b − a?",
+  "opp.i18.why": "Try a = 12 and b = 1: 12 − 1 = 11 and 1 − 12 = −11.",
+  "opp.i19": "Which walk is the opposite and brings you back?",
+  "opp.i19.why": "Both together bring you to the start.",
+  "opp.i20": "Which card cancels it?",
+  "opp.i20.why": "30 + (−30) = 0.",
+  "opp.i21": "Which one is the opposite?",
+  "opp.i21.why": "Only the same amount the other way brings back what was there.",
+  "opp.i22": "Which number is equal to its own opposite?",
+  "opp.i22.why": "A number that lies on the fold stays where it is. 1 and −1 are their own reciprocals.",
+  "opp.i23": "What is true of the product?",
+  "opp.i23.why": "One is positive, one negative: 4 × (−4) = −16.",
+  "opp.i24": "Which one says that two numbers are reciprocals, not opposites?",
+  "opp.i24.why": "5 × 1/5 = 1. Opposites add up to 0.",
+  "opp.i25": "Where is the first mistake?",
+  "opp.i25.why": "7 was added on the left, but −7 on the right. x is 5.",
+  "opp.i26": "Where is the first mistake?",
+  "opp.i26.why": "The opposite of −8 is 8, so 3 + 8 = 11.",
+  "opp.i27": "What is m + n + 6?",
+  "opp.i27.why": "m and n make zero together.",
+  "opp.i28": "Where is −p?",
+  "opp.i28.why": "−p is the opposite of p. It lies on the other side, equally far.",
+  "opp.i29": "What is the quick way?",
+  "opp.i29.why": "−4 + 4 = 0 and 9 + (−9) = 0.",
+  "opp.i30": "Which numbers show that he is wrong?",
+  "opp.i30.why": "For 2 and 3 the first gives −5, but the second gives 1."
+ }
+}

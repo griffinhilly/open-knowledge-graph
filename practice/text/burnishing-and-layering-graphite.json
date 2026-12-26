@@ -1,0 +1,174 @@
+{
+ "title": "Layering and burnishing with pencil",
+ "intro": "You are learning two ways to build gray: light coats one over another, and firm polishing at the end. You also learn why the order matters.",
+ "errors": {
+  "mixes-layer-and-burnish": {
+   "means": "You may be mixing up layering and burnishing, since both make a place darker and smoother.",
+   "next": "Ask: light hand or firm hand? At the start or at the end?"
+  },
+  "mixes-blend-and-burnish": {
+   "means": "You may be mixing up rubbing and polishing, since a stump can do both.",
+   "next": "Remember: light rubbing spreads, and firm pressure flattens."
+  },
+  "presses-too-soon": {
+   "means": "You may be pressing hard at the start because it gets dark at once.",
+   "next": "Ask whether you can still change it afterward."
+  },
+  "wrong-pencil": {
+   "means": "You may expect a hard pencil to get darkest.",
+   "next": "Remember: H is hard and pale, B is soft and dark."
+  },
+  "forgets-the-shine": {
+   "means": "You may be overlooking that polished gray mirrors light.",
+   "next": "Tilt the sheet under the lamp."
+  }
+ },
+ "tasks": {
+  "layer-blend-or-burnish": {
+   "title": "Layer, blend or burnish",
+   "about": "This checks that you can tell the three actions apart."
+  },
+  "why-does-it-shine": {
+   "title": "Why does it shine?",
+   "about": "This checks that you can explain what pressure does to the paper."
+  },
+  "five-coats-and-a-polish": {
+   "title": "Five coats and a polish",
+   "materials": "pencils, paper, a pencil sharpener, ruler, eraser, a clean paper stump or a hard pencil such as 2H",
+   "setup": "You use {p}.",
+   "say": "1. Rule seven squares, as wide as a thumb.\n2. Give squares 1 to 5 one to five light coats. Turn a little each time.\n3. Give square 6 five coats, then press it flat with small tight circles.\n4. Guess which will be darkest and which will shine.\n5. Tilt under a lamp. Mark S under shiny squares.\n6. Draw one light line across all six. Where does it slide?\n7. Press the eraser once on each. Which lets go most?\n8. In square 7, press flat first, then add five coats. Compare with square 6.\n9. Write a rule with “before” and “after”.",
+   "watch": [
+    {
+     "see": "If squares 4 and 5 look alike:",
+     "means": "This pencil gives no more.",
+     "next": "Use a softer one for the next coat."
+    },
+    {
+     "see": "If square 1 already shines:",
+     "means": "The hand was too heavy.",
+     "next": "Hold the pencil at its far end."
+    },
+    {
+     "see": "If the line holds on square 6 as well:",
+     "means": "It is not pressed flat yet.",
+     "next": "Go on with firmer, smaller circles."
+    },
+    {
+     "see": "If square 6 has a hole or a dent:",
+     "means": "That was too much force.",
+     "next": "Stop sooner on this paper."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "shine-here-grain-there": {
+   "title": "Shine here, grain there",
+   "materials": "the things or your memory of them, pencils, paper, eraser, a clean stump or a hard pencil",
+   "setup": "Polish {a}. Keep the grain on {b}.",
+   "say": "1. Draw both lightly. Mark the brightest spot of {a} and leave it white.\n2. Build all grays in light coats.\n3. Check first: are the darks dark enough and the mistakes gone?\n4. Polish only {a} with firm small circles. Stop at the white spot.\n5. Draw a crisp dark beside the spot, without polishing.\n6. Cover {b} with a sheet. Does {a} look less shiny?\n7. Tilt the drawing. Where does it really shine, and where only by contrast?\n8. Write below: “I polished last because …”",
+   "watch": [
+    {
+     "see": "If the darkest dark is missing and will not hold:",
+     "means": "You polished too early.",
+     "next": "Make a note: darks before polish."
+    },
+    {
+     "see": "If the shiny thing looks gray and dull:",
+     "means": "The white spot is lost, or its border is soft.",
+     "next": "Lift it out with the edge of the eraser."
+    },
+    {
+     "see": "If everything is polished:",
+     "means": "Then nothing looks rough beside it.",
+     "next": "Leave one thing open in your next drawing."
+    },
+    {
+     "see": "If the shadow looks pale from one side:",
+     "means": "Graphite mirrors the lamp.",
+     "next": "Look again with the lamp on the other side."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "step": "What is being done here? Tap one. Then tap the check mark.",
+  "step.l": "Light coats of pencil build up the gray.",
+  "step.m": "Gray that is there is spread lightly.",
+  "step.b": "Firm pressure at the end flattens and polishes.",
+  "step.w1": "Another light coat from the pencil.",
+  "step.w2": "Many loose passes with pencil build the gray.",
+  "step.w3": "The grain is still there, so the hollows are open.",
+  "step.w4": "Open, light coats can be lifted.",
+  "step.w5": "Two directions, light hand.",
+  "step.w6": "Patience and a light hand are signs of layering.",
+  "step.w7": "That grip keeps each coat light.",
+  "step.w8": "New pencil goes where some is missing.",
+  "step.w9": "A veil of new pencil is another coat.",
+  "step.w10": "Open hollows mean that more coats could come.",
+  "step.w11": "Lightly and without pencil: the gray is only spread.",
+  "step.w12": "The tissue spreads what is there.",
+  "step.w13": "Gray wanders from one place to the other.",
+  "step.w14": "No new gray and no pressure.",
+  "step.w15": "Gentle circles mix neighbors.",
+  "step.w16": "Dull paper has not been polished.",
+  "step.w17": "A soft brush cannot press anything flat.",
+  "step.w18": "It carries along what was there.",
+  "step.w19": "Smearing comes from rubbing sideways.",
+  "step.w20": "This is blending by accident.",
+  "step.w21": "Hard pencil, firm hand, at the end.",
+  "step.w22": "Shine and smoothness come from pressure.",
+  "step.w23": "The hollows are closed, so nothing holds on.",
+  "step.w24": "Last step, polished: burnishing.",
+  "step.w25": "Pressed flat, no hollows left.",
+  "step.w26": "Here the stump presses. It does not just spread.",
+  "step.w27": "Polished graphite mirrors light.",
+  "step.w28": "Squeezing into the paper needs firm pressure.",
+  "step.w29": "Only firm pressure marks the back.",
+  "step.w30": "It works as a polishing tool.",
+  "why.i1": "What has happened? Tap one. Then tap the check mark.",
+  "why.i1.why": "Pressure flattened the tooth, so nothing can hold on.",
+  "why.i2": "What do you try for a darker gray? Tap one. Then tap the check mark.",
+  "why.i2.why": "With this pencil it stays at 6. A softer one gets darker.",
+  "why.i3": "Which one can you still correct well? Tap one. Then tap the check mark.",
+  "why.i3.why": "In A the hollows are still open and the gray lies loosely.",
+  "why.i4": "What will give trouble? Tap one. Then tap the check mark.",
+  "why.i4.why": "On polished gray the details slide off. Details first, polish last.",
+  "why.i5": "Why? Tap one. Then tap the check mark.",
+  "why.i5.why": "It presses the soft gray flat and fills the last white specks.",
+  "why.i6": "What do you see from the side? Tap one. Then tap the check mark.",
+  "why.i6.why": "Polished graphite shines like metal.",
+  "why.i7": "What can you change first? Tap one. Then tap the check mark.",
+  "why.i7.why": "The patch is shine. With light from another side it goes away.",
+  "why.i8": "Where do you burnish? Tap one. Then tap the check mark.",
+  "why.i8.why": "Polish suits the metal. The open grain helps the bark.",
+  "why.i9": "What breaks this rule? Tap one. Then tap the check mark.",
+  "why.i9.why": "When the hollows are full and flat, more pressure gives dents and shine.",
+  "why.i10": "Why? Tap one. Then tap the check mark.",
+  "why.i10.why": "Deeper hollows need more coats.",
+  "why.i11": "What do you change? Tap one. Then tap the check mark.",
+  "why.i11.why": "Coats from other sides reach the gaps between the strokes.",
+  "why.i12": "What does this show? Tap one. Then tap the check mark.",
+  "why.i12.why": "Paper and pencil were alike. After polishing, the coats found no hold.",
+  "why.i13": "Why? Tap one. Then tap the check mark.",
+  "why.i13.why": "A dent is a deep hollow. A light stroke does not reach it.",
+  "why.i14": "Which pencil do you need for the darkest place? Tap one. Then tap the check mark.",
+  "why.i14.why": "5 is the end of the HB. Pressure only dents the paper.",
+  "why.i15": "What was this? Tap one. Then tap the check mark.",
+  "why.i15.why": "The gray was spread, not pressed flat.",
+  "why.i16": "What does that teach? Tap one. Then tap the check mark.",
+  "why.i16.why": "Pressed-in gray sits deep. Before polishing it lifts more easily.",
+  "why.i17": "What helps? Tap one. Then tap the check mark.",
+  "why.i17.why": "The hand rubs over loose gray. A sheet keeps them apart.",
+  "why.i18": "What do you do? Tap one. Then tap the check mark.",
+  "why.i18.why": "A whole coat would lift both. Fill in where it is missing.",
+  "why.i19": "What can you still learn about polishing? Tap one. Then tap the check mark.",
+  "why.i19.why": "Make two equal patches and press one flat with a clean paper stump: grain and shine differ.",
+  "why.i20": "What will you see when you tilt the sheet? Tap one. Then tap the check mark.",
+  "why.i20.why": "Shine shows exactly where you pressed.",
+  "why.i21": "What could be left open? Tap one. Then tap the check mark.",
+  "why.i21.why": "Cloth looks softer with visible grain. The contrast also makes the metal shine more.",
+  "why.i22": "Which test is quickest? Tap one. Then tap the check mark.",
+  "why.i22.why": "If a light stroke leaves gray, there is still room."
+ }
+}

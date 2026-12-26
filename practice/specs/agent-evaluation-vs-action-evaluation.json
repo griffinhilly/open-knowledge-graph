@@ -1,0 +1,804 @@
+{
+ "topic": "agent-evaluation-vs-action-evaluation",
+ "learner": "self",
+ "understand": {
+  "two": "one can judge a deed (right or wrong) and one can judge a person (good or bad, honest or vain)",
+  "apart": "the two can come apart: a right deed done for show; a wrong deed by a decent person who made a mistake",
+  "which first": "views of duty and of results start from the deed; virtue ethics starts from the person; most views have something to say about both",
+  "mill": "J. S. Mill: the motive has nothing to do with whether the act is right, though much with the worth of the agent",
+  "evidence": "one deed tells little about a person; many deeds over time tell more",
+  "speech": "criticize the deed (“that was a lie”) and leave the person room (“you are a liar” closes the door)",
+  "twin": "virtue-and-character-ethics has the view that starts from the person; this page has the difference itself"
+ },
+ "can": {
+  "object": {
+   "claim": "recognize",
+   "does": "tells whether a deed, a motive or a person is judged"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "reads two verdicts out of one speech: on the deed and on the person"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "shows how two views come to a verdict from opposite ends"
+  },
+  "speech": {
+   "claim": "produce",
+   "does": "turns a verdict on a person into a verdict on a deed"
+  }
+ },
+ "errors": {
+  "person-for-deed": {
+   "looks": "mixes up a verdict on a person and one on a deed",
+   "suggests": "may hear only praise or blame",
+   "next": "ask: would the sentence still fit if somebody else had done the same?"
+  },
+  "motive-for-person": {
+   "looks": "mixes up one motive and a whole character",
+   "suggests": "may think that one reason shows everything",
+   "next": "look for how long: this once, or always?"
+  },
+  "one-verdict-for-two": {
+   "looks": "misses that the two verdicts differ",
+   "suggests": "may think that a right deed makes a good person, or the reverse",
+   "next": "read the speech twice, once for the deed and once for the person"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-being-judged",
+   "can": "object",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "object",
+    "groups": {
+     "d": "a deed",
+     "m": "the motive of a deed",
+     "p": "a person, a character"
+    },
+    "items": [
+     {
+      "t": "Opening that letter was wrong, whoever did it.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "It was right to stop the match when the lightning came.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "Calling off the trip without a word: that is not done.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "“You may not put someone else's name under a text.”",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "The sale was unfair, for the buyer had not been told about the crack.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "To return the extra coin was the right thing.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "What happened on the stairs yesterday was not all right.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "Leaving the gate open was careless.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "That was a promise broken, I say, plain and simple.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "Nothing was wrong with taking the last chair. It was free.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "“Reading out her note to the whole room was cruel.”",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "Sending the food to the flooded village was a good move. The town has reason to be proud of it.",
+      "g": "d",
+      "e": {
+       "m": "person-for-deed",
+       "p": "person-for-deed"
+      }
+     },
+     {
+      "t": "He gave, yes. But he gave to shame his brother.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "She kept silent out of pity, and that was the right reason for it.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "“You asked me only because you want my notes.”",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "She told the truth in order to hurt, and that is what I hold against it.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "Fear of a scolding, and nothing better, made him own up.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "They sang for the old man out of real friendship. How fine!",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "Behind the invitation there was only the wish to show off the new house.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "Whatever came of it, he did it for love of the town.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "The help was real. That it was meant to buy votes spoils it for me.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "What I like is this: she did it for the boy's sake, not for thanks.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "“I forgive you. You wanted to protect your sister.”",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "He won the race fairly, though from spite toward the one who came second.",
+      "g": "m",
+      "e": {
+       "d": "person-for-deed",
+       "p": "motive-for-person"
+      }
+     },
+     {
+      "t": "Ada can be relied on. In ten years she has never let anyone down.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "“He is vain, and he was vain as a boy.”",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "Whoever knows Mr. Lund knows how fair he is, in the shop, at home and on the field.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "My grandmother was a brave woman, I tell you, all her life.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "Small and mean: so he has been to everybody all his life.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "You will not find a more patient teacher.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "Is she honest? Ask those who have worked with her for years.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "He has a good heart and a short temper.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "There is something generous about her, in big things and in small ones.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "“A coward, that is what the old baron was to the end of his days.”",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "Of the two brothers Elias is the kinder.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     },
+     {
+      "t": "Trust Omar with the key. He is that sort of man.",
+      "g": "p",
+      "e": {
+       "d": "person-for-deed",
+       "m": "motive-for-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-verdicts-in-one-speech",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "both",
+    "groups": {
+     "gg": "right deed, good person",
+     "gb": "right deed, but no praise for the person",
+     "bg": "wrong deed, but a good person",
+     "bb": "wrong deed, and no praise for the person"
+    },
+    "items": [
+     {
+      "t": "“You did well to speak up, Nora. But then, you always look out for the small ones.”",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "He sent the money back, as one should. It is just like him, honest to the bone.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "It was the right call, and it came from the fairest referee we have.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Of course she stayed until all were safe, and so she should have. There is no better captain.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "To tell the truth there took courage. Ben has that, and more.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Sharing the prize was the proper thing. I had expected no less of such a kind man.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“Quite right to say no! You have a clear head and a good heart.”",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The letter of thanks was due. That she wrote it by hand shows once more how warm she is.",
+      "g": "gg",
+      "e": {
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Yes, he paid what he owed. He is a miser all the same, and he groaned over each coin.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The rescue of the dog was a fine thing. Pity that Rex does nothing unless there is a camera.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“It was correct to report the leak. She did it to get a rival fired, as she always does.”",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Good that the bridge was built. The duke built it for his own glory, and he cared for nobody.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "I have nothing against what Tom did: the rule asks for it. Against Tom I have a great deal.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The apology was in order. From such a cold fish it was only a trick.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Giving the coat away was right. But this man would sell his own aunt.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "True, the vote was fair and he saw to that. A schemer he remains.",
+      "g": "gb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "bg": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“That was wrong of you, Lea. I know you, and I know that you will set it right.”",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The best of men can do a bad thing. What Grandfather did that day was one.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "He should not have hidden the note. But I have never met anyone more decent.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The shouting was out of place. Ina is kindness itself, and she had not slept for two nights.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Breaking the promise cannot be excused. It does not make him a faithless friend, for he has stood by us for years.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“I love you, and what you said to your sister was mean.”",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Good people wrote that rule. It was an unjust rule.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "She misjudged it and wronged the boy. Nobody was sorrier than she was, honest as she is.",
+      "g": "bg",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bb": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "He lied again. What else would you expect of him?",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“Tripping her was low, and low is what you are.”",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "The theft was a disgrace, and it was the work of a man who has cheated all his friends.",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "It was unjust to send them away. But the baron never had a heart.",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "To laugh at the old woman was cruel. Cruelty is his daily bread.",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "Of course she broke her word: she is false through and through, and it was wrong as always.",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "That was no slip. It was a mean deed by a mean person.",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     },
+     {
+      "t": "“You should have paid them. You are greedy, and everybody in town knows it.”",
+      "g": "bb",
+      "e": {
+       "gg": "one-verdict-for-two",
+       "gb": "one-verdict-for-two",
+       "bg": "one-verdict-for-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-both-ends",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Mei and Rolf each hand in a wallet that they found. Mei thinks of the owner. Rolf hopes for a reward.",
+      "x": "the owner is helped twice, and both did what they ought; Mill would say: same deed, different worth of the person; Aristotle: only Mei acts as an honest person acts"
+     },
+     {
+      "c": "Two drivers stop for a man whose car has broken down. One is glad to help. The other groans and helps because he thinks he must.",
+      "x": "the man gets home both times; is it better to be glad, or to do it although one is not?"
+     },
+     {
+      "c": "Two cooks each use the wrong label, and two guests are ill for a night. One had checked twice. The other never checks.",
+      "x": "same mistake, same result; one was unlucky, one careless; the deeds look alike, the habits do not"
+     },
+     {
+      "c": "Two girls vote against an unfair rule. One has always spoken up. The other does so for the first time, with shaking knees.",
+      "x": "same vote; one shows a settled trait, the other perhaps the beginning of one"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two people do the same: {c}",
+   "ask": "first start from the deed: was it right? use a duty or a result, and leave the persons out | then start from the person: what kind of person acts like this, and why? | write both verdicts for both people: four short sentences | some thoughts: {x} | now ask: which question matters for a judge, for a friend, for somebody who wants to hire one of the two? | say what each starting point would overlook",
+   "watch": [
+    {
+     "see": "your verdict on the deed mentions the person's wishes",
+     "means": "then you have mixed the two",
+     "next": "write it so that it would fit a stranger"
+    },
+    {
+     "see": "you say that the persons are the same because the deeds are",
+     "means": "one deed can come from many characters",
+     "next": "ask what each would do when nobody looks"
+    },
+    {
+     "see": "you say that the motive makes the deed wrong",
+     "means": "some thinkers agree and others, like Mill, do not",
+     "next": "say what exactly is wrong: the deed, or the reason for it"
+    },
+    {
+     "see": "one starting point seems useless to you",
+     "means": "think of a judge, and then of a friend",
+     "next": "write for whom it is the right one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-about-the-deed",
+   "can": "speech",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "You are a liar!",
+      "x": "“You told me that you were ill, and I saw you at the lake. Now I do not know what to believe. Tell me what happened.”"
+     },
+     {
+      "s": "You are so selfish!",
+      "x": "“You took the last two seats for your bags, and Ana had to stand. Please clear one.”"
+     },
+     {
+      "s": "He is just lazy.",
+      "x": "“He has not washed up for three days, and today I had no cup. I want to make a plan with him.”"
+     },
+     {
+      "s": "You are the nicest person in the world!",
+      "x": "“You waited for me in the rain yesterday. I was so glad not to walk alone.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody shouts: “{s}”",
+   "ask": "the sentence judges a whole person | write what may have happened: a time, a place, a deed | write a new sentence that names the deed and what it did to you or to somebody else | add what you want to happen now | one version: {x} | then do the same with praise: which says more, “you are so good” or a sentence about what the person did?",
+   "watch": [
+    {
+     "see": "your sentence still says “you always”",
+     "means": "that is again about the whole person",
+     "next": "name one day"
+    },
+    {
+     "see": "the new sentence sounds softer",
+     "means": "it is more exact, and it can be quite hard",
+     "next": "check that the deed is named plainly"
+    },
+    {
+     "see": "you feel that the person really is like that",
+     "means": "maybe; a habit shows in many deeds",
+     "next": "list three deeds before you use the word"
+    },
+    {
+     "see": "praise for a deed feels cooler",
+     "means": "it tells the person what was good about it",
+     "next": "say what it did for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "soldiers and burning houses": "left out; wallets and labels show the same",
+  "which starting point is right": "never scored",
+  "one act or a settled trait": "virtue-and-character-foundations",
+  "meant or not meant": "intentions-in-moral-evaluation"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-virtue/",
+  "https://plato.stanford.edu/entries/moral-character/",
+  "https://plato.stanford.edu/entries/consequentialism/",
+  "https://www.gutenberg.org/cache/epub/11224/pg11224.txt"
+ ],
+ "lines": {
+  "object": "what is being judged here?",
+  "object.d": "the verdict is about something that was done; it would fit whoever did it",
+  "object.m": "the verdict is about why it was done this time",
+  "object.p": "the verdict is about what somebody is like over time",
+  "both": "what does the speaker think of the deed, and what of the person?",
+  "both.gg": "the speaker approves of the deed and speaks well of the person",
+  "both.gb": "the deed was what it should be; the speaker thinks little of the one who did it",
+  "both.bg": "the speaker calls the deed wrong and still thinks well of the person",
+  "both.bb": "the deed was wrong, and the speaker thinks that it fits the person"
+ }
+}

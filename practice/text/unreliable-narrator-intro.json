@@ -1,0 +1,180 @@
+{
+ "title": "Unreliable narrators",
+ "intro": "You are learning to notice when a narrator’s words clash with what is shown, and to work out what likely happened.",
+ "errors": {
+  "takes-the-claim": {
+   "means": "A sure voice can be easy to believe.",
+   "next": "Find the fact in the text that does not fit the claim."
+  },
+  "past-the-facts": {
+   "means": "A crack in the account may have invited a whole new story.",
+   "next": "Point to the fact that shows it."
+  },
+  "false-fact-for-judgment": {
+   "means": "Something is wrong, but it may be only the meaning.",
+   "next": "Ask whether it happened as told. If so, only the judgment is off."
+  },
+  "judgment-for-false-fact": {
+   "means": "The friendly or proud voice may have hidden that the event is wrong.",
+   "next": "Compare the event with what is shown."
+  },
+  "gap-overlooked": {
+   "means": "What is told may be true, so the gap is easy to miss.",
+   "next": "Ask what the other source adds."
+  },
+  "gap-for-wrong": {
+   "means": "A gap and a clash often go together.",
+   "next": "Ask whether something is missing or something clashes."
+  }
+ },
+ "tasks": {
+  "what-most-likely-happened": {
+   "title": "What most likely happened?",
+   "about": "This checks that you can work out what happened from facts that slip out."
+  },
+  "which-way-does-it-mislead": {
+   "title": "Which way does it mislead?",
+   "about": "This checks that you can name how an account misleads."
+  },
+  "honest-and-not": {
+   "title": "Honest and not",
+   "materials": "paper and pencil",
+   "setup": "A narrator says:\n{u}",
+   "say": "Underline what you can believe, and put a wavy line under what you cannot.\nWhat is shown? One view: {s}.\nWrite the honest version with the same facts and no further claim. One way: {h}\nWhat does the narrator want us to believe, and why? Write “perhaps”.\nGive “I forgot the milk” to a proud teller.\nIn an ad or a review, which facts slip out, and what is only claimed?",
+   "watch": [
+    {
+     "see": "If your honest version calls the narrator a liar:",
+     "means": "That is a judgment again.",
+     "next": "Keep only the facts: who, what and when."
+    },
+    {
+     "see": "If you mark everything with the wavy line:",
+     "means": "Then no second story can be built.",
+     "next": "Find something mentioned that gains the narrator nothing."
+    },
+    {
+     "see": "If you make up a sad life story for the narrator:",
+     "means": "The text does not hold it.",
+     "next": "Cross out what has no fact behind it."
+    },
+    {
+     "see": "If your proud version becomes very funny:",
+     "means": "That is one use of such tellers.",
+     "next": "Check that the reader still sees what happened."
+    }
+   ]
+  },
+  "the-slip-in-the-story": {
+   "title": "The slip in the story",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Who tells it:\n{w}\nA fact that slips out:\n{f}",
+   "say": "Write ten to twelve sentences with “I”.\nThe teller is quite sure, and is mistaken or leaves something out.\nLet three facts slip out: a thing, what somebody else does and a result.\nThe teller explains each away, and nobody says what really happened.\nA partner writes that in three sentences and points to the facts. Alone, try it after a day.\nDo not use illness, accent or age as the reason.",
+   "watch": [
+    {
+     "see": "If your partner believes the teller:",
+     "means": "The facts are too small, or all explained away.",
+     "next": "Let one of them stand without any comment."
+    },
+    {
+     "see": "If your teller only tells lies:",
+     "means": "Then we have nothing to hold on to.",
+     "next": "Mention something true in passing."
+    },
+    {
+     "see": "When there is a clash but nobody can say what happened:",
+     "means": "It may be meant so.",
+     "next": "Add a fact that rules one answer out."
+    },
+    {
+     "see": "If your partner likes the teller:",
+     "means": "That is a strength.",
+     "next": "Ask why this teller needs the other version so much."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "real.i1": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i1.why": "One after another they walk out, quietly. Listeners who are moved stay until the end.",
+  "real.i2": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i2.why": "He says that she got it, but the piece is in his stomach.",
+  "real.i3": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i3.why": "The looks and the water are no praise. More than that is not shown.",
+  "real.i4": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i4.why": "It is leaning “now”: since he parked.",
+  "real.i5": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i5.why": "He is told to sit, and he runs off.",
+  "real.i6": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i6.why": "The letter had said June 1, and it is July 3.",
+  "real.i7": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i7.why": "A ticket for a trip without a return is no compliment.",
+  "real.i8": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i8.why": "The others carry the sofa, and him on top of it.",
+  "real.i9": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i9.why": "When the door is open, the picture is behind it.",
+  "real.i10": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i10.why": "Whoever closes the eyes in a staring contest has lost.",
+  "real.i11": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i11.why": "Nobody plans to end up in a town whose name he has never heard.",
+  "real.i12": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i12.why": "With wet feet on the lake, it is too late for a warning. Who made the hole, we do not learn.",
+  "real.i13": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i13.why": "Whoever keeps a list of eleven times has not forgiven them.",
+  "real.i14": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i14.why": "“In August” does not fit a short phone call.",
+  "real.i15": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i15.why": "An open door says what the “please” was about.",
+  "real.i16": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i16.why": "Three times round, “until the cat had gone”: he was waiting for it.",
+  "real.i17": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i17.why": "The flag belongs to the mailbox. There was no Mrs. Ode.",
+  "real.i18": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i18.why": "Whoever is told the day before cannot be surprised.",
+  "real.i19": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i19.why": "Three heavy jobs for the others, and one photo for him.",
+  "real.i20": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i20.why": "He gets up when the piece is moved back, and that is against the rules.",
+  "real.i21": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i21.why": "Nobody corrects in red what he admires until it can hardly be seen.",
+  "real.i22": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i22.why": "Whoever is calm does not lie under the bed and hold on to a cat.",
+  "real.i23": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i23.why": "What matters, that the bucket is empty, he keeps to himself.",
+  "real.i24": "What most likely happened? Go by the facts that slip out. Tap one. Then tap the check mark.",
+  "real.i24.why": "Friends do not send nine pages through a lawyer.",
+  "way": "Compare the narrator with what is shown: how does the account mislead? Tap one. Then tap the check mark.",
+  "way.w1": "There were four ahead of her, so the event itself is told wrongly.",
+  "way.f": "It tells an event wrongly.",
+  "way.w2": "It came, and it was opened. His sentence is false.",
+  "way.w3": "Three jackets are wet, so there were three on board.",
+  "way.w4": "At nine he was on his way to the movies.",
+  "way.w5": "A door that is missing cannot be slammed.",
+  "way.w6": "Pages that hang together cannot have been read.",
+  "way.w7": "Somebody had been there before them.",
+  "way.w8": "Each of the five paid for him- or herself.",
+  "way.w9": "There was no bite at all.",
+  "way.w10": "Ten are missing, and only he was there.",
+  "way.w11": "They did laugh. The reason is another one.",
+  "way.j": "The event is right, but not what it is said to mean.",
+  "way.w12": "The umbrella is a fact. It was meant kindly.",
+  "way.w13": "It is true that no letter came, but not for the reason that he gives.",
+  "way.w14": "He does sit in front. It is no honor.",
+  "way.w15": "It is true that he did not say hello. He had not heard.",
+  "way.w16": "The letters do come, but they want money.",
+  "way.w17": "The nuts are there. They are meant for the crow.",
+  "way.w18": "She did get the watch, but because she had repaired it.",
+  "way.w19": "There were flags, but not because of him.",
+  "way.w20": "The seat did stay empty. It was the smell.",
+  "way.w21": "The vase is broken, as he says. What he does not mention is the ball.",
+  "way.l": "It is all true, but something important is left out.",
+  "way.w22": "It is true that he gave it back. He says nothing about the wheel.",
+  "way.w23": "Third is right. He does not say that nobody was behind him.",
+  "way.w24": "The five minutes are right. The bus is missing in his sentence.",
+  "way.w25": "What he says is true. That it was that very day he told nobody.",
+  "way.w26": "The hour is right. The tent goes unmentioned.",
+  "way.w27": "He did apologize. She adds what came after it.",
+  "way.w28": "All who sat the exam passed. He is silent about the five.",
+  "way.w29": "He did hand it in. He does not say what had been in it.",
+  "way.w30": "The handshake is true, and so are the other hundred and ninety-nine, which he does not mention."
+ }
+}

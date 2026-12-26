@@ -1,0 +1,174 @@
+{
+ "title": "Watercolor: water control and lifting",
+ "intro": "You are learning to read how wet the paper and brush are. You also learn to take color away when you need to.",
+ "errors": {
+  "forgets-the-paper": {
+   "means": "You may be looking at the brush only, because it is in your hand.",
+   "next": "Check the paper beside the picture: does it shine, is it cool or is it dry?"
+  },
+  "forgets-the-brush": {
+   "means": "You may be looking at the paper only, since its shine is easy to see.",
+   "next": "Dab the brush on a cloth and look how large the wet spot is."
+  },
+  "too-early-too-late": {
+   "means": "You may be working while the paint is half dry, which is when one wants to mend.",
+   "next": "Work while it shines, or wait until it is dry all through."
+  },
+  "scrubs": {
+   "means": "You may be rubbing hard to get color off, as you would with a pencil and an eraser.",
+   "next": "Wet it, wait, then dab."
+  },
+  "expects-white": {
+   "means": "You may expect pure white after lifting, as an eraser gives with pencil.",
+   "next": "Compare it with bare paper."
+  }
+ },
+ "tasks": {
+  "spread-stay-or-bloom": {
+   "title": "Spread, stay or bloom?",
+   "about": "This checks that you can predict what color does from paper and brush."
+  },
+  "what-next": {
+   "title": "What next?",
+   "about": "This checks that you can choose a calm next step and judge a lifting test."
+  },
+  "how-much-comes-off": {
+   "title": "How much comes off?",
+   "materials": "{m}; card or thick paper, clean water, brush, paper towel, a five-step gray or color strip you make first",
+   "setup": "You test {m}.",
+   "say": "1. First, {h}.\n2. Leave stripe 1.\n3. Wet stripe 2, count to 5, dab once with a clean corner. With pencil, dab once with the eraser.\n4. Wet stripe 3, count to 30, dab three times with clean corners. With pencil, three dabs.\n5. Number each using your strip.\n6. Table name, before, after 5, after 30.\n7. Which gives most away? Compare bare paper.\n8. Keep the chart.",
+   "watch": [
+    {
+     "see": "If all numbers are the same:",
+     "means": "The wait was too short, or the paint holds on.",
+     "next": "Wait a full minute, then dab."
+    },
+    {
+     "see": "If the paper gets rough:",
+     "means": "You rubbed it.",
+     "next": "Press and lift without sliding."
+    },
+    {
+     "see": "If the light place has a dark rim:",
+     "means": "Water carried color to the edge.",
+     "next": "Dab from the outside to the middle."
+    },
+    {
+     "see": "If your result differs from a book:",
+     "means": "Paint and paper differ.",
+     "next": "Trust your own chart for your own box."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner."
+  },
+  "lift-use-or-leave": {
+   "title": "Lift, use or leave",
+   "materials": "a scrap with a wash that went wrong, or one with two slips made on purpose; brush, water, paper towel; without paint, a pencil scene",
+   "setup": "Two slips: {a}; {b}.",
+   "say": "1. For each, ask: wet, half dry or dry? Do you need light under it? Could it become something?\n2. Write lift, use or leave, with a reason. Without paint, stop here.\n3. To lift, wet, wait, dab until the color stops changing.\n4. To use it, draw round it into a bird, bush or stone.\n5. To leave it, cover it. Is it missed?\n6. Dry, then look from five steps.\n7. Can a partner, or you tomorrow, find the slips?",
+   "watch": [
+    {
+     "see": "If you lift everything:",
+     "means": "Then the paper suffers in many places.",
+     "next": "Leave the slip that lies far from the main thing."
+    },
+    {
+     "see": "If you wait too short a time:",
+     "means": "Half dry is the worst moment.",
+     "next": "Put the sheet away and do something else."
+    },
+    {
+     "see": "If the bird looks like a slip with a beak:",
+     "means": "The shape of the slip decided too much.",
+     "next": "Add a second bird without a slip."
+    },
+    {
+     "see": "If the slip cannot be found any more:",
+     "means": "That is good, or you have forgotten the place.",
+     "next": "Look at your note."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner."
+  }
+ },
+ "lines": {
+  "what": "Look at paper and brush. What happens to the color? Tap one. Then tap the check mark.",
+  "what.s": "The paper shines with water, and the color swims out into it.",
+  "what.c": "The paper is dry, so the paint stops where the brush stopped.",
+  "what.b": "More water comes into paint that is half dry, and pushes it aside.",
+  "what.w1": "Shine all over means water all over, so the blue swims.",
+  "what.w2": "At once means that the water is still there.",
+  "what.w3": "Both are wet, so they run into one another.",
+  "what.w4": "The sheet is full of water, and the ink runs.",
+  "what.w5": "Ten seconds are not enough for drying.",
+  "what.w6": "It can wander only in water.",
+  "what.w7": "Glistening paper lets the dots grow soft.",
+  "what.w8": "Cloud and sky are equally wet and join softly.",
+  "what.w9": "Only the wet half matters, since the stroke lies there.",
+  "what.w10": "Wet paper and strong paint: it spreads, and without much extra water no bloom forms.",
+  "what.w11": "A loaded brush does not matter here: the paper is dry.",
+  "what.w12": "One night is long enough to dry.",
+  "what.w13": "Dry on dry gives the sharpest lines.",
+  "what.w14": "Not cool means dry.",
+  "what.w15": "The gray has set, and the red stays on top.",
+  "what.w16": "There is no water where the stroke lies.",
+  "what.w17": "It stays where it fell.",
+  "what.w18": "An hour in the sun has dried it.",
+  "what.w19": "The blades can be wet. The paper between them is dry.",
+  "what.w20": "Dry paint and dry paper keep the border.",
+  "what.w21": "The drop is much wetter than the damp paint.",
+  "what.w22": "Dull and cool means half dry, the riskiest moment.",
+  "what.w23": "The puddle brings new water into damp paint.",
+  "what.w24": "The water on the fingers is enough.",
+  "what.w25": "Some painters use blooms on purpose.",
+  "what.w26": "Water creeps into the drier part and carries color to a rim.",
+  "what.w27": "The watery one flows into the damp one.",
+  "what.w28": "Every raindrop pushes the damp color aside.",
+  "what.w29": "Too late for wet, too early for dry.",
+  "what.w30": "Bloom, backrun and cauliflower are names for the same thing.",
+  "next.i1": "What do you do? Tap one. Then tap the check mark.",
+  "next.i1.why": "A brush less wet than the paper drinks the drop.",
+  "next.i2": "What is the calmest choice? Tap one. Then tap the check mark.",
+  "next.i2.why": "Half dry is the worst time. Later you can add a layer or lift.",
+  "next.i3": "Which steps lift best? Tap one. Then tap the check mark.",
+  "next.i3.why": "Water loosens the paint, the cloth takes it up.",
+  "next.i4": "What do you do? Tap one. Then tap the check mark.",
+  "next.i4.why": "The numbers no longer fall. More rubbing only roughens the paper.",
+  "next.i5": "Which one stains more? Tap one. Then tap the check mark.",
+  "next.i5.why": "6 is left of the red and only 2 of the blue.",
+  "next.i6": "Can you say that blue lifts better? Tap one. Then tap the check mark.",
+  "next.i6.why": "For a fair test only the color may differ.",
+  "next.i7": "What do you do first? Tap one. Then tap the check mark.",
+  "next.i7.why": "A brush with less water brings color without a flood.",
+  "next.i8": "Why? Tap one. Then tap the check mark.",
+  "next.i8.why": "Water goes from the wetter to the drier place, here into the brush.",
+  "next.i9": "When do you paint the mast? Tap one. Then tap the check mark.",
+  "next.i9.why": "Without shine it can still be damp inside. The back of a finger feels that.",
+  "next.i10": "Which idea uses it? Tap one. Then tap the check mark.",
+  "next.i10.why": "A dry bloom stays as it is, but it can become part of the picture.",
+  "next.i11": "What went wrong? Tap one. Then tap the check mark.",
+  "next.i11.why": "What the cloth took up, it can print back.",
+  "next.i12": "What do you do? Tap one. Then tap the check mark.",
+  "next.i12.why": "The skin of the paper is hurt. More rubbing makes a hole.",
+  "next.i13": "What does this tell? Tap one. Then tap the check mark.",
+  "next.i13.why": "Other paper and weather give other times. The state counts, not the clock.",
+  "next.i14": "What do you go by? Tap one. Then tap the check mark.",
+  "next.i14.why": "Drying depends on paper, water, air and warmth.",
+  "next.i15": "Which tool makes the cloud? Tap one. Then tap the check mark.",
+  "next.i15.why": "Dabbing takes the wet blue away and leaves light, soft shapes.",
+  "next.i16": "What is fair? Tap one. Then tap the check mark.",
+  "next.i16.why": "Some color stays in the paper. White has to be left free from the start.",
+  "next.i17": "What do you do now? Tap one. Then tap the check mark.",
+  "next.i17.why": "If it ran back into damp paint, a bloom would grow.",
+  "next.i18": "What made the difference? Tap one. Then tap the check mark.",
+  "next.i18.why": "The paper was alike. Only the brush brought more water.",
+  "next.i19": "Which way fits? Tap one. Then tap the check mark.",
+  "next.i19.why": "The mask keeps the sides safe while the cloth takes the gray.",
+  "next.i20": "What can you study with a marker line? Tap one. Then tap the check mark.",
+  "next.i20.why": "Washable ink runs in water just as wet paint does.",
+  "next.i21": "What helped? Tap one. Then tap the check mark.",
+  "next.i21.why": "Water needs a moment to loosen the paint.",
+  "next.i22": "What do you change? Tap one. Then tap the check mark.",
+  "next.i22.why": "Mixed-up cups are common. The jar is no drinking cup."
+ }
+}

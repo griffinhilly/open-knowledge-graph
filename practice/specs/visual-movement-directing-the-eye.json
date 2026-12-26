@@ -1,0 +1,791 @@
+{
+ "topic": "visual-movement-directing-the-eye",
+ "learner": "self",
+ "understand": {
+  "cue": "a cue is a thing in the picture that makes one direction or place more likely: an arrow, a glance, a pointing arm, a line, a row of things, sizes in steps, one thing unlike the rest",
+  "two": "pointing cues have a direction (arrow, glance, line); standing-out cues mark a place (large, bright, alone)",
+  "odds": "cues change the odds; they do not force anybody: people found the main places in paintings, but in different orders",
+  "glance": "in one test, viewers of a banner looked at a product far more often when the face in it looked that way; how long they looked did not change clearly",
+  "clash": "two cues that point different ways weaken each other; the fix is to turn or remove one",
+  "sense": "a direction shown only by color or position is lost to some readers; say it in words as well"
+ },
+ "can": {
+  "cue": {
+   "claim": "recognize",
+   "does": "tells cues that point from cues that stand out"
+  },
+  "lead": {
+   "claim": "explain",
+   "does": "reads cues, mends a clash and reads what tests found"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "leads to one target with three different cues and tests which one works"
+  },
+  "face": {
+   "claim": "transfer",
+   "does": "tests whether a glance changes where people look"
+  }
+ },
+ "errors": {
+  "misses-the-pointer": {
+   "looks": "does not see what gives the direction",
+   "suggests": "may look only for drawn lines",
+   "next": "ask: which thing here has a front and a back?"
+  },
+  "follows-the-wrong-end": {
+   "looks": "takes the wrong end of a direction",
+   "suggests": "lines have no front; glances and arrows do",
+   "next": "where is the tip, the hand, the eye?"
+  },
+  "place-for-direction": {
+   "looks": "mixes standing out with pointing",
+   "suggests": "both catch attention",
+   "next": "cover it: does anything still tell you which way?"
+  },
+  "cue-as-command": {
+   "looks": "thinks that everybody must follow the cue",
+   "suggests": "books often say “the eye follows”",
+   "next": "say how many of ten, not everybody"
+  },
+  "more-than-the-test": {
+   "looks": "reads more from a test than it measured",
+   "suggests": "looked at and liked are easily mixed",
+   "next": "what exactly was counted?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pointing-or-standing-out",
+   "can": "cue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cue",
+    "groups": {
+     "p": "it points somewhere",
+     "o": "it stands out where it is",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "A hand with a stretched finger.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "All heads in the crowd turn to the left.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "Footprints cross the snow toward a hut.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "An arrow painted on the road.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "A dog stares at the closed door.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "Seven stones in a line that ends at a well.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "A beam from a lighthouse sweeps to a ship.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "A road runs from the front of the photo to a tower.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "Geese fly in the shape of a V.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "Circles shrink step by step toward the corner.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "A child leans over to see into the box.",
+      "g": "p",
+      "e": {
+       "o": "place-for-direction",
+       "n": "misses-the-pointer"
+      }
+     },
+     {
+      "t": "One red door in a gray street.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "The only large word on the page.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "A black dot in the middle of a white sheet.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "One lit window in a dark house.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "A round button among square ones.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "The tallest bar of a chart.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "One sharp face in a blurred crowd.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "A yellow coat in the snow.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "A single tree on an empty plain.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "One word in bold type.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "The one open umbrella in a row of closed ones.",
+      "g": "o",
+      "e": {
+       "p": "place-for-direction",
+       "n": "place-for-direction"
+      }
+     },
+     {
+      "t": "The fourth of twenty equal tiles.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "A gray stone among gray stones.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "One of fifty equal windows.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "A letter e in the middle of a paragraph.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "A leaf on a full, green tree.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "The third brick from the left in a brick wall.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "One of many dots spread evenly over cloth.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "A gray cloud in an all-gray sky.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "One grain in a picture of sand.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     },
+     {
+      "t": "A blade of grass in a lawn.",
+      "g": "n",
+      "e": {
+       "p": "place-for-direction",
+       "o": "place-for-direction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-cue-lead",
+   "can": "lead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lead",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo stands on the left half of a page. The woman in it looks to the left, off the page. The text is on the right.",
+      "a": "mirror her or put her right of the text",
+      "no": {
+       "print the whole photo in stronger colors": "place-for-direction",
+       "make the photo twice as large": "place-for-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An arrow lies between a ticket desk and a café. Its tip is at the café.",
+      "a": "to the café",
+      "no": {
+       "to the ticket desk": "follows-the-wrong-end",
+       "both ways": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A straight line joins a cup and a clock. Nothing else is there.",
+      "a": "neither: a plain line has no front",
+      "no": {
+       "the clock: lines go to the right": "follows-the-wrong-end",
+       "the cup: lines go to the left": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In a test, faces in a banner looked toward or away from a perfume bottle. When they looked toward it, the odds that a viewer looked at the bottle were about four times as high.",
+      "a": "The glance raised the odds.",
+      "no": {
+       "All of the viewers followed the glance.": "cue-as-command",
+       "The bottle was bought more often.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In a test, more people looked at a bottle when the face in the ad looked toward it. The time they spent on the bottle did not clearly differ.",
+      "a": "More looked, not clearly longer.",
+      "no": {
+       "People looked for four times as long.": "more-than-the-test",
+       "The glance had no effect whatever.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a test, a face that looked at the viewer held the looks on the face itself.",
+      "a": "one that looks toward the text",
+      "no": {
+       "one that looks straight at the reader": "place-for-direction",
+       "one with closed eyes": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sign: “Press the green button.” Both buttons have the same shape. Some readers cannot tell red from green.",
+      "a": "a word on the button",
+      "no": {
+       "a brighter green": "place-for-direction",
+       "a larger sign": "place-for-direction"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An arrow points left to the exit. A man in the photo above points right.",
+      "a": "Two pointers disagree.",
+      "no": {
+       "The arrow is too thin.": "misses-the-pointer",
+       "There is no pointer.": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "65 people looked at paintings while a camera followed their eyes. They found the main places, but the order varied.",
+      "a": "Every viewer takes the painter’s path.",
+      "no": {
+       "Large, clear things were found by most.": "more-than-the-test",
+       "Two viewers may take different routes.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ten equal boats sail to the right; one is turned to the left.",
+      "a": "It differs from the rest.",
+      "no": {
+       "It is larger than the others.": "place-for-direction",
+       "Left is a stronger direction.": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Circles in a row: 1, 2, 4 and 8 centimeters across, from left to right. A word can stand at one end.",
+      "a": "the right end",
+      "no": {
+       "the left end": "follows-the-wrong-end",
+       "the middle": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A poster for a lost cat: a big red frame around the phone number, and a drawn hand that points to the cat.",
+      "a": "the red frame",
+      "no": {
+       "the drawn hand": "place-for-direction",
+       "both of them": "place-for-direction"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The eye must follow a road in a photo.” You ask 12 friends to put a finger where they looked first. 5 point at the road, 7 at a cow.",
+      "a": "change “must” to “may”",
+      "no": {
+       "keep it: 5 did follow": "cue-as-command",
+       "ask only the 5 again": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An arrow is painted on a glass door. For people inside it points to the right. Somebody stands outside and sees it through the glass.",
+      "a": "to the left",
+      "no": {
+       "to the right": "follows-the-wrong-end",
+       "straight on": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The page says: “See the box on the right.” On a phone the box is below the text.",
+      "a": "“See the box ‘Prices’.”",
+      "no": {
+       "“See the box over there.”": "misses-the-pointer",
+       "“See the blue box.”": "place-for-direction"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A runner is drawn at the right edge, running to the right. There is no room in front of the runner.",
+      "a": "out of the picture",
+      "no": {
+       "into the picture": "follows-the-wrong-end",
+       "to the left edge": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Four equal photos: the people look up, down, left and right.",
+      "a": "none",
+      "no": {
+       "to the right": "follows-the-wrong-end",
+       "upward": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A teacher says: “Everybody reads a picture from left to right.” An Arabic reader starts text at the right.",
+      "a": "Habits of reading differ.",
+      "no": {
+       "Then Arabic readers are wrong.": "cue-as-command",
+       "Pictures have only one start.": "cue-as-command"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A stop sign is small and pale; beside it blinks a large ad.",
+      "a": "the ad; so the sign must change",
+      "no": {
+       "the sign; red always wins out in the end": "place-for-direction",
+       "neither; both are signs": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A study counted where people looked. An ad agency writes: “Proved: people love our banner.”",
+      "a": "Looking is not loving.",
+      "no": {
+       "Nobody looked at the banner.": "more-than-the-test",
+       "Banners cannot be tested.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dots lie along a curve with small gaps. Then three dots are taken out in the middle.",
+      "a": "It is weaker at the wide gap.",
+      "no": {
+       "Nothing: dots never lead.": "misses-the-pointer",
+       "It turns the other way.": "follows-the-wrong-end"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A blind visitor uses a museum guide in words.",
+      "a": "“The stairs are ten steps to your left.”",
+      "no": {
+       "“Follow the big arrow painted on the wall.”": "misses-the-pointer",
+       "“You cannot miss the stairs.”": "cue-as-command"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mia adds a sixth arrow to her poster, because people still miss the date.",
+      "a": "take away what competes with it",
+      "no": {
+       "add a seventh arrow in another color": "place-for-direction",
+       "tell people to look more carefully": "cue-as-command"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One designer says that a picture leads the eye. Another says that eyes go where they please.",
+      "a": "Pictures make some places likelier.",
+      "no": {
+       "Pictures decide the whole order.": "cue-as-command",
+       "Pictures make no difference.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A boy in a drawing holds the string of a kite. His eyes are on his shoe.",
+      "a": "to his shoe",
+      "no": {
+       "to the kite": "follows-the-wrong-end",
+       "nowhere: a glance is no pointer": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On a map a thick ring is drawn around the name of one village.",
+      "a": "It makes the name stand out.",
+      "no": {
+       "It points the way to the next village.": "place-for-direction",
+       "It forces everybody to read the name.": "cue-as-command"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An arrow points to one of two stars. Of 20 people, 14 touched that star first.",
+      "a": "14 of 20 chose the star at the tip.",
+      "no": {
+       "Everybody follows an arrow.": "cue-as-command",
+       "14 of 20 liked that star better.": "more-than-the-test"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A drawn hand has a stretched finger. The wrist is on the left side.",
+      "a": "to the right",
+      "no": {
+       "to the left": "follows-the-wrong-end",
+       "to both sides": "misses-the-pointer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two words of the same size stand on a white wall. One is pale gray, the other black.",
+      "a": "the black one, by its contrast",
+      "no": {
+       "the gray one, for it is quieter": "place-for-direction",
+       "neither: they are equally large": "place-for-direction"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Four arrows point to one box. A fifth points away from it.",
+      "a": "turn or remove the fifth",
+      "no": {
+       "add three more arrows to the box": "cue-as-command",
+       "make all five arrows larger": "place-for-direction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-cues-one-target",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a door in a row of equal doors"
+     },
+     {
+      "g": "one house on a map without names"
+     },
+     {
+      "g": "one cup on a table full of cups"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "target: {g}",
+   "ask": "draw the scene three times, small, without words | one: a pointer (hand, arrow, glance) | two: a row or line that ends there | three: the target differs from its neighbors, without color | show each to a partner for three seconds and ask: Which one was meant? | alone: look again after a day, or turn the sheets upside down | count the hits; then write the message in words, for a phone call",
+   "watch": [
+    {
+     "see": "the partner names the pointing hand and not the target",
+     "means": "the hand itself stood out most",
+     "next": "make it smaller or paler, and the target clearer"
+    },
+    {
+     "see": "the row is read the other way",
+     "means": "a row has no front",
+     "next": "let the things grow, or put a figure at the start"
+    },
+    {
+     "see": "all three work",
+     "means": "then remove from each what is not needed",
+     "next": "how little is enough?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-the-face",
+   "can": "face",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a simple head in profile that looks left",
+      "q": "the same head, looking right"
+     },
+     {
+      "p": "a hand that points up",
+      "q": "the same hand, pointing down"
+     },
+     {
+      "p": "a car that drives to the left",
+      "q": "the same car, driving to the right"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "version A: {p} | version B: {q}",
+   "ask": "draw the thing in the middle of a small sheet and one small star at each side (or above and below) | make version B with the thing turned, and the stars in the same places | ask people: Put a finger on the star you see first; show each person only one version | write a tally for A and one for B | did turning change the numbers? how many did not follow? | write a sentence with numbers in it",
+   "watch": [
+    {
+     "see": "almost all follow",
+     "means": "a strong cue in a very empty picture",
+     "next": "add ten other things to the sheet and test again"
+    },
+    {
+     "see": "half follow and half do not",
+     "means": "with two stars, that is what chance would give",
+     "next": "ask more people before you decide"
+    },
+    {
+     "see": "you asked the same person twice",
+     "means": "the second time the person knows what it is about",
+     "next": "count only the first answer"
+    }
+   ],
+   "safety": "ask people you know; no names on the tally sheet"
+  }
+ ],
+ "left_out": {
+  "the order over a whole page": "visual-path-and-compositional-flow-direction",
+  "reading order and faults in a layout": "gesture-and-visual-flow",
+  "lines among themselves": "movement-through-line-direction-coordination"
+ },
+ "sources": [
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://www.mdpi.com/1995-8692/13/2/19",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00166/full",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00881/full",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+ ],
+ "lines": {
+  "cue": "what does the thing do in the picture?",
+  "cue.p": "It has a front, or it leads along a way, so it gives a direction.",
+  "cue.o": "It differs from what is around it; that marks its own place and gives no direction.",
+  "cue.n": "It is like all its neighbors and has no front.",
+  "lead.i1": "Which change makes her glance point to the text?",
+  "lead.i1.why": "A glance points where the eyes look; only turning it or changing sides brings the text there.",
+  "lead.i2": "Where does it send people?",
+  "lead.i2.why": "The tip is the front.",
+  "lead.i3": "Which of the two does the line point at?",
+  "lead.i3.why": "It links the two; to point, it needs a tip, or something that makes one end the start.",
+  "lead.i4": "What does this show?",
+  "lead.i4.why": "Odds are not certainty, and this number is about looking, not about buying.",
+  "lead.i5": "Which sentence fits?",
+  "lead.i5.why": "Whether somebody looked and for how long are two different counts.",
+  "lead.i6": "You want readers to get to the text. Which face helps more?",
+  "lead.i6.why": "The face that looked away sent more looks to the text than the one that looked out.",
+  "lead.i7": "What must be added?",
+  "lead.i7.why": "A word works without color; brighter green is still a color.",
+  "lead.i8": "What is the problem?",
+  "lead.i8.why": "A viewer has to choose between them; turn or remove one.",
+  "lead.i9": "Which claim goes too far?",
+  "lead.i9.why": "The order was often not the planned one; the other two sentences fit the result.",
+  "lead.i10": "What makes that one boat noticeable?",
+  "lead.i10.why": "It is the only one of its kind; one boat to the right among ten to the left would do the same.",
+  "lead.i11": "Where does the row build up to?",
+  "lead.i11.why": "The steps grow to the right, so the row builds up there. Whether viewers look there first has to be tested.",
+  "lead.i12": "Which cue marks its place without pointing?",
+  "lead.i12.why": "The frame makes the number stand out; the hand has a direction.",
+  "lead.i13": "What do you do with the sentence?",
+  "lead.i13.why": "Seven people did otherwise, so it is no must.",
+  "lead.i14": "Which way does the arrow point for the person outside?",
+  "lead.i14.why": "Seen from behind, left and right change places.",
+  "lead.i15": "What is the better wording?",
+  "lead.i15.why": "A name works on any screen, and also for someone who listens to the page.",
+  "lead.i16": "What does the direction of the runner point to?",
+  "lead.i16.why": "The runner faces the near edge. It can be wanted: somebody leaves.",
+  "lead.i17": "Which common direction do the glances give?",
+  "lead.i17.why": "They cancel out; no direction occurs more than once.",
+  "lead.i18": "What is the best reply?",
+  "lead.i18.why": "Where a language runs from right to left, scanning of web pages was found mirrored as well.",
+  "lead.i19": "What stands out more, and what follows?",
+  "lead.i19.why": "Standing out depends on the neighbors; a pale sign next to something large and blinking loses.",
+  "lead.i20": "What is the mistake?",
+  "lead.i20.why": "The count is about eyes; liking has to be asked for.",
+  "lead.i21": "What happens to the lead along the curve?",
+  "lead.i21.why": "Close, even gaps let us join the dots; a wide gap breaks the chain.",
+  "lead.i22": "Which sentence replaces the painted arrow best?",
+  "lead.i22.why": "It gives direction and distance without needing eyes.",
+  "lead.i23": "What should she try first?",
+  "lead.i23.why": "Many pointers stand in one another’s way; with less around it, the date stands out.",
+  "lead.i24": "Which sentence do the tests support?",
+  "lead.i24.why": "Viewers found the main places more than chance would have it, but the order differed.",
+  "lead.i25": "Where does his glance point?",
+  "lead.i25.why": "A glance points where the eyes look, not where the hand is.",
+  "lead.i26": "What does the ring do?",
+  "lead.i26.why": "A ring has no front. It marks its place and gives no direction.",
+  "lead.i27": "Which sentence keeps to the test?",
+  "lead.i27.why": "The first touch was counted, and six people did otherwise. Nobody was asked about liking.",
+  "lead.i28": "Which way does it point?",
+  "lead.i28.why": "The fingertip is the front, and it lies on the side away from the wrist.",
+  "lead.i29": "Which one stands out more?",
+  "lead.i29.why": "Black differs much more from the white around it than pale gray does.",
+  "lead.i30": "What is the smallest repair?",
+  "lead.i30.why": "The fifth disagrees with the others. More or larger arrows leave that as it is."
+ }
+}

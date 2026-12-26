@@ -1,0 +1,806 @@
+{
+ "topic": "food-groups-and-macronutrients",
+ "learner": "self",
+ "understand": {
+  "two": "a food group is a shelf of foods; a nutrient is a part inside a food",
+  "three": "carbohydrate: energy at hand, with fiber from plants; protein: building and repair; fat: energy in store, wrapping of cells, carrier of some vitamins",
+  "mix": "nearly every food is a mixture",
+  "micro": "vitamins and minerals: tiny amounts, big jobs",
+  "all": "the body needs all three; none is a hero or a villain",
+  "no": "no counting, no sums, no leaving out of meals; if you often worry about food or your body, tell a grown-up you trust; a doctor, school nurse or counselor can help; it is nobody’s fault"
+ },
+ "can": {
+  "mostly": {
+   "claim": "recognize",
+   "does": "tells which of the three makes up most of a food, water aside"
+  },
+  "inside": {
+   "claim": "explain",
+   "does": "explains jobs of the three and keeps groups and nutrients apart"
+  },
+  "lists": {
+   "claim": "produce",
+   "does": "sorts one dish in two ways: by groups and by nutrients"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers an advertising line with a job of the body"
+  }
+ },
+ "errors": {
+  "group-for-nutrient": {
+   "looks": "mixes up food groups and nutrients",
+   "suggests": "both are lists of three to five words",
+   "next": "a group is a shelf of foods, a nutrient is a part inside a food"
+  },
+  "one-food-one-nutrient": {
+   "looks": "thinks a food holds only one of the three",
+   "suggests": "we call bread a carb",
+   "next": "ask: what else is in it?"
+  },
+  "wrong-job": {
+   "looks": "gives one nutrient the job of another",
+   "suggests": "all three can give energy",
+   "next": "say: energy at hand, building, storing and wrapping"
+  },
+  "good-food-bad-food": {
+   "looks": "turns a nutrient into a hero or a villain",
+   "suggests": "ads live from it",
+   "next": "say its job, not its grade"
+  },
+  "sum-instead-of-sense": {
+   "looks": "wants to solve it by counting",
+   "suggests": "numbers look exact",
+   "next": "ask: what does the body do with it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mostly-what",
+   "can": "mostly",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mos",
+    "groups": {
+     "c": "carbohydrate",
+     "p": "protein",
+     "f": "fat"
+    },
+    "items": [
+     {
+      "t": "rice",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "corn tortillas",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "bananas",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "honey",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "potatoes",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "oats",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "plantain",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "dates",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "cassava",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "noodles",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "chicken breast",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "egg white",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "cod",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "shrimp",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "canned tuna in water",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "lean goat meat",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "crab",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "seitan: washed wheat dough",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "venison",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "olive oil",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "butter",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "avocado",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "walnuts",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "coconut cream",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "ghee",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "sesame paste",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "cream",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "macadamia nuts",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "millet",
+      "g": "c",
+      "e": {
+       "p": "wrong-job",
+       "f": "wrong-job"
+      }
+     },
+     {
+      "t": "pecans",
+      "g": "f",
+      "e": {
+       "c": "wrong-job",
+       "p": "wrong-job"
+      }
+     },
+     {
+      "t": "turkey breast",
+      "g": "p",
+      "e": {
+       "c": "wrong-job",
+       "f": "wrong-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "inside-the-food",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ins",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Bread is a carb.”",
+      "a": "bread is starch with some protein",
+      "no": {
+       "bread is a carbohydrate and nothing else": "one-food-one-nutrient",
+       "bread is a food group all of its own": "group-for-nutrient"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Protein” is a nutrient. “Protein foods” is a group.",
+      "a": "a part inside food; a shelf of foods",
+      "no": {
+       "there is none, both of the words mean meat": "group-for-nutrient",
+       "one of them is good, the other one is not": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lentils.",
+      "a": "starch, fiber and protein",
+      "no": {
+       "only protein": "one-food-one-nutrient",
+       "only fat, like all seeds": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A runner starts. Which store is quickly at hand?",
+      "a": "carbohydrate stored in muscles",
+      "no": {
+       "protein of the skin and hair": "wrong-job",
+       "vitamins out of the water": "wrong-job"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Asleep, sitting, walking slowly.",
+      "a": "fat",
+      "no": {
+       "vitamin C": "wrong-job",
+       "salt": "wrong-job"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cut in the skin heals.",
+      "a": "protein",
+      "no": {
+       "sugar": "wrong-job",
+       "water alone": "wrong-job"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Carrots with a little oil or butter.",
+      "a": "some vitamins dissolve in it",
+      "no": {
+       "it makes carrots into protein": "wrong-job",
+       "it takes the color out": "wrong-job"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Fat is the enemy.”",
+      "a": "the skin around each cell, and some vitamins",
+      "no": {
+       "nothing, it is only extra": "good-food-bad-food",
+       "only the taste of chips": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“More protein, more muscle.” A powder costs $50.",
+      "a": "muscles grow by moving and rest",
+      "no": {
+       "that powder works even in your bed": "good-food-bad-food",
+       "that $50 is a low price for muscle": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Milk.",
+      "a": "all three",
+      "no": {
+       "only fat": "one-food-one-nutrient",
+       "only protein": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Oil is a macronutrient. True?",
+      "a": "oil is a food that is nearly all fat",
+      "no": {
+       "oil is a food group": "group-for-nutrient",
+       "oil is mostly protein": "wrong-job"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Vitamins and minerals are called micro.",
+      "a": "tiny amounts are enough",
+      "no": {
+       "they matter little": "good-food-bad-food",
+       "they are only in small foods": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fiber is a carbohydrate the body hardly breaks down.",
+      "a": "it keeps the gut moving",
+      "no": {
+       "nothing, so it is waste": "good-food-bad-food",
+       "it builds muscles overnight": "wrong-job"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A video says: “Never eat carbs again.” A friend wants to believe it.",
+      "a": "the brain runs mostly on them",
+      "no": {
+       "many likes, so it is true": "good-food-bad-food",
+       "count them first": "sum-instead-of-sense"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two lists: A “grains, fruit, vegetables …”, B “fat, protein, carbohydrate”.",
+      "a": "B",
+      "no": {
+       "A": "group-for-nutrient",
+       "both of them": "group-for-nutrient"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Cheese stands with the milk foods.",
+      "a": "fat and protein",
+      "no": {
+       "starch and fiber": "wrong-job",
+       "only water and some salt": "wrong-job"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tofu, chicken and black beans stand in one group.",
+      "a": "no, beans bring starch too",
+      "no": {
+       "yes, one group means one content": "group-for-nutrient",
+       "yes, all are nothing but protein": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Peanuts belong to the protein foods.",
+      "a": "fat",
+      "no": {
+       "starch": "wrong-job",
+       "sugar": "wrong-job"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Broccoli: little of all three.",
+      "a": "no: vitamins, fiber, water",
+      "no": {
+       "yes, it holds nothing the body needs": "good-food-bad-food",
+       "yes, unless cheese is on top of it": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Sugar gives you energy, so candy before a test helps.”",
+      "a": "a real meal carries you longer",
+      "no": {
+       "candy makes people clever": "good-food-bad-food",
+       "only fat works for the brain": "wrong-job"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A label shows many numbers. Mia feels sick with worry when she reads it.",
+      "a": "put it away, tell someone she trusts",
+      "no": {
+       "add up all the numbers of the whole day": "sum-instead-of-sense",
+       "read more labels until she is used to it": "sum-instead-of-sense"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A strong man in an ad: “I live on steak only.”",
+      "a": "what is missing in steak",
+      "no": {
+       "that steak is all a body needs": "good-food-bad-food",
+       "that rice makes people weak": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Fat, protein, carbohydrate.",
+      "a": "all three",
+      "no": {
+       "only carbohydrate": "wrong-job",
+       "only fat": "wrong-job"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Corn, beans and squash grew together in many Native American fields.",
+      "a": "each brings what the others lack",
+      "no": {
+       "they have the same color": "group-for-nutrient",
+       "they are all alike inside": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Eggs stand with the protein foods.",
+      "a": "a good deal of fat, mostly in the yolk",
+      "no": {
+       "nothing else; an egg is pure protein": "one-food-one-nutrient",
+       "a lot of starch": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Butter is made from milk. Yet it does not stand with the milk foods in US lists.",
+      "a": "it is nearly all fat, with little calcium",
+      "no": {
+       "it is yellow, and milk is white": "group-for-nutrient",
+       "it is a bad food, so it has no place there": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Starch and sugar are two quite different things.”",
+      "a": "both are carbohydrates",
+      "no": {
+       "both are fats that the body stores": "wrong-job",
+       "nothing at all": "one-food-one-nutrient"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone asks: “Which of the three is the best one?”",
+      "a": "each has its own work in the body",
+      "no": {
+       "protein, for only muscles matter": "good-food-bad-food",
+       "fat, for it is the biggest store of all": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Water has no carbohydrate, no protein and no fat.",
+      "a": "yes, every day",
+      "no": {
+       "no, it gives no energy at all": "wrong-job",
+       "only in sport": "wrong-job"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An ad says: “Our crackers have no fat!” They are made of flour and sugar.",
+      "a": "carbohydrate",
+      "no": {
+       "protein, since the fat is gone": "one-food-one-nutrient",
+       "nothing, for fat was all there was": "good-food-bad-food"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lists",
+   "can": "lists",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "bean chili with cornbread and cheese",
+      "key": "groups: vegetables, protein foods, grains, milk foods; carbohydrate from corn and beans, protein from beans and cheese, fat from cheese"
+     },
+     {
+      "dish": "sushi with salmon and avocado",
+      "key": "groups: grains, protein foods, vegetables; carbohydrate from rice, protein and fat from salmon, fat from avocado"
+     },
+     {
+      "dish": "peanut stew with sweet potato and greens",
+      "key": "groups: protein foods, vegetables; carbohydrate from sweet potato, fat and protein from peanuts, fiber from greens"
+     },
+     {
+      "dish": "yogurt with oats, dates and walnuts",
+      "key": "groups: milk foods, grains, fruit, protein foods; carbohydrate from oats and dates, protein from yogurt, fat from walnuts"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish}",
+   "ask": "draw the dish in the middle | on the left write its food groups | on the right write carbohydrate, protein, fat, and draw a line from each to the things that bring it | which thing has two lines? | no amounts, no numbers | compare: {key}",
+   "watch": [
+    {
+     "see": "If protein stands on the left",
+     "means": "The group is called protein foods.",
+     "next": "Write foods on the left, parts on the right."
+    },
+    {
+     "see": "If a thing has only one line",
+     "means": "Most foods hold more than one.",
+     "next": "Look again at beans, milk and nuts."
+    },
+    {
+     "see": "If your page has numbers on it",
+     "means": "They are not needed.",
+     "next": "Cross them out and draw lines."
+    },
+    {
+     "see": "If you can explain the two lists to a partner",
+     "means": "That is the whole lesson.",
+     "next": "Let the partner choose the next dish."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  },
+  {
+   "id": "check-the-claim",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "“Fat-free, so guilt-free!”",
+      "key": "fat has jobs: cells, vitamins, taste; and nobody is guilty for eating"
+     },
+     {
+      "claim": "“Carb-free bread for a clear mind!”",
+      "key": "the brain runs mostly on sugar from food; bread feeds much of the world"
+     },
+     {
+      "claim": "“Protein water: grow while you sit!”",
+      "key": "muscles grow by moving, food and rest"
+     },
+     {
+      "claim": "“One shake is a meal!”",
+      "key": "a shake has no crunch, no company and lacks much; meals are more than parts"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the ad says: {claim}",
+   "ask": "who earns money with it? | which of the three nutrients is made a hero or a villain? | write its real job in one sentence | write a new line that is true and still friendly | compare: {key}",
+   "watch": [
+    {
+     "see": "If your answer makes another nutrient the villain",
+     "means": "Then it is the same trick.",
+     "next": "Say what each one does."
+    },
+    {
+     "see": "If you named a job of the body",
+     "means": "Now the ad has to compete with facts.",
+     "next": "Read your line aloud."
+    },
+    {
+     "see": "If you wrote guilty, clean or bad",
+     "means": "These words sell and hurt.",
+     "next": "Swap them for what the food brings."
+    },
+    {
+     "see": "If an ad makes you want to leave out food",
+     "means": "It has done harm.",
+     "next": "Talk with a grown-up you trust."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  }
+ ],
+ "left_out": {
+  "energy per gram, sums of a meal, targets": "counting food can start or feed an eating disorder",
+  "gaining or losing weight": "not a topic for a lesson",
+  "groups one by one": "nutrition-food-groups-balance"
+ },
+ "lines": {
+  "mos": "leave the water aside; what is it mostly made of?",
+  "mos.c": "starch or sugar: energy that is quickly at hand; plants also bring fiber",
+  "mos.p": "what muscles, skin, blood and hair are built from",
+  "mos.f": "energy in store, wrapping for cells, and a carrier for some vitamins",
+  "mos.w1": "the starch is washed out; what stays is wheat protein",
+  "ins.i1": "what is more exact?",
+  "ins.i1.why": "wheat has protein too: gluten",
+  "ins.i2": "what is the difference?",
+  "ins.i2.why": "rice also holds some protein, yet it stands with the grains",
+  "ins.i3": "what do they bring?",
+  "ins.i3.why": "most foods are mixtures",
+  "ins.i4": "which one?",
+  "ins.i4.why": "muscles keep a store made from starch and sugar",
+  "ins.i5": "what gives a good part of the energy?",
+  "ins.i5.why": "fat is the big store, used all day long",
+  "ins.i6": "which nutrient does much of the building?",
+  "ins.i6.why": "new skin is built from protein; vitamins help",
+  "ins.i7": "why does the fat help?",
+  "ins.i7.why": "the orange in carrots, which becomes vitamin A, is taken up better with fat",
+  "ins.i8": "what would be missing without it?",
+  "ins.i8.why": "every cell in the body is wrapped in a thin skin of fat",
+  "ins.i9": "what is left out?",
+  "ins.i9.why": "most young people get enough from food; powders are not checked before sale in the US",
+  "ins.i10": "which of the three does it hold?",
+  "ins.i10.why": "sugar of milk, protein and fat",
+  "ins.i11": "what is exact?",
+  "ins.i11.why": "the nutrient is fat, the food is oil",
+  "ins.i12": "why?",
+  "ins.i12.why": "tiny amounts, big jobs",
+  "ins.i13": "what does it do then?",
+  "ins.i13.why": "beans, whole grains, fruit and vegetables bring it",
+  "ins.i14": "what can you tell the friend?",
+  "ins.i14.why": "the body makes sugar out of starch, and the brain lives on it; if food worries a friend for long, tell a grown-up",
+  "ins.i15": "which one lists nutrients?",
+  "ins.i15.why": "A names shelves of food",
+  "ins.i16": "what is it mostly inside?",
+  "ins.i16.why": "its group tells where it belongs, not all that is in it",
+  "ins.i17": "are they alike inside?",
+  "ins.i17.why": "that is why a mix within a group is good",
+  "ins.i18": "what is there even more of in them?",
+  "ins.i18.why": "groups are a rough help",
+  "ins.i19": "so is it useless?",
+  "ins.i19.why": "not every food has to give energy",
+  "ins.i20": "what is known?",
+  "ins.i20.why": "starch with fiber and protein is used up more slowly; candy is candy, not medicine",
+  "ins.i21": "what is a good idea?",
+  "ins.i21.why": "nobody needs these sums; worry about food is common, and there is help",
+  "ins.i22": "what does the picture not show?",
+  "ins.i22.why": "fiber and vitamin C are not in a steak",
+  "ins.i23": "which one can give energy?",
+  "ins.i23.why": "but protein is needed for building first",
+  "ins.i24": "why do they suit each other on the plate?",
+  "ins.i24.why": "corn starch, bean protein, squash with vitamins",
+  "ins.i25": "What else is in an egg?",
+  "ins.i25.why": "The white is mostly water and protein. The yolk brings fat and vitamins.",
+  "ins.i26": "What is the reason?",
+  "ins.i26.why": "The group is built around what milk brings, such as calcium. Butter stands beside the groups, with the fats.",
+  "ins.i27": "What do they share?",
+  "ins.i27.why": "Starch is a long chain of sugar, and the body takes it apart.",
+  "ins.i28": "What fits as an answer?",
+  "ins.i28.why": "Fuel, building and wrapping are different jobs. One cannot simply replace the others.",
+  "ins.i29": "Does the body need it?",
+  "ins.i29.why": "Not every need is about energy. Water moves things through the body and leaves as sweat.",
+  "ins.i30": "What are they mostly?",
+  "ins.i30.why": "Flour brings starch, and sugar is a carbohydrate too. The ad names only what is missing."
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002093.htm",
+  "https://policylab.chop.edu/node/22378",
+  "https://medlineplus.gov/ency/article/002404.htm",
+  "what foods are mostly made of, jobs of nutrients, corn-beans-squash: biology books and the page, from memory",
+  "powders not checked before sale: FDA rule on supplements, from memory"
+ ]
+}

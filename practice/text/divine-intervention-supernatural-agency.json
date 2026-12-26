@@ -1,0 +1,163 @@
+{
+ "title": "Gods in the story",
+ "intro": "You are learning what gods do in old poems. You will ask how large a god’s part is, why the god steps in and who is responsible.",
+ "errors": {
+  "picks-who-a": {
+   "means": "The god in this scene may do more than give advice.",
+   "next": "Ask: could the human say no?"
+  },
+  "picks-who-h": {
+   "means": "There may be no gift or lent strength here.",
+   "next": "Ask who does the deed in the end."
+  },
+  "picks-who-d": {
+   "means": "A human may have a hand in this after all.",
+   "next": "Say who is the subject of the sentence, the one who acts."
+  },
+  "picks-who-n": {
+   "means": "A god may be in it, perhaps in disguise.",
+   "next": "Look for a god’s name."
+  },
+  "picks-motive-b": {
+   "means": "The god may have another reason than liking or family.",
+   "next": "Ask what the person is to the god."
+  },
+  "picks-motive-o": {
+   "means": "Nobody may have done anything to this god.",
+   "next": "Look for something that came before."
+  },
+  "picks-motive-r": {
+   "means": "The god may care about this person, not about a rule.",
+   "next": "Look for an oath, fate or the right of guests."
+  }
+ },
+ "tasks": {
+  "who-does-it": {
+   "title": "Who does it?",
+   "about": "This checks that you can say how large a god’s part in a scene is."
+  },
+  "why-step-in": {
+   "title": "Why step in?",
+   "about": "This checks that you can tell why a god steps in."
+  },
+  "take-the-god-out": {
+   "title": "Take the god out",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene, after Homer:\n{s}",
+   "say": "Write the scene in 120 words without any god. Answer this inside the scene: “{q}” Then, under it, write what has become harder to believe and what has become more interesting. What was the god good for in the poem? Is the hero greater or smaller now?",
+   "watch": [
+    {
+     "see": "If you put chance in the god’s place:",
+     "means": "Chance is a small god.",
+     "next": "Let somebody decide something."
+    },
+    {
+     "see": "If the hero explains his feelings at length:",
+     "means": "In Homer the god made them visible.",
+     "next": "Find a movement that shows them."
+    },
+    {
+     "see": "If the scene falls apart without the god:",
+     "means": "That is a finding.",
+     "next": "Write which part the god was holding up."
+    }
+   ]
+  },
+  "who-is-to-blame": {
+   "title": "Who is to blame?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case, after Homer:\n{s}",
+   "say": "One side says: {a}\nThe other says: {b}\nGive each side one more reason from the story. How much of the blame belongs to the human, and how much to the god? Give a reason for your numbers. What would have to be different for you to change them?",
+   "watch": [
+    {
+     "see": "If you give a hundred to one side:",
+     "means": "Then the other side has no reason at all. That is possible.",
+     "next": "Test whether this is true."
+    },
+    {
+     "see": "If you say “there are no such gods”:",
+     "means": "In the poem there are.",
+     "next": "Judge inside the story first."
+    },
+    {
+     "see": "When you think of “they talked me into it” today:",
+     "means": "The question is the same.",
+     "next": "Write one sentence for a case from a made-up school."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who": "Who does the deciding thing here?",
+  "who.a": "The human could also do otherwise.",
+  "who.h": "The human does it, with a gift or with new strength.",
+  "who.d": "The god does the deed, and no human decides it.",
+  "who.n": "No god is named here.",
+  "who.w1": "She asks, he obeys.",
+  "who.w2": "The dream speaks, the king gives the order.",
+  "who.w3": "She talks him into it, he shoots.",
+  "who.w4": "The idea is hers, the voyage his.",
+  "who.w5": "He has to choose between two voices.",
+  "who.w6": "The dream hints, she gets going.",
+  "who.w7": "He follows her advice.",
+  "who.w8": "She names the course, he steers.",
+  "who.w9": "The armor is divine, the fight is his.",
+  "who.w10": "He fights with lent strength.",
+  "who.w11": "He gets a second throw.",
+  "who.w12": "The god drives, the old man does the hard part.",
+  "who.w13": "The looks are a gift, the speech is his.",
+  "who.w14": "The mist hides him, the walk is his.",
+  "who.w15": "She lends it, he swims.",
+  "who.w16": "The herb protects him, the walk is his.",
+  "who.w17": "The god sends it.",
+  "who.w18": "He does nothing himself.",
+  "who.w19": "He is carried by the god.",
+  "who.w20": "The god does it with his own hand.",
+  "who.w21": "The river acts.",
+  "who.w22": "It is his bolt.",
+  "who.w23": "No human has a part in it.",
+  "who.w24": "Only a goddess can do that.",
+  "who.w25": "Greed is enough.",
+  "who.w26": "His pride makes him call.",
+  "who.w27": "It is his own idea.",
+  "who.w28": "Her hand remembers.",
+  "who.w29": "She invents the test herself.",
+  "who.w30": "A father sees his son’s fear.",
+  "who.w31": "He does it out of kindness.",
+  "who.w32": "The memory proves who he is.",
+  "motive": "Why does the god step in here?",
+  "motive.b": "Love, kinship or liking for somebody.",
+  "motive.o": "The god has been insulted or harmed.",
+  "motive.r": "An oath, the right of guests, fate.",
+  "motive.w1": "Mother and son.",
+  "motive.w2": "She protects her own.",
+  "motive.w3": "She likes her equal.",
+  "motive.w4": "The love of a father speaks.",
+  "motive.w5": "An old friendship.",
+  "motive.w6": "He is fond of her.",
+  "motive.w7": "He helps his grandson.",
+  "motive.w8": "She likes the people.",
+  "motive.w9": "He has a weakness for him.",
+  "motive.w10": "She is attached to the girl.",
+  "motive.w11": "The insult hits the god himself.",
+  "motive.w12": "His property was taken.",
+  "motive.w13": "His boast has insulted them.",
+  "motive.w14": "She has been passed over.",
+  "motive.w15": "His tree was touched.",
+  "motive.w16": "She answers the mockery.",
+  "motive.w17": "He put himself in the god’s place.",
+  "motive.w18": "Her home was fouled.",
+  "motive.w19": "He feels insulted.",
+  "motive.w20": "She was left out.",
+  "motive.w21": "Fate decides, not liking.",
+  "motive.w22": "What is fated must happen.",
+  "motive.w23": "He guards the right of guests.",
+  "motive.w24": "The oath binds him.",
+  "motive.w25": "Right counts, not liking.",
+  "motive.w26": "The law of the gate.",
+  "motive.w27": "The right of shelter.",
+  "motive.w28": "He is the guardian of the treaty.",
+  "motive.w29": "He must keep his word.",
+  "motive.w30": "A law among gods."
+ }
+}

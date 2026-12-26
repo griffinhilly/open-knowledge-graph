@@ -33,6 +33,10 @@
   "tastes-unknown": {
    "means": "Tasting is how we learn about food, so your child may try it here.",
    "next": "Say, \"Never taste or sniff something unknown.\" Look, and ask a grown-up."
+  },
+  "hears-praise-or-blame": {
+   "means": "Your child may hear praise or blame in a plain remark.",
+   "next": "Ask, \"Would everybody who looks have to agree?\""
   }
  },
  "tasks": {

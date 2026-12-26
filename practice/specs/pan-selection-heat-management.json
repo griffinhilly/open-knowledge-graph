@@ -1,0 +1,841 @@
+{
+ "topic": "pan-selection-heat-management",
+ "learner": "self",
+ "understand": {
+  "mass": "heavy metal heats slowly and stays hot, thin metal does both fast",
+  "bare": "bare iron and steel stand high heat and brown well; sour food goes into steel",
+  "coated": "nonstick: low or medium heat, never empty, no metal tools; if it was overheated, a grown-up turns off the burner, everyone leaves the kitchen, birds too",
+  "fit": "pan, burner and food fit each other",
+  "level": "high for boiling water, medium for most pans, low for simmering",
+  "fire": "smoking oil: burner off; never water on hot fat"
+ },
+ "can": {
+  "pan": {
+   "claim": "recognize",
+   "does": "chooses a pan for a job from what the pan can do"
+  },
+  "heat": {
+   "claim": "explain",
+   "does": "explains how material, size and heat act together"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses pans for a household and gives reasons"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws the heat of a pan over time"
+  }
+ },
+ "errors": {
+  "mixes-up-materials": {
+   "looks": "gives a pan the strength of another one",
+   "suggests": "pans look alike when they are dirty",
+   "next": "say heavy or light, coated or bare"
+  },
+  "high-is-best": {
+   "looks": "chooses high heat for everything",
+   "suggests": "it is quicker, one thinks",
+   "next": "ask: thick or thin, wet or dry, coated or not?"
+  },
+  "nonstick-danger": {
+   "looks": "heats a coated pan empty or very hot, or uses metal in it",
+   "suggests": "it is a pan like others",
+   "next": "say the three rules: never empty, not on high, no metal"
+  },
+  "same-everywhere": {
+   "looks": "forgets that a pan stores heat or changes slowly",
+   "suggests": "the knob was turned, so all is well",
+   "next": "ask: how heavy is it?"
+  },
+  "size-forgotten": {
+   "looks": "does not see that pan, burner and food must fit",
+   "suggests": "the pan was clean",
+   "next": "draw the burner, the pan and the pieces"
+  },
+  "water-and-fire": {
+   "looks": "puts water on hot fat or shocks a hot pan",
+   "suggests": "water cools things",
+   "next": "say what water does in hot oil"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-pan",
+   "can": "pan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pan",
+    "groups": {
+     "c": "heavy bare iron",
+     "s": "bare steel, wide and shallow",
+     "n": "coated, nonstick, on low or medium",
+     "p": "a deep pot"
+    },
+    "items": [
+     {
+      "t": "cornbread that starts on the stove and ends in the oven",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a thick steak that must stay hot when it lands",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "dry flatbreads, one after another, on steady heat",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "skillet potatoes with a deep brown crust",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a burger evening: many rounds, and the heat must not drop",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a big tortilla of potatoes that stays hot at the table",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "roasting whole spices slowly without oil",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "chicken pieces, then a sauce from the brown bits",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "tomato and vinegar sauce, cooked for an hour in a wide pan",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "browned mushrooms with lemon at the end",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a pan sauce with capers and lemon after fish",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "pork chops, and then the brown bits loosened with stock",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "browning onions darkly, then a splash of vinegar",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "peppers fried hot, stirred with a metal spatula",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-materials",
+       "n": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "fried eggs with little fat",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "thin crêpes",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a soft omelet",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "a thin fish fillet that breaks easily",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "French toast on medium heat",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "tofu slices with little oil on medium heat",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "scrambled eggs for a small child",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "spaghetti for six",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "potatoes, boiled whole",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "chicken stock",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "bean soup for ten",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "corn on the cob in water",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "rice noodles that soak in hot water",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "a big batch of beans",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     },
+     {
+      "t": "a thin omelet rolled around cheese",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-materials",
+       "s": "mixes-up-materials",
+       "p": "size-forgotten"
+      }
+     },
+     {
+      "t": "eggs, boiled in their shells",
+      "g": "p",
+      "e": {
+       "c": "size-forgotten",
+       "s": "size-forgotten",
+       "n": "size-forgotten"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "heat-sense",
+   "can": "heat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hea",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The burner is off. The egg goes on browning.",
+      "a": "heavy iron",
+      "no": {
+       "thin aluminum": "mixes-up-materials",
+       "thin copper": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Thin pan: brown ring in the middle, pale edge.",
+      "a": "the heat does not spread well",
+      "no": {
+       "the edge has more fat than the middle": "same-everywhere",
+       "the pan is too heavy for the burner": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A nonstick pan stands empty on high for five minutes.",
+      "a": "the coating gives off harmful fumes",
+      "no": {
+       "it may stick a little more the next time": "nonstick-danger",
+       "none, an empty pan is only a hot pan": "nonstick-danger"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A steel fork is used in a nonstick pan.",
+      "a": "the coating gets scratched",
+      "no": {
+       "the fork melts at the tip": "mixes-up-materials",
+       "the eggs begin to stick to the fork": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“High heat cooks faster, so always high.” A thick chicken breast is in the pan.",
+      "a": "dark outside, raw inside",
+      "no": {
+       "done at 165°F in half the time": "high-is-best",
+       "pale and done all through": "high-is-best"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Water for pasta: which setting?",
+      "a": "high, until it boils",
+      "no": {
+       "low, to be gentle with it": "high-is-best",
+       "medium, to save the pot": "high-is-best"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Pancakes: the first is burned, the fifth is pale.",
+      "a": "the heat went up and down",
+      "no": {
+       "the batter grew old": "same-everywhere",
+       "the pan got heavier": "same-everywhere"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cook turns the flame down under iron. A minute later it still smokes.",
+      "a": "iron cools slowly",
+      "no": {
+       "the knob is broken": "same-everywhere",
+       "the oil makes the iron hotter": "same-everywhere"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Small burner, very wide pan.",
+      "a": "hot in the middle, cool at the edge",
+      "no": {
+       "the same heat all over the wide pan": "size-forgotten",
+       "hot at the edge, cool in the middle": "size-forgotten"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Flames lick up the side of a small pot.",
+      "a": "the pot is too small for it",
+      "no": {
+       "the pot is too heavy for the stove": "size-forgotten",
+       "nothing, more heat is good": "high-is-best"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Twelve pieces of chicken fill the pan edge to edge.",
+      "a": "steam and stay pale",
+      "no": {
+       "brown faster, they share heat": "size-forgotten",
+       "burn at once on every side": "high-is-best"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Steel pan, chicken stuck fast after one minute.",
+      "a": "wait; it lets go when it is brown",
+      "no": {
+       "pull hard with a fork": "mixes-up-materials",
+       "pour cold water into the pan": "water-and-fire"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A hot pan goes under the cold tap.",
+      "a": "it spits, and the pan can bend",
+      "no": {
+       "it gets clean all by itself": "water-and-fire",
+       "it gets stronger, as steel does": "water-and-fire"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Fat in the pan is on fire.",
+      "a": "water on it",
+      "no": {
+       "a lid from the side": "water-and-fire",
+       "the burner turned off": "water-and-fire"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Oil in the pan begins to smoke.",
+      "a": "turns the burner off at once",
+      "no": {
+       "adds cold water to it": "water-and-fire",
+       "waits for the smoke to end": "high-is-best"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The handle of an iron pan that was in the oven.",
+      "a": "leave a thick mitt on it",
+      "no": {
+       "trust that iron cools down soon": "same-everywhere",
+       "wrap it in a wet towel": "water-and-fire"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A steel pan has blue and brown spots.",
+      "a": "no, it is only color",
+      "no": {
+       "yes, steel is poisonous then": "mixes-up-materials",
+       "yes, the coating is gone": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Tomato sauce stood in an iron pan overnight. It tastes of metal.",
+      "a": "sour food took up iron",
+      "no": {
+       "the tomatoes were old": "mixes-up-materials",
+       "the pan was too small": "size-forgotten"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Nonstick in a 500°F oven?",
+      "a": "the maker’s limit for that pan",
+      "no": {
+       "the color and the shape of the pan": "mixes-up-materials",
+       "the kind of food that lies in it": "nonstick-danger"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A glass-top stove, an old pan with a round base.",
+      "a": "it touches in one spot only",
+      "no": {
+       "it gets much too hot all over": "size-forgotten",
+       "it cannot get hot at all, ever": "size-forgotten"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An induction burner does nothing under a copper pan.",
+      "a": "it needs a pan that holds a magnet",
+      "no": {
+       "copper is far too heavy for the burner": "mixes-up-materials",
+       "copper always stays cold on the inside": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "There is one pan in the house: steel, 10 inches.",
+      "a": "nearly everything, with some care",
+      "no": {
+       "only meat, since steel is so hard": "mixes-up-materials",
+       "nothing that has any egg in it": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A shop sells a set of 14 pans. A family cooks rice, eggs, soup and stir-fry.",
+      "a": "two or three that fit these",
+      "no": {
+       "all 14, each has one job": "mixes-up-materials",
+       "one that fits none of them": "mixes-up-materials"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A lid on the frying pan with browned potatoes.",
+      "a": "steam stays in; they get soft",
+      "no": {
+       "it makes the crust crisper": "high-is-best",
+       "it takes away some of the salt": "same-everywhere"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two pans of the same size: one weighs 5 pounds, one 1 pound. Both are hot. Cold meat goes in.",
+      "a": "the heavy one, because more metal holds more heat",
+      "no": {
+       "the light one, because it heats up faster": "mixes-up-materials",
+       "both the same": "same-everywhere"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A soup should simmer, but it boils over.",
+      "a": "turns the knob down and lifts the lid a little",
+      "no": {
+       "turns the knob up, so that it ends sooner": "high-is-best",
+       "takes a smaller pot": "size-forgotten"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The coating of an old pan peels off in flakes.",
+      "a": "it is not used for cooking any more",
+      "no": {
+       "use it on high to seal it": "nonstick-danger",
+       "scrub the rest off with steel wool": "nonstick-danger"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pot handle points into the room, over the edge of the stove.",
+      "a": "so that nobody bumps it and tips the hot food",
+      "no": {
+       "so that the handle gets warm": "mixes-up-materials",
+       "so that it looks neat": "size-forgotten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cook wants to know whether the pan is wide enough for the chicken pieces.",
+      "a": "all pieces lie flat, with gaps between them",
+      "no": {
+       "all pieces lie in one high heap": "size-forgotten",
+       "the pieces hide the base": "size-forgotten"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Somebody left the kitchen while butter was melting on high.",
+      "a": "a pan on the heat was left alone",
+      "no": {
+       "butter must only be melted in a deep pot": "mixes-up-materials",
+       "the heat should have been higher": "high-is-best"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pan-for-the-week",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "two people, one hot plate, a shelf as wide as a chair; they cook rice, eggs, lentils, vegetables",
+      "key": "one deep pot with a lid, one 10-inch pan; the lid should fit both"
+     },
+     {
+      "home": "a grandmother with weak wrists; pancakes, soup, fish",
+      "key": "light pans, two handles on the pot; coated pan on medium; no heavy iron"
+     },
+     {
+      "home": "a family with a parrot; eggs, stir-fry, curry",
+      "key": "bare steel or iron; fumes from an overheated coating can kill birds"
+     },
+     {
+      "home": "a youth club, 30 guests, used pans from a charity shop; stew, pasta, flatbread",
+      "key": "two large pots, one heavy flat pan; check bases, handles and peeling coating"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the home: {home}",
+   "ask": "choose at most three pans | write for each: material, size, two jobs | write one thing it must not be used for | write one rule for its care | compare: {key} | what would you say if somebody wanted to buy a set of twelve?",
+   "watch": [
+    {
+     "see": "If each pan has only one job",
+     "means": "Then the shelf fills fast.",
+     "next": "Find a second job for each or leave it out."
+    },
+    {
+     "see": "If you chose by price or shine",
+     "means": "Weight, base and handle decide.",
+     "next": "Ask who has to lift it."
+    },
+    {
+     "see": "If a coated pan is to brown steaks on high",
+     "means": "It is not made for that.",
+     "next": "Swap it with bare metal."
+    },
+    {
+     "see": "If you thought of the person’s hands or of the bird",
+     "means": "You chose for real people.",
+     "next": "Say your reason aloud."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "heat-story",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pan": "heavy iron",
+      "events": "on at 0 min, food in at 6, burner off at 10",
+      "key": "rises slowly, dips a little when food goes in, stays hot long after minute 10"
+     },
+     {
+      "pan": "thin aluminum",
+      "events": "on at 0 min, food in at 2, burner off at 8",
+      "key": "rises fast, dips deeply, falls soon after minute 8"
+     },
+     {
+      "pan": "steel with a thick base",
+      "events": "on at 0 min, food in at 4, second batch at 9, burner off at 14",
+      "key": "two dips; the second is smaller if there is a pause between"
+     },
+     {
+      "pan": "a pot with 4 quarts of water",
+      "events": "on at 0 min, boils at 12, pasta in at 13, burner off at 23",
+      "key": "climbs, stays flat at 212°F, dips, flat again; more flame does not lift the flat line"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "the pan: {pan} | what happens: {events}",
+   "ask": "minutes along, hot and cool upward, no numbers needed | draw the line | write a word at each bend: why? | mark the moment when a cook has to act before the pan does | compare: {key} | draw a second line for a pan half as heavy",
+   "watch": [
+    {
+     "see": "If your line drops to cold at burner off",
+     "means": "Metal keeps heat.",
+     "next": "Ask how heavy it is and let the line sink slowly."
+    },
+    {
+     "see": "If there is no dip when food goes in",
+     "means": "Cold food takes heat from the pan.",
+     "next": "Add the dip, deep for thin pans."
+    },
+    {
+     "see": "If your two lines cross",
+     "means": "That tells the whole story: quick up, quick down.",
+     "next": "Say which one you want for eggs."
+    },
+    {
+     "see": "If you want to try it at the stove",
+     "means": "Hot pans are a grown-up’s job.",
+     "next": "Ask to watch the sounds from the table and note the times."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "drops of water on a hot pan": "taught on pan-preheating-and-readiness as a grown-up’s test",
+  "searing side by side in three pans": "hot fat: a grown-up’s work",
+  "dirt, seasoning and rust": "kitchen-equipment-essentials"
+ },
+ "lines": {
+  "pan": "which kind of pan suits this job best?",
+  "pan.c": "it stores heat, browns well and goes into the oven; it changes slowly",
+  "pan.s": "it takes sour food and hot browning, and brown bits stay for a sauce",
+  "pan.n": "nothing sticks at gentle heat; it is never heated empty",
+  "pan.p": "there is much liquid",
+  "pan.w1": "a coated pan must not be heated empty",
+  "pan.w2": "sour food takes a metal taste from bare iron",
+  "hea.i1": "which pan is it?",
+  "hea.i1.why": "much metal holds much heat; the food has to leave the pan",
+  "hea.i2": "why?",
+  "hea.i2.why": "thin metal gets hot only above the flame; stirring or a thicker base helps",
+  "hea.i3": "what is the danger?",
+  "hea.i3.why": "a grown-up turns the burner off; everyone leaves the kitchen, birds too, and fresh air comes in",
+  "hea.i4": "what happens?",
+  "hea.i4.why": "wood or silicone spares it; a pan whose coating peels has done its work",
+  "hea.i5": "what comes out?",
+  "hea.i5.why": "heat needs time to travel inward",
+  "hea.i6": "which one?",
+  "hea.i6.why": "water carries the heat to every side; when it boils, more flame gives only more steam",
+  "hea.i7": "what happened in between?",
+  "hea.i7.why": "a pan needs minutes to settle; turn the knob a little and wait",
+  "hea.i8": "why?",
+  "hea.i8.why": "the pan goes off the burner; smoke is a sign that fat is close to burning",
+  "hea.i9": "what do you expect?",
+  "hea.i9.why": "pan and burner should be about the same size",
+  "hea.i10": "what is wrong?",
+  "hea.i10.why": "handles get hot and sleeves can catch; a grown-up picks another burner",
+  "hea.i11": "what do they do?",
+  "hea.i11.why": "water cannot get away; two rounds are better",
+  "hea.i12": "what is worth trying?",
+  "hea.i12.why": "a crust has to form first; water in hot fat spits",
+  "hea.i13": "what may happen?",
+  "hea.i13.why": "a grown-up lets it cool first",
+  "hea.i14": "what is never done?",
+  "hea.i14.why": "you get out and shout for a grown-up. The grown-up turns off the burner if it is safe, slides a lid on and lets it get cold",
+  "hea.i15": "what does the grown-up do?",
+  "hea.i15.why": "smoking oil is close to catching fire",
+  "hea.i16": "what do cooks do?",
+  "hea.i16.why": "it stays hot for a long time, and wet cloth turns to steam",
+  "hea.i17": "is it ruined?",
+  "hea.i17.why": "bare steel has no coating; vinegar takes the spots off",
+  "hea.i18": "why?",
+  "hea.i18.why": "short cooking is no problem; store it in a box in the cold",
+  "hea.i19": "what decides?",
+  "hea.i19.why": "many coated pans have a lower limit; the leaflet or the base tells",
+  "hea.i20": "what goes wrong?",
+  "hea.i20.why": "a flat stove needs a flat base",
+  "hea.i21": "why?",
+  "hea.i21.why": "a magnet on the base is a quick test in a shop",
+  "hea.i22": "what can be cooked in it?",
+  "hea.i22.why": "eggs want more fat and patience; one good pan is enough to start",
+  "hea.i23": "what do they need?",
+  "hea.i23.why": "a pot, a wide pan and perhaps a coated one; second-hand is fine",
+  "hea.i24": "what does it do?",
+  "hea.i24.why": "good for cooking through, bad for crust: lid first, then without",
+  "hea.i25": "Which one loses less of its heat?",
+  "hea.i25.why": "The cold meat takes heat from the pan. A heavy pan has more to give.",
+  "hea.i26": "What does the grown-up change?",
+  "hea.i26.why": "Simmering means gentle bubbles. Less heat and a gap for steam bring it back.",
+  "hea.i27": "What is right?",
+  "hea.i27.why": "The coating has done its work. Scratching sends more of it into the food.",
+  "hea.i28": "Why does the cook turn it?",
+  "hea.i28.why": "Handles point to the side or the back, away from people and from other flames.",
+  "hea.i29": "What is the sign?",
+  "hea.i29.why": "Gaps let steam out, and so the food browns.",
+  "hea.i30": "What was the mistake?",
+  "hea.i30.why": "Fat on high can smoke and burn within minutes. Whoever leaves turns the burner off first."
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "practice/SAFETY-FACTS.md: rows on nonstick fumes, birds, pan fires (not opened again)",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "materials, blue spots, induction, metal taste: the page and general knowledge, from memory"
+ ]
+}

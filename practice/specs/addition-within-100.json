@@ -54,17 +54,17 @@
    "next": "put your answer into the empty place and work it out"
   },
   "makes-ten-tens-and-ten-ones": {
-   "looks": "says that 37 + 73 is just 100",
+   "looks": "says that a sum over 100 is just 100",
    "suggests": "may make ten with the tens and ten with the ones as well",
    "next": "ask: the ones make a ten; how many tens are there with it?"
   },
   "forgets-the-ten-in-the-ones": {
-   "looks": "says that 37 + 63 is less than 100",
-   "suggests": "may count nine tens and overlook the tenth in the ones",
+   "looks": "says that the sum is less than 100",
+   "suggests": "may count the tens and overlook the ten in the ones",
    "next": "add the ones: what do they make?"
   },
   "stops-at-ten-ones": {
-   "looks": "says that 37 + 53 is just 100",
+   "looks": "says that a sum under 100 is just 100",
    "suggests": "may see ten ones and think that it is done",
    "next": "ask: how many tens are there with that new one?"
   },

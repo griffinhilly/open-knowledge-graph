@@ -1,0 +1,143 @@
+{
+ "title": "Line: types, qualities and expression",
+ "intro": "You are learning to describe a line exactly, and to keep that apart from what it makes you feel.",
+ "errors": {
+  "takes-effect-for-fact": {
+   "means": "You may be mixing what is on the paper with what it does to the viewer.",
+   "next": "Ask: could a ruler or a copy check it?"
+  },
+  "one-property-for-another": {
+   "means": "You may be treating thick, rough and broken as one idea.",
+   "next": "Change only one thing in the line and say what stayed the same."
+  },
+  "only-drawn-lines-count": {
+   "means": "You may think a line needs a mark.",
+   "next": "Lay a pencil along the glance or the row of things."
+  },
+  "makes-a-law-of-a-habit": {
+   "means": "You may have learned the usual reading as a rule.",
+   "next": "Look for one picture where it is not so."
+  }
+ },
+ "tasks": {
+  "what-does-the-sentence-describe": {
+   "title": "Which property?",
+   "about": "This checks that you can tell which property of a line a sentence describes."
+  },
+  "mark-glance-or-feeling": {
+   "title": "Mark, glance or feeling",
+   "about": "This checks that you can tell description from effect, find implied lines and test reasons."
+  },
+  "draw-it-from-my-words": {
+   "title": "Draw it from words",
+   "materials": "two sheets of paper and a pencil with a soft, blunt point",
+   "setup": "Draw one line in secret, for example {l}.",
+   "say": "Write a note of at most twenty words: path, weight, edge, continuity. Use no mood words and no names of things.\nGive the note to a partner, who draws from it. Alone, put both away and draw from your note the next day.\nLay the two lines side by side. Which property got lost? Mend the note, not the drawing.",
+   "watch": [
+    {
+     "see": "If path and weight match but the edge does not:",
+     "means": "The edge is the property that is most often forgotten.",
+     "next": "Add one word: clean, crumbly or soft."
+    },
+    {
+     "see": "If the copy is much longer or shorter:",
+     "means": "Size was missing from the note.",
+     "next": "Add a measure, such as “as long as my thumb.”"
+    },
+    {
+     "see": "If your note says “wild” or “calm”:",
+     "means": "That is an effect, and it can be drawn in many ways.",
+     "next": "Cross it out and say what the pencil does."
+    },
+    {
+     "see": "If the note is right and the copy still differs:",
+     "means": "A word may have two meanings.",
+     "next": "Ask which word it was, and find a sharper one."
+    }
+   ]
+  },
+  "lead-the-eye-without-a-line": {
+   "title": "Lead the eye",
+   "materials": "paper, pencil and ruler",
+   "setup": "Your means today: {w}, for example {x}.",
+   "say": "Choose a spot on the sheet where the eye should end. Draw the picture, but no line that leads there.\nShow it to somebody for a moment, turn it over and ask: “Where did your eyes go?” Alone, look away for an hour, look again and note your first stop.\nChange one thing and test once more.\nWrite one sentence about what is there, and one about what it did to the viewer.",
+   "watch": [
+    {
+     "see": "If the viewer ends at your spot:",
+     "means": "The implied line works for this person.",
+     "next": "Try a second viewer and see whether both end there."
+    },
+    {
+     "see": "If the viewer stops at the biggest or darkest thing:",
+     "means": "Size and contrast also pull the eye.",
+     "next": "Make that thing smaller, or move it onto the path."
+    },
+    {
+     "see": "If the things in your row are read one by one:",
+     "means": "The gaps may be too wide.",
+     "next": "Move the things closer together."
+    },
+    {
+     "see": "If both of your sentences tell a feeling:",
+     "means": "The first one should be something that can be checked.",
+     "next": "Ask whether somebody could measure it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "prop": "Which property of the line does this sentence describe? Tap one. Then tap the check mark.",
+  "prop.p": "It tells where the line goes: level, steep, bent or straight.",
+  "prop.w": "It tells how thick or thin the line is.",
+  "prop.e": "It tells what the border of the mark is like: clean, rough or soft.",
+  "prop.c": "It tells whether the line is whole or has gaps.",
+  "line.i1": "Which sentence only describes the line and says nothing about its effect? Tap one. Then tap the check mark.",
+  "line.i1.why": "Anybody can check “thin” and “two bends” on the paper. The other sentences tell what a viewer feels.",
+  "line.i2": "Which sentence tells what the line does to a viewer? Tap one. Then tap the check mark.",
+  "line.i2.why": "“Nervous” is in the viewer. Thickness and gaps are on the paper.",
+  "line.i3": "Where is an implied line in this picture? Tap one. Then tap the check mark.",
+  "line.i3.why": "The glances point the same way, and the viewer’s eye goes along; an outline of a coat is drawn, not implied.",
+  "line.i4": "What makes a line here? Tap one. Then tap the check mark.",
+  "line.i4.why": "Things in a row are read as a line, though nothing joins them.",
+  "line.i5": "What has changed from the first line to the second? Tap one. Then tap the check mark.",
+  "line.i5.why": "Level and thin are in both rows; whole has become dashes.",
+  "line.i6": "What has changed from the first line to the second? Tap one. Then tap the check mark.",
+  "line.i6.why": "Steep and thick stay; clean has become crumbly.",
+  "line.i7": "Two things have changed. Which ones? Tap one. Then tap the check mark.",
+  "line.i7.why": "Level became slanting, thin became thick; both are whole, and no edge is named.",
+  "line.i8": "Omar wants a friend to draw his line without seeing it. Which note helps most? Tap one. Then tap the check mark.",
+  "line.i8.why": "A copyist needs path, weight and gaps. “Lively” can be drawn in a hundred ways.",
+  "line.i9": "Which sentence is too strong? Tap one. Then tap the check mark.",
+  "line.i9.why": "A roof slants and stands still. “Many” and “to me” leave room for that, and “always” does not.",
+  "line.i10": "Which example breaks the rule? Tap one. Then tap the check mark.",
+  "line.i10.why": "A tent slants and rests; the sled and the tree do move, so they fit the rule.",
+  "line.i11": "Which example breaks the rule? Tap one. Then tap the check mark.",
+  "line.i11.why": "Speed lines are level and anything but quiet; one such case is enough to break the rule.",
+  "line.i12": "What is wrong with Ana’s reason? Tap one. Then tap the check mark.",
+  "line.i12.why": "Edge and weight are two properties: each can change alone.",
+  "line.i13": "What is wrong with Leo’s reason? Tap one. Then tap the check mark.",
+  "line.i13.why": "Glances, arms and rows make implied lines.",
+  "line.i14": "In which picture do edges line up to make an implied line? Tap one. Then tap the check mark.",
+  "line.i14.why": "Three edges at one height are read as one level line; the thick line is drawn, so it is not implied.",
+  "line.i15": "A broken line and a whole line follow the same path. What do they share? Tap one. Then tap the check mark.",
+  "line.i15.why": "The path is the same; the gaps save ink and add ends.",
+  "line.i16": "Which change keeps the path and changes the weight? Tap one. Then tap the check mark.",
+  "line.i16.why": "The marker broadens the line where it was; turning changes the direction, rubbing out the continuity.",
+  "line.i17": "Which change keeps weight and edge, but not the direction? Tap one. Then tap the check mark.",
+  "line.i17.why": "A level line becomes upright, and its thickness and border stay as they are.",
+  "line.i18": "Which question can be settled by looking closely? Tap one. Then tap the check mark.",
+  "line.i18.why": "Gaps can be seen and counted. “Sad” and “too quiet” are judgments, and people may differ.",
+  "line.i19": "Two viewers disagree. Which reply is fair? Tap one. Then tap the check mark.",
+  "line.i19.why": "“Graceful” and “weak” are effects. Both viewers can agree that it is one thin curve.",
+  "line.i20": "An artist wants a row of dots to be read as one line. What helps? Tap one. Then tap the check mark.",
+  "line.i20.why": "The smaller the gaps, the easier the eye joins the dots.",
+  "line.i21": "What do these three have in common? Tap one. Then tap the check mark.",
+  "line.i21.why": "Each of them makes an implied line.",
+  "line.i22": "Which note is wrong for this line? Tap one. Then tap the check mark.",
+  "line.i22.why": "“Whole” means without gaps. A finger wide is thick, and frayed is not clean.",
+  "line.i23": "Which note is wrong for this line? Tap one. Then tap the check mark.",
+  "line.i23.why": "Clean is the opposite of crumbly; it slants, and dashes have gaps.",
+  "line.i24": "Mei writes “bold” beside a line. Why is the word a poor note for a copyist? Tap one. Then tap the check mark.",
+  "line.i24.why": "One word has two meanings here, one visible and one a feeling. “Thick” would be clear."
+ }
+}

@@ -1,0 +1,849 @@
+{
+ "topic": "color-and-value-interaction-perception",
+ "learner": "self",
+ "understand": {
+  "neighbor": "you never see a color alone; the look is pushed away from its neighbors: lighter beside dark, darker beside light, greenish beside red (simultaneous contrast)",
+  "own": "each hue has a lightness at which it is most vivid: yellow light, blue and violet dark; so making a color darker or lighter also changes how vivid it is",
+  "two": "paint and look are two questions: a meter or a mask answers one, your eye the other",
+  "test": "cover the neighbors, with two holes in one sheet, to find out which it is",
+  "limits": "a tendency; its strength differs with size, distance and person, and with thin lines the shift can go the other way",
+  "twin": "this page: how neighbors change a look; value differences at an edge are on value-tone-and-contrast"
+ },
+ "can": {
+  "shift": {
+   "claim": "transfer",
+   "does": "predicts which way a neighbor pushes the look of a color"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "says whether the paint, the light or the neighbors changed"
+  },
+  "same": {
+   "claim": "produce",
+   "does": "makes one paper look like two"
+  },
+  "trick": {
+   "claim": "produce",
+   "does": "makes two papers look like one"
+  }
+ },
+ "errors": {
+  "same-paint-same-look": {
+   "looks": "says that one paint always looks the same",
+   "suggests": "may take the look for a fact about the paint",
+   "next": "cover the neighbors, then uncover them"
+  },
+  "turns-the-shift-round": {
+   "looks": "turns the shift round",
+   "suggests": "may think that a color rubs off on its neighbor",
+   "next": "say: beside dark it is the light one"
+  },
+  "same-vividness-same-lightness": {
+   "looks": "treats all pure colors as equally light",
+   "suggests": "may confuse vivid with light",
+   "next": "think of a gray copy: which one comes out darker?"
+  },
+  "takes-the-look-for-the-paint": {
+   "looks": "takes the look for a change in the paint",
+   "suggests": "one of the two questions got lost",
+   "next": "ask: what would a meter say, and what do I see?"
+  },
+  "says-paint": {
+   "looks": "says that the paint changed",
+   "suggests": "may trust the look too much",
+   "next": "ask: was anything mixed, added or washed?"
+  },
+  "says-light": {
+   "looks": "says that the light changed",
+   "suggests": "may have overlooked the lamp or the neighbor",
+   "next": "ask: is it another lamp, hour or shade?"
+  },
+  "says-neighbor": {
+   "looks": "says that the neighbor changed",
+   "suggests": "may use the new rule everywhere",
+   "next": "ask: what lies around it now that was not there before?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-neighbor-do",
+   "can": "shift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "near",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Values run from 1 (white) to 9 (black). One gray, value 5, is cut in two. Piece P lies on value 2, piece Q on value 8.",
+      "a": "Q, on the darker ground",
+      "no": {
+       "P, on the lighter ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A scale runs from 1 (white) to 9 (black). Two pieces of one gray paper, value 4, lie on two sheets: P on value 1, Q on value 7.",
+      "a": "P, on the lighter ground",
+      "no": {
+       "Q, on the darker ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Values run from 1 (white) to 9 (black). One gray, value 6, is cut in two. Piece P lies on value 3, piece Q on value 9.",
+      "a": "Q, on the darker ground",
+      "no": {
+       "P, on the lighter ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You paint two dots, P and Q, from one pot of gray, value 5. The ground is value 1 round P and value 9 round Q (1 white, 9 black).",
+      "a": "P, on the lighter ground",
+      "no": {
+       "Q, on the darker ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Values run from 1 (white) to 9 (black). One gray, value 3, is cut in two. Piece P lies on value 1, piece Q on value 6.",
+      "a": "Q, on the darker ground",
+      "no": {
+       "P, on the lighter ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One gray thread, value 7, is sewn into two cloths. Stitch P sits on value 4, stitch Q on value 9. White is 1, black is 9.",
+      "a": "P, on the lighter ground",
+      "no": {
+       "Q, on the darker ground": "turns-the-shift-round",
+       "neither, since the gray is the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two equal gray squares. One lies on red, one lies on green.",
+      "a": "the one on red",
+      "no": {
+       "the one on green": "turns-the-shift-round",
+       "neither, gray stays gray": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two equal gray squares. One lies on orange, one lies on blue.",
+      "a": "the one on blue",
+      "no": {
+       "the one on orange": "turns-the-shift-round",
+       "both, equally": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same dull orange lies once on gray and once on vivid blue.",
+      "a": "on the blue",
+      "no": {
+       "on the gray": "turns-the-shift-round",
+       "equally in both places": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same red-violet lies once on red and once on blue.",
+      "a": "on the blue",
+      "no": {
+       "on the red": "turns-the-shift-round",
+       "nowhere, since it is one paint": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The same green lies once on yellow and once on blue.",
+      "a": "on the blue",
+      "no": {
+       "on the yellow": "turns-the-shift-round",
+       "nowhere, since it is one paint": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two grays look alike in a picture: one on white, one on black. A meter reads 4 for one and 6 for the other.",
+      "a": "the one that reads 4",
+      "no": {
+       "the one that reads 6": "turns-the-shift-round",
+       "that cannot be: they look alike": "takes-the-look-for-the-paint"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You mix a gray on a white plate. It seems right for a cloud. In the picture it sits beside a dark roof.",
+      "a": "lighter than on the plate",
+      "no": {
+       "darker than on the plate": "turns-the-shift-round",
+       "just as on the plate": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You mix a pale pink on a black tray and put it on white paper.",
+      "a": "darker than on the tray",
+      "no": {
+       "lighter than on the tray": "turns-the-shift-round",
+       "just as on the tray": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A gray strip of one even value runs from a dark area into a light area.",
+      "a": "lighter in the dark part, darker in the light part",
+      "no": {
+       "darker in the dark part, lighter in the light part": "turns-the-shift-round",
+       "even from one end to the other, like the paint itself": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You cover everything around two gray squares with a sheet that has two holes. Now they look equal.",
+      "a": "The neighbors made the difference.",
+      "no": {
+       "The sheet changed the paint.": "takes-the-look-for-the-paint",
+       "Your eyes were bad before.": "takes-the-look-for-the-paint"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two squares look different. Through two holes in a gray sheet they still look different.",
+      "a": "They are really two paints.",
+      "no": {
+       "The neighbors made the difference.": "turns-the-shift-round",
+       "All grays look alike through holes.": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pure yellow and pure blue-violet, straight from the tube, are photographed in black and white.",
+      "a": "the blue-violet",
+      "no": {
+       "the yellow": "same-vividness-same-lightness",
+       "neither: both are pure": "same-vividness-same-lightness"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Someone wants a yellow as dark as navy blue and adds black.",
+      "a": "It turns olive or brownish.",
+      "no": {
+       "It stays a bright yellow, only darker.": "same-vividness-same-lightness",
+       "It turns orange and more vivid.": "same-vividness-same-lightness"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Someone wants a blue as light as lemon yellow and adds white.",
+      "a": "It gets pale and less vivid.",
+      "no": {
+       "It stays as vivid as before.": "same-vividness-same-lightness",
+       "It turns greenish and darker.": "same-vividness-same-lightness"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two colors lie side by side: vivid red and vivid green of the same value.",
+      "a": "It nearly vanishes.",
+      "no": {
+       "It gets very sharp.": "same-vividness-same-lightness",
+       "It turns red and green.": "same-vividness-same-lightness"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A red letter stands on a green ground of the same value.",
+      "a": "Hue differs, but light and dark do not.",
+      "no": {
+       "Red is always a hard color to read.": "same-vividness-same-lightness",
+       "The letter is really the same paint.": "takes-the-look-for-the-paint"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“This orange is brighter in the picture than on the plate, so the paint got better as it dried.”",
+      "a": "It now has darker or bluer neighbors.",
+      "no": {
+       "Orange grows in strength with the hours.": "takes-the-look-for-the-paint",
+       "The brush had made it stronger.": "takes-the-look-for-the-paint"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A black that looked deep on gray paper looks weak beside a hole in a dark box.",
+      "a": "what it is compared with",
+      "no": {
+       "the black paint": "takes-the-look-for-the-paint",
+       "nothing at all: it looks the same": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Snow at dusk is painted with value 4. Everything else in the picture is 7 to 9.",
+      "a": "light, like snow",
+      "no": {
+       "middle gray, like stone": "same-paint-same-look",
+       "dark, like the rest": "turns-the-shift-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You want a lamp in a picture to seem to glow, but the paper white is all you have.",
+      "a": "Make what lies around it darker.",
+      "no": {
+       "Make what lies around it lighter.": "turns-the-shift-round",
+       "Nothing: white cannot get lighter.": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A dress has thin black lines on blue. On the sleeve the same blue has white lines.",
+      "a": "a different blue in each place",
+      "no": {
+       "the same, since the dye is the same": "same-paint-same-look",
+       "gray in both places": "turns-the-shift-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two people describe a gray square on red. One says greenish, one says gray.",
+      "a": "The effect is not equally strong for everybody.",
+      "no": {
+       "One of them is lying.": "takes-the-look-for-the-paint",
+       "One of the two squares is green.": "takes-the-look-for-the-paint"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A meter gives one number for a gray. You see it lighter than its twin.",
+      "a": "neither: they answer two questions",
+      "no": {
+       "the meter, since seeing is believing": "takes-the-look-for-the-paint",
+       "you, since looks do not count in art": "same-paint-same-look"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shop shows one lipstick-red card on white and one on black. People ask for “the lighter red”.",
+      "a": "the one on black",
+      "no": {
+       "the one on white": "turns-the-shift-round",
+       "a third one": "takes-the-look-for-the-paint"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-really-changed",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "p": "the paint or dye itself",
+     "l": "the light that falls on it",
+     "n": "only the colors around it"
+    },
+    "items": [
+     {
+      "t": "You stirred a drop of black into the yellow.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A poster hung in a sunny window for a year and has gone pale.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A red shirt ran in the wash, and the white one is pink.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The wet paint has dried. It is darker, also when you see it through a hole in a gray sheet.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You laid a second coat over the first.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "An old photo has turned yellow in a dark drawer.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You diluted the blue with much water.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Lemon juice turned the red cabbage water pink.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "An apple slice turned brown on the plate.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You rubbed half of the charcoal off with a cloth.",
+      "g": "p",
+      "e": {
+       "l": "says-light",
+       "n": "says-neighbor"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The white wall looks orange at sunset.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The blue coat looks nearly black under a yellow street lamp.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You carried the socks from the lamp to the window.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A cloud came, and the whole street looks grayer.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The stage lamp changed from white to red, and the green costume went dark.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The left half of the red book lies in shade and looks darker.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You swapped the bulb, and all the food on the table looks different.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "At dusk the red flower turned nearly black before the leaves did.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You held a green sheet in front of the lamp.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You closed the curtain, and the painting lost its sparkle.",
+      "g": "l",
+      "e": {
+       "p": "says-paint",
+       "n": "says-neighbor"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You moved the gray square from white paper to black paper.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The orange got stronger when you painted the sky behind it blue.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The gray cat in the drawing looked fine until you blackened the wall behind it.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You hung the picture on a dark wall, under the same lamp.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The pink seemed pale on the red cloth and strong on the green one.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Seen through a hole in a gray sheet, the two squares are equal again.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You swapped the white border for a black one, and the photo looks lighter.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You put a brighter yellow next to the old yellow, and the old one looks dirty.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "On the dark page the gray word stands out, on the light page it fades.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The teeth in the portrait looked white until you put paper white beside them.",
+      "g": "n",
+      "e": {
+       "p": "says-paint",
+       "l": "says-light"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-paper-two-looks",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "gray",
+      "a": "white",
+      "b": "black or very dark"
+     },
+     {
+      "g": "dull orange or brown",
+      "a": "vivid orange or yellow",
+      "b": "vivid blue"
+     },
+     {
+      "g": "gray",
+      "a": "vivid red",
+      "b": "vivid green"
+     }
+    ]
+   },
+   "materials": "colored paper or patches from old magazines and packages; a spare sheet with two holes as wide as your finger; blunt scissors, glue",
+   "setup": "cut two small squares, as big as a stamp, from one piece: {g}; the grounds are {a} and {b}",
+   "ask": "lay one square in the middle of each ground, side by side | write down how each one looks: lighter, darker, more vivid, a hint of what color? | cover all but the two squares with the sheet with two holes: what now? | take the sheet away again: does knowing help? | try bigger squares, then smaller ones: which shift more? | show it to somebody without telling them that it is one paper; cannot see the hues well? use the row with white and black",
+   "watch": [
+    {
+     "see": "sees no difference",
+     "means": "it is a tendency, and the size matters",
+     "next": "make the squares smaller and the grounds larger"
+    },
+    {
+     "see": "the difference stays when the grounds are covered",
+     "means": "the two pieces may not be from one paper",
+     "next": "lay them edge to edge"
+    },
+    {
+     "see": "the squares look equal through the holes, and different again without the sheet",
+     "means": "that is the whole lesson: knowing does not switch it off",
+     "next": "write what the paint did and what the look did"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "two-papers-one-look",
+   "can": "trick",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "two grays that differ a little",
+      "k": "the lighter gray needs the lighter ground"
+     },
+     {
+      "h": "two reds, one a little darker",
+      "k": "the lighter red needs the lighter ground"
+     },
+     {
+      "h": "two pencil patches, one with a layer more",
+      "k": "the lighter patch needs the lighter ground"
+     }
+    ]
+   },
+   "materials": "paper scraps in many tones, or pencil patches on paper; blunt scissors, glue",
+   "setup": "the other way round: take {h} and find two grounds that make them look the same",
+   "ask": "before you try: which patch needs the lighter ground? write the reason | test: {k} | change only the grounds, never the patches | glue the best pair down | on the back write what a meter would say and what the eye says | let somebody guess whether the patches are equal, then lift the secret with a sheet with two holes",
+   "watch": [
+    {
+     "see": "the grounds were chosen the wrong way round",
+     "means": "the shift goes away from the neighbor",
+     "next": "say: beside white it seems darker"
+    },
+    {
+     "see": "the patches never meet",
+     "means": "they are too far apart",
+     "next": "take two that you can only just tell apart"
+    },
+    {
+     "see": "found it by trying, not by thinking",
+     "means": "fine; now explain it",
+     "next": "finish the sentence: the lighter one had to be pushed ..."
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  }
+ ],
+ "left_out": {
+  "lamps of one color": "color-light-and-pigment",
+  "warm and cool as a comparison": "color-temperature-in-painting-and-design",
+  "the gray copy as a test of a whole picture": "value-and-tone, value-structure-and-compositional-organization"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Contrast_effect",
+  "https://en.wikipedia.org/wiki/Lightness",
+  "https://en.wikipedia.org/wiki/Tints_and_shades"
+ ],
+ "lines": {
+  "near.i1": "Which piece looks lighter to most people?",
+  "near.i1.why": "Beside value 8 the gray is the light one of the two; beside value 2 it is the dark one.",
+  "near.i2": "Which piece looks darker to most people?",
+  "near.i2.why": "Value 1 is lighter than the gray, so the gray seems dark there.",
+  "near.i3": "Which piece looks lighter to most people?",
+  "near.i3.why": "Beside value 9 the gray is the light one of the two; beside value 3 it is the dark one.",
+  "near.i4": "Which piece looks darker to most people?",
+  "near.i4.why": "Value 1 is lighter than the gray, so the gray seems dark there.",
+  "near.i5": "Which piece looks lighter to most people?",
+  "near.i5.why": "Beside value 6 the gray is the light one of the two; beside value 1 it is the dark one.",
+  "near.i6": "Which piece looks darker to most people?",
+  "near.i6.why": "Value 4 is lighter than the gray, so the gray seems dark there.",
+  "near.i7": "Which one tends to look a little greenish?",
+  "near.i7.why": "A neighbor pushes the look away from itself, and green lies across from red.",
+  "near.i8": "Which one tends to look a little orange?",
+  "near.i8.why": "The look shifts away from the ground; away from blue is toward orange.",
+  "near.i9": "Where does it look more vivid to most people?",
+  "near.i9.why": "Blue is the opposite, and it pushes the look farther toward orange.",
+  "near.i10": "Where does it look redder?",
+  "near.i10.why": "Blue pushes the look away from blue, toward red.",
+  "near.i11": "Where does it look more yellowish?",
+  "near.i11.why": "The ground pushes the look away from its own color.",
+  "near.i12": "Which one lies on white?",
+  "near.i12.why": "White makes a gray seem darker. So the piece on white must really be lighter to look the same.",
+  "near.i13": "How will it probably look there?",
+  "near.i13.why": "Its neighbor used to be white and is now dark.",
+  "near.i14": "How will it probably look there?",
+  "near.i14.why": "On black any color seems light; on white the paper wins.",
+  "near.i15": "How does the strip look to most people?",
+  "near.i15.why": "At each end the strip is compared with what lies around it.",
+  "near.i16": "What does that show?",
+  "near.i16.why": "Only the surroundings were taken away; the paint was not touched.",
+  "near.i17": "What is likely?",
+  "near.i17.why": "With the same neighbors all around, the difference stayed.",
+  "near.i18": "Which one comes out darker?",
+  "near.i18.why": "At full strength, yellow is a light color and blue-violet a dark one.",
+  "near.i19": "What happens to the yellow?",
+  "near.i19.why": "Yellow is vivid only when it is light. Made dark, it stops looking yellow.",
+  "near.i20": "What happens to the blue?",
+  "near.i20.why": "Pure blue is a dark color. Lifted that far, it is mostly white.",
+  "near.i21": "What happens to their edge in a gray copy?",
+  "near.i21.why": "A gray copy keeps only light and dark, and those are equal here.",
+  "near.i22": "Why is it tiring to read?",
+  "near.i22.why": "The eye finds fine edges mostly by light and dark.",
+  "near.i23": "What is a simpler reason?",
+  "near.i23.why": "The look can change with no change in the paint. Cover the neighbors to test it.",
+  "near.i24": "Which changed?",
+  "near.i24.why": "The hole returns even less light than the paint.",
+  "near.i25": "How will the snow look?",
+  "near.i25.why": "It is by far the lightest thing in sight, so the eye reads it as white.",
+  "near.i26": "What helps?",
+  "near.i26.why": "You cannot change the white, but you can change its neighbors.",
+  "near.i27": "How does the blue look to many people?",
+  "near.i27.why": "Fine lines pull the look too. Here they often pull it toward their own lightness, not away.",
+  "near.i28": "What follows?",
+  "near.i28.why": "It is a tendency. Its strength differs with people, size and light.",
+  "near.i29": "Which is wrong, the meter or you?",
+  "near.i29.why": "The meter tells about the paint, you tell about the look. A picture needs both.",
+  "near.i30": "Which card do they mostly mean?",
+  "near.i30.why": "Against black any middle color seems lighter.",
+  "cause": "a color looks different from before. what changed?",
+  "cause.p": "the paint or dye itself",
+  "cause.l": "the light that falls on it",
+  "cause.n": "only the colors around it",
+  "cause.w1": "Something was mixed in.",
+  "cause.w2": "Light has slowly broken down the dye, and the change stays.",
+  "cause.w3": "Red dye went into the white cloth.",
+  "cause.w4": "The hole hides the neighbors, and still the paint is darker.",
+  "cause.w5": "There is more pigment now.",
+  "cause.w6": "Paper and dye aged, with no light at all.",
+  "cause.w7": "Less pigment lies on the paper.",
+  "cause.w8": "The acid changed the dye itself.",
+  "cause.w9": "Air changed the surface.",
+  "cause.w10": "There is less charcoal on the paper.",
+  "cause.w11": "The evening light holds more red and orange.",
+  "cause.w12": "The lamp sends hardly any blue.",
+  "cause.w13": "Only the light is another one.",
+  "cause.w14": "Less direct sunlight falls on everything.",
+  "cause.w15": "The costume has no red to send back.",
+  "cause.w16": "Less light falls on that half.",
+  "cause.w17": "One change of lamp reached everything at once.",
+  "cause.w18": "In dim light the eye is weak for red.",
+  "cause.w19": "The lamp now sends mostly green.",
+  "cause.w20": "There is less light on it.",
+  "cause.w21": "The square itself was only carried.",
+  "cause.w22": "Nobody touched the orange.",
+  "cause.w23": "The wall is new, the cat is not.",
+  "cause.w24": "The wall around it is the only new thing.",
+  "cause.w25": "The two cloths push the look in different ways.",
+  "cause.w26": "The hole hides the surroundings.",
+  "cause.w27": "The photo is untouched; beside black it seems lighter.",
+  "cause.w28": "The old yellow has a new rival.",
+  "cause.w29": "The word has one gray on both pages.",
+  "cause.w30": "The new white is the lightest thing now."
+ }
+}

@@ -45,6 +45,10 @@
   "picks-an-odd-reason": {
    "means": "The answer you chose does not follow from the text.",
    "next": "Read the text again and point to the words that decide."
+  },
+  "misjudges-the-slope": {
+   "means": "You may be looking at one part only. Steep means much height in little distance.",
+   "next": "Ask: how much height, and in how much distance?"
   }
  },
  "tasks": {

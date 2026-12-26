@@ -7,11 +7,11 @@
    "next": "Say it: shimmer means go, smoke means off."
   },
   "carries-on": {
-   "means": "The food is nearly done, so you may want to go on where the burner should be off.",
+   "means": "You may want to go on with the cooking where the burner should be off.",
    "next": "Ask what could happen in the next minute."
   },
   "overreacts": {
-   "means": "Hissing sounds dangerous, so you may have turned off where all was well.",
+   "means": "A hiss or a dark edge may look dangerous, so you may have done more than was needed.",
    "next": "Ask: does it smoke, and is somebody there?"
   },
   "water-on-oil": {
@@ -25,6 +25,10 @@
   "plays-the-hero": {
    "means": "You may want to help by fighting the fire or moving the pan.",
    "next": "The first job is to get out and shout."
+  },
+  "waits-for-a-worse-sign": {
+   "means": "It still looks harmless, so you may go on as before.",
+   "next": "Ask what it will look like in another minute."
   }
  },
  "tasks": {

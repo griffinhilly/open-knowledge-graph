@@ -1,0 +1,138 @@
+{
+ "title": "Healthy relationships",
+ "intro": "You are learning what gives two people room, what is only a quarrel, and what is control. That helps you see when somebody needs help.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "takes-control-for-care": {
+   "means": "You took control for love or care. The one who does it often calls it care.",
+   "next": "Ask if the other one may say no without being punished."
+  },
+  "takes-a-quarrel-for-harm": {
+   "means": "You took an ordinary quarrel for something dangerous. You may wish that people never quarreled.",
+   "next": "Ask if both can speak, and if anybody has to be afraid."
+  },
+  "lets-the-blame-pass": {
+   "means": "You may have missed that the blame moved to the other one. It often hides behind “but.”",
+   "next": "Cover everything after “but” and look again."
+  },
+  "misses-the-threat": {
+   "means": "You may have missed the pressure in the sentence. It can sound sad or loving.",
+   "next": "Ask what happens, according to this sentence, if the answer is no."
+  }
+ },
+ "tasks": {
+  "room-quarrel-or-control": {
+   "title": "Room, quarrel or control?",
+   "about": "This checks that you can tell room for both, an ordinary quarrel and control apart."
+  },
+  "who-carries-the-blame": {
+   "title": "Who carries the blame?",
+   "about": "This checks that you can see whether a sentence owns an act, moves the blame or presses."
+  },
+  "swap-the-two": {
+   "title": "Swap the two",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{s}",
+   "say": "Swap the two and read it again. What sounds strange now?\nIs the rule fair? Is it also free: may each say no without being punished?\nOne answer:\n{a}\nWrite the rule so that both could agree to it, or cross it out.\nLast, where does the swapping test fail?",
+   "watch": [
+    {
+     "see": "If you say “Equal is not the same as free.”",
+     "means": "That is the hardest point here.",
+     "next": "Find a rule that is equal and still bad for both."
+    },
+    {
+     "see": "If you find a rule unfair only when it hits the person you like.",
+     "means": "Everybody does that at first, and the swap shows it.",
+     "next": "Swap once more with two names that you do not know."
+    },
+    {
+     "see": "If you think “In my family it is not like that.”",
+     "means": "Families have different rules, and that does no harm while nobody is hurt or afraid.",
+     "next": "Talk it over with somebody you trust, if you like."
+    },
+    {
+     "see": "If one of the cases is like yours, and you are afraid.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These cases are invented. You need not judge your own friends or family here.",
+   "values": {
+    "swapped, Finn would have to ask Ada; if that seems absurd to him, the rule was not fair before either": "Swapped, Finn would have to ask Ada. If that seems absurd to Finn, the rule was not fair before either.",
+    "swapped, nothing changes; it holds for both": "Swapped, nothing changes. It holds for both.",
+    "swapped, it does not work, and still it can be fair: the father is responsible for the son; but the same father may not hit, shame or lock in, and no swap makes that right": "Swapped, it does not work, and still it can be fair, because the father is responsible for the son. But the same father may not hit, shame or lock in, and no swap makes that right.",
+    "swapped, it is the same, and still not free: a fair rule also needs two people who may say no": "Swapped, it is the same, and still not free. A fair rule also needs two people who may say no."
+   }
+  },
+  "answer-a-letter-about-two": {
+   "title": "Answer a letter",
+   "materials": "paper and pencil",
+   "setup": "An invented letter:\n{l}",
+   "say": "Answer in five sentences: “I am glad that you write,” “It is not your fault,” one fact, one step, and who can help.\nFacts you may use:\n{f}\nCross out “just,” “why do you not” and “you should have.”\nRead it as the letter writer. Could they do the step this week?\nLast, what may only a grown-up do here?",
+   "watch": [
+    {
+     "see": "If your answer has one small step and one person to go to.",
+     "means": "That can be done, even with fear.",
+     "next": "Write the first sentence that the letter writer could say to that person."
+    },
+    {
+     "see": "If you wrote “Just leave.”",
+     "means": "Leaving can be hard, and sometimes dangerous without help.",
+     "next": "Put “Tell somebody who can help you” in front of it."
+    },
+    {
+     "see": "If you wrote that the other one is a bad person.",
+     "means": "Perhaps so, but then the letter writer has to defend them.",
+     "next": "Write about what was done."
+    },
+    {
+     "see": "If one of the letters could be yours.",
+     "means": "Many people have written the same.",
+     "next": "A partner who hurts, threatens or controls: call love is respect, 1-866-331-9474, or text LOVEIS to 22522.\nTell a grown-up you trust too."
+    },
+    {
+     "see": "If this makes you think of somebody who hurts, threatens or touches you, at home or anywhere.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "These letters are invented. Never go alone to talk with somebody who has hurt or threatened you.",
+   "values": {
+    "no; it hurts, so it counts; you may tell her, and you may spend time with others; a friend can change, and you need not wait for it": "No. It hurts, so it counts. You may tell her, and you may spend time with others. A friend can change, and you need not wait for it.",
+    "a password belongs to one person; love needs no proof; whoever checks and forbids is controlling; a partner who hurts, threatens or controls: love is respect, call 1-866-331-9474 or text LOVEIS to 22522": "A password belongs to one person, and love needs no proof. Whoever checks and forbids is controlling. A partner who hurts, threatens or controls: call love is respect, 1-866-331-9474, or text LOVEIS to 22522.",
+    "you are not responsible for his feelings; it is not your fault; a grown-up outside has to know; Childhelp 1-800-422-4453, call day or night, or text GO; danger now: 911": "You are not responsible for his feelings, and it is not your fault. A grown-up outside has to know. Childhelp is 1-800-422-4453: call day or night, or text GO. Danger now: 911.",
+    "you are not to blame, and you need not go back; tell a grown-up now; call or text 988 for advice; 911 if she is in danger now": "You are not to blame, and you need not go back. Tell a grown-up now. Call or text 988 for advice. Call 911 if she is in danger now.",
+    "that is a threat and wrong; whom you tell is your decision; a school counselor or another grown-up you trust can help; you did nothing wrong": "That is a threat, and it is wrong. Whom you tell is your decision. A school counselor or another grown-up you trust can help. You did nothing wrong."
+   }
+  }
+ },
+ "lines": {
+  "tell": "These two people are invented. What does this show most? Tap one. Then tap the check mark.",
+  "tell.f": "Each may say no, be different or have a life of their own.",
+  "tell.q": "It may hurt, but both can speak and nobody has to be afraid. It can be talked over.",
+  "tell.c": "One decides over the other or makes them afraid. That is not all right, the first time either. Tell a grown-up you trust.",
+  "tell.w1": "It may hurt, but both can speak and nobody has to be afraid. It can be talked over. A feeling told openly is not control.",
+  "tell.w2": "It may hurt, but both can speak and nobody has to be afraid. It can be talked over. A parent may set limits, and that is not control in the bad sense.",
+  "tell.w3": "One decides over the other or makes them afraid, and that is not all right the first time either. Tell a grown-up you trust. It is meant to hold her. She should tell a grown-up and call or text 988. She is not to blame.",
+  "tell.w4": "One decides over the other or makes them afraid. That is not all right, the first time either. Tell a grown-up you trust. Boys may tell too, and nobody may hit.",
+  "tell.w5": "One decides over the other or makes them afraid. That is not all right, the first time either. Tell a grown-up you trust. It has to stop, and it is not the boy’s fault.",
+  "tell.w6": "One decides over the other or makes them afraid. That is not all right, the first time either. Tell a grown-up you trust. Whom he tells is his decision alone.",
+  "say": "An invented person says this after something went wrong. What does the sentence do? Tap one. Then tap the check mark.",
+  "say.o": "The person names their own act and puts nothing on the other one.",
+  "say.b": "The speaker’s act disappears behind something that the other one is or did.",
+  "say.p": "It shows what happens if the other one does not give in. That is pressure, and nobody has to give in to it.",
+  "say.w1": "The person names their own act and puts nothing on the other one. The anger is named, but not used as an excuse.",
+  "say.w2": "The speaker’s act disappears behind something that the other one is or did. It sounds like a sorry, but the act is missing.",
+  "say.w3": "The speaker’s act disappears behind something that the other one is or did. Making somebody doubt their own memory is a way to control them.",
+  "say.w4": "It shows what happens if the other one does not give in. That is pressure, and nobody has to give in to it. Send nothing, because whoever asks like this is in the wrong.",
+  "say.w5": "It is pressure, and nobody has to give in to it. This is too heavy for one person, so tell a grown-up. 988 gives advice, by call or text."
+ }
+}

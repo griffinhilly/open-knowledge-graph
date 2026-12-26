@@ -1,0 +1,713 @@
+{
+ "topic": "perspective-in-interior-spaces",
+ "learner": "self",
+ "understand": {
+  "box": "a room is a box seen from inside; draw the back wall first, then floor, ceiling and side walls out from its corners",
+  "way": "when you face the back wall, all edges that run toward it aim at one point on the horizon line: floor edges climb on the paper, ceiling edges fall",
+  "eye": "the horizon line is at eye height: about 5 feet when many adults stand, about 3 and a half to 4 when they sit",
+  "stick": "eye height is a measuring stick: a table half as high as your eyes reaches halfway from the floor to the horizon line, at every place in the room",
+  "see": "below eye level you see tops, above it undersides, at eye level only the edge",
+  "turn": "furniture that is turned has points of its own, on the same horizon line",
+  "light": "light from a window or a lamp: shadows start at the foot of a thing and run away from the light; the shadow of a hanging lamp is measured from the spot on the floor below the lamp"
+ },
+ "can": {
+  "side": {
+   "claim": "recognize",
+   "does": "says from eye height which side of a level board is seen"
+  },
+  "stick": {
+   "claim": "explain",
+   "does": "measures heights by the horizon line and finds what does not fit in a room"
+  },
+  "room": {
+   "claim": "produce",
+   "does": "constructs a room and measures furniture by eye height"
+  },
+  "wrong": {
+   "claim": "explain",
+   "does": "tests a room drawing for one common horizon line"
+  }
+ },
+ "errors": {
+  "sees-the-wrong-side": {
+   "looks": "mixes top and underside",
+   "suggests": "may think of the thing, not of the eye",
+   "next": "hold a book flat below your eyes, then above them"
+  },
+  "ties-the-horizon-to-the-room": {
+   "looks": "leaves the horizon line at one place in the room",
+   "suggests": "may see it as a line of the wall",
+   "next": "sit down and look again: what is level with your eyes now?"
+  },
+  "measures-on-the-paper": {
+   "looks": "uses one length for near and far",
+   "suggests": "may forget that the scale changes with depth",
+   "next": "compare with the distance from the floor to the horizon line at that place"
+  },
+  "sends-the-edge-the-wrong-way": {
+   "looks": "lets the floor edge fall or the ceiling edge rise",
+   "suggests": "may not ask where the horizon line is",
+   "next": "every such edge aims at the line: is it above or below?"
+  },
+  "own-horizon-for-furniture": {
+   "looks": "gives a chair another horizon line",
+   "suggests": "may draw each thing by itself",
+   "next": "lengthen its level edges: do they reach the line of the room?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "top-edge-or-underside",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "groups": {
+     "t": "its top",
+     "n": "its underside",
+     "e": "only its edge"
+    },
+    "items": [
+     {
+      "t": "A shelf 4 feet up. Your eyes are 5 feet up.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A window sill 3 feet up. You stand, eyes at 5 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A bed board 1 foot up. You sit, eyes at 4 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "The top step of a stool, 2 feet up. Your eyes are at 3 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A table 2.5 feet up. A child stands beside it, eyes at 3.5 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A counter 3 feet up. You sit on a bar stool, eyes at 4.5 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "In the drawing the shelf lies below the horizon line.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "The seat of a chair, when you stand before it.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A shelf 6 feet up. You stand on a step, eyes at 7 feet.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "The floor of a doll house on the ground, while you kneel beside it.",
+      "g": "t",
+      "e": {
+       "n": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A shelf 6 feet up. Your eyes are 5 feet up.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A window sill 3 feet up. You lie on a rug, eyes at 1 foot.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A table 2.5 feet up. You sit on the floor, eyes at 2 feet.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A lamp disk 7 feet up. You stand, eyes at 5 feet.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A shelf 4.5 feet up. You sit, eyes at 4 feet.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "In the drawing the shelf lies above the horizon line.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A counter 3 feet up. A small child looks at it, eyes at 2.5 feet.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "The balcony of a hall, seen from the ground floor.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "The ceiling board of an open closet, taller than you.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A cabinet floor 5.5 feet up. Your eyes are at 5 feet.",
+      "g": "n",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "e": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "t": "A shelf 5 feet up. Your eyes are 5 feet up.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A counter 3 feet up. You sit on a low stool, eyes at 3 feet.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A table 2.5 feet up. You kneel, eyes at 2.5 feet.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "In the drawing the shelf lies exactly on the horizon line.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "You bend your knees until the table top turns into a line.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A shelf 4 feet up. You sit, eyes at 4 feet.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A board 1 foot up. You lie on the floor, eyes at 1 foot.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A shelf 6.5 feet up. The photo was taken from 6.5 feet up.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "You move until neither top nor underside of the shelf can be seen.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     },
+     {
+      "t": "A sill 3.5 feet up. You sit, eyes at 3.5 feet.",
+      "g": "e",
+      "e": {
+       "t": "sees-the-wrong-side",
+       "n": "sees-the-wrong-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eye-height-as-a-stick",
+   "can": "stick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stick",
+    "items": [
+     {
+      "id": "i1",
+      "a": "up, toward the horizon line",
+      "no": {
+       "down, toward the lower edge": "sends-the-edge-the-wrong-way",
+       "level, like the floor itself": "sends-the-edge-the-wrong-way"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "down, toward the horizon line",
+      "no": {
+       "up, toward the upper edge": "sends-the-edge-the-wrong-way",
+       "level, like the ceiling itself": "sends-the-edge-the-wrong-way"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "halfway from the floor to the horizon line",
+      "no": {
+       "as far up as a table at the front": "measures-on-the-paper",
+       "exactly up to the horizon line": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "5 feet",
+      "no": {
+       "4 feet, since he is far away": "measures-on-the-paper",
+       "That depends on the size of the room.": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "8 feet",
+      "no": {
+       "6 feet": "measures-on-the-paper",
+       "4 feet": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "They get flatter.",
+      "no": {
+       "They get steeper.": "sends-the-edge-the-wrong-way",
+       "They stay as they were.": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "on the horizon line of the room",
+      "no": {
+       "at the one point of the room": "own-horizon-for-furniture",
+       "on a lower line of their own": "own-horizon-for-furniture"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "It has another eye height than the room.",
+      "no": {
+       "It stands too far to the left.": "own-horizon-for-furniture",
+       "It is drawn too dark for this room.": "own-horizon-for-furniture"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "the back wall",
+      "no": {
+       "the left wall": "sends-the-edge-the-wrong-way",
+       "the floor": "sends-the-edge-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "Its near side is longer than its far side.",
+      "no": {
+       "Its far side is longer than its near side.": "sends-the-edge-the-wrong-way",
+       "It stays a square, only smaller.": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "close to the floor",
+      "no": {
+       "under the ceiling": "sees-the-wrong-side",
+       "at the eye height of a standing adult": "sees-the-wrong-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One drawing, one eye: you see the top of the table and the underside of a chair seat that is lower than the table.",
+      "a": "Both are seen as described.",
+      "no": {
+       "The table is below eye level.": "sees-the-wrong-side",
+       "The seat is lower than the table.": "sees-the-wrong-side"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "at the spot on the floor right below the lamp",
+      "no": {
+       "at the vanishing point, where the walls run together": "own-horizon-for-furniture",
+       "at the switch beside the door": "own-horizon-for-furniture"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "the right one",
+      "no": {
+       "the left one": "sees-the-wrong-side",
+       "the top": "sees-the-wrong-side"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "horizon line and back wall",
+      "no": {
+       "the chair that stands nearest": "own-horizon-for-furniture",
+       "the pattern of the rug": "own-horizon-for-furniture"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "The room looks deeper.",
+      "no": {
+       "The room looks lower.": "ties-the-horizon-to-the-room",
+       "The viewer sits down.": "ties-the-horizon-to-the-room"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In an old Japanese picture the roof is left out, and you look into the rooms from above. The floor edges stay parallel.",
+      "a": "It shows what happens in several rooms at once.",
+      "no": {
+       "Old houses had no roofs.": "ties-the-horizon-to-the-room",
+       "The painter stood on a ladder in each room.": "own-horizon-for-furniture"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "Their tops lie halfway up to the horizon line.",
+      "no": {
+       "Their tops lie on one level line.": "measures-on-the-paper",
+       "They are equally wide.": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "undersides of tables and seats",
+      "no": {
+       "tops of tables and seats": "sees-the-wrong-side",
+       "tops of cabinets": "sees-the-wrong-side"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "as one level line",
+      "no": {
+       "as a board with its top showing": "sees-the-wrong-side",
+       "as a board with its underside showing": "sees-the-wrong-side"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "at one and a half times the way to the horizon line",
+      "no": {
+       "at the same height as the ceiling edge, wherever it hangs in the room": "measures-on-the-paper",
+       "halfway up to the horizon line": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The back wall is 8 feet high and 16 cm high in the drawing. Your eyes are 5 feet up.",
+      "a": "10 cm",
+      "no": {
+       "8 cm": "ties-the-horizon-to-the-room",
+       "5 cm": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The back wall is 10 feet high and 15 cm high in the drawing. Your eyes are 4 feet up.",
+      "a": "6 cm",
+      "no": {
+       "7.5 cm": "ties-the-horizon-to-the-room",
+       "4 cm": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The back wall is 9 feet high and 18 cm high in the drawing. Your eyes are 3 feet up.",
+      "a": "6 cm",
+      "no": {
+       "9 cm": "ties-the-horizon-to-the-room",
+       "12 cm": "measures-on-the-paper"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The back wall is 8 feet high and 12 cm high in the drawing. Your eyes are 2 feet up.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "ties-the-horizon-to-the-room",
+       "2 cm": "measures-on-the-paper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "room-from-the-wall-out",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "5 feet, standing",
+      "c": "10",
+      "x": "a table, 2.5 feet high"
+     },
+     {
+      "e": "4 feet, sitting on a chair",
+      "c": "8",
+      "x": "a bench, 1 foot high"
+     },
+     {
+      "e": "2 feet, sitting on the floor",
+      "c": "4",
+      "x": "a stool, 1 foot high"
+     }
+    ]
+   },
+   "materials": "paper, wide side at the bottom | pencil | ruler with centimeters",
+   "setup": "back wall: 20 cm wide and 16 cm high, in the middle of the sheet; it stands for 10 by 8 feet, so 1 foot is 2 cm. your eyes: {e}",
+   "ask": "horizon line: {c} cm above the floor line of the wall | one point on it, not quite in the middle | from the point through each corner of the wall, light lines outward: floor, ceiling, side walls | put in {x}, twice: near the wall and close to you; which part of the way from floor to horizon line does it take? | a door in the side wall | check: tops below the line, undersides above it | write down what would change if you stood on a chair in a story",
+   "watch": [
+    {
+     "see": "floor edges fall from the wall to the front",
+     "means": "right: seen from far to near they go down",
+     "next": "say the direction: toward the point they climb"
+    },
+    {
+     "see": "the near table is as high as the far one",
+     "means": "it was measured with one ruler length",
+     "next": "measure from its own foot to the horizon line"
+    },
+    {
+     "see": "the point is put in the exact middle",
+     "means": "allowed; then both side walls look alike",
+     "next": "move it and watch the walls change"
+    },
+    {
+     "see": "the sheet is too small",
+     "means": "the lines may end at the edge",
+     "next": "make the wall 10 by 8 cm and halve all numbers"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-chair-is-wrong",
+   "can": "wrong",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a room of your own drawing, with one chair that has another horizon line"
+     },
+     {
+      "r": "a room in a comic or a picture book"
+     },
+     {
+      "r": "a photo of a room, with a table drawn into it by you"
+     }
+    ]
+   },
+   "materials": "the picture, or a tracing of it | pencil | long ruler",
+   "setup": "your picture: {r}",
+   "ask": "find edges that are level and run back: shelves, tables, floor, window | lengthen them lightly: at which height do they meet? | that is the eye height; mark the line right across | test each piece of furniture against it | which one does not fit? prove it with two lines | mend it, or write why the maker may have wanted it so | last: is the eye of a sitting, a standing or a flying person?",
+   "watch": [
+    {
+     "see": "the lines of a turned chair meet beside the room point",
+     "means": "right, as long as it is on the same line",
+     "next": "check the height only"
+    },
+    {
+     "see": "an edge that climbs is used, such as a stair rail",
+     "means": "only level edges reach the line",
+     "next": "choose another edge"
+    },
+    {
+     "see": "several eye heights in a picture book",
+     "means": "perhaps a choice: each thing from its best side",
+     "next": "say what the picture gains"
+    },
+    {
+     "see": "no edge is long enough",
+     "means": "short edges give loose results",
+     "next": "use two or three and take the middle"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing one or two points": "linear-perspective-1-and-2-point",
+  "constructing tiles": "perspective-grid-construction",
+  "whether a room feels cozy or cold": "not scored"
+ },
+ "sources": [
+  "https://gutenberg.org/files/20165/20165-h/20165-h.htm",
+  "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+  "computed by script: heights as parts of eye height"
+ ],
+ "lines": {
+  "side": "the board is flat and level. what do you see of it?",
+  "side.t": "the board lies lower than your eyes",
+  "side.n": "the board lies higher than your eyes",
+  "side.e": "the board lies exactly as high as your eyes",
+  "stick.i1": "you face the back wall of a room. which way do the side edges of the floor run on the paper, from near to far?",
+  "stick.i1.why": "the floor lies below your eyes, so its edges climb to the point at eye height",
+  "stick.i2": "You face the back wall of a room. Which way do the side edges of the ceiling run on the paper, from near to far?",
+  "stick.i2.why": "the ceiling lies above your eyes, so its edges fall to the same point",
+  "stick.i3": "your eyes are 5 feet up. a table is 2.5 feet high and stands at the far wall. how far up does it reach on the paper there?",
+  "stick.i3.why": "2.5 is half of 5, and this holds at every place in the room",
+  "stick.i4": "your eyes are 5 feet up. a boy stands at the back, and the horizon line runs just over his hair. how tall is he?",
+  "stick.i4.why": "what ends on the line is as high as your eyes",
+  "stick.i5": "your eyes are 4 feet up. a door frame reaches twice as high as the horizon line, measured from its foot. how high is it?",
+  "stick.i5.why": "from the floor to the line is 4 feet at this place; twice that is 8",
+  "stick.i6": "you stand up and draw the same room again. what happens to the ceiling edges beside the back wall?",
+  "stick.i6.why": "your eyes are closer to the ceiling now, so less of it is seen",
+  "stick.i7": "a chair is turned in a room that you see with one point. where do the points of its seat edges lie?",
+  "stick.i7.why": "the seat is level, so its points are at eye height; its direction is not that of the walls",
+  "stick.i8": "a chair looks as if it slid down out of the picture. its seat edges run to a line far above the horizon line. what is wrong?",
+  "stick.i8.why": "level edges must all reach the one horizon line",
+  "stick.i9": "which part of a room drawn with one point keeps its true form?",
+  "stick.i9.why": "it is parallel to the paper; the others run away from you",
+  "stick.i10": "a square picture hangs on the left side wall. how does it look when you face the back wall?",
+  "stick.i10.why": "top and bottom edges run together toward the point, so the far side is shorter",
+  "stick.i11": "a photo shows the undersides of all tables in a room. where was the camera?",
+  "stick.i11.why": "undersides show only above the eye, so the camera was lower than the table tops",
+  "stick.i12": "which sentence about this room cannot be true?",
+  "stick.i12.why": "if the higher table shows its top, the lower seat must show its top too",
+  "stick.i13": "a lamp hangs from the ceiling. where do you begin to find the shadow of a chair on the floor?",
+  "stick.i13.why": "seen from above, light spreads from that spot, so the shadows run away from it",
+  "stick.i14": "a window in the left wall is the only light. which side of a box on the floor is dark?",
+  "stick.i14.why": "the right side is turned away from the window",
+  "stick.i15": "what should be drawn first, if a room with much furniture has to fit together?",
+  "stick.i15.why": "all other edges and heights are measured from these two",
+  "stick.i16": "the back wall is drawn smaller, and the horizon line and the outer frame stay. what changes?",
+  "stick.i16.why": "a smaller back wall stands farther away; eye height is the same part of the wall as before",
+  "stick.i17": "why is this no mistake?",
+  "stick.i17.why": "the plan is to tell a story, not to copy what one eye sees from the door",
+  "stick.i18": "your eyes are 5 feet up. two tables, each 2.5 feet high, stand near and far. what is the same for both on the paper?",
+  "stick.i18.why": "the scale changes with depth, the part of eye height does not",
+  "stick.i19": "a cat’s view of the room is drawn, eyes 1 foot up. what do you see most of?",
+  "stick.i19.why": "nearly everything is above eyes that are 1 foot up",
+  "stick.i20": "a shelf hangs exactly at your eye height. how is it drawn?",
+  "stick.i20.why": "at eye height neither top nor underside can be seen",
+  "stick.i21": "your eyes are 5 feet up. a lamp disk hangs 7.5 feet up, near or far. where is it drawn, measured from the floor below it?",
+  "stick.i21.why": "7.5 divided by 5 is one and a half, and this part stays the same at every distance",
+  "stick.i22": "how high on the drawn back wall does the horizon line lie?",
+  "stick.i22.why": "16 cm stand for 8 feet, so 1 foot is 2 cm, and 5 feet are 10 cm",
+  "stick.i23": "how high on the drawn back wall does the horizon line lie?",
+  "stick.i23.why": "15 cm stand for 10 feet, so 1 foot is 1.5 cm, and 4 feet are 6 cm",
+  "stick.i24": "how high on the drawn back wall does the horizon line lie?",
+  "stick.i24.why": "18 cm stand for 9 feet, so 1 foot is 2 cm, and 3 feet are 6 cm",
+  "stick.i25": "how high on the drawn back wall does the horizon line lie?",
+  "stick.i25.why": "12 cm stand for 8 feet, so 1 foot is 1.5 cm, and 2 feet are 3 cm"
+ }
+}

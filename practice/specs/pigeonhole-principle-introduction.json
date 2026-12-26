@@ -1,0 +1,841 @@
+{
+ "topic": "pigeonhole-principle-introduction",
+ "learner": "self",
+ "understand": {
+  "more": "with more things than boxes, some box holds at least two things",
+  "worst": "to be certain, think of the unluckiest case: one in each box, then one more",
+  "many": "to be certain of three in one box: two in each box, then one more",
+  "which": "the principle says that there is such a box, not which one",
+  "choose": "the skill is to find out what the things are and what the boxes are"
+ },
+ "can": {
+  "must": {
+   "claim": "recognize",
+   "does": "tells what must happen from what only may happen"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "finds the smallest number that makes something certain"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "tries to avoid a match, fails, and explains why it cannot be avoided"
+  }
+ },
+ "errors": {
+  "stops-at-the-boxes": {
+   "looks": "takes as many things as there are boxes",
+   "suggests": "each box could get just one",
+   "next": "could they still all be different?"
+  },
+  "hopes-for-luck": {
+   "looks": "gives the number for the luckiest case",
+   "suggests": "certain means: also with bad luck",
+   "next": "what is the unluckiest way?"
+  },
+  "takes-the-most-of-one-kind": {
+   "looks": "counts how many of a kind there are",
+   "suggests": "the kinds are the boxes, not the pieces",
+   "next": "how many different kinds are there?"
+  },
+  "takes-too-many": {
+   "looks": "gives a number that works, but not the smallest",
+   "suggests": "one fewer would do as well",
+   "next": "does it still work with one fewer?"
+  },
+  "names-the-box": {
+   "looks": "says which box it is",
+   "suggests": "the principle does not tell",
+   "next": "could the full box be another one?"
+  },
+  "takes-likely-for-certain": {
+   "looks": "takes what often happens for what must happen",
+   "suggests": "often is not always",
+   "next": "can you arrange it so that it does not happen?"
+  },
+  "misses-that-it-must": {
+   "looks": "says that it can be avoided",
+   "suggests": "it may feel like chance",
+   "next": "try it: put the things in and avoid it"
+  },
+  "thinks-they-spread-evenly": {
+   "looks": "thinks each box gets about the same",
+   "suggests": "they can fall in any way",
+   "next": "could they all be in one box?"
+  },
+  "forgets-which-kind-is-asked": {
+   "looks": "gives the number for any color",
+   "suggests": "the color was named",
+   "next": "which socks can come first, if you are unlucky?"
+  },
+  "takes-one-too-few": {
+   "looks": "has only one of the wanted kind for certain",
+   "suggests": "two are asked",
+   "next": "count on by one"
+  },
+  "takes-the-smaller-kind": {
+   "looks": "empties the smaller kind first",
+   "suggests": "bad luck takes the larger one",
+   "next": "what is the longest run of one color?"
+  },
+  "stops-at-two-of-a-kind": {
+   "looks": "gives the number for two of a kind, or another low count",
+   "suggests": "more are asked, or another kind",
+   "next": "fill each box as far as it may go, then add one"
+  },
+  "miscounts-the-boxes": {
+   "looks": "has a wrong number of boxes",
+   "suggests": "zero is easily forgotten, or pairs were not all counted",
+   "next": "list the first and the last box"
+  },
+  "rounds-down": {
+   "looks": "rounds down",
+   "suggests": "the rest must sit somewhere too",
+   "next": "what happens to the children who are left?"
+  },
+  "swaps-things-and-boxes": {
+   "looks": "takes the things for the boxes",
+   "suggests": "the boxes are what they are sorted by",
+   "next": "what is put into what?"
+  },
+  "shows-a-case-that-fits": {
+   "looks": "gives a case in which the claim is true",
+   "suggests": "that does not break it",
+   "next": "look for one where it is false"
+  },
+  "changes-the-question": {
+   "looks": "changes the numbers of the claim",
+   "suggests": "it must be tested with its own numbers",
+   "next": "keep the numbers that the claim names"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every case",
+   "next": "try a case that looks quite different"
+  }
+ },
+ "tasks": [
+  {
+   "id": "must-or-may",
+   "can": "must",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "ask": "must",
+    "groups": {
+     "m": "it must happen",
+     "p": "it can happen, but need not"
+    },
+    "items": [
+     {
+      "t": "5 balls lie in 4 boxes. Some box has at least 2 balls.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "13 people are in a room. Two of them have their birthday in the same month.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "8 people meet. Two of them were born on the same day of the week.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "3 socks, each black or white. Two of them have the same color.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "27 words. Two of them begin with the same letter of the alphabet from A to Z.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "367 people. Two of them have the same birthday.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "11 whole numbers. Two of them end in the same digit.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "4 whole numbers. Two of them leave the same remainder when divided by 3.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "7 pens lie in 3 drawers. Some drawer has at least 3 pens.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "25 students. Some month has at least 3 of their birthdays.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "10 children share 9 chairs, and all sit. Some chair has at least 2 children.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "3 whole numbers. Two of them are both even or both odd.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "6 letters go into 5 mailboxes. Some mailbox gets more than one letter.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "5 cards from a set with 4 colors. Two of them have the same color.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "32 children in a class. Two of them have their birthday on the same day of the month.",
+      "g": "m",
+      "e": {
+       "p": "misses-that-it-must"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "5 balls lie in 4 boxes. No box is empty.",
+      "g": "p",
+      "e": {
+       "m": "thinks-they-spread-evenly"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "5 balls lie in 4 boxes. The first box has at least 2 balls.",
+      "g": "p",
+      "e": {
+       "m": "names-the-box"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "12 people are in a room. Two of them have their birthday in the same month.",
+      "g": "p",
+      "e": {
+       "m": "takes-likely-for-certain"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "13 people are in a room. Two of them have their birthday in May.",
+      "g": "p",
+      "e": {
+       "m": "names-the-box"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "2 socks, each black or white. Both have the same color.",
+      "g": "p",
+      "e": {
+       "m": "takes-likely-for-certain"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "60 people. Two of them have the same birthday.",
+      "g": "p",
+      "e": {
+       "m": "takes-likely-for-certain"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "10 whole numbers. Two of them end in the same digit.",
+      "g": "p",
+      "e": {
+       "m": "stops-at-the-boxes"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "6 pens lie in 3 drawers. Some drawer has at least 3 pens.",
+      "g": "p",
+      "e": {
+       "m": "takes-likely-for-certain"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "24 students. Some month has at least 3 of their birthdays.",
+      "g": "p",
+      "e": {
+       "m": "stops-at-the-boxes"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "7 people meet. Two of them were born on the same day of the week.",
+      "g": "p",
+      "e": {
+       "m": "stops-at-the-boxes"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "13 people are in a room. There is a birthday in every month.",
+      "g": "p",
+      "e": {
+       "m": "thinks-they-spread-evenly"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "9 letters go into 5 mailboxes. Exactly one mailbox has more than one letter.",
+      "g": "p",
+      "e": {
+       "m": "thinks-they-spread-evenly"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "20 words. Two of them begin with the same letter.",
+      "g": "p",
+      "e": {
+       "m": "takes-likely-for-certain"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "4 children pick one of 3 ice cream flavors each. Every flavor is picked.",
+      "g": "p",
+      "e": {
+       "m": "thinks-they-spread-evenly"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "4 cards from a set with 4 colors. Two of them have the same color.",
+      "g": "p",
+      "e": {
+       "m": "stops-at-the-boxes"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-to-be-certain",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hole",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A drawer in the dark: black and white socks, 10 of each.",
+      "a": "3",
+      "no": {
+       "2": "hopes-for-luck",
+       "11": "takes-the-most-of-one-kind"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A drawer in the dark: black, white, red and blue socks, many of each.",
+      "a": "5",
+      "no": {
+       "4": "stops-at-the-boxes",
+       "8": "takes-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A drawer in the dark: 10 black and 10 white socks.",
+      "a": "12",
+      "no": {
+       "3": "forgets-which-kind-is-asked",
+       "11": "takes-one-too-few"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A drawer in the dark: 6 red and 8 blue socks.",
+      "a": "9",
+      "no": {
+       "2": "hopes-for-luck",
+       "7": "takes-the-smaller-kind"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bag of marbles in 3 colors, many of each",
+      "a": "7",
+      "no": {
+       "4": "stops-at-two-of-a-kind",
+       "9": "takes-too-many"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bag of marbles in 5 colors, many of each",
+      "a": "16",
+      "no": {
+       "6": "stops-at-two-of-a-kind",
+       "20": "takes-too-many"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Birthdays by month",
+      "a": "13",
+      "no": {
+       "12": "stops-at-the-boxes",
+       "24": "takes-too-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Birthdays by month",
+      "a": "37",
+      "no": {
+       "48": "takes-too-many",
+       "13": "stops-at-two-of-a-kind"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Whole numbers and their last digit",
+      "a": "11",
+      "no": {
+       "10": "stops-at-the-boxes",
+       "9": "miscounts-the-boxes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Whole numbers, divided by 7",
+      "a": "8",
+      "no": {
+       "7": "stops-at-the-boxes",
+       "14": "takes-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A number cube with the numbers 1 to 6",
+      "a": "7",
+      "no": {
+       "6": "stops-at-the-boxes",
+       "2": "hopes-for-luck"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "50 books stand on 7 shelves.",
+      "a": "Some shelf has at least 8 books.",
+      "no": {
+       "Every shelf has at least 7 books.": "thinks-they-spread-evenly",
+       "The lowest shelf has the most.": "names-the-box"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "30 children, 4 buses",
+      "a": "8",
+      "no": {
+       "7": "rounds-down",
+       "30": "takes-one-example-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "13 people, 12 months",
+      "a": "the months",
+      "no": {
+       "the people": "swaps-things-and-boxes",
+       "the birthday cakes": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two of any 4 whole numbers differ by a multiple of 3.",
+      "a": "the remainders 0, 1 and 2",
+      "no": {
+       "the 4 whole numbers": "swaps-things-and-boxes",
+       "the multiples of 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You pick 6 different numbers from 1 to 10. Boxes: 1 and 10, 2 and 9, 3 and 8, 4 and 7, 5 and 6.",
+      "a": "Two of them add up to 11.",
+      "no": {
+       "Two of them add up to 10.": "may-be-guessing",
+       "One of them is 6.": "names-the-box"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You pick different numbers from 1 to 8 and want two that stand next to each other in counting.",
+      "a": "5",
+      "no": {
+       "4": "stops-at-the-boxes",
+       "8": "takes-too-many"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A town has 200,001 people. Nobody has more than 200,000 hairs on their head.",
+      "a": "No: 0 to 200,000 are 200,001 different numbers.",
+      "no": {
+       "Yes, there are more people than numbers.": "miscounts-the-boxes",
+       "Yes, some of them have no hair.": "takes-likely-for-certain"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ravi: among 13 people, two have their birthday in January.",
+      "a": "The month is not known.",
+      "no": {
+       "The number 13 is too small.": "miscounts-the-boxes",
+       "Nothing is wrong.": "names-the-box"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Gia: 10 pigeons in 9 holes, so every hole has a pigeon.",
+      "a": "all 10 in one hole",
+      "no": {
+       "2 in one hole, 1 in each other": "shows-a-case-that-fits",
+       "11 pigeons in 9 holes": "changes-the-question"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 3 colors of socks\nLine 2: worst case: one of each, 3 socks\nLine 3: so 3 socks are enough for a pair",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 20 people, 7 days of the week\nLine 2: 20 ÷ 7 is more than 2\nLine 3: so on every day at least 2 were born",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "There are 8 gloves in a box: 4 left ones and 4 right ones, all alike in color.",
+      "a": "5",
+      "no": {
+       "2": "hopes-for-luck",
+       "3": "stops-at-two-of-a-kind"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Take the first and the last letter of each student’s name, from A to Z. There are 26 × 26 = 676 such pairs.",
+      "a": "677",
+      "no": {
+       "27": "miscounts-the-boxes",
+       "53": "miscounts-the-boxes"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Five points are marked inside a square of 2 by 2 feet. You cut the square into 4 squares of 1 by 1 foot.",
+      "a": "Two points lie in the same small square.",
+      "no": {
+       "Each small square has a point.": "thinks-they-spread-evenly",
+       "Two points lie in the middle.": "names-the-box"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "6 people shake hands, each pair at most once. The number of hands shaken goes from 0 to 5 for each.",
+      "a": "No: whoever has 5 shook hands with all.",
+      "no": {
+       "Yes, all six numbers can appear.": "takes-likely-for-certain",
+       "Yes, if they come late.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You are certain of two equal things after n + 1 tries, and not before.",
+      "a": "n",
+      "no": {
+       "n + 1": "swaps-things-and-boxes",
+       "2n": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tara: with 9 beans in 4 cups, some cup has exactly 3.",
+      "a": "9, 0, 0 and 0 beans",
+      "no": {
+       "3, 2, 2 and 2 beans": "shows-a-case-that-fits",
+       "4, 4, 4 and 4 beans": "changes-the-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You pick numbers from 1 to 20. No two of them may differ by 10.",
+      "a": "10",
+      "no": {
+       "11": "misses-that-it-must",
+       "20": "misses-that-it-must"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "There are more things than boxes. Suppose that every box holds at most one thing.",
+      "a": "Some things would have no box.",
+      "no": {
+       "Every box would hold one thing.": "thinks-they-spread-evenly",
+       "The first box would be full.": "names-the-box"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "try-to-avoid-it",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "beans and cups",
+      "n": "5",
+      "b": "4",
+      "k": "1",
+      "f": "4 are in, the fifth must join another",
+      "q": "9, because 4 × 2 = 8 fit with two in each"
+     },
+     {
+      "m": "buttons and cups",
+      "n": "7",
+      "b": "3",
+      "k": "2",
+      "f": "6 are in, the seventh makes three",
+      "q": "10, because 3 × 3 = 9 fit with three in each"
+     },
+     {
+      "m": "paper clips and circles",
+      "n": "6",
+      "b": "5",
+      "k": "1",
+      "f": "5 are in, the sixth must join another",
+      "q": "11, because 5 × 2 = 10 fit with two in each"
+     },
+     {
+      "m": "dried peas and cups",
+      "n": "9",
+      "b": "4",
+      "k": "2",
+      "f": "8 are in, the ninth makes three",
+      "q": "13, because 4 × 3 = 12 fit with three in each"
+     }
+    ]
+   },
+   "materials": "{m}, a pencil and paper",
+   "setup": "{n} small things and {b} cups or circles on paper",
+   "ask": "put all {n} things in so that no cup has more than {k}; can you? | write down how far you came before you had to break the rule ({f}) | what is the unluckiest way to fill the cups? how many things does it use? | say what is certain with {n} things, and what is not (which cup? are all cups used?) | with {n} things some cup is certain to hold more than {k}; how many things make it certain that some cup holds one more than that? ({q}) | find a case from your day with the same numbers of things and boxes, or others, and say what is what",
+   "watch": [
+    {
+     "see": "“perhaps there is a clever way”",
+     "means": "good to doubt",
+     "next": "count how many things fit at most, without putting any in"
+    },
+    {
+     "see": "“each cup has at least one”",
+     "means": "the principle does not say that",
+     "next": "put all of them into one cup: is the rule still right?"
+    },
+    {
+     "see": "the case from the day is only likely",
+     "means": "certain needs more things than boxes",
+     "next": "count the boxes"
+    }
+   ],
+   "safety": "small things: keep them away from very young children"
+  }
+ ],
+ "left_out": {
+  "fresh numbers of kinds and of equal things": "no form; the smallest number is asked 11 times in the fixed list",
+  "the six people who know each other or not": "too hard here"
+ },
+ "sources": [
+  "https://artofproblemsolving.com/wiki/index.php/Box_principle (summary only)",
+  "https://cs.clarku.edu/~cs122/class/pigeonhole/ (summary only)"
+ ],
+ "lines": {
+  "must": "Must it happen, or can it only happen?",
+  "must.r1": "With at most one in each box there would be at most 4 balls.",
+  "must.r2": "There are 12 months for 13 people.",
+  "must.r3": "There are only 7 days of the week.",
+  "must.r4": "Two colors for three socks.",
+  "must.r5": "There are 26 letters.",
+  "must.r6": "With February 29 there are 366 days.",
+  "must.r7": "There are 10 last digits, 0 to 9.",
+  "must.r8": "The remainder can only be 0, 1 or 2.",
+  "must.r9": "With at most 2 in each there would be at most 6.",
+  "must.r10": "With at most 2 in each month there would be at most 24.",
+  "must.r11": "One on each chair makes only 9.",
+  "must.r12": "Even and odd are two boxes for three numbers.",
+  "must.r13": "One in each uses up only 5.",
+  "must.r14": "Four colors for five cards.",
+  "must.r15": "A month has at most 31 days, so there are 31 boxes.",
+  "must.r16": "All 5 balls could lie in one box.",
+  "must.r17": "It could be any of the boxes.",
+  "must.r18": "Each could have a month of their own.",
+  "must.r19": "Some month has two, but nobody says which.",
+  "must.r20": "One can be black and one white.",
+  "must.r21": "It is very likely, but there are 366 days for 60 people.",
+  "must.r22": "0, 1, 2 and so on to 9 end in ten different digits.",
+  "must.r23": "Two in each drawer: none has 3.",
+  "must.r24": "Two in each month is possible.",
+  "must.r25": "One for each day is possible.",
+  "must.r26": "All could be born in June.",
+  "must.r27": "Two mailboxes could have 3 letters each.",
+  "must.r28": "There are 26 letters, so all 20 could begin differently.",
+  "must.r29": "All four could pick lemon.",
+  "must.r30": "One of each color is possible.",
+  "hole.i1": "How many must you take to be certain of two of one color?",
+  "hole.i1.why": "The first two can differ. The third one matches one of them.",
+  "hole.i2": "How many must you take to be certain of two of one color?",
+  "hole.i2.why": "Four can all differ. The fifth must match.",
+  "hole.i3": "How many must you take to be certain of two black ones?",
+  "hole.i3.why": "With bad luck all 10 white ones come first.",
+  "hole.i4": "How many must you take to be certain of one of each color?",
+  "hole.i4.why": "With bad luck all 8 blue ones come first.",
+  "hole.i5": "How many must you take to be certain of three of one color?",
+  "hole.i5.why": "Two of each color are 6. The next one makes three.",
+  "hole.i6": "How many must you take to be certain of four of one color?",
+  "hole.i6.why": "Three of each color are 15. Then one more.",
+  "hole.i7": "How many people make it certain that two share a month?",
+  "hole.i7.why": "Twelve could have a month each.",
+  "hole.i8": "How many people make it certain that four share a month?",
+  "hole.i8.why": "Three in each month are 36. Then one more.",
+  "hole.i9": "How many numbers make it certain that two end in the same digit?",
+  "hole.i9.why": "The digits 0 to 9 are ten boxes.",
+  "hole.i10": "How many numbers make it certain that two leave the same remainder?",
+  "hole.i10.why": "The remainders 0 to 6 are 7 boxes.",
+  "hole.i11": "How many rolls make it certain that some number comes twice?",
+  "hole.i11.why": "Six rolls can all be different.",
+  "hole.i12": "What is certain?",
+  "hole.i12.why": "With at most 7 on each there would be only 49.",
+  "hole.i13": "How many children are at least in the fullest bus?",
+  "hole.i13.why": "With at most 7 in each there would be only 28.",
+  "hole.i14": "What are the boxes here?",
+  "hole.i14.why": "Each person is put into the month of the birthday.",
+  "hole.i15": "What are the boxes in the proof?",
+  "hole.i15.why": "Two numbers with the same remainder differ by a multiple of 3.",
+  "hole.i16": "What must happen?",
+  "hole.i16.why": "Six numbers for five boxes, so both numbers of one box are picked.",
+  "hole.i17": "How many make it certain?",
+  "hole.i17.why": "Boxes: 1 and 2, 3 and 4, 5 and 6, 7 and 8. But 1, 3, 5, 7 avoid it.",
+  "hole.i18": "Must two have the same number of hairs?",
+  "hole.i18.why": "Zero counts too. One more person would make it certain.",
+  "hole.i19": "What is wrong?",
+  "hole.i19.why": "Some month has two. Which one can be different each time.",
+  "hole.i20": "Which case shows that she is wrong?",
+  "hole.i20.why": "Then 8 holes are empty.",
+  "hole.i21": "Where is the first mistake?",
+  "hole.i21.why": "The three are all different. The fourth sock makes the pair.",
+  "hole.i22": "Where is the first mistake?",
+  "hole.i22.why": "Only some day has at least 3. Others can have none.",
+  "hole.i23": "How many must you take to be certain of a left and a right one?",
+  "hole.i23.why": "With bad luck the first four are all left ones.",
+  "hole.i24": "How many students make it certain that two have the same pair?",
+  "hole.i24.why": "Each pair of letters is one box.",
+  "hole.i25": "What is certain?",
+  "hole.i25.why": "Five points for four small squares.",
+  "hole.i26": "Can one have 0 while another has 5?",
+  "hole.i26.why": "So only 5 of the 6 numbers can appear together, and two people share one.",
+  "hole.i27": "How many kinds are there?",
+  "hole.i27.why": "One of each kind makes n. The next one must repeat.",
+  "hole.i28": "Which case shows that she is wrong?",
+  "hole.i28.why": "All 9 beans can sit in one cup. Then no cup has exactly 3.",
+  "hole.i29": "How many can you pick at most?",
+  "hole.i29.why": "The boxes are 1 and 11, 2 and 12, up to 10 and 20. Each box gives one number at most.",
+  "hole.i30": "What would follow?",
+  "hole.i30.why": "One thing for each box uses up only as many things as there are boxes. So the supposition is false."
+ }
+}

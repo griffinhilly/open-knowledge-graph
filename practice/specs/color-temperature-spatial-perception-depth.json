@@ -1,0 +1,882 @@
+{
+ "topic": "color-temperature-spatial-perception-depth",
+ "learner": "self",
+ "understand": {
+  "clues": "a flat picture gives clues to depth: covering, size, place on the ground, lines that run together, haze, and perhaps warm and cool",
+  "strong": "covering is the most reliable; warm and cool is weak and shows mostly when the others are silent",
+  "agree": "depth is convincing when the clues agree; a clue that speaks against the rest makes a picture look odd, sometimes on purpose",
+  "haze": "the clue in far hills is haze: paler, less contrast, toward the color of the sky; the bluish color is only part of it",
+  "twin": "this page: many clues at once and what color can add; whether color alone works is tested on color-temperature-spatial-effects; what air does is on atmospheric-perspective-and-depth-illusion"
+ },
+ "can": {
+  "conflict": {
+   "claim": "explain",
+   "does": "finds the clue that speaks against the others and mends it"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "says what a clue says about distance, or that it says nothing sure"
+  },
+  "stage": {
+   "claim": "produce",
+   "does": "builds a layered picture, swaps the colors and watches the depth"
+  },
+  "puzzle": {
+   "claim": "transfer",
+   "does": "makes a picture whose clues disagree on purpose"
+  }
+ },
+ "errors": {
+  "takes-an-agreeing-clue": {
+   "looks": "names a clue that agrees with another one",
+   "suggests": "may not have asked each clue in turn",
+   "next": "write A or B beside each clue"
+  },
+  "color-beats-covering": {
+   "looks": "lets the color decide",
+   "suggests": "may have learned that warm is near",
+   "next": "look first at what covers what"
+  },
+  "reads-it-the-wrong-way": {
+   "looks": "reads a clue the wrong way round",
+   "suggests": "which way it points got lost",
+   "next": "think of a real meadow: where do near things stand?"
+  },
+  "one-clue-is-enough": {
+   "looks": "stops at one clue",
+   "suggests": "a picture has many",
+   "next": "go through covering, size, place, haze"
+  },
+  "says-near": {
+   "looks": "says that it speaks for near",
+   "suggests": "may go by strength of color",
+   "next": "ask: does this happen only with near things?"
+  },
+  "says-far": {
+   "looks": "says that it speaks for far",
+   "suggests": "may go by the color blue or by height",
+   "next": "ask: could a near thing look like that too?"
+  },
+  "says-nothing": {
+   "looks": "says that it tells nothing sure",
+   "suggests": "may be too careful",
+   "next": "ask: what is the usual reason for this look?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-clue-disagrees",
+   "can": "conflict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clash",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A drawing with tree A and tree B. In real life both have one size and one color strength. Tree A covers part of tree B. The color of tree B leans more to orange. On the open ground, the foot of tree A is lower.",
+      "a": "warm and cool",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "place on the ground": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "House A and house B are twins in real life: one size, one color strength. In the drawing: House A stands lower on the open ground. House B is drawn much smaller. House A is the cooler one.",
+      "a": "warm and cool",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "place on the ground": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Someone has drawn boat A and boat B. The real ones are equal in size and color strength. The color of boat A leans more to orange. Haze lies over boat A, while boat B is dark and crisp. Boat A covers part of boat B.",
+      "a": "haze",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Compare two things in a sketch, tent A and tent B. They are of one kind, size and color strength. The color of tent A leans more to orange. Haze lies over tent A, while tent B is dark and crisp. Tent A is drawn much larger.",
+      "a": "haze",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The sketch shows one kind of sheep twice, as A and B. Real size and color strength are equal. On paper, sheep A is twice as tall. Sheep B stands lower on the open ground. Part of sheep B is hidden behind sheep A.",
+      "a": "place on the ground",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "size": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Here are notes on a picture with post A and post B, a matching pair in real life. Post B is the cooler one. Post A covers part of post B. Post A is drawn much smaller.",
+      "a": "size",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A drawing with car A and car B. In real life both have one size and one color strength. Car B covers part of car A. Car B looks pale and hazy, car A dark and sharp. Car B is the cooler one.",
+      "a": "covering",
+      "no": {
+       "haze": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Person A and person B are twins in real life: one size, one color strength. In the drawing: Person B is drawn much larger. Person B stands higher up on the open ground. Person A overlaps person B.",
+      "a": "size",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "place on the ground": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone has drawn rock A and rock B. The real ones are equal in size and color strength. Rock B stands higher up on the open ground. Rock B is the cooler one. Rock B is drawn much larger.",
+      "a": "size",
+      "no": {
+       "place on the ground": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Compare two things in a sketch, cow A and cow B. They are of one kind, size and color strength. Cow A stands higher up on the open ground. Haze lies over cow B, while cow A is dark and crisp. Cow A covers part of cow B.",
+      "a": "place on the ground",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The sketch shows one kind of bench twice, as A and B. Real size and color strength are equal. On the open ground, the foot of bench B is lower. Bench A is drawn much larger. Bench B looks pale and hazy, bench A dark and sharp.",
+      "a": "place on the ground",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Here are notes on a picture with tower A and tower B, a matching pair in real life. On the open ground, the foot of tower A is lower. Tower B is darker and sharper, tower A is pale and hazy. The color of tower A leans more to orange.",
+      "a": "haze",
+      "no": {
+       "place on the ground": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A drawing with tree A and tree B. In real life both have one size and one color strength. Tree A is drawn much larger. The color of tree A leans more to orange. On the open ground, the foot of tree B is lower.",
+      "a": "place on the ground",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "House A and house B are twins in real life: one size, one color strength. In the drawing: House A covers part of house B. House A looks pale and hazy, house B dark and sharp. On paper, house A is twice as tall.",
+      "a": "haze",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "size": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone has drawn boat A and boat B. The real ones are equal in size and color strength. Boat B looks pale and hazy, boat A dark and sharp. On paper, boat B is twice as tall. Boat A has the warmer color.",
+      "a": "size",
+      "no": {
+       "haze": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Compare two things in a sketch, tent A and tent B. They are of one kind, size and color strength. Tent B stands higher up on the open ground. On paper, tent A is twice as tall. Tent B is darker and sharper, tent A is pale and hazy.",
+      "a": "haze",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "place on the ground": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The sketch shows one kind of sheep twice, as A and B. Real size and color strength are equal. Haze lies over sheep B, while sheep A is dark and crisp. Sheep B stands lower on the open ground. The color of sheep A leans more to orange.",
+      "a": "place on the ground",
+      "no": {
+       "haze": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Here are notes on a picture with post A and post B, a matching pair in real life. Post A is the cooler one. Post A is drawn much larger. Post B looks pale and hazy, post A dark and sharp.",
+      "a": "warm and cool",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A drawing with car A and car B. In real life both have one size and one color strength. Car A is drawn much larger. Part of car A is hidden behind car B. Haze lies over car B, while car A is dark and crisp.",
+      "a": "covering",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Person A and person B are twins in real life: one size, one color strength. In the drawing: Person A covers part of person B. The color of person B leans more to orange. Haze lies over person B, while person A is dark and crisp.",
+      "a": "warm and cool",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Someone has drawn rock A and rock B. The real ones are equal in size and color strength. Rock B is drawn much smaller. Rock A is the cooler one. Rock A covers part of rock B.",
+      "a": "warm and cool",
+      "no": {
+       "covering": "takes-an-agreeing-clue",
+       "size": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Compare two things in a sketch, cow A and cow B. They are of one kind, size and color strength. Cow A is drawn much smaller. On the open ground, the foot of cow A is lower. Cow A is darker and sharper, cow B is pale and hazy.",
+      "a": "size",
+      "no": {
+       "place on the ground": "takes-an-agreeing-clue",
+       "haze": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The sketch shows one kind of bench twice, as A and B. Real size and color strength are equal. Bench B is the cooler one. Bench A is drawn much larger. Part of bench A is hidden behind bench B.",
+      "a": "covering",
+      "no": {
+       "size": "takes-an-agreeing-clue",
+       "warm and cool": "takes-an-agreeing-clue"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A blue boat covers part of a red boat. All else is equal.",
+      "a": "the blue one",
+      "no": {
+       "the red one": "color-beats-covering",
+       "neither of them": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An orange house is pale and hazy. A gray-blue house beside it is dark and sharp. Both have one size.",
+      "a": "the gray-blue one",
+      "no": {
+       "the orange one": "color-beats-covering",
+       "neither: size is equal": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two posts of one kind. The red post is tiny and high on the meadow, the blue one is tall and low.",
+      "a": "the blue one",
+      "no": {
+       "the red one": "color-beats-covering",
+       "the one on the left": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A picture has only two flat patches, equally large, light and sharp, on black.",
+      "a": "warm and cool",
+      "no": {
+       "covering": "reads-it-the-wrong-way",
+       "size": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want a violet hill to stay behind a yellow field.",
+      "a": "Let the field cover the foot of the hill.",
+      "no": {
+       "Make the hill as sharp as the field.": "reads-it-the-wrong-way",
+       "Make the hill larger and darker.": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A red kite in the sky is meant to be far away.",
+      "a": "Make it small and pale.",
+      "no": {
+       "Make it a stronger red.": "reads-it-the-wrong-way",
+       "Give it a thick dark outline.": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Birds fly in the sky of a picture. One bird is higher than the other.",
+      "a": "No, this clue needs the ground.",
+      "no": {
+       "Yes, higher is always farther.": "reads-it-the-wrong-way",
+       "Yes, unless it is red.": "color-beats-covering"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A child is drawn smaller than a cat.",
+      "a": "Yes, if both have their usual size.",
+      "no": {
+       "No, size never tells anything.": "reads-it-the-wrong-way",
+       "No, unless the child is blue.": "color-beats-covering"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "All clues say that the barn is near, only its color is blue.",
+      "a": "a near blue barn",
+      "no": {
+       "a far barn, since blue goes back": "color-beats-covering",
+       "a hole in the picture": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A picture feels flat. The hills are cool, but as sharp and as dark as the trees in front.",
+      "a": "less contrast in the hills",
+      "no": {
+       "a warmer color in the hills": "reads-it-the-wrong-way",
+       "a thicker outline round the hills": "reads-it-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "near-far-or-nothing",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clue",
+    "groups": {
+     "n": "It speaks for near.",
+     "f": "It speaks for far.",
+     "x": "Alone it tells nothing sure."
+    },
+    "items": [
+     {
+      "t": "It covers part of the barn.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You can count the leaves on it.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Its feet stand at the very bottom edge.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It is a mouse, drawn larger than a cow.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Its shadows are the darkest darks of the whole picture.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The fence posts beside it are the tallest and widest apart in the row.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The road beside it is at its widest.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The pebbles at its feet are large and single.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It hides one half of a person.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It is cut by the lower frame and fills half of the picture.",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "x": "says-nothing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The hedge covers its lower half.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "It is a house, drawn smaller than a hand in the picture.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Its darkest dark is only a pale gray.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "It stands on the ground just under the horizon.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Its windows can no longer be seen.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It has nearly the same tone as the sky behind it.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The rails beside it have almost run together.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It is a cow, drawn smaller than a hen.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The waves around it are fine, close lines.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Three other things stand in front of it.",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "x": "says-nothing"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It is red.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It is blue.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is in the left half of the picture.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It is a bird high up in the sky.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "It has the most beautiful color in the picture.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It is round.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It is a triangle, 2 cm high, and you do not know what it is.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It is yellow with a green stripe.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It is in the exact middle of the sheet.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It was painted last.",
+      "g": "x",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-layers-two-color-plans",
+   "can": "stage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "hills",
+      "l": "a near hill, a middle hill, a far hill"
+     },
+     {
+      "s": "houses on a street",
+      "l": "a near house, a middle house, a far house"
+     },
+     {
+      "s": "trees at a lake",
+      "l": "a near tree, a middle row, a far row"
+     }
+    ]
+   },
+   "materials": "found paper in warm and cool colors, some pale and some dark; blunt scissors; do not glue yet",
+   "setup": "build a small stage of {s} on a flat sheet: {l}",
+   "ask": "plan 1: warm in front, cool behind | plan 2: the same shapes, cool in front, warm behind; sizes, covering and places stay | which one looks deeper to you? write it down before you ask others | now take plan 2 and make the far layer paler | what changed more: swapping warm and cool, or making it pale? | then let the far shape cover the near one: what happens to all your colors? | if hues look alike to you, compare only pale and dark; it is the stronger clue",
+   "watch": [
+    {
+     "see": "both plans look equally deep",
+     "means": "covering and size do most of the work",
+     "next": "write that down; it is a finding"
+    },
+    {
+     "see": "in plan 2 the back jumps forward",
+     "means": "it may be darker or stronger, not only warmer",
+     "next": "swap in a paler warm paper"
+    },
+    {
+     "see": "the far shape covers the near one and all falls apart",
+     "means": "covering wins",
+     "next": "put it back and say why"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "the-picture-that-cannot-be",
+   "can": "puzzle",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "covering",
+      "b": "size"
+     },
+     {
+      "a": "haze",
+      "b": "place on the ground"
+     },
+     {
+      "a": "size",
+      "b": "haze"
+     },
+     {
+      "a": "place on the ground",
+      "b": "covering"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two trees and a house whose clues disagree on purpose: {a} says one thing, {b} says another",
+   "ask": "write down first: what is near by the first clue, what is near by the second | draw it lightly, then strengthen both clues | show it to a partner, or look again after an hour: which clue wins? | mend it with one single change, so that all clues agree | write one sentence: what I changed, and what it now says",
+   "watch": [
+    {
+     "see": "one clue wins at once",
+     "means": "covering often does",
+     "next": "try two weaker clues against each other"
+    },
+    {
+     "see": "the picture just looks unfinished",
+     "means": "the disagreement is too small",
+     "next": "make the size or the haze extreme"
+    },
+    {
+     "see": "somebody finds a story that explains it: a giant tree, a tiny house",
+     "means": "people look for sense",
+     "next": "add a thing whose size everybody knows"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "constructing lines to a vanishing point": "one-point-perspective, two-point-perspective",
+  "testing warm and cool alone": "color-temperature-spatial-effects",
+  "why air is bluish": "atmospheric-perspective-and-depth-illusion"
+ },
+ "sources": [
+  "https://learninglink.oup.com/public/files/cdn/wolfe4e/wa06.01.html",
+  "https://cindygr.github.io/files/tech200617.pdf",
+  "https://en.wikipedia.org/wiki/Aerial_perspective"
+ ],
+ "lines": {
+  "clash.i1": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i1.why": "Only the color temperature speaks for tree B, and it is the weakest of the three.",
+  "clash.i2": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i2.why": "Only the color temperature speaks for house B, and it is the weakest of the three.",
+  "clash.i3": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i3.why": "Only the haze speaks for boat B: pale things seem far, and here that is boat A.",
+  "clash.i4": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i4.why": "Only the haze speaks for tent B: pale things seem far, and here that is tent A.",
+  "clash.i5": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i5.why": "Only the place on the ground speaks for sheep B; the other two put sheep A in front.",
+  "clash.i6": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i6.why": "Only the size speaks for post B; the other two clues put post A in front.",
+  "clash.i7": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i7.why": "Only the covering speaks for car B; the other two put car A in front. Covering is the most reliable clue, so mend the others.",
+  "clash.i8": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i8.why": "Only the size speaks for person B; the other two clues put person A in front.",
+  "clash.i9": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i9.why": "Only the size speaks for rock B; the other two clues put rock A in front.",
+  "clash.i10": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i10.why": "Only the place on the ground speaks for cow B; the other two put cow A in front.",
+  "clash.i11": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i11.why": "Only the place on the ground speaks for bench B; the other two put bench A in front.",
+  "clash.i12": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i12.why": "Only the haze speaks for tower B: pale things seem far, and here that is tower A.",
+  "clash.i13": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i13.why": "Only the place on the ground speaks for tree B; the other two put tree A in front.",
+  "clash.i14": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i14.why": "Only the haze speaks for house B: pale things seem far, and here that is house A.",
+  "clash.i15": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i15.why": "Only the size speaks for boat B; the other two clues put boat A in front.",
+  "clash.i16": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i16.why": "Only the haze speaks for tent B: pale things seem far, and here that is tent A.",
+  "clash.i17": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i17.why": "Only the place on the ground speaks for sheep B; the other two put sheep A in front.",
+  "clash.i18": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i18.why": "Only the color temperature speaks for post B, and it is the weakest of the three.",
+  "clash.i19": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i19.why": "Only the covering speaks for car B; the other two put car A in front. Covering is the most reliable clue, so mend the others.",
+  "clash.i20": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i20.why": "Only the color temperature speaks for person B, and it is the weakest of the three.",
+  "clash.i21": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i21.why": "Only the color temperature speaks for rock B, and it is the weakest of the three.",
+  "clash.i22": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i22.why": "Only the size speaks for cow B; the other two clues put cow A in front.",
+  "clash.i23": "Two clues agree on which one is nearer. Which clue speaks against them?",
+  "clash.i23.why": "Only the covering speaks for bench B; the other two put bench A in front. Covering is the most reliable clue, so mend the others.",
+  "clash.i24": "Which one is read as nearer?",
+  "clash.i24.why": "Whatever covers is in front.",
+  "clash.i25": "Which one is read as nearer by most?",
+  "clash.i25.why": "Strong, sharp contrast speaks for near, and haze for far.",
+  "clash.i26": "Which one is read as nearer?",
+  "clash.i26.why": "Size and place both speak for the blue post.",
+  "clash.i27": "Which clue is left?",
+  "clash.i27.why": "All other clues are equal here, so the weak one has its chance.",
+  "clash.i28": "What is the surest way?",
+  "clash.i28.why": "Covering is the most reliable clue.",
+  "clash.i29": "What helps most?",
+  "clash.i29.why": "Small and hazy both say far, and red does not prevent it.",
+  "clash.i30": "Does the higher one have to be farther away?",
+  "clash.i30.why": "Height tells distance only for things that stand on level ground.",
+  "clash.i31": "Must the child be farther away?",
+  "clash.i31.why": "You know how big children and cats are.",
+  "clash.i32": "What will most people see?",
+  "clash.i32.why": "One weak clue does not outvote the rest.",
+  "clash.i33": "What is missing?",
+  "clash.i33.why": "Color says far, but sharp dark edges say near. Bring them into agreement.",
+  "clue": "a landscape picture on level ground. what does this tell you about a thing?",
+  "clue.n": "It speaks for near.",
+  "clue.f": "It speaks for far.",
+  "clue.x": "Alone it tells nothing sure.",
+  "clue.w1": "Nearer than the barn, that is certain.",
+  "clue.w2": "Fine detail survives only over a short way.",
+  "clue.w3": "On level ground the lowest place is the nearest.",
+  "clue.w4": "You know their sizes, so the mouse must be close.",
+  "clue.w5": "Haze has not lightened them.",
+  "clue.w6": "Equal posts look larger and wider apart when they are near.",
+  "clue.w7": "A road seems to narrow with distance.",
+  "clue.w8": "Farther off, pebbles shrink and run together.",
+  "clue.w9": "The person must be behind it.",
+  "clue.w10": "Only something close takes so much room.",
+  "clue.w11": "It is behind the hedge.",
+  "clue.w12": "Houses are bigger than hands, so it is far off.",
+  "clue.w13": "Haze has filled up the darks.",
+  "clue.w14": "On level ground, things near the horizon are farthest.",
+  "clue.w15": "Small things vanish first with distance.",
+  "clue.w16": "Much hazy air lies in front of it.",
+  "clue.w17": "Rails seem to meet far away.",
+  "clue.w18": "Cows are bigger than hens.",
+  "clue.w19": "Equal waves look smaller and closer together far off.",
+  "clue.w20": "Each of them covers a part.",
+  "clue.w21": "A red barn can stand anywhere.",
+  "clue.w22": "A near blue bucket is still near.",
+  "clue.w23": "Left and right say nothing about distance.",
+  "clue.w24": "Height counts only for things that stand on the ground.",
+  "clue.w25": "Liking is no clue to distance.",
+  "clue.w26": "Round things can be near or far.",
+  "clue.w27": "Size helps only if you know the real size.",
+  "clue.w28": "Hue alone does not settle distance.",
+  "clue.w29": "The middle is a place on paper, not a distance.",
+  "clue.w30": "The order of work leaves no sure sign."
+ }
+}

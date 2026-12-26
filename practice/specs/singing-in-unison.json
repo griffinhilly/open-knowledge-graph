@@ -60,6 +60,11 @@
    "looks": "picks another group, with no clear pattern",
    "suggests": "the groups may not be clear yet",
    "next": "do two together and say the reason aloud each time"
+  },
+  "many-voices-are-harmony": {
+   "looks": "calls it harmony because several take part",
+   "suggests": "several voices take part, so your child may call it harmony",
+   "next": "ask: do they sing at the same time? Are the notes different?"
   }
  },
  "tasks": [
@@ -84,49 +89,49 @@
       "t": "Twenty children sing one tune, all together.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "Two friends hum one tune at the same time.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "A flute plays the very notes that the singer sings, along with her.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "Three sisters sing the whole song, always on the same notes.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "The crowd sings the birthday song, everybody on the tune.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "The choir breathes, starts and ends as one, with one line of notes.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
       "t": "All parts of the choir join on one melody in the last verse.",
       "g": "u",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
@@ -196,7 +201,7 @@
       "t": "One group asks in song, the other answers.",
       "g": "a",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {
@@ -210,7 +215,7 @@
       "t": "The choir waits until the soloist has finished.",
       "g": "a",
       "e": {
-       "h": "together-is-unison"
+       "h": "many-voices-are-harmony"
       }
      },
      {

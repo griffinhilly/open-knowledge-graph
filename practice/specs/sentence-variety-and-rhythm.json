@@ -60,8 +60,13 @@
   },
   "sees-a-changed-fact": {
    "looks": "thinks a fact has changed though all are there",
-   "suggests": "the order has changed, and that feels new",
+   "suggests": "all the facts are there. A new order or new words may feel like a change",
    "next": "tick off who, what, when and why"
+  },
+  "misses-the-subject-in-front": {
+   "looks": "misses that the first words are the subject",
+   "suggests": "these first words are the subject itself, though they may look like a part put in front",
+   "next": "find the verb and ask who or what does it"
   }
  },
  "tasks": [
@@ -90,7 +95,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -99,7 +104,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -108,7 +113,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -117,7 +122,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       },
       "w": "w1"
      },
@@ -127,7 +132,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       },
       "w": "w2"
      },
@@ -137,7 +142,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -146,7 +151,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -155,7 +160,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       },
       "w": "w3"
      },
@@ -165,7 +170,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       },
       "w": "w4"
      },
@@ -175,7 +180,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {
@@ -184,7 +189,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       },
       "w": "w5"
      },
@@ -194,7 +199,7 @@
       "e": {
        "p": "wrong-group",
        "l": "wrong-group",
-       "d": "takes-each-first-word-for-the-subject"
+       "d": "misses-the-subject-in-front"
       }
      },
      {

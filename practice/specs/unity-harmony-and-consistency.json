@@ -1,0 +1,964 @@
+{
+ "topic": "unity-harmony-and-consistency",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: the four ties that hold a picture together: repetition, likeness, nearness, a continued line",
+  "repeat": "repetition: the very same thing comes back",
+  "like": "similarity: related but not equal: all round, all rough, all in one family of colors",
+  "near": "proximity: close together, with room around the group",
+  "line": "continuity: along one line or curve, so that one leads on to the next",
+  "conflict": "two ties can pull in different directions: near to one thing, like another",
+  "words": "unity means that parts seem to belong together; harmony is often used for the same, or for likeness"
+ },
+ "can": {
+  "tie": {
+   "claim": "recognize",
+   "does": "names the one tie that holds a group together"
+  },
+  "group": {
+   "claim": "recognize",
+   "does": "groups the same row by nearness and by likeness"
+  },
+  "strangers": {
+   "claim": "produce",
+   "does": "ties four unlike things together in four ways"
+  },
+  "clash": {
+   "claim": "explain",
+   "does": "shows two ties that pull apart and settles them"
+  }
+ },
+ "errors": {
+  "takes-like-for-same": {
+   "looks": "takes likeness for repetition, or the other way round",
+   "suggests": "the two are close",
+   "next": "is it the very same piece again, or only a relative?"
+  },
+  "overlooks-the-room": {
+   "looks": "does not see that place and room do the work",
+   "suggests": "looks at the things, not at the gaps",
+   "next": "what would happen if you mixed the things all over the sheet?"
+  },
+  "overlooks-the-line": {
+   "looks": "does not see the line on which things lie",
+   "suggests": "may look at each thing by itself",
+   "next": "draw a finger along the things"
+  },
+  "uses-the-other-rule": {
+   "looks": "groups by the other tie",
+   "suggests": "both groupings are there in the row",
+   "next": "read the question again: near, or alike?"
+  },
+  "follows-the-order": {
+   "looks": "takes simply the next one",
+   "suggests": "may count instead of comparing",
+   "next": "look at the gaps and at the shapes"
+  },
+  "leans-on-the-place": {
+   "looks": "names nearness or a line where the things repeat or are alike",
+   "suggests": "place is not what ties these. Scatter them, and you would still see that they belong.",
+   "next": "Ask what the things share, wherever they lie."
+  }
+ },
+ "tasks": [
+  {
+   "id": "near-or-alike",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "group",
+    "items": [
+     {
+      "id": "i1",
+      "show": "●▲ · · · ★▲ · · · ●★\nIn words: 1 circle, 2 triangle, wide gap, 3 star, 4 triangle, wide gap, 5 circle, 6 star",
+      "a": "number 1",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "■● · · · ▲■ · · · ●▲\nIn words: 1 square, 2 circle, wide gap, 3 triangle, 4 square, wide gap, 5 circle, 6 triangle",
+      "a": "number 2",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "●■★● · · · ■★\nIn words: 1 circle, 2 square, 3 star, 4 circle, wide gap, 5 square, 6 star",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "▲★ · · · ●★ · · · ▲●\nIn words: 1 triangle, 2 star, wide gap, 3 circle, 4 star, wide gap, 5 triangle, 6 circle",
+      "a": "number 5",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "●▲ · · · ■▲ · · · ●■\nIn words: 1 circle, 2 triangle, wide gap, 3 square, 4 triangle, wide gap, 5 circle, 6 square",
+      "a": "number 1",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "■●▲ · · · ■●▲\nIn words: 1 square, 2 circle, 3 triangle, wide gap, 4 square, 5 circle, 6 triangle",
+      "a": "number 3",
+      "no": {
+       "number 5": "uses-the-other-rule",
+       "number 2": "follows-the-order"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "■●▲ · · · ●■▲\nIn words: 1 square, 2 circle, 3 triangle, wide gap, 4 circle, 5 square, 6 triangle",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 2": "follows-the-order"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "★ · · · ●■ · · · ●★ · · · ■\nIn words: 1 star, wide gap, 2 circle, 3 square, wide gap, 4 circle, 5 star, wide gap, 6 square",
+      "a": "number 1",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 6": "follows-the-order"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "★● · · · ■● · · · ★■\nIn words: 1 star, 2 circle, wide gap, 3 square, 4 circle, wide gap, 5 star, 6 square",
+      "a": "number 1",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "★■▲ · · · ★■▲\nIn words: 1 star, 2 square, 3 triangle, wide gap, 4 star, 5 square, 6 triangle",
+      "a": "number 2",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "▲★ · · · ■▲ · · · ★■\nIn words: 1 triangle, 2 star, wide gap, 3 square, 4 triangle, wide gap, 5 star, 6 square",
+      "a": "number 2",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "▲★ · · · ■▲ · · · ★■\nIn words: 1 triangle, 2 star, wide gap, 3 square, 4 triangle, wide gap, 5 star, 6 square",
+      "a": "number 5",
+      "no": {
+       "number 1": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "▲★■ · · · ★▲■\nIn words: 1 triangle, 2 star, 3 square, wide gap, 4 star, 5 triangle, 6 square",
+      "a": "number 6",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "●■ · · · ★■ · · · ●★\nIn words: 1 circle, 2 square, wide gap, 3 star, 4 square, wide gap, 5 circle, 6 star",
+      "a": "number 1",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "▲ · · · ●■▲ · · · ●■\nIn words: 1 triangle, wide gap, 2 circle, 3 square, 4 triangle, wide gap, 5 circle, 6 square",
+      "a": "number 3",
+      "no": {
+       "number 5": "uses-the-other-rule",
+       "number 1": "follows-the-order"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "■●▲ · · · ■●▲\nIn words: 1 square, 2 circle, 3 triangle, wide gap, 4 square, 5 circle, 6 triangle",
+      "a": "number 5",
+      "no": {
+       "number 1": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "● · · · ▲■ · · · ●▲ · · · ■\nIn words: 1 circle, wide gap, 2 triangle, 3 square, wide gap, 4 circle, 5 triangle, wide gap, 6 square",
+      "a": "number 2",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "▲★ · · · ●▲★●\nIn words: 1 triangle, 2 star, wide gap, 3 circle, 4 triangle, 5 star, 6 circle",
+      "a": "number 4",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "●▲★ · · · ▲●★\nIn words: 1 circle, 2 triangle, 3 star, wide gap, 4 triangle, 5 circle, 6 star",
+      "a": "number 6",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "▲■●▲ · · · ■●\nIn words: 1 triangle, 2 square, 3 circle, 4 triangle, wide gap, 5 square, 6 circle",
+      "a": "number 2",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "▲★ · · · ■★ · · · ▲■\nIn words: 1 triangle, 2 star, wide gap, 3 square, 4 star, wide gap, 5 triangle, 6 square",
+      "a": "number 1",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "●▲■▲ · · · ●■\nIn words: 1 circle, 2 triangle, 3 square, 4 triangle, wide gap, 5 circle, 6 square",
+      "a": "number 1",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "★●▲★ · · · ●▲\nIn words: 1 star, 2 circle, 3 triangle, 4 star, wide gap, 5 circle, 6 triangle",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "★ · · · ■▲ · · · ★■ · · · ▲\nIn words: 1 star, wide gap, 2 square, 3 triangle, wide gap, 4 star, 5 square, wide gap, 6 triangle",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 1": "follows-the-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "▲■● · · · ▲■●\nIn words: 1 triangle, 2 square, 3 circle, wide gap, 4 triangle, 5 square, 6 circle",
+      "a": "number 1",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "■★▲★ · · · ■▲\nIn words: 1 square, 2 star, 3 triangle, 4 star, wide gap, 5 square, 6 triangle",
+      "a": "number 3",
+      "no": {
+       "number 5": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "▲■ · · · ★■▲★\nIn words: 1 triangle, 2 square, wide gap, 3 star, 4 square, 5 triangle, 6 star",
+      "a": "number 5",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 1": "follows-the-order"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "■ · · · ●▲■ · · · ●▲\nIn words: 1 square, wide gap, 2 circle, 3 triangle, 4 square, wide gap, 5 circle, 6 triangle",
+      "a": "number 1",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 5": "follows-the-order"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "●▲ · · · ★▲ · · · ●★\nIn words: 1 circle, 2 triangle, wide gap, 3 star, 4 triangle, wide gap, 5 circle, 6 star",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "★ · · · ●▲★ · · · ●▲\nIn words: 1 star, wide gap, 2 circle, 3 triangle, 4 star, wide gap, 5 circle, 6 triangle",
+      "a": "number 2",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "★ · · · ■▲ · · · ■★ · · · ▲\nIn words: 1 star, wide gap, 2 square, 3 triangle, wide gap, 4 square, 5 star, wide gap, 6 triangle",
+      "a": "number 3",
+      "no": {
+       "number 4": "uses-the-other-rule",
+       "number 1": "follows-the-order"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "▲■● · · · ▲■●\nIn words: 1 triangle, 2 square, 3 circle, wide gap, 4 triangle, 5 square, 6 circle",
+      "a": "number 5",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "●■▲● · · · ■▲\nIn words: 1 circle, 2 square, 3 triangle, 4 circle, wide gap, 5 square, 6 triangle",
+      "a": "number 3",
+      "no": {
+       "number 5": "uses-the-other-rule",
+       "number 6": "follows-the-order"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "▲★■▲ · · · ★■\nIn words: 1 triangle, 2 star, 3 square, 4 triangle, wide gap, 5 star, 6 square",
+      "a": "number 2",
+      "no": {
+       "number 6": "uses-the-other-rule",
+       "number 4": "follows-the-order"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "●▲★ · · · ▲●★\nIn words: 1 circle, 2 triangle, 3 star, wide gap, 4 triangle, 5 circle, 6 star",
+      "a": "number 4",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 2": "follows-the-order"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "● · · · ★■ · · · ★● · · · ■\nIn words: 1 circle, wide gap, 2 star, 3 square, wide gap, 4 star, 5 circle, wide gap, 6 square",
+      "a": "number 2",
+      "no": {
+       "number 5": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "●■ · · · ★● · · · ■★\nIn words: 1 circle, 2 square, wide gap, 3 star, 4 circle, wide gap, 5 square, 6 star",
+      "a": "number 3",
+      "no": {
+       "number 1": "uses-the-other-rule",
+       "number 5": "follows-the-order"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "●▲★ · · · ▲●★\nIn words: 1 circle, 2 triangle, 3 star, wide gap, 4 triangle, 5 circle, 6 star",
+      "a": "number 4",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 5": "follows-the-order"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "■▲★ · · · ■▲★\nIn words: 1 square, 2 triangle, 3 star, wide gap, 4 square, 5 triangle, 6 star",
+      "a": "number 4",
+      "no": {
+       "number 2": "uses-the-other-rule",
+       "number 3": "follows-the-order"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "■ · · · ★● · · · ★■ · · · ●\nIn words: 1 square, wide gap, 2 star, 3 circle, wide gap, 4 star, 5 square, wide gap, 6 circle",
+      "a": "number 4",
+      "no": {
+       "number 3": "uses-the-other-rule",
+       "number 1": "follows-the-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-tie-holds-it",
+   "can": "tie",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tie",
+    "groups": {
+     "r": "repetition: the same thing again",
+     "l": "likeness: related, not equal",
+     "n": "nearness: close together",
+     "c": "a line that goes on"
+    },
+    "items": [
+     {
+      "t": "The same small stamp of a fish in all four corners of a cloth",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "One blue tile, set again and again along a stair",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Each page of a book carries the same knot in its lower corner",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Every lamp post in the street has the same iron leaf",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "A shawl: one printed mango shape, printed ninety times with one block",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "A comic hero wears the same striped scarf in each picture",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "A choir on a poster: twenty times the same mouth, made with one stencil",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "One stone lion copied for all eight pillars",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "The same arch, cast in one mold, fourteen times along the bridge",
+      "g": "r",
+      "e": {
+       "l": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Shells of many kinds and sizes, all of them round and ribbed",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Twelve different masks, all carved from dark wood",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Leaves, feathers and flames that all end in a point",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Chairs from ten workshops, no two equal, all with curved backs",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Patches of brown, rust, sand and ocher, each another shape",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Hand-painted bowls: each has other fish, all in thin blue strokes",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Clouds, sheep and bushes, all drawn in soft curls",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Twenty different letters, all of them thin and tall",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "Portraits of strangers, each lit from a low lamp on the left",
+      "g": "l",
+      "e": {
+       "r": "takes-like-for-same",
+       "n": "leans-on-the-place",
+       "c": "leans-on-the-place"
+      }
+     },
+     {
+      "t": "A key, a coin and a shell in one small heap on a big empty table",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "On the map legend: a line, a dot and a word in one box, far from the next box",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "A photo and its short text, side by side, wide white space around both",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "Three unlike stones in a huddle; the next huddle is ten steps away",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "Button, slider and picture crowd in one corner of the screen; the rest is bare",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "A dog, a child and a bicycle stand shoulder to shoulder in an empty square",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "In a list, the price stands right beside the soup, far from the bread",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "A cup, a book and glasses pushed together at one end of a long bench",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-room",
+       "l": "overlooks-the-room",
+       "c": "overlooks-the-room"
+      }
+     },
+     {
+      "t": "A bird, a kite and a cloud lie on one curve that rises to the right",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Boat, stone and reed stand one behind the other along the bend of a river",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Hat, shoulder, table edge and river bank make one slanting line",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Six unlike pictures hang so that their lower edges form one straight line",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Paw prints, a dropped glove and a gate, all along one winding path",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Beads of all kinds and colors, laid out as one long spiral",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A dancer’s arm, a ribbon and a branch carry on one arc",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "Lamp, tower and moon, each higher than the last, on one rising line",
+      "g": "c",
+      "e": {
+       "r": "overlooks-the-line",
+       "l": "overlooks-the-line",
+       "n": "overlooks-the-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-strangers-four-ties",
+   "can": "strangers",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a boot, an egg, a ladder and a cloud"
+     },
+     {
+      "a": "a fish, a chair, a leaf and a bell"
+     },
+     {
+      "a": "a comb, a house, a snail and a star"
+     },
+     {
+      "a": "a drum, a pear, a feather and a key"
+     }
+    ]
+   },
+   "materials": "four small sheets of paper, pencil",
+   "setup": "four things that have nothing to do with each other: {a}",
+   "ask": "draw them so that they belong together, each sheet with one tie only | sheet one, repetition: the same small sign on all four | sheet two, likeness: all drawn in one manner, for example only with dots | sheet three, nearness: the four close together, much room around | sheet four, a line: the four along one curve | cover the sheets, uncover one: can a partner name the tie? alone: write the solution on the back and test yourself tomorrow | which tie still works if the things are far apart? | without sight: do it with four real things on a tray",
+   "watch": [
+    {
+     "see": "one sheet has two ties at once",
+     "means": "that happens easily, and in finished pictures it is common",
+     "next": "here take one of them away, to see what the other can do"
+    },
+    {
+     "see": "on sheet two the things still look like strangers",
+     "means": "the manner is not strong enough",
+     "next": "use the same thick line and the same kind of filling for all"
+    },
+    {
+     "see": "likeness and repetition get mixed up",
+     "means": "the same sign four times is repetition",
+     "next": "ask: could I have used a stamp?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "when-two-ties-clash",
+   "can": "clash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "a page with four photos and four texts; each text stands nearer to the wrong photo",
+      "f": "distance"
+     },
+     {
+      "z": "a keyboard with six keys: two that belong together have different colors and lie far apart",
+      "f": "color or place"
+     },
+     {
+      "z": "a seating plan: two teams, mixed at three tables",
+      "f": "signs or tables"
+     },
+     {
+      "z": "a shelf where the jars with equal lids hold different things",
+      "f": "lids or labels"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the trouble: {z}",
+   "ask": "sketch it as it is | say what nearness tells the viewer, and what likeness tells | which of the two is true here? | mend it with one change; think of {f} | mend it once more in another way, without undoing the first | explain to somebody in three sentences why the first sketch misled people, with the words near and alike | find one real place where two ties clash: a menu, a remote control, a sign",
+   "watch": [
+    {
+     "see": "you add arrows",
+     "means": "arrows help, but they show that the order itself does not speak",
+     "next": "move the things first, then see whether you still need arrows"
+    },
+    {
+     "see": "everything gets one color",
+     "means": "then likeness says nothing any more",
+     "next": "give one color to each pair or team"
+    },
+    {
+     "see": "people understand it at once in spite of the clash",
+     "means": "they may know the thing already",
+     "next": "ask somebody who does not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how much sameness, how much change": "unity-and-variety-complementary-balance",
+  "rules for a set of things": "repetition-and-visual-unity",
+  "whether nearness or likeness wins for the eye": "depends on how strong each is; the game says which rule to use"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://ixdf.org/literature/article/repetition-pattern-and-rhythm (summary only)"
+ ],
+ "lines": {
+  "group.i1": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i1.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i2": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i2.why": "Numbers 5 and 2 are both circles. The gap between them does not count here.",
+  "group.i3": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i3.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i4": "Number 1 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i4.why": "Numbers 1 and 5 are both triangles. The gap between them does not count here.",
+  "group.i5": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i5.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i6": "Number 6 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i6.why": "Numbers 6 and 3 are both triangles. The gap between them does not count here.",
+  "group.i7": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i7.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i8": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i8.why": "Numbers 5 and 1 are both stars. The gap between them does not count here.",
+  "group.i9": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i9.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i10": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i10.why": "Numbers 5 and 2 are both squares. The gap between them does not count here.",
+  "group.i11": "Number 1 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i11.why": "Numbers 1 and 2 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i12": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i12.why": "Numbers 2 and 5 are both stars. The gap between them does not count here.",
+  "group.i13": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i13.why": "Numbers 4 and 6 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i14": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i14.why": "Numbers 5 and 1 are both circles. The gap between them does not count here.",
+  "group.i15": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i15.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i16": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i16.why": "Numbers 2 and 5 are both circles. The gap between them does not count here.",
+  "group.i17": "Number 3 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i17.why": "Numbers 3 and 2 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i18": "Number 1 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i18.why": "Numbers 1 and 4 are both triangles. The gap between them does not count here.",
+  "group.i19": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i19.why": "Numbers 4 and 6 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i20": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i20.why": "Numbers 5 and 2 are both squares. The gap between them does not count here.",
+  "group.i21": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i21.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i22": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i22.why": "Numbers 5 and 1 are both circles. The gap between them does not count here.",
+  "group.i23": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i23.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i24": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i24.why": "Numbers 2 and 5 are both squares. The gap between them does not count here.",
+  "group.i25": "Number 3 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i25.why": "Numbers 3 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i26": "Number 6 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i26.why": "Numbers 6 and 3 are both triangles. The gap between them does not count here.",
+  "group.i27": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i27.why": "Numbers 4 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i28": "Number 4 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i28.why": "Numbers 4 and 1 are both squares. The gap between them does not count here.",
+  "group.i29": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i29.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i30": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i30.why": "Numbers 5 and 2 are both circles. The gap between them does not count here.",
+  "group.i31": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i31.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i32": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i32.why": "Numbers 2 and 5 are both squares. The gap between them does not count here.",
+  "group.i33": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i33.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i34": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i34.why": "Numbers 5 and 2 are both stars. The gap between them does not count here.",
+  "group.i35": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i35.why": "Numbers 6 and 4 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i36": "Number 4 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i36.why": "Numbers 4 and 2 are both stars. The gap between them does not count here.",
+  "group.i37": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i37.why": "Numbers 4 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i38": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i38.why": "Numbers 2 and 4 are both triangles. The gap between them does not count here.",
+  "group.i39": "Number 5 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i39.why": "Numbers 5 and 4 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i40": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i40.why": "Numbers 2 and 4 are both stars. The gap between them does not count here.",
+  "tie": "What ties these things together, by the description?",
+  "tie.r": "The very same piece comes back each time.",
+  "tie.l": "No two are equal, but they share a quality.",
+  "tie.n": "The things are unlike; standing close, with room around, makes them a group.",
+  "tie.c": "The things are unlike, but one line or curve leads from each to the next."
+ }
+}

@@ -1,0 +1,787 @@
+{
+ "topic": "hand-and-foot-proportions",
+ "learner": "self",
+ "understand": {
+  "size": "guide: the hand from wrist to tip of the middle finger is about as long as the face from chin to hairline",
+  "halves": "seen from the back, the middle finger from its knuckle is about as long as the back of the hand; seen from the palm side the fingers look shorter, because the skin between them reaches higher",
+  "arc": "knuckles and finger tips lie on curves, not on straight lines",
+  "thumb": "the thumb starts low at the side near the wrist and faces another way than the fingers",
+  "foot": "many drawing guides make a foot a little longer than the head is high; from the side it is a wedge, high at the ankle, thin at the toes",
+  "ankle": "the inner ankle bump is higher than the outer one",
+  "order": "first the big shape (mitten, wedge), then fingers and toes",
+  "vary": "hands and feet differ; second toes are often as long as the big toe or longer; these are averages; a hand with fewer fingers, or one that moves differently, is drawn as it is"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "compares a drawn hand or foot with the guide"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "works out lengths and finds the wrong step or claim"
+  },
+  "mitten": {
+   "claim": "produce",
+   "does": "draws the own hand from mitten to fingers and checks it"
+  },
+  "wedge": {
+   "claim": "transfer",
+   "does": "builds a foot or a shoe from a wedge"
+  }
+ },
+ "errors": {
+  "too-small": {
+   "looks": "calls it too large though it is not",
+   "suggests": "may be used to small drawn hands",
+   "next": "compare with the face from chin to hairline"
+  },
+  "too-large": {
+   "looks": "calls it too small though it is not",
+   "suggests": "may compare the hand with the whole head",
+   "next": "the hand goes from chin to hairline, not to the top of the head"
+  },
+  "straight-row": {
+   "looks": "puts knuckles or tips in a straight row",
+   "suggests": "may draw a rake",
+   "next": "look at the curve of your own finger tips"
+  },
+  "details-first": {
+   "looks": "begins with nails and wrinkles",
+   "suggests": "details are fun to draw",
+   "next": "first the mitten, then the fingers"
+  },
+  "takes-average-for-law": {
+   "looks": "says that it fits the guide though it does not, or treats the guide as a law",
+   "suggests": "may not have compared the two numbers, or may take an average for a rule",
+   "next": "write the two lengths side by side; then remember that real people differ"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-size-fit",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "s": "much smaller than the guide",
+     "f": "close to the guide",
+     "l": "much larger than the guide"
+    },
+    "items": [
+     {
+      "t": "Chin to hairline 19 cm, hand 12 cm.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The drawn hand is 5 cm long. The face from chin to hairline measures 10 cm.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You lay a strip as long as the hand, 9 cm, on the face: chin to hairline is 15 cm.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Poster: hand 14 cm, chin to hairline 24 cm.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Small sketch: chin to hairline 8 cm, wrist to finger tip 4 cm.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Chin to hairline 19 cm, hand 19 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The drawn hand is 10 cm long. The face from chin to hairline measures 10 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You lay a strip as long as the hand, 14.5 cm, on the face: chin to hairline is 15 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Poster: hand 24 cm, chin to hairline 24 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Small sketch: chin to hairline 8 cm, wrist to finger tip 8 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Chin to hairline 19 cm, hand 27 cm.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The drawn hand is 16 cm long. The face from chin to hairline measures 10 cm.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You lay a strip as long as the hand, 23 cm, on the face: chin to hairline is 15 cm.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Poster: hand 35 cm, chin to hairline 24 cm.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Small sketch: chin to hairline 8 cm, wrist to finger tip 13 cm.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Put over the drawn face, the drawn hand reaches from the chin to the nose.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The drawn hand is two noses long. The drawn face, chin to hairline, is three noses long.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Head 20 cm high, foot 11 cm long.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A standing person seen from the side: head 3 cm high, shoe 1.5 cm long.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The fingers of the drawn hand end at the drawn mouth when the wrist lies at the chin.",
+      "g": "s",
+      "e": {
+       "f": "takes-average-for-law",
+       "l": "too-small"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "With the wrist at the chin, the drawn middle finger ends at the hairline.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Head 20 cm high, foot 22 cm long, side view.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Side view: head 4 cm, foot 4.4 cm.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The face has three equal parts of 5 cm each. The hand is 15 cm long.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Drawn head 30 cm, drawn foot 33 cm, seen from the side.",
+      "g": "f",
+      "e": {
+       "s": "too-large",
+       "l": "too-small"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Put over the drawn face, the drawn hand reaches from the chin far over the top of the head.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Head 20 cm high, foot 38 cm long.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Face with three parts of 5 cm each. The hand is 24 cm long.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Side view: head 3 cm high, foot 6 cm long.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "With the wrist at the drawn chin, the palm alone already reaches the hairline.",
+      "g": "l",
+      "e": {
+       "s": "too-large",
+       "f": "takes-average-for-law"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lengths-and-wrong-steps",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hand",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Chin to hairline: 14 cm in your drawing.",
+      "a": "14 cm",
+      "no": {
+       "7 cm": "too-small",
+       "21 cm": "too-large"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Chin to hairline: 18 cm in your drawing.",
+      "a": "18 cm",
+      "no": {
+       "9 cm": "too-small",
+       "27 cm": "too-large"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The drawn hand is 16 cm long, seen from the back.",
+      "a": "8 cm",
+      "no": {
+       "5 cm": "too-small",
+       "12 cm": "too-large"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The drawn hand is 12 cm long, seen from the back.",
+      "a": "6 cm",
+      "no": {
+       "4 cm": "too-small",
+       "9 cm": "too-large"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Drawn head 21 cm high, side view of a standing person.",
+      "a": "23 cm",
+      "no": {
+       "14 cm": "too-small",
+       "32 cm": "too-large"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A drawn hand looks like a garden rake: four fingers start on one straight line.",
+      "a": "let the knuckles lie on a curve",
+      "no": {
+       "make all fingers equally long": "straight-row",
+       "add a nail to each finger": "details-first"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Somebody began with the nails and wrinkles. Now the little finger does not fit on the sheet.",
+      "a": "mitten, fingers, nails",
+      "no": {
+       "nails, fingers, mitten": "details-first",
+       "little finger, thumb, mitten": "details-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A drawn thumb grows out beside the first finger, in one row with it.",
+      "a": "low at the side, near the wrist",
+      "no": {
+       "between the first two fingers": "straight-row",
+       "at the same line as the knuckles": "straight-row"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Plan: 1 palm as a flat box. 2 fingers as one shape. 3 thumb. 4 nails. 5 split the shape into fingers.",
+      "a": "4 and 5",
+      "no": {
+       "1 and 2": "details-first",
+       "2 and 3": "details-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Seen from the palm side the fingers look shorter than from the back.",
+      "a": "Skin hides a part.",
+      "no": {
+       "The bones get shorter when you turn.": "takes-average-for-law",
+       "The palm grows when it is open.": "too-large"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You draw a bare ankle from the front, from a statue. One bump is higher.",
+      "a": "the inner one",
+      "no": {
+       "the outer one": "takes-average-for-law",
+       "the one on the longer leg": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A foot from the side is drawn as a flat plate, equally thick from heel to toes.",
+      "a": "a wedge",
+      "no": {
+       "a ball": "straight-row",
+       "a tube": "straight-row"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A fist is drawn as long as an open hand.",
+      "a": "It should be shorter.",
+      "no": {
+       "A fist has no knuckles.": "straight-row",
+       "A fist must be longer.": "too-large"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The big toe is always the longest.”",
+      "a": "Second toes may be longer.",
+      "no": {
+       "Most people have equal toes.": "straight-row",
+       "The little toe is often longest.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A hand reaches out toward the viewer. In the drawing it is larger than the face.",
+      "a": "Yes, near things look larger.",
+      "no": {
+       "No, it must be as large as the face.": "takes-average-for-law",
+       "No, hands are half a face.": "too-small"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You trace round your own flat hand. The outline is a little bigger than the hand.",
+      "a": "The pencil has a width.",
+      "no": {
+       "The hand shrinks on paper.": "too-small",
+       "The paper stretches under the pencil.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A baby’s hand is drawn with long thin fingers, like an adult’s.",
+      "a": "short, round fingers",
+      "no": {
+       "sharper knuckles and longer nails": "details-first",
+       "longer nails": "details-first"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a sketch the hand is right in size, but the fingers take up three quarters of it, seen from the back.",
+      "a": "the back of the hand",
+      "no": {
+       "the middle finger": "too-small",
+       "the thumb nail": "details-first"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A person in a picture has four fingers on one hand.",
+      "a": "with four fingers, as it is",
+      "no": {
+       "with five fingers, as in the guide": "takes-average-for-law",
+       "hide it behind the body": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You draw a sneaker from the side. The wedge is ready.",
+      "a": "the line of the sole",
+      "no": {
+       "the laces": "details-first",
+       "the writing on the label": "details-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Hands in your crowd scene are tiny. You have no ruler.",
+      "a": "lay a paper strip from hand to face",
+      "no": {
+       "count the fingers of each hand once more": "details-first",
+       "make every nail darker": "details-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three trials of the same hand from memory: 9 cm, 11 cm and 13 cm for a face of 14 cm.",
+      "a": "The size gets closer to the guide.",
+      "no": {
+       "The hands get worse with every trial.": "too-small",
+       "The face was measured wrongly.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Statue A: hand as long as chin to hairline. Statue B: hand one fifth longer.",
+      "a": "B was given larger hands.",
+      "no": {
+       "The maker could not measure.": "takes-average-for-law",
+       "The face must be a child’s.": "too-large"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Both feet of a standing figure are drawn as two circles. The person faces us.",
+      "a": "its low front with the toes",
+      "no": {
+       "its long side with the heel": "too-large",
+       "nothing of it at all": "too-small"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-mitten-to-hand",
+   "can": "mitten",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "flat on the table, fingers together",
+      "c": "do the tips lie on a curve?"
+     },
+     {
+      "p": "flat, fingers spread",
+      "c": "do the lines of the fingers meet somewhere near the wrist when you draw them on?"
+     },
+     {
+      "p": "holding a mug",
+      "c": "how many finger joints can you see?"
+     },
+     {
+      "p": "a loose fist",
+      "c": "where do the knuckles lie highest?"
+     }
+    ]
+   },
+   "materials": "pencil, paper, ruler; your own hand or, if you like, a glove filled with paper or a picture of a statue",
+   "setup": "the pose: {p}",
+   "ask": "draw with one hand and look at the other | step 1: palm as a flat box, all fingers as one shape, like a mitten; thumb as a small wedge low at the side | step 2: check the size before any detail; seen flat from the back, are the finger part and the back of the hand about equally long? | step 3: mark the knuckles on a curve, split the mitten into fingers | step 4: look: {c} | step 5: nails and folds last, only two or three | check: lay the drawing beside the hand and compare three lengths with a paper strip; write down which one is off the most | draw it again tomorrow from memory, then compare",
+   "watch": [
+    {
+     "see": "the fingers are too short",
+     "means": "the most common slip",
+     "next": "measure from the knuckle, not from the skin between the fingers"
+    },
+    {
+     "see": "all fingers point straight up",
+     "means": "the fan was forgotten",
+     "next": "draw their middle lines down to the wrist"
+    },
+    {
+     "see": "many wrinkles, but it does not hold together",
+     "means": "details came too early",
+     "next": "begin a new mitten in one minute"
+    },
+    {
+     "see": "your hand does not fit the guide",
+     "means": "hands differ, and the guide is an average",
+     "next": "draw your hand as it is"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | your own hand only, or a glove; nobody measures or comments on another person’s face or body; no photos of real people are needed; there is no ideal: averages are only a place to start"
+  },
+  {
+   "id": "a-wedge-becomes-a-shoe",
+   "can": "wedge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a sneaker or a slipper",
+      "v": "from the side"
+     },
+     {
+      "s": "a sturdy low shoe",
+      "v": "from the side, toes to the left"
+     },
+     {
+      "s": "a sandal or another open shoe",
+      "v": "from the side, with your eyes near the height of the table"
+     }
+    ]
+   },
+   "materials": "an empty shoe, pencil, paper, ruler",
+   "setup": "an empty shoe: {s}, {v}",
+   "ask": "put the shoe on a sheet of newspaper on the table, or on the floor | hold the pencil at arm’s length: how many times does its height go into its length? | draw a light box with these sides, and cut a wedge out of it: high at the heel, low at the toes | add the sole, then the opening for the ankle | check: measure height and length in the drawing; is it the same number of times? | only now laces, seams, one shadow | draw a leg going into it, clothed; how high would the head be? a little less than the length of the foot | cover the laces: does it still look like this shoe?",
+   "watch": [
+    {
+     "see": "the number of times is different",
+     "means": "the arm was bent while measuring, or the box was guessed",
+     "next": "stretch the arm and measure again"
+    },
+    {
+     "see": "the shoe stands on its toes",
+     "means": "the sole is not on one line",
+     "next": "rule the ground line first"
+    },
+    {
+     "see": "the laces are perfect and the form is not",
+     "means": "they came too early",
+     "next": "trace the wedge and begin again"
+    },
+    {
+     "see": "the front looks longer than it is",
+     "means": "we know how long a shoe is and draw that",
+     "next": "trust the measurement"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | wash hands after touching the shoe; nobody has to take off shoes or socks"
+  }
+ ],
+ "left_out": {
+  "bones of the hand by name": "not needed",
+  "gestures and their meaning": "differ by country",
+  "photos of other people’s hands or feet": "not needed; own hand, shoe or a statue"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Body_proportions",
+  "https://en.wikipedia.org/wiki/Malleolus",
+  "https://pubmed.ncbi.nlm.nih.gov/16187319/ (summary only: mean hand 18.3 cm, foot 24.7 cm in one group of adults)",
+  "from memory, please check: head height of adults about 22 to 24 cm, so a foot is a little longer than the head is high"
+ ],
+ "lines": {
+  "fit": "Guide for a drawn adult, flat view: hand about as long as the face from chin to hairline; many guides make a foot a little longer than the head is high. Does the size fit?",
+  "fit.s": "It is far too short for the guide.",
+  "fit.f": "The two lengths fit the guide.",
+  "fit.l": "It is far too long for the guide.",
+  "fit.w1": "12 is much shorter than 19. The guide wants them about equal.",
+  "fit.w2": "5 is much shorter than 10. The guide wants them about equal.",
+  "fit.w3": "9 is much shorter than 15. The guide wants them about equal.",
+  "fit.w4": "14 is much shorter than 24. The guide wants them about equal.",
+  "fit.w5": "4 is much shorter than 8. The guide wants them about equal.",
+  "fit.w6": "19 and 19 are about equal, as in the guide.",
+  "fit.w7": "10 and 10 are about equal, as in the guide.",
+  "fit.w8": "14.5 and 15 are about equal, as in the guide.",
+  "fit.w9": "24 and 24 are about equal, as in the guide.",
+  "fit.w10": "8 and 8 are about equal, as in the guide.",
+  "fit.w11": "27 is much longer than 19. The guide wants them about equal.",
+  "fit.w12": "16 is much longer than 10. The guide wants them about equal.",
+  "fit.w13": "23 is much longer than 15. The guide wants them about equal.",
+  "fit.w14": "35 is much longer than 24. The guide wants them about equal.",
+  "fit.w15": "13 is much longer than 8. The guide wants them about equal.",
+  "fit.w16": "It should reach about to the hairline.",
+  "fit.w17": "Two of three parts is too short: the hand should cover all three.",
+  "fit.w18": "The guide makes a foot a little longer than the head is high. 11 is hardly more than half.",
+  "fit.w19": "The shoe is half as long as the head is high, and it should be a little longer than it.",
+  "fit.w20": "From chin to mouth is only a small part of the face.",
+  "fit.w21": "Chin to hairline is the guide for the hand.",
+  "fit.w22": "22 is a little more than 20, as the guide says.",
+  "fit.w23": "Guides often make a foot a little longer than the head is high.",
+  "fit.w24": "Three times 5 is 15.",
+  "fit.w25": "33 is a little more than 30.",
+  "fit.w26": "It should end near the hairline.",
+  "fit.w27": "The guide makes a foot a little longer than the head is high. 38 is nearly twice as long.",
+  "fit.w28": "Three times 5 is 15, and 24 is far more.",
+  "fit.w29": "6 is twice as long as 3.",
+  "fit.w30": "The palm is only about half of the hand.",
+  "hand.i1": "How long is the hand in the guide?",
+  "hand.i1.why": "The hand covers the face from chin to hairline.",
+  "hand.i2": "How long is the hand in the guide?",
+  "hand.i2.why": "The hand covers the face from chin to hairline.",
+  "hand.i3": "About how long is the middle finger, from its knuckle?",
+  "hand.i3.why": "Seen from the back, finger and back of the hand are about equally long: half of 16 is 8.",
+  "hand.i4": "About how long is the middle finger, from its knuckle?",
+  "hand.i4.why": "Seen from the back, finger and back of the hand are about equally long: half of 12 is 6.",
+  "hand.i5": "Which length fits a foot best?",
+  "hand.i5.why": "Many guides make a foot a little longer than the head is high.",
+  "hand.i6": "What would change that?",
+  "hand.i6.why": "Knuckles and tips lie on curves. Look at your own hand on the table.",
+  "hand.i7": "Which order avoids this?",
+  "hand.i7.why": "The big shape settles size and place. Small things come last.",
+  "hand.i8": "Where does it belong?",
+  "hand.i8.why": "The thumb starts much lower than the fingers.",
+  "hand.i9": "Which two steps should change places?",
+  "hand.i9.why": "Nails need fingers to sit on.",
+  "hand.i10": "Why?",
+  "hand.i10.why": "From the back you see the finger from its knuckle on. In the palm the skin hides that part.",
+  "hand.i11": "Which one is it usually?",
+  "hand.i11.why": "The outer ankle bone reaches lower than the inner one.",
+  "hand.i12": "What shape helps?",
+  "hand.i12.why": "The foot is high at the ankle and thin at the toes.",
+  "hand.i13": "What is wrong?",
+  "hand.i13.why": "The finger half is folded in, so the shape gets much shorter.",
+  "hand.i14": "What does this rule overlook?",
+  "hand.i14.why": "Feet differ. Draw the foot you see.",
+  "hand.i15": "Can this be right?",
+  "hand.i15.why": "The guide is for a hand as far away as the face.",
+  "hand.i16": "Why?",
+  "hand.i16.why": "Half the thickness of the pencil is added all round.",
+  "hand.i17": "What do many viewers miss?",
+  "hand.i17.why": "A small child’s fingers are short and soft, and the knuckles hardly show.",
+  "hand.i18": "What is too short?",
+  "hand.i18.why": "Finger and back of the hand share the length about equally.",
+  "hand.i19": "How do you draw it?",
+  "hand.i19.why": "You draw this hand, not a rule. No hand is wrong.",
+  "hand.i20": "What comes next?",
+  "hand.i20.why": "The sole is the biggest part that is left. Laces and letters lie on top.",
+  "hand.i21": "How do you check fast?",
+  "hand.i21.why": "Mark the hand on the strip, then hold it against chin and hairline.",
+  "hand.i22": "What do they show?",
+  "hand.i22.why": "13 is nearly 14, so the habit of drawing small gets weaker.",
+  "hand.i23": "What do you conclude about B?",
+  "hand.i23.why": "A difference from the guide can be planned. You can measure it, but not call it wrong.",
+  "hand.i24": "What do we really see of the wedge from the front?",
+  "hand.i24.why": "From the front the length of the foot points at us and looks short."
+ }
+}

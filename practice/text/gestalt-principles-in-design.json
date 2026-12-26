@@ -1,0 +1,142 @@
+{
+ "title": "Grouping on a page",
+ "intro": "You are learning to predict which things a reader sees as one group, and to repair a layout that misleads.",
+ "errors": {
+  "reads-the-meaning-not-the-layout": {
+   "means": "You may know the content and not be looking at the gaps.",
+   "next": "Cover the words, or read them as “bla bla.” What is grouped?"
+  },
+  "overlooks-the-stronger-sign": {
+   "means": "You may be using one principle only.",
+   "next": "Ask: is there a frame, a line or a color?"
+  },
+  "adds-instead-of-parting": {
+   "means": "You may think of a layout as things and not as gaps between them.",
+   "next": "Try moving one gap first."
+  },
+  "one-look-two-meanings": {
+   "means": "You may be choosing looks for decoration.",
+   "next": "Write a key: “This look means” and finish it."
+  }
+ },
+ "tasks": {
+  "whose-label-is-it": {
+   "title": "Whose label is it?",
+   "about": "This checks that you can predict from the layout which box a label seems to belong to."
+  },
+  "mend-the-groups": {
+   "title": "Mend the groups",
+   "about": "This checks that you can find the wrong grouping in a layout and the smallest repair."
+  },
+  "form-that-misleads": {
+   "title": "A form that misleads",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Your job: {f}.",
+   "say": "First draw it so that it misleads: equal gaps and one look for all. Write which mistake a hurried reader will make.\nSecond version: change only gaps.\nThird version: you may add one thing, a frame or a second look.\nTest it: scribble over the words and circle the groups, or let somebody else circle them. Are they the groups you mean?\nWrite one rule for your next form.",
+   "watch": [
+    {
+     "see": "If your first version is already clear:",
+     "means": "Good layouts can come from habit.",
+     "next": "Now set each word exactly halfway."
+    },
+    {
+     "see": "If your second version has new lines and arrows:",
+     "means": "Only gaps were allowed.",
+     "next": "Rub them out and move things."
+    },
+    {
+     "see": "If the groups are right but the first thing is hard to find:",
+     "means": "That is another problem, one of contrast.",
+     "next": "See the page on visual separation."
+    },
+    {
+     "see": "If your rule says to make it tidy:",
+     "means": "Nobody can check that.",
+     "next": "Say which gap must be smaller than which."
+    }
+   ]
+  },
+  "read-the-scribbles": {
+   "title": "Read the scribbles",
+   "materials": "the thing itself, thin paper to lay over it or paper for a sketch, and a pencil",
+   "setup": "Take {s}.",
+   "say": "Trace only blocks, frames and lines. Words become scribbles.\nOn the scribbles, circle what seems to belong together.\nBeside each circle write why: near, alike, framed or in one line.\nNow read the words. Which circles are wrong?\nPropose the smallest change that mends one.\nWrite what speaks against your change: what gets worse or costs room?",
+   "watch": [
+    {
+     "see": "If all your circles are right:",
+     "means": "Then the page works.",
+     "next": "Choose the weakest group and say what holds it."
+    },
+    {
+     "see": "If you leave out the scribbles where the text is long:",
+     "means": "Length is part of the look.",
+     "next": "Draw a gray block."
+    },
+    {
+     "see": "If your change mends one group and breaks another:",
+     "means": "That happens often.",
+     "next": "Circle again after the change."
+    },
+    {
+     "see": "If nothing speaks against your change:",
+     "means": "There is always a cost.",
+     "next": "Think of room, print and small screens."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "label": "A word stands between two empty boxes, one above it and one below it. To which box does it seem to belong? Tap one. Then tap the check mark.",
+  "label.a": "Distance, frame, look or line ties the word to the upper box.",
+  "label.b": "Distance, frame, look or line ties the word to the lower box.",
+  "label.n": "Every sign is the same for both boxes, or two equal signs disagree.",
+  "mend.i1": "People write their town into the box for the street. What is the likely cause? Tap one. Then tap the check mark.",
+  "mend.i1.why": "Equal gaps do not say whether the word belongs to the box above or below.",
+  "mend.i2": "Which repair of that form is the smallest? Tap one. Then tap the check mark.",
+  "mend.i2.why": "A changed gap does the job; arrows and colors add things to read.",
+  "mend.i3": "A price list has the food at the left edge and the prices at the far right edge. Readers slip into the wrong row. Which change helps? Tap one. Then tap the check mark.",
+  "mend.i3.why": "The way across is long, and the next row is near; closer prices tie each row together.",
+  "mend.i4": "A table should be read down its columns. What must the gaps do? Tap one. Then tap the check mark.",
+  "mend.i4.why": "Near things are seen together, so the small gap must run downward.",
+  "mend.i5": "On a machine, STOP and three buttons for the light are all gray, round and equally spaced. What is the danger? Tap one. Then tap the check mark.",
+  "mend.i5.why": "Same look and same gaps make one group of four.",
+  "mend.i6": "Which repair uses likeness? Tap one. Then tap the check mark.",
+  "mend.i6.why": "All three repairs can work; only this one changes the look and leaves the places alone.",
+  "mend.i7": "On a map, all rivers and all roads are equal black lines. What does a reader wrongly see? Tap one. Then tap the check mark.",
+  "mend.i7.why": "One look says one kind; a second look would part them.",
+  "mend.i8": "On a bus map, two lines meet and bend away from each other at the same point. Riders follow the wrong one. Why? Tap one. Then tap the check mark.",
+  "mend.i8.why": "The eye follows the smooth path; let the lines cross smoothly, or use two colors.",
+  "mend.i9": "A web page shows links in blue. A headline is also blue, but it is no link. What will people do? Tap one. Then tap the check mark.",
+  "mend.i9.why": "One look has got two meanings.",
+  "mend.i10": "A class poster has seven colors for seven headings of the same kind. What does this suggest to readers? Tap one. Then tap the check mark.",
+  "mend.i10.why": "Different looks say different meanings; readers search for a legend that does not exist.",
+  "mend.i11": "A photo stands close to story B, but it belongs to story A. A line of small print says so. What do hurried readers think? Tap one. Then tap the check mark.",
+  "mend.i11.why": "They see the nearness first and may never read the small print.",
+  "mend.i12": "Two fields are far apart, but one gray panel lies under both. A third field is near the first and outside the panel. What goes together? Tap one. Then tap the check mark.",
+  "mend.i12.why": "A common field is a strong sign and can beat distance.",
+  "mend.i13": "A page has frames around frames around frames. Which step comes first? Tap one. Then tap the check mark.",
+  "mend.i13.why": "Each frame is one more thing to read; space can part groups without adding anything.",
+  "mend.i14": "A logo shows a letter in stripes with gaps. People still read the letter. Why? Tap one. Then tap the check mark.",
+  "mend.i14.why": "The eye closes a form when enough of its outline is left.",
+  "mend.i15": "A letter in stripes can be read on a wall. The same letter, 4 mm high on a pen, cannot be read. What is the best reason? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Closing needs parts that can be seen; test a sign in the size in which it is used.",
+  "mend.i16": "Four choices stand in one line: ( ) yes ( ) no ( ) maybe ( ) later. All gaps are equal. What goes wrong? Tap one. Then tap the check mark.",
+  "mend.i16.why": "A circle stands on each side of the word; put each circle close to its word, with a wide gap after it.",
+  "mend.i17": "What is the surest way to learn which groups a reader sees? Tap one. Then tap the check mark.",
+  "mend.i17.why": "The maker knows the content; a new reader has only the layout.",
+  "mend.i18": "A form is read aloud by a program for a person who cannot see it. What do gaps and frames tell this person? Tap one. Then tap the check mark.",
+  "mend.i18.why": "Nearness on the screen is not heard; a heading for each group is.",
+  "mend.i19": "A recipe has ingredients and steps in one block, with equal lines. Which single change parts them best? Tap one. Then tap the check mark.",
+  "mend.i19.why": "A gap parts only where it is larger than the others.",
+  "mend.i20": "A maker says: “They only have to read properly.” What is the best answer? Tap one. Then tap the check mark.",
+  "mend.i20.why": "If many people make the same mistake, look for its cause on the page.",
+  "mend.i21": "Seats A to F are printed on a sign, and arrows point left and right. A B C stand near the right arrow, D E F near the left one. A to C are on the left. What must change? Tap one. Then tap the check mark.",
+  "mend.i21.why": "Each group must stand by its own arrow; now nearness sends people the wrong way.",
+  "mend.i22": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "mend.i22.why": "They describe what most people tend to see; a test with readers is still needed.",
+  "mend.i23": "Eight equal buttons stand in a row with equal gaps. The first four belong to sound, the last four to light. Which change is enough? Tap one. Then tap the check mark.",
+  "mend.i23.why": "Only a gap that differs from the others parts the row; equal gaps and one common frame part nothing.",
+  "mend.i24": "A price stands 3 mm under the bread and 15 mm above the cake. What do shoppers think it costs? Tap one. Then tap the check mark.",
+  "mend.i24.why": "The price is much nearer to the bread."
+ }
+}

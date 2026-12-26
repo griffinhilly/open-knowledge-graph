@@ -61,6 +61,21 @@
    "looks": "leaves it to the government or to one person",
    "suggests": "they have the power",
    "next": "ask: which part could neighbors do?"
+  },
+  "start-for-check": {
+   "looks": "takes finding out for checking",
+   "suggests": "people look and count both times",
+   "next": "ask: has anything been changed yet?"
+  },
+  "plan-for-check": {
+   "looks": "takes thinking up ways for checking",
+   "suggests": "may take talk about a plan for a check of it",
+   "next": "ask: has anything been changed yet?"
+  },
+  "overlooks-the-deed": {
+   "looks": "takes a deed or a check for an idea",
+   "suggests": "may have missed that something has already been done",
+   "next": "ask: is anything different outside already?"
   }
  },
  "tasks": [
@@ -87,7 +102,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -96,7 +111,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -104,7 +119,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -113,7 +128,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -123,7 +138,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -132,7 +147,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -140,7 +155,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -149,7 +164,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -159,7 +174,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -168,7 +183,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -176,7 +191,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -185,7 +200,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -195,7 +210,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -204,7 +219,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -212,7 +227,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -221,7 +236,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -231,7 +246,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -240,7 +255,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -248,7 +263,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -257,7 +272,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -267,7 +282,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -276,7 +291,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -284,7 +299,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -293,7 +308,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -303,7 +318,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -312,7 +327,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -320,7 +335,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -329,7 +344,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      },
@@ -339,7 +354,7 @@
       "e": {
        "i": "skips-finding-out",
        "d": "skips-finding-out",
-       "c": "deed-for-check"
+       "c": "start-for-check"
       }
      },
      {
@@ -348,7 +363,7 @@
       "e": {
        "f": "skips-finding-out",
        "d": "idea-for-deed",
-       "c": "deed-for-check"
+       "c": "plan-for-check"
       }
      },
      {
@@ -356,7 +371,7 @@
       "g": "d",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "c": "deed-for-check"
       }
      },
@@ -365,7 +380,7 @@
       "g": "c",
       "e": {
        "f": "skips-finding-out",
-       "i": "idea-for-deed",
+       "i": "overlooks-the-deed",
        "d": "done-is-solved"
       }
      }

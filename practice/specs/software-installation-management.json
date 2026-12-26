@@ -34,7 +34,7 @@
   },
   "trusts-the-first-hit": {
    "looks": "takes a page from the search for the maker",
-   "suggests": "the first places can be paid for",
+   "suggests": "may be taking a search result, or a copy that somebody offers, for the maker",
    "next": "ask: whose address is that?"
   },
   "wrong-group": {

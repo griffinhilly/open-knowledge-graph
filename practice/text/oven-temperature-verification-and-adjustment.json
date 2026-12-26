@@ -3,8 +3,8 @@
  "intro": "You are learning how to find out whether an oven runs hot or cool, and what to do about it.",
  "errors": {
   "turns-it-the-wrong-way": {
-   "means": "You may add when it should be less.",
-   "next": "Tell yourself: too hot, so the dial goes down."
+   "means": "You may have turned the correction round.",
+   "next": "Tell yourself: too hot, so the dial goes down; too cool, so it goes up."
   },
   "goes-by-one-reading": {
    "means": "You may not know that ovens swing.",
@@ -25,6 +25,10 @@
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",
    "next": "Take two items together and say the reason aloud for each."
+  },
+  "blames-the-oven-for-the-cook": {
+   "means": "You may look at the oven first when something goes wrong.",
+   "next": "Ask yourself: what was done differently this time?"
   }
  },
  "tasks": {

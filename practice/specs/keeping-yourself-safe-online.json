@@ -55,6 +55,21 @@
    "looks": "doubts that telling and reporting help",
    "suggests": "may have heard of a case where nobody listened, or been through one",
    "next": "say: if the first does not help, tell another"
+  },
+  "skips-the-check": {
+   "looks": "stops where a check of one’s own would do",
+   "suggests": "careful is good; this one can be checked",
+   "next": "reach the person or the firm in a way that you already know; if it still feels wrong, tell somebody"
+  },
+  "believes-a-common-mistake": {
+   "looks": "takes a common mistake for true",
+   "suggests": "this sounds right, and many people believe it",
+   "next": "ask: what could go wrong if Kim believed it?"
+  },
+  "doubts-a-true-one": {
+   "looks": "takes a true sentence for wrong",
+   "suggests": "this one is true, though it may be new to you",
+   "next": "ask: what could go wrong if Kim did not know it?"
   }
  },
  "tasks": [
@@ -153,7 +168,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w9"
      },
@@ -162,7 +177,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w10"
      },
@@ -171,7 +186,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w11"
      },
@@ -180,7 +195,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w12"
      },
@@ -189,7 +204,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w13"
      },
@@ -198,7 +213,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w14"
      },
@@ -207,7 +222,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w15"
      },
@@ -306,7 +321,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w26"
      },
@@ -315,7 +330,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w27"
      },
@@ -324,7 +339,7 @@
       "g": "c",
       "e": {
        "o": "too-trusting",
-       "s": "too-fearful"
+       "s": "skips-the-check"
       },
       "w": "w28"
      },
@@ -370,7 +385,7 @@
       "t": "Kim sent a picture and is now threatened. The one who threatens is to blame.",
       "g": "y",
       "e": {
-       "n": "doubts-the-help"
+       "n": "doubts-a-true-one"
       },
       "w": "w1"
      },
@@ -402,7 +417,7 @@
       "t": "Paying mostly does not end the threats.",
       "g": "y",
       "e": {
-       "n": "doubts-the-help"
+       "n": "doubts-a-true-one"
       },
       "w": "w5"
      },
@@ -434,7 +449,7 @@
       "t": "Boys are pressed for pictures or money too.",
       "g": "y",
       "e": {
-       "n": "doubts-the-help"
+       "n": "doubts-a-true-one"
       },
       "w": "w9"
      },
@@ -442,7 +457,7 @@
       "t": "The person may be another than the photo shows.",
       "g": "y",
       "e": {
-       "n": "doubts-the-help"
+       "n": "doubts-a-true-one"
       },
       "w": "w10"
      },
@@ -450,7 +465,7 @@
       "t": "You can end a chat without giving a reason.",
       "g": "y",
       "e": {
-       "n": "doubts-the-help"
+       "n": "doubts-a-true-one"
       },
       "w": "w11"
      },
@@ -482,7 +497,7 @@
       "t": "Only silly people are fooled.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w15"
      },
@@ -490,7 +505,7 @@
       "t": "Deleting the chat at once is the best first step.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w16"
      },
@@ -498,7 +513,7 @@
       "t": "Somebody who chats kindly for weeks has proved to be honest.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w17"
      },
@@ -514,7 +529,7 @@
       "t": "You may meet an online friend alone if the place is busy.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w19"
      },
@@ -522,7 +537,7 @@
       "t": "To warn others, Kim should send the picture round.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w20"
      },
@@ -546,7 +561,7 @@
       "t": "Because the site is for children, everybody there is a child.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w23"
      },
@@ -594,7 +609,7 @@
       "t": "Only girls get such messages.",
       "g": "n",
       "e": {
-       "y": "believes-the-threat"
+       "y": "believes-a-common-mistake"
       },
       "w": "w29"
      },

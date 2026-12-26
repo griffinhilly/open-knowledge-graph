@@ -33,6 +33,10 @@
   "does-not-check-the-end": {
    "means": "Your child may have stopped before the end of the line.",
    "next": "Ask, \"What comes after the last word? Does it begin again?\""
+  },
+  "misses-the-new-start": {
+   "means": "Your child may not see yet that a new life at the end starts the circle again.",
+   "next": "Ask, \"What comes at the end? Is it a new one?\""
   }
  },
  "tasks": {

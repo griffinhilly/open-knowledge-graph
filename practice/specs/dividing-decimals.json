@@ -74,6 +74,16 @@
    "looks": "adds",
    "suggests": "may take the first idea",
    "next": "act the story out with easy whole numbers"
+  },
+  "sees-one-change-only": {
+   "looks": "counts the change of one number only",
+   "suggests": "may have counted the change of one number only",
+   "next": "compare the numbers one at a time: did both change?"
+  },
+  "turns-the-change-round": {
+   "looks": "sees the change in the first number, but the wrong way",
+   "suggests": "may have turned the change round",
+   "next": "ask: is there more to cut up now, or less?"
   }
  },
  "lines": {
@@ -522,7 +532,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -531,7 +541,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -539,7 +549,7 @@
       "t": "2.7 ÷ 0.3 and 0.27 ÷ 0.03",
       "w": "same",
       "e": {
-       "ten": "thinks-both-changes-count",
+       "ten": "sees-one-change-only",
        "tenth": "thinks-both-changes-count"
       }
      },
@@ -549,7 +559,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -558,7 +568,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -566,7 +576,7 @@
       "t": "2.4 ÷ 0.4 and 0.24 ÷ 0.04",
       "w": "same",
       "e": {
-       "ten": "thinks-both-changes-count",
+       "ten": "sees-one-change-only",
        "tenth": "thinks-both-changes-count"
       }
      },
@@ -576,7 +586,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -585,7 +595,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -593,7 +603,7 @@
       "t": "9.8 ÷ 0.7 and 0.98 ÷ 0.07",
       "w": "same",
       "e": {
-       "ten": "thinks-both-changes-count",
+       "ten": "sees-one-change-only",
        "tenth": "thinks-both-changes-count"
       }
      },
@@ -603,7 +613,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -612,7 +622,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -620,7 +630,7 @@
       "t": "13.6 ÷ 0.8 and 1.36 ÷ 0.08",
       "w": "same",
       "e": {
-       "ten": "thinks-both-changes-count",
+       "ten": "sees-one-change-only",
        "tenth": "thinks-both-changes-count"
       }
      },
@@ -630,7 +640,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -639,7 +649,7 @@
       "w": "same",
       "e": {
        "ten": "thinks-both-changes-count",
-       "tenth": "thinks-both-changes-count"
+       "tenth": "sees-one-change-only"
       }
      },
      {
@@ -648,7 +658,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -666,7 +676,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -684,7 +694,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -702,7 +712,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -720,7 +730,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -738,7 +748,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -756,7 +766,7 @@
       "w": "moreall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "tenth": "wrong-direction"
+       "tenth": "turns-the-change-round"
       }
      },
      {
@@ -783,7 +793,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -801,7 +811,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -819,7 +829,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -837,7 +847,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -855,7 +865,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -873,7 +883,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      },
      {
@@ -891,7 +901,7 @@
       "w": "lessall",
       "e": {
        "same": "misses-that-only-one-changed",
-       "ten": "wrong-direction"
+       "ten": "turns-the-change-round"
       }
      }
     ]

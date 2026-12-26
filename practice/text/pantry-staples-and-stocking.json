@@ -25,6 +25,18 @@
   "buys-before-looking": {
    "means": "The back of the shelf is easy to forget.",
    "next": "Say it: look, list, shop."
+  },
+  "throws-out-to-be-safe": {
+   "means": "You may throw things out to be on the safe side, but this keeps in the right place.",
+   "next": "Ask how cold or dry it must stand."
+  },
+  "cold-for-everything": {
+   "means": "A refrigerator may seem best for everything, but this does not need it.",
+   "next": "Ask: is it dry, sour or still closed?"
+  },
+  "shelf-for-what-needs-cold": {
+   "means": "You may think it keeps on a shelf, since so much in a kitchen does.",
+   "next": "Ask: was it cold in the shop, or is it cut, cooked or homemade? Then it needs the cold."
   }
  },
  "tasks": {

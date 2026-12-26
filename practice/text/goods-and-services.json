@@ -29,6 +29,10 @@
   "not-in-the-story": {
    "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
    "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "thinks-of-the-work-with-it": {
+   "means": "Your child may be thinking of the work that goes with it, such as a ride or a haircut.",
+   "next": "Ask, \"What is paid for: the thing, or what somebody does?\""
   }
  },
  "tasks": {

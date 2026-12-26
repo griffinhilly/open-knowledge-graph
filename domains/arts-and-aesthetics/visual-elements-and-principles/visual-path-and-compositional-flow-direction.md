@@ -29,59 +29,83 @@ status: validated
 # Visual Path and Flow: Directing the Viewer's Journey
 
 ## Core Idea
-The viewer's eye follows predictable paths through a composition based on visual elements' arrangement. Lines, colors, contrast, and size create vectors that guide sight through the work in a particular sequence. Creating a clear, intentional visual path ensures viewers experience the composition as the artist intended. This principle is critical in narrative art, UI design, and editorial layout.
+A visual path is the order in which you hope people will notice things. You can plan it, but only a test shows what people really do. In one test with paintings, most viewers found the main places, but in different orders. So plan a clear start, and let each part make sense alone.
 
 ## How It's Best Learned
-Trace the path your eye follows through several compositions, then design a composition with a specific eye movement path in mind.
+1. Write the order you want: three things, no more.
+2. Draw the page quickly.
+3. Show it for five seconds. Turn it over and ask, “What did you see first? What next?”
+4. Count three things: who started right, who saw all and who had the whole order.
+5. Change one thing and ask new people.
+6. Read your page aloud from top to bottom. That is the order a listener gets.
+
+If you are stuck, ask what a reader wants from the page, and put that first. Then test again.
 
 ## Common Misconceptions
-Assuming viewers all follow the same path regardless of design; thinking movement is only relevant in representational art.
+- “The eye always starts at the upper left.” Readers of English often do on pages of text. Pictures and other languages differ.
+- “People read in a Z.” We found no test that shows it for all pages. On plain text many scan like an F, and good headings change that.
+- “If the start is right, the path is right.” Many see the title and miss the date.
+- “I can see the path in my own design.” You know where things are. Ask somebody who does not.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants viewers to notice a small figure in the lower-left corner of a large landscape painting. Which technique would most effectively draw the eye to that location?"
+- question: "You plan: title, date, place. Of 10 people 9 see the title first, 3 see the date at all. What do you know?"
   type: multiple-choice
   options:
-    - "Making the figure the same color as the surrounding landscape so it blends into its environment naturally"
-    - "Creating high contrast at the figure's location — a distinct value, color, or sharp edge — making it the area of greatest visual dominance"
-    - "Placing the figure exactly at the geometric center of the composition"
-    - "Making the figure larger than any other element in the scene"
-  answer: 1
-  explanation: "The eye enters a composition at its area of highest visual contrast, regardless of position. High contrast in value, color, or edge quality at the figure's location creates the entry point. Size is less reliable than contrast for redirecting attention across a composition, and geometric centrality is only one of many ways to establish dominance. An artist who makes the small figure the single highest-contrast area can draw the viewer's eye there even from a corner."
+    - "The date needs a change."
+    - "The path works, since the start works."
+    - "The people did not look properly."
+    - "The title needs a change."
+  answer: 0
+  explanation: "Seven of ten miss the date, so they cannot come. A good start does not make a good path."
 
-- question: "A designer notices that viewers' eyes consistently drift off the right edge of a web page before engaging with important content below. What compositional problem does this reveal, and what is the most direct fix?"
+- question: "A page is full of plain text without headings. How did many people scan such pages in tests?"
   type: multiple-choice
   options:
-    - "The typography is too small, causing viewers to give up reading; the fix is increasing font size"
-    - "The visual path lacks a return circuit — a strong directional element is pointing rightward with nothing to redirect the eye back inward; adding a redirecting element could solve it"
-    - "There is too much whitespace; filling it with additional content would keep viewers engaged"
-    - "Viewers are not interested in the content; this is a messaging problem, not a design problem"
-  answer: 1
-  explanation: "When the eye exits prematurely, the visual path lacks a circuit that redirects attention back into the composition. A strong line, implied direction, or high-contrast element near the edge can pull the eye off the page. The fix is a redirecting element — a visual cue that loops the viewer's gaze back inward, or a high-emphasis waypoint that stops the eye before it exits. This is a design problem with a compositional solution."
+    - "word by word from start to end"
+    - "from the lower right upward"
+    - "in the shape of an F"
+    - "in a circle around the middle"
+  answer: 2
+  explanation: "They read a line or two at the top, then less and less along the left side. Headings and lists change this, and in Arabic the shape was mirrored."
 
-- question: "The eye typically enters a composition at its area of highest visual contrast — the point of greatest difference in value, color, or edge quality."
+- question: "In a study, most viewers found the main places of a painting, but often not in the planned order."
   type: true-false
   answer: true
-  explanation: "This is a well-established principle confirmed by eye-tracking research: the first fixation tends to fall on the area of greatest visual dominance, which is typically the highest contrast point. Designers can therefore control the entry point deliberately by controlling where the most visually distinct element is placed, regardless of where it falls on the page or canvas."
+  explanation: "The 65 viewers visited the places that the composition stressed, but the order differed."
 
-- question: "Compositional flow and visual path mainly apply to representational art and painting; in abstract and graphic design work, viewers scan compositions randomly without following guided paths."
+- question: "The designer of a page is the best person to test its path."
   type: true-false
   answer: false
-  explanation: "Eye-tracking studies confirm that viewers follow predictable paths in all types of compositions — abstract, representational, typographic, and graphic design alike. Visual flow is determined by the arrangement of elements (contrast, implied lines, size progression, value gradients), not by the presence of recognizable subject matter. A diagonal stripe of high contrast guides the eye just as powerfully in an abstract design as a pointing figure does in a figurative painting. The principle applies universally to visual communication."
+  explanation: "The designer knows where everything is. It takes somebody who sees the page for the first time."
 
-- question: "What is the difference between an 'entry point' and a 'waypoint' in compositional flow, and why does a composition need both?"
+- question: "Describe how you would find out whether people see the date on your poster. What do you ask, whom, and what do you count?"
   type: short-answer
-  answer: "The entry point is the area of greatest visual dominance — typically highest contrast — where the eye first lands. Waypoints are secondary elements of diminishing emphasis that the eye moves through afterward, guided by directional cues like implied lines, value gradients, or size progression. A composition needs both because the entry point draws the viewer in, but a single dominant element doesn't constitute a journey. Waypoints create the sequence — the order in which the viewer encounters the composition's content — and a return circuit keeps the eye from drifting off the edge."
-  explanation: "This distinction is what separates compositional flow from simple emphasis. Emphasis creates a hierarchy between two levels; compositional flow creates a narrative — a temporal sequence through the image. The best compositions create multiple levels of hierarchy connected by directional cues, so the viewer's journey is as intentional as the work itself. Without waypoints, the eye either fixates on the entry point or wanders; with them, the artist controls where viewers look and in what order."
+  answer: "Show it for five seconds to people who have not seen it. Turn it over and ask: What do you remember? Count how many name the date."
+  explanation: "Do not name the date in your question, because that would give it away. Change one thing and ask new people."
 ```
 
 ## Explainer
 
-From movement and rhythm, you understand that the viewer's eye travels through a composition along paths created by directional elements, and that rhythm sustains that movement. From emphasis, focal point, and hierarchy, you know how to create areas of varying visual importance. **Visual path and compositional flow** bring these together into a deliberate choreography: you are not just creating a static arrangement of elements, but designing a *sequence* — an order in which the viewer encounters and processes the parts of your composition.
+A visual path is a plan: first, next, last. A plan is not yet a result.
 
-The viewer's eye enters a composition at its most visually dominant element — typically the area of highest contrast, brightest color, or greatest visual complexity. This is your **entry point**. From there, the eye follows the strongest available directional cue: a pointing line, an implied gaze direction, a chain of similar shapes, a gradient of value or color. Each subsequent element the eye lands on becomes a **waypoint** in the visual journey. The path typically moves through secondary elements of diminishing emphasis before circling back toward the entry point or settling at a resting place. A composition with a clear, looping visual path keeps the viewer engaged; one where the eye exits the frame and doesn't return has lost its audience.
+Here is a worked example. You make a poster for a bike repair day. Your plan is that people notice what, then when, then where.
 
-Several specific mechanisms create directional flow. **Implied lines** — the direction a figure looks, the angle of a pointed shape, a row of aligned elements — are among the most powerful. The human brain is wired to follow gaze direction, so a figure looking toward the right side of the composition pulls the viewer's eye in that direction. **Value gradients** draw the eye from dark to light (or light to dark, depending on context). **Size progression** — a sequence of shapes decreasing in size — creates a path that leads the eye from large to small, which also implies spatial recession. **Color temperature shifts** guide the eye from warm to cool, which simultaneously creates depth and directional movement.
+The first version has a large drawing of a wheel, the title and the date in small print at the bottom. Ten people see it for five seconds. 10 remember the wheel, 7 the title and 2 the date.
 
-The practical test is simple: show your composition to someone and watch their eyes. Eye-tracking studies confirm that viewers follow predictable paths based on visual structure, not random scanning. If your composition has a clear entry point, a guided path through the key elements, and a visual circuit that returns the eye to the composition rather than letting it drift off the edge, you have achieved effective compositional flow. If the eye gets stuck, lost, or exits prematurely, the path needs restructuring. This is why compositional thumbnails and sketches are so valuable — they let you test the visual path before committing to a finished piece.
+In the second version you change only the date. It stands under the title in larger type. Ten other people see it. Now 9 remember the wheel, 8 the title and 8 the date. These numbers are made up for the example.
+
+Read such a record in three steps. Who started where you hoped? Who saw each thing at all? Who had the whole order?
+
+What did research find? In one test, 65 people looked at paintings while a camera followed their eyes. Most came to the main places. Few took them in the planned order.
+
+On web pages of plain text, many people scan in the shape of an F. That shape is a sign that the page gives little help. Headings and lists are better.
+
+So do not trust one order. Each part must make sense alone, and above all a warning.
+
+A person who listens to the page gets one order only: from top to bottom as it is written. Read your page aloud to test that order.
+
+When a test shows a miss, change one thing. Then ask people who have not seen the page before.
+
+You know where everything is, so you cannot test your own page. Say in the end what you asked, whom you asked and what they did. Keep the result to those people.

@@ -19,61 +19,93 @@ status: validated
 # Introduction to the Coordinate Plane
 
 ## Core Idea
-The coordinate plane is formed by two perpendicular number lines: the horizontal x-axis and the vertical y-axis, intersecting at the origin (0, 0). Every point on the plane is identified by an ordered pair (x, y), where x is the horizontal distance from the origin and y is the vertical distance. The plane is divided into four quadrants. The coordinate plane is the foundation for graphing equations, visualizing relationships between variables, and all of analytic geometry. It bridges arithmetic (individual numbers) with algebra (relationships between numbers).
+Two number lines cross at zero: the x-axis is level and the y-axis is upright.
+The crossing point is the origin, (0, 0).
+Each point has an ordered pair (x, y): x tells right or left, y tells up or down.
+Left and down are negative, and the order counts: (3, 5) and (5, 3) differ.
+The axes cut the plane into four parts, the quadrants.
 
 ## How It's Best Learned
-Have students plot points in all four quadrants, including points on the axes. Play "battleship" or similar coordinate games to build fluency. Emphasize that order matters: (3, 5) and (5, 3) are different points. Practice reading coordinates from a graph as well as plotting them. Introduce quadrant numbering and sign patterns (Quadrant I: +/+, Quadrant II: −/+, etc.).
+1. Draw both axes on squared paper, with numbers from −8 to 8 and zero at the crossing.
+2. Mark (−4, 3). Start at (0, 0), go 4 to the left, then 3 up. Say the words while you move.
+3. Mark (3, −4). It is far from the first point, because the order counts.
+4. Mark (0, 5) and (−6, 0). With a zero you stay on an axis.
+5. Close your eyes and put a finger on a crossing of grid lines. Open them and write the pair.
+6. Before you mark a point, say its quadrant from the signs. Quadrant 1 is right and up. Then 2, 3 and 4 follow counterclockwise.
+
+If you are stuck, cover the second number and go right or left. Then cover the first and go up or down.
 
 ## Common Misconceptions
-- Reversing x and y coordinates (plotting (3, 5) as 5 across, 3 up).
-- Confusing which axis is which (x is horizontal, y is vertical).
-- Forgetting that points on an axis are not in any quadrant.
+- “(3, 5) means 5 across and 3 up.” The first number goes right or left, the second up or down.
+- “(0, −5) is in quadrant 4.” With a zero, the point lies on an axis, in no quadrant.
+- “The quadrants go clockwise.” They start at the top right and go counterclockwise.
+- “From (−6, 4) to (3, 4) it is 3 steps.” Count 6 to the y-axis and 3 beyond: 9.
+- “A point with bigger numbers lies higher.” Only the second number tells the height, so (9, −2) lies lower than (1, 1).
 
 ## Questions
 
 ```yaml
-- question: "A student is told to plot the point (−4, 7). She counts 7 units to the left and 4 units up, then marks her point. What error did she make?"
+- question: "Mia should mark (−4, 7). She goes 7 to the left and 4 up. What went wrong?"
   type: multiple-choice
   options:
-    - "She moved in the wrong vertical direction — 7 should be downward"
-    - "She reversed the x and y coordinates — she should have moved 4 units left and 7 units up"
-    - "She was correct — (−4, 7) means 7 left and 4 up"
-    - "She forgot to start from the origin"
+    - "She went the wrong way up or down."
+    - "She swapped the two numbers."
+    - "Nothing went wrong."
+    - "She did not start at the origin."
   answer: 1
-  explanation: "In an ordered pair (x, y), the x-coordinate always comes first and describes horizontal movement; the y-coordinate is second and describes vertical movement. For (−4, 7), you move 4 units left (because x = −4 is negative) and then 7 units up (because y = 7 is positive). She swapped the roles of the two values — the most common error in early coordinate work."
+  explanation: "The first number, −4, tells right or left, so she should go 4 to the left, then 7 up. She did go up and she did start at the origin, so these are not the trouble."
 
-- question: "Where is the point (0, −5) located on the coordinate plane?"
+- question: "Where is the point (0, −5)?"
   type: multiple-choice
   options:
-    - "In Quadrant III, because the y-coordinate is negative"
-    - "In Quadrant IV, because x is zero and y is negative"
-    - "On the y-axis, not in any quadrant"
-    - "At the origin, because x is zero"
+    - "in quadrant 3"
+    - "in quadrant 4"
+    - "on the y-axis"
+    - "on the x-axis"
   answer: 2
-  explanation: "Points with x = 0 lie on the y-axis, and points with y = 0 lie on the x-axis. Points on either axis are not in any quadrant — the quadrants are the four interior regions. The point (0, −5) is 5 units below the origin on the y-axis. A common misconception is to assign axis points to an adjacent quadrant based on the sign of their nonzero coordinate, but axes are boundaries between quadrants, not part of them."
+  explanation: "You take no step right or left, then go 5 down, so you stay on the y-axis. The quadrants begin beside the axes. A point on the x-axis has zero in second place, such as (−5, 0)."
 
-- question: "The ordered pair (3, 7) and the ordered pair (7, 3) represent the same point on the coordinate plane."
+- question: "The ordered pairs (3, 7) and (7, 3) name the same point."
   type: true-false
   answer: false
-  explanation: "The word 'ordered' in ordered pair is essential — the position of each number matters. (3, 7) means 3 units right and 7 units up. (7, 3) means 7 units right and 3 units up. These are completely different locations. The x-coordinate always comes first (think: x before y, horizontal before vertical). This is one of the most common early errors in coordinate graphing."
+  explanation: "For (3, 7), you go 3 right and 7 up. For (7, 3), you go 7 right and 3 up. These are two different places. The x number always comes first."
 
-- question: "In Quadrant II of the coordinate plane, the x-coordinate is always negative and the y-coordinate is always positive."
+- question: "In quadrant 2, the x number is always negative and the y number is always positive."
   type: true-false
   answer: true
-  explanation: "Quadrant II is in the upper-left region: left of the y-axis (negative x) and above the x-axis (positive y). The sign patterns for all four quadrants are: Quadrant I (+, +), Quadrant II (−, +), Quadrant III (−, −), Quadrant IV (+, −), numbered counterclockwise from the upper right. Knowing these sign patterns lets you quickly sanity-check whether a plotted point is in the right quadrant."
+  explanation: "Quadrant 2 is at the upper left. Left means that x is negative. Up means that y is positive. An example is (−3, 4)."
 
-- question: "Why does the order of coordinates in an ordered pair matter? What goes wrong if you swap the x and y values?"
+- question: "Why does the order in an ordered pair matter? What goes wrong if you swap the two numbers?"
   type: short-answer
-  answer: "The x and y coordinates each describe movement along a specific axis — x is horizontal, y is vertical. Swapping them means moving the wrong distance along the wrong axis, landing you at a completely different location. For example, (3, 7) places you 3 right and 7 up; (7, 3) places you 7 right and 3 up — different points entirely. The 'ordered' in ordered pair means the position within the pair encodes meaning, not just the numbers themselves."
-  explanation: "This is why the convention 'x always comes first' is so important to memorize. The coordinate plane is an address system, and swapping coordinates is like transposing the house number and the street name — you end up at the wrong place. As students move into graphing equations, getting coordinates in the right order is what makes solution pairs map correctly to points on the line."
+  answer: "The first number, x, tells you how far to go right or left. The second number, y, tells you how far to go up or down. If you swap them, you land at another point, unless both numbers are equal. For example, (3, 7) is 3 right and 7 up, but (7, 3) is 7 right and 3 up."
+  explanation: "The x number comes first, so that everybody finds the same place. Swapped numbers lead to another place, unless both are equal, as in (4, 4)."
 ```
 
 ## Explainer
 
-You already know how to place numbers on a number line — the coordinate plane is simply what happens when you use two number lines at once. Place one horizontally (the **x-axis**) and one vertically (the **y-axis**), cross them at zero (the **origin**), and you've created a two-dimensional address system. Every point in the plane gets a unique address called an **ordered pair** (x, y): x tells you how far to move left or right from the origin, y tells you how far to move up or down.
+A seat in a theater has a row and a number. One number alone is not enough to say where you sit.
 
-The word "ordered" is critical. The pair (3, 5) places you 3 units right and 5 units up. The pair (5, 3) places you 5 units right and 3 units up. Same two numbers, completely different locations. This is the most common error in early coordinate work. A helpful rule: x always comes first — alphabetical order, horizontal before vertical. Start at the origin, move along the x-axis first, then move vertically to reach your destination.
+A **coordinate plane** works the same way. Two number lines cross at zero. The level one is the **x-axis**, and the upright one is the **y-axis**. The point where they cross is the **origin**, (0, 0).
 
-Because both axes extend in two directions (positive and negative, just like your number line), the plane divides into four regions called **quadrants**, numbered I through IV counterclockwise from the upper-right. Quadrant I: both positive (+, +). Quadrant II: negative x, positive y (−, +). Quadrant III: both negative (−, −). Quadrant IV: positive x, negative y (+, −). Points on the axes themselves — like (4, 0) or (0, −3) — are not in any quadrant; they're boundaries. Knowing the sign pattern of each quadrant lets you sanity-check your work: if a point should be in Quadrant II, its x-coordinate must be negative and its y-coordinate positive.
+Each point has an **ordered pair** (x, y). The first number tells how far right or left to go. The second tells how far up or down. Right and up are positive. Left and down are negative. The order counts, so (3, 5) and (5, 3) are two different points.
 
-The coordinate plane is the bridge from arithmetic to algebra. When you soon encounter linear equations like y = 2x + 1, each solution (x, y) that makes the equation true becomes a point in this plane. The full set of solutions traces a line — and the coordinate system is what lets you see that. Every graph you draw in algebra, geometry, and beyond is built on the foundation you're learning now: that pairs of numbers (x, y) correspond one-to-one with points in the plane.
+The axes cut the plane into four **quadrants**. Many books write I, II, III and IV for them. The numbers start at the top right and go counterclockwise:
+quadrant 1: (+, +)
+quadrant 2: (−, +)
+quadrant 3: (−, −)
+quadrant 4: (+, −)
+
+A point with a zero lies on an axis, in no quadrant. The point (4, 0) is on the x-axis, and (0, −3) is on the y-axis.
+
+Here is a worked example. Three corners of a rectangle are (−4, 3), (2, 3) and (2, −1). Find the fourth corner and the area.
+
+The fourth corner lies below (−4, 3) and level with (2, −1). So it is (−4, −1).
+
+The top side runs from −4 to 2. That is 4 steps to zero and 2 beyond, so 6 units. The right side runs from 3 down to −1. That is 3 + 1 = 4 units.
+
+The area is:
+6 × 4 = 24 square units
+
+Check the new corner. Both −4 and −1 are negative, so it must lie in quadrant 3, left and down. It does.
+
+Later you will meet rules such as y = 2x + 1. Such a rule gives many pairs. Marked on the plane, they lie on a straight line.

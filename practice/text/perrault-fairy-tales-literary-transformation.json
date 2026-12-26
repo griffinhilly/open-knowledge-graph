@@ -1,0 +1,156 @@
+{
+ "title": "Perrault’s fairy tales",
+ "intro": "You are learning how Charles Perrault put old plots into a book for high society. You will ask what a book can prove about its writer.",
+ "errors": {
+  "picks-whose-p": {
+   "means": "The detail may stand in the German book, or in both.",
+   "next": "Ask: does the magic come from a godmother?"
+  },
+  "picks-whose-g": {
+   "means": "The detail may stand in the French book, or in both.",
+   "next": "Ask: does the magic come from the mother’s grave?"
+  },
+  "picks-whose-b": {
+   "means": "The two books may differ in this detail.",
+   "next": "Look closely: glass or gold, wand or tree?"
+  },
+  "picks-prove-y": {
+   "means": "The book may be silent about this, or say the opposite.",
+   "next": "Look for the exact words that prove it."
+  },
+  "picks-prove-n": {
+   "means": "Silence is not a no.",
+   "next": "Look for words that say the opposite."
+  },
+  "picks-prove-o": {
+   "means": "The book itself may be enough here.",
+   "next": "Ask: is this about the text, or about things around it?"
+  }
+ },
+ "tasks": {
+  "whose-cinderella": {
+   "title": "Whose Cinderella?",
+   "about": "This checks that you can tell which printed Cinderella a line comes from."
+  },
+  "can-the-book-show-it": {
+   "title": "Can the book show it?",
+   "about": "This checks that you can say what one book can prove about its writer."
+  },
+  "two-morals": {
+   "title": "Two morals",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The tale by Perrault, in short:\n{t}",
+   "say": "First moral: {a}.\nSecond moral: {b}.\nFor each moral, find the event that carries it. Where do the two pull in different directions? Then answer: “{q}” Write a third moral of 25 words at most that Perrault would not have printed.",
+   "watch": [
+    {
+     "see": "If you choose the “right” one at once:",
+     "means": "Both are printed, and the book lets them stand side by side.",
+     "next": "Write what each one is blind to."
+    },
+    {
+     "see": "If you find no joke:",
+     "means": "The tone is polite, so a joke is easy to miss.",
+     "next": "Read the second moral as if somebody smiled while saying it."
+    },
+    {
+     "see": "If your third moral fits any tale:",
+     "means": "It leans on no event.",
+     "next": "Put one thing from this tale into it."
+    }
+   ]
+  },
+  "into-the-salon": {
+   "title": "Into the salon",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The plot:\n{p}",
+   "say": "A salon was a meeting to talk and read aloud. Tell the plot in 80 words for {a}. Then tell it in 80 words for {b}. Change dress, words, jokes and things, and keep the plot. Give each version a moral in two lines. List what the listeners changed without saying a word. What did Perrault do that you have done here?",
+   "watch": [
+    {
+     "see": "If only the names are different:",
+     "means": "The listeners have not changed anything yet.",
+     "next": "Ask what they would laugh at."
+    },
+    {
+     "see": "If one version makes fun of its listeners:",
+     "means": "Perrault joked with his readers, not only about them.",
+     "next": "Let them win one point."
+    },
+    {
+     "see": "If the plot has changed too:",
+     "means": "These listeners may need another end. That is a finding, not a mistake.",
+     "next": "Say so under your version."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "whose": "In which printed “Cinderella” does this stand?",
+  "whose.p": "It is his: the godmother, the glass, the court.",
+  "whose.g": "It is theirs: the tree on the grave, the pigeons, the gold.",
+  "whose.b": "The two tales share the plot.",
+  "whose.w1": "The pumpkin rolls only in the French book.",
+  "whose.w2": "Glass is Perrault’s; the Grimms have gold.",
+  "whose.w3": "The changed animals belong to the godmother.",
+  "whose.w4": "This joke is Perrault’s.",
+  "whose.w5": "He has the fashion of Paris in it.",
+  "whose.w6": "Courtly manners, only in the French tale.",
+  "whose.w7": "The forgiveness is Perrault’s ending.",
+  "whose.w8": "Verse morals are the mark of his book.",
+  "whose.w9": "The sly little joke is his.",
+  "whose.w10": "Another change made by the godmother.",
+  "whose.w11": "The help comes from the dead mother.",
+  "whose.w12": "The birds sort only in the German tale.",
+  "whose.w13": "This is her rhyme for the pigeons.",
+  "whose.w14": "She looks from outside on the first night.",
+  "whose.w15": "This trick is not in the French tale.",
+  "whose.w16": "The Grimms print gold, not glass.",
+  "whose.w17": "So the tree has its power.",
+  "whose.w18": "In Perrault there are two evenings.",
+  "whose.w19": "Sorting is her task in the German book.",
+  "whose.w20": "The pigeons know the truth.",
+  "whose.w21": "The new marriage starts both tales.",
+  "whose.w22": "The name comes from ash and cinder in both.",
+  "whose.w23": "The number is the same.",
+  "whose.w24": "Perrault has it, and the version of 1812 too.",
+  "whose.w25": "She has to do it in both books.",
+  "whose.w26": "Nobody else interests him in either tale.",
+  "whose.w27": "The secret drives both plots.",
+  "whose.w28": "The slipper is the heart of the plot.",
+  "whose.w29": "The test is shared.",
+  "whose.w30": "In 1697 it was a pumpkin, in 1812 it just stands there.",
+  "prove": "You have only Perrault’s book of 1697 in front of you. What about this statement?",
+  "prove.y": "You can put your finger on the page.",
+  "prove.n": "The page says the opposite.",
+  "prove.o": "The book says nothing about it.",
+  "prove.w1": "The verses stand on the page.",
+  "prove.w2": "One praises grace, the other says you need a godmother.",
+  "prove.w3": "The words are in the text.",
+  "prove.w4": "It is already in the title.",
+  "prove.w5": "Read what he says about a hundred years of waiting.",
+  "prove.w6": "The tale stops there.",
+  "prove.w7": "You can open it at that page.",
+  "prove.w8": "It is there in rhyme.",
+  "prove.w9": "The plot tells it step by step.",
+  "prove.w10": "She says it at the end.",
+  "prove.w11": "His sentences are polite and polished.",
+  "prove.w12": "It comes from a godmother with a wand.",
+  "prove.w13": "It prints a moral under each tale.",
+  "prove.w14": "No hunter comes in this book.",
+  "prove.w15": "They are forgiven and married to lords.",
+  "prove.w16": "Several of them wink at the reader.",
+  "prove.w17": "Here it goes on, with an ogress as mother-in-law.",
+  "prove.w18": "They have mirrors and hairdressers.",
+  "prove.w19": "He becomes a great lord and hunts mice only for fun.",
+  "prove.w20": "The moral puts grace above beauty.",
+  "prove.w21": "The book does not name a teller.",
+  "prove.w22": "For that you need an older version.",
+  "prove.w23": "You must look into their books.",
+  "prove.w24": "A letter or a diary could tell.",
+  "prove.w25": "The printer’s lists would show it.",
+  "prove.w26": "For that you must open Basile’s book.",
+  "prove.w27": "The page cannot hear them.",
+  "prove.w28": "Their notes would tell you, not his book.",
+  "prove.w29": "People still argue about it, with other papers.",
+  "prove.w30": "“First” needs a look at everything before."
+ }
+}

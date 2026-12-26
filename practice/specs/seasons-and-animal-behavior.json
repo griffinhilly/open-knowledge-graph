@@ -76,6 +76,11 @@
    "looks": "thinks the same butterfly comes back",
    "suggests": "birds do",
    "next": "ask: how long does a butterfly live?"
+  },
+  "true-of-both-missed": {
+   "looks": "misses that it fits the sleeping dog, too",
+   "suggests": "may know this from hibernation and not see that it fits the sleeping dog, too",
+   "next": "ask: does the dog do this, too?"
   }
  },
  "lines": {
@@ -225,7 +230,7 @@
       "t": "It is alive.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      },
@@ -233,7 +238,7 @@
       "t": "Its heart is beating.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      },
@@ -241,7 +246,7 @@
       "t": "It breathes.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      },
@@ -249,7 +254,7 @@
       "t": "It uses some energy.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      },
@@ -257,7 +262,7 @@
       "t": "It lies in a safe place.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      },
@@ -265,7 +270,7 @@
       "t": "It will wake up again.",
       "g": "both",
       "e": {
-       "hib": "thinks-hibernation-is-near-death",
+       "hib": "true-of-both-missed",
        "sleep": "thinks-hibernation-is-near-death"
       }
      }

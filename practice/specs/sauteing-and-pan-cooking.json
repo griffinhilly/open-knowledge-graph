@@ -58,6 +58,26 @@
    "looks": "takes a brown outside as proof that meat is done",
    "suggests": "it looks done",
    "next": "a thermometer in the thickest part tells"
+  },
+  "takes-browning-for-burning": {
+   "looks": "thinks good heat burns the food",
+   "suggests": "dry food on good heat may sound like burning, but it only browns",
+   "next": "ask: does it get black, or just brown?"
+  },
+  "sees-steam-too-soon": {
+   "looks": "expects steam where the water can leave",
+   "suggests": "may expect water here, but it has been kept away or can leave the pan",
+   "next": "ask where the water is, and whether it can get out"
+  },
+  "too-wet-to-burn": {
+   "looks": "expects burning where the food stays pale",
+   "suggests": "may look for burning, but with this much water or this little heat the food stays pale",
+   "next": "ask: is there water in the pan, or is the pan cool?"
+  },
+  "misses-the-burning": {
+   "looks": "misses that it gets too hot or lasts too long",
+   "suggests": "may not see yet that this is too hot or lasts too long",
+   "next": "ask: how hot is it, and for how long?"
   }
  },
  "tasks": [
@@ -83,8 +103,8 @@
       "t": "The tofu is patted dry before it goes in.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r1"
      },
@@ -92,8 +112,8 @@
       "t": "The mushrooms get gaps on all sides.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r2"
      },
@@ -101,8 +121,8 @@
       "t": "Zucchini goes in as two small batches.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r3"
      },
@@ -111,7 +131,7 @@
       "g": "b",
       "e": {
        "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "x": "takes-browning-for-burning"
       },
       "w": "r4"
      },
@@ -119,8 +139,8 @@
       "t": "A wide pan takes the place of a narrow pot.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r5"
      },
@@ -128,8 +148,8 @@
       "t": "The food goes in when the oil shimmers.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r6"
      },
@@ -137,8 +157,8 @@
       "t": "The lid stays off.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r7"
      },
@@ -146,8 +166,8 @@
       "t": "Washed peppers are dried with a towel.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r8"
      },
@@ -155,8 +175,8 @@
       "t": "The burner is turned up a little when the cold food goes in.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r9"
      },
@@ -164,8 +184,8 @@
       "t": "Wet mushrooms cook on until the puddle is gone.",
       "g": "b",
       "e": {
-       "s": "stirs-all-the-time",
-       "x": "more-heat-cures-all"
+       "s": "sees-steam-too-soon",
+       "x": "takes-browning-for-burning"
       },
       "w": "r10"
      },
@@ -174,7 +194,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r11"
      },
@@ -183,7 +203,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r12"
      },
@@ -192,7 +212,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r13"
      },
@@ -201,7 +221,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r14"
      },
@@ -210,7 +230,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r15"
      },
@@ -219,7 +239,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r16"
      },
@@ -228,7 +248,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r17"
      },
@@ -237,7 +257,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r18"
      },
@@ -246,7 +266,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r19"
      },
@@ -255,7 +275,7 @@
       "g": "s",
       "e": {
        "b": "forgets-the-water",
-       "x": "more-heat-cures-all"
+       "x": "too-wet-to-burn"
       },
       "w": "r20"
      },
@@ -263,8 +283,8 @@
       "t": "Chopped garlic goes in first, on high heat, for five minutes.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r21"
      },
@@ -272,8 +292,8 @@
       "t": "The cook answers the phone while onions fry on high.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r22"
      },
@@ -281,8 +301,8 @@
       "t": "The dark crumbs of the last batch stay in the pan.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r23"
      },
@@ -290,8 +310,8 @@
       "t": "The sugar sauce goes on at the start, on high heat.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r24"
      },
@@ -299,8 +319,8 @@
       "t": "The oil smokes before the food goes in.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r25"
      },
@@ -308,8 +328,8 @@
       "t": "The bread stays on one side until it smells sharp.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r26"
      },
@@ -317,8 +337,8 @@
       "t": "Dry spices fry on high heat with no stirring.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r27"
      },
@@ -326,8 +346,8 @@
       "t": "Butter alone is heated on high until it is black.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r28"
      },
@@ -335,8 +355,8 @@
       "t": "Thin slices get the time that thick ones need.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r29"
      },
@@ -344,8 +364,8 @@
       "t": "The heat stays on high after the onions are brown.",
       "g": "x",
       "e": {
-       "b": "forgets-the-water",
-       "s": "forgets-the-water"
+       "b": "misses-the-burning",
+       "s": "misses-the-burning"
       },
       "w": "r30"
      }

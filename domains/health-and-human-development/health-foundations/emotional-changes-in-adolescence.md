@@ -22,52 +22,84 @@ status: validated
 
 ## Core Idea
 
-Puberty doesn't just change your body -- it changes your emotions too. Fluctuating hormone levels during adolescence intensify emotions, making feelings of happiness, anger, sadness, and anxiety more powerful and sometimes more unpredictable than before. At the same time, the adolescent brain is undergoing major remodeling: the emotional centers (limbic system) are highly active while the planning and impulse-control center (prefrontal cortex) is still developing, creating a temporary imbalance. This is why teens often experience strong emotional reactions before they've fully developed the brain circuitry to manage those reactions. Understanding that these changes are biological -- not signs of weakness or immaturity -- is the first step toward developing healthy coping strategies.
+In these years your feelings may be stronger or change faster; for others they hardly do. Several things play a part: your body, sleep, people, school, and a brain that is still maturing. A feeling is not “just hormones”; it often has a reason that counts. For most people, moods become steadier with time. If you feel low for weeks or it keeps you from living as before, tell a grown-up you trust, or tell sooner.
 
 ## How It's Best Learned
 
-Start with validation: every student should hear that intense, confusing emotions during adolescence are biologically normal, not character flaws. Use the "car analogy" -- the emotional brain is like a powerful engine that's been upgraded, while the brakes (prefrontal cortex) are still being installed. This doesn't mean emotions are bad; it means learning to manage them is an active skill you're building. Have students journal about emotional experiences and identify patterns. Discuss specific strategies: pausing before reacting, talking to trusted adults, physical activity as an emotional outlet.
+Work alone or with any partner.
+
+1. Take a character from a book who has a strong feeling.
+2. Look for the reason that the text gives.
+3. Look for other reasons: sleep, food, illness, people, thoughts.
+4. Ask: does it pass, or does it go on?
+5. Ask: what does it keep the person from?
+6. Decide: an ordinary up and down, help this week, or help now.
+
+If you are stuck, ask what this body had that day: sleep, food, pain? About yourself you need write nothing.
+
+If you have felt low for two weeks, tell a grown-up you trust. You may tell sooner. With thoughts of not being alive, call or text 988 in the US, day or night. In danger now, call 911.
 
 ## Common Misconceptions
 
-- Thinking emotional intensity during adolescence means something is psychologically wrong -- it is a normal consequence of hormonal and brain changes.
-- Believing you should be able to control your emotions perfectly through willpower alone -- emotional regulation is a skill that develops over time and requires practice and brain maturation.
-- Assuming emotional changes during puberty are "just hormones" and can be entirely ignored -- while hormones play a role, the emotions are real and valid, and learning to manage them matters.
+- "It is only hormones." They are one part. What happens to you counts.
+- "All teenagers have storms." Many do not, and that is ordinary too.
+- A common picture is "the brain has no brakes yet." It can plan and wait, and it goes on learning.
+- "Strong feelings are always normal, so there is no need to say anything." If they last for weeks or keep you from living, get help.
+- "Who gets help is weak." A doctor treats this as they treat a broken arm.
+- "Home is loud and frightening, and I am too sensitive." Your fear is right. Tell a grown-up outside your home.
 
 ## Questions
 
 ```yaml
-- question: "Why do adolescents often experience stronger emotional reactions than they did as younger children?"
+- question: "After four hours of sleep Mina snaps at everybody. What does the text name as the reason?"
   type: multiple-choice
   options:
-    - "Adolescents have more problems to deal with"
-    - "Rising hormone levels intensify emotions while the brain's impulse-control center is still developing"
-    - "Adolescents are choosing to be more dramatic"
-    - "Younger children actually have stronger emotions but hide them better"
-  answer: 1
-  explanation: "Two biological changes converge during adolescence: hormonal fluctuations amplify emotional responses, and the prefrontal cortex (responsible for impulse control, planning, and emotional regulation) is still maturing -- it won't fully develop until the mid-20s. Meanwhile, the limbic system (emotional brain) is highly active. This creates a genuine neurological imbalance where emotions are intensified but the brain's capacity to manage them is still under construction."
+    - "Too little sleep for her"
+    - "The hormones of puberty"
+    - "A quarrel with friends"
+    - "A brain without brakes"
+  answer: 0
+  explanation: "It says so itself. Hormones may play a part in these years, but one should first look at what is there."
 
-- question: "Teens who experience intense mood swings during puberty are being overdramatic or immature."
+- question: "For most young people, moods get steadier between 13 and 18."
   type: true-false
-  answer: false
-  explanation: "Mood swings during puberty have a clear biological basis in hormonal fluctuations and brain development. The limbic system (which generates emotions) is more active than ever, while the prefrontal cortex (which regulates emotions) is still developing. This is not a choice or a character flaw -- it's a temporary developmental stage. Dismissing adolescent emotions as 'drama' misses the real neuroscience and can prevent teens from developing healthy coping strategies."
+  answer: true
+  explanation: "A study that followed them for five years found it for joy, anger and sadness. Worry was the exception, and some people differ."
 
-- question: "If emotional changes during adolescence are biological and normal, why is it still important to learn emotional management strategies?"
+- question: "“It will pass, it is just puberty.” When is this sentence wrong, and what would be better?"
   type: short-answer
-  answer: "Even though the emotions are biologically normal, their intensity can lead to impulsive decisions, strained relationships, and unnecessary distress if not managed well. Learning strategies like pausing before reacting, talking to trusted people, and using physical activity as an outlet helps adolescents navigate this period without the negative consequences that unmanaged intense emotions can produce."
-  explanation: "The biological normalcy of adolescent emotions doesn't mean they should go unmanaged -- just as hunger is biological and normal, but learning to eat well rather than impulsively still matters. Building emotional regulation skills during adolescence creates habits that serve a person for life, and the coping strategies developed during this period become the foundation for adult emotional health."
+  answer: "When somebody has been low for weeks, no longer sleeps, eats or sees friends, or thinks of dying. Better: “That sounds hard. Whom shall we tell?”"
+  explanation: "A good answer names how long it lasts or what it keeps the person from, and a person who can help."
 ```
 
 ## Explainer
 
-You've learned about the physical changes of puberty -- growth spurts, body hair, new body shapes. But puberty also rewires your **emotional life**, and understanding why can make this period much less confusing.
+In these years many people notice that feelings come faster or stronger. Others notice little. Both are ordinary at this age.
 
-Two things are happening simultaneously in your brain during adolescence. First, the **limbic system** -- the brain's emotional center, which generates feelings like excitement, fear, anger, and sadness -- becomes highly active, partly driven by surging hormones. Think of it as upgrading your emotional engine from a four-cylinder to a V8. Feelings you had before become more intense. A disappointment that would have caused mild frustration at age 8 might trigger genuine anger at 13. A friendship conflict that would have blown over in a day might feel devastating for a week.
+Several things play a part.
 
-Second, the **prefrontal cortex** -- the brain region behind your forehead that handles planning, impulse control, and emotional regulation -- is still under construction. It won't be fully mature until your mid-20s. This is the part of the brain that says "wait, think this through" before you act on a strong emotion. During adolescence, you have a more powerful emotional engine but the braking system is still being built. This mismatch explains why teens often feel emotions intensely and sometimes act on them before fully thinking through the consequences.
+**Hormones,** the body’s chemical messengers, are one part.
 
-This is **not a character flaw**. It's not "being dramatic." It's not immaturity. It's a well-documented stage of brain development that every human goes through. Knowing this can be genuinely reassuring: when you feel an emotion that seems disproportionately intense, you can recognize it as your brain's current wiring rather than evidence that something is wrong with you.
+**The brain** goes on maturing into the twenties. The front part, for planning and weighing, is among the last.
 
-But understanding the biology doesn't mean you should just ride the emotional roller coaster passively. This is actually the perfect time to build **emotional regulation skills** -- habits that will serve you for the rest of your life. Practical strategies include: **pausing** before acting on strong emotions (counting to ten, taking deep breaths), **labeling** what you're feeling ("I'm angry because..." or "I'm anxious about..."), **talking** to trusted people (friends, family, counselors) instead of keeping everything inside, and using **physical activity** as an outlet for emotional energy. These aren't just feel-good suggestions -- they physically strengthen the neural pathways in your developing prefrontal cortex, literally helping build the emotional brakes your brain is working on.
+**Sleep** changes too. Tiredness comes later in the evening.
 
-In later topics, you'll learn more about stress management, mindfulness, and building healthy relationships -- all of which connect to the emotional foundation being laid during this period.
+**Friends** count for more.
+
+**Life itself** counts: moving, love, loss and school.
+
+Some say the brain is an engine without brakes. But the brakes work already. They are still being tuned.
+
+**An example.** Esra bursts into tears because of a B. Her father says, “Hormones.” She looks more closely. She slept five hours. She had no lunch. Since Monday her friend has been sitting with others. And she is thinking, “I am losing everything.” She eats, sleeps, and on Thursday asks her friend. The B was the smallest part.
+
+There were four reasons, and three of them could be changed.
+
+One study followed 474 Dutch young people from 13 to 18. Joy, anger and sadness became steadier from day to day. Worry did not in the same way.
+
+**When to get help:** weeks of low mood; no sleep, no food, no friends; much anger or fear. This week, tell a grown-up you trust, and ask a doctor, nurse or counselor.
+
+**At once:** thoughts of ending your life, wounds you have made yourself, or danger.
+
+If somebody frightens or hurts you, your feeling is right, and something has to change around you.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -21,63 +21,88 @@ status: draft
 # Managing Anger Constructively
 
 ## Core Idea
-Anger is a powerful emotion that signals something important to you is being threatened, violated, or blocked. The problem is never the anger itself — it is what you do with it. Constructive anger management means pausing before reacting, understanding the root cause of your anger, and channeling it into assertive communication or positive action. Anger can be a force for justice and change when expressed thoughtfully, or a force for destruction when expressed recklessly.
+Anger tells you that something seems wrong or unfair; it can be right, or rest on a mistake. Feeling it is allowed, and what you do is a second step. Slow and quiet things bring your body down, while shouting or hitting things usually does not. Then somebody has to deal with the cause. If somebody hurts you, your anger is right, and a grown-up has to stop them.
 
 ## How It's Best Learned
-Map the anger cycle: trigger → body signal → thought → action. Practice identifying the gap between feeling anger and acting on it, and what you can do in that gap. Discuss the difference between suppressing anger (unhealthy), exploding (unhealthy), and expressing anger assertively (healthy). Analyze examples of anger being channeled constructively — social movements, personal growth, boundary-setting.
+Work alone or with any partner. If you are afraid of somebody, or being hurt, skip all this and tell a grown-up you trust.
+
+1. Take an invented story.
+2. Find four links: event, body, thought, act.
+3. Check the thought: what do you know, and what is guessed?
+4. Choose something that brings the body down: breathe out slowly, sit somewhere quiet, loosen your hands.
+5. Ask what would deal with the cause.
+6. Write three pieces: what happened, what it did to me, what I ask for.
+7. Decide who should hear it.
+
+If you are stuck, say only: “I need a break, I will come back.”
 
 ## Common Misconceptions
-- Thinking that managing anger means never feeling angry; it means choosing how to respond to anger, not eliminating it.
-- Believing that venting or 'letting it all out' is always healthy; research shows uncontrolled venting can actually increase anger.
-- Assuming that calm people do not feel angry; they may simply have developed better strategies for managing it.
+- "Hitting a pillow lets it out and makes it smaller." A large review of studies did not find that.
+- "Running it off works for anger." On average jogging raised it, while play and ball games lowered it.
+- A common idea is that "anger is bad." It can show that something is unfair.
+- "Whoever stays calm is not angry." Some people hide it, and some show it differently.
+- "Who shouts is wrong and who whispers is right." Look at what happened, not at the volume.
+- "If I were calmer, he would not hit me." Hitting is his act and his fault.
 
 ## Questions
 
 ```yaml
-- question: "What does it mean to manage anger constructively?"
+- question: "Which of these brings an angry body down, for most people?"
   type: multiple-choice
   options:
-    - "Never feel angry"
-    - "Recognize the anger and express it in ways that don't hurt others or yourself"
-    - "Yell at people"
-    - "Ignore it and pretend it's not there"
-  answer: 1
-  explanation: "Constructive anger management means acknowledging your anger and finding healthy ways to express it or work through it."
+    - "Kicking a fence"
+    - "Telling the story again, louder"
+    - "Breathing out slowly for a while"
+    - "Writing the angriest message you can"
+  answer: 2
+  explanation: "Slow and quiet things lowered anger in many studies. Running, hitting or going over it again keeps the body or the thoughts busy."
 
-- question: "It's healthy to express anger by yelling, slamming doors, or hitting things."
+- question: "When Hana has calmed down, the cause of her anger is still there."
+  type: true-false
+  answer: true
+  explanation: "Calming down makes thinking easier. After that somebody still has to deal with what happened."
+
+- question: "Hitting a pillow is a good way to get anger out of the body."
   type: true-false
   answer: false
-  explanation: "False. While you need to express anger, physical aggression actually makes you more angry, not less. Better outlets exist."
+  explanation: "It can feel good for a moment, but studies did not find that it makes anger smaller. Slow and quiet things work better."
 
-- question: "Anger is a bad emotion and you should try to never feel it."
-  type: true-false
-  answer: false
-  explanation: "False. Anger is a normal, useful emotion. It tells you that something matters or that a boundary has been crossed. The skill is handling it constructively."
-
-- question: "When you feel anger building, a good first step is:"
+- question: "Which sentence is most likely to change something?"
   type: multiple-choice
   options:
-    - "Immediately tell the person off"
-    - "Take a break, cool down, maybe go for a walk or listen to music"
-    - "Let it build until you explode"
-    - "Bottle it up forever"
-  answer: 1
-  explanation: "Taking a break gives you space to calm down and think, so you can express your anger more clearly and constructively."
+    - "“You always ruin everything!”"
+    - "“Never mind, it is all fine.”"
+    - "“Everybody here knows exactly what you are like.”"
+    - "“You took my bike. Please ask me first.”"
+  answer: 3
+  explanation: "It says what happened and what is asked for. “You always” and “what you are like” attack the person, and “it is all fine” hides that something is wrong."
 
-- question: "Describe two ways you could express anger constructively."
+- question: "Zara finds out that her team gets the good field once a month and the other team every week. What does her anger point to, and how could she use it?"
   type: short-answer
-  answer: "Examples: Talk about how I feel using 'I' statements; write about it in a journal; go for a run; talk to someone you trust; create art; have a calm conversation later."
-  explanation: "Good answers show expressing anger without hurting others — through communication, physical activity, or creative outlets."
+  answer: "It points to something unfair. She can count the weeks, write them down, find others who see it too, and ask the club for a plan."
+  explanation: "A good answer names the cause and an act that could change it, not only a way to calm down."
 ```
 
 ## Explainer
 
-**Anger is not bad**. It's actually important information. Anger tells you that something matters to you, that someone crossed a boundary, or that something isn't fair. The problem isn't *feeling* angry — it's what you do with that anger. If you yell, hit things, or say mean stuff, you're creating more problems. But if you can recognize the anger and work with it, it becomes powerful and useful.
+**Anger** is a signal: something seems wrong. The signal can be right or mistaken.
 
-**Constructive anger management has steps**. First: **notice the anger**. Feel it in your body — heat, tension, your heart racing. Don't try to deny it or push it down. Second: **pause and cool down** before you respond. This might mean stepping away, breathing deeply, going for a run, or doing anything that helps your nervous system settle. This pause is crucial — it's where you go from reacting to choosing. Third: **express the anger in a way that doesn't hurt people**. Maybe you talk about it, maybe you journal, maybe you do something physical. Fourth: **communicate what you need** to the person you're angry at, once you're calmer.
+Anger often runs as a chain with four links. There is an **event**, something that happens. The **body** reacts. A **thought** gives the event a meaning. Then comes an **act**, something you do. The body starts by itself. The act can be chosen, though the moment is short.
 
-**Physical outlets help, but hitting things is a trap**. When you punch a pillow, your body is practicing the physical pattern of aggression. Over time, that can actually make you *more* likely to hit people. Better physical outlets: running, swimming, dancing, or even hard yard work. These tire out your nervous system in a healthy way without practicing violence.
+What lowers anger? A large review of studies found that breathing slowly, loosening muscles and taking a break helped. Hitting things did not. Jogging did not either, though play and ball games did help.
 
-**Words matter when expressing anger**. 'You're so annoying!' puts the person on the defensive. 'When you do X, I feel frustrated because Y. I need Z.' This is the formula that actually helps. It tells them what they did, what impact it had, and what you need. They might actually listen instead of just fighting back.
+**An example.** Selma comes to the pool and nobody is there. The event: an hour alone. The body: a hot face. The thought: “They did it on purpose.” She types “Thanks for nothing” and does not send it.
 
-**Anger can motivate change**. Sometimes anger is telling you that you need to set a boundary, change a situation, or stand up for yourself or someone else. That's powerful. But only if you can work with the anger constructively. If you let it control you, you make choices you regret. If you manage it skillfully, anger can be fuel for positive change.
+She sits down and breathes out slowly. Then she checks the thought. She does not know why they did not come. She writes, “I waited an hour. I felt stupid. What happened?”
+
+The answer: the bus broke down and there was no signal. She still asks, “Write to me as soon as you can next time.”
+
+The feeling was real, the thought was wrong, and the request was still right.
+
+**Some anger is right:** about unfair rules or broken promises. Many good changes began with it.
+
+If somebody hurts, threatens or shames you, your anger is right. You need not calm down to be believed. You need not talk with them.
+
+If your anger often ends in hitting or breaking things, or you are afraid of yourself, a doctor or school counselor can help. That is no shame.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

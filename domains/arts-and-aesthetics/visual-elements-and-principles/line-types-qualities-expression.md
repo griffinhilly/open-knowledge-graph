@@ -20,60 +20,83 @@ status: validated
 # Line: Types, Qualities, and Expression
 
 ## Core Idea
-Lines are fundamental marks that create form, define edges, and suggest movement or emotion. Straight lines communicate stability and formality; curved lines suggest fluidity and grace; diagonal lines suggest energy and action. Line weight (thickness), quality (smooth vs. rough vs. sketchy), and direction all affect how viewers interpret meaning. A thin, delicate line communicates differently than a thick, bold one; understanding these qualities enables intentional expression.
+You can describe any line by four things: its path, its weight (thickness), its edge and its continuity. Continuity means whether it is whole or broken. Change one of them and the line looks different. What a line makes people feel is a second question, where viewers often agree, but not always. Some lines are not drawn at all: a glance or a row of stones can lead your eye. Such a line is called implied.
 
 ## How It's Best Learned
-Practice drawing various line types—straight, curved, thick, thin, rough, smooth. Observe how different lines make you feel, then study artworks to see how artists use line quality to communicate emotion and movement.
+1. Draw one line that is level, thin and whole.
+2. Draw it four more times. Change one thing each time: the path, the weight, the edge and then the continuity.
+3. Under each line, write what you changed, in words that somebody could check.
+4. Now write what each line makes you think of. Ask a second person and compare your answers.
+5. Look at any picture. Lay a pencil along a glance, an arm or a row of things. That is an implied line.
+
+If you are stuck, cover everything but one inch of the line. Then ask four questions. Where does it go? How thick is it? What is its edge like? Are there any gaps?
 
 ## Common Misconceptions
-- Assuming all lines are neutral marks—line quality (weight, texture, direction) profoundly affects emotional meaning and impact.
-- Thinking that only visible lines matter—implied lines (paths the eye follows) are equally important to composition.
+- “Thick and rough are the same.” Weight is one thing and the edge is another. A hair-thin line can be rough.
+- “A slanting line always means movement.” Many people read it so, but the slanting sides of a tent stand still.
+- “Only drawn lines count.” A glance or a row of things can lead the eye too.
+- “If you feel nothing, you have not understood the line.” Effects differ from person to person. Everybody can check what is on the paper.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants to create a sense of agitation and chaos in a composition. Which combination of line qualities would most directly achieve this?"
+- question: "A line runs level across the page. You go over it with a thick marker, along the same path. What has changed?"
   type: multiple-choice
   options:
-    - "Long, straight, horizontal lines with consistent, even weight"
-    - "Thick, smooth diagonal lines running parallel across the surface"
-    - "Zigzag lines of varying weight with rough, irregular texture"
-    - "Gentle curves with thin, consistent line weight throughout"
-  answer: 2
-  explanation: "Zigzag lines combine multiple agitation signals: the diagonal direction implies instability and motion, the zigzag pattern intensifies that energy toward chaos, irregular weight suggests a fast and uncontrolled hand, and rough texture adds to the sense of disorder. Option A (horizontal, consistent) communicates stability and calm. Option B (diagonal but smooth and regular) suggests motion but also some control. Option D (gentle curves, thin and consistent) suggests organic grace and delicacy. Understanding line quality allows intentional matching of mark character to emotional content."
-
-- question: "A painting shows several human figures, none of whom are connected by any drawn line. Yet viewers consistently report that their eyes are 'pulled' toward the upper right corner, where all the figures happen to be gazing. This is an example of:"
-  type: multiple-choice
-  options:
-    - "A compositional mistake — the artist should have drawn actual lines to direct attention effectively"
-    - "An implied line — the alignment of multiple gazes creates a directional path the eye follows even though no actual mark exists"
-    - "Line weight modulation, where the figures near the edge carry more visual weight"
-    - "A diagonal line created by the figures' body positions that communicates energy toward that corner"
+    - "Its path"
+    - "Its weight"
+    - "Its continuity"
+    - "Its direction"
   answer: 1
-  explanation: "Implied lines are paths the viewer's eye follows based on the alignment of elements — gazes, gestures, pointing objects, or a row of dots — even when no visible mark connects them. A row of figures all looking in the same direction creates a powerfully directed implied line. Implied lines are often more effective than actual lines for guiding attention because they engage the viewer's perceptual inference without adding visual clutter. Recognizing and designing with implied lines is as important as controlling actual marks."
+  explanation: "The marker makes the line thicker; it still runs where it ran, and it still has no gaps."
 
-- question: "All lines in a composition must be visible marks physically drawn on the surface in order to effectively direct the viewer's eye and organize the composition."
+- question: "In a painting nobody points and no line is drawn, but all the people look at the upper right corner. What leads the eye there?"
+  type: multiple-choice
+  options:
+    - "A contour line around each of the people"
+    - "A change of line weight near the corner"
+    - "An implied line made by their glances"
+    - "Nothing, since a line has to be drawn first"
+  answer: 2
+  explanation: "Glances that go one way work like a line; a contour is drawn, and so is line weight."
+
+- question: "A row of dots cannot be read as a line, because the dots do not touch."
   type: true-false
   answer: false
-  explanation: "Implied lines — created by aligned gazes, gestures, edges of objects, or repeated elements — direct attention just as powerfully as actual drawn lines. A figure pointing, a series of objects aligned along a path, or multiple characters looking at the same thing all create implied lines of attention. These invisible directional forces are essential compositional tools precisely because they guide the viewer without adding the visual density of a drawn line. Skilled artists use both actual and implied lines in concert."
+  explanation: "When the gaps are small enough, the eye joins the dots; that is why a dotted line on a map can be followed."
 
-- question: "Varying line weight within a single drawing — thickening lines where forms overlap and thinning them in areas of light — can create a convincing sense of depth and spatial structure without any tonal shading."
+- question: "Two lines can have the same path and the same weight and still look different."
   type: true-false
   answer: true
-  explanation: "Line weight modulation is one of the most powerful spatial tools available to a draftsperson. Heavy lines where forms overlap or fall in shadow advance visually and suggest solidity. Light lines along lit edges and at points of recession appear to recede. This creates a spatial hierarchy — near/dark/heavy versus far/light/thin — entirely through line thickness, without any cross-hatching, blending, or tonal fill. Many master drawings use this technique to achieve strong spatial form with pure line."
+  explanation: "Their edges may differ (clean or crumbly) or their continuity (whole or in dashes)."
 
-- question: "Explain why diagonal lines communicate a different emotional quality than horizontal lines. What is the underlying reason our visual system associates these two line types with different feelings?"
+- question: "Many books say that slanting lines show movement. Give one example that fits and one that does not. What follows for the word “always”?"
   type: short-answer
-  answer: "Our visual system interprets lines in relation to the physical world we inhabit. Horizontal lines parallel the ground — the stable surface everything rests on — and the horizon. Nothing in a state of rest lies at an angle; resting objects are flat. So horizontal lines trigger associations with equilibrium, stability, and rest. Diagonal lines, by contrast, are associated with things that are falling, rising, or actively moving under force — a leaning tree, a thrown object in mid-flight, a person lunging. Because nothing holds a diagonal position without a force acting on it, diagonals carry inherent tension and implied energy."
-  explanation: "This is a case where emotional associations emerge from embodied experience rather than arbitrary convention. We live in gravity. We know from physical experience that stable things are flat and moving or unstable things tilt. When artists use diagonals, they're activating this deeply internalized physical intuition. Curved lines similarly carry 'natural' associations because organic forms — bodies, hills, rivers — tend to curve. Straight lines feel constructed and deliberate. These associations are not universal absolutes but are widely shared across cultures because they derive from physical reality."
+  answer: "Fits: a runner who leans forward or a falling tree; does not fit: a roof, a tent, a hillside; so “often” is right and “always” is wrong."
+  explanation: "One counterexample is enough to break an “always”; the link between slant and movement is a common way of reading, not a law."
 ```
 
 ## Explainer
 
-You already know from studying the seven visual elements that line is one of the fundamental building blocks of all visual art. Now it is time to understand line not just as "a mark that goes from point A to point B," but as a deeply expressive tool with its own vocabulary of mood, energy, and meaning. Every line you make carries information beyond its literal shape — it communicates something about the subject, the artist's hand, and the emotional tone of the work.
+A line is more than the way from here to there. You can describe it by four things.
 
-Start with **line type**, which refers to the basic geometric character of a line. A **straight line** conveys stability, precision, and order — think of architectural drawings, horizons, or the rigid edge of a building. A **curved line** suggests organic movement, grace, and natural forms — the arc of a hill, the bend of a river, the contour of a human body. A **diagonal line** introduces tension and dynamism — it implies something falling, rising, or in motion, because our visual system associates diagonals with instability (nothing in nature rests at an angle without force acting on it). **Zigzag lines** intensify that energy further, suggesting agitation, electricity, or chaos. These are not arbitrary associations; they emerge from how we experience the physical world.
+The **path** is where the line goes: level, steep, bent or straight. The **weight** is its thickness, such as hair-thin or a finger wide. The **edge** is the border of the mark: clean, crumbly or soft. The **continuity** tells whether it is whole or broken, for example into dashes.
 
-**Line quality** — sometimes called line character — describes how a line feels rather than where it goes. Pick up a pencil and draw a slow, even, controlled line. Now draw a fast, loose, jagged one. The two marks might follow roughly the same path, but they communicate completely different things. The first feels deliberate and calm; the second feels energetic and spontaneous. **Line weight** (thickness) adds another layer: a thin, delicate line suggests fragility or distance, while a thick, bold line suggests power, proximity, or importance. Artists vary line weight within a single drawing to create emphasis — thickening lines where forms overlap or where shadows fall, thinning them where light hits or forms recede. This variation, called **line weight modulation**, is one of the most effective ways to add depth and visual interest to a drawing without using shading at all.
+These words help because someone else can draw from them. A copyist can draw “slanting, thick, in four dashes.” Nobody can draw “wild” in just one way.
 
-Beyond visible marks, compositions rely heavily on **implied lines** — paths the viewer's eye follows even though no actual line exists. A row of dots implies a line. A figure pointing implies a line in the direction of the gesture. A series of aligned elements creates an implied line of connection. These invisible lines are powerful compositional tools because they direct attention without adding visual clutter. When you arrange elements so that edges, gestures, or gazes align, you create implied lines that guide the viewer through the composition in your intended sequence. Learning to see and use both actual and implied lines is what transforms mark-making from mechanical drawing into visual storytelling.
+**A worked example.** Start with a level, thin, whole line.
+
+1. Draw it thicker. The weight has changed.
+2. Draw that thick line in dashes. The continuity has changed.
+3. Draw the dashes with the side of your pencil. The edge has become crumbly.
+4. Turn the sheet until the line stands up. The path is now upright.
+
+After four steps, nothing is as it was, and you can name each step.
+
+**What a line does to a viewer** is a separate matter. Many viewers link level lines with rest, slanting lines with movement and zigzags with unrest. These are habits of reading pictures. The slanting sides of a tent stand still. Level speed lines behind a racing car look anything but quiet. So write “it seems to me” or “many people,” and leave out “always.”
+
+**Implied lines** are not drawn. A glance, a pointing arm, things in a row or edges at one height can all lead your eye. Small gaps between things help you to join them.
+
+**Near and far.** A drawing can use thick lines for near edges and thin ones for far edges. That is a convention, a shared habit. Many artists use it, and others do not.
+
+When you look at a line, first say what is there. Then say what it does to you.

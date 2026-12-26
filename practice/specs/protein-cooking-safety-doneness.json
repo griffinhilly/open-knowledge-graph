@@ -1,0 +1,902 @@
+{
+ "topic": "protein-cooking-safety-doneness",
+ "learner": "self",
+ "understand": {
+  "number": "safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "middle": "heat travels from the outside in, so the thickest part is last",
+  "method": "dry heat browns and dries the outside; moist heat is gentler and does not brown; neither is safe by itself",
+  "floor": "the safe number is the lowest allowed; tender may need more",
+  "four": "four stops: cold, clean and apart, hot enough, soon eaten or chilled",
+  "after": "cooked meat goes on a clean plate and into the cold within 2 hours, 1 hour if it is hotter than 90°F"
+ },
+ "can": {
+  "find": {
+   "claim": "explain",
+   "does": "finds the moment at which a plan went wrong"
+  },
+  "method": {
+   "claim": "explain",
+   "does": "explains how the way of cooking changes outside, middle and time"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "marks where the thermometer goes and why"
+  },
+  "stops": {
+   "claim": "produce",
+   "does": "writes the four safety stops for a dish"
+  }
+ },
+ "errors": {
+  "sees-only-the-heat": {
+   "looks": "looks only at the cooking step",
+   "suggests": "165°F (74°C) is the number everybody learns",
+   "next": "follow the meat from the shop to the box of leftovers"
+  },
+  "misses-an-early-slip": {
+   "looks": "does not see what went wrong before the heat",
+   "suggests": "nothing looks different yet",
+   "next": "ask: how long was it warm, and what did it touch?"
+  },
+  "forgets-after-cooking": {
+   "looks": "thinks that cooked food stays safe by itself",
+   "suggests": "the heat has killed the germs",
+   "next": "ask: what does the clean food touch next, and for how long?"
+  },
+  "trusts-the-senses": {
+   "looks": "goes by color, juice, smell or feel",
+   "suggests": "cooks do it every day",
+   "next": "ask: what did the thermometer show?"
+  },
+  "sees-danger-everywhere": {
+   "looks": "finds a slip where there is none",
+   "suggests": "may think that raw meat can never be handled safely",
+   "next": "name the exact germ road, or let it pass"
+  },
+  "wrong-number": {
+   "looks": "takes the number of another food",
+   "suggests": "the numbers look alike",
+   "next": "say it in three words: bird, ground, whole"
+  },
+  "mixes-up-method-and-safety": {
+   "looks": "thinks one way of cooking is safe by itself",
+   "suggests": "boiling and frying look strong",
+   "next": "ask: how hot is the middle?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-did-it-slip",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "b": "before the heat",
+     "d": "during the cooking",
+     "a": "after the cooking",
+     "n": "no slip"
+    },
+    "items": [
+     {
+      "t": "Frozen chicken thawed on the counter all day, then roasted to 170°F.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Raw fish lay on the board where the lettuce was torn next; the fish then reached 150°F.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Shopping in the trunk at 95°F for an hour and a half: ground turkey, later cooked to 165°F.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The cook rinsed the chicken in the sink beside the washed grapes.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Marinated pork stood by the stove from noon to four, then was grilled to 150°F.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Hands went from raw drumsticks straight to the bread basket.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Chicken dripped onto a bowl of cut melon in the refrigerator.",
+      "g": "b",
+      "e": {
+       "d": "sees-only-the-heat",
+       "a": "misses-an-early-slip",
+       "n": "misses-an-early-slip"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Chicken thighs: 45 minutes in the oven, golden, no thermometer in the house.",
+      "g": "d",
+      "e": {
+       "b": "trusts-the-senses",
+       "a": "trusts-the-senses",
+       "n": "trusts-the-senses"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Turkey patties, taken off at 155°F.",
+      "g": "d",
+      "e": {
+       "b": "wrong-number",
+       "a": "wrong-number",
+       "n": "trusts-the-senses"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A whole chicken, 168°F in the breast; the thigh was not measured.",
+      "g": "d",
+      "e": {
+       "b": "trusts-the-senses",
+       "a": "trusts-the-senses",
+       "n": "trusts-the-senses"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Pork meatballs, 148°F. “That is above 145.”",
+      "g": "d",
+      "e": {
+       "b": "wrong-number",
+       "a": "wrong-number",
+       "n": "trusts-the-senses"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Salmon, glassy and cool in the middle, sent to the table.",
+      "g": "d",
+      "e": {
+       "b": "trusts-the-senses",
+       "a": "trusts-the-senses",
+       "n": "trusts-the-senses"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Boiled chicken breast: “The water boiled, so the middle did too.”",
+      "g": "d",
+      "e": {
+       "b": "trusts-the-senses",
+       "a": "trusts-the-senses",
+       "n": "trusts-the-senses"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A thick omelet, runny inside, 140°F.",
+      "g": "d",
+      "e": {
+       "b": "wrong-number",
+       "a": "wrong-number",
+       "n": "trusts-the-senses"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Chicken wings from the air fryer, crisp, the biggest not checked.",
+      "g": "d",
+      "e": {
+       "b": "trusts-the-senses",
+       "a": "trusts-the-senses",
+       "n": "trusts-the-senses"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Chicken at 166°F went back onto the plate that had held it raw.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Roast turkey, 170°F, stood on the table from two until six.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Grilled pork was cut with the unwashed knife that had cut it raw.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A pot of chicken curry, 180°F, was left on the stove overnight.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Fried fish, 150°F, in a lunch bag with no ice from seven to noon.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A full deep pan of stew, 200°F, went into the refrigerator and was still warm in the middle at midnight.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The raw marinade was poured over the finished kebabs.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Leftover chicken, day nine, heated until it steamed.",
+      "g": "a",
+      "e": {
+       "b": "forgets-after-cooking",
+       "d": "sees-only-the-heat",
+       "n": "forgets-after-cooking"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Chicken thawed in the refrigerator overnight, roasted to 167°F, eaten at once.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Ground beef from the cold, own board, 161°F, served on a clean plate.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Fish cooked until it is opaque and flakes, leftovers cold after 40 minutes.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Tofu from the pack, browned in a pan, then a salad on another plate.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Pork chop, 147°F, five minutes of rest, clean knife.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Turkey soup at a full boil, chilled in shallow boxes within the hour.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Lentils boiled until soft, eaten the same evening.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Chicken cooked from frozen in the oven to 170°F; it just took longer.",
+      "g": "n",
+      "e": {
+       "b": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "a": "sees-danger-everywhere"
+      },
+      "w": "w27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "method-and-middle",
+   "can": "method",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "meth",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A thick breast in a very hot pan: black outside, 120°F in the middle.",
+      "a": "the outside is faster than the middle",
+      "no": {
+       "the thermometer must be broken": "trusts-the-senses",
+       "chicken breast cannot be fried": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Same chicken, two ways: in simmering water, in a dry oven.",
+      "a": "the one in the oven",
+      "no": {
+       "the one in the water": "mixes-up-method-and-safety",
+       "both, if they are done": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Boiled chicken is always safe, fried chicken never.”",
+      "a": "the number in the middle",
+      "no": {
+       "the way it was cooked": "mixes-up-method-and-safety",
+       "the color of the outside": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A breast has one thick and one thin end.",
+      "a": "into the thick end",
+      "no": {
+       "into the thin end": "trusts-the-senses",
+       "onto the surface": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The tip touches the bone: 175°F. Next to it, in the meat: 158°F.",
+      "a": "158°F",
+      "no": {
+       "175°F": "trusts-the-senses",
+       "the average, 166.5°F": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A recipe wants thighs at 180°F, though 165°F is safe.",
+      "a": "they turn softer",
+      "no": {
+       "they are not safe before": "wrong-number",
+       "the bone has to melt": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A chicken breast at 185°F.",
+      "a": "safe and dry",
+      "no": {
+       "raw and soft": "wrong-number",
+       "unsafe, it is too hot": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pieces of chicken: 5 ounces, 6 ounces and 11 ounces on one tray.",
+      "a": "the 11-ounce piece",
+      "no": {
+       "the 5-ounce piece": "trusts-the-senses",
+       "any, one tray means one time": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The cook pounded the breast to one even thickness.",
+      "a": "it is done all at once",
+      "no": {
+       "it needs no thermometer": "trusts-the-senses",
+       "it is safe at 145°F": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Shrimp, beans, eggs and chicken are on a list.",
+      "a": "much protein",
+      "no": {
+       "the same safe number": "wrong-number",
+       "they all need an oven": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The juice runs clear, so it is done.”",
+      "a": "nothing about the middle",
+      "no": {
+       "that it is at 165°F": "trusts-the-senses",
+       "that it was fresh": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Pink meat at the bone, 169°F.",
+      "a": "serves it",
+      "no": {
+       "cooks it until it is white": "trusts-the-senses",
+       "throws it out": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The stew has chicken pieces and 180°F in the liquid.",
+      "a": "only its own middle tells",
+      "no": {
+       "yes, the liquid is hot": "mixes-up-method-and-safety",
+       "no, stews are never safe": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A kebab: ground lamb on one stick, lamb cubes on another.",
+      "a": "160°F ground, 145°F cubes",
+      "no": {
+       "145°F for both": "wrong-number",
+       "165°F ground, 160°F cubes": "wrong-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Batter around a piece of fish: golden after two minutes.",
+      "a": "not much",
+      "no": {
+       "it is done, gold is gold": "trusts-the-senses",
+       "it is raw, batter keeps heat out": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mina’s family eats no meat. She reads this page anyway.",
+      "a": "egg, leftover and rice rules",
+      "no": {
+       "nothing at all": "wrong-number",
+       "only the oven part": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cook opens the oven every three minutes to look.",
+      "a": "it takes longer",
+      "no": {
+       "the chicken gets safer": "trusts-the-senses",
+       "the crust gets darker": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two equal breasts: one from the refrigerator, one from the freezer.",
+      "a": "the frozen one needs longer",
+      "no": {
+       "both need the same time": "mixes-up-method-and-safety",
+       "thaw it on the counter first": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook takes off chicken at 163°F: “Two degrees do not matter.”",
+      "a": "back on until 165°F",
+      "no": {
+       "serve it, it is nearly there": "wrong-number",
+       "serve it, if the juice is clear": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A packet says: fully cooked chicken strips.",
+      "a": "cold storage until they are eaten",
+      "no": {
+       "165°F, or they are raw": "wrong-number",
+       "no cold storage, since they are cooked": "sees-danger-everywhere"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Air fryer, basket packed full: some wings pale, some brown.",
+      "a": "too little space for the air",
+      "no": {
+       "the wings were too fresh": "mixes-up-method-and-safety",
+       "the wings were dry": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A video shows a cook who tastes a corner of the chicken to see if it is done.",
+      "a": "undercooked bits can make you ill",
+      "no": {
+       "the corner is the hottest part": "trusts-the-senses",
+       "nothing, cooks must taste": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cook has one thermometer for raw chicken and for the finished roast.",
+      "a": "a wash with soap",
+      "no": {
+       "an hour of waiting": "sees-danger-everywhere",
+       "nothing, heat cleans it": "sees-only-the-heat"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The clock says 30 minutes, the thermometer says 171°F.",
+      "a": "the thermometer",
+      "no": {
+       "the clock": "trusts-the-senses",
+       "neither, look at the color": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The thermometer reads 166, 171 and 159°F in three places of one chicken.",
+      "a": "159°F",
+      "no": {
+       "171°F": "wrong-number",
+       "the average, about 165°F": "wrong-number"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Fish is cooked. It is still glassy in the middle, though the edge flakes.",
+      "a": "gives it more time",
+      "no": {
+       "serves it, since fish may be raw inside": "trusts-the-senses",
+       "judges it by the edge": "trusts-the-senses"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Ground turkey is in the chili. The rest of the pot is beans.",
+      "a": "165°F, because of the turkey",
+      "no": {
+       "145°F, because it is a stew": "wrong-number",
+       "none, since beans are harmless": "sees-only-the-heat"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Raw chicken was in the shopping cart for an hour, in the warm car for another two.",
+      "a": "no, it was warm for too long",
+      "no": {
+       "yes, 165°F repairs everything": "sees-only-the-heat",
+       "yes, if it is cooked twice": "misses-an-early-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two ways to cook the same thigh: in the oven it reads 170°F, in the pan 170°F.",
+      "a": "neither: both are above 165°F",
+      "no": {
+       "the oven one, since an oven is hotter": "mixes-up-method-and-safety",
+       "the pan one, since it is brown": "mixes-up-method-and-safety"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A platter of cooked chicken stands at a picnic. It is 95°F.",
+      "a": "1 hour at most",
+      "no": {
+       "2 hours, as always": "forgets-after-cooking",
+       "all day, since it was cooked through": "forgets-after-cooking"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-of-a-bird",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a whole chicken",
+      "key": "the thickest part of the breast, the inner thigh and the wing root, each away from bone; the lowest number decides: 165°F"
+     },
+     {
+      "food": "a tray of six thighs, one much bigger",
+      "key": "the thickest part of the biggest one, then one more; away from bone: 165°F"
+     },
+     {
+      "food": "a filled chicken breast, tied with string",
+      "key": "the middle of the filling as well as the meat: 165°F in both"
+     },
+     {
+      "food": "a turkey meat loaf in a long pan",
+      "key": "the middle of the loaf, and once near the middle of each half: 165°F"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "draw this food from the side, as if cut open: {food}",
+   "ask": "draw arrows for the heat: from where does it come? | shade the part that gets hot last | mark each place for the tip, with a cross for bone | write the number and what happens if one place is lower | compare: {key}",
+   "watch": [
+    {
+     "see": "If your mark lies just under the skin",
+     "means": "That is the hottest part.",
+     "next": "Follow the arrows until they meet."
+    },
+    {
+     "see": "If you marked one place only",
+     "means": "Big or uneven pieces have more than one slow spot.",
+     "next": "Look for the next thickest part."
+    },
+    {
+     "see": "If you wrote the lowest number decides",
+     "means": "That is the rule for every big piece.",
+     "next": "Explain it to a partner with your drawing."
+    },
+    {
+     "see": "If your tip touches the bone",
+     "means": "Bone misleads.",
+     "next": "Move it a finger’s width into the meat."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "one-dish-four-stops",
+   "can": "stops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "chicken in tomato sauce",
+      "key": "cold until its turn; own board, then soap; 165°F in the biggest piece; shallow boxes within 2 hours, 1 hour if it is hotter than 90°F"
+     },
+     {
+      "dish": "burgers for a yard party at 93°F",
+      "key": "in the ice box until its turn; clean plate for the cooked ones; 160°F, turkey 165°F; at most 1 hour out"
+     },
+     {
+      "dish": "egg and potato tortilla",
+      "key": "eggs cold; hands washed after the shells; 160°F in the middle; the rest cold within 2 hours, 1 hour if it is hotter than 90°F"
+     },
+     {
+      "dish": "baked fish with rice",
+      "key": "fish cold; own board; opaque and flaking, or 145°F; rice into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F)"
+     }
+    ]
+   },
+   "materials": "a strip of paper with four boxes",
+   "setup": "the dish: {dish}",
+   "ask": "fill the boxes: before | getting it ready | on the heat | after | one short order in each, with a number where there is one | write who does it: with raw meat, blade and stove it is a grown-up | compare: {key} | which box would a hurried cook forget?",
+   "watch": [
+    {
+     "see": "If box four is empty",
+     "means": "Many people stop thinking when the food is done.",
+     "next": "Write plate, time and box size."
+    },
+    {
+     "see": "If your orders have no number",
+     "means": "A cook has to guess.",
+     "next": "Add degrees or hours."
+    },
+    {
+     "see": "If every box has one clear order",
+     "means": "A cook could hang it on the refrigerator.",
+     "next": "Offer it to whoever cooks."
+    },
+    {
+     "see": "If you wrote until it looks done",
+     "means": "A look is no number.",
+     "next": "Put the degrees in its place."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking chicken": "raw meat and heat: a grown-up does it",
+  "which number for which food": "meat-and-protein-doneness",
+  "taking poultry off early": "removed from the page: it contradicts the page on resting"
+ },
+ "lines": {
+  "slip": "a grown-up cooks; where is the slip?",
+  "slip.b": "the slip came before cooking: too long in the warm, or germs carried to other food",
+  "slip.d": "the middle did not reach its safe number, or nobody knows",
+  "slip.a": "the food was safe and then met germs or warm hours",
+  "slip.n": "cold, clean, hot enough and soon eaten or chilled",
+  "slip.w1": "the outside was warm for hours while the middle was still ice; thaw in the refrigerator, in cold water or in the microwave",
+  "slip.w2": "the lettuce is never cooked",
+  "slip.w3": "above 90°F (32°C) the limit is 1 hour, and heat does not destroy every poison",
+  "slip.w4": "the splashes carry germs; chicken is not washed",
+  "slip.w5": "marinating is done in the refrigerator",
+  "slip.w6": "hands are washed with soap for 20 seconds after raw meat",
+  "slip.w7": "raw meat goes in a closed box on the lowest shelf",
+  "slip.w8": "time and color do not show the middle",
+  "slip.w9": "ground poultry needs 165°F (74°C)",
+  "slip.w10": "the thigh takes longer, so it has to be measured too",
+  "slip.w11": "145°F is for whole cuts; ground pork needs 160°F (71°C)",
+  "slip.w12": "fish needs 145°F (63°C), or it is opaque and flakes",
+  "slip.w13": "the middle warms slowly; only a thermometer shows it",
+  "slip.w14": "egg dishes need 160°F (71°C)",
+  "slip.w15": "a brown crust can sit on a raw middle",
+  "slip.w16": "the plate gave the germs back",
+  "slip.w17": "cooked food may stand for 2 hours, no longer, 1 hour if it is hotter than 90°F",
+  "slip.w18": "the knife carried germs onto cooked meat",
+  "slip.w19": "germs grow in the warm hours after cooking",
+  "slip.w20": "five hours without cold",
+  "slip.w21": "big pots cool too slowly; shallow boxes are needed",
+  "slip.w22": "used marinade has to boil first",
+  "slip.w23": "3 to 4 days is the limit for leftovers",
+  "slip.w24": "for fish the look is allowed as a sign",
+  "slip.w25": "tofu carries no such number, and nothing raw touched the salad",
+  "slip.w26": "no meat is needed for protein",
+  "slip.w27": "frozen pieces may go into an oven, not into a slow cooker",
+  "meth.i1": "why?",
+  "meth.i1.why": "heat has to travel inward; a strong flame does not hurry the middle",
+  "meth.i2": "which one gets brown?",
+  "meth.i2.why": "browning needs a dry surface much hotter than boiling water",
+  "meth.i3": "what decides?",
+  "meth.i3.why": "every method can stop too soon or go far enough",
+  "meth.i4": "where does the tip go?",
+  "meth.i4.why": "the thickest part is the last to get hot",
+  "meth.i5": "which one counts?",
+  "meth.i5.why": "bone misleads; the lowest reading in the meat decides",
+  "meth.i6": "why so much more?",
+  "meth.i6.why": "thighs hold much tissue that softens with more heat; the safe number is a floor, not a goal",
+  "meth.i7": "what is it like?",
+  "meth.i7.why": "above the safe number it goes on losing water",
+  "meth.i8": "which one is measured?",
+  "meth.i8.why": "the biggest is last; when it is ready, the others were ready before",
+  "meth.i9": "what is gained?",
+  "meth.i9.why": "an even piece has no thin end that dries out",
+  "meth.i10": "what do they share?",
+  "meth.i10.why": "the numbers differ; beans need to be soft and well boiled",
+  "meth.i11": "what does clear juice prove?",
+  "meth.i11.why": "juice can run clear too early, and pink juice can come from safe meat",
+  "meth.i12": "what does the cook do?",
+  "meth.i12.why": "165°F (74°C) is reached; the color comes from pigment",
+  "meth.i13": "is a piece safe?",
+  "meth.i13.why": "a big piece can be cooler inside than the broth",
+  "meth.i14": "which number for which?",
+  "meth.i14.why": "cubes are whole pieces and also rest for 3 minutes; grinding mixes germs in",
+  "meth.i15": "what is known about the fish?",
+  "meth.i15.why": "the coat browns first; the fish has to be opaque and flake, or show 145°F",
+  "meth.i16": "what is still useful to her?",
+  "meth.i16.why": "egg dishes, leftovers and cooked rice carry the same kind of risk",
+  "meth.i17": "what does it change?",
+  "meth.i17.why": "each look lets hot air out",
+  "meth.i18": "which plan is right?",
+  "meth.i18.why": "from frozen it takes about half as long again, and the thermometer decides",
+  "meth.i19": "what is the answer?",
+  "meth.i19.why": "a limit is a limit; it takes only a minute more",
+  "meth.i20": "what do they need?",
+  "meth.i20.why": "they are cooked already; they are heated for taste, and as leftovers to 165°F",
+  "meth.i21": "what went wrong?",
+  "meth.i21.why": "hot air has to reach every side; then each big one is measured",
+  "meth.i22": "what is wrong?",
+  "meth.i22.why": "a thermometer tells it without a risk",
+  "meth.i23": "what is needed in between?",
+  "meth.i23.why": "the tip goes into food; it is washed after each raw piece",
+  "meth.i24": "which one wins?",
+  "meth.i24.why": "minutes are a guess about somebody else’s oven",
+  "meth.i25": "Which number decides?",
+  "meth.i25.why": "The slowest spot must be hot enough too. So the chicken goes back until the lowest one shows 165°F.",
+  "meth.i26": "What does the grown-up do?",
+  "meth.i26.why": "Fish has to be opaque and flake all through, or show 145°F (63°C).",
+  "meth.i27": "Which number does the pot need?",
+  "meth.i27.why": "The food with the highest safe number decides for the whole pot.",
+  "meth.i28": "Can cooking it to 165°F make it good again?",
+  "meth.i28.why": "Some germs leave poisons that heat does not destroy. The slip was before the kitchen.",
+  "meth.i29": "Which one is safer?",
+  "meth.i29.why": "The number in the middle decides, not the way of cooking.",
+  "meth.i30": "How long may it stay out?",
+  "meth.i30.why": "Above 90°F (32°C) the limit is 1 hour. After that it is thrown out."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "https://food.unl.edu/free-resources/newsletters/food-safety-tips-electric-air-fryers",
+  "https://hgic.clemson.edu/factsheet/slow-cooker-food-safety/",
+  "thighs softer at 175 to 185°F, frozen pieces take about half as long again: the page and general knowledge, from memory"
+ ]
+}

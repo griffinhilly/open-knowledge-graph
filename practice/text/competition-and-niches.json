@@ -33,6 +33,10 @@
   "picks-an-odd-reason": {
    "means": "The answer you chose does not follow from the text.",
    "next": "Read the text again and point to the words that decide."
+  },
+  "forgets-the-plenty": {
+   "means": "You may see competition wherever two share one thing. Here there is plenty.",
+   "next": "Ask whether one leaves less for the other."
   }
  },
  "tasks": {

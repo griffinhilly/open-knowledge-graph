@@ -1,0 +1,165 @@
+{
+ "title": "First, second and third",
+ "intro": "You are learning to give the parts of a page a rank. Then you make each rank look the part.",
+ "errors": {
+  "names-the-smallest": {
+   "means": "This part is small, and it has good reason to be. You may be looking for the odd size only.",
+   "next": "Compare two orders: importance and size."
+  },
+  "names-the-top-one": {
+   "means": "The most important part may well be the largest.",
+   "next": "Find a part whose size is above its rank."
+  },
+  "puts-it-too-high": {
+   "means": "This is a detail. It may be interesting, but the reader can act without it.",
+   "next": "Ask: could you still come, or act, without it?"
+  },
+  "puts-it-too-low": {
+   "means": "The reader needs this. Small facts are not always extras.",
+   "next": "What goes wrong if the reader misses it?"
+  }
+ },
+ "tasks": {
+  "two-orders-that-disagree": {
+   "title": "Two orders disagree",
+   "about": "This checks that you can find a part whose size is above its rank."
+  },
+  "first-second-or-third-level": {
+   "title": "Which level?",
+   "about": "This checks that you can sort facts into three levels by the purpose of the page."
+  },
+  "three-levels-one-glance": {
+   "title": "Three levels, one glance",
+   "materials": "paper, pencil and one marker",
+   "setup": "Your note is about {t}. It also has: {x}.",
+   "say": "List every piece of news, one per scrap of paper. Lay the scraps in three piles: first, second, third. Then write the note again with three clearly different looks. Make the first look much stronger than the second, and the second than the third. Test it: show it to a partner for three seconds, hide it, and ask what it said. Alone, look for three seconds after a break. Move one part up or down a level and say what changes for the reader.",
+   "watch": [
+    {
+     "see": "If two levels look alike:",
+     "means": "The reader cannot tell them apart.",
+     "next": "Widen the step in size, tone or room."
+    },
+    {
+     "see": "If four or five looks crept in:",
+     "means": "The order gets hard to read.",
+     "next": "Join parts of the same rank."
+    },
+    {
+     "see": "If the reader reports the joke first:",
+     "means": "It outranks the news.",
+     "next": "Shrink it, move it or cut it."
+    }
+   ]
+  },
+  "new-reader-new-order": {
+   "title": "A new reader, a new order",
+   "materials": "paper and pencil",
+   "setup": "Look at {s}. Reader one is {a}. Reader two is {b}.",
+   "say": "For reader one, write the three things they need most, in order. Do the same for reader two. Circle what moved up or down. Sketch both pages with boxes of different sizes. Tell a partner, or yourself aloud, why one page cannot be best for both. Then find one item that must stay large for everybody, if there is one. Where the matter is health or danger, a real page follows fixed rules, so keep this as a drawing exercise.",
+   "watch": [
+    {
+     "see": "If both lists are the same:",
+     "means": "The two readers were not told apart.",
+     "next": "Ask what each one does next."
+    },
+    {
+     "see": "If a fact is missing for one reader:",
+     "means": "A level is empty there.",
+     "next": "Say what they would have to ask."
+    },
+    {
+     "see": "If the largest box holds the maker’s name:",
+     "means": "The maker is not the reader.",
+     "next": "Ask who needs the name, and when."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rank.i1": "Which part looks more important than it is?",
+  "rank.i1.why": "“phone number” is number 2 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i2": "Which part looks more important than it is?",
+  "rank.i2.why": "“list of songs” is number 4 in importance, but it is larger than “date and time”. Nothing else outranks a more important part.",
+  "rank.i3": "Which part looks more important than it is?",
+  "rank.i3.why": "“name of the builder” is number 4 in importance, but it is larger than “dates of the work”. Nothing else outranks a more important part.",
+  "rank.i4": "Which part looks more important than it is?",
+  "rank.i4.why": "“hours” is number 3 in importance, but it is larger than “street”. Nothing else outranks a more important part.",
+  "rank.i5": "Which part looks more important than it is?",
+  "rank.i5.why": "“first day” is number 2 in importance, but it is larger than “Swimming course”. Nothing else outranks a more important part.",
+  "rank.i6": "Which part looks more important than it is?",
+  "rank.i6.why": "“age of the kittens” is number 3 in importance, but it is larger than “phone number”. Nothing else outranks a more important part.",
+  "rank.i7": "Which part looks more important than it is?",
+  "rank.i7.why": "“streets concerned” is number 3 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i8": "Which part looks more important than it is?",
+  "rank.i8.why": "“price” is number 3 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i9": "Which part looks more important than it is?",
+  "rank.i9.why": "“where to get drinking water” is number 2 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i10": "Which part looks more important than it is?",
+  "rank.i10.why": "“founded in 1988” is number 4 in importance, but it is larger than “opening hours”. Nothing else outranks a more important part.",
+  "rank.i11": "Which part looks more important than it is?",
+  "rank.i11.why": "“thanks to the helpers” is number 4 in importance, but it is larger than “where last seen”. Nothing else outranks a more important part.",
+  "rank.i12": "Which part looks more important than it is?",
+  "rank.i12.why": "“list of songs” is number 4 in importance, but it is larger than “place”. Nothing else outranks a more important part.",
+  "rank.i13": "Which part looks more important than it is?",
+  "rank.i13.why": "“way around” is number 2 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i14": "Which part looks more important than it is?",
+  "rank.i14.why": "“a drawing of a lamp” is number 4 in importance, but it is larger than “Garage sale”. Nothing else outranks a more important part.",
+  "rank.i15": "Which part looks more important than it is?",
+  "rank.i15.why": "“where to sign up” is number 3 in importance, but it is larger than “first day”. Nothing else outranks a more important part.",
+  "rank.i16": "Which part looks more important than it is?",
+  "rank.i16.why": "“their names” is number 4 in importance, but it is larger than “phone number”. Nothing else outranks a more important part.",
+  "rank.i17": "Which part looks more important than it is?",
+  "rank.i17.why": "“hours” is number 2 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i18": "Which part looks more important than it is?",
+  "rank.i18.why": "“price” is number 3 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i19": "Which part looks more important than it is?",
+  "rank.i19.why": "“emblem of the town” is number 4 in importance, but it is larger than “where to get drinking water”. Nothing else outranks a more important part.",
+  "rank.i20": "Which part looks more important than it is?",
+  "rank.i20.why": "“street” is number 3 in importance, but it is larger than “Bicycle repair”. Nothing else outranks a more important part.",
+  "rank.i21": "Which part looks more important than it is?",
+  "rank.i21.why": "“phone number” is number 2 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i22": "Which part looks more important than it is?",
+  "rank.i22.why": "“list of songs” is number 4 in importance, but it is larger than “place”. Nothing else outranks a more important part.",
+  "rank.i23": "Which part looks more important than it is?",
+  "rank.i23.why": "“name of the builder” is number 4 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i24": "Which part looks more important than it is?",
+  "rank.i24.why": "“a drawing of a lamp” is number 4 in importance, but it is larger than “street”. Nothing else outranks a more important part.",
+  "rank.i25": "Which part looks more important than it is?",
+  "rank.i25.why": "“first day” is number 2 in importance, but it is larger than “Swimming course”. Nothing else outranks a more important part.",
+  "rank.i26": "Which part looks more important than it is?",
+  "rank.i26.why": "“age of the kittens” is number 3 in importance, but it is larger than “Free kittens”. Nothing else outranks a more important part.",
+  "rank.i27": "Which part looks more important than it is?",
+  "rank.i27.why": "“slogan of the company” is number 4 in importance, but it is larger than “hours”. Nothing else outranks a more important part.",
+  "rank.i28": "Which part looks more important than it is?",
+  "rank.i28.why": "“names of the stage crew” is number 4 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i29": "Which part looks more important than it is?",
+  "rank.i29.why": "“where to get drinking water” is number 2 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i30": "Which part looks more important than it is?",
+  "rank.i30.why": "“street” is number 3 in importance, but it is larger than “opening hours”. Nothing else outranks a more important part.",
+  "rank.i31": "Which part looks more important than it is?",
+  "rank.i31.why": "“where last seen” is number 3 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i32": "Which part looks more important than it is?",
+  "rank.i32.why": "“list of songs” is number 4 in importance, but it is larger than “date and time”. Nothing else outranks a more important part.",
+  "rank.i33": "Which part looks more important than it is?",
+  "rank.i33.why": "“way around” is number 2 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i34": "Which part looks more important than it is?",
+  "rank.i34.why": "“hours” is number 3 in importance, but it is larger than “Garage sale”. Nothing else outranks a more important part.",
+  "rank.i35": "Which part looks more important than it is?",
+  "rank.i35.why": "“words of a former pupil” is number 4 in importance, but it is larger than “where to sign up”. Nothing else outranks a more important part.",
+  "rank.i36": "Which part looks more important than it is?",
+  "rank.i36.why": "“age of the kittens” is number 3 in importance, but it is larger than “Free kittens”. Nothing else outranks a more important part.",
+  "rank.i37": "Which part looks more important than it is?",
+  "rank.i37.why": "“hours” is number 2 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i38": "Which part looks more important than it is?",
+  "rank.i38.why": "“names of the stage crew” is number 4 in importance, but it is larger than “price”. Nothing else outranks a more important part.",
+  "rank.i39": "Which part looks more important than it is?",
+  "rank.i39.why": "“emblem of the town” is number 4 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i40": "Which part looks more important than it is?",
+  "rank.i40.why": "“founded in 1988” is number 4 in importance, but it is larger than “Bicycle repair”. Nothing else outranks a more important part.",
+  "level": "First level: what it is about. Second: what you need to act on it. Third: you could miss it and still act. Which level?",
+  "level.a": "It says what the whole thing is about.",
+  "level.b": "Whoever wants to act on it needs this.",
+  "level.c": "It is nice to know, but you can act without it.",
+  "level.w13": "Without the number nobody can bring the dog home."
+ }
+}

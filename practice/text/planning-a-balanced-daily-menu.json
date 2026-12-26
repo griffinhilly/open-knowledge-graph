@@ -15,12 +15,16 @@
    "next": "Think of many days together, with no perfect day."
   },
   "plans-for-nobody": {
-   "means": "On paper it is easy to forget time, money, kitchen or liking.",
-   "next": "Walk through the day by the clock."
+   "means": "You may be mixing up what suits the day with what suits the person.",
+   "next": "Ask: would it change for another eater, or on another day?"
   },
   "swaps-at-random": {
    "means": "Any swap may seem fine.",
    "next": "Ask what the first food was there for."
+  },
+  "misses-the-added-food": {
+   "means": "You may think of the cook or the guest first, but here a food was added.",
+   "next": "Ask which food group was not on the plate before."
   }
  },
  "tasks": {

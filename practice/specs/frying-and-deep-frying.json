@@ -1,0 +1,811 @@
+{
+ "topic": "frying-and-deep-frying",
+ "learner": "self",
+ "understand": {
+  "who": "deep frying and pan frying in hot oil are work for grown-ups; everyone else stays at least 3 feet (1 meter) away",
+  "steam": "steam that streams out of the food keeps oil out; too cool oil gives greasy food",
+  "number": "a grown-up reads an oil thermometer, usually 350 to 375°F (177 to 190°C); the food has its own number, chicken 165°F (74°C)",
+  "water": "no water and no wet or icy food near hot oil; never water on a grease fire",
+  "fire": "Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside",
+  "after": "oil stays hot for hours; cold, it goes into a jar with a lid and then into the trash"
+ },
+ "can": {
+  "judge": {
+   "claim": "recognize",
+   "does": "judges a frying plan of a grown-up"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what oil, water and heat do, and what people do"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "writes a safety plan for a frying evening"
+  },
+  "crisp": {
+   "claim": "produce",
+   "does": "finds a way to crisp food without a pot of oil"
+  }
+ },
+ "errors": {
+  "water-on-oil": {
+   "looks": "brings water or wet food to hot oil",
+   "suggests": "water puts out other fires",
+   "next": "say what water does below hot oil: it turns to steam at once and throws the oil out"
+  },
+  "carries-or-fights": {
+   "looks": "carries the pan or fights the fire",
+   "suggests": "one wants to save the kitchen",
+   "next": "ask: who gets out, who calls?"
+  },
+  "grease-misread": {
+   "looks": "has the reason for greasy food back to front",
+   "suggests": "hot oil seems to push in more",
+   "next": "ask: which way does the steam go?"
+  },
+  "young-hands": {
+   "looks": "gives a child or teenager a place at the oil",
+   "suggests": "only to help a little",
+   "next": "ask: what if the pot tips? 3 feet (1 meter) for everybody else"
+  },
+  "heat-guess": {
+   "looks": "goes by smoke, color or bread, not by a thermometer",
+   "suggests": "cooks on videos do it",
+   "next": "ask: what does the oil thermometer say?"
+  },
+  "end-forgotten": {
+   "looks": "thinks the danger ends when the burner is off",
+   "suggests": "the food is on the table",
+   "next": "ask: how hot is the oil in an hour?"
+  },
+  "burn-home-cure": {
+   "looks": "uses fat or ice on a burn",
+   "suggests": "old home cures",
+   "next": "say: cool running water, 20 minutes"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stop-or-go",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sto",
+    "groups": {
+     "o": "fine",
+     "x": "stop: it can cause a fire or a bad burn",
+     "q": "not dangerous, but the food will be poor"
+    },
+    "items": [
+     {
+      "t": "The pot is deep, and the oil fills less than half of it.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "An oil thermometer is clipped to the pot.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "A lid that fits lies beside the stove.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Everybody else sits at the table, more than 3 feet (1 meter) away.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Pieces are dried with paper towels before they go in.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Pieces go in one by one, lowered with a long spoon, away from the body.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The oil stays on the back burner until it is cold, four hours later.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The cook puts the phone away and has short, tight sleeves.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "They buy the fried chicken ready-made.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The pot is filled with oil up to a finger below the rim.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Frozen dumplings with ice on them drop straight into the oil.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The cook goes to the door for a parcel, the burner is on.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The toddler watches from a stool beside the stove.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "A turkey fryer stands in the garage because it rains.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Oil smokes, and the cook waits to see if it stops.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "Hot oil is carried to the sink.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "A cousin of 13 lowers the basket, “just once”.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "A bucket of water stands ready in case of fire.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The turkey is half frozen when it goes into the oil.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "All thirty pieces go in at once, not above the line; the oil drops to 290°F.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "Fries of all sizes, thick and thin, in one basket.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "Done pieces are piled in a deep bowl under a lid.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "The breading is so thick that it falls off in clumps.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "The oil is only 300°F, and the cook is in no hurry.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "Fried onions lie on a flat plate in their own oil.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "Crisp rings wait for an hour under foil.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "Salt goes on when the fries are cold.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     },
+     {
+      "t": "The pot stands on a back burner, its handle turned in.",
+      "g": "o",
+      "e": {
+       "x": "young-hands",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "A child carries the raw pieces to the pot.",
+      "g": "x",
+      "e": {
+       "o": "end-forgotten",
+       "q": "grease-misread"
+      }
+     },
+     {
+      "t": "The fries go in while the oil is only warm.",
+      "g": "q",
+      "e": {
+       "o": "grease-misread",
+       "x": "grease-misread"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "oil-and-steam",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "oil",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pan of oil is on fire. You are alone in the kitchen.",
+      "a": "get out and shout for a grown-up",
+      "no": {
+       "throw a wet towel over the flames": "water-on-oil",
+       "carry the pan out to the yard": "carries-or-fights"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Water is poured on burning oil.",
+      "a": "it turns to steam and throws burning oil about",
+      "no": {
+       "it cools the oil down, and the fire goes out": "water-on-oil",
+       "it floats on the oil like a lid and stops the air": "water-on-oil"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pan fire is small, and the grown-up is right there.",
+      "a": "burner off, slide a lid on, leave it",
+      "no": {
+       "lift the pan into the sink": "carries-or-fights",
+       "blow at it with flour in hand": "carries-or-fights"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The lid is on, the flames are gone. A minute later somebody wants to look.",
+      "a": "leave it shut until it is cold",
+      "no": {
+       "a quick look is fine": "end-forgotten",
+       "open it and pour in water": "water-on-oil"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Fries went into oil at 300°F. They are limp and greasy.",
+      "a": "too little steam came out",
+      "no": {
+       "too much steam came out": "grease-misread",
+       "the salt pulled the oil in": "grease-misread"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The bubbles around the food get fewer and fewer.",
+      "a": "the water in it is nearly gone",
+      "no": {
+       "the oil is getting colder at last": "heat-guess",
+       "the oil has moved into the food": "grease-misread"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The food is taken out and lies in a pool of oil.",
+      "a": "it soaks up oil as it cools",
+      "no": {
+       "nothing, a crust is closed": "grease-misread",
+       "it goes on frying by itself": "grease-misread"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Olive oil begins to smoke in the pot.",
+      "a": "too hot: burner off now",
+      "no": {
+       "just right: food in now": "heat-guess",
+       "almost ready: wait a bit": "heat-guess"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A video tests oil with a cube of bread.",
+      "a": "an oil thermometer",
+      "no": {
+       "a drop of water": "water-on-oil",
+       "a wet wooden spoon": "water-on-oil"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Oil is at 375°F. Twelve cold pieces go in.",
+      "a": "it falls by a good bit",
+      "no": {
+       "it rises, food is fuel": "grease-misread",
+       "it stays at 375°F": "heat-guess"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Chicken is dark brown after five minutes.",
+      "a": "only at 165°F in the middle",
+      "no": {
+       "yes, brown means done": "heat-guess",
+       "yes, oil makes all things safe": "heat-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Someone turns the burner off at 6:00. At 6:20 a child wants to look into the pot.",
+      "a": "no, it is still very hot",
+      "no": {
+       "yes, the burner is off": "end-forgotten",
+       "yes, without bubbles it is cold": "end-forgotten"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The oil is cold the next morning.",
+      "a": "into a jar with a lid, then the trash",
+      "no": {
+       "down the sink with hot water": "end-forgotten",
+       "into the garden bed": "end-forgotten"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hot oil splashed on a wrist.",
+      "a": "cool running water, 20 minutes",
+      "no": {
+       "butter or oil on it": "burn-home-cure",
+       "ice straight on the skin": "burn-home-cure"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Only paper-thin sleeves. And I am fast.”",
+      "a": "the distance of everybody else",
+      "no": {
+       "an even thinner sleeve": "young-hands",
+       "a faster way to stir": "young-hands"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Frozen fish sticks and a packet that names oven or air fryer.",
+      "a": "the oven",
+      "no": {
+       "a pot of hot oil": "young-hands",
+       "a pan of oil on the front burner": "young-hands"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Pan fry or deep fry?” A cutlet lies in a finger’s depth of oil.",
+      "a": "pan frying: it is turned once",
+      "no": {
+       "deep frying: it is under oil": "grease-misread",
+       "neither: oil must cover it": "grease-misread"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A multi-purpose fire extinguisher hangs by the door. The pan burns.",
+      "a": "nobody untrained: get out and call",
+      "no": {
+       "you, from close by, with full force": "carries-or-fights",
+       "you, after a try with water": "water-on-oil"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A turkey fryer for a holiday, 3 gallons of oil.",
+      "a": "outdoors, flat, far from walls",
+      "no": {
+       "on the porch by the door": "young-hands",
+       "in the garage, door open": "young-hands"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fish batter: wet. Fries: cut and rinsed.",
+      "a": "as little loose water as possible",
+      "no": {
+       "a last dip in ice water": "water-on-oil",
+       "a pinch of flour in the oil": "grease-misread"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Oil has been used five times. It is dark and smells.",
+      "a": "throws it away when cold",
+      "no": {
+       "heats it more, to clean it": "heat-guess",
+       "mixes it with fresh oil": "heat-guess"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The doorbell rings during frying.",
+      "a": "burner off, then the door",
+      "no": {
+       "door first, it takes a second": "end-forgotten",
+       "a child watches the pot": "young-hands"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Tempura, pakora, churros, falafel, fried chicken.",
+      "a": "hot oil and dry, light crust",
+      "no": {
+       "the same batter all over the world": "grease-misread",
+       "they were invented in one kitchen": "grease-misread"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Oil in the pot boils up like milk after wet spinach went in.",
+      "a": "it runs over into the flame",
+      "no": {
+       "it gets too thin to fry in": "grease-misread",
+       "it turns cold at once": "heat-guess"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A pan burns. A friend runs for a bucket of water.",
+      "a": "“No water! Get out!”",
+      "no": {
+       "“Only half a bucket, please!”": "water-on-oil",
+       "“Pour it in from the side, slowly!”": "water-on-oil"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You are home alone. There is smoke, and flames come out of a pan.",
+      "a": "outside",
+      "no": {
+       "the kitchen, to describe it well": "carries-or-fights",
+       "your room, with the door open": "carries-or-fights"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A grown-up has fried fish. The burner is off and everybody is eating.",
+      "a": "still on the back burner",
+      "no": {
+       "in the sink, under running water": "end-forgotten",
+       "on the floor, where it cools faster": "end-forgotten"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Chicken pieces come out of the oil at 158°F in the middle.",
+      "a": "fries them longer",
+      "no": {
+       "serves them, since hot oil kills everything": "heat-guess",
+       "lets them rest until the number climbs": "heat-guess"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two batches of fries: one was dried with a towel, one was wet.",
+      "a": "the wet one",
+      "no": {
+       "the dry one, for it is lighter": "grease-misread",
+       "both, just as much": "water-on-oil"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your cousin, 12, says: “I am old enough to fry. I have watched it often.”",
+      "a": "“Let us sit here and call the times.”",
+      "no": {
+       "“Go on, but only with small pieces.”": "young-hands",
+       "“Fine, if you wear long sleeves.”": "young-hands"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-foot-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "eve": "pakora for eight in a small kitchen, a toddler and a dog in the house",
+      "key": "door gate; toddler with another grown-up in another room; back burner; pot less than half full; lid beside it"
+     },
+     {
+      "eve": "fried fish in a camp kitchen, wind, uneven ground",
+      "key": "better: a pan with a lid over gentle heat, or foil in the coals by a grown-up; no pot of hot oil on uneven ground"
+     },
+     {
+      "eve": "doughnuts for a school fair, 200 pieces",
+      "key": "better bought or baked; if fried: trained adults, outdoors, barrier around it, nobody under 18 at the oil"
+     },
+     {
+      "eve": "spring rolls for New Year; Grandmother fries, the phone rings often",
+      "key": "someone else answers; burner off before anybody leaves; thermometer; oil cold until morning"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the evening: {eve}",
+   "ask": "draw the room from above with a circle of 3 feet (1 meter) or more around the oil | write what is ready before the burner goes on: lid, thermometer, dry food, long spoon | write the three sentences everyone must know in case of fire | would an oven, a shop or another dish be wiser? | compare: {key} | what is your job, outside the circle?",
+   "watch": [
+    {
+     "see": "If water stands in your plan",
+     "means": "Water and burning oil make a ball of fire.",
+     "next": "Cross it out and write lid."
+    },
+    {
+     "see": "If a young person stands inside the circle",
+     "means": "Oil can splash or tip.",
+     "next": "Move them to the table."
+    },
+    {
+     "see": "If your three sentences say out, shout, call",
+     "means": "That is right.",
+     "next": "Say them aloud: get out, shout for a grown-up, 911 from outside."
+    },
+    {
+     "see": "If your plan ends with dinner",
+     "means": "The oil is still hot.",
+     "next": "Add who stays near it, and when it is cold."
+    }
+   ],
+   "safety": "paper only: no stove, no oil | frying stays a grown-up’s work"
+  },
+  {
+   "id": "crisp-another-way",
+   "can": "crisp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "potato wedges",
+      "key": "dry, thin film of oil, one layer, hot oven, turned once by a grown-up"
+     },
+     {
+      "food": "chicken pieces with a crust",
+      "key": "crumbs toasted first, hot oven, 165°F in the middle"
+     },
+     {
+      "food": "chickpea balls: falafel",
+      "key": "flat cakes, brushed with oil, hot oven"
+     },
+     {
+      "food": "plantain slices",
+      "key": "thin film of oil, hot oven, one layer; ripe ones brown sooner"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the food: {food}",
+   "ask": "write what makes it crisp: where must the water go? | plan it for the oven: dry, thin film of oil, space, heat, turn | what will be different from the fried one? be honest | compare: {key} | who opens the oven?",
+   "watch": [
+    {
+     "see": "If your plan has a full tray",
+     "means": "The water cannot leave.",
+     "next": "Two trays, or fewer pieces."
+    },
+    {
+     "see": "If you wrote it is just the same",
+     "means": "It is not.",
+     "next": "Say what is missing and what is gained."
+    },
+    {
+     "see": "If you explained it with steam",
+     "means": "You know why fried food is crisp too.",
+     "next": "Explain a potato chip."
+    },
+    {
+     "see": "If the oven door is your job",
+     "means": "Hot metal and steam burn at once.",
+     "next": "A grown-up opens it."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "frying": "a grown-up’s job, no part of it for the reader",
+  "smoke points of oils": "sources differ by many degrees; smoke means burner off",
+  "health of fried food": "no food is called bad here"
+ },
+ "lines": {
+  "sto": "a grown-up plans to deep fry; what do you say to this part of the plan?",
+  "sto.o": "this keeps oil, water, fire and people apart",
+  "sto.x": "hot oil spills, boils over, catches fire or reaches somebody",
+  "sto.q": "soft, greasy or unevenly done",
+  "sto.w1": "water on burning oil makes a ball of fire",
+  "oil.i1": "what do you do first?",
+  "oil.i1.why": "you do not fight it; no grown-up at once, or it goes on burning: everyone out, 911 from outside",
+  "oil.i2": "what happens?",
+  "oil.i2.why": "water sinks below the oil and becomes steam in an instant",
+  "oil.i3": "what may the grown-up do?",
+  "oil.i3.why": "only if it can be done safely; the lid stays on until all is cold; flour can explode",
+  "oil.i4": "what do you say?",
+  "oil.i4.why": "with new air it can start burning again",
+  "oil.i5": "why?",
+  "oil.i5.why": "steam that streams out keeps the oil from coming in; it also browns too slowly",
+  "oil.i6": "what does that tell?",
+  "oil.i6.why": "bubbles are steam from the food, not boiling oil",
+  "oil.i7": "what happens to the crust?",
+  "oil.i7.why": "when the steam stops, oil gets in; a rack or paper towels keep it apart",
+  "oil.i8": "what does it tell the grown-up?",
+  "oil.i8.why": "after smoke comes fire",
+  "oil.i9": "what is better?",
+  "oil.i9.why": "bread turns brown at many heats; the number does not guess",
+  "oil.i10": "what does the thermometer do?",
+  "oil.i10.why": "so small rounds, and a wait in between",
+  "oil.i11": "may it be served?",
+  "oil.i11.why": "two thermometers: one for oil, one for food",
+  "oil.i12": "is that all right?",
+  "oil.i12.why": "oil has no steam to warn you; it stays hot for hours",
+  "oil.i13": "where does it go?",
+  "oil.i13.why": "fat blocks pipes; oily paper towels in a heap can heat up by themselves",
+  "oil.i14": "what is done at once?",
+  "oil.i14.why": "rings and watch off, shout for a grown-up; a grown-up asks a doctor about a burn on a child",
+  "oil.i15": "what is missing in this plan?",
+  "oil.i15.why": "speed is no protection from a splash",
+  "oil.i16": "which way fits a family with small children?",
+  "oil.i16.why": "crisp without a pot of hot oil",
+  "oil.i17": "which one is it?",
+  "oil.i17.why": "deep means the food swims; both spit, both are a grown-up’s work",
+  "oil.i18": "who uses it?",
+  "oil.i18.why": "the jet can throw burning oil out of the pan",
+  "oil.i19": "where does it stand?",
+  "oil.i19.why": "and the bird is thawed all through; buying it ready-made is safest",
+  "oil.i20": "what do both need before hot oil?",
+  "oil.i20.why": "drops of water explode into steam and spray oil",
+  "oil.i21": "what does the cook do?",
+  "oil.i21.why": "old oil smokes and burns at lower heat",
+  "oil.i22": "what is the order?",
+  "oil.i22.why": "leaving is the main cause of kitchen fires",
+  "oil.i23": "what do they share?",
+  "oil.i23.why": "nearly every kitchen fries; many families buy it at a stand for good reason",
+  "oil.i24": "what is the danger?",
+  "oil.i24.why": "that is why a pot is never more than half full",
+  "oil.i25": "What do you shout?",
+  "oil.i25.why": "Even a little water turns to steam and throws burning oil about. You both leave and shout for a grown-up.",
+  "oil.i26": "Where do you call from?",
+  "oil.i26.why": "You get out first and shut doors behind you. Then you call 911.",
+  "oil.i27": "Where is the pot of oil?",
+  "oil.i27.why": "Nobody moves hot oil. It stays where it is until it is cold.",
+  "oil.i28": "What does the grown-up do?",
+  "oil.i28.why": "Poultry needs 165°F (74°C) inside. The number is read out of the oil, in the thickest part.",
+  "oil.i29": "Which one makes the oil spit?",
+  "oil.i29.why": "Water on the outside turns to steam at once and throws oil out.",
+  "oil.i30": "What do you answer?",
+  "oil.i30.why": "Watching does not stop a splash. Hot oil is a grown-up’s work."
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "https://www.nps.gov/articles/p52-deep-fried-turkey-fire-safety.htm",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "frying temperatures: USDA sheet on deep fat frying (summary only)",
+  "steam and crust, batches, used oil: the page and cooking books, from memory",
+  "https://webarchive.library.unt.edu/web/20130218032006/http:/www.fsis.usda.gov/PDF/Deep_Fat_Frying.pdf (USDA sheet, archived, read by the checker: chicken 375°F, no water on burning oil, never unattended)"
+ ]
+}

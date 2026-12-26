@@ -52,6 +52,11 @@
    "looks": "puts it in another group, with no clear pattern",
    "suggests": "may be guessing, or the groups are not clear yet",
    "next": "take two items together and say the reason aloud for each"
+  },
+  "sees-nothing-odd": {
+   "looks": "does not find the look odd",
+   "suggests": "may know this look and not find it odd. Many people would wonder about it",
+   "next": "ask what a guest would say on seeing it"
   }
  },
  "tasks": [
@@ -158,7 +163,7 @@
       "t": "Cold chicken stock that wobbles like jelly.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       },
       "w": "w2"
@@ -167,7 +172,7 @@
       "t": "Cloudy stock: it boiled hard for half an hour, then was chilled fast.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       }
      },
@@ -175,7 +180,7 @@
       "t": "A white lid of fat on the cold stock from yesterday.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       },
       "w": "w3"
@@ -184,7 +189,7 @@
       "t": "Soup that got too salty, because it cooked down to half.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       }
      },
@@ -192,7 +197,7 @@
       "t": "Gray foam rose on top while the bones began to simmer.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       },
       "w": "w4"
@@ -201,7 +206,7 @@
       "t": "Stock, brown and strong: the onion skins were cooked with it.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       },
       "w": "w5"
@@ -210,7 +215,7 @@
       "t": "Lentil soup so thick after a night in the refrigerator that the spoon stands.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       },
       "w": "w6"
@@ -219,7 +224,7 @@
       "t": "Noodles that drank up half the soup overnight in the cold.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       }
      },
@@ -227,7 +232,7 @@
       "t": "Beet soup that turned everything pink.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       }
      },
@@ -235,7 +240,7 @@
       "t": "Pea soup with a skin on top; it is ten minutes old.",
       "g": "f",
       "e": {
-       "g": "fears-the-cloud",
+       "g": "sees-nothing-odd",
        "o": "fears-the-cloud"
       }
      },

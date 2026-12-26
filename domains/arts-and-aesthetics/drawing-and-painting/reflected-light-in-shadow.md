@@ -27,59 +27,88 @@ status: validated
 # Reflected Light in Shadow
 
 ## Core Idea
-When an object is in shadow, light bouncing from nearby surfaces (the ground, a wall, a reflector) can illuminate the shadowed side, creating a subtle inner light. This reflected light prevents shadows from appearing flat or dead and gives shadows luminosity and nuance. The intensity of reflected light varies with surrounding colors and surfaces, making it a key tool for modeling form.
+A shadow is seldom without light. Lit things nearby, such as a table or a wall, send light into it. That is reflected light. It is strongest from light surfaces that are close, and it brings their color along. On a dull thing under one lamp, it stays darker than the light side.
 
 ## How It's Best Learned
-Observe spheres or portrait subjects lit with a single directional light. Notice the subtle glow in the shadow side from reflected light. Render it delicately—overworking it will flatten the form. Use color temperature shifts (warm/cool) to suggest light direction.
+1. Put a dull white thing on white paper beside a window or one lamp.
+2. Find the darkest band on it, and the lighter zone below.
+3. Swap the white paper for a black one: the lighter zone nearly goes.
+4. Bring a colored sheet close to the dark side and look for its tint.
+5. When you draw, put in the whole dark side first, then darken the band. Leave the glow, and do not add white.
+6. Compare the glow with the light side, not with the band.
+
+Never look into the lamp or at the Sun. If you are stuck, ask what lit thing the dark side faces. A partner can check your values.
 
 ## Common Misconceptions
-Reflected light should be darker than the midtone; if it becomes as light as the highlight, form modeling fails. Reflected light has color and warmth if the source surface is warm.
+- “A shadow has no light.” Then it would be black. Mostly something nearby sends light in.
+- “The glow is a second bright spot.” On a dull thing it stays darker than the light side.
+- “Shadows are gray.” They take on color from what stands beside them.
+- “There is a glow under each ball.” Not over a black cloth in a dark room.
+- “The rule always holds.” A shiny ball can mirror a white sheet as a bright spot.
 
 ## Questions
 
 ```yaml
-- question: "An artist renders the reflected light on the shadow side of a sphere as brightly as the directly lit side. What problem does this create?"
+- question: "A white cup stands beside a red book. The light comes from the other side. What do you find on the shaded side of the cup?"
   type: multiple-choice
   options:
-    - "The painting looks too realistic and loses its artistic quality"
-    - "The shadow area becomes too textured compared to the rest of the painting"
-    - "The form appears flat or as though it has two equal light sources — the value separation between light and shadow collapses, destroying the illusion of roundness"
-    - "The painting will actually look more convincing since reflected light is a positive feature"
-  answer: 2
-  explanation: "The critical rule is that reflected light must stay darker than the midtones on the lit side. When reflected light is rendered as bright as the directly lit area, there is no longer a clear light-side/shadow-side distinction. The viewer reads two independent light sources of equal strength, and the sense of a single coherent light direction — essential for convincing form modeling — falls apart. The object reads as flat or ambiguous."
-
-- question: "Why does the shadow side of a white cup placed next to a red apple take on a warm, reddish tone?"
-  type: multiple-choice
-  options:
-    - "Red pigment from the apple physically transfers to nearby objects in ambient light"
-    - "Reflected light carries the color and temperature of whatever surface bounced it — the apple reflects red light into the cup's shadow"
-    - "All shadows have a warm tone because they absorb longer wavelengths of light"
-    - "The artist adds red for decorative effect to avoid monotonous shadows"
+    - "A plain gray"
+    - "A hint of red"
+    - "A hint of green"
+    - "A pure white"
   answer: 1
-  explanation: "Reflected light is not just a brightness variation — it carries the color of its source. Light bouncing off a red apple is red-tinted; when that light illuminates the shadow side of the cup, it introduces warm color into what would otherwise be a cool, neutral shadow. Observing and painting this is one of the most powerful tools for making a painted environment feel interconnected and believable."
+  explanation: "The book is lit and sends reddish light to the cup. Nothing rubs off, and without the book the tint is gone."
 
-- question: "Reflected light in a shadow can legitimately be rendered as bright as the midtones on the lit side of the same object."
+- question: "A white ball lies on a white sheet. You change one thing, and the dark side of the ball gets darker. What was it?"
+  type: multiple-choice
+  options:
+    - "You laid black cloth under it."
+    - "You moved the sheet closer."
+    - "You took a larger white sheet."
+    - "You leaned a white card beside it."
+  answer: 0
+  explanation: "Black soaks up the light that the sheet used to send up. The other changes add light."
+
+- question: "In every picture reflected light must be darker than the light side."
   type: true-false
   answer: false
-  explanation: "This is the most common error students make with reflected light. Reflected light is a variation within the shadow — it lightens the shadow somewhat, but never enough to rival the directly lit side. If reflected light reaches the value of the midtones, the value structure breaks down: you lose the distinction between shadow and lit areas, and the object loses its three-dimensional form."
+  explanation: "It is a good rule for a dull thing under one lamp. A shiny ball, water or a second lamp can break it."
 
-- question: "Reflected light on the shadowed side of an object physically originates from light bouncing off nearby surfaces before reaching that area."
+- question: "If you take away the lit thing beside it, the glow in the shadow gets weaker or disappears."
   type: true-false
   answer: true
-  explanation: "This is not artistic convention — it is physics. The main light source hits a surface (the floor, a wall, another object), and some of that light bounces back toward the shadowed side of your subject. Understanding the physical cause explains why reflected light varies with the environment: a shadow near a red wall picks up red; near a white ceiling it picks up cool, neutral light; near a blue cloth it picks up blue."
+  explanation: "The light came from there, and the shadow makes none by itself."
 
-- question: "Why must reflected light in a shadow always remain darker than the midtones on the lit side, and what goes wrong if this rule is violated?"
+- question: "Your drawing of a ball looks as if two lamps shine on it. Only one was there. What is probably wrong, and how do you mend it?"
   type: short-answer
-  answer: "Reflected light must stay within the shadow's value range because it is secondary light — bounced and weakened compared to the direct source. If it matches or exceeds the value of the lit side, the painting appears to have two equal light sources, which collapses the clear light-shadow separation that creates the illusion of three-dimensional form. The object looks flat, ambiguous, or internally contradictory."
-  explanation: "The value structure of a lit object depends on a clear hierarchy: highlight > lit side > midtone > shadow > reflected light (within shadow). Reflected light is the last item — a bright note inside the dark, never an escape from it. Breaking this hierarchy is the most common way students ruin an otherwise solid rendering by overworking the reflected light."
+  answer: "The glow on the dark side is too light. Shade it until it is darker than the light side."
+  explanation: "Compare the glow with the light side, since beside the dark band it looks lighter than it is."
 ```
 
 ## Explainer
 
-From light and shadow, you know that when a single light source hits an object, it creates a predictable pattern: a lit side, a shadow side, and a transition between them. From value and tone, you know how to represent these zones as a range from light to dark. Reflected light adds a crucial subtlety to this model — it explains why shadows in real life never look like flat, uniform darkness, and it gives you a tool to make your drawn or painted shadows feel luminous and three-dimensional.
+Look at the dark side of an egg on a white plate. It is not black. So who lights it?
 
-Here's what happens physically. Light from your main source (a lamp, the sun, a window) hits the object and creates a bright side and a shadow side. But that same light also hits surrounding surfaces — the tabletop, a nearby wall, a piece of colored fabric. Those surfaces bounce light back toward the shadowed side of the object, creating a soft, secondary illumination called **reflected light**. You can see this most clearly on a sphere sitting on a light-colored surface: the shadow side, instead of being uniformly dark, shows a subtle brightening along its lower edge where light bouncing off the table reaches the form. This reflected glow is what separates a convincing rendering from one that looks like it was lit by a computer with no environment.
+Light leaves the lamp, hits the plate and bounces onto the egg. The school name is reflected light: light that has first hit something near and then gets into the shadow.
 
-The critical rule is that **reflected light must remain darker than the midtone**. This is where most beginners go wrong. They see the reflected light on a real object, notice how striking it looks, and render it too brightly — sometimes as light as the directly lit side. When this happens, the form appears to have two light sources, and the clear separation between light and shadow collapses. The object looks flat or confusing. To avoid this, establish your value structure first: lay in the full shadow mass as a single, unified dark shape, then carefully lighten just the area of reflected light within that shadow, making sure it never approaches the value of your midtones on the lit side. The reflected light is a variation *within* the shadow, not an escape from it.
+Four things make it strong. The thing that sends it is light in value, large, near and well lit. Color travels along too, so a red cloth gives a reddish glow.
 
-Reflected light also carries **color**. If a red apple sits next to a white cup on a blue tablecloth, the shadow side of the cup will pick up warm red from the apple on one side and cool blue from the cloth on the other. This color temperature shift within the shadow is one of the most powerful tools for suggesting a rich, believable environment. In drawing with graphite alone, you can hint at reflected light through subtle value shifts; in painting, you have the full advantage of shifting between warm and cool temperatures to show exactly where light is bouncing from. Observing and recording reflected light trains your eye to see the environment as an interconnected system of light, where every surface is both a receiver and a sender of illumination.
+The glow sits on the dark side, toward the lit surface that sends it. Under a ball on a table, it is low, near the edge. A black surface sends hardly any.
+
+Here is one example, with the lamp at the upper left. Values run from 1, white, to 9, black.
+
+1. The light side of the egg is 2, turning to 4.
+2. The darkest band is 7, because neither lamp nor plate sends much there.
+3. The lower edge is 6, lit by the plate.
+4. Check: 6 is lighter than 7 and darker than 4. It fits.
+5. On a black plate the lower edge would be 7 as well, so there is no glow.
+
+People often draw the glow too light, because beside the dark band it looks lighter. Compare it with the light side.
+
+The rule has limits. Shiny balls, water, two lamps and a snowfield can break it.
+
+A dull thing under one lamp is the easy case. There, the darkest band lies between the light side and the glow.
+
+It is useful in real work. In portraits, a white shirt can light the chin. Photographers hold up a white board to send light into a shadow.
+
+For any shadow, ask one last thing: what lit things can it “see”? Look around the object for a table, a wall or a cloth. Which color would each one send back?

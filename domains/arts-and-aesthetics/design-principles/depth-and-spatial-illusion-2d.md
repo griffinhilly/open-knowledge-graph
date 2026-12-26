@@ -21,53 +21,84 @@ status: validated
 # Creating Depth and Spatial Illusion in 2D
 
 ## Core Idea
-A flat surface can be made to appear three-dimensional through techniques like layering, overlapping, perspective, atmospheric effects, and size variation. Foreground elements overlap background elements; smaller elements appear farther away; lighter, less saturated colors recede. These depth cues create the illusion of space and make 2D designs feel more dynamic.
+A page or a screen is flat, but it can look as if sheets lay on top of each other. What covers lies on top. A drawn shadow makes a sheet seem to float. Use this to tell your reader what comes first. If everything floats, nothing stands out.
+
+## How It's Best Learned
+
+1. Tear three pieces of paper and call them photo, note and map.
+2. Lay them so that each one covers a part of the next. Write the order, the top one first.
+3. Say the order in sentences with “covers.” Can somebody rebuild it from your words?
+4. Near a window, hold one piece a finger’s width above the table, then higher. How does its shadow change?
+5. Draw a page with three layers and one shadow.
+
+If you are stuck, ask of any two parts: does one hide a bit of the other? If not, covering says nothing about their order.
+
+## Common Misconceptions
+
+- “The bigger part is on top.” Size does not give the order, but covering does.
+- “Higher on the page means a higher layer.” Place on the page and place in the stack are two things.
+- “A darker, sharper shadow means higher.” A sheet close to the page has the sharp, narrow shadow.
+- “More depth makes a better page.” Signs and lists are often clearer when they are flat.
 
 ## Questions
 
 ```yaml
-- question: "A graphic designer wants a product photo to appear as though it is 'floating' in front of the background. Which combination of techniques would most convincingly create this illusion?"
+- question: "The photo covers the map, and the map covers the note. All are flat sheets. What follows?"
   type: multiple-choice
   options:
-    - "Centering the photo symmetrically and using a bright fill color behind it"
-    - "Overlapping the photo over a background element, adding a drop shadow, and keeping it larger than surrounding elements"
-    - "Making the photo black and white to contrast against a color background"
-    - "Placing the photo at the top of the composition to suggest height"
-  answer: 1
-  explanation: "Depth cues are cumulative — combining overlapping (the photo covers the background), drop shadow (implying the photo floats above the surface), and size variation (larger = closer) creates a richer and more convincing illusion than any single cue alone. Centering, color contrast, or vertical placement do not by themselves signal three-dimensional depth to the visual system."
+    - "The note lies above the photo."
+    - "The photo touches the note."
+    - "The photo lies above the note."
+    - "Nothing about photo and note."
+  answer: 2
+  explanation: "Order passes on through the map; whether the two touch is not said."
 
-- question: "In a landscape illustration, distant mountains are rendered in pale, desaturated blue-gray with soft edges, while foreground trees are vivid green with crisp detail. What depth technique does this represent?"
+- question: "A sheet rises from the table toward a lamp. What happens to its shadow on the table?"
   type: multiple-choice
   options:
-    - "Linear perspective — parallel lines converging toward vanishing points"
-    - "Atmospheric perspective — distant objects appear lighter, less saturated, and lower in contrast due to air between the viewer and subject"
-    - "Overlapping — the foreground trees partially cover the mountains"
-    - "Size variation — the mountains are smaller because they are farther away"
-  answer: 1
-  explanation: "Atmospheric (or aerial) perspective replicates how real atmosphere scatters light: distant objects lose contrast, become less saturated, and shift toward the ambient color of the air (often pale blue). Designers replicate this by desaturating background elements and reducing their opacity or contrast. The other techniques may also appear in a landscape, but the specific cue described — color and contrast degradation with distance — is atmospheric perspective."
+    - "It gets narrower and sharper."
+    - "It stays just the same."
+    - "It moves under the lamp."
+    - "It gets wider and softer."
+  answer: 3
+  explanation: "Close to the table the shadow is tight; drawn shadows on screens copy this."
 
-- question: "When one element partially overlaps another in a 2D composition, viewers perceive the overlapping element as closer because the visual system interprets partial occlusion as a depth cue."
+- question: "If one sheet covers part of another, you know their order, but not how far apart they are."
   type: true-false
   answer: true
-  explanation: "Overlapping is one of the most powerful and reliable depth cues because it is unambiguous: a partially obscured object must be behind the object obscuring it. Our visual system has learned this from a lifetime of experience with the physical world, where near objects block the view of far ones. In design, a single overlapping element can instantly establish a layered, three-dimensional impression on an otherwise flat surface."
+  explanation: "The covered sheet may lie just below or far below."
 
-- question: "Atmospheric perspective increases the saturation and contrast of distant objects so they stand out clearly against closer foreground elements."
+- question: "On a page, the largest part always lies on top."
   type: true-false
   answer: false
-  explanation: "Atmospheric perspective does the opposite: distant objects appear lighter, less saturated, and lower in contrast — pushed toward the ambient color of the atmosphere between the viewer and the scene. Designers replicate this by desaturating background elements, reducing opacity, or applying a subtle blur. Increasing saturation and contrast would make distant elements appear closer, not farther — the opposite effect."
+  explanation: "A large photo can lie under a small price tag; covering shows the order."
 
-- question: "Why do depth cues tend to be more effective when combined rather than used individually? What does this tell us about how the visual system interprets flatness and space?"
+- question: "A page has twenty cards, and each one has a large shadow. What is lost, and how would you change it?"
   type: short-answer
-  answer: "Each depth cue provides one piece of evidence that the visual system uses to infer spatial relationships. A single cue can be ambiguous — a large object might be close, or simply a large object at the same depth. When multiple cues agree (large + overlapping + less saturated = far), the inference becomes much more certain, and the illusion is correspondingly stronger. The visual system integrates available evidence probabilistically, so cumulative cues produce a richer, more convincing sense of space than any single cue alone."
-  explanation: "This reflects how depth perception works in the real world: the brain synthesizes multiple sources of evidence — binocular disparity, motion parallax, occlusion, shading — to construct a single coherent 3D model. On a flat surface, binocular disparity and motion parallax are unavailable, so designers must substitute with pictorial cues. The more of these cues that reinforce the same spatial interpretation, the more convincing the illusion."
+  answer: "The shadow no longer shows what is special; keep it for the one card that matters now, and leave the others flat."
+  explanation: "A mark that everything carries marks nothing."
 ```
 
 ## Explainer
 
-Every screen, page, and poster is physically flat — yet effective designs routinely make us perceive layers, distance, and three-dimensional space. Building on your understanding of positive and negative space, depth illusion is about strategically manipulating spatial relationships so that some elements appear to advance toward the viewer while others recede. This is not trickery for its own sake; it is a fundamental tool for establishing visual hierarchy and guiding attention.
+Put three paper scraps on a table and call them photo, map and note. A poster or a screen is built from flat layers like these.
 
-The simplest depth cue is **overlapping** (also called occlusion): when one element partially covers another, we instantly perceive the covering element as closer. This works because our visual system has learned from a lifetime of experience that nearer objects block the view of farther ones. In design, overlapping a card over a background panel or letting a photograph extend beyond a container's edge immediately creates a sense of layered depth. A closely related cue is **size variation** — larger elements appear closer, smaller ones farther away. A row of icons that gradually decrease in size will read as receding into space, even without any other depth information.
+Three rules tell you the order.
 
-**Atmospheric perspective** (sometimes called aerial perspective) exploits how real atmosphere affects distant objects: they appear lighter, less saturated, and lower in contrast. Designers replicate this by desaturating background elements, reducing their opacity, or applying a subtle blur — techniques that push visual elements "back" while keeping foreground content crisp and vivid. **Drop shadows** and **elevation effects** work on a similar principle: a shadow beneath a button or card implies that it floats above the surface, creating a micro-layer of perceived depth. Material Design's entire elevation system is built on this single idea, using shadow size and softness to communicate how far each element sits above the base layer.
+1. What covers is on top.
+2. Order passes on: if A is above B, and B is above C, then A is above C.
+3. If no chain of covers or shadows joins two parts, you do not know their order.
 
-**Linear perspective** — the convergence of parallel lines toward vanishing points — is the most powerful spatial illusion available on a flat surface, and the one most associated with Renaissance painting. While full perspective construction is more common in illustration than in interface design, its principles appear everywhere: converging lines in hero images, angled product shots, and isometric illustrations all exploit perspective cues to create spatial drama. The key insight is that depth cues are combinable and cumulative. A design that uses overlapping, size variation, atmospheric lightening, and subtle shadow simultaneously creates a richer and more convincing sense of space than any single technique alone — transforming a flat rectangle into a navigable visual environment.
+**A worked example.** You are told three things: the photo covers the map, the map covers the note, and a ticket covers the note.
+
+So the order is photo, above map, above note. The ticket is above the note too. But ticket and photo? You cannot know yet. Add one sentence: the ticket covers the photo. Now all is settled: ticket, photo, map, note.
+
+Notice what the sentences do not say. They do not say how far apart the layers are. Size and color do not give the order either. A large photo can lie under a small ticket.
+
+**Shadows** say that a sheet floats. A sheet close to the page has a tight shadow. A higher sheet is usually drawn with a wider, softer one, shifted farther. Let all shadows fall the same way, as if from one far light.
+
+Pale things with little contrast look farther back. That is one reason why a page dims behind a message.
+
+**Use it** where it helps: a legend on a map, or a message on top of a page. It also has costs. A layer can hide words, and too many shadows leave nothing that stands out. Someone who has the page read aloud cannot see a shadow. That reader needs words, such as “A message has opened.”
+
+A flat page is not a poorer page. Choose layers only when the reader needs to know what lies on top.

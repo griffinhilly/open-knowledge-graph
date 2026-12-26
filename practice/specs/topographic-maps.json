@@ -86,6 +86,11 @@
    "looks": "chooses an answer that does not follow from the text",
    "suggests": "may have read too fast",
    "next": "read the text again and point to the words that decide"
+  },
+  "misjudges-the-slope": {
+   "looks": "does not set the height against the distance",
+   "suggests": "may be looking at one part only. Steep means much height in little distance",
+   "next": "ask: how much height, and in how much distance?"
   }
  },
  "tasks": [
@@ -129,7 +134,7 @@
       "t": "You would climb 300 meters over half a kilometer of ground.",
       "g": "s",
       "e": {
-       "g": "takes-close-for-high",
+       "g": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w3"
@@ -156,7 +161,7 @@
       "t": "The gradient is 400 meters for each kilometer.",
       "g": "s",
       "e": {
-       "g": "takes-close-for-high",
+       "g": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w6"
@@ -165,7 +170,7 @@
       "t": "In the side view the line shoots up like a wall.",
       "g": "s",
       "e": {
-       "g": "takes-close-for-high",
+       "g": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w7"
@@ -192,7 +197,7 @@
       "t": "Your half-hour walk crosses a single contour line.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w10"
@@ -201,7 +206,7 @@
       "t": "You would climb 10 meters over 5 kilometers.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w11"
@@ -210,7 +215,7 @@
       "t": "A large stretch of the map has no contour lines at all.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w12"
@@ -219,7 +224,7 @@
       "t": "The gradient is 3 meters for each kilometer.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w13"
@@ -228,7 +233,7 @@
       "t": "The side view is almost a level line.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w14"
@@ -255,7 +260,7 @@
       "t": "The line is labeled 2,400 meters.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w17"
@@ -264,7 +269,7 @@
       "t": "Every fifth line is printed darker.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w18"
@@ -273,7 +278,7 @@
       "t": "The contour interval is 20 feet.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w19"
@@ -282,7 +287,7 @@
       "t": "A closed loop has small ticks on the inside.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w20"
@@ -291,7 +296,7 @@
       "t": "The V of the line points north.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w21"
@@ -300,7 +305,7 @@
       "t": "The map is drawn at 1:24,000.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w22"
@@ -309,7 +314,7 @@
       "t": "Point A lies on the same line as point B.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w23"
@@ -318,7 +323,7 @@
       "t": "A blue line crosses the brown ones.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w24"
@@ -327,7 +332,7 @@
       "t": "The height changes by five steps within the width of a fingertip.",
       "g": "s",
       "e": {
-       "g": "takes-close-for-high",
+       "g": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w25"
@@ -336,7 +341,7 @@
       "t": "On one map the valley wall has a line each millimeter, the meadow one each 2 centimeters. The wall:",
       "g": "s",
       "e": {
-       "g": "takes-close-for-high",
+       "g": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w26"
@@ -345,7 +350,7 @@
       "t": "From the farm to the road, 3 kilometers away, the height changes evenly by 4 meters.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w27"
@@ -354,7 +359,7 @@
       "t": "You could walk an hour here and climb only as high as a chair.",
       "g": "g",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "misjudges-the-slope",
        "n": "wrong-group"
       },
       "w": "w28"
@@ -363,7 +368,7 @@
       "t": "A small triangle with a number marks the top of a peak.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w29"
@@ -372,7 +377,7 @@
       "t": "The corner of the map says that it was last checked in 2019.",
       "g": "n",
       "e": {
-       "s": "takes-close-for-high",
+       "s": "says-more-than-the-map",
        "g": "says-more-than-the-map"
       },
       "w": "w30"

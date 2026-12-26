@@ -1,0 +1,900 @@
+{
+ "topic": "stage-directions-and-performance-text",
+ "learner": "self",
+ "understand": {
+  "what": "a stage direction is a part of a script that is not spoken: it tells the people who put on the play where and when, who does what, how a line is said, what is heard and seen",
+  "reach": "the audience does not hear the direction; it gets only what the actors, the light and the sound make of it",
+  "play": "a direction can be played if it can be turned into something to be seen or heard; “he was born in May” cannot",
+  "much": "some writers give few directions and some give many; few may mean that the company knew what to do, or that much is left open",
+  "who": "in old plays many directions were added by editors; good editions mark these, for example with brackets",
+  "free": "a director reads directions and decides; but where a play is under copyright, the permission to stage it may demand that the script be followed"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "says what a stage direction gives: place and time, action, tone, light and sound"
+  },
+  "play": {
+   "claim": "explain",
+   "does": "finds the part of a direction that no audience can see or hear"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "stages a direction in two ways and compares the effect"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes directions that others can play without asking"
+  }
+ },
+ "errors": {
+  "action-for-tone": {
+   "looks": "mixes up what somebody does and how a line is said",
+   "suggests": "both stand in brackets beside a name",
+   "next": "does it change the voice, or the body?"
+  },
+  "scene-for-action": {
+   "looks": "mixes up the place and an event in it",
+   "suggests": "both can be seen",
+   "next": "is it there when the curtain opens, or does somebody do it?"
+  },
+  "effect-for-scene": {
+   "looks": "mixes up light or sound with the place",
+   "suggests": "both make up the world of the play",
+   "next": "is it built and put there, or switched on and heard?"
+  },
+  "effect-for-action": {
+   "looks": "mixes up what an actor does with what comes from the light or sound desk",
+   "suggests": "both happen during the scene",
+   "next": "who does it: an actor on stage, or the crew?"
+  },
+  "playable": {
+   "looks": "takes something that can be shown for something that cannot",
+   "suggests": "it looks hard to play",
+   "next": "what would an actor do, or the crew?"
+  },
+  "sounds-odd": {
+   "looks": "goes for the most unusual detail",
+   "suggests": "what is odd seems impossible",
+   "next": "odd is not the same as invisible: could you see or hear it?"
+  }
+ },
+ "jobs": [
+  "counterexample: quiz question 4 (a direction the audience never notices as text)",
+  "find the error: game what-can-nobody-see",
+  "new use: card one-direction-two-ways"
+ ],
+ "left_out": {
+  "what is said aloud in a play, a poem, a story": "the page on poems, plays and prose",
+  "asides and other agreements with the audience": "the page on theatrical conventions",
+  "what light, costume and position do": "the page on stagecraft"
+ },
+ "sources": [
+  "https://www.folger.edu/explore/shakespeares-works/julius-caesar/an-introduction-to-this-text/",
+  "https://www.americantheatre.org/1985/02/01/is-it-still-endgame/",
+  "https://www.gutenberg.org/files/3618/3618-h/3618-h.htm"
+ ],
+ "lines": {
+  "gives": "what does this stage direction give?",
+  "gives.w1": "It says where we are and what stands there.",
+  "gives.w": "the place or the time",
+  "gives.w2": "It gives the place and the time.",
+  "gives.w3": "Where and when.",
+  "gives.w4": "It describes the room before anybody comes.",
+  "gives.w5": "It is the place, with the things in it.",
+  "gives.w6": "Time and place of the scene.",
+  "gives.w7": "The room as we find it.",
+  "gives.w8": "Place and season.",
+  "gives.w9": "Place and year.",
+  "gives.w10": "“Exit” means that she goes off the stage.",
+  "gives.d": "something that a person does",
+  "gives.w11": "It is an action.",
+  "gives.w12": "He does it with his body.",
+  "gives.w13": "Nothing is said. She counts.",
+  "gives.w14": "They come on stage.",
+  "gives.w15": "They move.",
+  "gives.w16": "Two actions, one after the other.",
+  "gives.w17": "He changes his position.",
+  "gives.w18": "We see her do it.",
+  "gives.w19": "The bracket tells how loud the line is.",
+  "gives.h": "how a line is said",
+  "gives.w20": "It is about the voice.",
+  "gives.w21": "It tells how the words should sound.",
+  "gives.w22": "“Sweetly” is the tone of the line.",
+  "gives.w23": "It gives the speed.",
+  "gives.w24": "It gives the mood in the voice.",
+  "gives.w25": "It tells which voice she uses.",
+  "gives.w26": "It gives the speed of the line.",
+  "gives.w27": "It is about how the words are said.",
+  "gives.w28": "That is done with the lamps.",
+  "gives.e": "light or sound from the crew",
+  "gives.w29": "The sound comes from the crew.",
+  "gives.w30": "All the lights go out at once.",
+  "gives.w31": "It is a sound that is played in.",
+  "gives.w32": "No actor does it. We hear it from offstage.",
+  "gives.w33": "The lamps change.",
+  "gives.w34": "We hear it, but nobody on stage is playing.",
+  "gives.w35": "One lamp picks out one thing.",
+  "gives.w36": "A sound, and then its end.",
+  "play.i1": "which part can no audience see or hear?",
+  "play.i1.why": "The wish lies in her past. The boot cake is odd, but it can be made.",
+  "play.i2": "which part can no audience see or hear?",
+  "play.i2.why": "Curtains can be seen. Who gave them can’t.",
+  "play.i3": "which part can no audience see or hear?",
+  "play.i3.why": "We hear this laugh, and not the months before it.",
+  "play.i4": "which part can no audience see or hear?",
+  "play.i4.why": "She can look thoughtful, but nobody will see “seven”.",
+  "play.i5": "which part can no audience see or hear?",
+  "play.i5.why": "We see the suit and the soup. A direction about what we will never learn cannot be played.",
+  "play.i6": "which part can no audience see or hear?",
+  "play.i6.why": "Being smarter could show later, by what it does. This walk does not show it.",
+  "play.i7": "which part can no audience see or hear?",
+  "play.i7.why": "We don’t see the house. The cello and its wrong notes can be heard.",
+  "play.i8": "which part can no audience see or hear?",
+  "play.i8.why": "We see a coat that does not fit. Whose it is must be said by somebody.",
+  "play.i9": "which part can no audience see or hear?",
+  "play.i9.why": "We see one letter. The other two would have to be mentioned or shown.",
+  "play.i10": "which part can no audience see or hear?",
+  "play.i10.why": "No bird comes, and so his fear stays hidden. An umbrella tree can be built.",
+  "play.i11": "which part can no audience see or hear?",
+  "play.i11.why": "Six places we can count. What she knows we cannot see.",
+  "play.i12": "which part can no audience see or hear?",
+  "play.i12.why": "The yawn may let us guess, but it can have other reasons.",
+  "play.i13": "which part can no audience see or hear?",
+  "play.i13.why": "We see the wall and hear the gull. What the author believes stays on paper.",
+  "play.i14": "which part can no audience see or hear?",
+  "play.i14.why": "No one in the hall can see a price.",
+  "play.i15": "which part can no audience see or hear?",
+  "play.i15.why": "His village would have to be named by someone.",
+  "play.i16": "which part can no audience see or hear?",
+  "play.i16.why": "Chairs and popcorn can be seen, but not a day that did not take place.",
+  "play.i17": "which part can no audience see or hear?",
+  "play.i17.why": "Two noses are easy to show, and the shop is not.",
+  "play.i18": "which part can no audience see or hear?",
+  "play.i18.why": "That is a note to the reader. A pause may give the line weight, but it can’t say this.",
+  "play.i19": "which part can no audience see or hear?",
+  "play.i19.why": "Next year lies outside the scene.",
+  "play.i20": "which part can no audience see or hear?",
+  "play.i20.why": "Since nobody could read it, nobody can know how it was spelled.",
+  "play.i21": "which part can no audience see or hear?",
+  "play.i21.why": "Four minutes can’t be seen in a face.",
+  "play.i22": "which part can no audience see or hear?",
+  "play.i22.why": "We hear that nobody mentions it, but not that they agreed on this.",
+  "play.i23": "which part can no audience see or hear?",
+  "play.i23.why": "The tune can be heard. Where it comes from can’t.",
+  "play.i24": "which part can no audience see or hear?",
+  "play.i24.why": "The audience may well think that it is a mistake."
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-give",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gives",
+    "groups": {
+     "w": "the place or the time",
+     "d": "something that a person does",
+     "h": "how a line is said",
+     "e": "light or sound from the crew"
+    },
+    "items": [
+     {
+      "t": "A kitchen in a small apartment. Three chairs, no table.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The same garden, ten years later.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A railroad platform, early in the morning.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Left, a door to the yard; right, a window that has been nailed shut.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "On the deck of a ship. Ropes, barrels, a cage without a bird.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Next Sunday, at the grandparents’.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An office. All the desks are empty but one.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The roof garden of the hospital. It is fall.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A classroom in 1961.",
+      "g": "w",
+      "e": {
+       "d": "scene-for-action",
+       "h": "scene-for-action",
+       "e": "effect-for-scene"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Exit Dunja, with the lamp.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "He hides the letter in his shoe.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Kofi sits down in the only chair.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She counts the coins again, without a word.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Enter two porters, carrying a mirror.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The twins change places behind his back.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Yusuf takes off his hat and puts it on the skeleton.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He turns away from her, to the window.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Mrs. Oduya tears the ticket in two.",
+      "g": "d",
+      "e": {
+       "w": "scene-for-action",
+       "h": "action-for-tone",
+       "e": "effect-for-action"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "LEV (much too loudly): Nobody heard us!",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "INES (in a whisper): Is it still there?",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "DOCTOR (as if reading from a list): Name. Age. Shoe size.",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "BO (sweetly): Of course you may have it back.",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "AMAL (slowly, word by word): I. Was. Not. There.",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "GUARD (bored): Next.",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "GRANDMA (mimicking his voice): “I did it all by myself.”",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "TOMAS (faster and faster): And then the bus, and then the dog, and then you!",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "CLERK (without any feeling): We are very sorry.",
+      "g": "h",
+      "e": {
+       "w": "action-for-tone",
+       "d": "action-for-tone",
+       "e": "action-for-tone"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It slowly gets dark, except around the piano.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Far away, a train whistle.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Blackout.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Rain on a tin roof, until the end of the scene.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A telephone rings in the next room, five times.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The light from the window turns from yellow to blue.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Dance music from below, muffled.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "A single spotlight on the empty cradle.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The hum of a refrigerator. It stops.",
+      "g": "e",
+      "e": {
+       "w": "effect-for-scene",
+       "d": "effect-for-action",
+       "h": "effect-for-action"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-nobody-see",
+   "can": "play",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "play",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Enter Olga, forty, who once wanted to be a pilot. She is carrying a cake shaped like a boot.",
+      "a": "that she wanted to be a pilot",
+      "no": {
+       "that she comes in": "playable",
+       "that the cake looks like a boot": "sounds-odd"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A room with eleven clocks, none of them right. The curtains were a present from an aunt.",
+      "a": "that the curtains were a present",
+      "no": {
+       "that there are curtains at the window": "playable",
+       "that there are eleven clocks": "sounds-odd"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "He laughs. He has not laughed since Easter. Then he puts the fish in his pocket.",
+      "a": "how long he has not laughed",
+      "no": {
+       "the laugh that comes before the fish": "playable",
+       "the fish in his pocket": "sounds-odd"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Silence. She is thinking of the number seven. She folds the map until it is as small as a stamp.",
+      "a": "what she is thinking of",
+      "no": {
+       "the silence": "playable",
+       "how small the map becomes": "sounds-odd"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bench. On it sits a man in a diving suit, whose name nobody will ever learn. He is eating soup.",
+      "a": "that we will not learn his name",
+      "no": {
+       "that he is eating": "playable",
+       "that a man in a diving suit is sitting there": "sounds-odd"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The dog, played by two actors, crosses the stage. It is smarter than its owner. It barks once.",
+      "a": "that it is the smarter one",
+      "no": {
+       "the one bark": "playable",
+       "the dog made of two actors": "sounds-odd"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Night. In the house across the street, which we do not see, somebody is awake. A cello, out of tune.",
+      "a": "that somebody over there is awake",
+      "no": {
+       "the music": "playable",
+       "that the cello is out of tune": "sounds-odd"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lucia wears her sister’s coat. It is too long for her. She walks backward through the room.",
+      "a": "that it is the sister’s coat",
+      "no": {
+       "that it is too long for her to wear": "playable",
+       "that she walks backward": "sounds-odd"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "He opens the letter. It is the third one this week. He reads it upside down.",
+      "a": "that it is the third one",
+      "no": {
+       "that he opens it": "playable",
+       "that he holds it upside down": "sounds-odd"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A tree of umbrellas. Beneath it, Pavel, who is afraid of birds. He whistles.",
+      "a": "his fear of birds",
+      "no": {
+       "his whistling": "playable",
+       "the tree of umbrellas": "sounds-odd"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She sets the table for six, though she knows that nobody will come. The spoons are enormous.",
+      "a": "that she knows nobody will come",
+      "no": {
+       "that she sets the table for six people": "playable",
+       "the size of the spoons": "sounds-odd"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The king enters on a scooter. He slept badly. He yawns.",
+      "a": "how he slept",
+      "no": {
+       "his yawn": "playable",
+       "the scooter": "sounds-odd"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A wall with a door painted on it. Behind the wall, so the author believes, lies the sea. A gull cries.",
+      "a": "what lies behind the wall",
+      "no": {
+       "the cry of the gull": "playable",
+       "the painted door": "sounds-odd"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Bibi lights up the room with her flashlight. It was cheap. She finds a trombone.",
+      "a": "what the flashlight cost",
+      "no": {
+       "the light from it": "playable",
+       "the trombone she finds": "sounds-odd"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The grandfather speaks to the lamp. He comes from a village that no longer exists. The lamp flickers twice, as if in answer.",
+      "a": "where he comes from",
+      "no": {
+       "that he speaks to a lamp": "playable",
+       "that the lamp flickers": "sounds-odd"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two chairs, back to back. Nadia and Oskar sit down. It would have been their wedding day. They eat popcorn from one bag.",
+      "a": "what day it would have been",
+      "no": {
+       "how the chairs stand": "playable",
+       "that they share the popcorn": "sounds-odd"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The clown takes off his nose. Under it is a second nose. He bought both in Lisbon.",
+      "a": "where he bought them",
+      "no": {
+       "that he takes one off": "playable",
+       "the second nose": "sounds-odd"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pause. The next line is the most important one in the play. She says it with her mouth full.",
+      "a": "that the line is the most important",
+      "no": {
+       "the pause": "playable",
+       "that she speaks with her mouth full": "sounds-odd"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The guests freeze. Only the baby’s rattle goes on. Next year they will have forgotten it all.",
+      "a": "what will be next year",
+      "no": {
+       "that they do not move": "playable",
+       "the rattle that goes on": "sounds-odd"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Emil writes a word on the board and wipes it off with his tie. It was spelled right. Nobody on stage or in the hall could read it.",
+      "a": "that the word was spelled right",
+      "no": {
+       "that he writes": "playable",
+       "that he uses his tie to wipe the board": "sounds-odd"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The two sisters look alike. One of them is older by four minutes. Both are wearing a pot as a hat.",
+      "a": "who came first, by four minutes",
+      "no": {
+       "how much the two sisters look alike": "playable",
+       "the pots on their heads": "sounds-odd"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A snowman stands in the living room. It is melting. The family has agreed not to talk about it. They drink tea.",
+      "a": "what they have agreed on",
+      "no": {
+       "that they drink tea": "playable",
+       "the snowman in the room": "sounds-odd"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Hana hums. It is a tune that her mother made up. She ties her shoes to the chair.",
+      "a": "who made up the tune",
+      "no": {
+       "the humming": "playable",
+       "the shoes tied to the chair": "sounds-odd"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The curtain rises. It gets stuck. This is meant to happen. A hand pulls it up.",
+      "a": "that it is on purpose",
+      "no": {
+       "that the curtain sticks": "playable",
+       "the hand that helps": "sounds-odd"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-direction-two-ways",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A enters. B does not look up. A puts something on the table. Pause. B: “Thank you.”",
+      "d": "B does not look up",
+      "v": "B is counting, and does not want to lose the number; B has seen A long ago and is showing it"
+     },
+     {
+      "s": "A sits on a suitcase. B enters, and stops. A: “You are early.” B sits down on the floor.",
+      "d": "B stops",
+      "v": "B did not expect anybody; B expected somebody else"
+     },
+     {
+      "s": "A and B wait. A looks at the clock. B looks at A. A: “Any minute now.”",
+      "d": "B looks at A",
+      "v": "B believes A; B stopped believing A an hour ago"
+     },
+     {
+      "s": "A holds out a hand. B looks at it. Pause. B: “It is raining.”",
+      "d": "B looks at it",
+      "v": "B does not understand; B understands very well"
+     }
+    ]
+   },
+   "materials": "a partner; or two objects that you move and speak for",
+   "setup": "the scene: {s} | the direction to test: {d}",
+   "ask": "what does the script fix, and what does it leave open? | play it so that the direction is followed exactly | now follow it just as exactly, and mean something else by it; for example: {v} | what did you change: speed, distance, look, length of the pause? | now go against the direction once: what is lost, and what is gained? | which of the three would you show, and to say what?",
+   "watch": [
+    {
+     "see": "both versions look the same",
+     "means": "the change is in the head only",
+     "next": "change one thing that a camera could film"
+    },
+    {
+     "see": "new lines are being added",
+     "means": "then it is a different scene",
+     "next": "keep the words, and change the pause"
+    },
+    {
+     "see": "“The direction decides everything”",
+     "means": "it names the deed, not the reason",
+     "next": "who chose how long the pause was?"
+    },
+    {
+     "see": "the players discuss, and do not play",
+     "means": "common",
+     "next": "play first, talk later"
+    }
+   ],
+   "safety": "stay at floor level; hold and push nobody"
+  },
+  {
+   "id": "directions-for-strangers",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "two people share a bench, and one of them wants to be alone",
+      "n": "no word is spoken"
+     },
+     {
+      "p": "somebody comes home and notices that the room has been changed",
+      "n": "only one word is spoken"
+     },
+     {
+      "p": "two people carry a large, invisible picture through a door",
+      "n": "at most three words are spoken"
+     },
+     {
+      "p": "somebody finds the right moment to give back a borrowed thing",
+      "n": "only the last line is spoken"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a scene of one minute: {p} | the rule: {n}",
+   "ask": "write the script: place, entrances, actions, one sound | then strike out everything that nobody could see or hear | leave one thing open on purpose, and mark it for yourself | give the page to two people and keep quiet while they play it; alone: play it a day later, exactly as it is written | where did they have to ask or guess? | mend one direction; leave the one that led to a good surprise",
+   "watch": [
+    {
+     "see": "“She is sad about her old school”",
+     "means": "this cannot be seen",
+     "next": "what does she do, so that we would guess it?"
+    },
+    {
+     "see": "every finger is prescribed",
+     "means": "then nothing is left for the players, and it is slow to read",
+     "next": "which three directions carry the scene?"
+    },
+    {
+     "see": "the players do something quite different",
+     "means": "the direction can be read in two ways, or was too short",
+     "next": "which word sent them there?"
+    },
+    {
+     "see": "the writer calls out what was meant",
+     "means": "the page has to do it",
+     "next": "write it down, then try again"
+    }
+   ],
+   "safety": "use no real knives, flames or high places in the scene"
+  }
+ ]
+}

@@ -1,0 +1,923 @@
+{
+ "topic": "value-tone-and-contrast",
+ "learner": "self",
+ "understand": {
+  "value": "value is how light or dark a place is; the word leaves the hue out",
+  "contrast": "contrast in value is the step between two neighbors, not how dark one of them is: 9 beside 8 is weak, 5 beside 1 is stronger",
+  "edge": "where the step is large the edge is clear, where it is small the edge melts (a lost edge)",
+  "both": "you can change an edge from either side: the thing or what is behind it",
+  "words": "tint: with white; shade: with black; tone: used in two ways, so ask",
+  "scale": "here 1 is white and 9 is black; some books count the other way",
+  "twin": "this page: one edge at a time; the light and dark plan of a whole picture is on value-structure-and-compositional-organization; making the steps by hand is on value-scale-and-tonal-range; the gray copy is on value-and-tone"
+ },
+ "can": {
+  "edge": {
+   "claim": "transfer",
+   "does": "works out where an edge is strong and where it gets lost"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "says whether a change makes an edge stronger, weaker or leaves it"
+  },
+  "lost": {
+   "claim": "produce",
+   "does": "moves one gray shape over a stepped ground and maps its edges"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a thing without outlines, by light against dark"
+  }
+ },
+ "errors": {
+  "looks-at-the-darkest": {
+   "looks": "chooses the darkest place",
+   "suggests": "may take dark for contrast",
+   "next": "subtract the two values"
+  },
+  "looks-at-the-lightest": {
+   "looks": "chooses the lightest place",
+   "suggests": "may take light for contrast",
+   "next": "subtract the two values"
+  },
+  "counts-one-side-only": {
+   "looks": "looks at one side of the edge only",
+   "suggests": "an edge has two sides",
+   "next": "name both values"
+  },
+  "misses-the-smallest-step": {
+   "looks": "overlooks a small step",
+   "suggests": "small steps seem like nothing",
+   "next": "cover all but the two neighbors"
+  },
+  "goes-by-the-hue": {
+   "looks": "goes by the hue",
+   "suggests": "two colors feel different enough",
+   "next": "imagine a gray copy"
+  },
+  "more-contrast-is-better": {
+   "looks": "takes more contrast for better",
+   "suggests": "strong is easy to praise",
+   "next": "ask what the edge is for"
+  },
+  "mixes-up-the-words": {
+   "looks": "mixes up the words",
+   "suggests": "they sound alike",
+   "next": "white: tint; black: shade"
+  },
+  "says-stronger": {
+   "looks": "says that the edge gets stronger",
+   "suggests": "may look at the change, not at the step",
+   "next": "work out the step before and after"
+  },
+  "says-weaker": {
+   "looks": "says that the edge gets weaker",
+   "suggests": "may look at the change, not at the step",
+   "next": "work out the step before and after"
+  },
+  "says-same": {
+   "looks": "says that the edge stays",
+   "suggests": "may think that only the thing counts",
+   "next": "work out the step before and after"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-edge",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 is white, 9 is black. A gray cat has value 3. It touches three things: the sofa, value 6; the wall, value 2; the rug, value 7.",
+      "a": "the wall",
+      "no": {
+       "the sofa": "counts-one-side-only",
+       "the rug": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cup is 7 on the scale from 1 (white) to 9 (black). Its neighbors: the window, value 5; the curtain, value 8; the table, value 3.",
+      "a": "the table",
+      "no": {
+       "the window": "counts-one-side-only",
+       "the curtain": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You sketch a tree trunk of value 5. Around it lie the meadow with 2, the hedge with 9 and the path with 4. (1 white, 9 black)",
+      "a": "the path",
+      "no": {
+       "the meadow": "looks-at-the-lightest",
+       "the hedge": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Notes for a drawing, 1 white to 9 black: hand 2; next to it the sleeve 9, the book 4, the desk 5.",
+      "a": "the sleeve",
+      "no": {
+       "the book": "looks-at-the-lightest",
+       "the desk": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "White is 1 and black is 9. The sky is 4, the roof 1, the gutter 8. A pigeon of value 5 borders on all three.",
+      "a": "the sky",
+      "no": {
+       "the roof": "looks-at-the-lightest",
+       "the gutter": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 is white, 9 is black. A coat has value 6. It touches three things: the door, value 1; the wall, value 8; the bench, value 5.",
+      "a": "the door",
+      "no": {
+       "the wall": "looks-at-the-darkest",
+       "the bench": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A stone is 4 on the scale from 1 (white) to 9 (black). Its neighbors: the sand, value 8; the water, value 5; the moss, value 9.",
+      "a": "the water",
+      "no": {
+       "the sand": "counts-one-side-only",
+       "the moss": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You sketch a boat of value 7. Around it lie the sky with 2, the far shore with 9 and the water with 8. (1 white, 9 black)",
+      "a": "the sky",
+      "no": {
+       "the far shore": "looks-at-the-darkest",
+       "the water": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Notes for a drawing, 1 white to 9 black: chimney 2; next to it the sky 6, the hill 8, the roof 3.",
+      "a": "the roof",
+      "no": {
+       "the sky": "counts-one-side-only",
+       "the hill": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "White is 1 and black is 9. The blanket is 3, the floor 9, the basket 6. A sleeping dog of value 5 borders on all three.",
+      "a": "the floor",
+      "no": {
+       "the blanket": "looks-at-the-lightest",
+       "the basket": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 is white, 9 is black. A cloud has value 5. It touches three things: the upper sky, value 8; the second cloud, value 6; the mountain, value 1.",
+      "a": "the second cloud",
+      "no": {
+       "the upper sky": "looks-at-the-darkest",
+       "the mountain": "looks-at-the-lightest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A lamp post is 7 on the scale from 1 (white) to 9 (black). Its neighbors: the house, value 9; the sky, value 1; the sidewalk, value 3.",
+      "a": "the sky",
+      "no": {
+       "the house": "looks-at-the-darkest",
+       "the sidewalk": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You sketch a vase of value 6. Around it lie the frame with 5, the shelf with 1 and the wallpaper with 9. (1 white, 9 black)",
+      "a": "the frame",
+      "no": {
+       "the shelf": "looks-at-the-lightest",
+       "the wallpaper": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Notes for a drawing, 1 white to 9 black: jug 6; next to it the tiles 5, the napkin 2, the tray 8.",
+      "a": "the napkin",
+      "no": {
+       "the tiles": "counts-one-side-only",
+       "the tray": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "White is 1 and black is 9. The snow is 1, the fir tree 8, the fence 6. A birch trunk of value 2 borders on all three.",
+      "a": "the snow",
+      "no": {
+       "the fir tree": "looks-at-the-darkest",
+       "the fence": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 is white, 9 is black. A glove has value 2. It touches three things: the jacket, value 6; the railing, value 3; the step, value 9.",
+      "a": "the step",
+      "no": {
+       "the jacket": "counts-one-side-only",
+       "the railing": "looks-at-the-lightest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A seagull is 3 on the scale from 1 (white) to 9 (black). Its neighbors: the sea, value 7; the pier, value 6; the beach, value 4.",
+      "a": "the beach",
+      "no": {
+       "the sea": "looks-at-the-darkest",
+       "the pier": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You sketch a hat of value 8. Around it lie the hair with 4, the collar with 6 and the lampshade with 1. (1 white, 9 black)",
+      "a": "the lampshade",
+      "no": {
+       "the hair": "counts-one-side-only",
+       "the collar": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A dark gray shape stands in front of a black wall.",
+      "a": "No, dark and dark are close.",
+      "no": {
+       "Yes, dark things have strong contrast.": "looks-at-the-darkest",
+       "Yes, black always gives contrast.": "looks-at-the-darkest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A snow-covered hill stands before a very pale sky.",
+      "a": "It is hard to see.",
+      "no": {
+       "It is very sharp, being white.": "looks-at-the-lightest",
+       "It turns dark by itself.": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A drawing has no outline. The jug is light on its left side and dark on its right side. The wall is middle gray.",
+      "a": "Each side differs from the wall.",
+      "no": {
+       "A jug is seen without any edge.": "counts-one-side-only",
+       "The wall changes its gray.": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A jug is light on its left side and dark on its right side. The wall is as dark as the right side.",
+      "a": "the right side",
+      "no": {
+       "the left side": "looks-at-the-lightest",
+       "both sides": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want the edge of a black hat to melt into the ground behind it.",
+      "a": "a nearly black one",
+      "no": {
+       "a white one": "looks-at-the-lightest",
+       "a bright red one of middle value": "goes-by-the-hue"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Red letters on a green ground of the same value.",
+      "a": "almost nothing",
+      "no": {
+       "sharp letters, since red and green are opposites": "goes-by-the-hue",
+       "white letters on black": "looks-at-the-lightest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Someone says “the tone” and means how light or dark a place is. Another says “tone” for a color mixed with gray.",
+      "a": "Ask which one is meant, or say value.",
+      "no": {
+       "Tell the first one that this is wrong.": "mixes-up-the-words",
+       "Tell the second one that this is wrong.": "mixes-up-the-words"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Red mixed with white is pink.",
+      "a": "a tint",
+      "no": {
+       "a shade": "mixes-up-the-words",
+       "a hue": "mixes-up-the-words"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Blue mixed with black is navy.",
+      "a": "a shade",
+      "no": {
+       "a tint": "mixes-up-the-words",
+       "a value scale": "mixes-up-the-words"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page is full of black and white stripes. In the middle stands a small gray face.",
+      "a": "Contrast is everywhere, so it points nowhere.",
+      "no": {
+       "There is too little contrast on the page.": "more-contrast-is-better",
+       "Faces cannot be drawn in gray.": "goes-by-the-hue"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want a soft change from the light to the dark side of an egg.",
+      "a": "by one small step each time",
+      "no": {
+       "by the largest step you can make": "more-contrast-is-better",
+       "not at all, on the whole egg": "misses-the-smallest-step"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A teacher writes, “More contrast here.” Patch and ground are both value 5.",
+      "a": "Change the patch, or change the ground.",
+      "no": {
+       "Make both of them darker.": "counts-one-side-only",
+       "Make both of them lighter.": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two gray coats, value 4 and value 5, hang side by side.",
+      "a": "from 5 to 8",
+      "no": {
+       "from 5 to 3": "counts-one-side-only",
+       "from 4 to 3": "counts-one-side-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A moon with value 1 stands in a sky with value 8. You make the sky value 5.",
+      "a": "It gets weaker.",
+      "no": {
+       "It gets stronger, as there is more light.": "looks-at-the-lightest",
+       "It stays, since the moon is the same.": "counts-one-side-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stronger-weaker-or-the-same",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "s": "It gets stronger.",
+     "w": "It gets weaker.",
+     "e": "It stays as strong."
+    },
+    "items": [
+     {
+      "t": "A cup goes from 4 to 9. Behind it, the wall stays 2.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The page is 5 and stays so. You change the letter in front from 6 to 2.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A boat is 7. Behind it, the sea goes from 5 to 1.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tree: first 3, then 1. Sky behind it: 9 both times.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The cup keeps its 5, while the wall behind it turns from 4 to 8.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A boat is 8. Behind it, the sea goes from 4 to 1.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You redraw a tree, 1 in place of 6. The sky behind it keeps its 5.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Before a page of 7, a letter of 9 becomes 3.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A cat goes from 6 to 7. Behind it, the rug goes from 5 to 4.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A cup goes from 5 to 2. Behind it, the wall stays 7.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The boat keeps its 6, while the sea behind it turns from 5 to 9.",
+      "g": "s",
+      "e": {
+       "w": "says-weaker",
+       "e": "says-same"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The sea is 5 and stays so. You change the boat in front from 9 to 6.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Tree: first 7, then 1. Sky behind it: 2 both times.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Before: cat 8, rug 5. After: cat 5, rug 6.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You redraw a cup, 8 in place of 1. The wall behind it keeps its 6.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Before a page of 8, a letter of 4 becomes 7.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The cat changes from 8 to 7, and the rug behind it from 2 to 8.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A face goes from 8 to 5. Behind it, the hair goes from 3 to 6.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A tree is 6. Behind it, the sky goes from 1 to 9.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Before: cat 2, rug 9. After: cat 5, rug 8.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A boat goes from 4 to 6. Behind it, the sea stays 7.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The face changes from 2 to 3, and the hair behind it from 5 to 2.",
+      "g": "w",
+      "e": {
+       "s": "says-stronger",
+       "e": "says-same"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A face goes from 5 to 3. Behind it, the hair goes from 9 to 7.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Before: face 1, hair 3. After: face 7, hair 9.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The face changes from 3 to 9, and the hair behind it from 5 to 7.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The page is 3 and stays so. You change the letter in front from 2 to 4.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Cup: first 6, then 2. Wall behind it: 4 both times.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The tree keeps its 6, while the sky behind it turns from 7 to 5.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You redraw a letter, 2 in place of 8. The page behind it keeps its 5.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A cat goes from 2 to 5. Behind it, the rug goes from 3 to 6.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Before a wall of 5, a cup of 2 becomes 8.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A boat goes from 1 to 3. Behind it, the sea stays 2.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Before: face 9, hair 7. After: face 7, hair 5.",
+      "g": "e",
+      "e": {
+       "s": "says-stronger",
+       "w": "says-weaker"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lost-and-found",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a bird"
+     },
+     {
+      "s": "a cup with a handle"
+     },
+     {
+      "s": "a leaf"
+     },
+     {
+      "s": "a hand"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, blunt scissors",
+   "setup": "cut {s} as large as your palm out of paper and shade it an even middle gray",
+   "ask": "on another sheet make five broad stripes from white to nearly black, side by side | lay the shape across them | draw a map of its edge: a thick line where it is clear, a thin one where it is weak, a gap where it is lost | shift the shape by one stripe: where is the gap now? | make the shape darker by one step: which way does the gap move, and why? | write one sentence with the word step",
+   "watch": [
+    {
+     "see": "the gap never comes",
+     "means": "no stripe equals the shape",
+     "next": "shade one stripe until it does"
+    },
+    {
+     "see": "the pencil shines and seems lighter",
+     "means": "graphite reflects light at some angles",
+     "next": "turn the sheet away from the lamp"
+    },
+    {
+     "see": "the edge can still be seen in the gap",
+     "means": "a cut edge throws a small shadow",
+     "next": "press it flat, or draw the shape instead"
+    },
+    {
+     "see": "follows the whole outline by heart",
+     "means": "you know the shape, so the eye fills it in",
+     "next": "look only at one finger-wide piece"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "a-drawing-without-lines",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an egg or a round fruit"
+     },
+     {
+      "t": "a paper cup"
+     },
+     {
+      "t": "a crumpled ball of paper"
+     },
+     {
+      "t": "a matchbox-sized box"
+     }
+    ]
+   },
+   "materials": "paper, a soft pencil or an ordinary one, an eraser; {t}; a window or a lamp on one side",
+   "setup": "draw {t} without any outline",
+   "ask": "first look: where is the thing lighter than what lies behind it, and where darker? | shade the background only where the thing is light | shade the thing only where the background is light | leave at least one edge lost on purpose | step back two meters: is it still {t}? | write beside two places the step you made there, as two numbers from 1 to 9",
+   "watch": [
+    {
+     "see": "a thin outline sneaks in",
+     "means": "a habit; the hand wants to be sure",
+     "next": "widen it into the darker side"
+    },
+    {
+     "see": "all edges are equally strong",
+     "means": "then none leads the eye",
+     "next": "soften two of them"
+    },
+    {
+     "see": "the light side vanishes on white paper",
+     "means": "light needs dark behind it",
+     "next": "shade the ground there"
+    },
+    {
+     "see": "a lost edge makes the thing hard to read",
+     "means": "perhaps too many are lost",
+     "next": "bring one back"
+    }
+   ],
+   "safety": "never look into the lamp"
+  }
+ ],
+ "left_out": {
+  "gray copy of colors": "value-and-tone",
+  "key of a picture": "value-structure-and-compositional-organization",
+  "neighbors that change a look": "color-and-value-interaction-perception"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lightness",
+  "https://en.wikipedia.org/wiki/Tints_and_shades"
+ ],
+ "lines": {
+  "edge.i1": "Where does its edge nearly vanish?",
+  "edge.i1.why": "Subtract: 6 − 3 = 3, 3 − 2 = 1, 7 − 3 = 4. The smallest difference is there.",
+  "edge.i2": "Where is its edge strongest?",
+  "edge.i2.why": "Subtract: 7 − 5 = 2, 8 − 7 = 1, 7 − 3 = 4. The largest difference is there.",
+  "edge.i3": "Where does its edge nearly vanish?",
+  "edge.i3.why": "Subtract: 5 − 2 = 3, 9 − 5 = 4, 5 − 4 = 1. The smallest difference is there.",
+  "edge.i4": "Where is its edge strongest?",
+  "edge.i4.why": "Subtract: 9 − 2 = 7, 4 − 2 = 2, 5 − 2 = 3. The largest difference is there.",
+  "edge.i5": "Where does its edge nearly vanish?",
+  "edge.i5.why": "Subtract: 5 − 4 = 1, 5 − 1 = 4, 8 − 5 = 3. The smallest difference is there.",
+  "edge.i6": "Where is its edge strongest?",
+  "edge.i6.why": "Subtract: 6 − 1 = 5, 8 − 6 = 2, 6 − 5 = 1. The largest difference is there.",
+  "edge.i7": "Where does its edge nearly vanish?",
+  "edge.i7.why": "Subtract: 8 − 4 = 4, 5 − 4 = 1, 9 − 4 = 5. The smallest difference is there.",
+  "edge.i8": "Where is its edge strongest?",
+  "edge.i8.why": "Subtract: 7 − 2 = 5, 9 − 7 = 2, 8 − 7 = 1. The largest difference is there.",
+  "edge.i9": "Where does its edge nearly vanish?",
+  "edge.i9.why": "Subtract: 6 − 2 = 4, 8 − 2 = 6, 3 − 2 = 1. The smallest difference is there.",
+  "edge.i10": "Where is its edge strongest?",
+  "edge.i10.why": "Subtract: 5 − 3 = 2, 9 − 5 = 4, 6 − 5 = 1. The largest difference is there.",
+  "edge.i11": "Where does its edge nearly vanish?",
+  "edge.i11.why": "Subtract: 8 − 5 = 3, 6 − 5 = 1, 5 − 1 = 4. The smallest difference is there.",
+  "edge.i12": "Where is its edge strongest?",
+  "edge.i12.why": "Subtract: 9 − 7 = 2, 7 − 1 = 6, 7 − 3 = 4. The largest difference is there.",
+  "edge.i13": "Where does its edge nearly vanish?",
+  "edge.i13.why": "Subtract: 6 − 5 = 1, 6 − 1 = 5, 9 − 6 = 3. The smallest difference is there.",
+  "edge.i14": "Where is its edge strongest?",
+  "edge.i14.why": "Subtract: 6 − 5 = 1, 6 − 2 = 4, 8 − 6 = 2. The largest difference is there.",
+  "edge.i15": "Where does its edge nearly vanish?",
+  "edge.i15.why": "Subtract: 2 − 1 = 1, 8 − 2 = 6, 6 − 2 = 4. The smallest difference is there.",
+  "edge.i16": "Where is its edge strongest?",
+  "edge.i16.why": "Subtract: 6 − 2 = 4, 3 − 2 = 1, 9 − 2 = 7. The largest difference is there.",
+  "edge.i17": "Where does its edge nearly vanish?",
+  "edge.i17.why": "Subtract: 7 − 3 = 4, 6 − 3 = 3, 4 − 3 = 1. The smallest difference is there.",
+  "edge.i18": "Where is its edge strongest?",
+  "edge.i18.why": "Subtract: 8 − 4 = 4, 8 − 6 = 2, 8 − 1 = 7. The largest difference is there.",
+  "edge.i19": "Is this a strong contrast, since both are dark?",
+  "edge.i19.why": "Contrast is the step between two values, not how dark they are.",
+  "edge.i20": "What happens to the edge of the hill?",
+  "edge.i20.why": "Both sides are light, so the step is small.",
+  "edge.i21": "Why can you see both sides of the jug?",
+  "edge.i21.why": "Light against middle on one side, dark against middle on the other.",
+  "edge.i22": "Which side of the jug gets lost?",
+  "edge.i22.why": "Dark meets equally dark there. The light side stands out clearly.",
+  "edge.i23": "Which ground do you choose?",
+  "edge.i23.why": "An edge melts when the two values meet.",
+  "edge.i24": "You make a gray copy. What do you see of the letters?",
+  "edge.i24.why": "The gray copy keeps only the value, and it is equal.",
+  "edge.i25": "What do you do?",
+  "edge.i25.why": "Both uses stand in good books.",
+  "edge.i26": "What is the word for a color with white in it?",
+  "edge.i26.why": "White gives a tint, black gives a shade.",
+  "edge.i27": "What is the word for a color with black in it?",
+  "edge.i27.why": "Black gives a shade, white gives a tint.",
+  "edge.i28": "Why may the face be hard to find, though the page is full of contrast?",
+  "edge.i28.why": "A strong edge leads the eye only when the others are quiet.",
+  "edge.i29": "How should neighboring patches differ?",
+  "edge.i29.why": "Small steps look like a curve, a large step looks like an edge.",
+  "edge.i30": "What are two ways to do it?",
+  "edge.i30.why": "Only the step between the two counts. If both move together, it stays zero.",
+  "edge.i31": "You want them clearly apart, but may change only one. Which change does most?",
+  "edge.i31.why": "Then the step is 4. With the others it is 1 or 2.",
+  "edge.i32": "What happens to the glow of the moon?",
+  "edge.i32.why": "The step has gone from 7 to 4.",
+  "change": "1 is white, 9 is black. what happens to the edge between the two?",
+  "change.s": "It gets stronger.",
+  "change.w": "It gets weaker.",
+  "change.e": "It stays as strong.",
+  "change.w1": "The step was 2 and is now 7.",
+  "change.w2": "The step was 1 and is now 3.",
+  "change.w3": "The step was 2 and is now 6.",
+  "change.w4": "The step was 6 and is now 8.",
+  "change.w5": "The step was 1 and is now 3.",
+  "change.w6": "The step was 4 and is now 7.",
+  "change.w7": "The step was 1 and is now 4.",
+  "change.w8": "The step was 2 and is now 4.",
+  "change.w9": "The step was 1 and is now 3.",
+  "change.w10": "The step was 2 and is now 5.",
+  "change.w11": "The step was 1 and is now 3.",
+  "change.w12": "The step was 4 and is now 1.",
+  "change.w13": "The step was 5 and is now 1.",
+  "change.w14": "The step was 3 and is now 1.",
+  "change.w15": "The step was 5 and is now 2.",
+  "change.w16": "The step was 4 and is now 1.",
+  "change.w17": "The step was 6 and is now 1.",
+  "change.w18": "The step was 5 and is now 1.",
+  "change.w19": "The step was 5 and is now 3.",
+  "change.w20": "The step was 7 and is now 3.",
+  "change.w21": "The step was 3 and is now 1.",
+  "change.w22": "The step was 3 and is now 1.",
+  "change.w23": "The step was 4 and is now 4.",
+  "change.w24": "The step was 2 and is now 2.",
+  "change.w25": "The step was 2 and is now 2.",
+  "change.w26": "The step was 1 and is now 1.",
+  "change.w27": "The step was 2 and is now 2.",
+  "change.w28": "The step was 1 and is now 1.",
+  "change.w29": "The step was 3 and is now 3.",
+  "change.w30": "The step was 1 and is now 1.",
+  "change.w31": "The step was 3 and is now 3.",
+  "change.w32": "The step was 1 and is now 1.",
+  "change.w33": "The step was 2 and is now 2."
+ }
+}

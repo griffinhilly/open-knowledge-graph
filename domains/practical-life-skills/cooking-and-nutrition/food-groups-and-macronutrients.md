@@ -24,60 +24,88 @@ status: validated
 # Food Groups and Macronutrients
 
 ## Core Idea
-The three macronutrients — carbohydrates, proteins, and fats — provide energy (4, 4, and 9 kcal/gram respectively) and serve distinct physiological roles. Carbohydrates are the body's primary fuel source, proteins supply amino acids for tissue repair and enzyme production, and fats support cell membranes and fat-soluble vitamins. Food groups (grains, vegetables, fruits, dairy, protein foods) are practical categories that loosely correspond to macronutrient profiles.
+You can look at food in two ways. Food groups are like shelves: grains, vegetables, fruit, protein foods and milk foods. Nutrients are parts inside the food, and carbohydrate, protein and fat are the big three. Nearly every food holds more than one of them. Your body needs all three, and none of them is good or bad.
 
 ## How It's Best Learned
-Classify 20–30 common foods by their dominant macronutrient. Practice estimating portion sizes because macronutrient targets are quantity-dependent. Distinguish whole-food carbohydrates (oats, beans) from refined ones (white bread, soda) to understand quality differences within a category.
+You can do this alone or with a partner. Cooking is for doing with a grown-up in the kitchen. The grown-up works at the stove and oven and with sharp knives. Everything here needs only a table and paper.
+
+1. Draw a dish you like.
+2. On the left, write the food groups in it. On the right, write carbohydrate, protein and fat.
+3. Draw a line from each part of the dish to what it brings. Use no numbers.
+4. Find a food with three lines.
+5. Collect three ads that make a nutrient a hero or a villain. Answer each with the nutrient's real job.
+
+If you are stuck, ask: is this a food, or a part inside a food?
+
+If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.
 
 ## Common Misconceptions
-- 'Protein foods' means only meat — legumes, eggs, dairy, and tofu are all substantial protein sources.
-- Eating fat makes you fat — caloric surplus from any macronutrient drives fat gain, not dietary fat specifically.
+- “Bread is a carb.” Bread is a food. It holds starch, protein and more.
+- “Protein means meat.” Beans, milk, nuts and even rice hold protein.
+- “Fat is bad.” Every cell needs it, and some vitamins travel with it.
+- “Sugar and starch are useless.” The brain runs mostly on sugar from food.
+- “You have to count to eat well.” People eat well without a single sum.
 
 ## Questions
 
 ```yaml
-- question: "A meal contains 30g of fat, 40g of carbohydrates, and 20g of protein. What is the correct total caloric content?"
+- question: "Which list names nutrients, not food groups?"
   type: multiple-choice
   options:
-    - "360 kcal — each macronutrient provides 4 kcal per gram"
-    - "430 kcal — fat provides 6 kcal/g, carbs and protein each provide 4 kcal/g"
-    - "510 kcal — fat provides 9 kcal/g, carbs and protein each provide 4 kcal/g"
-    - "810 kcal — all macronutrients provide 9 kcal per gram"
-  answer: 2
-  explanation: "Fat provides 9 kcal/g; carbohydrates and protein each provide 4 kcal/g. So: (30 × 9) + (40 × 4) + (20 × 4) = 270 + 160 + 80 = 510 kcal. The most common wrong answer (A) treats all macronutrients equally at 4 kcal/g — this underestimates fat's caloric contribution by nearly half. Fat's 9 kcal/g makes it the most energy-dense macronutrient, which is why fat-rich foods like oils, nuts, and cheese are so much higher in calories per gram than carbohydrate-rich foods like rice or bread."
-
-- question: "A person eliminates nearly all fat from their diet but continues eating large amounts of pasta, bread, and rice. They are surprised to find they are still gaining weight. What does this illustrate?"
-  type: multiple-choice
-  options:
-    - "Carbohydrates are secretly more fattening than fat"
-    - "Fat gain is driven by caloric surplus from any macronutrient, not by dietary fat specifically"
-    - "Pasta and bread contain hidden fat that is difficult to detect on labels"
-    - "Weight gain without dietary fat intake must indicate a medical condition"
+    - "grains, fruit, vegetables"
+    - "fat, protein, carbohydrate"
+    - "milk foods, grains, fruit"
+    - "bread, beans, bananas"
   answer: 1
-  explanation: "The misconception is that dietary fat is uniquely responsible for body fat gain. In reality, any macronutrient consumed in surplus beyond the body's energy needs can contribute to fat storage. Carbohydrates and proteins both provide 4 kcal/g — eating large quantities of carbohydrate-rich foods creates a caloric surplus just as eating excess fat does. Dietary fat is not metabolically special in this regard. Total caloric balance relative to energy expenditure is the determining factor."
+  explanation: "Nutrients are parts inside a food. Groups are shelves of foods."
 
-- question: "The 'protein foods' group on nutrition guides refers exclusively to meat and poultry."
+- question: "What does the body mostly use protein for?"
+  type: multiple-choice
+  options:
+    - "to cool itself by sweat"
+    - "to color the food"
+    - "to build and repair"
+    - "to wrap up vitamins"
+  answer: 2
+  explanation: "Muscles, skin and blood are built from it. It can give energy as well, but building comes first."
+
+- question: "The group of protein foods holds only meat and fish."
   type: true-false
   answer: false
-  explanation: "The protein foods group includes meat and poultry but also seafood, eggs, legumes (beans, lentils, chickpeas), nuts, seeds, and soy products like tofu and tempeh. Legumes in particular are nutritionally distinctive — they provide both substantial protein and complex carbohydrates. This misconception leads people to believe that plant-based diets cannot meet protein needs, when in fact legumes, tofu, eggs, and dairy are all substantial protein sources that don't require any meat."
+  explanation: "Beans, lentils, eggs, nuts, seeds and tofu belong to it too."
 
-- question: "Fat provides more than twice the energy per gram compared to carbohydrates or protein."
+- question: "Most foods hold more than one of the three big nutrients."
   type: true-false
   answer: true
-  explanation: "Fat provides 9 kcal/g; carbohydrates and protein each provide 4 kcal/g. Nine is more than double four — so yes, fat is more than twice as calorie-dense as the other two macronutrients. This explains why small amounts of oil or butter add significant calories to a meal, and why fat-dense foods like nuts (mostly fat) are calorie-rich relative to their volume compared to vegetables (mostly water and carbohydrates). This difference in energy density has real implications for portion sizes and caloric estimation."
+  explanation: "Milk holds all three. Lentils bring starch, fiber and protein."
 
-- question: "Why is protein rarely used as the body's primary energy source, and what does this imply for a diet that is very low in both carbohydrates and fat?"
+- question: "An ad says: “Fat-free, so guilt-free!” Give two facts that answer it."
   type: short-answer
-  answer: "Protein's primary role is to supply amino acids for building and repairing enzymes, muscles, hormones, and structural tissues — not to fuel metabolic processes. The body uses carbohydrates first (quick-burning, preferred by the brain and during intense exercise) and fats second (preferred during rest and sustained activity). Protein is metabolized for energy as a last resort. A diet very low in both carbohydrates and fat forces the body to break down protein — including muscle tissue — for fuel, which undermines tissue maintenance and can cause muscle loss over time."
-  explanation: "This is why extremely low-calorie or low-fat-and-carb diets can cause muscle wasting even when protein intake seems adequate: if total caloric intake is insufficient, the body will catabolize dietary protein (and eventually muscle) for energy rather than using it for repair and construction. Adequate intake of carbohydrates and fat 'spares' protein, allowing it to fulfill its structural role."
+  answer: "Every cell needs fat, and some vitamins can only be taken up with it. And nobody is guilty for eating."
+  explanation: "Words like guilt sell things. They do not say what a food brings."
 ```
 
 ## Explainer
 
-From your study of basic nutrition, you know that food provides the body with energy and building materials. Now you're ready to be more specific. **Macronutrients** are the three categories of nutrients the body needs in large quantities: **carbohydrates**, **proteins**, and **fats**. The "macro" prefix is the key — these are measured in grams per day rather than milligrams. Vitamins and minerals are consumed in much smaller amounts and are called **micronutrients**. Understanding macronutrients means understanding what each one does in the body and how much energy it delivers per gram.
+Is a bean a vegetable or a protein? It is both, because these answer two different questions.
 
-The energy values are foundational: carbohydrates and proteins each provide **4 kilocalories per gram**, while fats provide **9 kilocalories per gram** — more than double. This is why fat-dense foods are so calorie-dense. A tablespoon of olive oil (about 14g of fat) contains roughly 126 kcal; a tablespoon of sugar (about 13g of carbohydrate) contains about 52 kcal. The body has a rough preference hierarchy for fuel: carbohydrates are the primary quick-burning energy source, especially for the brain and during intense exercise. Fats are the preferred fuel during rest and sustained low-intensity activity. Proteins are used for energy as a last resort — their primary role is to supply **amino acids** for building enzymes, muscles, hormones, and structural tissues like connective tissue.
+The first question is: which shelf does the food belong on? The shelves are the food groups: grains, vegetables, fruit, protein foods and milk foods. Beans can stand on two of them.
 
-**Food groups** are a practical organizing tool that loosely maps onto macronutrient profiles. Grains are primarily carbohydrates. Fruits and vegetables supply carbohydrates plus fiber and micronutrients. Dairy provides protein, fat, and calcium. The "protein foods" group — where a major misconception lives — includes not just meat and poultry but also seafood, eggs, legumes, nuts, and soy products like tofu and tempeh. Legumes in particular are an excellent source of both protein and complex carbohydrates, making them nutritionally distinctive. Categorizing foods into groups helps reason about dietary balance, but the macronutrient lens is more precise.
+The second question is: what is inside? The parts inside that your body uses are called nutrients. Three are big. Carbohydrate, such as sugar and starch, is mostly fuel. Protein mostly builds and repairs you. Fat is part of every cell and helps take up some vitamins. Fiber is a carbohydrate you cannot digest, and it helps your gut move. Vitamins and minerals are the tiny ones, needed in small amounts.
 
-The practical skill is learning to classify foods by their dominant macronutrient contribution. A chicken breast is high protein, low fat, negligible carbohydrate. An avocado is predominantly fat, with some carbohydrate. Pasta is predominantly carbohydrate. Whole milk contributes all three in moderate amounts. Knowing these profiles lets you evaluate a meal analytically — noticing, for instance, that a bowl of plain rice and roasted vegetables, while healthy, may be light on protein and fat, and asking what you could add to create a more complete meal. This is what transforms food groups from a simple classification into a tool for designing nourishing eating patterns.
+**One example.** Take a bowl of bean chili with cornbread. Draw each part and join it to what it brings.
+
+- Corn: starch.
+- Beans: starch, fiber and protein.
+- Cheese: protein and fat.
+- Tomato: water and vitamins.
+
+No numbers are needed. The beans already have three lines, and the whole bowl is a mixture.
+
+Most foods are mixtures. Corn, beans and squash make an old and clever team. People in the Americas have long grown and eaten them together.
+
+None of the three big nutrients is good or bad. Even rice holds some protein, and the brain runs mostly on sugar from food. You can eat well without doing a single sum.
+
+Ads like a hero or a villain, because a simple story sells. When one says a nutrient is bad, ask what that nutrient does. Then ask what else the food brings.
+
+A friend who leaves out foods, feels dizzy or worries about each bite needs you and a grown-up. If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.

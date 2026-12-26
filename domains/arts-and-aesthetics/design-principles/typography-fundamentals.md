@@ -25,46 +25,63 @@ status: validated
 # Typography Fundamentals
 
 ## Core Idea
-Typography is the art and technique of arranging type to make written language legible, readable, and visually appealing. It encompasses typeface selection, point size, line length, leading (line spacing), tracking (letter spacing), and kerning. Typefaces carry inherent personality — serif fonts suggest tradition and authority, sans-serifs suggest modernity and clarity, display fonts evoke mood. Understanding typographic anatomy (baseline, x-height, ascender, descender, cap height) allows designers to manipulate text as both a functional and expressive visual element.
+Typography is the way letters are chosen and arranged so that people can read them. Letters stand on a baseline. Some rise above the small x, and some hang below the line. There are three spaces to know: from line to line, between all letters and between one pair. Size, contrast and spacing decide whether people can read a text, and there are numbers for that.
 
 ## How It's Best Learned
-Study type specimens and identify anatomical features on printed or on-screen samples. Practice setting the same paragraph in multiple typefaces and spacing configurations, then compare legibility and emotional tone. Collect examples of effective and ineffective typography from everyday life — menus, signage, book covers.
+1. Draw four level lines and write a word between them. Name them: top, small x, baseline and bottom.
+2. Copy six lines of a book with the rows almost touching. Copy them again with rows one and a half spaces apart.
+3. Read both aloud and mark where you slip.
+4. Look for a pair of letters that looks torn apart, such as A and V. Move only these two.
+5. Look at a page in weak light and from farther away. Many older readers see less contrast.
+
+If you are stuck, change one kind of space only, and compare.
 
 ## Common Misconceptions
-- 'Font' and 'typeface' are often used interchangeably, but a typeface is the design family (e.g., Helvetica) while a font is a specific weight and size instance.
-- More typefaces in a design does not mean more interest — it usually means visual noise.
-- Justified text always looks 'professional': poorly justified text creates distracting word-spacing rivers.
+- “More letters on a line save room.” The strictest level of the web standard stops at 80 characters, since long lines can make it hard for some readers to find the next row.
+- “Pushed to both edges is always neat.” In narrow columns it tears holes between the words.
+- “Serifs make text easier to read.” Reviews of the studies seem to find no clear difference.
+- “4.48 is as good as 4.5.” The standard says at least 4.5, and just below is below.
 
 ## Questions
 
 ```yaml
-- question: "In typography, what does 'leading' control?"
+- question: "In a paragraph the tails of g hit the tops of the letters in the row below. Which space must be changed?"
   type: multiple-choice
   options:
-    - "The horizontal spacing between individual letter pairs"
-    - "The uniform spacing added or removed across all letters in a block of text"
-    - "The vertical distance between baselines of consecutive lines of text"
-    - "The proportional relationship between cap height and x-height"
+    - "the kerning"
+    - "the tracking"
+    - "the leading"
+    - "the margin"
   answer: 2
-  explanation: "Leading (rhymes with 'heading') is the vertical space between lines, measured baseline to baseline. It is called leading because early typesetters inserted strips of lead between lines of metal type. Kerning adjusts spacing between specific letter pairs; tracking adjusts spacing uniformly across a text block."
+  explanation: "The leading is the distance from baseline to baseline. Kerning and tracking lie between letters, and the margin lies at the edge of the page."
 
-- question: "'Font' and 'typeface' refer to the same thing and can be used interchangeably."
+- question: "Text of 12 points with a contrast of 3.5 to 1 meets the web standard."
   type: true-false
   answer: false
-  explanation: "A typeface is the design family — Helvetica, Garamond, Times New Roman. A font is a specific instance of that typeface at a particular weight and size — Helvetica Bold 12pt is a font. In everyday speech the distinction is often ignored, but understanding it matters when specifying typography precisely or working with type systems."
+  explanation: "Normal text needs at least 4.5 to 1. The limit of 3 to 1 is only for large text, from 18 points, or 14 points in bold."
 
-- question: "Why does justified text alignment sometimes hurt readability, and when is it most likely to cause problems?"
+- question: "A leaflet for older people has light gray type of 9 points, lines of 120 characters and rows that touch. Name three changes with numbers, and say how you would test them."
   type: short-answer
-  answer: "Justified text forces each line to span the full column width by stretching word spacing. In narrow columns or with long words, this creates uneven gaps — 'rivers' of white space that run through the paragraph and disrupt reading flow. The problem is worst in narrow columns with little manual hyphenation."
-  explanation: "Justified alignment can look clean in wide-column print contexts (newspapers use it successfully with hyphenation). But in digital interfaces or narrow layouts without automatic hyphenation, the word-spacing distortions become highly visible and make text harder to read than left-aligned (ragged right) text."
+  answer: "For example: contrast at least 4.5 to 1; at most 80 characters a line; rows one and a half spaces apart; also larger type. Let several older people read it aloud and mark where they stop."
+  explanation: "The numbers come from the web standard. Your readers show whether they are enough."
 ```
 
 ## Explainer
 
-Typography is not just choosing a font — it is the complete act of arranging type so that it communicates with maximum clarity and appropriate personality. Before touching any of the spacing controls, you need to understand the anatomy of letterforms. Every typeface sits on a **baseline**. The **x-height** is the height of lowercase letters like 'x' or 'a', and it is one of the most important metrics for legibility at small sizes — typefaces with tall x-heights are easier to read in body copy. **Ascenders** are the strokes that rise above the x-height (in 'b', 'd', 'h'); **descenders** are the strokes that drop below the baseline (in 'p', 'y', 'g'). The **cap height** is the height of uppercase letters. Understanding these proportions helps you predict how typefaces will relate to each other when combined.
+Letters stand on a row of invisible lines: the top, the small x, the baseline and the bottom. Look at the word “dog”. The d rises above the small x. The o fits between the small x and the baseline. The g hangs below the baseline.
 
-Once you understand letterform anatomy, the spacing controls make sense. **Leading** (line spacing) is the vertical distance between baselines — tight leading makes text feel dense and can cause ascenders and descenders to collide; loose leading adds air and improves readability up to a point before lines start to feel disconnected. **Tracking** adds or removes space uniformly across every letter in a text block — useful for headlines that need to breathe, or for fitting more text in a tight space. **Kerning** adjusts the space between specific letter pairs that look awkward at their default distance — the classic example is 'AV', where the diagonal strokes create apparent extra space that optical kerning corrects.
+Three kinds of space have their own names. Leading is the space from one row to the next. Tracking is the space between all the letters. Kerning is the space between one pair, such as A and V.
 
-Typefaces carry personality, and that personality is communicative before a single word is read. **Serif typefaces** (Times New Roman, Garamond, Georgia) have small strokes at the ends of letterforms; they evoke tradition, authority, and print heritage. **Sans-serif typefaces** (Helvetica, Arial, Futura) have no such strokes; they feel modern, neutral, and clean. **Display typefaces** are expressive and high-personality — appropriate for headlines or branding but illegible at body copy sizes. This is not subjective preference: the associations are culturally established and tested in reader studies.
+Here is a worked example. You get a notice for a sports hall. The type is 11 points, in gray with a contrast of only 3 to 1. The lines are 110 characters long. The rows are 12 points apart.
 
-The most common beginner mistake in typography is using too many typefaces. A design with three or four different fonts looks busy and unfocused because each typeface carries its own visual rhythm and personality. Professional typographers typically use two typefaces at most: a display or heading font and a body text font. The variation within that pairing — weights (regular, bold, italic), sizes, and spacing — provides all the hierarchy and contrast you need. Restraint in typeface selection is a mark of typographic maturity.
+Step one: raise the contrast to at least 4.5 to 1. You choose black on white, which is 21 to 1. Step two: cut the lines to 70 characters. Step three: set the rows 11 × 1.5 = 16.5 points apart. Step four: the notice now needs more room, so you cross out one sentence that nobody needs. A grandfather reads the new notice without his finger on the line.
+
+Large text may have a contrast of 3 to 1. Large means 18 points, or 14 points in bold.
+
+Why does contrast matter so much? With age and with some eye troubles, weak contrast is harder to see.
+
+Text pushed to both edges works in wide columns. In narrow columns it gets full of holes.
+
+A type may feel solemn or merry. That feeling comes from habit. Use it, but do not call it proof. Some types have small feet on their letters, called serifs. Studies so far seem to show no clear winner between types with and without them.
+
+One or two typefaces are easy to handle. That is a rule of thumb and not a law.

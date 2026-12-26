@@ -33,6 +33,10 @@
   "picks-an-odd-reason": {
    "means": "The answer you chose does not follow from the text.",
    "next": "Read the text again and point to the words that decide."
+  },
+  "mixes-up-the-three-stars": {
+   "means": "You may be mixing up how heavy, how bright or how long-lived the three kinds are.",
+   "next": "Put the three in a row by mass. Which one is meant?"
   }
  },
  "tasks": {

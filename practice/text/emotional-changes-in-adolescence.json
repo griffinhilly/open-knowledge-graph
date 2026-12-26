@@ -1,0 +1,136 @@
+{
+ "title": "Feelings in the teen years",
+ "intro": "You are learning what can lie behind strong feelings, and when to get help. Your feelings often have reasons that count.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "blames-the-hormones": {
+   "means": "You put it down to hormones or growing up, though the text names another reason. One hears that often.",
+   "next": "Look for the reason in the sentence itself."
+  },
+  "overlooks-the-body": {
+   "means": "You missed sleep, hunger or illness. The body is easy to forget.",
+   "next": "Ask what this body had or lacked that day."
+  },
+  "shrugs-it-off": {
+   "means": "You took something serious for an ordinary mood. You may have heard “they are all like that.”",
+   "next": "Ask how long it has lasted, and what it keeps the person from."
+  },
+  "waits-with-an-emergency": {
+   "means": "You put off something that cannot wait. You may be afraid of making too much of it.",
+   "next": "Thoughts of dying, wounds or danger mean help now."
+  },
+  "worries-too-soon": {
+   "means": "You took an ordinary up and down for something serious. Asking is never wrong.",
+   "next": "Ask whether it passed, and whether life is going on."
+  }
+ },
+ "tasks": {
+  "which-reason-is-named": {
+   "title": "Which reason is named?",
+   "about": "This checks that you can find the reason for a feeling in the text itself."
+  },
+  "ordinary-soon-or-now": {
+   "title": "Ordinary, soon, or now?",
+   "about": "This checks that you can tell an ordinary mood from one that needs help this week or now."
+  },
+  "same-average-different-weeks": {
+   "title": "Same average, different weeks",
+   "materials": "paper, pencil, ruler",
+   "setup": "Two invented people note their mood for seven days, from 0, very low, to 10, very good.\nA: {a}\nB: {b}",
+   "say": "Guess who has the better week. Work out each average.\nWrite the change from each day to the next, without a sign. Add the six changes and divide by six.\nCompare:\n{r}\nDraw both weeks as lines.\nWrite one sentence true for both, and one true only for B.\nIn a study, changes became smaller on average between 13 and 18. What does that say about one person?\nWhat can no number here tell you?",
+   "watch": [
+    {
+     "see": "If you say “The average is the same and the week is quite different.”",
+     "means": "That is why researchers count the changes too.",
+     "next": "Invent a third week with the same average."
+    },
+    {
+     "see": "If you think that B is ill.",
+     "means": "Numbers alone do not show that.",
+     "next": "Ask what happened on the low days, and whether life goes on."
+    },
+    {
+     "see": "If you divided by seven.",
+     "means": "There are seven days and only six steps between them.",
+     "next": "Draw the days as posts and count the gaps."
+    },
+    {
+     "see": "If you know weeks like B’s.",
+     "means": "Many people do, and for most they get fewer.",
+     "next": "If it is hard to bear or goes on for weeks, tell a grown-up you trust.\nAsk a doctor or counselor."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The numbers are invented. Nobody has to write down their own mood.",
+   "values": {
+    "average 5 in both; changes A: 7 in all, about 1.2 a day; B: 34 in all, about 5.7 a day": "The average is 5 in both. A changes 7 in all, about 1.2 a day. B changes 34 in all, about 5.7 a day.",
+    "average 6 in both; changes A: 4 in all, about 0.7 a day; B: 32 in all, about 5.3 a day": "The average is 6 in both. A changes 4 in all, about 0.7 a day. B changes 32 in all, about 5.3 a day.",
+    "average 4 in both; changes A: 4 in all, about 0.7 a day; B: 32 in all, about 5.3 a day": "The average is 4 in both. A changes 4 in all, about 0.7 a day. B changes 32 in all, about 5.3 a day."
+   }
+  },
+  "what-does-the-picture-leave-out": {
+   "title": "What is left out?",
+   "materials": "paper and pencil",
+   "setup": "A saying:\n{c}",
+   "say": "What is right about it?\nWhat does it leave out? Some facts:\n{f}\nWhom does the saying help, and whom does it hurt?\nMake a better picture for it. One way:\n{g}\nLast, how would you answer somebody who says this when you are really sad?",
+   "watch": [
+    {
+     "see": "If your picture has both sides in it.",
+     "means": "Then it is a tool and no label.",
+     "next": "Look for the place where your picture fails too."
+    },
+    {
+     "see": "If you throw the saying out altogether.",
+     "means": "There is mostly a true part in it.",
+     "next": "Write the true part in one sentence."
+    },
+    {
+     "see": "If somebody has answered your trouble with such a saying.",
+     "means": "That hurts, and your trouble is real all the same.",
+     "next": "Tell somebody else, and begin with: “It has gone on for weeks.”"
+    },
+    {
+     "see": "If your fear or sadness comes from somebody who hurts you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "values": {
+    "the front part of the brain goes on maturing into the twenties; but it works already: people of 13 plan, wait and weigh every day": "The front part of the brain goes on maturing into the twenties. But it works already: people of 13 plan, wait and weigh every day.",
+    "hormones are one part; sleep, people, school and what happens are others; reviews call the proof for hormones as the cause weak": "Hormones are one part. Sleep, people, school and what happens are others. The proof that hormones are the cause is not strong.",
+    "in one study most became steadier from 13 to 18, about one in eight swung more for a while; many never have big storms": "In one study most became steadier from 13 to 18, while a smaller group swung more for a while. Many never have big storms.",
+    "ordinary moods do; some illnesses, such as depression, often begin in these years, and help early does good": "Ordinary moods do pass. Some illnesses, such as depression, often begin in these years, and early help does good."
+   }
+  }
+ },
+ "lines": {
+  "cause": "An invented person has a strong feeling. Which reason does the text give? Tap one. Then tap the check mark.",
+  "cause.b": "The text names something in the body.",
+  "cause.p": "The text names something that others did, or that happened with them.",
+  "cause.t": "The text names what the person thinks or expects.",
+  "cause.w1": "The text names something that others did, or that happened with them. Feeling afraid makes sense here. The shouting has to stop, so tell a grown-up you trust.",
+  "cause.w2": "The text names something that others did, or that happened with them. It is not her fault, and she can tell a grown-up.",
+  "when": "This young person is invented. What fits? Tap one. Then tap the check mark.",
+  "when.o": "It passes, and life goes on. Talking about it is still allowed.",
+  "when.s": "It goes on for long or keeps the person from something. Tell a grown-up you trust and ask a doctor, nurse or counselor.",
+  "when.n": "It cannot wait. Call 911 if there is danger. Call or text 988 in the US, day or night, and go to a grown-up at once.",
+  "when.w1": "It passes, and life goes on. Talking about it is still allowed. Having hardly any ups and downs is ordinary, and not everybody has storms.",
+  "when.w2": "It goes on for long or keeps the person from something. Tell a grown-up you trust and ask a doctor, nurse or counselor. A doctor should know soon. If the person faints or is very weak, get help now.",
+  "when.w3": "It goes on for long or keeps the person from something. Tell a grown-up you trust and ask a doctor, nurse or counselor. Grief has no deadline, and help makes it easier to carry.",
+  "when.w4": "Call 911 or Poison Help, 1-800-222-1222, at once, also if he feels fine. Go to a grown-up, and you can call or text 988 too.",
+  "when.w5": "Call 911, and remember that being hit is not his fault. Go to a grown-up at once. 988 answers by call or text, day or night.",
+  "when.w6": "It cannot wait. Call 911 if there is danger. Call or text 988 in the US, day or night, and go to a grown-up at once. You need not judge how serious it is. Tell a grown-up now."
+ }
+}

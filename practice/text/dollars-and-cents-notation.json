@@ -45,6 +45,10 @@
   "the-sign-fools": {
    "means": "Your child may think that $ is always more than ¢.",
    "next": "Write both as cents."
+  },
+  "the-bigger-digits-fool": {
+   "means": "Your child may take the number without a point for the larger amount.",
+   "next": "Write both as cents."
   }
  },
  "tasks": {

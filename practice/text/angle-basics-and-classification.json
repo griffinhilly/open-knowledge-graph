@@ -1,0 +1,198 @@
+{
+ "title": "Angles and their kinds",
+ "intro": "You are learning to measure how far one ray is turned from another, and to name the kinds of angles.",
+ "errors": {
+  "calls-it-square": {
+   "means": "A right angle is exactly 90 degrees, and a quick look can fool you.",
+   "next": "Hold the corner of a sheet of paper in the angle."
+  },
+  "mixes-the-two-names": {
+   "means": "The words for the kinds got swapped.",
+   "next": "Compare with a paper corner: narrower is acute, wider is obtuse, no bend is straight."
+  },
+  "misses-the-square-corner": {
+   "means": "A right angle stays right when it is turned.",
+   "next": "Turn a corner of paper until it fits."
+  },
+  "goes-by-the-gap": {
+   "means": "The gap between the ends grows with the length of the sides.",
+   "next": "Look only at how wide the opening is at the corner."
+  },
+  "goes-by-the-side-length": {
+   "means": "Longer rays do not turn any farther.",
+   "next": "Picture all the sides equally long."
+  },
+  "picks-another-angle": {
+   "means": "Another angle was chosen than the one asked for.",
+   "next": "Compare two at a time with a folded corner."
+  },
+  "takes-straight-for-obtuse": {
+   "means": "A straight angle has no bend, and an obtuse angle still has one.",
+   "next": "Ask whether you see a bend or one single line."
+  },
+  "puts-the-vertex-first": {
+   "means": "The middle letter names the corner.",
+   "next": "Trace the letters in order with a finger."
+  },
+  "takes-the-border-for-inside": {
+   "means": "The borders have names of their own: 90 is right, 180 is straight.",
+   "next": "Check whether the number is exactly on a border."
+  },
+  "takes-the-other-side": {
+   "means": "Two rays make a small opening and a large one.",
+   "next": "Find which opening the question asks for."
+  },
+  "takes-one-hour-for-10-degrees": {
+   "means": "A full turn of 360 degrees is shared by 12 hours.",
+   "next": "Work out 360 ÷ 12 for one hour."
+  },
+  "adds-where-it-should-subtract": {
+   "means": "The part lies inside the whole, so it cannot be added to it.",
+   "next": "Draw the whole angle and the part."
+  },
+  "forgets-that-the-hour-hand-moves": {
+   "means": "The hour hand moves on while the minutes pass.",
+   "next": "Find where the hour hand is at half past."
+  },
+  "claims-too-much": {
+   "means": "One example fits, but the claim does not always hold.",
+   "next": "Look for an example that breaks it."
+  },
+  "takes-minutes-for-degrees": {
+   "means": "A minute on a clock is more than one degree.",
+   "next": "Share 360 degrees among 60 minutes."
+  },
+  "goes-by-the-look": {
+   "means": "An angle of 89 degrees looks like 90.",
+   "next": "Check what is marked or measured."
+  },
+  "leaves-out-the-start": {
+   "means": "The first ray does not lie on 0, so one reading is not the angle.",
+   "next": "Count from the first ray to the second."
+  },
+  "gives-x-and-not-the-angle": {
+   "means": "The value of x is only a step on the way.",
+   "next": "Put x back into the part that was asked."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Draw the ray on the other side too."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "reads-the-wrong-row": {
+   "means": "The protractor has two rows of numbers, and this one belongs to the other row.",
+   "next": "Read the row that starts with 0 at the first ray."
+  }
+ },
+ "tasks": {
+  "which-opening": {
+   "title": "Which opening?",
+   "about": "This checks that you can compare the openings of angles."
+  },
+  "name-the-angle": {
+   "title": "Name the angle",
+   "about": "This checks that you can tell which kind an angle is."
+  },
+  "the-missing-part": {
+   "title": "The missing part",
+   "about": "This checks that you can find a missing part of an angle."
+  },
+  "names-clocks-and-claims": {
+   "title": "Names and claims",
+   "about": "This checks that you can name angles, read clocks and test claims."
+  },
+  "folded-protractor": {
+   "title": "Fold a protractor",
+   "materials": "a sheet of paper with a square corner and a pencil",
+   "setup": "The corner of the sheet is 90 degrees.\nFold it so that both edges meet, which gives 45 degrees. Open it again.\nThe angle to build has {a} degrees.",
+   "say": "1. Say which kind of angle it is before you build. Check: {k}.\n2. Build it with your tool: {h}.\n3. Draw it with long sides, then short sides. What stays equal?\n4. Mark the vertex B and points A and C. Write ∠ABC and ∠CBA.\n5. How large is the other opening? Check: {o}.\n6. Draw a ray inside. How large are both parts together?\n7. Find an angle in the room close to {a} degrees. Check it.",
+   "watch": [
+    {
+     "see": "If you call the drawing with long sides larger:",
+     "means": "The drawing is bigger, but the angle is the same.",
+     "next": "Lay your tool into both corners."
+    },
+    {
+     "see": "If A or C stands in the middle of your name:",
+     "means": "The middle letter must be the vertex.",
+     "next": "Trace the letters A, B, C with a finger."
+    },
+    {
+     "see": "If both parts together do not make {a} degrees:",
+     "means": "Each part was guessed by itself.",
+     "next": "Measure one part, then subtract."
+    }
+   ],
+   "safety": "Scissors with round tips if you use any. Folding alone is enough, without them."
+  }
+ },
+ "lines": {
+  "ang.i1": "The angle is named ∠PQR. Which point is the vertex? Tap one. Then tap the check mark.",
+  "ang.i1.why": "The vertex always stands in the middle.",
+  "ang.i2": "Which name means the same angle as ∠ABC? Tap one. Then tap the check mark.",
+  "ang.i2.why": "The letter B stays in the middle, and the other two may trade places.",
+  "ang.i3": "What kind is it? Tap one. Then tap the check mark.",
+  "ang.i3.why": "Right means exactly 90. This one is a little more.",
+  "ang.i4": "What kind is it? Tap one. Then tap the check mark.",
+  "ang.i4.why": "Both rays make one line.",
+  "ang.i5": "What kind is it? Tap one. Then tap the check mark.",
+  "ang.i5.why": "It is between 180 and 360 degrees.",
+  "ang.i6": "How large is the other opening, on the far side? Tap one. Then tap the check mark.",
+  "ang.i6.why": "Both together are a full turn of 360 degrees.",
+  "ang.i7": "How large is the angle now? Tap one. Then tap the check mark.",
+  "ang.i7.why": "The rays are longer, but they are not turned any farther.",
+  "ang.i8": "What angle do the hands make? Tap one. Then tap the check mark.",
+  "ang.i8.why": "One hour on the face is 360 ÷ 12 = 30 degrees, and there are three.",
+  "ang.i9": "What kind of angle is the smaller one between the hands? Tap one. Then tap the check mark.",
+  "ang.i9.why": "Five hours make 5 × 30 = 150 degrees.",
+  "ang.i10": "How large is the smaller angle between the hands? Tap one. Then tap the check mark.",
+  "ang.i10.why": "The minute hand is on 6. The hour hand is halfway from 6 to 7.",
+  "ang.i11": "What is the angle? Tap one. Then tap the check mark.",
+  "ang.i11.why": "In 20 minutes the hand covers a third of 360 degrees.",
+  "ang.i12": "How large is ∠ABC? Tap one. Then tap the check mark.",
+  "ang.i12.why": "Both parts make the whole.",
+  "ang.i13": "How large is ∠DBC? Tap one. Then tap the check mark.",
+  "ang.i13.why": "Take the part from the whole: 110 − 42 = 68.",
+  "ang.i14": "How large is the larger part? Tap one. Then tap the check mark.",
+  "ang.i14.why": "From 2x + 20 = 90 you get x = 35, so the larger part is 55.",
+  "ang.i15": "Which pair shows that he is wrong? Tap one. Then tap the check mark.",
+  "ang.i15.why": "Their sum, 50 degrees, is still acute.",
+  "ang.i16": "What is true? Tap one. Then tap the check mark.",
+  "ang.i16.why": "Every obtuse angle is under 180 degrees, so its half is under 90.",
+  "ang.i17": "What can you add to an acute angle to make it obtuse? Tap one. Then tap the check mark.",
+  "ang.i17.why": "For example, 60 + 40 = 100. A right angle works too, but it is not the only way.",
+  "ang.i18": "How large is the angle? Tap one. Then tap the check mark.",
+  "ang.i18.why": "Narrower than a right angle means less than 90.",
+  "ang.i19": "How large is it? Tap one. Then tap the check mark.",
+  "ang.i19.why": "Count from one ray to the other: 75 − 20 = 55.",
+  "ang.i20": "Which name is not clear enough for one angle there? Tap one. Then tap the check mark.",
+  "ang.i20.why": "Several angles have their vertex at B. Three letters tell which one is meant.",
+  "ang.i21": "How large is the angle at its tip? Tap one. Then tap the check mark.",
+  "ang.i21.why": "Eight equal slices share the turn: 360 ÷ 8 = 45.",
+  "ang.i22": "How large is the angle at the tip now? Tap one. Then tap the check mark.",
+  "ang.i22.why": "An eighth of a full turn is an eighth, however long the sides are.",
+  "ang.i23": "What kind of angle is it now? Tap one. Then tap the check mark.",
+  "ang.i23.why": "Add the two openings: 70 + 35 = 105 degrees.",
+  "ang.i24": "How far have you turned? Tap one. Then tap the check mark.",
+  "ang.i24.why": "You turn 90 degrees to east and then 45 more.",
+  "ang.i25": "Which single turn brings you to the same direction? Tap one. Then tap the check mark.",
+  "ang.i25.why": "Turning 270 right and 90 left together make one full turn.",
+  "ang.i26": "How large can ∠ABD be? Tap one. Then tap the check mark.",
+  "ang.i26.why": "Point D can lie on the far side of BC, or inside ∠ABC.",
+  "ang.i27": "What kind of angle is each part? Tap one. Then tap the check mark.",
+  "ang.i27.why": "Share the straight angle: 180 ÷ 3 = 60 degrees.",
+  "ang.i28": "Which one is a right angle for certain? Tap one. Then tap the check mark.",
+  "ang.i28.why": "A drawing can be a little off. The small square says: exactly 90 degrees.",
+  "ang.i29": "Which pair shows that this is wrong? Tap one. Then tap the check mark.",
+  "ang.i29.why": "Together they make 130 degrees, which is less than 180.",
+  "ang.i30": "How large is the angle right beside it? Tap one. Then tap the check mark.",
+  "ang.i30.why": "Both together make a straight angle: 180 − 35 = 145."
+ }
+}

@@ -17,61 +17,89 @@ status: draft
 # Realistic Fiction: Stories That Feel True to Life
 
 ## Core Idea
-Realistic fiction depicts characters, settings, and events that could plausibly occur in the real world. While the specific story is fictional, it follows the rules of our actual world with no magic, fantastical elements, or supernatural events. Realistic fiction often explores everyday human concerns and relationships.
+Realistic fiction is made up, but everything in it could happen in our world. It has no magic, no ghosts and no talking animals. An event may be very unlikely and still be possible. The story may be set today or long ago. It is often about things that people really face: friendship, a move, a lie or a hope.
 
 ## How It's Best Learned
-Read a realistic fiction story and identify: What makes this feel like 'real life'? What are the characters dealing with? How do the conflicts reflect actual human experiences? What would happen if you introduced a magical element—how would it change the story?
+You can do this alone or with any partner.
+
+1. List the events of a story.
+2. Ask of each one: could it be filmed without a trick?
+3. Mark what is only rare, and do not throw it out.
+4. Mark what is only old, such as a coach or a telegram.
+5. Look at who says or dreams the impossible. A dream may be as wild as it likes.
+6. Name what the main person wants and what stands in the way.
+7. Add one impossible thing in your mind. What would no longer matter?
+
+If you are stuck, explain to somebody how the strangest event could happen without magic.
 
 ## Common Misconceptions
-- Thinking realistic fiction must be boring because nothing magical happens; internal conflicts and character development can be gripping.
-- Confusing realism with documentation; realistic fiction creates emotional and thematic meaning, not just record reality.
-- Assuming all contemporary stories are realistic fiction; contemporary setting alone doesn't make fiction realistic if it includes fantastical elements.
+- “Realistic means true.” The people and events are invented.
+- “It is unlikely, so it is not realistic.” Rare things happen. Only the impossible does not.
+- “It has to be set today.” A story of 1850 can be realistic too.
+- “Any story set in a real city is realistic.” Add one flying boy, and it is not.
+- “Nothing happens in it.” A quarrel, a choice or a lie can change a life.
 
 ## Questions
 
 ```yaml
-- question: A story depicts a teenager dealing with pressure from family and peers to choose a career path they don't want. The story shows the conflict between the teen's dreams and others' expectations, family dinner arguments about the future, and the teen's anxiety about disappointing people they love. No magic occurs; all events are realistic. Is this realistic fiction?
+- question: "Which event could happen in realistic fiction?"
   type: multiple-choice
   options:
-  - No, because it's about everyday problems
-  - Yes, this is realistic fiction. The conflict is internal and relational, grounded in real human experience. No magical elements exist. The story explores genuine concerns that many people face. Realistic fiction doesn't require extraordinary plot events; character conflict and development create the story
-  - Realistic fiction must have exciting external events
-  - Conflict must be magical to be interesting
-  answer: 1
-  explanation: Realistic fiction's power comes from showing human truths through plausible scenarios. A story about family pressure and personal dreams can be gripping because these are real concerns. The absence of magic doesn't make realistic fiction less powerful—it makes it intimate, relatable, and deeply human.
+  - "A dog tells its owner a secret."
+  - "A girl wakes up a day before yesterday."
+  - "A man finds his lost ring inside a fish."
+  - "A snowman asks for a hat."
+  answer: 2
+  explanation: "It is very unlikely, but a fish can swallow a ring. The other three are impossible in our world."
 
-- question: 'A contemporary story is set in modern-day New York City. It includes all realistic details: actual locations, accurate technology, recognizable social dynamics. However, the main character has a superpower that appears partway through the story. Is this realistic fiction?'
+- question: "A story is set in today’s Chicago, with real streets and buses. On page 90 the hero lifts a bus with one hand. Is it realistic fiction?"
   type: multiple-choice
   options:
-  - Yes, because it's set in the modern day
-  - No, this is not realistic fiction. Realistic fiction requires that everything that happens could occur in the real world. The introduction of a superpower violates that rule. This is science fiction or superhero fiction, even though the setting is contemporary. Contemporary setting doesn't make a story realistic if it includes fantastical elements
-  - Any modern setting is realistic fiction
-  - Superpowers can exist in realistic fiction
-  answer: 1
-  explanation: Realistic fiction requires adherence to how the real world actually works. Contemporary setting is not enough—the story's events must be plausibly real. Adding fantastical elements changes the genre, regardless of setting.
+  - "Yes, because the city and its streets are real."
+  - "Yes, because most of the pages could be true."
+  - "No, because realistic stories are never set in real cities."
+  - "No, because one event in it is impossible."
+  answer: 3
+  explanation: "A real place is not enough. One impossible event takes the story out of realistic fiction."
 
-- question: 'True or False: A realistic fiction story must be set in the present day.'
+- question: "A realistic story can be set two hundred years ago."
+  type: true-false
+  answer: true
+  explanation: "What counts is that everything in it could have happened then. Such a story is also called historical fiction."
+
+- question: "Realistic fiction tells of events that really took place."
   type: true-false
   answer: false
-  explanation: Realistic fiction can be set in the past, present, or even projected future, as long as the world follows rules of our actual reality. Historical fiction is often realistic fiction because it depicts historical times and events (with fictional characters added to real events).
+  explanation: "It is invented. The events could happen, but nobody claims that they did."
 
-- question: 'True or False: Realistic fiction is less artistic or sophisticated than fantasy or science fiction.'
-  type: true-false
-  answer: false
-  explanation: All genres can be sophisticated or simplistic. Realistic fiction demands that authors create compelling meaning without fantastical elements. This often requires more nuance in character development and emotional truth. Complexity and artistry aren't dependent on genre.
-
-- question: 'A realistic fiction story about a high school senior features: academic pressure, friendship dynamics, family expectations, romantic interest, and the character''s struggle to figure out who they are and what they want. Nothing magical or fantastical occurs. The narrative moves through the character''s internal and relational world. Why might some readers find this more affecting than an action-packed fantasy story?'
+- question: "“Every Friday old Mr. Lam sets out a chair for his dead wife. Last Friday the chair moved closer to the table.” How could you go on so that the story stays realistic? And how would it leave realistic fiction?"
   type: short-answer
-  answer: 'Because the conflicts are recognizable and personally relevant. Readers who''ve faced similar pressures, friendships, or identity questions see themselves in the character. The story mirrors real experience. Additionally, without fantastical elements, the character can''t solve problems magically—they must navigate real consequences and limitations, which feels true to actual life. The emotional weight comes from this authenticity: if this character faces these real pressures, what choices will they make? What will they learn? This immediacy and relevance creates powerful reader engagement. Fantasy and action stories create excitement; realistic fiction creates resonance.'
-  explanation: This tests understanding that realistic fiction's power comes from authenticity and relatability. By avoiding magic and fantastical solutions, realistic fiction forces characters to navigate real constraints and real consequences, which often mirrors readers' actual experience more directly than fantasy can.
+  answer: "Realistic: a neighbor’s child moved it, or the floor slopes and a truck went by. Not realistic: the wife moved it."
+  explanation: "It depends on the cause that the story gives. As long as it gives none, both ways are open."
 ```
 
 ## Explainer
 
-Realistic fiction is a genre that honors the rules of the actual world. While the specific characters and events are invented, everything that happens must be plausibly possible in reality. No magic systems, no creatures that don't exist, no violations of physical laws. This constraint might seem limiting, but it's actually liberating: it forces authors to find meaning in human experience itself—in relationships, choices, internal conflicts, and growth.
+Somebody tells you a story, and you ask, “Could that happen?” This question marks the border of realistic fiction.
 
-The power of realistic fiction is authenticity. Readers recognize their own lives in realistic fiction. A story about a teenager navigating family pressure, a young adult struggling with career choice, or a person grappling with loss or heartbreak speaks directly to lived experience. Because nothing magical happens, the characters must face real consequences and real limitations. They can't wish problems away or use magic to escape. They must navigate actual constraints. This mirrors how we actually live.
+Realistic fiction is invented, but all of it is possible in our world.
 
-Realistic fiction varies widely in setting and style. Some is contemporary, some is historical, some is domestic and quiet, some is action-packed but grounded in reality. What unifies realistic fiction is the commitment to what's actually possible in a world without magic. A heist story can be realistic fiction if it depicts plausible crime and realistic consequences. A love story can be realistic fiction showing actual relationship dynamics. A coming-of-age story can be realistic fiction depicting genuine adolescent experience.
+Sort events into three drawers. The first is everyday: a bus is late. The second is unlikely: a woman wins the lottery twice. The third is impossible: a statue turns its head. The first two belong to realistic fiction, and the third does not.
 
-This genre requires skill in a different way than fantasy or sci-fi. Authors can't use magic to create excitement; they must find it in character and relationship. They can't use fantastical settings to create wonder; they must find it in the real world. This often demands greater attention to emotional truth, psychological realism, and the nuance of how humans actually work. Realistic fiction at its best reveals what's remarkable about ordinary human life, what's surprising in real relationships, and what meaningful growth requires when nothing magical can save you.
+Now test a short story. “Dario finds an old photo in a library book. It shows a boy with his face. The date on the back is 1931.”
+
+Step 1: ask whether it is possible. Yes, people can look alike.
+
+Step 2: ask whether it is likely. It is very unlikely.
+
+Step 3: see two ways to go on. Dario finds out that the boy was his great-grandfather’s brother. That is realistic. Or the boy in the photo winks at him. That is no longer realistic.
+
+Step 4: find the word that decides. It is “winks”.
+
+Be careful with dreams. If Dario only dreams that the boy winks, the story stays realistic.
+
+A realistic story set in an earlier time is also called historical fiction.
+
+This kind of story can be very exciting. No spell will help. A person has to say sorry, wait, choose or lose.
+
+The border is not always sharp. Some stories never tell you whether there was a ghost. Then say what speaks for each side. Point to the lines that could have an everyday cause, and to the lines that could not. A draft could explain a noise. It could not explain a figure that walks through a wall.

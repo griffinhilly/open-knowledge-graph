@@ -36,11 +36,6 @@
    "suggests": "many do",
    "next": "lay two calendars side by side"
   },
-  "forgets-the-weekday": {
-   "looks": "sees that the date changes and stops there",
-   "suggests": "the number jumps to the eye",
-   "next": "ask: which day of the week was it both times?"
-  },
   "moon-moves-a-little": {
    "looks": "takes a weekday rule for the Moon or the other way round",
    "suggests": "both dates move",
@@ -70,6 +65,11 @@
    "looks": "picks another group, with no clear pattern",
    "suggests": "the groups may not be clear yet",
    "next": "do two together and say the reason aloud each time"
+  },
+  "misses-the-same-date": {
+   "looks": "does not see that the date stays the same",
+   "suggests": "may not have compared the two dates",
+   "next": "ask: what is the same in both years?"
   }
  },
  "tasks": [
@@ -94,8 +94,8 @@
       "t": "Fourth of July: Sat Jul 4 in 2026, Sun Jul 4 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r1"
      },
@@ -103,8 +103,8 @@
       "t": "Juneteenth: Fri Jun 19 in 2026, Sat Jun 19 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r2"
      },
@@ -112,8 +112,8 @@
       "t": "Cinco de Mayo: Tue May 5 in 2026, Wed May 5 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r3"
      },
@@ -121,8 +121,8 @@
       "t": "Kwanzaa, first day: Sat Dec 26 in 2026, Sun Dec 26 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r4"
      },
@@ -130,8 +130,8 @@
       "t": "Republic Day in India: Mon Jan 26 in 2026, Tue Jan 26 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r5"
      },
@@ -139,8 +139,8 @@
       "t": "Canada Day: Wed Jul 1 in 2026, Thu Jul 1 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r6"
      },
@@ -148,8 +148,8 @@
       "t": "Veterans Day: Wed Nov 11 in 2026, Thu Nov 11 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r7"
      },
@@ -157,8 +157,8 @@
       "t": "Mexico’s Independence Day: Wed Sep 16 in 2026, Thu Sep 16 in 2027",
       "g": "d",
       "e": {
-       "w": "forgets-the-weekday",
-       "m": "forgets-the-weekday"
+       "w": "misses-the-same-date",
+       "m": "misses-the-same-date"
       },
       "w": "r8"
      },

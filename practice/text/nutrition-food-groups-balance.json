@@ -1,0 +1,186 @@
+{
+ "title": "Food groups and balance",
+ "intro": "You are learning how foods sort into groups, and how different foods help each other over some days.",
+ "errors": {
+  "one-food-one-group": {
+   "means": "Shops sort by shelves, so a food may seem to fit one place only.",
+   "next": "Ask yourself: what plant or animal is it from, and what does it bring?"
+  },
+  "good-food-bad-food": {
+   "means": "Many people talk about good and bad food.",
+   "next": "Say what it brings, and leave out the grade."
+  },
+  "takes-away": {
+   "means": "Rules often begin with no, so you may want to take away.",
+   "next": "Ask yourself: what could join it?"
+  },
+  "every-plate-perfect": {
+   "means": "Pictures show one plate with everything on it.",
+   "next": "Look at some days, not at one plate."
+  },
+  "only-one-kitchen": {
+   "means": "Books can show the same plate again and again.",
+   "next": "Name a dish from another home."
+  },
+  "waits-alone": {
+   "means": "It may seem private, or seem to pass by itself.",
+   "next": "Ask yourself: which grown-up can help?"
+  }
+ },
+ "tasks": {
+  "which-group": {
+   "title": "Which group?",
+   "about": "This checks that you can put foods of many kitchens into groups."
+  },
+  "what-could-join": {
+   "title": "What could join?",
+   "about": "This checks that you can find what could join a meal and answer sayings about food."
+  },
+  "join-in": {
+   "title": "Join in",
+   "materials": "Paper and a pencil",
+   "setup": "The start:\n{start}",
+   "say": "Invent three dishes from three kitchens.\nWrite which groups came along.\nMake one of them with food from cans and the dry shelf only.\nMake one for a guest who is allergic to milk or peanuts.\nSome ideas:\n{ideas}\nWhich one would you like to eat with someone?",
+   "watch": [
+    {
+     "see": "If you took away the start:",
+     "means": "It is good food.",
+     "next": "Put it back and ask what joins it."
+    },
+    {
+     "see": "If all three dishes come from one kitchen:",
+     "means": "The world is big.",
+     "next": "Ask a neighbor or a classmate what they put with it."
+    },
+    {
+     "see": "If your cheap dish is as good as the others:",
+     "means": "Many famous dishes began like that.",
+     "next": "Give it a proud name."
+    },
+    {
+     "see": "If you began to count or to grade:",
+     "means": "That is not the task.",
+     "next": "Go back to colors, smells and names."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "a pot of plain rice": "A pot of plain rice.",
+    "lentils and spinach; egg and kimchi; beans and salsa; peanut stew with greens": "Lentils and spinach.\nEgg and kimchi.\nBeans and salsa.\nPeanut stew with greens.",
+    "a stack of flatbreads": "A stack of flatbreads.",
+    "chickpeas and tomato; yogurt and cucumber; eggs and peppers": "Chickpeas and tomato.\nYogurt and cucumber.\nEggs and peppers.",
+    "a pan of cooked potatoes": "A pan of cooked potatoes.",
+    "herring and beet; cheese and leek; curry with peas": "Herring and beet.\nCheese and leek.\nCurry with peas.",
+    "a bowl of noodles": "A bowl of noodles.",
+    "tofu and bok choy; tomato and lentils; peanut sauce and carrots": "Tofu and bok choy.\nTomato and lentils.\nPeanut sauce and carrots."
+   }
+  },
+  "answer-kindly": {
+   "title": "Answer kindly",
+   "materials": "Paper and a pencil",
+   "setup": "Somebody says this.\n{who}",
+   "say": "Write what the words may do to the person who hears them.\nWrite an answer of one or two sentences, kind and clear.\nSay it aloud.\nOne idea:\n{idea}\nTo whom could you go if such words follow you around?",
+   "watch": [
+    {
+     "see": "If your answer grades the food back:",
+     "means": "Then it is still about good and bad.",
+     "next": "Say what people did or felt."
+    },
+    {
+     "see": "If you wrote a sentence about someone’s body:",
+     "means": "Bodies are not a topic for others.",
+     "next": "Turn it to what they enjoy."
+    },
+    {
+     "see": "If your answer is short and friendly:",
+     "means": "It can be used tomorrow.",
+     "next": "Practice it once more."
+    },
+    {
+     "see": "If the remark hurts you because you hear it often:",
+     "means": "That is not your fault.",
+     "next": "Tell a grown-up you trust."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "a friend: “I was bad today, I had fries.”": "A friend: “I was bad today, I had fries.”",
+    "you were not bad, you ate; was it fun? what are you doing later?": "You were not bad, you ate.\nWas it fun? What are you doing later?",
+    "an uncle: “Seconds? Really?”": "An uncle: “Seconds? Really?”",
+    "yes, I am still hungry; it tastes good": "Yes, I am still hungry.\nIt tastes good.",
+    "a classmate to another: “Free lunch? Cheap food.”": "A classmate to another: “Free lunch? Cheap food.”",
+    "it is lunch, and I am glad when everybody eats": "It is lunch, and I am glad when everybody eats.",
+    "a poster: “Clean eating starts today!”": "A poster: “Clean eating starts today!”",
+    "food is not dirty; what does the poster want to sell?": "Food is not dirty.\nWhat does the poster want to sell?"
+   }
+  }
+ },
+ "lines": {
+  "grp": "To which group does it belong? Tap one. Then tap the check mark.",
+  "grp.v": "Leaves, roots, stems and other plant parts that are not sweet fruit.",
+  "grp.f": "The sweet or sour, juicy part around seeds.",
+  "grp.g": "Grain seeds such as wheat, rice, corn, millet or buckwheat, and what is made of them.",
+  "grp.p": "Meat, fish, eggs, beans, nuts, seeds, tofu.",
+  "grp.m": "Milk, yogurt, cheese, and soy drink with calcium.",
+  "joi.i1": "What could join it cheaply? Tap one. Then tap the check mark.",
+  "joi.i1.why": "Rice stays; school meals, food banks and SNAP help many families.",
+  "joi.i2": "Which groups are in it? Tap one. Then tap the check mark.",
+  "joi.i2.why": "One bowl can hold several groups.",
+  "joi.i3": "What is it? Tap one. Then tap the check mark.",
+  "joi.i3.why": "Foods from several groups on one piece of bread.",
+  "joi.i4": "Is something wrong? Tap one. Then tap the check mark.",
+  "joi.i4.why": "Look at some days together.",
+  "joi.i5": "What is left out? Tap one. Then tap the check mark.",
+  "joi.i5.why": "Grains give energy and fiber; no whole group is bad.",
+  "joi.i6": "What is right? Tap one. Then tap the check mark.",
+  "joi.i6.why": "Cells and the brain need it too.",
+  "joi.i7": "Which two? Tap one. Then tap the check mark.",
+  "joi.i7.why": "They bring much protein and are plants with fiber.",
+  "joi.i8": "Which group in US lists? Tap one. Then tap the check mark.",
+  "joi.i8.why": "It is a starchy vegetable, though it often takes the place of bread.",
+  "joi.i9": "And in the kitchen lists? Tap one. Then tap the check mark.",
+  "joi.i9.why": "Groups follow how we eat a food, not only the plant.",
+  "joi.i10": "Which of the five groups? Tap one. Then tap the check mark.",
+  "joi.i10.why": "They are needed, but they are not one of the five.",
+  "joi.i11": "What could give calcium? Tap one. Then tap the check mark.",
+  "joi.i11.why": "A doctor can find out what hurts and what helps.",
+  "joi.i12": "Where does protein come from? Tap one. Then tap the check mark.",
+  "joi.i12.why": "Millions of families eat this way.",
+  "joi.i13": "What does that mean for the groups? Tap one. Then tap the check mark.",
+  "joi.i13.why": "Every group has many foods.",
+  "joi.i14": "What does it leave out? Tap one. Then tap the check mark.",
+  "joi.i14.why": "Groups fit into a stew or a taco as well.",
+  "joi.i15": "Why? Tap one. Then tap the check mark.",
+  "joi.i15.why": "The US used a plate from 2011 to 2025 and brought back a pyramid in 2026; the groups stay useful.",
+  "joi.i16": "What is calmer? Tap one. Then tap the check mark.",
+  "joi.i16.why": "No food has to be earned.",
+  "joi.i17": "What helps more? Tap one. Then tap the check mark.",
+  "joi.i17.why": "Liking takes time; if it is hard for long, a doctor can help.",
+  "joi.i18": "Which one counts as vegetables? Tap one. Then tap the check mark.",
+  "joi.i18.why": "Canned and frozen food keeps well and often costs less.",
+  "joi.i19": "What is a better sentence? Tap one. Then tap the check mark.",
+  "joi.i19.why": "They are a protein food with a long history.",
+  "joi.i20": "What do you do? Tap one. Then tap the check mark.",
+  "joi.i20.why": "This can be a sign of an eating disorder; early help works.",
+  "joi.i21": "What is right? Tap one. Then tap the check mark.",
+  "joi.i21.why": "Bodies need more in years of growth.",
+  "joi.i22": "How many of the five groups? Tap one. Then tap the check mark.",
+  "joi.i22.why": "Vegetables, grains, protein foods, milk foods; avocado counts as a vegetable in US lists.",
+  "joi.i23": "What can it not know? Tap one. Then tap the check mark.",
+  "joi.i23.why": "One color for a food says nothing about a whole week.",
+  "joi.i24": "What is hidden in the chili? Tap one. Then tap the check mark.",
+  "joi.i24.why": "Beans or meat, tomato and onion.",
+  "joi.i25": "Which groups are there? Tap one. Then tap the check mark.",
+  "joi.i25.why": "Rice is a grain, chicken a protein food and mango a fruit.",
+  "joi.i26": "What is a kind answer? Tap one. Then tap the check mark.",
+  "joi.i26.why": "Eating is not a matter of being good or bad. If such thoughts come often, a grown-up can help.",
+  "joi.i27": "What could bring fruit to the table? Tap one. Then tap the check mark.",
+  "joi.i27.why": "Frozen, canned and dried fruit belong to the group just like fresh fruit.",
+  "joi.i28": "Can you find the groups there? Tap one. Then tap the check mark.",
+  "joi.i28.why": "The groups are about what is eaten, not about plates.",
+  "joi.i29": "What do you do? Tap one. Then tap the check mark.",
+  "joi.i29.why": "Fear of food can be a sign of an eating disorder. It is nobody’s fault, and early help is worth it.",
+  "joi.i30": "What could join it for calcium? Tap one. Then tap the check mark.",
+  "joi.i30.why": "Several foods bring calcium. The label tells whether it was added."
+ }
+}

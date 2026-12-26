@@ -1,0 +1,830 @@
+{
+ "topic": "third-person-omniscient-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a third-person omniscient narrator stands outside the story, speaks of “he”, “she” and “they”, and can tell what goes on in every mind and in every place; omniscient means knowing everything",
+  "can": "such a narrator can look into several minds, jump to another place, look back or ahead, and comment",
+  "choice": "the narrator can know all and still tell only a part; holding back is a choice",
+  "irony": "when the reader knows something that a character does not, the school word is dramatic irony",
+  "sign": "it takes only one sentence that no character could say to show that the narrator knows more",
+  "notauthor": "the narrator who knows everything is a voice made by the author, not the author"
+ },
+ "can": {
+  "power": {
+   "claim": "recognize",
+   "does": "tells which power of the omniscient narrator a sentence uses"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "says what the reader knows and neither of two characters knows"
+  },
+  "rewrite": {
+   "claim": "transfer",
+   "does": "turns a limited passage into an omniscient one, and says what is won and what is lost"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a scene in which the reader knows more than all the characters"
+  }
+ },
+ "errors": {
+  "mind-for-jump": {
+   "looks": "takes a look into a mind for a jump in time or place, or the other way round",
+   "suggests": "one sentence may name a person and a place",
+   "next": "does it say what somebody thinks, or what nobody there could see?"
+  },
+  "comment-for-mind": {
+   "looks": "takes a judgment of the narrator for a thought of a character",
+   "suggests": "nobody is named as the one who thinks it",
+   "next": "who says this: a character, or the voice that tells?"
+  },
+  "mind-for-comment": {
+   "looks": "takes a thought of a character for the narrator’s own opinion",
+   "suggests": "it is told in the narrator’s words",
+   "next": "is somebody named who thinks or feels it?"
+  },
+  "jump-for-comment": {
+   "looks": "takes news from elsewhere for an opinion",
+   "suggests": "it is said by the narrator alone",
+   "next": "is it something that happens, or what somebody holds of it?"
+  },
+  "one-knows-it": {
+   "looks": "names something that one of the two does know",
+   "suggests": "half of the gap was seen",
+   "next": "go through the text for each of them: does this one know it?"
+  },
+  "not-told": {
+   "looks": "names something that the text does not tell",
+   "suggests": "it might be so in another story",
+   "next": "where does it stand?"
+  }
+ },
+ "jobs": [
+  "counterexample: an all-knowing narrator who holds something back, in the lesson and in quiz question 4",
+  "find the error: card one-mind-or-all, the sentence that nobody could know",
+  "new use: card one-mind-or-all, last step (films)"
+ ],
+ "left_out": {
+  "one mind only": "the page on third-person limited",
+  "naming the point of view of a whole passage": "the page on point of view"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+  "own passages"
+ ],
+ "lines": {
+  "power": "what does the all-knowing narrator do in this sentence?",
+  "power.w1": "Counting behind a smile happens in her mind.",
+  "power.m": "looks into somebody’s mind",
+  "power.w2": "It is a wish, and nobody else can see it.",
+  "power.w3": "We learn what five heads believe.",
+  "power.w4": "It tells what the horse feels about it.",
+  "power.w5": "The wish is not spoken; the narrator knows it.",
+  "power.w6": "We look into two heads, one after the other.",
+  "power.w7": "A memory is something within him.",
+  "power.w8": "That she does not dare is known only to her.",
+  "power.w9": "The narrator knows both thoughts, and that they are alike.",
+  "power.w10": "Regret is within him.",
+  "power.w11": "This is how the baby sees it.",
+  "power.w12": "The narrator is in two places at once.",
+  "power.j": "tells what happens elsewhere, or at another time",
+  "power.w13": "It is news from a place that they cannot see yet.",
+  "power.w14": "The narrator looks far ahead.",
+  "power.w15": "The guests cannot see what happens outside.",
+  "power.w16": "The one who is waiting cannot know this.",
+  "power.w17": "The narrator looks back to a time when nobody was there.",
+  "power.w18": "It tells what is still ahead.",
+  "power.w19": "It happens on the other side of the shut door.",
+  "power.w20": "The narrator can see both banks.",
+  "power.w21": "“Unseen by anyone”: only the narrator tells it.",
+  "power.w22": "This is the coin’s future.",
+  "power.w23": "No character thinks this; the voice that tells says it to us.",
+  "power.c": "gives an opinion or speaks to the reader",
+  "power.w24": "The narrator speaks to the reader.",
+  "power.w25": "“To put it kindly” is the narrator’s own judgment.",
+  "power.w26": "The narrator talks with the one who reads.",
+  "power.w27": "It is a general opinion, and it belongs to nobody in the story.",
+  "power.w28": "The praise comes from the narrator, with a wink.",
+  "power.w29": "This “I” is no character; it is the voice that tells.",
+  "power.w30": "The narrator pities him, in his own words.",
+  "power.w31": "The narrator speaks about the telling itself.",
+  "power.w32": "The narrator turns to the readers.",
+  "power.w33": "It is a joking judgment about the town, and nobody there makes it.",
+  "gap.i1": "what do you know that neither of the two knows?",
+  "gap.i1.why": "Both think that it is in the flour. The mouse took it while they slept.",
+  "gap.i2": "what do you know that neither of the two knows?",
+  "gap.i2.why": "Each suspects the other. Only the narrator tells where it came from.",
+  "gap.i3": "what do you know that neither of the two knows?",
+  "gap.i3.why": "Each knows her own tears, but not those of the other.",
+  "gap.i4": "what do you know that neither of the two knows?",
+  "gap.i4.why": "He wanted to be rid of it, and she wanted the frame. The older picture is known only to the narrator.",
+  "gap.i5": "what do you know that neither of the two knows?",
+  "gap.i5.why": "Neither thinks of the knife that draws the needle aside.",
+  "gap.i6": "what do you know that neither of the two knows?",
+  "gap.i6.why": "She thinks that the cat is outside, and he does not think of it. We know about the hat.",
+  "gap.i7": "what do you know that neither of the two knows?",
+  "gap.i7.why": "Each knows his own thought, not that the other had it, too.",
+  "gap.i8": "what do you know that neither of the two knows?",
+  "gap.i8.why": "He does not know about the kitten, and she does not know about him.",
+  "gap.i9": "what do you know that neither of the two knows?",
+  "gap.i9.why": "They hope and are afraid. Only the narrator tells where the cloud is going.",
+  "gap.i10": "what do you know that neither of the two knows?",
+  "gap.i10.why": "Both drive to the same house, so he is her husband and she is his wife. Each believes that the other one stayed at home.",
+  "gap.i11": "what do you know that neither of the two knows?",
+  "gap.i11.why": "He thinks that she forgot it, and she does not know that he helped.",
+  "gap.i12": "what do you know that neither of the two knows?",
+  "gap.i12.why": "Pim knows that he bought it, but neither knows where the old one is.",
+  "gap.i13": "what do you know that neither of the two knows?",
+  "gap.i13.why": "Each knows of the letters he or she sent, not of those that never came.",
+  "gap.i14": "what do you know that neither of the two knows?",
+  "gap.i14.why": "Each knows only what is in his or her own album. Together they would have both.",
+  "gap.i15": "what do you know that neither of the two knows?",
+  "gap.i15.why": "He knows where the ladder is, but not that she is up there. She knows that she is there, but not that it has gone.",
+  "gap.i16": "what do you know that neither of the two knows?",
+  "gap.i16.why": "He does not know that he was right, and she does not know that she had the wrong sheet.",
+  "gap.i17": "what do you know that neither of the two knows?",
+  "gap.i17.why": "He believes that it is empty, and she has seen neither him nor his flag.",
+  "gap.i18": "what do you know that neither of the two knows?",
+  "gap.i18.why": "Nell knows that they are not in her bag, but neither knows that both are without them.",
+  "gap.i19": "what do you know that neither of the two knows?",
+  "gap.i19.why": "The one believes that he played, the other that he heard it.",
+  "gap.i20": "what do you know that neither of the two knows?",
+  "gap.i20.why": "Each knows about one cake and one way. We see both.",
+  "gap.i21": "what do you know that neither of the two knows?",
+  "gap.i21.why": "He is mistaken, and Kim believes him. The narrator goes back farther than both.",
+  "gap.i22": "what do you know that neither of the two knows?",
+  "gap.i22.why": "Both take it for the real one.",
+  "gap.i23": "what do you know that neither of the two knows?",
+  "gap.i23.why": "Each knows only his or her own way of counting. The narrator tells both.",
+  "gap.i24": "what do you know that neither of the two knows?",
+  "gap.i24.why": "Each takes the other for an enemy. Only the narrator, and we, know about the office."
+ },
+ "tasks": [
+  {
+   "id": "which-power-is-used",
+   "can": "power",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "power",
+    "groups": {
+     "m": "looks into somebody’s mind",
+     "j": "tells what happens elsewhere, or at another time",
+     "c": "gives an opinion or speaks to the reader"
+    },
+    "items": [
+     {
+      "t": "Behind her smile the duchess was counting the spoons.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nobody saw how much the giant longed for a small chair.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Each of the five believed that one of the other four had locked the door.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The horse did not care for the new hat at all.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“How nice,” he said, and wished himself on the moon.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Lakshmi was sure that he had forgotten her birthday; he was sure that she had forgotten it herself.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The old man did not remember the war. He remembered the taste of the pears.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "She did not dare to ask, and went on stirring.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "For a moment both brothers thought of the same summer.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The thief regretted the first step, but not the second.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "To the baby the lamp was a second sun.",
+      "g": "m",
+      "e": {
+       "j": "mind-for-jump",
+       "c": "mind-for-comment"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "At that very hour, three streets away, somebody was digging up the box.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Ten miles ahead of them, the bridge had been closed since noon.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Forty years later a bus stop would stand on this spot.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "While the guests were singing, the cat walked over the wet cement outside.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The letter that he was waiting for lay in a ditch near Lyon.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Long before the first house was built, bears had slept in this hollow.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It was to be the last quiet evening for a long time.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "As the door fell shut, the key on the other side slid out of the lock.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "On the opposite bank a second group was unpacking the very same map.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Unseen by anyone, a small crack ran up the wall.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The coin would pass through nine more hands before it came back to her.",
+      "g": "j",
+      "e": {
+       "m": "mind-for-jump",
+       "c": "jump-for-comment"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is a strange thing with secrets: they weigh most in light bags.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Let us leave them to their soup, dear reader.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "He was, to put it kindly, not the best of all kings.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You will say that nobody is so foolish. Wait and see.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "There are people who should never be given a drum.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A finer soup than this one has never been spilled.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "I will not hide from you that this is a sad chapter.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Poor Edwin! He deserved a better hat, and a better friend.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Of the wedding there is nothing to tell that you could not guess.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Whoever has ever waited for a bus will understand her.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "It was the kind of town where even the pigeons are polite.",
+      "g": "c",
+      "e": {
+       "m": "comment-for-mind",
+       "j": "comment-for-mind"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-neither-of-them-knows",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rahel hid the ring in the flour, so that Ben would not find it before Sunday. Ben had seen her do it, and said nothing, so as not to spoil her joy. In the night a mouse carried the ring behind the stove.",
+      "a": "The ring is behind the stove.",
+      "no": {
+       "The ring was put into the flour.": "one-knows-it",
+       "The ring is not made of real gold.": "not-told"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Samir thought that Olga had written the note. Olga thought that it was from Samir. It had blown out of the window of the school next door.",
+      "a": "The note comes from the school.",
+      "no": {
+       "Samir believes that it is from her.": "one-knows-it",
+       "The note was meant for a teacher.": "not-told"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The two sisters parted at the station, and each was sure that the other was glad about it. On the train and on the platform, at the very same moment, both of them began to cry.",
+      "a": "The other one is crying as well.",
+      "no": {
+       "She herself is not glad to part.": "one-knows-it",
+       "They will meet again in the spring.": "not-told"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Mr. Tan sold the picture for ten dollars and was pleased to be rid of it. Ms. Roy bought it for ten dollars because of the frame. Under the paint, for two hundred years, another picture had been waiting.",
+      "a": "There is a second picture under the first.",
+      "no": {
+       "Ms. Roy only wanted to have the frame.": "one-knows-it",
+       "The frame is worth more than the picture.": "not-told"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The captain steered north, because the needle pointed north. The mate had put his knife down beside the compass and forgotten it. Neither of them gave it a thought. The iron pulled at the needle.",
+      "a": "The compass is showing the wrong way.",
+      "no": {
+       "The captain is steering by the compass.": "one-knows-it",
+       "The mate wants to turn the ship round.": "not-told"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Elena left the door open for the cat. Her father closed it because of the cold. The cat had been lying in his hat since noon.",
+      "a": "The cat is in the house already.",
+      "no": {
+       "The door had been left open for the cat.": "one-knows-it",
+       "The cat will have kittens in the night.": "not-told"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The two old rivals bowed to each other. “He has not aged at all,” thought the one. “He has not aged at all,” thought the other.",
+      "a": "Both of them had the same thought.",
+      "no": {
+       "The other one still looks young.": "one-knows-it",
+       "They had both dyed their hair.": "not-told"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ivo rang at number 7 and ran off. Mrs. Bell opened, saw nobody, and found the kitten that had been lost for a week sitting on the mat. He never learned what he had done. She blessed the wind.",
+      "a": "The boy’s prank brought the kitten home.",
+      "no": {
+       "Somebody rang the bell and ran away.": "one-knows-it",
+       "The kitten had been stolen by the boy.": "not-told"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Both villages prayed for rain, and each was afraid that the other might get it first. The cloud was on its way to the sea.",
+      "a": "It will not rain in either village.",
+      "no": {
+       "The other village needs the rain as well.": "one-knows-it",
+       "The villages have been at war for years.": "not-told"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "At the masked ball Dora danced all evening with a bear and thought of her husband at home. The bear thought of his wife at home. At midnight they left by two different doors, and drove to the same house.",
+      "a": "They have been dancing with their own husband and wife.",
+      "no": {
+       "The bear has a wife who stayed at home.": "one-knows-it",
+       "The bear is a better dancer than he used to be.": "not-told"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Aunt Min salted the soup. Then Uncle Hao salted the soup, because he knew that she always forgot. Then they called the children to the table.",
+      "a": "The soup has been salted twice.",
+      "no": {
+       "She often forgets to add the salt.": "one-knows-it",
+       "The children do not like soup.": "not-told"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I found it,” said Pim, and gave the watch to Mr. Gold. He had bought it at the market with his savings, because the old man was so sad. Mr. Gold thanked him. His own watch lay under the cushion of the armchair.",
+      "a": "The lost watch is in the armchair.",
+      "no": {
+       "Pim paid for the watch himself.": "one-knows-it",
+       "Mr. Gold saw Pim at the market.": "not-told"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The queen wrote three letters of peace, and the king wrote three as well. The six messengers met in the forest inn. There they played cards until the war had begun.",
+      "a": "Both sides had wanted peace.",
+      "no": {
+       "The queen had sent letters of peace.": "one-knows-it",
+       "The messengers were paid by an enemy.": "not-told"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "For years Greta and Hans lived in the same house, she on the second floor, he on the fifth. Both collected stamps. She was looking for the red one from 1902, and he was looking for the blue one. She had two of the blue ones. He had two of the red ones.",
+      "a": "They could trade with each other.",
+      "no": {
+       "She has a blue stamp to spare.": "one-knows-it",
+       "The blue stamp is worth more than the red.": "not-told"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ruben thought that the house was empty, and took the ladder to the barn. Up in the attic Alma turned a page of her book.",
+      "a": "Alma cannot get down from the attic.",
+      "no": {
+       "The ladder is lying in the barn.": "one-knows-it",
+       "Alma has moved the ladder herself.": "not-told"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The boy gave the right answer by mistake: he had misread the question. The teacher, who had mixed up the sheets, marked it wrong.",
+      "a": "The answer deserved a point.",
+      "no": {
+       "The answer was marked as wrong.": "one-knows-it",
+       "The boy had copied from a friend.": "not-told"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The explorer named the island after his king, and stuck a flag into the sand. On the other side of it a woman was calling her children in for supper.",
+      "a": "People have been living there all along.",
+      "no": {
+       "The island has got a new name.": "one-knows-it",
+       "The king is planning to visit the island.": "not-told"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Theo and Nell each thought that the other one had the tickets. They were already sitting in the bus. On the kitchen table lay the tickets, under the butter.",
+      "a": "The tickets are at home.",
+      "no": {
+       "The tickets are not in Nell’s bag.": "one-knows-it",
+       "The tickets are for the wrong day.": "not-told"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The conductor nodded to the triangle player, and the triangle player nodded back, proud of his perfect note. The triangle had fallen off its string during the first part. The conductor’s ears were no longer what they had been.",
+      "a": "Nobody could have heard the triangle.",
+      "no": {
+       "The conductor nodded to the player.": "one-knows-it",
+       "The audience complained afterward.": "not-told"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Yasmin baked a cake for the new neighbor, and the new neighbor baked one for her. Both set out at three. She took the stairs, and he took the elevator.",
+      "a": "They are just missing each other.",
+      "no": {
+       "There is a cake for the neighbor.": "one-knows-it",
+       "The two of them will get married.": "not-told"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“This tree is as old as I am,” said Grandfather. “It was planted when I was born.” Little Kim nodded. The tree had stood there when Grandfather’s grandfather was learning to walk.",
+      "a": "The tree is much older than he says.",
+      "no": {
+       "Grandfather believes it is his age.": "one-knows-it",
+       "The tree will be cut down next year.": "not-told"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The professor locked the famous letter in the safe. The student went on thinking about it all night. It was a copy, and a poor one. The real one was serving as a bookmark in the library.",
+      "a": "The famous letter is not real.",
+      "no": {
+       "The famous letter is in the safe.": "one-knows-it",
+       "The student is going to steal it.": "not-told"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Paolo buried the coins under the third apple tree. Lidia dug under the third apple tree and found nothing. He had counted from the gate, and she had counted from the house.",
+      "a": "They began to count from different ends.",
+      "no": {
+       "The coins are under an apple tree.": "one-knows-it",
+       "Somebody had stolen the coins in the night.": "not-told"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The two spies watched each other for a whole year. Each reported that the other one was very dangerous. Both of them worked for the same office.",
+      "a": "They are on the same side.",
+      "no": {
+       "The other one is a spy.": "one-knows-it",
+       "One of them is a double agent.": "not-told"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-mind-or-all",
+   "can": "rewrite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Farah waited in front of the door and wondered whether to ring. Inside, something fell. “They are quarreling,” she thought, and turned to go.",
+      "o": "inside they were hanging up a banner with her name, and the hammer had fallen",
+      "k": "before: we are worried with her. Now: we want to tell her to ring"
+     },
+     {
+      "t": "Dave put the best apple on top. The customer looked at it for a long time. “She does not trust me,” thought Dave.",
+      "o": "she was thinking of her father, who had sold apples as well",
+      "k": "before: a small riddle. Now: two people who miss each other"
+     },
+     {
+      "t": "The dog lay down in the middle of the path and would not move. Musa pulled at the leash. He was in a hurry.",
+      "o": "around the next bend a beehive had fallen from a tree, and the dog had smelled it",
+      "k": "before: a stubborn dog. Now: a clever one, and we hold our breath"
+     },
+     {
+      "t": "Ella saw that the seat next to the new boy was free. He put his bag on it. “All right, then not,” she thought.",
+      "o": "he had only wanted to wipe a wet spot from the seat before she came",
+      "k": "before: we are hurt with her. Now: we are sorry for both"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a passage that stays in one mind: {t}",
+   "ask": "rewrite it so that the narrator knows everything; one thing you could let us know: {o} | mark each sentence that nobody in the scene could say | what is won, and what is lost? one view: {k} | now let the narrator know it all, and tell us only at the very end; what changes? | write one sentence that is an opinion of the narrator’s own | think of a film: when does the camera show you something that the hero does not see?",
+   "watch": [
+    {
+     "see": "there is only one more head",
+     "means": "that can be enough",
+     "next": "add one thing that nobody there can see"
+    },
+    {
+     "see": "everything is told in the first line",
+     "means": "then nothing is left to wait for",
+     "next": "where would it be most exciting to learn it?"
+    },
+    {
+     "see": "the narrator explains everybody’s feelings one by one",
+     "means": "it soon reads like a list",
+     "next": "keep the two thoughts that clash"
+    },
+    {
+     "see": "“The first version was better”",
+     "means": "that can be so; both are good tools",
+     "next": "say what it could do that the second cannot"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "we-know-they-do-not",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "two people wait for each other, each at another exit",
+      "e": "both decide to go home at the same moment"
+     },
+     {
+      "s": "a family looks for the grandfather, who is asleep in the closet",
+      "e": "they lock up the house and go off to search the town"
+     },
+     {
+      "s": "a painter and his model each think that the other one wants to stop",
+      "e": "they go on until it is dark"
+     },
+     {
+      "s": "a treasure lies under the picnic blanket",
+      "e": "they complain about the bump in the ground"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the situation: {s} | a possible moment: {e}",
+   "ask": "tell it in ten sentences, as a narrator who knows everything | look into at least two minds | tell one thing that nobody there can see | at no point may the characters learn it; how do you end, all the same? | give the narrator a small opinion of his or her own, at one place only | a partner says at which sentence he or she wanted to call something out to them; alone: mark it yourself",
+   "watch": [
+    {
+     "see": "the characters find out in the end",
+     "means": "the easy way out",
+     "next": "stop one second before"
+    },
+    {
+     "see": "the reader finds out only at the end, too",
+     "means": "that makes a surprise; here we want to know it early",
+     "next": "move the secret into the third sentence"
+    },
+    {
+     "see": "the narrator sounds like one of them",
+     "means": "the voice may stand a little farther away",
+     "next": "begin one sentence with “Neither of them knew ...”"
+    },
+    {
+     "see": "it is funny and sad at once",
+     "means": "that happens often when we know more than they do",
+     "next": "leave it so"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

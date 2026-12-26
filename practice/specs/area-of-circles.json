@@ -1,0 +1,603 @@
+{
+ "topic": "area-of-circles",
+ "learner": "self",
+ "understand": {
+  "radius": "the area is pi times the radius times itself; the radius goes from the center to the edge",
+  "square": "a square with the radius as its side fits a little more than three times into the circle",
+  "grow": "twice the radius gives four times the area; the way around only doubles",
+  "about": "3.14 is an approximation of pi; an answer with the letter pi is exact"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the area from a drawing, keeps pi, and does not mix it up with the way around"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses 3.14 in stories, works backward, handles halves and rings, tests claims, finds slips"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "compares two circles by area and price and says why the width misleads"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "shows with squares and wedges where the rule comes from"
+  }
+ },
+ "errors": {
+  "doubles-instead-of-squaring": {
+   "looks": "doubles the radius where it has to be multiplied by itself",
+   "suggests": "the small 2 may look like “times 2”",
+   "next": "5² is 5 × 5, not 5 × 2"
+  },
+  "forgets-the-square": {
+   "looks": "multiplies pi by the radius only once",
+   "suggests": "may have skipped the small 2",
+   "next": "an area needs two lengths: the radius times the radius"
+  },
+  "squares-pi-too": {
+   "looks": "squares pi as well",
+   "suggests": "the small 2 belongs to r alone",
+   "next": "work out r × r first, then times pi"
+  },
+  "grows-by-the-same-factor": {
+   "looks": "lets the area grow by the same number as the radius",
+   "suggests": "true for the way around, not for the area",
+   "next": "draw a square with side 1 and one with side 2"
+  },
+  "forgets-to-take-half": {
+   "looks": "takes the whole circle",
+   "suggests": "the figure is only a part of a circle",
+   "next": "which part of the circle is there?"
+  },
+  "adds-the-whole-to-the-part": {
+   "looks": "adds where a part is cut away",
+   "suggests": "may not picture the hole",
+   "next": "shade what is left"
+  },
+  "subtracts-the-radii-first": {
+   "looks": "subtracts the radii and then squares",
+   "suggests": "5² − 3² is not 2²",
+   "next": "work out both areas first"
+  },
+  "mixes-length-and-area-units": {
+   "looks": "takes a unit of length for an area",
+   "suggests": "area counts squares",
+   "next": "square feet for the surface, feet for the way around"
+  },
+  "takes-an-estimate-for-the-value": {
+   "looks": "takes 3.14 for pi itself",
+   "suggests": "the digits of pi go on without end",
+   "next": "write π, or say “about”"
+  },
+  "stops-at-the-square-of-the-radius": {
+   "looks": "gives the radius times itself as the radius",
+   "suggests": "the last step is missing",
+   "next": "which number times itself gives it?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "area-or-way-around",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "circle",
+     "circumference"
+    ]
+   }
+  },
+  {
+   "id": "pizzas-ponds-and-rings",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "circ",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A round table is 2 meters across. Take 3.14 for pi.",
+      "a": "3.14 square meters",
+      "no": {
+       "12.56 square meters": "takes-the-diameter-for-the-radius",
+       "6.28 square meters": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A round pond has a radius of 10 meters. Take 3.14 for pi.",
+      "a": "314 square meters",
+      "no": {
+       "62.8 square meters": "mixes-up-area-and-circumference",
+       "78.5 square meters": "takes-the-radius-for-the-diameter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pizza is 12 inches across.",
+      "a": "36π",
+      "no": {
+       "144π": "takes-the-diameter-for-the-radius",
+       "12π": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "One pizza is 8 inches across, another is 16 inches across.",
+      "a": "4",
+      "no": {
+       "2": "grows-by-the-same-factor",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A small pizza is 10 inches across and costs 8 dollars. A large one is 14 inches across and costs 12 dollars.",
+      "a": "the large one",
+      "no": {
+       "the small one": "grows-by-the-same-factor",
+       "Both give the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The radius of a circle gets three times as long.",
+      "a": "It gets 9 times as large.",
+      "no": {
+       "It gets 3 times as large.": "grows-by-the-same-factor",
+       "It gets 6 times as large.": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The radius of a circle gets half as long.",
+      "a": "A fourth of it is left.",
+      "no": {
+       "Half of it is left.": "grows-by-the-same-factor",
+       "An eighth of it is left.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The area of a circle is 49π square feet.",
+      "a": "7 feet",
+      "no": {
+       "49 feet": "stops-at-the-square-of-the-radius",
+       "24.5 feet": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The area of a circle is 100π square centimeters.",
+      "a": "20 cm",
+      "no": {
+       "10 cm": "takes-the-radius-for-the-diameter",
+       "5 cm": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The distance around a circle is 12π inches.",
+      "a": "36π",
+      "no": {
+       "144π": "takes-the-diameter-for-the-radius",
+       "12π": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A window is a half circle, 4 feet across.",
+      "a": "2π",
+      "no": {
+       "4π": "forgets-to-take-half",
+       "8π": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A quarter circle has a radius of 6 cm.",
+      "a": "9π",
+      "no": {
+       "36π": "forgets-to-take-half",
+       "18π": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A round pool with a radius of 3 meters has a path around it. Pool and path together have a radius of 5 meters.",
+      "a": "16π",
+      "no": {
+       "4π": "subtracts-the-radii-first",
+       "34π": "adds-the-whole-to-the-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A round hole with a radius of 1 inch is cut from a round plate with a radius of 4 inches.",
+      "a": "15π",
+      "no": {
+       "9π": "subtracts-the-radii-first",
+       "3π": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A circle just fits into a square with sides of 10 cm. Take 3.14 for pi.",
+      "a": "21.5 square cm",
+      "no": {
+       "78.5 square cm": "stops-one-step-early",
+       "68.6 square cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Radius 5.\nLine 1: A = π × 5²\nLine 2: A = π × 10\nLine 3: A = 10π",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Diameter 6.\nLine 1: A = π × 6²\nLine 2: A = π × 36\nLine 3: A = 36π",
+      "a": "in line 1",
+      "no": {
+       "in line 2": "finds-the-slip-too-late",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Radius 3, with 3.14 for pi.\nLine 1: 3.14 × 3 = 9.42\nLine 2: 9.42² = 88.7364",
+      "a": "Pi was squared as well.",
+      "no": {
+       "The radius was doubled, not squared.": "doubles-instead-of-squaring",
+       "The diameter was used for the radius.": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A round rug has a radius of 5 feet. Nora: the area is 25π square feet exactly. Theo: it is 78.5 square feet exactly.",
+      "a": "only Nora",
+      "no": {
+       "only Theo": "takes-an-estimate-for-the-value",
+       "both of them": "takes-an-estimate-for-the-value"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "the one that is 16 across",
+      "no": {
+       "the one with radius 32": "doubles-instead-of-squaring",
+       "the one that is 8 across": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want to put grass seed on a round lawn and a fence around it.",
+      "a": "the seed",
+      "no": {
+       "the fence": "mixes-up-area-and-circumference",
+       "both of them": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You double the radius of a round garden.",
+      "a": "fence twice, grass four times as much",
+      "no": {
+       "both twice as much": "grows-by-the-same-factor",
+       "both four times as much": "grows-by-the-same-factor"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bag of seed is enough for a round lawn with a radius of 5 meters.",
+      "a": "9",
+      "no": {
+       "3": "grows-by-the-same-factor",
+       "6": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A sprinkler waters everything up to 4 meters away. Take 3.14 for pi.",
+      "a": "50.24 square meters",
+      "no": {
+       "25.12 square meters": "mixes-up-area-and-circumference",
+       "12.56 square meters": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A square has the radius of a circle as its side.",
+      "a": "a little more than 3",
+      "no": {
+       "exactly 3": "takes-an-estimate-for-the-value",
+       "exactly 4": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Four squares with side r make one large square around a circle with radius r.",
+      "a": "It is less than 4 × r².",
+      "no": {
+       "It is equal to 4 × r².": "does-not-test-the-claim",
+       "It is more than 4 × r².": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A circle and a square both have an area of 36 square inches.",
+      "a": "the square",
+      "no": {
+       "the circle": "mixes-up-area-and-circumference",
+       "Both are equal.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A semicircle has an area of 8π square feet.",
+      "a": "4 feet",
+      "no": {
+       "2 feet": "forgets-to-take-half",
+       "16 feet": "stops-at-the-square-of-the-radius"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sam wants to know the area. He measures once around a tree and gets 157 cm. He takes 3.14 for pi.",
+      "a": "the radius, 25 cm",
+      "no": {
+       "the area, 157 × 157": "mixes-up-area-and-circumference",
+       "the area, 3.14 × 157": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A circle has a radius of 2 inches. Eva: its area and its way around are both 4π, so they are equal.",
+      "a": "Square inches and inches cannot be equal.",
+      "no": {
+       "The area is really 2π.": "forgets-the-square",
+       "The way around is really 8π.": "takes-the-diameter-for-the-radius"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "squares-and-wedges",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a mug"
+     },
+     {
+      "x": "a roll of tape"
+     },
+     {
+      "x": "a small bowl"
+     },
+     {
+      "x": "a jar lid"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, scissors with round tips, something round to draw around, such as {x}",
+   "setup": "draw around the thing on squared paper; find the center by folding a cut-out copy twice; measure the radius in boxes",
+   "ask": "first guess: how many squares with the radius as side would cover the circle? | count the boxes inside; take two half boxes as one | work out radius × radius; divide your count by it: what do you get? (between 3 and 3.3 is good) | fold the cut-out circle into 8 wedges, cut them apart, lay them side by side, one point up, one point down | the shape is nearly a parallelogram: how high is it? how long is it? (the radius; half the way around) | write the area as height times length and say where pi comes in | what would change with 100 wedges?",
+   "watch": [
+    {
+     "see": "your number is below 1",
+     "means": "the diameter was used as the side of the square",
+     "next": "measure from the center to the edge"
+    },
+    {
+     "see": "your number is between 2 and 3",
+     "means": "boxes at the edge were left out",
+     "next": "count again: a box that is at least half inside counts as one"
+    },
+    {
+     "see": "the wedges make a wavy edge",
+     "means": "that is right with only 8 of them",
+     "next": "picture thinner wedges: the waves get flatter"
+    },
+    {
+     "see": "the length of the wedge shape is taken as the full way around",
+     "means": "half of the edge lies on top, half below",
+     "next": "color the edge of the circle before you cut"
+    }
+   ],
+   "safety": "a cold, empty and unbroken thing; scissors with round tips, cut while you sit at a table"
+  },
+  {
+   "id": "one-size-larger",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "flat breads",
+      "s": "6",
+      "l": "12",
+      "a": "3",
+      "b": "9",
+      "t": "9π and 36π: 4 times",
+      "r": "the large one: 4 times the bread for 3 times the money",
+      "e": "12 dollars"
+     },
+     {
+      "x": "pancakes",
+      "s": "4",
+      "l": "8",
+      "a": "2",
+      "b": "9",
+      "t": "4π and 16π: 4 times",
+      "r": "the small one: 4 times as much would cost 8 dollars, not 9",
+      "e": "8 dollars"
+     },
+     {
+      "x": "round cakes",
+      "s": "6",
+      "l": "9",
+      "a": "16",
+      "b": "30",
+      "t": "9π and 20.25π: 2.25 times",
+      "r": "the large one: 2.25 times the cake for less than 2 times the money",
+      "e": "36 dollars"
+     },
+     {
+      "x": "round cheese crackers, a giant one and a small one",
+      "s": "2",
+      "l": "6",
+      "a": "2",
+      "b": "20",
+      "t": "1π and 9π: 9 times",
+      "r": "the small one: 9 small ones cost 18 dollars, not 20",
+      "e": "18 dollars"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a calculator if you like",
+   "setup": "a made-up menu for {x}: small, {s} inches across, {a} dollars; large, {l} inches across, {b} dollars",
+   "ask": "guess first: which one is the better deal? | work out both areas and keep pi | how many times the small area is the large one? ({t}) | how many times the small price is the large price? | which one gives more for each dollar? ({r}) | at what price for the large one would both be equally good? ({e}) | explain in two sentences why the numbers across alone mislead people",
+   "watch": [
+    {
+     "see": "the inches were compared, not the areas",
+     "means": "a length grows once, an area in two directions",
+     "next": "square both radii first"
+    },
+    {
+     "see": "3.14 was put in and the numbers got long",
+     "means": "right, but pi is in both areas",
+     "next": "leave it out of the comparison: it cancels"
+    },
+    {
+     "see": "the answer is “it depends on how hungry you are”",
+     "means": "true for buying, and still a good question",
+     "next": "now answer only: how much do you get for each dollar?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh numbers with 3.14, half circles, rings, and finding the radius from the area": "no form for these; the list has them",
+  "area of any slice": "topic sector-area"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/area-of-a-circle"
+ ],
+ "lines": {
+  "circ.i1": "About how large is the top?",
+  "circ.i1.why": "The radius is 1 meter: 3.14 × 1 × 1.",
+  "circ.i2": "About how large is its surface?",
+  "circ.i2.why": "3.14 × 10 × 10 = 314.",
+  "circ.i3": "What is its exact area, in square inches?",
+  "circ.i3.why": "The radius is 6 inches, and 6 × 6 = 36.",
+  "circ.i4": "How many small ones have the same area as the large one?",
+  "circ.i4.why": "The radii are 4 and 8. The areas are 16π and 64π.",
+  "circ.i5": "Which one gives more pizza for each dollar?",
+  "circ.i5.why": "Areas: 25π and 49π. 25 ÷ 8 is about 3.1, 49 ÷ 12 is about 4.1.",
+  "circ.i6": "What happens to the area?",
+  "circ.i6.why": "3 times as long and 3 times as wide: 3 × 3.",
+  "circ.i7": "What happens to the area?",
+  "circ.i7.why": "Half times half is a fourth.",
+  "circ.i8": "How long is its radius?",
+  "circ.i8.why": "7 × 7 = 49.",
+  "circ.i9": "How far is it across?",
+  "circ.i9.why": "10 × 10 = 100, so the radius is 10. Across is twice as far.",
+  "circ.i10": "What is its area, in square inches?",
+  "circ.i10.why": "12π is pi times the diameter, so the diameter is 12 and the radius 6.",
+  "circ.i11": "What is its exact area, in square feet?",
+  "circ.i11.why": "The radius is 2: the full circle would be 4π. Half of it is 2π.",
+  "circ.i12": "What is its exact area, in square centimeters?",
+  "circ.i12.why": "The full circle would be 36π. A fourth of it is 9π.",
+  "circ.i13": "What is the exact area of the path, in square meters?",
+  "circ.i13.why": "25π − 9π = 16π.",
+  "circ.i14": "What is left, in square inches?",
+  "circ.i14.why": "16π − 1π = 15π.",
+  "circ.i15": "About how much of the square lies outside the circle?",
+  "circ.i15.why": "Square: 100. Circle: 3.14 × 5 × 5 = 78.5.",
+  "circ.i16": "Where is the first mistake?",
+  "circ.i16.why": "5² is 5 × 5 = 25, not 10.",
+  "circ.i17": "Where is the first mistake?",
+  "circ.i17.why": "The radius belongs into the rule. Half of 6 is 3, so A = 9π.",
+  "circ.i18": "What went wrong?",
+  "circ.i18.why": "Only the radius is squared: 3.14 × 9 = 28.26.",
+  "circ.i19": "Who may say “exactly”?",
+  "circ.i19.why": "78.5 comes from 3.14, and 3.14 is only close to pi.",
+  "circ.i20": "Which circle has the area 64π?",
+  "circ.i20.why": "8 × 8 = 64, so the radius is 8.",
+  "circ.i21": "Which one needs the area?",
+  "circ.i21.why": "Seed covers a surface. A fence follows a line.",
+  "circ.i22": "What happens to the fence and to the grass?",
+  "circ.i22.why": "A length doubles. A surface grows in two directions.",
+  "circ.i23": "How many bags do you need for a radius of 15 meters?",
+  "circ.i23.why": "Three times the radius, so 3 × 3 times the area.",
+  "circ.i24": "About how large is the wet circle?",
+  "circ.i24.why": "3.14 × 4 × 4.",
+  "circ.i25": "How many such squares have the same area as the circle?",
+  "circ.i25.why": "The rule says it: the area is pi times that square.",
+  "circ.i26": "What does that show about the area of the circle?",
+  "circ.i26.why": "The circle fits inside, and the corners stay empty.",
+  "circ.i27": "Which one has the longer way around?",
+  "circ.i27.why": "Square: 24 inches. Circle: about 21.3 inches.",
+  "circ.i28": "How long is its radius?",
+  "circ.i28.why": "The full circle has 16π, and 4 × 4 = 16.",
+  "circ.i29": "What must he find before he can work out the area?",
+  "circ.i29.why": "157 ÷ 3.14 = 50 cm across, so the radius is 25 cm.",
+  "circ.i30": "What is wrong?",
+  "circ.i30.why": "The numbers agree by chance. One counts squares, the other a length."
+ }
+}

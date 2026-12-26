@@ -1,0 +1,697 @@
+{
+ "topic": "depth-and-spatial-illusion-2d",
+ "learner": "self",
+ "understand": {
+  "layers": "a poster or a screen is built from flat layers; what covers lies on top; order passes on: A on B and B on C puts A above C",
+  "silent": "layers that do not meet and have no shadow say nothing about their order",
+  "shadow": "a drop shadow says that a layer floats: the farther it is shifted and the softer it is, the higher the layer seems; all shadows on one page should fall the same way",
+  "use": "depth on a page is a tool: it says what is on top, what waits below, what can be pressed or closed",
+  "price": "it costs attention: when everything floats, nothing stands out; many good pages are flat"
+ },
+ "can": {
+  "stack": {
+   "claim": "recognize",
+   "does": "works out the order of layers from what covers what"
+  },
+  "page": {
+   "claim": "explain",
+   "does": "explains what shadows and covers do on a page and repairs layouts"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a page from real layers and gives directions for it"
+  },
+  "flat": {
+   "claim": "explain",
+   "does": "argues for the flat and for the layered version of one page"
+  }
+ },
+ "errors": {
+  "follows-order-wrongly": {
+   "looks": "mixes up the order when three layers are named",
+   "suggests": "may keep only the last sentence in mind",
+   "next": "write the names in a column, the top one first"
+  },
+  "reads-order-where-there-is-none": {
+   "looks": "finds an order though the layers never meet",
+   "suggests": "may read size, color or place on the page as height",
+   "next": "ask: does one cover the other, or throw a shadow on it?"
+  },
+  "misses-a-known-order": {
+   "looks": "says that it cannot be known though it can",
+   "suggests": "may not join two sentences",
+   "next": "look for the layer that both sentences share"
+  },
+  "misreads-the-shadow": {
+   "looks": "reads the shadow the wrong way",
+   "suggests": "may think that darker or bigger always means nearer",
+   "next": "hold a card close over paper, then higher, and watch its shadow"
+  },
+  "more-depth-is-better": {
+   "looks": "adds depth to everything",
+   "suggests": "may take depth for quality",
+   "next": "count the things that should stand out: one? then only one may float"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-layer-lies-higher",
+   "can": "stack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stack",
+    "groups": {
+     "k": "the photo is higher",
+     "b": "the note is higher",
+     "u": "it cannot be known"
+    },
+    "items": [
+     {
+      "t": "The photo covers a corner of the note.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo covers the map. The map covers the note.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note disappears partly under the photo.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The map covers the note and is itself covered by the photo.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo throws a shadow on the note.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note lies under the ticket. The ticket lies under the photo.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "You must move the photo to read the whole note.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo covers the ticket, the ticket covers the map, the map covers the note.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "One corner of the note is hidden, and the photo is what hides it.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The ticket covers the note. The ticket is covered by the photo.",
+      "g": "k",
+      "e": {
+       "b": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note covers a corner of the photo.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note covers the map. The map covers the photo.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo is partly hidden behind the note.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note throws a shadow on the photo.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo lies under the ticket. The ticket lies under the note.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "To see the whole photo you must lift the note.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The map covers the photo and is itself covered by the note.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The note covers the ticket, the ticket covers the map, the map covers the photo.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "Only a strip of the photo shows; the note hides the rest.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The ticket is covered by the note. The ticket covers the photo.",
+      "g": "b",
+      "e": {
+       "k": "follows-order-wrongly",
+       "u": "misses-a-known-order"
+      }
+     },
+     {
+      "t": "The photo covers the map. The note covers the map too.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The photo is larger than the note. They do not meet.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The map covers the photo, and the map covers the note as well.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The photo lies left, the note lies right, with paper between them.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The photo is colored, the note is gray. They are side by side.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The photo stands higher on the page than the note. They do not touch.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The photo covers the ticket. The map covers the note.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The note has thick print, the photo has soft colors. A gap lies between them.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The photo touches the note edge to edge. Neither hides anything.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "t": "The photo covers the map. Nothing covers the note, and it covers nothing.",
+      "g": "u",
+      "e": {
+       "k": "reads-order-where-there-is-none",
+       "b": "reads-order-where-there-is-none"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shadows-windows-posters",
+   "can": "page",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "page",
+    "items": [
+     {
+      "id": "i1",
+      "a": "The second card floats higher.",
+      "no": {
+       "The first card floats higher.": "misreads-the-shadow",
+       "Both lie flat on the page.": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two cards lie side by side. The left card has its shadow on the right, the right card has its shadow on the left.",
+      "a": "No single light could make them.",
+      "no": {
+       "Cards should have no shadows.": "more-depth-is-better",
+       "The cards need much bigger shadows.": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "Deal with the window first.",
+      "no": {
+       "The page has been deleted.": "misreads-the-shadow",
+       "The window is only decoration.": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "when it lies half under a picture",
+      "no": {
+       "when it lies on top of a dim page": "follows-order-wrongly",
+       "when it is the only thing with a shadow": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "None of them stands out.",
+      "no": {
+       "All of them look important, one after another.": "more-depth-is-better",
+       "The page seems to have one layer less.": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "a map with a legend lying on it",
+      "no": {
+       "a long list of names in one column": "more-depth-is-better",
+       "a single photo on white": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "The ball seems to be in front of the letters.",
+      "no": {
+       "The title seems to be in front of the ball.": "follows-order-wrongly",
+       "The poster has got a vanishing point.": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a ring around the pole",
+      "no": {
+       "a ring that lies on the pole": "follows-order-wrongly",
+       "a ring that lies under the pole": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The photo covers the note. The note covers the map. The map covers the photo.",
+      "a": "They make a circle without a top.",
+      "no": {
+       "Three sheets can never overlap.": "follows-order-wrongly",
+       "One sheet must be larger.": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "low contrast",
+      "no": {
+       "large size": "misreads-the-shadow",
+       "a drop shadow": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "the one shown by covering",
+      "no": {
+       "the one shown by shadows": "misreads-the-shadow",
+       "none at all": "misses-a-known-order"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "The words must say it: a message has opened.",
+      "no": {
+       "The larger shadow is enough.": "misreads-the-shadow",
+       "They cannot use any page that has layers in it.": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Your poster is flat. Add shadows, then it will be good.”",
+      "a": "What should the shadow tell the reader?",
+      "no": {
+       "Right, flat posters always fail.": "more-depth-is-better",
+       "Right, and the larger the shadow the better.": "more-depth-is-better"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "a row that goes back, or icons of different size",
+      "no": {
+       "only a row that goes back": "reads-order-where-there-is-none",
+       "only icons lying on each other": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "each covers part of the next, and the spaces shrink",
+      "no": {
+       "each has another color, and the spaces get wider": "reads-order-where-there-is-none",
+       "each has a thick outline, and all are equal": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "three",
+      "no": {
+       "two": "follows-order-wrongly",
+       "four": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "Each moves up by one place.",
+      "no": {
+       "Each moves down by one place.": "follows-order-wrongly",
+       "They keep their places.": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "ring, star, card",
+      "no": {
+       "ring, card, star": "follows-order-wrongly",
+       "star, card, ring": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "bring the text to the front",
+      "no": {
+       "send the text to the back": "follows-order-wrongly",
+       "bring the field to the front": "follows-order-wrongly"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "flat paper, and a shown gap",
+      "no": {
+       "a real gap, and shown paper": "misreads-the-shadow",
+       "a real gap, and a real shadow": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "the cup",
+      "no": {
+       "nothing at all": "follows-order-wrongly",
+       "the place of the book": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "close to the page",
+      "no": {
+       "far above the page": "misreads-the-shadow",
+       "under the page": "misreads-the-shadow"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "It is not said.",
+      "no": {
+       "the larger one": "reads-order-where-there-is-none",
+       "the one on the left": "reads-order-where-there-is-none"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "on its right side",
+      "no": {
+       "on its left side, near the lamp": "misreads-the-shadow",
+       "all around it, equally wide": "misreads-the-shadow"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-screen",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a page of a library: list, picture of a book, a message on top"
+     },
+     {
+      "p": "a bus map with a legend and a warning"
+     },
+     {
+      "p": "a concert poster with a photo, a title and a price tag"
+     }
+    ]
+   },
+   "materials": "paper torn or folded into pieces | pencil | a table near a window",
+   "setup": "your page: {p}. make each part as its own piece of paper",
+   "ask": "lay the pieces in the order that a reader needs | write the order as a list, the top one first | write three sentences with “covers” from which a partner, or you tomorrow, can rebuild it | which two pieces never meet? what do your sentences say about them? | lift the most important piece a finger’s width: what does its shadow do? lift it higher | draw the page with that shadow; may a second piece have one too?",
+   "watch": [
+    {
+     "see": "the sentences leave two orders open",
+     "means": "two pieces have no chain between them",
+     "next": "add one sentence that joins them"
+    },
+    {
+     "see": "every piece gets a shadow",
+     "means": "then none stands out",
+     "next": "keep one and take away the rest"
+    },
+    {
+     "see": "the shadow does not change",
+     "means": "the light comes from all sides",
+     "next": "move closer to the window"
+    },
+    {
+     "see": "an important word is covered",
+     "means": "order and place work together",
+     "next": "move the piece or change the order"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-the-depth-away",
+   "can": "flat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a sign for an exit"
+     },
+     {
+      "p": "an invitation to a school fair"
+     },
+     {
+      "p": "the home screen of a phone"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "the job: {p}",
+   "ask": "sketch it with layers: covers, one shadow, something pale behind | sketch it flat: no cover, no shadow, only place and size | under each write who can use it faster, and when: in bad light, printed in gray, read aloud | write the strongest reason for the version you like less | choose one for the job; the reason must be about the job, not about fashion",
+   "watch": [
+    {
+     "see": "the reason is: it looks modern",
+     "means": "that is taste",
+     "next": "ask: what can a reader do with it that was hard before?"
+    },
+    {
+     "see": "the flat one has no order left",
+     "means": "order also comes from size and place",
+     "next": "make the first thing larger or put it on top of the page"
+    },
+    {
+     "see": "the layered one hides words",
+     "means": "covering costs room",
+     "next": "cover only empty parts"
+    },
+    {
+     "see": "both are equally good",
+     "means": "that can be so",
+     "next": "name one reader for whom they differ"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "near and far in a landscape": "spatial-recession-and-perspective-intro",
+  "several cues and other traditions": "depth-and-spatial-illusion",
+  "finding a figure at all": "figure-ground pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception",
+  "https://m2.material.io/design/environment/elevation.html (page did not show its text; rule about shadows from memory)"
+ ],
+ "lines": {
+  "stack": "all layers are flat sheets, and each lies at one height. how do the photo and the note lie?",
+  "stack.k": "the chain of covers leads from the photo down to the note",
+  "stack.b": "the chain of covers leads from the note down to the photo",
+  "stack.u": "no chain of covers or shadows joins the two",
+  "stack.w1": "both lie above the map; which of the two is higher is not said",
+  "stack.w2": "both lie below the map; their own order is not said",
+  "stack.w3": "two chains that never join",
+  "page.i1": "a card on a screen gets a small, sharp shadow. a second card gets a wide, soft one, shifted farther. what do viewers tend to read?",
+  "page.i1.why": "a sheet close to the page has a tight shadow; as it rises, the shadow moves away and gets softer",
+  "page.i2": "what is wrong with this page?",
+  "page.i2.why": "the first shadow needs a light at the far left, the second one a light at the far right",
+  "page.i3": "a small window opens over a page, and the page behind turns dim. what does this tell the user?",
+  "page.i3.why": "the dim page is still there, underneath, and waits",
+  "page.i4": "in which case may the close button be hard to find?",
+  "page.i4.why": "what is covered cannot be seen or pressed as a whole",
+  "page.i5": "a school page has 24 cards, and all of them have large shadows. what is the likely effect?",
+  "page.i5.why": "a mark that everything carries marks nothing",
+  "page.i6": "which of these pages needs an order of layers most?",
+  "page.i6.why": "the legend covers a part of the map, so it must be clear what lies on top",
+  "page.i7": "a ball on a poster hides part of the title. everybody can still read the title. what has the designer gained?",
+  "page.i7.why": "what covers looks nearer; the letters stay readable, because only a small part is hidden",
+  "page.i8": "a ring passes in front of a pole on its left side and behind it on its right side. what does a viewer see?",
+  "page.i8.why": "two covers in opposite order say that the ring goes around, so here it is not one flat layer",
+  "page.i9": "why can the sentences below not be true of flat sheets that each lie at one height?",
+  "page.i9.why": "the photo would have to be above the map and below it; bent sheets can do it, like the flaps of a box",
+  "page.i10": "a page puts pale gray pictures behind black text. which clue pushes the pictures back?",
+  "page.i10.why": "pale things with little contrast look farther, as in haze",
+  "page.i11": "the same page is printed in black and white, and all shadows are lost. which order can still be read?",
+  "page.i11.why": "what covers still covers; clues that do not hang on one trick are safer",
+  "page.i12": "a user cannot see the screen and has it read aloud. a message lies on top of the page. how can this user know?",
+  "page.i12.why": "depth that is only drawn does not reach everybody; words or a change of focus must carry it",
+  "page.i13": "what is the fair reply?",
+  "page.i13.why": "a shadow is useful if it says something, such as: this can be lifted",
+  "page.i14": "icons get smaller from left to right in one row, at one height, with equal spaces. what may a viewer read?",
+  "page.i14.why": "size alone leaves both readings open; nothing is covered",
+  "page.i15": "A row of icons gets smaller from left to right. Which pair of clues would make the row go back more clearly?",
+  "page.i15.why": "covering gives the order, and shrinking spaces fit things that go away",
+  "page.i16": "a price tag lies on a photo. the photo lies on a colored field. how many layers are there?",
+  "page.i16.why": "field, photo, tag, from the bottom to the top",
+  "page.i17": "in a drawing program you choose “send to back” for the top one of five layers. what happens to the other four?",
+  "page.i17.why": "the first place becomes free, and the sent layer takes the last one",
+  "page.i18": "order from top to bottom: star, ring, card. you bring the ring to the front. what is the new order?",
+  "page.i18.why": "only the ring moves; star and card keep their order",
+  "page.i19": "order from top to bottom: photo, text, field. the text cannot be read. which step helps?",
+  "page.i19.why": "the photo covers the text; on top the text is free",
+  "page.i20": "a paper cutout is glued flat on a poster, but it has a painted shadow. what is real and what is shown?",
+  "page.i20.why": "the shadow is paint, so the height is only told to the eye",
+  "page.i21": "order from top to bottom: cup, book, cloth. the book is taken away. what lies on top of the cloth now?",
+  "page.i21.why": "the order of the others stays: the cup was above the book, and so it is above the cloth",
+  "page.i22": "a drawn note has a tight, dark shadow right at its edge. how high does it seem to lie?",
+  "page.i22.why": "the closer a sheet is, the tighter its shadow",
+  "page.i23": "two photos lie side by side with a gap between them, no shadows. which one is on top?",
+  "page.i23.why": "neither covers the other, and no shadow helps",
+  "page.i24": "a sheet lies on a table under a lamp that hangs on the left. it is lifted a little. where does its shadow show?",
+  "page.i24.why": "light comes from the left, so the sheet keeps it from the table on the right"
+ }
+}

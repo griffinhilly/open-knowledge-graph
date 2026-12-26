@@ -1,0 +1,894 @@
+{
+ "topic": "subsets-and-supersets-intro",
+ "learner": "self",
+ "understand": {
+  "every": "A ⊆ B says that every element of A is also in B; one missing element breaks it",
+  "element": "∈ stands between a thing and a set, ⊆ between two sets: 3 ∈ {1, 2, 3} and {3} ⊆ {1, 2, 3}",
+  "itself": "every set is a subset of itself; a proper subset leaves at least one element out",
+  "empty": "the empty set ∅ is a subset of every set, because it has no element that could be missing",
+  "super": "B ⊇ A says the same from the other side: B is a superset of A"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "tells true statements about ⊆ and ∈ from false ones"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts subsets, tests claims, reads “all ... are ...” as a subset, finds slips"
+  },
+  "list": {
+   "claim": "produce",
+   "does": "lists all subsets of a small set and explains the number"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws sets inside one another and says what each region holds"
+  }
+ },
+ "errors": {
+  "takes-the-element-for-a-set": {
+   "looks": "mixes up an element and the set that holds it",
+   "suggests": "3 is a number, {3} is a set with one element",
+   "next": "is there a pair of braces around it?"
+  },
+  "turns-the-inclusion-around": {
+   "looks": "takes the superset for the subset",
+   "suggests": "⊆ opens toward the larger set",
+   "next": "which set must have all the elements of the other one?"
+  },
+  "one-common-element-is-enough": {
+   "looks": "goes by one element they share",
+   "suggests": "every element of the first set must be in the second",
+   "next": "go through the first set, one by one"
+  },
+  "leaves-out-the-set-itself": {
+   "looks": "says that a set is no subset of itself",
+   "suggests": "subset allows equal sets, proper subset does not",
+   "next": "is any element missing?"
+  },
+  "leaves-out-the-empty-set": {
+   "looks": "says that the empty set is no subset",
+   "suggests": "nothing in it can be missing from the other set",
+   "next": "which element of ∅ is not in the set?"
+  },
+  "goes-by-the-size": {
+   "looks": "compares only how many elements there are",
+   "suggests": "a smaller set can hold something else",
+   "next": "are its elements in the other set?"
+  },
+  "goes-by-the-order": {
+   "looks": "takes the order or repeats in the list for important",
+   "suggests": "a set only says what is in it",
+   "next": "is anything in one and not in the other?"
+  },
+  "counts-the-elements-only": {
+   "looks": "gives the number of elements",
+   "suggests": "the subsets were asked",
+   "next": "write them down, beginning with ∅"
+  },
+  "finds-a-gap-that-is-not-there": {
+   "looks": "says that an element is missing",
+   "suggests": "may have gone too fast through the list",
+   "next": "name the element that is missing"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by the signs on the page",
+   "suggests": "commas separate elements",
+   "next": "how many elements does each set have?"
+  },
+  "counts-the-set-itself": {
+   "looks": "counts the set itself as a proper subset",
+   "suggests": "proper means: not equal",
+   "next": "which one of the list is the whole set?"
+  },
+  "adds-instead-of-doubling": {
+   "looks": "adds 1 or 2",
+   "suggests": "each old subset gives two new ones",
+   "next": "write the 4 subsets of {a, b}, then add c to each"
+  },
+  "goes-both-ways-without-reason": {
+   "looks": "takes the two sets as equal",
+   "suggests": "one way is told, the other is not",
+   "next": "is every one of the second kind also of the first?"
+  },
+  "finds-no-conclusion": {
+   "looks": "says that nothing follows",
+   "suggests": "one direction does work",
+   "next": "could x be in A without being in B?"
+  },
+  "leaves-out-the-difference": {
+   "looks": "takes the whole set",
+   "suggests": "proper asks for a set that is not equal",
+   "next": "what does A leave out?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every case",
+   "next": "try a case that looks quite different"
+  }
+ },
+ "tasks": [
+  {
+   "id": "true-or-false-with-signs",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "ask": "sub",
+    "groups": {
+     "t": "true",
+     "f": "false"
+    },
+    "items": [
+     {
+      "t": "{1, 2} ⊆ {1, 2, 3}",
+      "g": "t",
+      "e": {
+       "f": "finds-a-gap-that-is-not-there"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "{4} ⊆ {2, 4, 6}",
+      "g": "t",
+      "e": {
+       "f": "takes-the-element-for-a-set"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "4 ∈ {2, 4, 6}",
+      "g": "t",
+      "e": {
+       "f": "takes-the-element-for-a-set"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "{5, 7} ⊆ {5, 7}",
+      "g": "t",
+      "e": {
+       "f": "leaves-out-the-set-itself"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "∅ ⊆ {1, 2}",
+      "g": "t",
+      "e": {
+       "f": "leaves-out-the-empty-set"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "∅ ⊆ ∅",
+      "g": "t",
+      "e": {
+       "f": "leaves-out-the-empty-set"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "{3, 1, 2} ⊆ {1, 2, 3}",
+      "g": "t",
+      "e": {
+       "f": "goes-by-the-order"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "{1, 2, 3, 4} ⊇ {2, 4}",
+      "g": "t",
+      "e": {
+       "f": "turns-the-inclusion-around"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "{a, e} ⊆ {a, e, i, o, u}",
+      "g": "t",
+      "e": {
+       "f": "finds-a-gap-that-is-not-there"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "{10, 20} ⊆ the set of even numbers",
+      "g": "t",
+      "e": {
+       "f": "finds-a-gap-that-is-not-there"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "the set of squares ⊆ the set of rectangles",
+      "g": "t",
+      "e": {
+       "f": "turns-the-inclusion-around"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "9 ∈ the set of odd numbers",
+      "g": "t",
+      "e": {
+       "f": "finds-a-gap-that-is-not-there"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "{2, 4} is a proper subset of {2, 4, 6}",
+      "g": "t",
+      "e": {
+       "f": "finds-a-gap-that-is-not-there"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "the set of whole numbers over 10 ⊆ the set of whole numbers over 5",
+      "g": "t",
+      "e": {
+       "f": "turns-the-inclusion-around"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "{6, 6, 8} ⊆ {6, 8}",
+      "g": "t",
+      "e": {
+       "f": "goes-by-the-order"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "{1, 5} ⊆ {1, 2, 3}",
+      "g": "f",
+      "e": {
+       "t": "one-common-element-is-enough"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "3 ⊆ {1, 2, 3}",
+      "g": "f",
+      "e": {
+       "t": "takes-the-element-for-a-set"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "{2} ∈ {1, 2, 3}",
+      "g": "f",
+      "e": {
+       "t": "takes-the-element-for-a-set"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "{1, 2, 3, 4} ⊆ {2, 4}",
+      "g": "f",
+      "e": {
+       "t": "turns-the-inclusion-around"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "{7} ⊆ {1, 2, 3, 4, 5}",
+      "g": "f",
+      "e": {
+       "t": "goes-by-the-size"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "{5, 7} is a proper subset of {5, 7}",
+      "g": "f",
+      "e": {
+       "t": "leaves-out-the-set-itself"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "∅ ∈ {1, 2}",
+      "g": "f",
+      "e": {
+       "t": "takes-the-element-for-a-set"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "0 ∈ ∅",
+      "g": "f",
+      "e": {
+       "t": "takes-the-element-for-a-set"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "the set of rectangles ⊆ the set of squares",
+      "g": "f",
+      "e": {
+       "t": "turns-the-inclusion-around"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "{2, 3, 4} ⊆ the set of even numbers",
+      "g": "f",
+      "e": {
+       "t": "one-common-element-is-enough"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "{a, b} ⊇ {a, b, c}",
+      "g": "f",
+      "e": {
+       "t": "turns-the-inclusion-around"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "the set of birds ⊆ the set of animals that can fly",
+      "g": "f",
+      "e": {
+       "t": "one-common-element-is-enough"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "{1, 2} ⊆ {12}",
+      "g": "f",
+      "e": {
+       "t": "goes-by-the-look"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "{0} ⊆ ∅",
+      "g": "f",
+      "e": {
+       "t": "takes-the-element-for-a-set"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "the set of whole numbers over 5 ⊆ the set of whole numbers over 10",
+      "g": "f",
+      "e": {
+       "t": "turns-the-inclusion-around"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "claims-about-sets",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sets",
+    "items": [
+     {
+      "id": "i1",
+      "show": "{1, 2} ⊆ {1, 2, x} and {1, 2, x} ⊆ {1, 2, 5}",
+      "a": "5",
+      "no": {
+       "3": "does-not-test-the-claim",
+       "any number": "one-common-element-is-enough"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "{red, blue}",
+      "a": "4",
+      "no": {
+       "2": "counts-the-elements-only",
+       "3": "leaves-out-the-empty-set"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "{a, b, c}",
+      "a": "8",
+      "no": {
+       "3": "counts-the-elements-only",
+       "6": "leaves-out-the-set-itself"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "{a, b, c}",
+      "a": "7",
+      "no": {
+       "8": "counts-the-set-itself",
+       "3": "counts-the-elements-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A set has 8 subsets. You add one new element to the set.",
+      "a": "16",
+      "no": {
+       "9": "adds-instead-of-doubling",
+       "10": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "All roses are flowers.",
+      "a": "the set of roses ⊆ the set of flowers",
+      "no": {
+       "the set of flowers ⊆ the set of roses": "turns-the-inclusion-around",
+       "the set of roses = the set of flowers": "goes-both-ways-without-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Some birds can swim.",
+      "a": "No, every bird would have to swim.",
+      "no": {
+       "Yes, there are birds in both sets.": "one-common-element-is-enough",
+       "Yes, a penguin shows it.": "takes-one-example-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A ⊆ B and B ⊆ C",
+      "a": "A ⊆ C",
+      "no": {
+       "C ⊆ A": "turns-the-inclusion-around",
+       "A = C": "goes-both-ways-without-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A ⊆ B and B ⊆ A",
+      "a": "A = B",
+      "no": {
+       "A = ∅": "may-be-guessing",
+       "It cannot happen.": "leaves-out-the-set-itself"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A ⊆ B, and x is not in B.",
+      "a": "x is not in A.",
+      "no": {
+       "x is in A.": "turns-the-inclusion-around",
+       "Nothing follows about A.": "finds-no-conclusion"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A ⊆ B, and x is in B.",
+      "a": "You cannot tell if x is in A.",
+      "no": {
+       "x is in A.": "turns-the-inclusion-around",
+       "x is not in A.": "leaves-out-the-set-itself"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lea: A has fewer elements than B, so A ⊆ B.",
+      "a": "A = {9}, B = {1, 2}",
+      "no": {
+       "A = {1}, B = {1, 2}": "does-not-test-the-claim",
+       "A = {1, 2}, B = {9}": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sam: every set has a proper subset.",
+      "a": "∅",
+      "no": {
+       "{1}": "leaves-out-the-empty-set",
+       "{1, 2}": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Kay: ∅ ⊆ A is false, because there is nothing in ∅.",
+      "a": "Then nothing in it can be missing from A.",
+      "no": {
+       "Then A must be empty too.": "may-be-guessing",
+       "Right, a subset needs an element.": "leaves-out-the-empty-set"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A = {2, 4, 6, 8}",
+      "a": "the even numbers from 1 to 10",
+      "no": {
+       "the even numbers from 3 to 10": "one-common-element-is-enough",
+       "{2, 4}": "turns-the-inclusion-around"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Line 1: 3 is in {1, 2, 3}\nLine 2: so 3 ⊆ {1, 2, 3}\nLine 3: so {3} has one element",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The subsets of {1, 2}, by Tom: {1}, {2}, {1, 2}",
+      "a": "∅",
+      "no": {
+       "{2, 1}": "goes-by-the-order",
+       "{0}": "takes-the-element-for-a-set"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "X = multiples of 6, Y = multiples of 3",
+      "a": "X ⊆ Y",
+      "no": {
+       "Y ⊆ X": "turns-the-inclusion-around",
+       "neither one": "finds-a-gap-that-is-not-there"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "X = multiples of 4, Y = multiples of 6",
+      "a": "neither one is a subset of the other",
+      "no": {
+       "X ⊆ Y": "one-common-element-is-enough",
+       "Y ⊆ X": "one-common-element-is-enough"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "All members of the chess club are in the 7th grade.",
+      "a": "Someone in the 6th grade is not in the club.",
+      "no": {
+       "Every 7th grader is in the club.": "turns-the-inclusion-around",
+       "Some 7th graders are not in the club.": "leaves-out-the-set-itself"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You choose any toppings from cheese, corn and olives, or none at all.",
+      "a": "8",
+      "no": {
+       "3": "counts-the-elements-only",
+       "7": "leaves-out-the-empty-set"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A set has exactly 1 subset.",
+      "a": "∅",
+      "no": {
+       "{1}": "leaves-out-the-empty-set",
+       "{∅, 1}": "takes-the-element-for-a-set"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "{1, 2, 3} ⊆ A",
+      "a": "{1, 2}",
+      "no": {
+       "{1, 2, 3}": "leaves-out-the-set-itself",
+       "{0, 1, 2, 3, 4}": "turns-the-inclusion-around"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A is a proper subset of {1, 2, 3} and holds 1 and 3.",
+      "a": "{1, 3}",
+      "no": {
+       "{1, 2, 3}": "leaves-out-the-difference",
+       "{3}": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "{a, b, c}",
+      "a": "4",
+      "no": {
+       "3": "leaves-out-the-set-itself",
+       "8": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Mo: if A is not a subset of B, then B is a subset of A.",
+      "a": "A = {1, 2}, B = {2, 3}",
+      "no": {
+       "A = {1, 2}, B = {1}": "does-not-test-the-claim",
+       "A = {1}, B = {1, 2}": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A has 5 elements, and A ⊆ B.",
+      "a": "It has 5 elements or more.",
+      "no": {
+       "It has more than 5 elements.": "leaves-out-the-set-itself",
+       "It has 5 elements or fewer.": "turns-the-inclusion-around"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "{1, 2} ⊆ A and A ⊆ {1, 2, 3, 4}",
+      "a": "4",
+      "no": {
+       "2": "leaves-out-the-set-itself",
+       "3": "leaves-out-the-set-itself"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ida: of two sets with 3 elements each, neither is a subset of the other.",
+      "a": "{1, 2, 3} and {3, 2, 1}",
+      "no": {
+       "{1, 2, 3} and {1, 2, 4}": "does-not-test-the-claim",
+       "{1, 2, 3} and {4, 5, 6}": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Line 1: every square is a rectangle\nLine 2: so the set of squares ⊆ the set of rectangles\nLine 3: so every rectangle is a square",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "every-choice",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a cap, a scarf, a bag",
+      "f": "gloves",
+      "h": "each old choice stays as it is or takes the gloves along: 8 + 8 = 16"
+     },
+     {
+      "t": "cheese, corn, olives",
+      "f": "onions",
+      "h": "each old choice stays as it is or takes the onions along: 8 + 8 = 16"
+     },
+     {
+      "t": "red, green, blue",
+      "f": "yellow",
+      "h": "each old choice stays as it is or takes yellow along: 8 + 8 = 16"
+     },
+     {
+      "t": "drum, flute, guitar",
+      "f": "piano",
+      "h": "each old choice stays as it is or takes the piano along: 8 + 8 = 16"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "three things: {t}; you may take any of them, all of them or none",
+   "ask": "write every possible choice as a set in braces; keep a plan: none, one, two, three | how many are there? (8) | which one is ∅ and which one is the whole set? are both subsets? | now a fourth thing comes in: {f}; do not start again: how can you use your list? ({h}) | how many subsets has a set with 5 elements? (32) | explain to somebody why the number doubles each time",
+   "watch": [
+    {
+     "see": "∅ or the whole set is missing",
+     "means": "“none” and “all” do not feel like a choice",
+     "next": "is taking nothing allowed?"
+    },
+    {
+     "see": "the same set stands there twice in another order",
+     "means": "a set has no order",
+     "next": "cross out what has the same elements"
+    },
+    {
+     "see": "the reason is only “2 times 2 times 2”",
+     "means": "right, now say what the 2 stands for",
+     "next": "each thing: taken or not taken"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-inside-the-other",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "squares",
+      "b": "rectangles",
+      "c": "four-sided figures",
+      "o": "squares ⊆ rectangles ⊆ four-sided figures",
+      "e": "a square, a long rectangle, a kite",
+      "f": "a long rectangle is not a square"
+     },
+     {
+      "a": "multiples of 12",
+      "b": "multiples of 6",
+      "c": "multiples of 3",
+      "o": "multiples of 12 ⊆ multiples of 6 ⊆ multiples of 3",
+      "e": "24, 18, 15",
+      "f": "18 is not a multiple of 12"
+     },
+     {
+      "a": "cats",
+      "b": "mammals",
+      "c": "animals",
+      "o": "cats ⊆ mammals ⊆ animals",
+      "e": "a cat, a horse, a trout",
+      "f": "a horse is not a cat"
+     },
+     {
+      "a": "whole numbers over 100",
+      "b": "whole numbers over 10",
+      "c": "whole numbers over 1",
+      "o": "over 100 ⊆ over 10 ⊆ over 1",
+      "e": "150, 50, 5",
+      "f": "50 is not over 100"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "three sets: {a}; {b}; {c}",
+   "ask": "which set lies inside which? write it with ⊆ ({o}) | draw it as three closed curves, one inside the other | put one example in each region: {e} | is there a region that must stay empty? | read your drawing aloud in sentences with “every”; then turn one around and show with an example that it is false ({f}) | find three sets of your own that lie inside one another",
+   "watch": [
+    {
+     "see": "the curves lie side by side or cross",
+     "means": "the drawing says there is something in one and not in the other",
+     "next": "name such a thing; if there is none, move the curve inside"
+    },
+    {
+     "see": "“over 100” is drawn outside, because 100 is larger",
+     "means": "the harder condition is met by fewer numbers",
+     "next": "is 150 over 10 too?"
+    },
+    {
+     "see": "the example for the middle region fits the inner one as well",
+     "means": "then it belongs farther in",
+     "next": "what is a rectangle but no square?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "true or false with fresh sets": "no form; the sorting list has 30 fixed ones",
+  "the sign ⊂": "some books use it for proper subsets, others for any subset; not scored"
+ },
+ "sources": [
+  "https://web.stanford.edu/class/archive/cs/cs103/cs103.1176/notes/Guide%20to%20Elements%20and%20Subsets.pdf"
+ ],
+ "lines": {
+  "sub": "Is the statement true or false?",
+  "sub.r1": "1 and 2 are both in the second set.",
+  "sub.r2": "The only element of {4} is 4, and 4 is in the second set.",
+  "sub.r3": "The number 4 is one of the elements.",
+  "sub.r4": "No element is missing. A set is a subset of itself.",
+  "sub.r5": "∅ has no element that could be missing.",
+  "sub.r6": "Every set is a subset of itself, the empty one too.",
+  "sub.r7": "Both sets have the same elements. The order means nothing.",
+  "sub.r8": "The first set holds 2 and 4, so it is a superset.",
+  "sub.r9": "a and e are both in the second set.",
+  "sub.r10": "10 and 20 are both even.",
+  "sub.r11": "Every square has four right angles, so it is a rectangle.",
+  "sub.r12": "9 is odd, so it is an element.",
+  "sub.r13": "2 and 4 are there, and 6 is one more.",
+  "sub.r14": "Whatever is over 10 is also over 5.",
+  "sub.r15": "Writing 6 twice adds nothing. Both sets have 6 and 8.",
+  "sub.r16": "5 is missing in the second set.",
+  "sub.r17": "3 is an element. Write 3 ∈ {1, 2, 3} or {3} ⊆ {1, 2, 3}.",
+  "sub.r18": "The elements are 1, 2 and 3. The set {2} is not one of them.",
+  "sub.r19": "1 and 3 are missing in the second set.",
+  "sub.r20": "{7} is small, but 7 is not in the second set.",
+  "sub.r21": "Both sets are equal. A proper subset must leave something out.",
+  "sub.r22": "The elements are 1 and 2. ∅ is a subset, not an element, of this set.",
+  "sub.r23": "The empty set has no elements, not even zero.",
+  "sub.r24": "A long, narrow rectangle is not a square.",
+  "sub.r25": "3 is odd.",
+  "sub.r26": "c is missing in the first set.",
+  "sub.r27": "A penguin is a bird and cannot fly.",
+  "sub.r28": "The second set has one element, the number 12.",
+  "sub.r29": "{0} has the element 0, and ∅ has none.",
+  "sub.r30": "7 is over 5, but not over 10.",
+  "sets.i1": "Which number can x be, other than 1 or 2?",
+  "sets.i1.why": "x must be in {1, 2, 5}.",
+  "sets.i2": "How many subsets does it have?",
+  "sets.i2.why": "∅, {red}, {blue} and {red, blue}.",
+  "sets.i3": "How many subsets does it have?",
+  "sets.i3.why": "1 with no element, 3 with one, 3 with two, 1 with all.",
+  "sets.i4": "How many proper subsets does it have?",
+  "sets.i4.why": "All 8 but the set itself.",
+  "sets.i5": "How many subsets are there now?",
+  "sets.i5.why": "Each old subset can stay as it is or take the new element along.",
+  "sets.i6": "Which one says the same with sets?",
+  "sets.i6.why": "Every rose is in the set of flowers. There are other flowers too.",
+  "sets.i7": "Does it follow that the set of birds is a subset of the set of swimmers?",
+  "sets.i7.why": "“Some” is too little for ⊆.",
+  "sets.i8": "What follows?",
+  "sets.i8.why": "Whatever is in A is in B, and so it is in C.",
+  "sets.i9": "What follows?",
+  "sets.i9.why": "Neither set has an element that the other one lacks.",
+  "sets.i10": "What follows?",
+  "sets.i10.why": "If x were in A, it would have to be in B.",
+  "sets.i11": "What follows about A?",
+  "sets.i11.why": "B may hold more than A, but it need not.",
+  "sets.i12": "Which pair shows that she is wrong?",
+  "sets.i12.why": "A is smaller, but 9 is not in B.",
+  "sets.i13": "Which set shows that he is wrong?",
+  "sets.i13.why": "∅ has only one subset, itself. {1} has the proper subset ∅.",
+  "sets.i14": "What is the best answer?",
+  "sets.i14.why": "To break ⊆ you need an element of ∅ that is not in A. There is none.",
+  "sets.i15": "Which set is a superset of A?",
+  "sets.i15.why": "A superset must hold 2, 4, 6 and 8. The second one lacks 2.",
+  "sets.i16": "Where is the first mistake?",
+  "sets.i16.why": "Write {3} ⊆ {1, 2, 3} or 3 ∈ {1, 2, 3}.",
+  "sets.i17": "What is missing?",
+  "sets.i17.why": "{2, 1} is the same set as {1, 2}.",
+  "sets.i18": "What is true?",
+  "sets.i18.why": "Every multiple of 6 is a multiple of 3. But 9 is not a multiple of 6.",
+  "sets.i19": "What is true?",
+  "sets.i19.why": "12 is in both, but 4 is only in X and 6 only in Y.",
+  "sets.i20": "Which one is certain?",
+  "sets.i20.why": "The club is a subset of the 7th grade. It may even be the whole grade.",
+  "sets.i21": "How many different pizzas can you order?",
+  "sets.i21.why": "Each choice is a subset of the three toppings, and the plain pizza is ∅.",
+  "sets.i22": "Which set is it?",
+  "sets.i22.why": "Its only subset is itself. A set with one element already has two.",
+  "sets.i23": "Which one can A not be?",
+  "sets.i23.why": "3 is missing there.",
+  "sets.i24": "Which set is A?",
+  "sets.i24.why": "It must leave something out, and only 2 can be left out.",
+  "sets.i25": "How many of its subsets have a as an element?",
+  "sets.i25.why": "They are {a}, {a, b}, {a, c} and {a, b, c}.",
+  "sets.i26": "Which pair shows that he is wrong?",
+  "sets.i26.why": "The number 1 is missing in B, and 3 is missing in A. So neither is a subset.",
+  "sets.i27": "What do you know about B?",
+  "sets.i27.why": "All 5 are in B too. B can be equal to A or hold more.",
+  "sets.i28": "How many different sets can A be?",
+  "sets.i28.why": "Only 3 and 4 are free, and each is in or out: 2 × 2 = 4.",
+  "sets.i29": "Which pair shows that she is wrong?",
+  "sets.i29.why": "Both have the same elements, so each is a subset of the other.",
+  "sets.i30": "Where is the first mistake?",
+  "sets.i30.why": "The sign ⊆ tells one direction only. A long, narrow rectangle is not a square."
+ }
+}

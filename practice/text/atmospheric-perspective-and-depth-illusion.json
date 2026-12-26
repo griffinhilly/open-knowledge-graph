@@ -1,0 +1,198 @@
+{
+ "title": "What the air does to far things",
+ "intro": "You are learning why far things look paler, and by how much. Then you can tell the work of the air from other causes.",
+ "errors": {
+  "takes-away-the-same-amount": {
+   "means": "Equal steps may feel natural to you.",
+   "next": "Halve what is left, not what was there at first."
+  },
+  "turns-the-effect-round": {
+   "means": "Light and near may seem to you to belong together.",
+   "next": "Remember: more air, less contrast."
+  },
+  "takes-pale-for-blurred": {
+   "means": "Pale and blurred both go with far, so you may mix them.",
+   "next": "Cover the color and ask whether the edge is still sharp."
+  },
+  "makes-far-always-blue": {
+   "means": "Blue hills are the best-known case, so you may expect blue.",
+   "next": "Ask what color the air has today."
+  },
+  "stops-one-stage-early": {
+   "means": "You may have counted the start as a stage.",
+   "next": "Count the stretches of air, not the numbers."
+  },
+  "goes-one-stage-too-far": {
+   "means": "You may have added a stage that is not there.",
+   "next": "Point to each stretch of air and halve once for it."
+  },
+  "forgets-the-air": {
+   "means": "Air cannot be seen in a room, so you may leave it out.",
+   "next": "Ask what lies between."
+  },
+  "blames-the-eye": {
+   "means": "Small and pale come together with distance, so you may blame your eye.",
+   "next": "Ask whether it would look the same without air."
+  },
+  "says-air": {
+   "means": "Far things show several effects at once.",
+   "next": "Ask whether it would happen on the Moon as well."
+  },
+  "says-other": {
+   "means": "The veil is easy to miss.",
+   "next": "Ask whether a long stretch of air, dust or fog lies between."
+  }
+ },
+ "tasks": {
+  "how-much-is-left": {
+   "title": "How much is left?",
+   "about": "This checks that you can predict how much contrast is left and which way a color drifts."
+  },
+  "is-it-the-air": {
+   "title": "Is it the air?",
+   "about": "This checks that you can tell an effect of air from other causes."
+  },
+  "halve-it": {
+   "title": "Halve it",
+   "materials": "paper, pencil, ruler",
+   "setup": "Draw a strip with {k}. The sky is bare paper.",
+   "say": "Shade the first patch as dark as you can and call its contrast 80. Make the second half as strong, 40, then 20 and 10. Guess first by eye, then compare each pair: does each step look “half as strong”? Make a second strip where you take away 20 each time: 80, 60, 40, 20. Nearly close your eyes. Which strip looks like air, and which like stairs? Write below which jump is the largest in each.",
+   "watch": [
+    {
+     "see": "If the last ones are all too dark:",
+     "means": "It is hard to press lightly.",
+     "next": "Hold the pencil at its end."
+    },
+    {
+     "see": "If both strips look alike:",
+     "means": "The first jump was too small.",
+     "next": "Make patch 2 of the first strip clearly lighter."
+    },
+    {
+     "see": "If the lines round the ridges are as strong as the first:",
+     "means": "Outlines have no air in them.",
+     "next": "Leave the lines out."
+    }
+   ]
+  },
+  "a-strip-against-the-view": {
+   "title": "A strip against the view",
+   "materials": "a strip of paper with five gray patches, numbered 1 (light) to 5 (dark); {v}; a sheet with a hole as wide as a pencil",
+   "setup": "Find dark things at three or more distances in {v}.",
+   "say": "Look through the hole at the nearest one. Which patch is it like? Write the number. Do the same for those farther away, with a guess at the distance, or near, middle, far. Does the number fall? Are the first jumps larger than the last? What does a light thing do, near and far? Write what the air is like: clean, misty, foggy or dusty. Another day, or with another photo, compare.",
+   "watch": [
+    {
+     "see": "If a far thing is darker than a near one:",
+     "means": "It may be darker itself, or in shadow.",
+     "next": "Choose things of one kind, such as trees."
+    },
+    {
+     "see": "If there is no change at all:",
+     "means": "The air is clean, or the way is too short.",
+     "next": "Note it, because that is a result."
+    },
+    {
+     "see": "If the patch looks different each time:",
+     "means": "The light on your strip changes.",
+     "next": "Hold it in the same light."
+    }
+   ],
+   "safety": "Keep the Sun behind you or at your side, and never look at it. Stay behind the window or the railing."
+  }
+ },
+ "lines": {
+  "left.i1": "How much is left at 400 m? Tap one. Then tap the check mark.",
+  "left.i1.why": "400 m holds two halvings of 200 m each: 80, 40, 20.",
+  "left.i2": "What contrast remains at 1.5 km? Tap one. Then tap the check mark.",
+  "left.i2.why": "With three halvings, one for every 500 m, you get 96, 48, 24, 12.",
+  "left.i3": "At 30 km, how much contrast do you still have? Tap one. Then tap the check mark.",
+  "left.i3.why": "Each 30 km halves what is left, so it runs 80, 40.",
+  "left.i4": "Halve your way to 1.6 km. What remains? Tap one. Then tap the check mark.",
+  "left.i4.why": "Count the stretches of 800 m: two halvings. The row is 64, 32, 16.",
+  "left.i5": "It is now 300 m away. How much contrast is left? Tap one. Then tap the check mark.",
+  "left.i5.why": "Halve once per 100 m: 80, 40, 20, 10.",
+  "left.i6": "How much is left at 80 km? Tap one. Then tap the check mark.",
+  "left.i6.why": "80 km holds two halvings of 40 km each: 96, 48, 24.",
+  "left.i7": "What contrast remains at 900 m? Tap one. Then tap the check mark.",
+  "left.i7.why": "With three halvings, one for every 300 m, you get 64, 32, 16, 8.",
+  "left.i8": "At 1.2 km, how much contrast do you still have? Tap one. Then tap the check mark.",
+  "left.i8.why": "Each 600 m halves what is left, so it runs 48, 24, 12.",
+  "left.i9": "Halve your way to 100 km. What remains? Tap one. Then tap the check mark.",
+  "left.i9.why": "Count the stretches of 25 km: four halvings. The row is 64, 32, 16, 8, 4.",
+  "left.i10": "It is now 50 m away. How much contrast is left? Tap one. Then tap the check mark.",
+  "left.i10.why": "Halve once per 50 m: 96, 48.",
+  "left.i11": "Which one looks paler? Tap one. Then tap the check mark.",
+  "left.i11.why": "More air lies in between, and it adds light on the way.",
+  "left.i12": "Toward what does its color drift with distance? Tap one. Then tap the check mark.",
+  "left.i12.why": "In the end it can no longer be told from the air behind it.",
+  "left.i13": "What often happens to the white of the snow? Tap one. Then tap the check mark.",
+  "left.i13.why": "Light things lose light on the way, and blue is scattered out first. So far white does not turn blue the way far dark does.",
+  "left.i14": "What tint may the far ridges take on? Tap one. Then tap the check mark.",
+  "left.i14.why": "The air between carries the light of that sky.",
+  "left.i15": "How could you check? Tap one. Then tap the check mark.",
+  "left.i15.why": "Close up the trees are green. The blue comes from the air between.",
+  "left.i16": "What does this do to a far, dark forest? Tap one. Then tap the check mark.",
+  "left.i16.why": "The dark forest sends little light, so you see the light of the air in front of it.",
+  "left.i17": "What color does fog give to far things? Tap one. Then tap the check mark.",
+  "left.i17.why": "Without a favorite color the veil has the color of the light that falls on it.",
+  "left.i18": "What do people often believe then? Tap one. Then tap the check mark.",
+  "left.i18.why": "We are used to pale far mountains. Without the haze, one clue for distance is missing.",
+  "left.i19": "How may a driver misjudge it? Tap one. Then tap the check mark.",
+  "left.i19.why": "Pale means far on clear days. In fog it can be near, and that is why the wrong guess is risky.",
+  "left.i20": "How much paler does the air make the far one? Tap one. Then tap the check mark.",
+  "left.i20.why": "Forty centimeters of clean air do nothing that shows. A painter who makes it paler does so as a device.",
+  "left.i21": "What does it look like? Tap one. Then tap the check mark.",
+  "left.i21.why": "No air, no veil. The astronauts did find distances hard to judge.",
+  "left.i22": "Who is right about a hazy day? Tap one. Then tap the check mark.",
+  "left.i22.why": "Pale and blurred are two different things.",
+  "left.i23": "What does this tell you? Tap one. Then tap the check mark.",
+  "left.i23.why": "If the glass were the cause, wiping would have helped.",
+  "left.i24": "What changed most likely? Tap one. Then tap the check mark.",
+  "left.i24.why": "Morning mist goes, and the way is as long as before.",
+  "left.i25": "What color can far things take on? Tap one. Then tap the check mark.",
+  "left.i25.why": "The veil has the color of what is in the air and of the light on it.",
+  "left.i26": "What does it mean, roughly? Tap one. Then tap the check mark.",
+  "left.i26.why": "At that distance only about 2 to 5 percent of the contrast is left.",
+  "left.i27": "When is nothing at all left? Tap one. Then tap the check mark.",
+  "left.i27.why": "Below about 2 percent the eye finds no edge.",
+  "left.i28": "Which plan follows the halving? Tap one. Then tap the check mark.",
+  "left.i28.why": "Halving 80 takes 40 away, halving 10 takes only 5.",
+  "left.i29": "Why? Tap one. Then tap the check mark.",
+  "left.i29.why": "Far off little contrast is left, so its share is small.",
+  "left.i30": "For whom is the air in front of the wood brighter? Tap one. Then tap the check mark.",
+  "left.i30.why": "The veil is light from the air over the whole way, not from the place where you stand.",
+  "air": "Does the air between cause this, or something else? Tap one. Then tap the check mark.",
+  "air.a": "The air between causes it.",
+  "air.o": "Something else causes it.",
+  "air.w1": "Light from the air in between lies over it.",
+  "air.w2": "Drops send the light in all directions.",
+  "air.w3": "Only the air has changed.",
+  "air.w4": "The dust colors the veil.",
+  "air.w5": "More air lies before each one.",
+  "air.w6": "You look through kilometers of air.",
+  "air.w7": "Drops send some of the light to you.",
+  "air.w8": "The air adds light to the black.",
+  "air.w9": "Drops near the beam scatter it.",
+  "air.w10": "The air carries the light of that sky.",
+  "air.w11": "There you look through much more air.",
+  "air.w12": "The island is there both times.",
+  "air.w13": "On the way blue light is scattered out first.",
+  "air.w14": "From the hill, haze lies between.",
+  "air.w15": "The way through the air makes the difference.",
+  "air.w16": "That is due to the angle at which you see it; it would be so without air.",
+  "air.w17": "One solid thing stands in front of the other.",
+  "air.w18": "The camera moved.",
+  "air.w19": "It is turned away from the Sun.",
+  "air.w20": "That follows from size and distance.",
+  "air.w21": "It would be white close up as well.",
+  "air.w22": "They are too small for the eye at that distance.",
+  "air.w23": "The lens is set to the face.",
+  "air.w24": "There is too little light to see hues.",
+  "air.w25": "The cloud’s shadow falls on it.",
+  "air.w26": "Sunlight has bleached the ink.",
+  "air.w27": "A half meter of clean air shows no effect.",
+  "air.w28": "Light changes direction between water and air at the surface.",
+  "air.w29": "There is no air; the angle does it.",
+  "air.w30": "The plants have changed."
+ }
+}

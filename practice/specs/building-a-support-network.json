@@ -59,6 +59,11 @@
    "looks": "turns to an office or an emergency line for an everyday thing",
    "suggests": "means well",
    "next": "ask: who near this person could do it today?"
+  },
+  "takes-soon-for-now": {
+   "looks": "calls an emergency line for something that needs a trained person soon",
+   "suggests": "may feel that heavy always means this minute",
+   "next": "ask whether somebody is in danger right now; if yes, or if you are not sure, call"
   }
  },
  "tasks": [
@@ -434,7 +439,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -442,7 +447,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       },
       "w": "w1"
      },
@@ -451,7 +456,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -459,7 +464,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -467,7 +472,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       },
       "w": "w2"
      },
@@ -476,7 +481,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -484,7 +489,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -492,7 +497,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -500,7 +505,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {
@@ -508,7 +513,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       },
       "w": "w3"
      },
@@ -517,7 +522,7 @@
       "g": "t",
       "e": {
        "k": "leaves-it-to-friends",
-       "n": "calls-too-high"
+       "n": "takes-soon-for-now"
       }
      },
      {

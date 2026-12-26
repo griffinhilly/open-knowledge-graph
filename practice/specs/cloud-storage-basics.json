@@ -308,7 +308,7 @@
       "show": "Everybody with the link may change the story. Somebody erases a page.",
       "a": "all who open the story",
       "no": {
-       "only the one who erased it": "every-copy-follows",
+       "only the one who erased it": "link-is-a-copy",
        "nobody, since the first version always stays on top": "another-guess"
       }
      },
@@ -335,7 +335,7 @@
       "show": "Phone and laptop are set so that this folder always matches. You erase ten photos on the phone.",
       "a": "they go from the laptop as well",
       "no": {
-       "they stay, the laptop is another machine": "every-copy-follows",
+       "they stay, the laptop is another machine": "it-is-inside-the-device",
        "they come back to the phone the next day": "another-guess"
       }
      },

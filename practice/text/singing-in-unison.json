@@ -25,6 +25,10 @@
   "wrong-group": {
    "means": "The groups may not be clear to your child yet.",
    "next": "Do two together and say the reason aloud each time."
+  },
+  "many-voices-are-harmony": {
+   "means": "Several voices take part, so your child may call it harmony.",
+   "next": "Ask, \"Do they sing at the same time? Are the notes different?\""
   }
  },
  "tasks": {

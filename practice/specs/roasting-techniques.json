@@ -65,6 +65,11 @@
    "looks": "repeats that searing seals the juice in",
    "suggests": "it is told everywhere",
    "next": "listen: the hiss in the pan is juice leaving"
+  },
+  "rests-what-is-done": {
+   "looks": "rests food that has no resting rule",
+   "suggests": "may know the 3-minute rest from whole cuts of beef, pork or lamb. This food is done at its number",
+   "next": "compare with the list of numbers"
   }
  },
  "tasks": [
@@ -90,7 +95,7 @@
       "t": "a whole chicken, in the thigh: 165°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r1"
@@ -99,7 +104,7 @@
       "t": "a turkey breast: 167°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r2"
@@ -108,7 +113,7 @@
       "t": "meatballs of ground chicken: 166°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r3"
@@ -117,7 +122,7 @@
       "t": "duck legs: 170°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r4"
@@ -126,7 +131,7 @@
       "t": "a meatloaf of ground beef: 161°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r5"
@@ -135,7 +140,7 @@
       "t": "patties of ground pork: 163°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r6"
@@ -144,7 +149,7 @@
       "t": "a side of salmon: 146°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r7"
@@ -153,7 +158,7 @@
       "t": "a baked trout: 148°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r8"
@@ -162,7 +167,7 @@
       "t": "a frittata, a baked omelet, with spinach: 162°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r9"
@@ -171,7 +176,7 @@
       "t": "leftover lasagna, warmed up: 168°F",
       "g": "s",
       "e": {
-       "r": "back-in-for-nothing",
+       "r": "rests-what-is-done",
        "n": "back-in-for-nothing"
       },
       "w": "r10"

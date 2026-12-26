@@ -1,0 +1,148 @@
+{
+ "title": "Motion, rhythm and flow",
+ "intro": "You are learning how a still picture shows motion, and how a visual beat follows a rule.",
+ "errors": {
+  "mixes-rhythm-and-motion": {
+   "means": "Many books call both of them movement.",
+   "next": "Ask: does something come back, and does something move?"
+  },
+  "keeps-the-last-gap": {
+   "means": "You may have looked at the last step only.",
+   "next": "Write the gaps as numbers and look at the steps between them."
+  },
+  "adds-instead-of-times": {
+   "means": "The first two steps often fit both adding and multiplying.",
+   "next": "Test your rule on the third step."
+  },
+  "misses-the-turn": {
+   "means": "You may have lost count of which one comes next.",
+   "next": "Write A and B under the row."
+  },
+  "sees-a-break-too-soon": {
+   "means": "Two things do not make a rule yet.",
+   "next": "Ask which rule the reader knew by then."
+  }
+ },
+ "tasks": {
+  "find-the-rule-of-the-beat": {
+   "title": "Find the rule of the beat",
+   "about": "This checks that you can find a rhythm’s rule and its break."
+  },
+  "moving-or-repeating": {
+   "title": "Moving or repeating?",
+   "about": "This checks that you can tell shown motion from rhythm."
+  },
+  "beat-then-break": {
+   "title": "Beat, then break",
+   "materials": "pencil, paper and ruler; for a row to feel, glue or paper clips",
+   "setup": "Gaps in centimeters: {r}.\nKind: {k}.",
+   "say": "Draw a row of short strokes with these gaps, using a ruler. Clap it: the longer the gap, the longer you wait. Make a second row and change one gap so that a listener notices.\nA partner hears the row, or feels it with a finger on glue strokes or paper clips, and says where it breaks. Alone, record your clapping and listen tomorrow. Write what could stand at the break on a poster.",
+   "watch": [
+    {
+     "see": "If your break is at the first or second gap:",
+     "means": "Nobody can know the rule by then.",
+     "next": "Move it to the fourth gap or later."
+    },
+    {
+     "see": "If your change is one tenth of a gap:",
+     "means": "It passes for a mistake or is missed.",
+     "next": "Make it at least half as large again."
+    },
+    {
+     "see": "If your claps and strokes do not match:",
+     "means": "You may have counted the wait after a stroke as the stroke.",
+     "next": "Say the numbers aloud: one, one-two, one-two-three."
+    }
+   ]
+  },
+  "still-but-moving": {
+   "title": "Still, but moving",
+   "materials": "pencil and paper",
+   "setup": "Scene: {x}.",
+   "say": "Draw the scene three times, small and simple. First, catch a moment that cannot last. Second, draw the way behind it, with strokes or a smear. Third, draw the same thing several times, one step farther each time.\nWhich drawing shows best where it came from, and which shows where it goes? Write a caption that gives the same news to somebody who cannot see it.",
+   "watch": [
+    {
+     "see": "If your first drawing looks as if the thing stood still:",
+     "means": "That pose can be held.",
+     "next": "Lift it off the ground or tip it over."
+    },
+    {
+     "see": "If your third drawing looks like a crowd:",
+     "means": "The steps are far apart or equally dark.",
+     "next": "Let them overlap and make the last one darkest."
+    },
+    {
+     "see": "If your caption says only “it moves”:",
+     "means": "Where from, where to and how fast are missing.",
+     "next": "Add a few words for each."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rule.i1": "How wide is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i1.why": "Each gap is 2 inches wider than the one before.",
+  "rule.i2": "How wide is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i2.why": "Each gap is 3 inches wider than the one before.",
+  "rule.i3": "How wide is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i3.why": "Each gap is 3 inches narrower than the one before.",
+  "rule.i4": "How wide is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i4.why": "Each gap is 5 inches narrower than the one before.",
+  "rule.i5": "How large is the next one? Tap one. Then tap the check mark.",
+  "rule.i5.why": "Each circle is twice the size of the one before.",
+  "rule.i6": "How large is the next one? Tap one. Then tap the check mark.",
+  "rule.i6.why": "Each circle is three times the size of the one before.",
+  "rule.i7": "How large is the next one? Tap one. Then tap the check mark.",
+  "rule.i7.why": "Each circle is half the size of the one before.",
+  "rule.i8": "How large is the next one? Tap one. Then tap the check mark.",
+  "rule.i8.why": "Each circle is twice the size of the one before.",
+  "rule.i9": "What is number 9? Tap one. Then tap the check mark.",
+  "rule.i9.why": "The odd numbers are sun, the even ones moon; 9 is odd.",
+  "rule.i10": "What is number 12? Tap one. Then tap the check mark.",
+  "rule.i10.why": "The odd numbers are stripe, the even ones dot; 12 is even.",
+  "rule.i11": "What is number 15? Tap one. Then tap the check mark.",
+  "rule.i11.why": "The odd numbers are leaf, the even ones bud; 15 is odd.",
+  "rule.i12": "What is number 10? Tap one. Then tap the check mark.",
+  "rule.i12.why": "The odd numbers are fish, the even ones shell; 10 is even.",
+  "rule.i13": "What color is tile 20? Tap one. Then tap the check mark.",
+  "rule.i13.why": "Every third tile is blue: 3, 6, ... 18, 21. Tile 20 is not one of them.",
+  "rule.i14": "What is window 22? Tap one. Then tap the check mark.",
+  "rule.i14.why": "Tall ones are 1, 4, 7, ... 19, 22: always one more than a multiple of three.",
+  "rule.i15": "What is the next gap? Tap one. Then tap the check mark.",
+  "rule.i15.why": "Add 2 and times 2 both fit; a third gap would decide.",
+  "rule.i16": "Where is the rhythm broken? Tap one. Then tap the check mark.",
+  "rule.i16.why": "Four equal bars set the rule; the fifth breaks it.",
+  "rule.i17": "What is wrong? Tap one. Then tap the check mark.",
+  "rule.i17.why": "A break needs a rule that the viewer already knows.",
+  "rule.i18": "Which one has a progressive rhythm? Tap one. Then tap the check mark.",
+  "rule.i18.why": "In B each gap grows by one; A stays the same, C follows no rule.",
+  "rule.i19": "What comes back here? Tap one. Then tap the check mark.",
+  "rule.i19.why": "The unit is two dots and a gap; that whole piece repeats.",
+  "rule.i20": "How many posts are there? Tap one. Then tap the check mark.",
+  "rule.i20.why": "60 ÷ 6 is 10 gaps, and a row has one post more than gaps.",
+  "rule.i21": "Which test could show it? Tap one. Then tap the check mark.",
+  "rule.i21.why": "Flow means that readers get through; so readers have to try.",
+  "rule.i22": "Which piece is missing: the first or the second of its pair? Tap one. Then tap the check mark.",
+  "rule.i22.why": "Grass is at 3 and 6, so a new pair starts at 7.",
+  "mr": "What does the picture have? Tap one. Then tap the check mark.",
+  "mr.m": "The picture catches a moment that cannot stay as it is, or draws the way that was gone.",
+  "mr.r": "A shape or a gap returns by a rule; nothing in the picture has to move.",
+  "mr.n": "Nothing is shown moving, and nothing comes back by a rule.",
+  "rule.i23": "How wide is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i23.why": "Each gap is 6 inches narrower than the one before.",
+  "rule.i24": "How large is the next one, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i24.why": "Each circle is one third of the size of the one before.",
+  "rule.i25": "What is number 11? Tap one. Then tap the check mark.",
+  "rule.i25.why": "Every third one is a triangle: 3, 6, 9. Then 10 is a circle and 11 a square.",
+  "rule.i26": "What color is flag 17? Tap one. Then tap the check mark.",
+  "rule.i26.why": "Red ones are 1, 5, 9, 13 and 17: always four apart.",
+  "rule.i27": "What does each sketch have? Tap one. Then tap the check mark.",
+  "rule.i27.why": "The gap comes back in A, and nothing moves there. In B something moves, and nothing comes back.",
+  "rule.i28": "Where is the rhythm broken? Tap one. Then tap the check mark.",
+  "rule.i28.why": "1 and 3 take turns. After the fifth gap, 1, a 3 should come, not a 5.",
+  "rule.i29": "Where should it stand? Tap one. Then tap the check mark.",
+  "rule.i29.why": "By the fifth gap viewers have seen four equal ones, so they know the rule.",
+  "rule.i30": "What is the next gap, if the rule goes on? Tap one. Then tap the check mark.",
+  "rule.i30.why": "The piece 2, 1, 1 comes back. The last 2 begins it again, so a 1 follows."
+ }
+}

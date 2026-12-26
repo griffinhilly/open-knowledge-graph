@@ -1,0 +1,176 @@
+{
+ "title": "Water and reflections in a landscape",
+ "intro": "You are learning where a mirror picture lies in water, when you see into the water and what wind does.",
+ "errors": {
+  "copies-upside-down": {
+   "means": "You may be taking the reflection for a turned copy of the view, which is almost true far away.",
+   "next": "Ask where the mirror looks from: from below."
+  },
+  "wrong-length": {
+   "means": "You may be getting the length or place wrong, perhaps by measuring from the wrong line.",
+   "next": "Measure from the waterline, up and down."
+  },
+  "always-darker": {
+   "means": "You may think that reflections are always darker or always equal, as many books say.",
+   "next": "Compare one light and one dark thing."
+  },
+  "forgets-the-angle": {
+   "means": "You may be overlooking from where you look, since the water is the same.",
+   "next": "Ask whether you look down or across."
+  },
+  "forgets-the-wind": {
+   "means": "You may be overlooking ripples, because calm water is easier to draw.",
+   "next": "Look for long bright or dark strips."
+  },
+  "alone-at-the-water": {
+   "means": "You may think of going to open water alone, because it looks close and calm.",
+   "next": "Use a photo, a film or a bowl, or go with a grown-up beside you."
+  }
+ },
+ "tasks": {
+  "mirror-window-or-strips": {
+   "title": "Mirror, window or strips?",
+   "about": "This checks that you can predict what you will mostly see on water."
+  },
+  "how-far-below": {
+   "title": "How far below?",
+   "about": "This checks that you can place a mirror picture, correct a drawing and choose the safe way to study."
+  },
+  "a-lake-on-the-table": {
+   "title": "A lake on the table",
+   "materials": "a switched-off phone or tablet, or a dark shiny plate; pencil (hold it upright with one hand, or stick it in a lump of modeling clay), small box, ruler, paper",
+   "setup": "The dark screen or plate, flat on the table, is your lake. At it stands {t}.",
+   "say": "1. Bring your eyes low and look across.\n2. Draw what you see above the line, then below it.\n3. Measure tip to line, and line to mirrored tip.\n4. Raise your head slowly. When do you see into the plate instead?\n5. Find something only the mirror shows, such as the underside of a pencil held level above the plate.\n6. Cover your mirror picture. Build it from three points, straight down, equally far. Compare.\n7. Write a rule for things at the edge and behind it.",
+   "watch": [
+    {
+     "see": "If the double is shorter in your drawing than in your measurement:",
+     "means": "Many people draw it so.",
+     "next": "Go down from the line as far as you went up."
+    },
+    {
+     "see": "If the double leans the other way:",
+     "means": "It was turned round and not mirrored.",
+     "next": "Mirror the tip straight down, then join it to the foot."
+    },
+    {
+     "see": "If you see no double:",
+     "means": "You look down too steeply, or the room is too bright.",
+     "next": "Lower your eyes and turn away from the window."
+    },
+    {
+     "see": "If the numbers differ by a few millimeters:",
+     "means": "Your head has moved.",
+     "next": "Rest your chin on your fist and measure again."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nKeep water away from the phone or tablet. You need no glass mirror."
+  },
+  "calm-then-wind": {
+   "title": "Calm, then wind",
+   "materials": "paper folded across the middle, pencil, eraser; a lake photo if you have one",
+   "setup": "Above the fold: {s}. The fold is the waterline.",
+   "say": "1. Draw the scene above in simple shapes and three grays.\n2. Below, mirror it for calm water: straight down, equally far.\n3. Make light things one step darker. Dark things may stay, or turn one lighter.\n4. Trace a second version with wind. Cut the reflection into level strips, shift some and run it longer.\n5. Space strokes wide in front, close behind.\n6. Turn both upside down. Which is confusing?\n7. Write three words for the change.\n8. Check a book photo for your rules.",
+   "watch": [
+    {
+     "see": "If the double in the wind has vanished:",
+     "means": "Too much was erased.",
+     "next": "Leave the colors and break only the shape."
+    },
+    {
+     "see": "If the strips slant:",
+     "means": "Then the lake tilts.",
+     "next": "Rule them level with the fold."
+    },
+    {
+     "see": "If both versions have the same grays above and below:",
+     "means": "Light things usually look darker in water.",
+     "next": "Make the light things below one step darker."
+    },
+    {
+     "see": "If you want to look at a real lake:",
+     "means": "That is a good idea with a grown-up beside you.",
+     "next": "Look from a bench or path, never alone at the edge."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nDraw from a photo, a film or your head. Go to open water only with a grown-up beside you, and stay well back from the edge."
+  }
+ },
+ "lines": {
+  "kind": "What will you mostly see on the water? Tap one. Then tap the check mark.",
+  "kind.m": "Smooth water and a low, flat look give a mirror.",
+  "kind.w": "A steep look into clear, shallow water passes the surface.",
+  "kind.s": "Ripples tilt the surface in many directions.",
+  "kind.w1": "No wind, flat look: a mirror.",
+  "kind.w2": "From far away you look at the puddle very flatly.",
+  "kind.w3": "Calm water and a low look show the masts upside down.",
+  "kind.w4": "Glassy means no ripples, and you look across.",
+  "kind.w5": "Far in front means a flat look, so it shows the sky.",
+  "kind.w6": "The farther the water, the flatter your look.",
+  "kind.w7": "However shallow it is, the flat look makes a mirror.",
+  "kind.w8": "The camera is low, so it looks across the water.",
+  "kind.w9": "A smooth puddle mirrors the lamp when you look flatly.",
+  "kind.w10": "Nothing moves the water, and you look across it.",
+  "kind.w11": "Straight down is the steepest look of all.",
+  "kind.w12": "You look down from above, and the bottom is near.",
+  "kind.w13": "Steep look, clean water, light bottom.",
+  "kind.w14": "You look down into it and see the key.",
+  "kind.w15": "The camera looks straight down.",
+  "kind.w16": "You can count the tiles only if you see through the surface.",
+  "kind.w17": "You lean over it, so your look is steep.",
+  "kind.w18": "From above you see the stones.",
+  "kind.w19": "No pump, no ripples, and a look from the top.",
+  "kind.w20": "You see the crabs because the look is steep and the water clear.",
+  "kind.w21": "The wobbling double is made of strips.",
+  "kind.w22": "The waves behind the duck tear the tree apart.",
+  "kind.w23": "Every little wave shows a glint of its own.",
+  "kind.w24": "Each drop makes rings that break the picture.",
+  "kind.w25": "Small waves stretch each lamp downward.",
+  "kind.w26": "Its waves tilt the surface again and again.",
+  "kind.w27": "The red is still there, but in dashes.",
+  "kind.w28": "The splashing keeps the whole basin moving.",
+  "kind.w29": "The rings cut the moon into slices.",
+  "kind.w30": "Fast water is never smooth.",
+  "low.i1": "How long is its mirror picture? Tap one. Then tap the check mark.",
+  "low.i1.why": "Each point lies as far below the line as it stands above it.",
+  "low.i2": "Where is the lamp in the mirror picture? Tap one. Then tap the check mark.",
+  "low.i2.why": "Same distance, straight down from the line.",
+  "low.i3": "How far apart are the two tips? Tap one. Then tap the check mark.",
+  "low.i3.why": "7 up and 7 down make 14.",
+  "low.i4": "To which side does its mirror picture lean? Tap one. Then tap the check mark.",
+  "low.i4.why": "Every point is mirrored straight down, so right stays right.",
+  "low.i5": "Which part of it is missing first in the reflection? Tap one. Then tap the check mark.",
+  "low.i5.why": "The bank hides the foot of the house from the water.",
+  "low.i6": "What does the mirror picture show more of than you see directly? Tap one. Then tap the check mark.",
+  "low.i6.why": "The mirror sees the bridge from below.",
+  "low.i7": "Why? Tap one. Then tap the check mark.",
+  "low.i7.why": "From below you see more of the hull and less of the inside.",
+  "low.i8": "Which pair is likely for the water? Tap one. Then tap the check mark.",
+  "low.i8.why": "Light things usually get a bit darker. Dark ones can get a bit lighter.",
+  "low.i9": "Which case can break this rule? Tap one. Then tap the check mark.",
+  "low.i9.why": "Dark things can look a little lighter in the water, since other light comes from it too.",
+  "low.i10": "What has changed? Tap one. Then tap the check mark.",
+  "low.i10.why": "Steep look: into the water. Flat look: mirror.",
+  "low.i11": "What would make the front more true? Tap one. Then tap the check mark.",
+  "low.i11.why": "In front we look down steeply.",
+  "low.i12": "In which direction does the whole shape grow? Tap one. Then tap the check mark.",
+  "low.i12.why": "Small tilted waves show parts of the tower also lower down.",
+  "low.i13": "What do you do? Tap one. Then tap the check mark.",
+  "low.i13.why": "Banks can be slippery or break off. Open water needs a grown-up beside you.",
+  "low.i14": "What is the phone in this model? Tap one. Then tap the check mark.",
+  "low.i14.why": "A dark, smooth surface mirrors like calm water.",
+  "low.i15": "What do you see in the phone? Tap one. Then tap the check mark.",
+  "low.i15.why": "The foot of the pencil finds no mirror. That is how a bank cuts things off.",
+  "low.i16": "Where does the far part of the lake get its color? Tap one. Then tap the check mark.",
+  "low.i16.why": "A flat look is mirrored up at a flat angle, toward the horizon.",
+  "low.i17": "What is true? Tap one. Then tap the check mark.",
+  "low.i17.why": "Water makes it a bit duller, but not shorter.",
+  "low.i18": "What helps? Tap one. Then tap the check mark.",
+  "low.i18.why": "Far ripples lie close together and look like thin lines.",
+  "low.i19": "What could lay it flat? Tap one. Then tap the check mark.",
+  "low.i19.why": "Level strokes say: this lies flat.",
+  "low.i20": "What do you correct? Tap one. Then tap the check mark.",
+  "low.i20.why": "Swan and double lie on one upright line.",
+  "low.i21": "Is the photo wrong? Tap one. Then tap the check mark.",
+  "low.i21.why": "Equal lengths hold for things that rise straight out of the water."
+ }
+}

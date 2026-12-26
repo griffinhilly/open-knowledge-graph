@@ -25,6 +25,10 @@
   "changes-two-things": {
    "means": "You may be changing several things at once.",
    "next": "Ask yourself which one of them did it."
+  },
+  "blames-the-site": {
+   "means": "You may be blaming the website before you have compared.",
+   "next": "Ask whether other sites open, and on which devices."
   }
  },
  "tasks": {

@@ -1,0 +1,199 @@
+{
+ "title": "Permutations",
+ "intro": "You are learning to count arrangements, where it matters who comes first and who comes second.",
+ "errors": {
+  "wrong-group": {
+   "means": "This is another kind of count than the story asks for.",
+   "next": "Ask whether order matters and whether a thing may come again."
+  },
+  "misses-that-order-matters": {
+   "means": "The places have different jobs, so their order counts.",
+   "next": "Swap two and see if anything changes."
+  },
+  "sees-an-order-where-there-is-none": {
+   "means": "The group stays the same, however you name it.",
+   "next": "Write one group in two orders and compare."
+  },
+  "forgets-that-things-can-repeat": {
+   "means": "Nothing is used up here.",
+   "next": "Ask whether the same one may come again."
+  },
+  "lets-one-come-again": {
+   "means": "After each place, one choice is gone.",
+   "next": "Ask whether the same one can stand in two places."
+  },
+  "takes-all-things": {
+   "means": "Only some places are filled.",
+   "next": "Count the places."
+  },
+  "adds-the-choices": {
+   "means": "Each choice goes with every choice for the next place, so you multiply.",
+   "next": "Draw the first branches of a tree."
+  },
+  "takes-one-factor-too-many": {
+   "means": "There is one factor for each place, no more and no fewer.",
+   "next": "Count the factors and the places."
+  },
+  "forgets-the-condition": {
+   "means": "The condition cuts down the choices for one place.",
+   "next": "Fill that place first."
+  },
+  "takes-equal-things-for-different": {
+   "means": "Two equal letters cannot be told apart.",
+   "next": "Swap them and see if the word is new."
+  },
+  "lists-without-a-plan": {
+   "means": "Some arrangements were left out.",
+   "next": "Keep the first one fixed and swap the others."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-one-side-only": {
+   "means": "There is more than one answer here.",
+   "next": "Try the other direction, or the other sign."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "places-and-factorials": {
+   "title": "Places and factorials",
+   "about": "This checks that you can work out permutations and factorials."
+  },
+  "order-or-repeat": {
+   "title": "Order or repeat?",
+   "about": "This checks that you can tell which kind of count a story needs."
+  },
+  "count-with-conditions": {
+   "title": "Count with conditions",
+   "about": "This checks that you can count arrangements with conditions and find slips."
+  },
+  "some-of-many": {
+   "title": "Some of many",
+   "materials": "5 slips of paper with {t}, and a pencil",
+   "setup": "Only {r} places are to be filled.\nDraw {r} boxes in a row.",
+   "say": "1. Guess how many ways there are.\n2. Fill the boxes every possible way and write each down. Keep the first box the same as long as you can.\n3. How many did you find? Check: {n}.\n4. Write the product of the choices per box. Check: {p}.\n5. If order stops mattering, which rows match? Count groups: {c}.\n6. If a slip may come again, how many ways? Check: {a}.\n7. Explain, with one row, why you multiply and do not add.",
+   "watch": [
+    {
+     "see": "If some ways are missing or written twice:",
+     "means": "The list had no plan.",
+     "next": "Write all rows starting with the first slip, then with the second."
+    },
+    {
+     "see": "If your guess was far too low:",
+     "means": "That is usual, because products grow fast.",
+     "next": "Count the rows that begin with the same slip."
+    },
+    {
+     "see": "If you count rows with the same slips as one:",
+     "means": "That is right only when order does not matter.",
+     "next": "Ask whether the first box means something different from the second."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cond.i1": "Which product counts the results? Tap one. Then tap the check mark.",
+  "cond.i1.why": "After each choice one member fewer is left, which gives 720 ways.",
+  "cond.i2": "How many ways are there? Tap one. Then tap the check mark.",
+  "cond.i2.why": "There are 5 choices for the left place and 4 for the right.",
+  "cond.i3": "How many orders are there? Tap one. Then tap the check mark.",
+  "cond.i3.why": "The product is 5 × 4 × 3 × 2 × 1.",
+  "cond.i4": "What is P(9, 2)? Tap one. Then tap the check mark.",
+  "cond.i4.why": "There are two places, so take 9 × 8.",
+  "cond.i5": "Which one is equal to P(8, 3)? Tap one. Then tap the check mark.",
+  "cond.i5.why": "Once 5! cancels, 8 × 7 × 6 is left.",
+  "cond.i6": "You know that P(n, 2) = 30. Which number is n? Tap one. Then tap the check mark.",
+  "cond.i6.why": "The product 6 × 5 gives 30.",
+  "cond.i7": "How many codes are there? Tap one. Then tap the check mark.",
+  "cond.i7.why": "The product is 10 × 9 × 8.",
+  "cond.i8": "How many codes are there? Tap one. Then tap the check mark.",
+  "cond.i8.why": "The product is 10 × 10 × 10.",
+  "cond.i9": "How many of them are there? Tap one. Then tap the check mark.",
+  "cond.i9.why": "The product is 5 × 4 × 3.",
+  "cond.i10": "How many of them are even? Tap one. Then tap the check mark.",
+  "cond.i10.why": "Put 2 or 4 last, then 4 and 3 choices are left for the others.",
+  "cond.i11": "How many are there? Tap one. Then tap the check mark.",
+  "cond.i11.why": "There are 4 choices for the first place, then 4, then 3.",
+  "cond.i12": "How many orders are there? Tap one. Then tap the check mark.",
+  "cond.i12.why": "Only the other three can change places: 3 × 2 × 1.",
+  "cond.i13": "How many orders are there? Tap one. Then tap the check mark.",
+  "cond.i13.why": "Take the pair as one: 3 things have 6 orders. The pair can stand in 2 ways.",
+  "cond.i14": "You make all orders of the letters in NOON. How many different words come out? Tap one. Then tap the check mark.",
+  "cond.i14.why": "Swapping the two Ns or Os changes nothing, so 24 ÷ 2 ÷ 2.",
+  "cond.i15": "You make all orders of the letters in EYE. How many different words come out? Tap one. Then tap the check mark.",
+  "cond.i15.why": "The words are EYE, EEY and YEE.",
+  "cond.i16": "How many results are possible? Tap one. Then tap the check mark.",
+  "cond.i16.why": "The product is 12 × 11 × 10.",
+  "cond.i17": "How many groups are possible? Tap one. Then tap the check mark.",
+  "cond.i17.why": "Each group of three was counted 6 times in 12 × 11 × 10.",
+  "cond.i18": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cond.i18.why": "After each prize one child drops out: 7 × 6 × 5 = 210.",
+  "cond.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cond.i19.why": "Divide by (6 − 4)! = 2!, which leaves 6 × 5 × 4 × 3 = 360.",
+  "cond.i20": "Is she right? Tap one. Then tap the check mark.",
+  "cond.i20.why": "Both products come to 120, since the last factor is 1.",
+  "cond.i21": "How many times as many results are there now? Tap one. Then tap the check mark.",
+  "cond.i21.why": "The results grow from 24 to 720, which is 5 × 6 times.",
+  "cond.i22": "Which list shows them all? Tap one. Then tap the check mark.",
+  "cond.i22.why": "Two results start with each runner.",
+  "cond.i23": "How many ways are there? Tap one. Then tap the check mark.",
+  "cond.i23.why": "The first place is fixed, so take 7 × 6 for the rest.",
+  "cond.i24": "What happens to the number of results? Tap one. Then tap the check mark.",
+  "cond.i24.why": "First 5 × 4 = 20, and then 10 × 9 = 90.",
+  "kind": "Which kind of count is it? Tap one. Then tap the check mark.",
+  "kind.p": "Different places, and each thing is used once.",
+  "kind.r": "Different places, and the same thing may come again.",
+  "kind.c": "Only the group counts.",
+  "kind.r1": "The three prizes differ, and one painting gets only one of them.",
+  "kind.r2": "The jobs differ: Ana as president and Ben as treasurer is not the reverse.",
+  "kind.r3": "Another order looks different on the shelf, and each book is there once.",
+  "kind.r4": "Who plays which role makes the difference. Each actor has one role.",
+  "kind.r5": "Places differ, and nobody can take two of them.",
+  "kind.r6": "Another order is another route.",
+  "kind.r7": "Red over blue is another signal than blue over red.",
+  "kind.r8": "Who gets which one matters, and a given sticker is gone.",
+  "kind.r9": "A new order is a new playlist here.",
+  "kind.r10": "MATH and HATM differ, and each letter is used once.",
+  "kind.r11": "Twice the same digit is possible, and 7-7-2 differs from 2-7-7.",
+  "kind.r12": "Letters may repeat, and the word AABC is not the word CBAA.",
+  "kind.r13": "Every question can be true or false, whatever the others are.",
+  "kind.r14": "Heads can come again and again, and HTTT is not TTTH.",
+  "kind.r15": "You may eat the same lunch again, and the days differ.",
+  "kind.r16": "Repeats are allowed, and 335 is not 533.",
+  "kind.r17": "Two friends may take the same flavor. Who has which one matters.",
+  "kind.r18": "Notes may come again, and their order makes the melody.",
+  "kind.r19": "A color is never used up, and the boxes have places.",
+  "kind.r20": "The number 6 can come twice, and 6, 6, 1 is not 1, 6, 6.",
+  "kind.r21": "The pie holds the same three apples, whichever came first.",
+  "kind.r22": "All four do the same job.",
+  "kind.r23": "Red with blue gives the same mix as blue with red.",
+  "kind.r24": "Ana with Ben is the same handshake as Ben with Ana.",
+  "kind.r25": "Cheese and corn, or corn and cheese: the same pizza.",
+  "kind.r26": "Only who is on the team counts.",
+  "kind.r27": "From A to B is the same line as from B to A.",
+  "kind.r28": "The bag has the same shirts, whichever goes in first.",
+  "kind.r29": "Which six you answer counts, not in which order you do them.",
+  "kind.r30": "Both tickets are alike, so only the pair counts.",
+  "cond.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "cond.i25.why": "Three places need three factors: 7 × 6 × 5 = 210.",
+  "cond.i26": "How many ways are there? Tap one. Then tap the check mark.",
+  "cond.i26.why": "The middle is taken. The other four can sit in 4 × 3 × 2 × 1 ways.",
+  "cond.i27": "How many times as many orders are there now? Tap one. Then tap the check mark.",
+  "cond.i27.why": "From 3 to 4 things the orders grow from 6 to 24, which is 4 times.",
+  "cond.i28": "How many orders are there? Tap one. Then tap the check mark.",
+  "cond.i28.why": "Of all 720 orders, 120 have Eva last, and 720 − 120 = 600.",
+  "cond.i29": "Which can be given out in more ways? Tap one. Then tap the check mark.",
+  "cond.i29.why": "Compare 5 × 4 × 3 = 60 with 7 × 6 = 42.",
+  "cond.i30": "Which one comes right after ADCB? Tap one. Then tap the check mark.",
+  "cond.i30.why": "No order with A in front is left. So B comes first, and the others start again as A, C, D."
+ }
+}

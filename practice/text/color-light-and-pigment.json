@@ -1,0 +1,199 @@
+{
+ "title": "Color: light and pigment",
+ "intro": "You are learning why a thing has a color: a lamp, a thing and your eye work together. Then you can tell what a new light will do to it.",
+ "errors": {
+  "keeps-the-daylight-color": {
+   "means": "You may be treating the color as part of the thing alone.",
+   "next": "Ask whether the lamp holds that kind of light at all."
+  },
+  "takes-the-lamp-color": {
+   "means": "You may be thinking that a lamp paints things in its own color.",
+   "next": "Ask what the thing can send back from this light."
+  },
+  "blacks-out": {
+   "means": "You may have looked for every kind of light at once.",
+   "next": "Find one kind that the lamp sends and the thing returns."
+  },
+  "adds-lamp-and-thing": {
+   "means": "You may be treating the thing as a second lamp.",
+   "next": "Remember that it sends no new light; it only returns some or keeps it."
+  },
+  "takes-it-for-a-lamp": {
+   "means": "You may be going by how bright it looks.",
+   "next": "Ask whether you would see it in a dark room."
+  },
+  "takes-it-for-a-surface": {
+   "means": "You may be thinking of solid colored things only.",
+   "next": "Ask where the light is: in front, behind or inside."
+  },
+  "takes-it-for-a-filter": {
+   "means": "You may be going by glass or shine.",
+   "next": "Ask whether there is light behind it that you see through it."
+  }
+ },
+ "tasks": {
+  "one-lamp-one-thing": {
+   "title": "One lamp, one thing",
+   "about": "This checks that you can work out how a thing looks under a colored lamp."
+  },
+  "where-is-the-light": {
+   "title": "Where is the light?",
+   "about": "This checks that you can tell sent, returned and passed light apart."
+  },
+  "one-row-two-lights": {
+   "title": "One row, two lights",
+   "materials": "eight scraps of colored paper, cloth or packaging: one white, one black and two that look nearly alike; paper and pencil",
+   "setup": "Number the scraps. You will look at them twice: first in {l1}, then in {l2}.",
+   "say": "In the first light, write a name for each color, as exact as you can: “brick red”, not “red”. Put the list away. In the second light, name them again without looking back. Which names changed? Which pair looks alike in one light only? Explain one change using light, thing and eye. If some colors look alike to you, ask a partner for the names and explain their list.",
+   "watch": [
+    {
+     "see": "If your two lists give the same names:",
+     "means": "Your brain corrects for ordinary lamps.",
+     "next": "Lay two nearly equal scraps side by side and compare them."
+    },
+    {
+     "see": "If the white scrap stays “white” under a yellowish lamp:",
+     "means": "That is the correction at work.",
+     "next": "Lay it beside a white screen and look again."
+    },
+    {
+     "see": "If all the colors turn gray at dusk:",
+     "means": "The part of your eye for dim light does not tell colors apart.",
+     "next": "Note which scrap is still lightest."
+    },
+    {
+     "see": "If one scrap changed much more than the others:",
+     "means": "Its dye may return a kind of light that one lamp hardly has.",
+     "next": "Say which lamp you would use to choose clothes."
+    }
+   ],
+   "safety": "Never look into a lamp or at the Sun. Keep paper away from bulbs."
+  },
+  "the-sweater-came-home-green": {
+   "title": "The wrong color?",
+   "materials": "paper and pencil",
+   "setup": "Here is the case: {c}.",
+   "say": "Sketch the way of the light: lamp or screen, thing, eye. Beside each arrow, write which colors of light travel there. Then explain in three sentences what happened, to someone who says “They sold me the wrong color.” Add one piece of advice that can be followed before the choice is made.",
+   "watch": [
+    {
+     "see": "If you blame the dye alone:",
+     "means": "The thing did not change, but the light did.",
+     "next": "Add the lamp to your sketch."
+    },
+    {
+     "see": "If your sketch shows light coming out of the eye:",
+     "means": "That is an old idea, since light travels to the eye.",
+     "next": "Turn the arrow round."
+    },
+    {
+     "see": "If your advice says only “be careful”:",
+     "means": "Nobody can follow that.",
+     "next": "Name a place, a lamp and a thing to compare."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lamp.i1": "The room has no other light. What color does the card look now? Tap one. Then tap the check mark.",
+  "lamp.i1.why": "The lamp sends red. Of that, the card sends back red.",
+  "lamp.i2": "No other light is on. How does the scarf look? Tap one. Then tap the check mark.",
+  "lamp.i2.why": "From this green light, the scarf can return green.",
+  "lamp.i3": "This lamp is the only light. Which color do you see on the ticket? Tap one. Then tap the check mark.",
+  "lamp.i3.why": "Here blue light arrives, and blue light leaves the ticket.",
+  "lamp.i4": "All other lights are off. What color is the cup to your eye? Tap one. Then tap the check mark.",
+  "lamp.i4.why": "The cup returns red and green out of the red and green light it gets.",
+  "lamp.i5": "Only this one lamp is shining. How will the toy brick look to you? Tap one. Then tap the check mark.",
+  "lamp.i5.why": "Only green and blue light reaches the toy brick, and it sends back green and blue.",
+  "lamp.i6": "The rest of the room is dark. Which color does the cap show? Tap one. Then tap the check mark.",
+  "lamp.i6.why": "The lamp sends red and blue. Of that, the cap sends back red and blue.",
+  "lamp.i7": "Nothing else lights the room. Pick the color of the sock now. Tap one. Then tap the check mark.",
+  "lamp.i7.why": "The sock can send back only red, and the lamp sends none of it.",
+  "lamp.i8": "Think of this lamp alone. What does the kite look like under it? Tap one. Then tap the check mark.",
+  "lamp.i8.why": "No red light is in this lamp, so the kite has nothing to return.",
+  "lamp.i9": "Daylight is shut out. Which color do you get from the folder? Tap one. Then tap the check mark.",
+  "lamp.i9.why": "From this red light, the folder can return red.",
+  "lamp.i10": "The room has no other light. What color does the ribbon look now? Tap one. Then tap the check mark.",
+  "lamp.i10.why": "Here red and green light arrives, and red light leaves the ribbon.",
+  "lamp.i11": "No other light is on. How does the bucket look? Tap one. Then tap the check mark.",
+  "lamp.i11.why": "The bucket returns red light alone, and none arrives.",
+  "lamp.i12": "This lamp is the only light. Which color do you see on the flag? Tap one. Then tap the check mark.",
+  "lamp.i12.why": "This lamp holds no green, the only light the flag can send back.",
+  "lamp.i13": "All other lights are off. What color is the card to your eye? Tap one. Then tap the check mark.",
+  "lamp.i13.why": "The card returns green out of the red and green light it gets.",
+  "lamp.i14": "Only this one lamp is shining. How will the scarf look to you? Tap one. Then tap the check mark.",
+  "lamp.i14.why": "The scarf can send back only green, and the lamp sends none of it.",
+  "lamp.i15": "The rest of the room is dark. Which color does the ticket show? Tap one. Then tap the check mark.",
+  "lamp.i15.why": "Only green light reaches the ticket, and it sends back green.",
+  "lamp.i16": "Nothing else lights the room. Pick the color of the cup now. Tap one. Then tap the check mark.",
+  "lamp.i16.why": "No blue light is in this lamp, so the cup has nothing to return.",
+  "lamp.i17": "Think of this lamp alone. What does the toy brick look like under it? Tap one. Then tap the check mark.",
+  "lamp.i17.why": "The lamp sends green and blue. Of that, the toy brick sends back blue.",
+  "lamp.i18": "Daylight is shut out. Which color do you get from the cap? Tap one. Then tap the check mark.",
+  "lamp.i18.why": "The cap returns blue light alone, and none arrives.",
+  "lamp.i19": "The room has no other light. What color does the sock look now? Tap one. Then tap the check mark.",
+  "lamp.i19.why": "From this red light, the sock can return red.",
+  "lamp.i20": "No other light is on. How does the kite look? Tap one. Then tap the check mark.",
+  "lamp.i20.why": "Here green light arrives, and green light leaves the kite.",
+  "lamp.i21": "This lamp is the only light. Which color do you see on the folder? Tap one. Then tap the check mark.",
+  "lamp.i21.why": "This lamp holds neither red nor green, the only light the folder can send back.",
+  "lamp.i22": "All other lights are off. What color is the ribbon to your eye? Tap one. Then tap the check mark.",
+  "lamp.i22.why": "The ribbon returns green out of the green and blue light it gets.",
+  "lamp.i23": "Only this one lamp is shining. How will the bucket look to you? Tap one. Then tap the check mark.",
+  "lamp.i23.why": "The bucket can send back only green and blue, and the lamp sends none of it.",
+  "lamp.i24": "The rest of the room is dark. Which color does the flag show? Tap one. Then tap the check mark.",
+  "lamp.i24.why": "Only green light reaches the flag, and it sends back green.",
+  "lamp.i25": "Nothing else lights the room. Pick the color of the card now. Tap one. Then tap the check mark.",
+  "lamp.i25.why": "The lamp sends red and blue. Of that, the card sends back blue.",
+  "lamp.i26": "Think of this lamp alone. What does the scarf look like under it? Tap one. Then tap the check mark.",
+  "lamp.i26.why": "This lamp holds neither red nor blue light, so the scarf has nothing to return.",
+  "lamp.i27": "Daylight is shut out. Which color do you get from the ticket? Tap one. Then tap the check mark.",
+  "lamp.i27.why": "From this blue light, the ticket can return blue.",
+  "lamp.i28": "The room has no other light. What color does the cup look now? Tap one. Then tap the check mark.",
+  "lamp.i28.why": "Here red and green light arrives, and red light leaves the cup.",
+  "lamp.i29": "No other light is on. How does the toy brick look? Tap one. Then tap the check mark.",
+  "lamp.i29.why": "A black thing soaks up nearly all light, whatever its color.",
+  "lamp.i30": "This lamp is the only light. Which color do you see on the cap? Tap one. Then tap the check mark.",
+  "lamp.i30.why": "Hardly any light comes back from a black thing under any lamp.",
+  "lamp.i31": "All other lights are off. What color is the sock to your eye? Tap one. Then tap the check mark.",
+  "lamp.i31.why": "The sock returns red out of the red and blue light it gets.",
+  "lamp.i32": "Only this one lamp is shining. How will the kite look to you? Tap one. Then tap the check mark.",
+  "lamp.i32.why": "Only blue light reaches the kite, and it sends back blue.",
+  "src": "How does this color reach your eye? Tap one. Then tap the check mark.",
+  "src.s": "It sends out light of its own.",
+  "src.r": "Light falls on it, and part comes back.",
+  "src.t": "Light comes through it from behind.",
+  "src.w1": "The phone shines in a dark room too.",
+  "src.w2": "The LEDs in it make the green light themselves.",
+  "src.w3": "The flame is hot and glows.",
+  "src.w4": "They can be read with every other light off.",
+  "src.w5": "The insect makes light in its body.",
+  "src.w6": "A chemical reaction inside gives off light.",
+  "src.w7": "The air itself glows for a moment.",
+  "src.w8": "They are so hot that they shine in the dark.",
+  "src.w9": "A star is a far sun with light of its own.",
+  "src.w10": "The LED glows blue by itself.",
+  "src.w11": "The gas in the tube glows.",
+  "src.w12": "In a dark room you would not see it.",
+  "src.w13": "The paint returns mostly blue and soaks up much of the rest.",
+  "src.w14": "The Moon has no light of its own; it returns sunlight.",
+  "src.w15": "Sunlight falls on it, and the grass sends back part.",
+  "src.w16": "Ink and paper need a lamp or daylight.",
+  "src.w17": "Daylight falls on the brick, and mostly red returns.",
+  "src.w18": "It is bright only while a lamp shines on it.",
+  "src.w19": "The wood returns a little light, more red than blue.",
+  "src.w20": "Snow returns nearly all the light that falls on it.",
+  "src.w21": "Even black ink returns a little; the paper returns much more.",
+  "src.w22": "You look at the wall, and it returns the beam.",
+  "src.w23": "Daylight stands behind the glass, and mostly blue gets through.",
+  "src.w24": "The sheet lets mostly red pass.",
+  "src.w25": "The white light passes through the juice on its way to you.",
+  "src.w26": "All that light went through the lenses first.",
+  "src.w27": "The light of the wall comes through the leaf.",
+  "src.w28": "The lamp is white, and the wrap holds part of it back.",
+  "src.w29": "Window light travels through the honey.",
+  "src.w30": "The bulb is white, and the paper lets mostly red through.",
+  "src.w31": "You see the light table through the tea.",
+  "src.w32": "The slide lets different light pass at each spot.",
+  "src.w33": "The light is on the other side of the cloth."
+ }
+}

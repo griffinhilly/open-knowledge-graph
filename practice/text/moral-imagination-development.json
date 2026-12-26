@@ -1,0 +1,110 @@
+{
+ "title": "Picturing what you cannot see",
+ "intro": "You are learning moral imagination: picturing what you cannot see and what matters for what you do.",
+ "errors": {
+  "mixes-up-the-moves": {
+   "means": "You may see that somebody thinks of others, and stop there.",
+   "next": "Ask: is it about how somebody sees it, about later, or about who is missing?"
+  },
+  "wrong-pull": {
+   "means": "You may see that the feeling is uneven, and miss why.",
+   "next": "Ask: would it change if the person were nearer, more like me, or only a number?"
+  }
+ },
+ "tasks": {
+  "what-does-the-imagination-do": {
+   "title": "Which move?",
+   "about": "This checks whether you can name what the imagination does in a scene."
+  },
+  "what-pulls-the-feeling": {
+   "title": "What pulls?",
+   "about": "This checks whether you can find what pulls a feeling to one side."
+  },
+  "the-missing-seat": {
+   "title": "The missing seat",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A short scene:\n{s}",
+   "say": "Tell it as it stands, in two sentences.\nList who else is there or is touched by it.\nChoose one who has no voice yet. Tell the scene from that seat in six sentences: what do you see, hear, want and fear?\nPossible seats:\n{x}\nWhat looks different now? What do you not know about this person, and how could you find out?",
+   "watch": [
+    {
+     "see": "If the person in the new seat thinks just as you do:",
+     "means": "You moved the chair and stayed yourself.",
+     "next": "Give the person one wish that you do not have."
+    },
+    {
+     "see": "If the person is only sad or only angry:",
+     "means": "People are more than one feeling.",
+     "next": "Add something small that this person enjoys."
+    },
+    {
+     "see": "If you know the seat from your own life:",
+     "means": "You need not write about that.",
+     "next": "Take another seat, if you like."
+    },
+    {
+     "see": "If your first version now seems unfair:",
+     "means": "It was only short.",
+     "next": "Say what you would add to it."
+    }
+   ],
+   "values": {
+    "A class cheers because school is closed for snow.": "A class cheers because school is closed for snow.",
+    "At the airport a man shouts at the clerk, because his flight is canceled.": "At the airport a man shouts at the clerk, because his flight is canceled.",
+    "The village celebrates the new bridge.": "The village celebrates the new bridge.",
+    "A team laughs at a slow player on the other side.": "A team laughs at a slow player on the other side.",
+    "the bus driver, a mother who has to go to work, the woman who clears the path, a pupil who eats lunch at school": "The bus driver. A mother who has to go to work. The woman who clears the path. A pupil who eats lunch at school.",
+    "the clerk, the next in line, the pilot, the man's daughter who waits for him": "The clerk, the next in line, the pilot, the man’s daughter who waits for him.",
+    "the ferryman, the fisher below, the worker who left before the feast, those who live where the road now goes": "The ferryman, the fisher below, the worker who left before the feast, those who live where the road now goes.",
+    "the slow player, the coach over there, a teammate who does not laugh, the grandmother in the stands": "The slow player, the coach over there, a teammate who does not laugh, the grandmother in the stands."
+   }
+  },
+  "guess-then-ask": {
+   "title": "Guess, then ask",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody means well:\n{g}",
+   "say": "What does the person picture?\nWhat could be wrong with the picture? Find two other possibilities.\nWrite a question that the other one can answer freely, without “surely” or “don’t you”.\nSome thoughts:\n{x}\nThen finish the scene: the answer is a surprise. What happens now?",
+   "watch": [
+    {
+     "see": "If your question can only be answered with yes:",
+     "means": "Then it is not yet an open question.",
+     "next": "Begin with “what”, “how” or “would you rather”."
+    },
+    {
+     "see": "If you think that asking spoils the kindness:",
+     "means": "Sometimes a little, but a wrong gift spoils it more.",
+     "next": "Ask in general, not about the surprise."
+    },
+    {
+     "see": "If you pictured yourself in the other’s place:",
+     "means": "That is Adam Smith’s first step.",
+     "next": "Now picture the other person there, with their own likes."
+    },
+    {
+     "see": "If the picture was right:",
+     "means": "Good, and now you know it.",
+     "next": "Say what in it you could have got wrong."
+    }
+   ],
+   "values": {
+    "Hanna sees a classmate alone at lunch each day. “Poor thing,” she thinks, and wants to sit with him.": "Hanna sees a classmate alone at lunch each day. “Poor thing,” she thinks, and wants to sit with him.",
+    "Pavel gives his blind neighbor a push toward the crossing. He would want help himself.": "Pavel gives his blind neighbor a push toward the crossing. He would want help himself.",
+    "The club cooks a big meal for the new family, as they themselves would like it.": "The club cooks a big meal for the new family, just as the members would like it.",
+    "Oskar plans a surprise party for a friend, since he would love one.": "Oskar plans a surprise party for a friend, since he would love one.",
+    "he may like the quiet; he may wait for a friend; “I am going to eat over there. Do you want company, or do you like it quiet?”": "He may like the quiet, or he may wait for a friend. “I am going to eat over there. Do you want company, or do you like it quiet?”",
+    "she knows the way; being pushed may scare her; “Good morning. Can I do anything for you?”": "She knows the way, and being pushed may scare her. “Good morning. Can I do anything for you?”",
+    "they may not eat some of it; they may want to cook for others; “We would like to eat with you. What do you like, and what do you leave out?”": "They may not eat some of it, or they may want to cook for others. “We would like to eat with you. What do you like, and what do you leave out?”",
+    "some people hate surprises; “If somebody planned your birthday, what would be the best thing? And what the worst?”": "Some people hate surprises. “If somebody planned your birthday, what would be the best thing? And what would be the worst?”"
+   }
+  }
+ },
+ "lines": {
+  "move": "What does the person do here? Tap one. Then tap the check mark.",
+  "move.v": "The person asks how it looks or feels from where somebody else stands.",
+  "move.a": "The person pictures a later moment.",
+  "move.w": "The person brings in somebody that nobody had thought of.",
+  "bend": "Our feeling for others is uneven. What pulls it here? Tap one. Then tap the check mark.",
+  "bend.n": "The pull is nearness: what is far off or later leaves people cooler.",
+  "bend.l": "The pull is likeness: the feeling follows what one has in common.",
+  "bend.f": "The pull is a face: one story moves more than many without names."
+ }
+}

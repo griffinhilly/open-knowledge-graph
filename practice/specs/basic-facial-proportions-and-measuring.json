@@ -1,0 +1,779 @@
+{
+ "topic": "basic-facial-proportions-and-measuring",
+ "learner": "self",
+ "understand": {
+  "middle": "guide for a drawn adult head seen from the front: the eyes lie about halfway between the top of the head and the chin",
+  "thirds": "hairline to brows, brows to bottom of the nose, bottom of the nose to chin: about three equal parts",
+  "eyes": "about one eye’s width between the eyes; the head at eye level is about five eye widths wide",
+  "ears": "about from the brows to the bottom of the nose",
+  "young": "small children have a large skull above and a small face below, so their eyes lie below the middle",
+  "vary": "these are averages for a start; studies that measured many adults found that most faces do not fit them exactly; no face is wrong",
+  "measure": "compare lengths, in centimeters or as so many eye widths, and trust the measurement more than the rule"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "compares measured eye heights with the guide"
+  },
+  "reckon": {
+   "claim": "explain",
+   "does": "works out places on a head from one length and sees where the guide fails"
+  },
+  "guide": {
+   "claim": "produce",
+   "does": "sets up a guide head by folding and measuring"
+  },
+  "individual": {
+   "claim": "transfer",
+   "does": "draws three different made-up people by moving away from the guide on purpose"
+  }
+ },
+ "errors": {
+  "from-the-hairline": {
+   "looks": "measures from the hairline and not from the top of the head",
+   "suggests": "may think that the face is the head",
+   "next": "show the very top of the hair-covered skull first"
+  },
+  "eyes-too-high": {
+   "looks": "takes eyes that are too high for right",
+   "suggests": "most beginners place them so",
+   "next": "halve the whole head, then look"
+  },
+  "eyes-too-low": {
+   "looks": "takes eyes that are too low for right",
+   "suggests": "may have measured from the wrong end",
+   "next": "say from where you measured"
+  },
+  "wrong-part": {
+   "looks": "uses the wrong share of the length",
+   "suggests": "may mix halves, thirds and fifths",
+   "next": "write down which rule you use: half of the head, a third of the face, a fifth of the width"
+  },
+  "takes-average-for-law": {
+   "looks": "takes the guide for a law",
+   "suggests": "the guide is often taught as a rule",
+   "next": "ask: what was measured on this head?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "eyes-and-the-middle",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mid",
+    "groups": {
+     "h": "higher than the guide",
+     "o": "on the guide",
+     "l": "lower than the guide"
+    },
+    "items": [
+     {
+      "t": "Drawn head 20 cm high. Eyes 7 cm below the top.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Chin to eyes 12 cm, eyes to top of head 6 cm.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A head on a poster is 24 cm high. From the chin up to the eyes it is 15 cm.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Top of the head at mark 4, eyes at mark 10, chin at mark 20 on the ruler.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Mask of paper, 30 cm. You fold it in half; the eyes are 4 cm above the fold.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Drawn head 20 cm high. Eyes 10 cm below the top.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Chin to eyes 9 cm, eyes to top of head 9 cm.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A head on a poster is 24 cm high. From the chin up to the eyes it is 12 cm.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Top of the head at mark 4, eyes at mark 12, chin at mark 20 on the ruler.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Mask of paper, 30 cm. You fold it in half; the eyes are 0 cm away from the fold.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Drawn head 20 cm high. Eyes 13 cm below the top.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Chin to eyes 7 cm, eyes to top of head 11 cm.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A head on a poster is 24 cm high. From the chin up to the eyes it is 9 cm.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Top of the head at mark 4, eyes at mark 14, chin at mark 20 on the ruler.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Mask of paper, 30 cm. You fold it in half; the eyes are 3 cm below the fold.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "From the top of the head to the eyes: 3 pencil widths. From the eyes to the chin: 5.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Forehead and hair together take up one third of the head, then come the eyes.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A strip of paper as long as top-to-eyes fits into eyes-to-chin with room to spare.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Head 10 units high. The eyes lie at unit 4, counted from the top.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You fold the sheet from top of head to chin. The eyes lie on the fold.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A strip as long as top-to-eyes fits exactly from eyes to chin.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Head 10 units high. The eyes lie at unit 5.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Upside down, the eyes again lie at the same height on the head.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "4 thumb widths above the eyes, 4 below.",
+      "g": "o",
+      "e": {
+       "h": "eyes-too-high",
+       "l": "eyes-too-low"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "From the top of the head to the eyes: 6 pencil widths. From the eyes to the chin: 4.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A drawn baby: 7 units above the eyes, 5 below.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A strip as long as eyes-to-chin fits into top-to-eyes with room to spare.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Head 10 units high. The eyes lie at unit 6, counted from the top.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The brows, not the eyes, lie on the fold in the middle.",
+      "g": "l",
+      "e": {
+       "h": "eyes-too-high",
+       "o": "takes-average-for-law"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The eyes touch a line one quarter of the way down the head.",
+      "g": "h",
+      "e": {
+       "o": "takes-average-for-law",
+       "l": "eyes-too-low"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-one-length",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "len",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Drawn adult head, 22 cm from top to chin, seen from the front.",
+      "a": "11 cm",
+      "no": {
+       "7 cm": "eyes-too-high",
+       "8 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Drawn adult head, 26 cm from top to chin, seen from the front.",
+      "a": "13 cm",
+      "no": {
+       "9 cm": "eyes-too-high",
+       "16 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Drawn adult head, 14 cm from top to chin, seen from the front.",
+      "a": "7 cm",
+      "no": {
+       "5 cm": "eyes-too-high",
+       "9 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Hairline to chin: 15 cm.",
+      "a": "5 cm",
+      "no": {
+       "7.5 cm": "wrong-part",
+       "3 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hairline to chin: 18 cm.",
+      "a": "6 cm",
+      "no": {
+       "9 cm": "wrong-part",
+       "9.5 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hairline to chin: 12 cm.",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "wrong-part",
+       "3 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hairline to chin: 15 cm.",
+      "a": "5 cm",
+      "no": {
+       "10 cm": "wrong-part",
+       "7.5 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Hairline to chin: 21 cm.",
+      "a": "7 cm",
+      "no": {
+       "14 cm": "wrong-part",
+       "10.5 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A drawn head is 15 cm wide at the eyes.",
+      "a": "3 cm",
+      "no": {
+       "5 cm": "wrong-part",
+       "2 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A drawn head is 20 cm wide at the eyes.",
+      "a": "4 cm",
+      "no": {
+       "5 cm": "wrong-part",
+       "10 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A drawn head is 10 cm wide at the eyes.",
+      "a": "2 cm",
+      "no": {
+       "2.5 cm": "wrong-part",
+       "5 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One drawn eye is 3 cm wide.",
+      "a": "3 cm",
+      "no": {
+       "1.5 cm": "wrong-part",
+       "6 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One drawn eye is 4 cm wide.",
+      "a": "4 cm",
+      "no": {
+       "2 cm": "wrong-part",
+       "8 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hairline to chin: 18 cm. The brows lie 6 cm below the hairline.",
+      "a": "6 cm",
+      "no": {
+       "9 cm": "wrong-part",
+       "3 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Head 24 cm. Hairline 6 cm below the top. Face below it: 18 cm.",
+      "a": "12 cm",
+      "no": {
+       "6 cm": "from-the-hairline",
+       "9 cm": "wrong-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Somebody measured from the hairline to the chin, halved it and drew the eyes there. They look too low.",
+      "a": "the top of the head was left out",
+      "no": {
+       "the chin was counted twice": "wrong-part",
+       "an eye width was too small": "wrong-part"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A photo of a sculpture: top to eyes 11 cm, eyes to chin 13 cm. The guide says equal.",
+      "a": "11 to 13, as measured",
+      "no": {
+       "12 to 12, as the guide says": "takes-average-for-law",
+       "13 to 11, to balance it": "eyes-too-low"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a study of many adults, the eyes were often not exactly one eye width apart.",
+      "a": "The guide is a rough start.",
+      "no": {
+       "Most of those faces are wrong.": "takes-average-for-law",
+       "The rulers were not exact.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to draw a small child. The guide head is for adults.",
+      "a": "eyes below the middle",
+      "no": {
+       "eyes above the middle": "eyes-too-high",
+       "ears above the brows": "wrong-part"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A drawn head is tilted back. The eyes are now closer to the top of the shape.",
+      "a": "No, it is for a head seen straight on.",
+      "no": {
+       "Yes, the middle never changes.": "takes-average-for-law",
+       "Yes, if the head is an adult’s.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You hold a pencil at arm’s length to compare two lengths on a statue. First your arm is straight, then bent.",
+      "a": "The pencil’s distance changed.",
+      "no": {
+       "The pencil was too thin.": "wrong-part",
+       "The statue is no real head.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two drawings: in A the eyes are 1 eye width apart, in B 1 1/2. Both look like people.",
+      "a": "They are two different people.",
+      "no": {
+       "B is drawn wrongly.": "takes-average-for-law",
+       "A is the better face.": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A guide head has the ears from the brows down to the nose. In a side view of an old man the ear reaches lower.",
+      "a": "draw the ear as it is",
+      "no": {
+       "shorten it to fit the guide": "takes-average-for-law",
+       "move the nose down to match": "takes-average-for-law"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A hat hides the top of the head.",
+      "a": "guess where the skull ends under the hat",
+      "no": {
+       "halve from the top of the hat": "from-the-hairline",
+       "halve from the brim to the chin": "from-the-hairline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-measure-place",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "20",
+      "w": "15"
+     },
+     {
+      "h": "16",
+      "w": "10"
+     },
+     {
+      "h": "24",
+      "w": "17.5"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, eraser",
+   "setup": "a made-up adult seen from the front; the head is {h} cm high and {w} cm wide at the eyes",
+   "ask": "draw an egg of this size, very lightly | halve the height and rule a light line: here lie the eyes | divide the line into five equal parts; parts two and four are the eyes | choose a hairline; divide hairline to chin into three equal parts: brows, bottom of the nose, chin | ears: from the brows to the bottom of the nose | cover each half with a sheet: are both eyes equally far from the edge? measure | turn the sheet upside down and look again; correct one thing | now erase the guide and give this person one thing that differs from it: a higher brow, a wider nose, eyes farther apart; write down by how much",
+   "watch": [
+    {
+     "see": "the eyes lie above the line",
+     "means": "the hand puts them where it expects them",
+     "next": "measure from the top of the head, not from the hair on the forehead"
+    },
+    {
+     "see": "the five parts are unequal",
+     "means": "the eyes were drawn first",
+     "next": "rule the parts first, then the eyes"
+    },
+    {
+     "see": "the brows touch the eyes",
+     "means": "the hairline sits too low",
+     "next": "move the hairline up, and divide again"
+    },
+    {
+     "see": "it looks like nobody in particular",
+     "means": "that is what an average looks like",
+     "next": "move away from it in two places"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | nobody measures or comments on another person’s face or body; no photos of real people are needed; there is no ideal: averages are only a place to start"
+  },
+  {
+   "id": "three-people-from-one-guide",
+   "can": "individual",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the distance between the eyes"
+     },
+     {
+      "c": "the length of the nose"
+     },
+     {
+      "c": "the height of the forehead"
+     }
+    ]
+   },
+   "materials": "thin paper to trace on, or a window by day; pencil, ruler",
+   "setup": "you change only one measure: {c}",
+   "ask": "draw one guide head, simple lines only | trace it three times: once as it is, once with this measure one fifth smaller, once one fifth larger | write the length in millimeters beside each | finish all three with the same hair and the same lines | lay them side by side: they are three made-up people; give each a name | ask a partner, or yourself after a break: which two are easiest to tell apart? | find out how small the change may be: one tenth? one twentieth? when do you stop seeing it? | last: draw a small child by moving the eye line below the middle",
+   "watch": [
+    {
+     "see": "somebody calls one of the three prettier or ugly",
+     "means": "this is about difference, not about a prize",
+     "next": "ask instead: what is different, and by how much?"
+    },
+    {
+     "see": "all three look the same",
+     "means": "the change is too small, or something else changed too",
+     "next": "measure again and make it one third"
+    },
+    {
+     "see": "other lines have moved as well",
+     "means": "then you cannot tell what made the difference",
+     "next": "trace again, touch only one measure"
+    },
+    {
+     "see": "the child looks like a small adult",
+     "means": "eye line too high, or nose too long",
+     "next": "move the eyes down and shorten the lower face"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | nobody measures or comments on another person’s face or body; no photos of real people are needed; there is no ideal: averages are only a place to start"
+  }
+ ],
+ "left_out": {
+  "which face is beautiful": "not asked; there is no ideal",
+  "shape of eyes and expression": "portrait-eyes-and-expression",
+  "halving the head, features too high in general": "portraiture-fundamentals (younger twin)"
+ },
+ "sources": [
+  "https://head-face-med.biomedcentral.com/articles/10.1186/s13005-015-0064-y (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/10096619/ (summary only)",
+  "https://oreilly.com/library/view/drawing-faces/9781560100027/xhtml/ch04.html (summary only: in children the brows, not the eyes, lie near the middle)",
+  "https://digi.ub.uni-heidelberg.de/diglit/rimmer1864/0048 (summary only: infant eyes below the middle)"
+ ],
+ "lines": {
+  "mid": "Measure from the top of the head to the chin. For the adult guide (eyes in the middle), where do these eyes lie?",
+  "mid.h": "There is less head above the eyes than below them.",
+  "mid.o": "There is as much head above the eyes as below them.",
+  "mid.l": "There is more head above the eyes than below them.",
+  "mid.w1": "Half of 20 is 10. 7 from the top is higher than the guide.",
+  "mid.w2": "The whole is 18, its half 9. 6 from the top is higher than the guide.",
+  "mid.w3": "24 minus 15 leaves 9 from the top, and half is 12. That is higher than the guide.",
+  "mid.w4": "The head runs over 16 cm, its middle is 8 below the top. Here it is 6. That is higher than the guide.",
+  "mid.w5": "The fold is the middle, so this is higher than the guide.",
+  "mid.w6": "Half of 20 is 10. 10 from the top is just the guide.",
+  "mid.w7": "The whole is 18, its half 9. 9 from the top is just the guide.",
+  "mid.w8": "24 minus 12 leaves 12 from the top, and half is 12. That is just the guide.",
+  "mid.w9": "The head runs over 16 cm, its middle is 8 below the top. Here it is 8. That is just the guide.",
+  "mid.w10": "The fold is the middle, so this is just the guide.",
+  "mid.w11": "Half of 20 is 10. 13 from the top is lower than the guide.",
+  "mid.w12": "The whole is 18, its half 9. 11 from the top is lower than the guide.",
+  "mid.w13": "24 minus 9 leaves 15 from the top, and half is 12. That is lower than the guide.",
+  "mid.w14": "The head runs over 16 cm, its middle is 8 below the top. Here it is 10. That is lower than the guide.",
+  "mid.w15": "The fold is the middle, so this is lower than the guide.",
+  "mid.w16": "3 above and 5 below: the eyes sit above the middle.",
+  "mid.w17": "One third is less than half, so the eyes sit too high for the guide.",
+  "mid.w18": "The part above is shorter, so the eyes are above the middle.",
+  "mid.w19": "The middle is at 5, and 4 comes before it.",
+  "mid.w20": "The fold halves the head.",
+  "mid.w21": "Both parts are equally long.",
+  "mid.w22": "5 is half of 10.",
+  "mid.w23": "Only the middle stays at its place when you turn the head round.",
+  "mid.w24": "Equal parts above and below.",
+  "mid.w25": "6 above and 4 below: the eyes lie below the middle.",
+  "mid.w26": "7 is more than 5. For a baby this is common; the guide is for adults.",
+  "mid.w27": "The part below is shorter, so the eyes are below the middle.",
+  "mid.w28": "The middle is at 5, and 6 comes after it.",
+  "mid.w29": "If the brows are on the middle, the eyes under them are below it.",
+  "mid.w30": "A quarter is only half of a half, so the eyes sit far above the middle.",
+  "len.i1": "How far below the top does the guide put the eyes?",
+  "len.i1.why": "Half of 22 is 11.",
+  "len.i2": "How far below the top does the guide put the eyes?",
+  "len.i2.why": "Half of 26 is 13.",
+  "len.i3": "How far below the top does the guide put the eyes?",
+  "len.i3.why": "Half of 14 is 7.",
+  "len.i4": "How far below the hairline does the guide put the brows?",
+  "len.i4.why": "The face has three equal parts in the guide. A third of 15 is 5.",
+  "len.i5": "How far below the hairline does the guide put the brows?",
+  "len.i5.why": "The face has three equal parts in the guide. A third of 18 is 6.",
+  "len.i6": "How far below the hairline does the guide put the brows?",
+  "len.i6.why": "The face has three equal parts in the guide. A third of 12 is 4.",
+  "len.i7": "How far above the chin does the guide put the bottom of the nose?",
+  "len.i7.why": "Bottom of the nose to chin is one of three equal parts: 15 divided by 3 is 5.",
+  "len.i8": "How far above the chin does the guide put the bottom of the nose?",
+  "len.i8.why": "Bottom of the nose to chin is one of three equal parts: 21 divided by 3 is 7.",
+  "len.i9": "How wide is one eye in the guide?",
+  "len.i9.why": "The guide counts five eye widths across: 15 divided by 5 is 3.",
+  "len.i10": "How wide is one eye in the guide?",
+  "len.i10.why": "The guide counts five eye widths across: 20 divided by 5 is 4.",
+  "len.i11": "How wide is one eye in the guide?",
+  "len.i11.why": "The guide counts five eye widths across: 10 divided by 5 is 2.",
+  "len.i12": "How far apart does the guide put the inner corners of the two eyes?",
+  "len.i12.why": "In the guide one more eye would just fit between the two.",
+  "len.i13": "How far apart does the guide put the inner corners of the two eyes?",
+  "len.i13.why": "In the guide one more eye would just fit between the two.",
+  "len.i14": "How tall does the guide draw the ears?",
+  "len.i14.why": "From the brows to the bottom of the nose is one third: 18 divided by 3 is 6.",
+  "len.i15": "Where does the guide put the brows, measured from the top of the head?",
+  "len.i15.why": "6 cm to the hairline and one third of 18, which is 6: together 12.",
+  "len.i16": "What was measured wrongly?",
+  "len.i16.why": "Half of the face is lower than half of the head.",
+  "len.i17": "What do you draw?",
+  "len.i17.why": "The guide is a start. What you measured on this head counts.",
+  "len.i18": "What follows?",
+  "len.i18.why": "Faces differ. A rule that many faces do not fit is no law.",
+  "len.i19": "Which change makes the head look younger to many viewers?",
+  "len.i19.why": "Small children have a large skull above a small face.",
+  "len.i20": "Does the guide still fit?",
+  "len.i20.why": "When the head tilts, some parts turn away and look shorter.",
+  "len.i21": "What is wrong with the test?",
+  "len.i21.why": "Nearer to your eye the pencil covers more. Keep the arm straight both times.",
+  "len.i22": "What can you say?",
+  "len.i22.why": "Distances differ from face to face. Neither is better.",
+  "len.i23": "What do you do?",
+  "len.i23.why": "The guide helps you to notice the difference. Then you draw what is there.",
+  "len.i24": "How do you find the middle for the eyes?",
+  "len.i24.why": "The hat stands above the skull, and the brim lies below its top. Feel for the round form."
+ }
+}

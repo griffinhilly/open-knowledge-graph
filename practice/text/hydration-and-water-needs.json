@@ -49,6 +49,10 @@
   "reads-the-wrong-bar": {
    "means": "Your child may lose track of which bar is asked for.",
    "next": "Say, \"Put a finger on the name first, then follow it to the end of the bar.\""
+  },
+  "sees-a-loss-where-none-is": {
+   "means": "Your child may have missed that the body stays quiet and cool here.",
+   "next": "Ask, \"Where does water leave the body here?\""
   }
  },
  "lines": {

@@ -1,0 +1,706 @@
+{
+ "topic": "eye-contact-audience-connection",
+ "learner": "self",
+ "understand": {
+  "aim": "the aim is that people feel addressed; looking at them is one way to it",
+  "ways": "others are: names, questions, pauses, turning toward them, signs, pictures",
+  "face": "nobody has to look right into the eyes: in a study with 46 talks people felt the same amount of eye contact when the other one looked at their mouth",
+  "long": "how long feels good: in a museum study with nearly 500 people about three seconds on average, for most between two and five; that was for films of a face, not for talks",
+  "hard": "for many people eye contact is hard or even painful, many autistic people among them; it says nothing about honesty or respect",
+  "custom": "in some families and places it is polite to look away from older people",
+  "spread": "look into different parts of the room, also to the back and the sides",
+  "notes": "look at the card, look up, then speak",
+  "video": "on video people see you looking at them if you look at the lens"
+ },
+ "can": {
+  "reach": {
+   "claim": "recognize",
+   "does": "tells whether people are addressed, some are left out, or the speaker is with the notes"
+  },
+  "reason": {
+   "claim": "recognize",
+   "does": "takes in the reason that somebody gives for looking away"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans how everybody in a room is addressed, with or without looks"
+  },
+  "study": {
+   "claim": "explain",
+   "does": "says what a small study shows and what it does not show"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "thinks-only-eyes-count": {
+   "looks": "thinks that only eye contact reaches people",
+   "suggests": "many rules for speakers say so",
+   "next": "ask: do the people notice that they are meant?"
+  },
+  "overlooks-who-is-left-out": {
+   "looks": "overlooks a part of the room",
+   "suggests": "one looks where somebody nods",
+   "next": "draw the room and shade in who is meant"
+  },
+  "takes-looking-away-for-rude": {
+   "looks": "does not take in the reason that was given",
+   "suggests": "one learned early: look at me when I am speaking to you",
+   "next": "read the reason once more; the person says it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-reached",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reach",
+    "groups": {
+     "r": "they are addressed",
+     "l": "a part of them is left out",
+     "n": "the words go to notes, a screen or a thing"
+    },
+    "items": [
+     {
+      "t": "Kofi looks to the left for one thought and to the back for the next.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "“You at the window, can you see it?” asks Rosa.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "He reads a line from the card, looks up, and then says it.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "She looks past the faces, but asks each row a question.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "He cannot see, and turns to where the voices come from.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "She lets her eyes rest on one row after the other.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "He signs toward the left side, then toward the right.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "“Who had the same thought?” She waits until hands go up.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "On video he looks into the lens for the last sentence.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "She calls three people by name and thanks them.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      }
+     },
+     {
+      "t": "He looks at their chins, and they feel that they are meant.",
+      "g": "r",
+      "e": {
+       "l": "thinks-only-eyes-count",
+       "n": "thinks-only-eyes-count"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rosa speaks only to the teacher.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "He looks at his two friends the whole time.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "She stands so that the right side sees her back.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "He asks only the first row.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "She looks at those who nod, and never at the others.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "He looks only into the camera, and the class in the room gets nothing.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "The people at the back do not get one look or word.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "She explains the model to the boy beside her, softly.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "He takes questions only from the left.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "She speaks to the jury, though the hall is full.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "On video he answers only those whose picture is on.",
+      "g": "l",
+      "e": {
+       "r": "overlooks-who-is-left-out"
+      }
+     },
+     {
+      "t": "Kofi reads all four pages without a pause.",
+      "g": "n"
+     },
+     {
+      "t": "She talks to the slide behind her.",
+      "g": "n"
+     },
+     {
+      "t": "He explains the picture with his nose in the picture.",
+      "g": "n"
+     },
+     {
+      "t": "Her eyes follow her finger along the lines to the end.",
+      "g": "n"
+     },
+     {
+      "t": "He speaks to the floor cable that he is untangling.",
+      "g": "n"
+     },
+     {
+      "t": "She reads out every word that is on the wall anyway.",
+      "g": "n"
+     },
+     {
+      "t": "He looks for the right page while he goes on speaking.",
+      "g": "n"
+     },
+     {
+      "t": "She says the most important sentence into her folder.",
+      "g": "n"
+     },
+     {
+      "t": "On video he reads from a window at the far right.",
+      "g": "n"
+     },
+     {
+      "t": "He looks at the clock in every pause and at the card in between.",
+      "g": "n"
+     },
+     {
+      "t": "She writes on the board and talks to the chalk.",
+      "g": "n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-somebody-looks-away",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reason",
+    "groups": {
+     "c": "it is polite where they live or grew up",
+     "b": "body or senses",
+     "t": "it helps them to think or to feel safe"
+    },
+    "items": [
+     {
+      "t": "“With us you lower your eyes when Grandfather speaks.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I learned: whoever stares at a teacher is cheeky.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“In my family you look at the hands of the one who tells the story.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“To older women I say hello with my eyes down.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“At prayer nobody looks at anybody.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“Where I grew up, a long look means: I want to fight.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“My aunts would find it bold if I looked straight at them.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“We show respect by listening with bowed heads.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“In our village you look strangers in the face only briefly.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“During the speech of the oldest we all look at the fire.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“My parents taught me: do not look guests in the eye while they eat.”",
+      "g": "c",
+      "e": {
+       "b": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I am autistic. When I look into eyes, I stop hearing the words.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“Eyes are too much for me; it almost hurts.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I see only shadows, so I turn my ear toward you.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“Bright light behind a face gives me a migraine.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“My eyes move by themselves; I cannot hold them still.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I read lips, so I look at the mouth.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I see only the edges, so I look past you in order to see you.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“Since the accident I get dizzy when I look up.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“My tic pulls my head to the side.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“With my glasses broken, all faces are fog.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I have a stiff neck, and you are so tall.”",
+      "g": "b",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "t": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I look at the ceiling when I search for a word.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“When it is about something sad, I would rather look out of the window.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“In the car I can talk best. Nobody looks at me there.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I look at my pencil, or I lose my sentence.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“Working out sums goes better when I look at the wall.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I am shy at first. After ten minutes it is better.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“When I am ashamed, I look at my shoes.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“When many people talk, I look at the floor to sort my thoughts.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I shut my eyes to remember the picture.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“When everybody looks at me, I look at the plant at the back.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     },
+     {
+      "t": "“I look down when I decide what to tell and what not.”",
+      "g": "t",
+      "e": {
+       "c": "takes-looking-away-for-rude",
+       "b": "takes-looking-away-for-rude"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-to-reach-a-room",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Kofi finds looks easy, but always looks at his friends.",
+      "i": "divide the room into four fields; one thought to each; a sticker on the card for the back corner"
+     },
+     {
+      "s": "Rosa is autistic, and eyes are too much for her.",
+      "i": "look at foreheads, chins or the back wall; greet at the start; a question to each side; say if she likes: “I look away so that I can think”"
+     },
+     {
+      "s": "Emil hardly sees anything.",
+      "i": "arrange with the class: “Please say your name when you ask”; turn to the voice; pauses for reactions"
+     },
+     {
+      "s": "Mei speaks on video to thirty dark tiles.",
+      "i": "a sticker beside the lens; look there for the first and last sentence; questions with the chat; names"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented speaker: {s}",
+   "ask": "draw the room or the screen from above | plan three means by which everybody notices: I am meant; at most one of them is eye contact | some: {i} | put them at three places in a talk of one minute | what would you say if somebody demanded: “Look at people!”? | last: try your plan with cups or chairs as listeners, if you like",
+   "watch": [
+    {
+     "see": "all four corners of your room get something",
+     "means": "then nobody has to be stared at",
+     "next": "halve your means and see if it still works"
+    },
+    {
+     "see": "you wrote only: “Look at them more”",
+     "means": "that is one way, and for some a hard one",
+     "next": "add a question and a pause"
+    },
+    {
+     "see": "eyes are too much for you as well",
+     "means": "that is so for many people, and it is no fault",
+     "next": "look at the mouth, the forehead or the wall; most people do not notice; you need not explain it"
+    },
+    {
+     "see": "somebody forces you to look them in the eye, and it hurts",
+     "means": "nobody has to put up with that",
+     "next": "tell a grown-up you trust what helps you instead"
+    }
+   ],
+   "safety": "nobody has to look anybody in the eye for this; cups will do"
+  },
+  {
+   "id": "how-far-does-the-study-reach",
+   "can": "study",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Good speakers look at each person for 3 to 5 seconds.”",
+      "f": "nearly 500 visitors of a museum watched films of a face looking at them; about 3 seconds felt best on average, for most between 2 and 5",
+      "g": "it was about one face on film, not about talks; as a rule of thumb it is possible, as a law it is not"
+     },
+     {
+      "c": "“People notice at once if you do not look into their eyes.”",
+      "f": "46 people talked for four minutes; the other one looked at their eyes, or mostly at their mouth; both groups felt the same amount of eye contact",
+      "g": "it speaks against the claim, for talks face to face; how it is from a stage was not tested"
+     },
+     {
+      "c": "“Whoever looks away is not listening.”",
+      "f": "in reports by autistic people many tell that eye contact is too much for them, and some that it hurts",
+      "g": "it speaks against it: for some, looking away is what makes listening possible"
+     },
+     {
+      "c": "“Look at the lens, and they feel that you see them.”",
+      "f": "no study here; one can try it: film a cup as you look at the lens, then at the picture on the screen",
+      "g": "a trial can show it at once; it needs no study"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a claim: {c} | what is known: {f}",
+   "ask": "who took part, and in what? | is that the same as a talk in front of a class? | does it support the claim, speak against it, or does it not reach that far? | one answer: {g} | write the claim so that it is right | last: plan a test with your class or family that would fit better, without forcing anybody to look",
+   "watch": [
+    {
+     "see": "you say where the finding ends",
+     "means": "that is what the sentence with the 3 seconds lacks",
+     "next": "look for a rule about sleep or learning that has been stretched in the same way"
+    },
+    {
+     "see": "you call it worthless, since only 46 took part",
+     "means": "a small study can be a good hint",
+     "next": "ask what a second one should do differently"
+    },
+    {
+     "see": "you count seconds while you speak",
+     "means": "then you have no head left for your talk",
+     "next": "one thought to one part of the room; that is enough"
+    }
+   ],
+   "safety": "in a test nobody has to look anybody in the eye"
+  }
+ ],
+ "left_out": {
+  "hands, face": "facial-expressions-gestures has them",
+  "body language in general": "nonverbal-communication-in-speaking has it"
+ },
+ "sources": [
+  "https://www.bps.org.uk/research-digest/psychologists-have-identified-length-eye-contact-people-find-most-comfortable (summary only: 3.3 seconds, nearly 500 people)",
+  "https://www.bps.org.uk/research-digest/heres-simple-trick-anyone-who-finds-eye-contact-too-intense (summary only: 46 people)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5705114 (page showed only a check of the browser; summary only)",
+  "customs of looking away: from memory",
+  "https://www.bps.org.uk/research-digest/heres-simple-trick-anyone-who-finds-eye-contact-too-intense (opened)",
+  "https://www.bps.org.uk/research-digest/psychologists-have-identified-length-eye-contact-people-find-most-comfortable (opened)",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0188446 (opened)"
+ ],
+ "lines": {
+  "reach": "a moment in an invented talk. what happens to the listeners?",
+  "reach.r": "people notice that they are meant, whether by looks, words or gestures",
+  "reach.l": "some get everything, others nothing; mostly the speaker does not notice",
+  "reach.n": "the words go to paper or wall; a glance is fine, but not while the main thing is said",
+  "reach.w1": "people notice that they are meant, whether by looks, words or gestures | in a study people did not notice the difference between a look at the eyes and one at the mouth",
+  "reason": "an invented person tells why they do not look others in the eye. what is the reason?",
+  "reason.c": "it is a custom, as looking is one elsewhere; neither is the only right one",
+  "reason.b": "eyes, brain, pain or light make it hard; nobody owes anybody eye contact",
+  "reason.t": "looking away makes room for a thought or takes off pressure"
+ }
+}

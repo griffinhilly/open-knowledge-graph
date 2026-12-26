@@ -1,0 +1,798 @@
+{
+ "topic": "moral-language-meaning",
+ "learner": "self",
+ "understand": {
+  "q": "what do we do when we say “good,” “wrong” or “ought”?",
+  "uses": "“good” can praise a tool for its purpose (a good knife), tell what I like (good soup), or judge right and wrong (a good deed)",
+  "state": "cognitivism: a moral sentence states a belief that can be true or false",
+  "voice": "emotivism: it voices an attitude, somewhat like “boo!” or “hooray!”; it does not report that I have this attitude",
+  "tell": "prescriptivism (R. M. Hare): it guides action, like an order that holds for all like cases",
+  "tests": "G. E. Moore's test: for each definition of “good” one can still ask “but is it good?”; the “if” test: “if lying is wrong, then ...” does not boo anything, and yet “wrong” seems to mean the same",
+  "twin": "moral-facts-and-objectivity-debate asks whether there are moral facts; this page asks what the words do"
+ },
+ "can": {
+  "use": {
+   "claim": "recognize",
+   "does": "tells three uses of good, right and ought"
+  },
+  "theory": {
+   "claim": "explain",
+   "does": "tells which theory of moral talk is described"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "tests a definition by putting it in the place of the word"
+  },
+  "iftest": {
+   "claim": "produce",
+   "does": "shows a strength and a difficulty of each theory"
+  }
+ },
+ "errors": {
+  "purpose-for-moral": {
+   "looks": "mixes up fit for a purpose and morally good",
+   "suggests": "the same “good” or “should” can do different jobs",
+   "next": "ask: good for what? if there is an answer, it is the other use"
+  },
+  "taste-for-moral": {
+   "looks": "mixes up liking and judging",
+   "suggests": "a liking and a judgment can use the same words",
+   "next": "ask: would the speaker say that others are wrong if they disagree?"
+  },
+  "takes-another-theory": {
+   "looks": "names another theory",
+   "suggests": "may go by the example and not by what the sentence is said to do",
+   "next": "ask: does it state, voice or guide?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-good-is-meant",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "use",
+    "groups": {
+     "m": "it judges right and wrong",
+     "p": "it says that something fits a purpose",
+     "t": "it says what somebody likes"
+    },
+    "items": [
+     {
+      "t": "It was GOOD of him to own up before anybody asked.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "Laughing at her accent was WRONG!",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "You OUGHT to give the money back, although nobody has missed it.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "She is a GOOD person: whoever is in trouble can count on her.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "“That is not RIGHT,” said Nora. “He did the work, and you take the praise.”",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "One SHOULD not read other people's letters, and I did.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "To keep silent when Ben was blamed was BAD of me.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "A GOOD deed need not be a big one, says my uncle, and he carries the bags upstairs.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "We OWE the guests the truth about the water.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "The king was a clever man and a CRUEL one.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "It is not FAIR that only the tall ones get a turn.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "You MUST not trick somebody who trusts you.",
+      "g": "m",
+      "e": {
+       "p": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "This is a GOOD knife. It cuts through rope.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "“For bread you SHOULD let the dough rest an hour,” the baker told me.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "That is the WRONG key! I have tried it, and it does not turn.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "If you want to see the comet, you OUGHT to get up at four.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "Clay is BAD soil for carrots.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "A GOOD map shows the footpaths too.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "Take the left tunnel, that is the RIGHT one for the harbor.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "The rope is too thin. For climbing it is no GOOD.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "You MUST turn the lid to the left, or it will not open.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "As a burglar he was GOOD: no lock could stop him.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "Plants on this side SHOULD get less water, otherwise they rot.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "My old boots are still BETTER on ice than the new ones.",
+      "g": "p",
+      "e": {
+       "m": "purpose-for-moral",
+       "t": "taste-for-moral"
+      }
+     },
+     {
+      "t": "Mmm, GOOD soup!",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "The blue one is NICER, I think. Each to his own.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "I had a GOOD time at the lake. Lars was bored.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "For me there is nothing BETTER than rain on a tent.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "“What a BAD song!” “Really? I could hear it all day.”",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "Jazz is GREAT, says Pia. Her brother runs from the room.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "The smell of wet dogs is AWFUL to him. She loves it.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "Vanilla is the BEST. Do not ask me why.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "He finds old churches WONDERFUL, and his children find them cold.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "“A GOOD film?” “If you like sad ones. I do.”",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "Olives taste BAD to me. More for you!",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     },
+     {
+      "t": "Sunday mornings in bed are simply the RIGHT thing for me.",
+      "g": "t",
+      "e": {
+       "m": "taste-for-moral",
+       "p": "purpose-for-moral"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sentence-do",
+   "can": "theory",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "theory",
+    "groups": {
+     "s": "it states something true or false (cognitivism)",
+     "v": "it voices an attitude (emotivism)",
+     "g": "it tells people what to do (prescriptivism)"
+    },
+    "items": [
+     {
+      "t": "“Stealing is wrong” is a sentence like “the lake is deep”: it is so, or it is not so.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "When two people argue about what is fair, at most one of them can be right.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Someone who says “that was unjust” puts forward a claim, and claims can turn out mistaken.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "With “cruel” we name a feature of the act. We may be wrong about it, as about its date.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "I used to believe that it was all right. I now know better. So there was something to know.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Moral sentences can stand in a proof: from two true ones a third true one follows.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "“You ought to help” expresses a belief, and beliefs aim at the truth.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Words such as “just” refer to something, as “round” does.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "You can ask of “lying is wrong” what you ask of any report: is that correct?",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "To judge that a deed is good is to take it that things are a certain way.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "What makes the sentence about promises right or wrong is not my mood but how the matter stands.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "If I call the tax unfair and it is fair, then I have said something false.",
+      "g": "s",
+      "e": {
+       "v": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "“Stealing is wrong!” Read it as “Stealing, boo!”",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Moral words are like a sigh, a hiss or a cheer.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "With “that was mean” I do not tell you about my anger. I let it show.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Take the feeling out of “shame on him,” and nothing is left that could be true.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "We say “good” in order to warm others to a thing, as one claps to get a hall clapping.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Two people quarrel over the hunt. They agree on every fact. What clashes is how they feel, and their words carry that.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "“Cheating is bad” has the sense of a frown put into words.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "A cheer cannot be false. No more can “courage is good.”",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "By calling it noble she waves a flag for it. She does not measure anything.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "The word “wrong” adds no fact to the sentence. It adds a tone, like a row of angry exclamation marks.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Moral talk vents and stirs. That is its whole job.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "It is less like reading a thermometer and more like shivering out loud.",
+      "g": "v",
+      "e": {
+       "s": "takes-another-theory",
+       "g": "takes-another-theory"
+      }
+     },
+     {
+      "t": "“Stealing is wrong” comes down to: do not steal, whoever you are.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Whoever says “one ought to share” and never shares has not understood his own words, because they were an instruction to himself too.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Moral words answer the question “what shall I do?” as a signpost answers “which way?”",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "By saying “that is right” I recommend the act to everybody in the same place.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "“You ought to” belongs with “shut the door,” only that it goes out to all like cases.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "If I call it wrong for you, I must also forbid it to myself. That is how the word works.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "The point of “good” is to guide choices. Praise for a deed says: choose like this.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "It is an order without a uniform. It is addressed to everyone, the speaker included.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Such sentences are not there to inform. They tell people how to act.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "A moral judgment is an imperative that one is ready to have applied to oneself.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "Ask what the sentence is for. It directs what people do, and it does so for every similar case.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     },
+     {
+      "t": "To accept “lying is wrong” means to take on a rule: no lies, not from me either.",
+      "g": "g",
+      "e": {
+       "s": "takes-another-theory",
+       "v": "takes-another-theory"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-what-good-means",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "“Good” just means: pleasant.",
+      "x": "“the prank was pleasant, but was it good?” sounds like a real question; reply: maybe we only have not thought it through"
+     },
+     {
+      "d": "“Right” just means: allowed by law.",
+      "x": "“it is legal, but is it right?” people ask that all the time; reply: perhaps they mean a law as it should be, and that takes us back to right"
+     },
+     {
+      "d": "“Good” just means: what most of us are for.",
+      "x": "“most are for it, but is it good?” is just what a minority asks; reply: maybe the minority hopes that more will be for it later"
+     },
+     {
+      "d": "“Good” just means: it helps people to live well.",
+      "x": "“it helps them to live well, but is it good?” already sounds stranger; some thinkers defend this one; reply: a true definition can still surprise, as water was found to be H2O"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: “{d}”",
+   "ask": "put the definition in the place of the word in three sentences of your own | does each still say the same? | then ask Moore's question: “it is ..., but is it good?” does that sound like a real question, or like “he is a bachelor, but is he unmarried?” | some thoughts: {x} | last: how could the one who gave the definition reply?",
+   "watch": [
+    {
+     "see": "all three sentences still work",
+     "means": "you may have picked easy ones",
+     "next": "take a sentence in which somebody disagrees with the crowd"
+    },
+    {
+     "see": "Moore's question sounds silly to you",
+     "means": "that would speak for the definition",
+     "next": "ask somebody else whether it sounds silly to them"
+    },
+    {
+     "see": "you want to say that the word has no meaning then",
+     "means": "Moore did not think so",
+     "next": "say: it has a meaning, and perhaps no shorter word for it"
+    },
+    {
+     "see": "the definition fits “good knife” but not “good deed”",
+     "means": "two uses of one word",
+     "next": "say which use the definition is about"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "boo-and-if",
+   "can": "iftest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Emotivism: moral sentences voice an attitude, like “boo!”",
+      "x": "explains why moral talk is heated and moves us; hard: “if boo, then ...” makes no sense; reply: we also voice attitudes about how attitudes fit together"
+     },
+     {
+      "t": "Prescriptivism: moral sentences guide action, like an order to all.",
+      "x": "explains why saying and doing belong together; hard: an order cannot be “mistaken”; reply: I can take back an order that I would not want for all"
+     },
+     {
+      "t": "Cognitivism: moral sentences state beliefs that are true or false.",
+      "x": "explains questions, “if” sentences and mistakes easily; hard: what are these truths about, and why do they move us? reply: numbers cannot be seen either"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a theory of moral talk: {t}",
+   "ask": "explain it in two sentences with the example “breaking promises is wrong” | say what it explains well | then try three sentences on it: 1 “Is breaking promises wrong?” 2 “If breaking promises is wrong, then getting your brother to do it is wrong too.” 3 “I used to think it was fine. I was mistaken.” | which of the three is hard for the theory? | some thoughts: {x} | write the best reply you can find",
+   "watch": [
+    {
+     "see": "you say that emotivists find morality unimportant",
+     "means": "they do not; people cheer and boo for what matters most to them",
+     "next": "write what a caring emotivist would say"
+    },
+    {
+     "see": "all three sentences seem easy",
+     "means": "say them aloud with “boo” or “do not” in the place of “wrong”",
+     "next": "mark the one that breaks"
+    },
+    {
+     "see": "you mix up “voices” and “reports”",
+     "means": "“ouch!” voices pain, “I am in pain” reports it",
+     "next": "try the same with “boo” and “I dislike it”"
+    },
+    {
+     "see": "your reply is weak",
+     "means": "philosophers have worked on this for decades",
+     "next": "write what would have to be shown"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which theory is true": "never scored",
+  "whether there are moral facts": "moral-facts-and-objectivity-debate",
+  "torture as the example": "replaced by promises and lies",
+  "naturalism and non-naturalism by name": "only the test of definitions"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-cognitivism/",
+  "https://plato.stanford.edu/entries/moore-moral/",
+  "https://plato.stanford.edu/entries/hare/",
+  "https://plato.stanford.edu/entries/metaethics/"
+ ],
+ "lines": {
+  "use": "what does the word do here?",
+  "use.m": "it says how one should treat others or what kind of person one should be",
+  "use.p": "you can answer “good for what?” or “to do what?”",
+  "use.t": "it tells of a taste; another person can like something else and make no mistake",
+  "theory": "somebody explains moral talk. Which theory is it?",
+  "theory.s": "the sentence is said to describe, so it can be correct or mistaken",
+  "theory.v": "the sentence is said to let a feeling out or stir one up; it states nothing",
+  "theory.g": "the sentence is said to guide action, like an order for all like cases"
+ }
+}

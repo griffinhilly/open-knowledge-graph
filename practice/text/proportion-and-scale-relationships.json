@@ -1,0 +1,162 @@
+{
+ "title": "Proportion and scale",
+ "intro": "You are learning how proportion keeps a shape, and how scale compares a thing with what is outside it. You also learn how distance changes what looks large.",
+ "errors": {
+  "adds-the-same-amount": {
+   "means": "You may think that equal steps keep a shape.",
+   "next": "Divide the long side by the short side, before and after."
+  },
+  "changes-one-side-only": {
+   "means": "You may be looking at one number only.",
+   "next": "Say it in words: how many times as wide, and how many times as high?"
+  },
+  "turns-it-round": {
+   "means": "You may have mixed up which number goes with which.",
+   "next": "Write a word next to each number."
+  },
+  "forgets-the-distance": {
+   "means": "You may be taking a measure for the way a thing looks.",
+   "next": "Hold your hand near your eye, then at arm’s length."
+  },
+  "mixes-parts-and-outside": {
+   "means": "Comparing parts and comparing with the outside are often mixed up.",
+   "next": "Ask: is the second thing a part of the first?"
+  },
+  "takes-a-measure-for-a-comparison": {
+   "means": "You may have filled in a comparison without noticing.",
+   "next": "Ask: large next to what?"
+  }
+ },
+ "tasks": {
+  "find-the-missing-side": {
+   "title": "Find the missing side",
+   "about": "This checks that you can work with equal ratios."
+  },
+  "keep-the-shape": {
+   "title": "Keep the shape",
+   "about": "This checks that you can keep a shape, and allow for distance."
+  },
+  "parts-or-outside": {
+   "title": "Parts or outside?",
+   "about": "This checks that you can tell proportion, scale and a bare measure apart."
+  },
+  "one-notice-two-distances": {
+   "title": "One notice, two distances",
+   "materials": "pencil and paper",
+   "setup": "Message: “{msg}”\nFirst reader: {n} away. Second reader: {f} away.",
+   "say": "Write the message by hand, just large enough to read from the first distance. Measure the height of a letter. How many times as far is the second reader? Work out the new height. Write the message that large, on several sheets if you need to.\nHang both at eye height, or lean them on a table. Walk back and test them. A partner with other eyes can test too. Note where your sum was right. Note what else mattered: thick strokes, light, or space between letters.",
+   "watch": [
+    {
+     "see": "When you multiply the height by the growth in distance:",
+     "means": "You have the main idea.",
+     "next": "Predict the size for twice as far again."
+    },
+    {
+     "see": "If the letters are taller but as thin as before:",
+     "means": "The parts of each letter did not grow with it.",
+     "next": "Make the strokes wider by the same number."
+    },
+    {
+     "see": "When one reader needs larger letters than another:",
+     "means": "Eyes differ, and many people see less sharply with age.",
+     "next": "Plan for the reader who sees least."
+    },
+    {
+     "see": "If the letters do not fit on the sheet:",
+     "means": "Your size is right, but the sheet is too small.",
+     "next": "Shorten the message or use more sheets."
+    }
+   ],
+   "safety": "Hang and read the sheets indoors, with your feet on the floor. Use no chair and no ladder."
+  },
+  "strange-on-purpose": {
+   "title": "Strange on purpose",
+   "materials": "pencil and paper",
+   "setup": "Thing: {x}. Neighbor: {o}.",
+   "say": "Draw the thing three times, small and simple. First, draw it as it is. Second, keep all its parts as they were, but put it next to the neighbor and make it the larger one. Third, change one part only and leave the rest.\nUnder each drawing, write which sizes you compared. What could each picture be used for: a joke, a warning or an ad?",
+   "watch": [
+    {
+     "see": "If the thing changed its shape in your second drawing:",
+     "means": "You changed scale and proportion together.",
+     "next": "Divide height by width in drawings one and two."
+    },
+    {
+     "see": "If drawing two looks like drawing one without the neighbor:",
+     "means": "That is the point: scale needs something to compare with.",
+     "next": "Cover the neighbor with your hand and look again."
+    },
+    {
+     "see": "If drawing three looks like a mistake:",
+     "means": "The change may be too small to look planned.",
+     "next": "Double the change."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "shape.i1": "Which print shows all of it, with no strip cut off and nothing stretched? Tap one. Then tap the check mark.",
+  "shape.i1.why": "Both sides are multiplied by 3: 4 × 3 = 12 and 6 × 3 = 18.",
+  "shape.i2": "Which print shows all of it, with no strip cut off and nothing stretched? Tap one. Then tap the check mark.",
+  "shape.i2.why": "Both sides are multiplied by 2: 5 × 2 = 10 and 7 × 2 = 14.",
+  "shape.i3": "Which print shows all of it, with no strip cut off and nothing stretched? Tap one. Then tap the check mark.",
+  "shape.i3.why": "Both sides are multiplied by 4: 3 × 4 = 12 and 5 × 4 = 20.",
+  "shape.i4": "Which print shows all of it, with no strip cut off and nothing stretched? Tap one. Then tap the check mark.",
+  "shape.i4.why": "Both sides are multiplied by 2: 8 × 2 = 16 and 10 × 2 = 20.",
+  "shape.i5": "Which print shows all of it, with no strip cut off and nothing stretched? Tap one. Then tap the check mark.",
+  "shape.i5.why": "Both sides are multiplied by 6: 2 × 6 = 12 and 3 × 6 = 18.",
+  "shape.i6": "How high must its letters be to look the same size? Tap one. Then tap the check mark.",
+  "shape.i6.why": "20 feet is 4 times 5 feet, so the letters need 4 times the height.",
+  "shape.i7": "How high must its letters be to look the same size? Tap one. Then tap the check mark.",
+  "shape.i7.why": "40 feet is 4 times 10 feet, so the letters need 4 times the height.",
+  "shape.i8": "How high must its letters be to look the same size? Tap one. Then tap the check mark.",
+  "shape.i8.why": "30 feet is 3 times 10 feet, so the letters need 3 times the height.",
+  "shape.i9": "How high must its letters be to look the same size? Tap one. Then tap the check mark.",
+  "shape.i9.why": "30 feet is 5 times 6 feet, so the letters need 5 times the height.",
+  "shape.i10": "How high must its letters be to look the same size? Tap one. Then tap the check mark.",
+  "shape.i10.why": "20 feet is 4 times 5 feet, so the letters need 4 times the height.",
+  "shape.i11": "Which headline keeps the same ratio of headline to text? Tap one. Then tap the check mark.",
+  "shape.i11.why": "25 ÷ 10 = 2.5, and 2.5 × 14 = 35.",
+  "shape.i12": "Which headline keeps the same ratio of headline to text? Tap one. Then tap the check mark.",
+  "shape.i12.why": "24 ÷ 12 = 2, and 2 × 18 = 36.",
+  "shape.i13": "Which headline keeps the same ratio of headline to text? Tap one. Then tap the check mark.",
+  "shape.i13.why": "12 ÷ 8 = 1.5, and 1.5 × 20 = 30.",
+  "shape.i14": "Which headline keeps the same ratio of headline to text? Tap one. Then tap the check mark.",
+  "shape.i14.why": "15 ÷ 10 = 1.5, and 1.5 × 16 = 24.",
+  "shape.i15": "Which headline keeps the same ratio of headline to text? Tap one. Then tap the check mark.",
+  "shape.i15.why": "30 ÷ 12 = 2.5, and 2.5 × 16 = 40.",
+  "shape.i16": "How high is it, if nothing is stretched? Tap one. Then tap the check mark.",
+  "shape.i16.why": "The height is 1/3 of the width, and 1/3 of 12 is 4.",
+  "shape.i17": "How high is it, if nothing is stretched? Tap one. Then tap the check mark.",
+  "shape.i17.why": "The height is 2/5 of the width, and 2/5 of 20 is 8.",
+  "shape.i18": "How high is it, if nothing is stretched? Tap one. Then tap the check mark.",
+  "shape.i18.why": "The height is 3/4 of the width, and 3/4 of 24 is 18.",
+  "shape.i19": "How high is it, if nothing is stretched? Tap one. Then tap the check mark.",
+  "shape.i19.why": "The height is 4/6 of the width, and 4/6 of 9 is 6.",
+  "shape.i20": "How high is it, if nothing is stretched? Tap one. Then tap the check mark.",
+  "shape.i20.why": "The height is 3/8 of the width, and 3/8 of 40 is 15.",
+  "shape.i21": "How high is the seat in the drawing? Tap one. Then tap the check mark.",
+  "shape.i21.why": "The seat has one quarter of the height of the door; 6 ÷ 4 = 1.5.",
+  "shape.i22": "How high is the seat in the drawing? Tap one. Then tap the check mark.",
+  "shape.i22.why": "The seat has one quarter of the height of the door; 5 ÷ 4 = 1.25.",
+  "shape.i23": "How high is the seat in the drawing? Tap one. Then tap the check mark.",
+  "shape.i23.why": "The seat has one quarter of the height of the shelf; 7 ÷ 4 = 1.75.",
+  "shape.i24": "How high is the seat in the drawing? Tap one. Then tap the check mark.",
+  "shape.i24.why": "The seat has one fifth of the height of the door; 8 ÷ 5 = 1.6.",
+  "shape.i25": "How high is the seat in the drawing? Tap one. Then tap the check mark.",
+  "shape.i25.why": "The seat has one half of the height of the counter; 5 ÷ 2 = 2.5.",
+  "shape.i26": "You add 2 inches to both sides of a 4 by 6 photo. What happens to its shape? Tap one. Then tap the check mark.",
+  "shape.i26.why": "4 ÷ 6 is about 0.67, 6 ÷ 8 is 0.75; a square has 1.",
+  "shape.i27": "For which rectangle does adding the same amount to both sides keep the shape? Tap one. Then tap the check mark.",
+  "shape.i27.why": "A square stays a square; in any other rectangle the ratio moves toward 1.",
+  "shape.i28": "Where is the mistake? Tap one. Then tap the check mark.",
+  "shape.i28.why": "3 ÷ 5 and 6 ÷ 10 are both 0.6, so the shape is the same.",
+  "shape.i29": "What will people see? Tap one. Then tap the check mark.",
+  "shape.i29.why": "The width is multiplied by 20 and the height by 1, so the shape is stretched sideways.",
+  "shape.i30": "What is true? Tap one. Then tap the check mark.",
+  "shape.i30.why": "Points are a fixed measure (72 to an inch); next to a billboard, a third of an inch is tiny.",
+  "kind": "What does the sentence compare? Tap one. Then tap the check mark.",
+  "kind.p": "Both sizes belong to one thing, so this is proportion.",
+  "kind.o": "The thing is held against something that is not part of it, so this is scale.",
+  "kind.m": "There is one number and nothing to compare it with."
+ }
+}

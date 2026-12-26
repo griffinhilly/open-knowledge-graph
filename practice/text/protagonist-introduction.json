@@ -1,0 +1,179 @@
+{
+ "title": "Whose story is it?",
+ "intro": "You are learning to find the main character by the question that the story follows.",
+ "errors": {
+  "nicest-or-strongest": {
+   "means": "Hero and main character may have got mixed up.",
+   "next": "Ask whose wish or trouble is followed to the end."
+  },
+  "teller-or-first": {
+   "means": "The teller, the first name or the title may have caught your eye.",
+   "next": "Ask whether the end answers this person’s question."
+  },
+  "trait-for-job": {
+   "means": "It is easy to follow good or strong people and take that for a reason.",
+   "next": "Ask whether a side character could be like that too."
+  },
+  "telling-for-job": {
+   "means": "The way of telling may have looked like a reason.",
+   "next": "Ask whether a bystander could tell the story."
+  },
+  "job-overlooked": {
+   "means": "A reason about wish, choice or outcome may have slipped past, perhaps because the person is not nice.",
+   "next": "Ask whether the story’s question hangs on it."
+  }
+ },
+ "tasks": {
+  "whose-story-is-it": {
+   "title": "Whose story is it?",
+   "about": "This checks that you can find the protagonist in a short outline."
+  },
+  "is-that-a-good-reason": {
+   "title": "Is that a good reason?",
+   "about": "This checks that you can tell a reason that shows whose story it is from one that does not."
+  },
+  "the-side-door": {
+   "title": "The side door",
+   "materials": "paper and pencil",
+   "setup": "The events:\n{s}\nThe new protagonist:\n{n}",
+   "say": "Who is the protagonist of the story as it stands? Take each person out and see.\nNow tell the same events in eight sentences as the story of the new one.\nGive this person a wish or a worry. One question you could follow: {q}\nWhat becomes unimportant, and what becomes big?\nDoes your new protagonist have to be nice?\nNext time you see a film, ask at the end: whose story would a side character tell?",
+   "watch": [
+    {
+     "see": "If the old main character still does everything important:",
+     "means": "The center has not moved.",
+     "next": "Show what the new one decides."
+    },
+    {
+     "see": "If the new one only looks on and tells:",
+     "means": "Then this is the teller, not the protagonist.",
+     "next": "Give this person something to want."
+    },
+    {
+     "see": "If you change the events:",
+     "means": "That is not needed here.",
+     "next": "Keep the same events and ask another question."
+    },
+    {
+     "see": "If two people seem equally important:",
+     "means": "Some stories do have two protagonists.",
+     "next": "Give each a question of their own."
+    }
+   ]
+  },
+  "take-one-out": {
+   "title": "Take one out",
+   "materials": "paper and pencil",
+   "setup": "A claim:\n{c}",
+   "say": "Is it true? Look for one story, film or game that breaks it.\nOne you could use: {e}.\nSay in one sentence why the claim is wrong. One way: {f}.\nNow build a better sentence: “The protagonist is the one who ...”\nTest it. Take three characters out of a story you know, one at a time. When does the question disappear?\nWith a partner, pick a story you disagree on and give a reason each.",
+   "watch": [
+    {
+     "see": "If your example is a game with you as the main character:",
+     "means": "That counts.",
+     "next": "Say what this figure wants."
+    },
+    {
+     "see": "If your answer is “It depends on how you look at it”:",
+     "means": "Sometimes it does.",
+     "next": "Name the two answers, with a reason for each."
+    },
+    {
+     "see": "If your better sentence shuts out the villain:",
+     "means": "Goodness has slipped back in.",
+     "next": "Try it with a thief."
+    },
+    {
+     "see": "If no example comes to mind:",
+     "means": "You can take the one in the task.",
+     "next": "Think of a story that you know by heart."
+    }
+   ],
+   "values": {
+    "in “Romeo and Juliet” two people share one question": "many readers see two people in “Romeo and Juliet” who share one question"
+   }
+  }
+ },
+ "lines": {
+  "who.i1": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i1.why": "The story follows Pip’s wish until it comes true. The king is mighty, but he wants nothing here.",
+  "who.i2": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i2.why": "It is his wish and his way. She tells it and holds the lamp.",
+  "who.i3": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i3.why": "He is not nice, but every step of the story is his.",
+  "who.i4": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i4.why": "The dragon is in the title and says one sentence. The way is Sana’s.",
+  "who.i5": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i5.why": "The question is whether he will say it. Her work is admirable, but it is not what the story is about.",
+  "who.i6": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i6.why": "Her search for the coat goes on to the end; the others only look on.",
+  "who.i7": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i7.why": "The best one is only mentioned. We wait with Yusra.",
+  "who.i8": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i8.why": "The question of the children tells us: it is the girl’s story.",
+  "who.i9": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i9.why": "We are told of one worry and of one goal, and both are the cook’s.",
+  "who.i10": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i10.why": "Ines does something, suffers from it, and puts it right. Marisa knows nothing about it.",
+  "who.i11": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i11.why": "The question “Will he be found?” is about him.",
+  "who.i12": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i12.why": "The knight rides out of the story. The digger looks for the owner.",
+  "who.i13": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i13.why": "She is looking and finds something. He watches her.",
+  "who.i14": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i14.why": "The story keeps to Nuno, who will not give up.",
+  "who.i15": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i15.why": "It is his hunger that the story follows, even if one is on the side of the sheep.",
+  "who.i16": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i16.why": "The clever inventor stays behind. It is the cat who wants to go home.",
+  "who.i17": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i17.why": "The strong man is named first, and then comes the “but”. The goal is hers.",
+  "who.i18": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i18.why": "The wish, the deeds and the open question are all Dario’s.",
+  "who.i19": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i19.why": "One person wants something and gets a chance: Betje.",
+  "who.i20": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i20.why": "We do not ask, “Who was it?” We ask, “What will the boy do?”",
+  "who.i21": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i21.why": "The goal is the boat, and it is Fritz who wants it. The angel only helps.",
+  "who.i22": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i22.why": "Leave or stay? This question runs through all the chapters, and it is hers.",
+  "who.i23": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i23.why": "She has a riddle and sets out. The reporter writes it down.",
+  "who.i24": "Who is the protagonist? Tap one. Then tap the check mark.",
+  "who.i24.why": "He is famous, but the plan is hers.",
+  "reason": "“This is the protagonist, because ...” What kind of reason is this? Tap one. Then tap the check mark.",
+  "reason.w1": "The end hangs on her decision, so the question was hers.",
+  "reason.j": "A good one: it shows whose story it is.",
+  "reason.w2": "His wish sets everything going.",
+  "reason.w3": "The obstacles are obstacles to her goal.",
+  "reason.w4": "The open question of the story is about him.",
+  "reason.w5": "That is the take-out test.",
+  "reason.w6": "The story follows his way through.",
+  "reason.w7": "The deed that all hangs on is hers.",
+  "reason.w8": "A thief can have this job, too.",
+  "reason.w9": "The others are grouped around his goal.",
+  "reason.w10": "The central question is hers, even though the answer is no.",
+  "reason.w11": "A side character can be kind as well.",
+  "reason.t": "It shows only what the character is like.",
+  "reason.w12": "That makes him a hero in one sense, but not the main character.",
+  "reason.w13": "Important in the land is not the same as central to the story.",
+  "reason.w14": "The bad one can be the one that the story follows.",
+  "reason.w15": "Clever people also turn up at the edge of a story.",
+  "reason.w16": "To be liked is a trait, not a job.",
+  "reason.w17": "The one with the magic is often only the helper.",
+  "reason.w18": "That may be why you like him. It does not say whose story it is.",
+  "reason.w19": "One won fight does not carry a story.",
+  "reason.w20": "Pity shows how you feel about him.",
+  "reason.w21": "A bystander can tell the story of somebody else.",
+  "reason.w": "It shows only how the story is told.",
+  "reason.w22": "A title can name a place, a thing or a side character.",
+  "reason.w23": "Many stories begin with somebody who soon disappears.",
+  "reason.w24": "Covers are made to sell; they are not proof.",
+  "reason.w25": "Somebody who talks a lot can still be a side character.",
+  "reason.w26": "That is a chance, or a joke of the writer’s.",
+  "reason.w27": "A long description can belong to somebody who only opens a door.",
+  "reason.w28": "One chapter is not yet the whole story.",
+  "reason.w29": "The order tells little about whose question it is.",
+  "reason.w30": "That says something about the film, not about the story."
+ }
+}

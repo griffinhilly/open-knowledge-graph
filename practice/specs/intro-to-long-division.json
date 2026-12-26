@@ -82,6 +82,11 @@
    "looks": "steps in the reverse order",
    "suggests": "may read from the answer back",
    "next": "ask: with which digits of the number do we begin?"
+  },
+  "mixes-up-the-places": {
+   "looks": "names thousands though the number has none",
+   "suggests": "may have mixed up the names of the places",
+   "next": "ask: how many digits does the number have? What is the first place called?"
   }
  },
  "lines": {
@@ -242,7 +247,7 @@
       "g": "h",
       "w": "642d6",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -269,7 +274,7 @@
       "g": "h",
       "w": "555d3",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -278,7 +283,7 @@
       "g": "t",
       "w": "189d7",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -287,7 +292,7 @@
       "g": "t",
       "w": "592d8",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -323,7 +328,7 @@
       "g": "h",
       "w": "537d3",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -359,7 +364,7 @@
       "g": "t",
       "w": "210d7",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -386,7 +391,7 @@
       "g": "t",
       "w": "184d8",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -404,7 +409,7 @@
       "g": "h",
       "w": "500d4",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -422,7 +427,7 @@
       "g": "t",
       "w": "760d8",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -449,7 +454,7 @@
       "g": "h",
       "w": "928d4",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -458,7 +463,7 @@
       "g": "t",
       "w": "477d9",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -476,7 +481,7 @@
       "g": "h",
       "w": "852d6",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -494,7 +499,7 @@
       "g": "t",
       "w": "192d3",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -503,7 +508,7 @@
       "g": "t",
       "w": "390d6",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -512,7 +517,7 @@
       "g": "t",
       "w": "828d9",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -521,7 +526,7 @@
       "g": "h",
       "w": "690d3",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "t": "starts-too-late"
       }
      },
@@ -530,7 +535,7 @@
       "g": "t",
       "w": "162d9",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -539,7 +544,7 @@
       "g": "t",
       "w": "168d6",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -548,7 +553,7 @@
       "g": "t",
       "w": "588d7",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -557,7 +562,7 @@
       "g": "t",
       "w": "264d8",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      },
@@ -566,7 +571,7 @@
       "g": "t",
       "w": "172d4",
       "e": {
-       "th": "starts-too-early",
+       "th": "mixes-up-the-places",
        "h": "starts-too-early"
       }
      }

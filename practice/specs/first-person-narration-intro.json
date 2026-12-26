@@ -1,0 +1,898 @@
+{
+ "topic": "first-person-narration-intro",
+ "learner": "self",
+ "understand": {
+  "what": "in first-person narration a character in the story tells it and says “I” (or “we”)",
+  "notauthor": "this “I” is a made-up person, not the author; a grown woman can write as a boy, or as a horse",
+  "who": "the teller may be the main character or somebody who stands beside it and watches",
+  "source": "an I-teller knows only what this person saw or heard, was told, or works out; good tellers let us see which",
+  "two": "there are often two of them: the one who went through it then, and the one who tells it now and knows more",
+  "talk": "“I” within quotation marks does not make a first-person story; it is the narrator who has to say it",
+  "trust": "knowing only a part does not yet make a teller unreliable"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells how the narrator knows something: went through it, was told, worked it out"
+  },
+  "twoselves": {
+   "claim": "explain",
+   "does": "finds the words that come from the later I, who knows how it ended"
+  },
+  "window": {
+   "claim": "transfer",
+   "does": "finds the sentence that this I cannot tell, and mends it"
+  },
+  "voice": {
+   "claim": "produce",
+   "does": "tells one scene as the main character and as a bystander"
+  }
+ },
+ "errors": {
+  "told-is-seen": {
+   "looks": "takes something that was told for something that was seen",
+   "suggests": "the scene is so clear that it seems seen",
+   "next": "was the I there at that moment?"
+  },
+  "guess-is-seen": {
+   "looks": "takes a conclusion for something that was seen",
+   "suggests": "the words sound sure",
+   "next": "look for “must have”, “probably”, or a reason"
+  },
+  "seen-is-guess": {
+   "looks": "takes something that was seen for a guess",
+   "suggests": "may distrust every I",
+   "next": "did it happen before the eyes or ears of the I?"
+  },
+  "guess-and-report": {
+   "looks": "mixes up what others said with what the I works out",
+   "suggests": "in both cases the I was not there",
+   "next": "is there somebody who told it?"
+  },
+  "the-then-self": {
+   "looks": "picks words of the one who is in the middle of it",
+   "suggests": "they also say “I” or tell a feeling",
+   "next": "did the I know this already at that moment?"
+  },
+  "only-the-scene": {
+   "looks": "picks words that merely describe the scene",
+   "suggests": "they stand close by",
+   "next": "who could say this only afterward?"
+  }
+ },
+ "jobs": [
+  "counterexample: “I” within quotation marks, in quiz question 2 and the lesson",
+  "find the error: card what-could-i-know",
+  "new use: card two-who-say-i"
+ ],
+ "left_out": {
+  "whether an I-teller can be trusted": "the pages on narrator reliability and unreliable narrators",
+  "“he” and “she” with one mind": "the page on third-person limited",
+  "naming the point of view of a passage": "the page on point of view"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+  "own passages"
+ ],
+ "lines": {
+  "know": "how does the narrator know what is told in the last sentence?",
+  "know.w1": "The narrator sits above and sees him come in.",
+  "know.s": "the narrator was there: saw, heard or felt it",
+  "know.w2": "The narrator felt it on one ear.",
+  "know.w3": "The narrator heard it through the wall.",
+  "know.w4": "The narrator stands below and watches.",
+  "know.w5": "The narrator felt the wet hand.",
+  "know.w6": "It is a memory of what the narrator smelled and saw.",
+  "know.w7": "The narrator is behind the counter and sees and hears it.",
+  "know.w8": "The narrator looks back and sees her.",
+  "know.w9": "Teeth and tongue told the narrator.",
+  "know.w10": "The narrator heard the list.",
+  "know.w11": "The narrator sees it from the roof.",
+  "know.w12": "The narrator was not alive yet; the grandmother told it, and she must have been told herself.",
+  "know.t": "somebody told the narrator",
+  "know.w13": "“According to Lola” names the source.",
+  "know.w14": "“Papa says”: the narrator has never been there.",
+  "know.w15": "The narrator was at the dentist. The class told it.",
+  "know.w16": "The narrator hears of it by phone.",
+  "know.w17": "The farmhands told what happened before the narrator came.",
+  "know.w18": "The narrator has read it in the letter.",
+  "know.w19": "Matti says it; the narrator only repeats it.",
+  "know.w20": "The others bring the news into the kitchen.",
+  "know.w21": "It is the mother’s version, so she told it.",
+  "know.w22": "The narrator has it from the radio.",
+  "know.w23": "The narrator sees the wet coat and works out the rest.",
+  "know.g": "the narrator worked it out",
+  "know.w24": "“They must have” marks a conclusion.",
+  "know.w25": "“Probably”: the narrator has not read it.",
+  "know.w26": "The narrator reads the tracks, and is left with two answers.",
+  "know.w27": "Babies do not tell; the narrator concludes it.",
+  "know.w28": "Nobody has told the narrator; it follows from the rolls.",
+  "know.w29": "The straight picture leads the narrator to this idea.",
+  "know.w30": "What the brother says is the opposite; the narrator goes by the signs.",
+  "know.w31": "“Must have”: nobody can ask the dog.",
+  "know.w32": "The narrator concludes it from the speed of the answer.",
+  "know.w33": "Cards without a stamp were never sent; the narrator works it out.",
+  "later.i1": "which words come from the later I, who knows how it went on?",
+  "later.i1.why": "On the stairs nobody can know that it is the last time.",
+  "later.i2": "which words come from the later I, who knows how it went on?",
+  "later.i2.why": "“Today” is the time of telling. The hate belongs to the time back then.",
+  "later.i3": "which words come from the later I, who knows how it went on?",
+  "later.i3.why": "Only afterward does the narrator know that the map was upside down.",
+  "later.i4": "which words come from the later I, who knows how it went on?",
+  "later.i4.why": "Whoever understands little does not notice it at the time. The later I looks back.",
+  "later.i5": "which words come from the later I, who knows how it went on?",
+  "later.i5.why": "At the start the narrator does not know that there is something left to count on.",
+  "later.i6": "which words come from the later I, who knows how it went on?",
+  "later.i6.why": "“For years” looks back from much later.",
+  "later.i7": "which words come from the later I, who knows how it went on?",
+  "later.i7.why": "At their first meeting the narrator does not know that the name is false.",
+  "later.i8": "which words come from the later I, who knows how it went on?",
+  "later.i8.why": "The nine-year-old thinks it is thunder. The one who tells it knows better.",
+  "later.i9": "which words come from the later I, who knows how it went on?",
+  "later.i9.why": "It speaks of the telling itself. Nobody on the bus knows yet that there will be a story.",
+  "later.i10": "which words come from the later I, who knows how it went on?",
+  "later.i10.why": "Back then it was a nuisance to have no stamp. Only later did it turn out to be lucky.",
+  "later.i11": "which words come from the later I, who knows how it went on?",
+  "later.i11.why": "That a winter will be the longest shows only when it is over.",
+  "later.i12": "which words come from the later I, who knows how it went on?",
+  "later.i12.why": "“As it turned out” is said by somebody who knows what came of it.",
+  "later.i13": "which words come from the later I, who knows how it went on?",
+  "later.i13.why": "At the first meeting nobody can know that.",
+  "later.i14": "which words come from the later I, who knows how it went on?",
+  "later.i14.why": "That it happens to everybody is something one learns only later.",
+  "later.i15": "which words come from the later I, who knows how it went on?",
+  "later.i15.why": "On the day of the oath nobody knows how often they will keep it.",
+  "later.i16": "which words come from the later I, who knows how it went on?",
+  "later.i16.why": "Knowing it then, anybody would have turned the page over. It is told from later.",
+  "later.i17": "which words come from the later I, who knows how it went on?",
+  "later.i17.why": "“Now” is the time of telling. The shame came on the spot.",
+  "later.i18": "which words come from the later I, who knows how it went on?",
+  "later.i18.why": "That evening ten years had not yet passed.",
+  "later.i19": "which words come from the later I, who knows how it went on?",
+  "later.i19.why": "Only somebody who knows the whole story can say where it began.",
+  "later.i20": "which words come from the later I, who knows how it went on?",
+  "later.i20.why": "“Since” counts the time after that day.",
+  "later.i21": "which words come from the later I, who knows how it went on?",
+  "later.i21.why": "“Not yet” can be said only by one who knows by now.",
+  "later.i22": "which words come from the later I, who knows how it went on?",
+  "later.i22.why": "The eleven years lie after the bite.",
+  "later.i23": "which words come from the later I, who knows how it went on?",
+  "later.i23.why": "The child thinks of a vacation. The one who tells it knows that they did not come back.",
+  "later.i24": "which words come from the later I, who knows how it went on?",
+  "later.i24.why": "In the moment of throwing, nobody knows yet what lies behind the wall.",
+  "later.i25": "which words come from the later I, who knows how it went on?",
+  "later.i25.why": "On the day of the loan none of these Mondays has passed yet.",
+  "later.i26": "which words come from the later I, who knows how it went on?",
+  "later.i26.why": "“By now” is the time of telling. At the gate he was only a man who wanted a ticket.",
+  "later.i27": "which words come from the later I, who knows how it went on?",
+  "later.i27.why": "With the key in hand, the narrator believes in the shed. The locksmith comes later.",
+  "later.i28": "which words come from the later I, who knows how it went on?",
+  "later.i28.why": "Only somebody who knows how the boat did in the water can make this joke.",
+  "later.i29": "which words come from the later I, who knows how it went on?",
+  "later.i29.why": "On that day it was only chalk on a wall. The glass came later.",
+  "later.i30": "which words come from the later I, who knows how it went on?",
+  "later.i30.why": "Whoever knows of the mistake does not feel ready for anything. It came out later."
+ },
+ "tasks": [
+  {
+   "id": "how-does-the-i-know",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "know",
+    "groups": {
+     "s": "the narrator was there: saw, heard or felt it",
+     "t": "somebody told the narrator",
+     "g": "the narrator worked it out"
+    },
+    "items": [
+     {
+      "t": "I was sitting on the top step. Below me the front door opened, and my brother crept in with his shoes in his hand.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It was pitch dark in the tent. Something cold touched my ear.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The wall between our rooms is thin. At midnight Papa laughed, quite alone.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "I held the ladder and looked up. Zeki took the nest out of the gutter and set it in the tree.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "We shook hands. His was wet.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "I was four. I remember the smell of oranges and a red suitcase.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Nobody noticed me behind the counter. The two men put a bag on the scale, and one of them whistled.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "I turned round once more. She was standing at the window, and she did not wave.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "I bit into the pear, and it was made of wax.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The teacher read the names out. Mine was the last one.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "From the roof you could see the whole harbor. A white ship put out to sea, without a flag.",
+      "g": "s",
+      "e": {
+       "t": "seen-is-guess",
+       "g": "seen-is-guess"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "My grandmother has told me often enough about the night when she was born. There was a goat in the room.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "I had a fever and slept through the whole feast. According to Lola, Uncle Pepe danced on the table.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "I have never been to the village. There are three wells there, Papa says, and all of them are salty.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "When I came back from the dentist, the class was still talking about it. The hamster had been sitting on the principal’s hat.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "My sister called from the hospital. It was a girl, and she had red hair.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "I only came to the farm in the fall. In the spring, so the farmhands told me, the river had stood in the barn.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The letter was four pages long. My cousin had learned to ride, had fallen off twice, and was happy.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Old Matti was the last one who had known my grandfather. He had been able to whistle with a full mouth, said Matti.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "I was in the kitchen when it happened. The others came running in and all spoke at once: the tent had flown away.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "My parents do not agree on how they met. In my mother’s version my father fell into the fountain.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The radio was on, as every morning. In the north it had snowed, and three trains were stuck.",
+      "g": "t",
+      "e": {
+       "s": "told-is-seen",
+       "g": "guess-and-report"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "His coat was hanging on the hook, and it was dripping. So he had been outside in the rain.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The plates of the others were empty, and mine was full and cold. They must have waited a long time before they began without me.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "She put the letter away as soon as I came in. It was probably about me.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "There were two sets of tracks up to the pond, and one back. Somebody had stayed there, or had been carried.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The baby stopped crying when the music began. It seems to have liked it.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Three days in a row Mr. Kaya bought two rolls instead of one. He had a visitor, then.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "All the pictures hung a little crooked, except for one. Somebody had taken that one down not long ago.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "My brother said that he had slept well. There were dark rings under his eyes, and his light had been on at three. He had not slept at all.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The dog lay down in front of the door and did not eat. It must have understood that she would not be back that day.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "His answer came much too fast. He had been expecting my question.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "In the drawer lay nine birthday cards, all of them without a stamp. She had written them every year and never sent them.",
+      "g": "g",
+      "e": {
+       "s": "guess-is-seen",
+       "t": "guess-and-report"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-words-know-more",
+   "can": "twoselves",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "later",
+    "items": [
+     {
+      "id": "i1",
+      "show": "I ran down the stairs, happy as never before. It was the last time that I saw that house. My bag was red.",
+      "a": "It was the last time that I saw that house",
+      "no": {
+       "I ran down the stairs, happy as never before": "the-then-self",
+       "My bag was red": "only-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "I hated the new boy. He had a silly hat. Today he is godfather to my son.",
+      "a": "Today he is godfather to my son",
+      "no": {
+       "I hated the new boy": "the-then-self",
+       "He had a silly hat": "only-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "We dug where the cross was on the map. Our hands were bleeding. Had we turned the map round, we would have been home by noon.",
+      "a": "Had we turned the map round",
+      "no": {
+       "Our hands were bleeding": "the-then-self",
+       "We dug where the cross was on the map": "only-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Take care of it,” said my aunt, and gave me the box. I was disappointed: it was so light. How little I understood!",
+      "a": "How little I understood",
+      "no": {
+       "I was disappointed: it was so light": "the-then-self",
+       "gave me the box": "only-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "I was sure that I would win. My knees were quite calm. The other one was tying her shoe. I had not counted on her sister.",
+      "a": "I had not counted on her sister",
+      "no": {
+       "I was sure that I would win": "the-then-self",
+       "The other one was tying her shoe": "only-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The soup smelled strange. I ate it all, because I wanted to be polite. For years I have not been able to look at a turnip.",
+      "a": "For years I have not been able",
+      "no": {
+       "I ate it all, because I wanted to be polite": "the-then-self",
+       "The soup smelled strange": "only-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "He gave me a false name, but I noticed that only in the spring. I liked him at once. He smelled of tar.",
+      "a": "I noticed that only in the spring",
+      "no": {
+       "I liked him at once": "the-then-self",
+       "He smelled of tar": "only-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "I was nine, and I thought the noise was thunder. I counted the seconds. The lamp was swinging. It was not thunder.",
+      "a": "It was not thunder",
+      "no": {
+       "I was nine, and I thought the noise was thunder": "the-then-self",
+       "The lamp was swinging": "only-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "We laughed until we cried. The bus was full of balloons. If somebody had looked at the gas gauge, this would be a shorter story.",
+      "a": "this would be a shorter story",
+      "no": {
+       "We laughed until we cried": "the-then-self",
+       "The bus was full of balloons": "only-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "I wrote him an angry letter. The ink spattered. I still have it; luckily I had no stamp.",
+      "a": "luckily I had no stamp",
+      "no": {
+       "I wrote him an angry letter": "the-then-self",
+       "The ink spattered": "only-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“It is only a cold,” I told my mother. I believed it. Outside, it was snowing. That was the beginning of the longest winter of my life.",
+      "a": "the longest winter of my life",
+      "no": {
+       "I believed it": "the-then-self",
+       "“It is only a cold,” I told my mother": "only-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "I put the coin in my left pocket. I felt rich. As it turned out, the left pocket had a hole.",
+      "a": "As it turned out",
+      "no": {
+       "I felt rich": "the-then-self",
+       "in my left pocket": "only-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "She wore a green coat. I did not dare to speak to her. We have now been married for thirty years, and she says that the coat was blue.",
+      "a": "We have now been married",
+      "no": {
+       "I did not dare to speak to her": "the-then-self",
+       "She wore a green coat": "only-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "I knocked. My heart was beating. A man with a beard opened. I took him for the gardener, as everybody does the first time.",
+      "a": "as everybody does the first time",
+      "no": {
+       "My heart was beating": "the-then-self",
+       "A man with a beard opened": "only-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "We swore to meet there every year. The tree was in blossom. I meant it seriously. We did it twice.",
+      "a": "We did it twice",
+      "no": {
+       "I meant it seriously": "the-then-self",
+       "We swore to meet there every year": "only-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The test was easy. I handed it in first. The room smelled of chalk. I had not turned the page over.",
+      "a": "I had not turned the page over",
+      "no": {
+       "The test was easy": "the-then-self",
+       "The room smelled of chalk": "only-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "I had never seen the sea. “Is that all?” I said, and was ashamed at once. A gull was standing on one leg. I would say it differently now.",
+      "a": "I would say it differently now",
+      "no": {
+       "was ashamed at once": "the-then-self",
+       "A gull was standing on one leg": "only-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "My uncle taught me the trick in one evening. I wanted to show it to everyone. The cards were greasy. He never showed me the second half, and it took me ten years to notice.",
+      "a": "it took me ten years to notice",
+      "no": {
+       "I wanted to show it to everyone": "the-then-self",
+       "My uncle taught me the trick in one evening": "only-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The door was open, so I went in. I was only curious. There was a hat on the table. That is how I got into this story.",
+      "a": "That is how I got into this story",
+      "no": {
+       "I was only curious": "the-then-self",
+       "There was a hat on the table": "only-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“See you tomorrow,” said Lale. I was cross and gave no answer. It was raining. I have thought about that a thousand times since.",
+      "a": "a thousand times since",
+      "no": {
+       "I was cross and gave no answer": "the-then-self",
+       "It was raining": "only-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On the boat I was sick. I longed for solid ground. The captain was eating a herring. I did not know yet that I would become a captain, too.",
+      "a": "I did not know yet",
+      "no": {
+       "I longed for solid ground": "the-then-self",
+       "The captain was eating a herring": "only-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "I bought the cheapest dog. He had one ear. I was afraid that he would bite. The best eleven years of my life began with a bite in the leg.",
+      "a": "The best eleven years of my life",
+      "no": {
+       "I was afraid that he would bite": "the-then-self",
+       "He had one ear": "only-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mother sang while she packed. I thought we were going on vacation. The suitcase would not shut. I have not seen our street since.",
+      "a": "I have not seen our street since",
+      "no": {
+       "I thought we were going on vacation": "the-then-self",
+       "The suitcase would not shut": "only-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "I threw the stone over the wall. I was bored. The wall was warm from the sun. What an expensive stone it was!",
+      "a": "What an expensive stone it was",
+      "no": {
+       "I was bored": "the-then-self",
+       "I threw the stone over the wall": "only-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "I trusted him completely, and lent him my umbrella. He promised to bring it back on Monday. That was eleven Mondays ago.",
+      "a": "That was eleven Mondays ago",
+      "no": {
+       "I trusted him completely": "the-then-self",
+       "He promised to bring it back on Monday": "only-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The man at the gate held out his hand for my ticket. I was proud to have a ticket at all. Everybody in town knows his name by now.",
+      "a": "Everybody in town knows his name by now",
+      "no": {
+       "I was proud to have a ticket at all": "the-then-self",
+       "The man at the gate held out his hand for my ticket": "only-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Grandma put a key into my hand and said nothing. I thought it was for the shed, and I was a little offended. It took a locksmith to teach me better.",
+      "a": "It took a locksmith to teach me better",
+      "no": {
+       "I thought it was for the shed, and I was a little offended": "the-then-self",
+       "Grandma put a key into my hand and said nothing": "only-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "We painted the boat blue and named her Duck. I was so happy that I forgot to eat. The harbor was as smooth as a plate that morning. A better name would have been Stone.",
+      "a": "A better name would have been Stone",
+      "no": {
+       "I was so happy that I forgot to eat": "the-then-self",
+       "The harbor was as smooth as a plate that morning": "only-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The teacher asked who had drawn on the wall. I looked at my shoes. I hoped that nobody would see the chalk on them. If you visit the school today, you can see the drawing behind glass.",
+      "a": "you can see the drawing behind glass",
+      "no": {
+       "I hoped that nobody would see the chalk on them": "the-then-self",
+       "The teacher asked who had drawn on the wall": "only-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "I had learned three words for the trip: please, thanks and fish. I felt ready for anything. My neighbor on the train was peeling an egg. One of the words was wrong.",
+      "a": "One of the words was wrong",
+      "no": {
+       "I felt ready for anything": "the-then-self",
+       "My neighbor on the train was peeling an egg": "only-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-could-i-know",
+   "can": "window",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "I, Hilde, hid in the wardrobe. It was dark, and it smelled of moths. The two of them came in. Kurt was as white as a sheet. “Do you have it?” whispered the woman. She was thinking of the money in the cake tin.",
+      "x": "“white as a sheet”: it is dark, she cannot see it; “she was thinking of the money”: nobody can see that",
+      "m": "his voice shook; “And the money?” she whispered. “In the cake tin”"
+     },
+     {
+      "i": "I fell asleep on the bus at four. At half past four the driver took the wrong road, and he was annoyed with himself. I woke up beside a lake.",
+      "x": "the wrong road and his annoyance: the narrator was asleep",
+      "m": "I woke up beside a lake. “Wrong road,” growled the driver. “At half past four, back there by the mill”"
+     },
+     {
+      "i": "On the phone Yusuf told me that he was fine. He was sitting on the floor and had not turned on the light.",
+      "x": "on the phone nobody sees the floor and the light",
+      "m": "there was an echo, as in an empty room; or: later his sister told me that he had been sitting in the dark"
+     },
+     {
+      "i": "I was the smallest in the class, and I had red cheeks and a clever look. The teacher liked me best, and told nobody.",
+      "x": "“a clever look” is hard to see on yourself; that she liked me best is a guess, if she told nobody",
+      "m": "in the photo I have red cheeks; she always asked me last, as one saves up the best"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody has begun a story with “I”: {i}",
+   "ask": "go through it sentence by sentence: how can this I know it? seen, told, worked out? | what cannot be known? one view: {x} | mend it without changing the “I”; possible: {m} | now tell the same moment from the place of another person: what becomes visible, and what gets lost? | the same question helps with news and with gossip: how does the one who tells it know it?",
+   "watch": [
+    {
+     "see": "everything is crossed out that is not seen",
+     "means": "a teller may also guess and pass on what others say",
+     "next": "put in “I think” or “she told me”"
+    },
+    {
+     "see": "the mending uses a narrator who knows everything",
+     "means": "then the I has gone",
+     "next": "what could be heard, smelled or found?"
+    },
+    {
+     "see": "finds another place that is odd",
+     "means": "very possible",
+     "next": "give the reason, then mend it"
+    },
+    {
+     "see": "says that the I can invent whatever it wants",
+     "means": "then it would be a teller we cannot trust; that is another game",
+     "next": "which clue would show us that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-who-say-i",
+   "can": "voice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a girl gives her speech and has the wrong paper in her hand",
+      "b": "her best friend in the front row, who has the right one"
+     },
+     {
+      "s": "a boy jumps over the hedge to fetch his ball and lands in a wedding",
+      "b": "the aunt of the bride"
+     },
+     {
+      "s": "a cook has to serve a dish that has gone wrong",
+      "b": "the waiter who carries it out"
+     },
+     {
+      "s": "a new teacher loses her voice in the first lesson",
+      "b": "a pupil in the last row"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene: {s} | the bystander: {b}",
+   "ask": "write six to eight sentences as the one to whom it happens: “I ...” | then the same scene as the bystander: “I ...” | each may say only what this person can know | add one sentence to each that only the later I can say: “Today I know that ...” | put them side by side: what does only the first one know, what only the second one? | a partner says which of them would be the better teller for the whole story, and why; alone: decide it yourself | this I is made up; it does not have to be you",
+   "watch": [
+    {
+     "see": "both versions tell the same things",
+     "means": "the window has not moved",
+     "next": "what does one of them have behind the back?"
+    },
+    {
+     "see": "the bystander knows the feelings of the main person",
+     "means": "seen from outside, it is a guess",
+     "next": "which sign leads to it?"
+    },
+    {
+     "see": "the I sounds just like you",
+     "means": "that is how most people begin",
+     "next": "what would this person never say?"
+    },
+    {
+     "see": "the later I tells the end too soon",
+     "means": "that can be meant so; it changes what we wait for",
+     "next": "do you want us to ask “what?” or “how?”"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

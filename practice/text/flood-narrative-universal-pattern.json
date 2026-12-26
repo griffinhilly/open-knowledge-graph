@@ -1,0 +1,165 @@
+{
+ "title": "Flood stories",
+ "intro": "You are learning four old stories of a great flood. You will compare what they mean and test what can be said about all of them.",
+ "errors": {
+  "picks-text-m": {
+   "means": "This line may come from another telling than the tablets.",
+   "next": "Look for a wall of reeds, noise or gods who quarrel."
+  },
+  "picks-text-n": {
+   "means": "This line may come from another telling than Genesis.",
+   "next": "Look for forty days, pairs of animals, an olive leaf or a rainbow."
+  },
+  "picks-text-i": {
+   "means": "This line may come from another telling than the Indian one.",
+   "next": "Look for the fish or for Manu."
+  },
+  "picks-text-g": {
+   "means": "This line may come from another telling than the Greek one.",
+   "next": "Look for the chest, Mount Parnassus or the stones."
+  },
+  "picks-far-h": {
+   "means": "The sentence may claim more than the evidence shows.",
+   "next": "Look for “all”, “every” or “proves”. Ask how anyone would know it."
+  },
+  "picks-far-t": {
+   "means": "The sentence may be careful enough, or plainly wrong.",
+   "next": "Ask: could the lesson show the opposite?"
+  },
+  "picks-far-x": {
+   "means": "Something in the sentence may still be right.",
+   "next": "Ask which text says the opposite. If none does, it only goes too far."
+  }
+ },
+ "tasks": {
+  "which-telling": {
+   "title": "Which telling?",
+   "about": "This checks that you can tell by its details which text a line comes from."
+  },
+  "how-far-may-we-go": {
+   "title": "How far may we go?",
+   "about": "This checks that you can tell what is known from what goes too far or is wrong."
+  },
+  "same-water-other-meaning": {
+   "title": "Same water, other meaning",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Telling one:\n{a}\nTelling two:\n{b}",
+   "say": "Make a table: reason, who warns, who is saved, what comes after. Mark what is alike. Which difference matters most to you? Then answer: “{q}” Write 60 to 80 words and name both texts. Would somebody for whom this story is holy accept your sentence?",
+   "watch": [
+    {
+     "see": "If you call one of them “the real one”:",
+     "means": "Some people believe this of theirs, and they may. Here you compare.",
+     "next": "Write “in this telling”."
+    },
+    {
+     "see": "If you call them “only myths”:",
+     "means": "For many people at least one of them is part of their faith.",
+     "next": "Write what the text says and leave the judgment out."
+    },
+    {
+     "see": "If you see only likenesses:",
+     "means": "The water is alike, the reasons are not.",
+     "next": "Look at the first line of your table."
+    }
+   ],
+   "safety": "Two of these tellings belong to living faiths. You do not have to say what you or your family believe."
+  },
+  "what-would-we-save": {
+   "title": "What would we save?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{p}.",
+   "say": "The one who warns: {w}. Why does the water come: by chance, by a mistake or by somebody’s will? Think about this: {s} Write 150 words, and let everybody get to safety in time. End with the first morning after. Under it, write what your flood means and which of the four old tellings is nearest.",
+   "watch": [
+    {
+     "see": "If your flood is only bad luck:",
+     "means": "That is allowed. Then the story asks something else.",
+     "next": "Write what people make of it afterward."
+    },
+    {
+     "see": "If a wise one saves all, and the others only follow:",
+     "means": "Somebody is standing in the second row.",
+     "next": "Give one of them an idea."
+    },
+    {
+     "see": "If the water frightens you:",
+     "means": "You can leave out the storm itself.",
+     "next": "Stay with the plan and the first morning."
+    }
+   ],
+   "safety": "In a real flood nobody walks or drives through the water. Go up to higher ground at once, do what the officials say, and call 911 if somebody is in danger."
+  }
+ },
+ "lines": {
+  "text": "In which telling does this stand?",
+  "text.m": "The clay tablets have it.",
+  "text.n": "It is told in Genesis 6 to 9.",
+  "text.i": "The fish is the sign of this telling.",
+  "text.g": "The two people in the chest and the stones are the sign.",
+  "text.w1": "The noise is the reason in Atrahasis.",
+  "text.w2": "The man behind the wall hears it.",
+  "text.w3": "Three birds, in this order, stand in Gilgamesh.",
+  "text.w4": "They had missed the people who fed them.",
+  "text.w5": "The gods are not of one mind.",
+  "text.w6": "So he can tell Gilgamesh about it.",
+  "text.w7": "The secret warning.",
+  "text.w8": "Here even gods are frightened.",
+  "text.w9": "The forty days are from Genesis.",
+  "text.w10": "The leaf shows that the trees are free.",
+  "text.w11": "The covenant with the rainbow.",
+  "text.w12": "This is the reason that Genesis gives.",
+  "text.w13": "The animals are counted in Genesis.",
+  "text.w14": "So Noah is described.",
+  "text.w15": "Shem, Ham and Japheth with their wives.",
+  "text.w16": "The promise after the flood.",
+  "text.w17": "The fish asks for help first.",
+  "text.w18": "The fish outgrows each place.",
+  "text.w19": "The great fish has the horn.",
+  "text.w20": "No other telling has this helper.",
+  "text.w21": "Kindness to the fish comes back.",
+  "text.w22": "So the fish has advised him.",
+  "text.w23": "The Mahabharata adds them.",
+  "text.w24": "From the two come the people.",
+  "text.w25": "The Titan knows what Zeus is planning.",
+  "text.w26": "Not a ship but a chest, in Apollodorus.",
+  "text.w27": "They must first understand the riddle.",
+  "text.w28": "The new people come from stones.",
+  "text.w29": "She is Pyrrha, he is Deucalion.",
+  "text.w30": "The mountain lies in Greece.",
+  "text.w31": "So they solve the riddle.",
+  "text.w32": "Ovid tells of this quiet moment.",
+  "far": "How does this sentence stand to what the lesson says?",
+  "far.h": "It says no more than the evidence.",
+  "far.t": "Something in it may be right, but nobody can know so much.",
+  "far.x": "A text or a fact speaks against it.",
+  "far.w1": "“Many” is well supported.",
+  "far.w2": "The dates of the tablets are known.",
+  "far.w3": "In the oldest text about Manu no reason is given.",
+  "far.w4": "God, a god behind the reeds, a fish and Prometheus.",
+  "far.w5": "Some lists have few, others say they were overlooked.",
+  "far.w6": "A rare detail in neighboring lands.",
+  "far.w7": "“Can be one reason” claims little.",
+  "far.w8": "He is in the Qur’an.",
+  "far.w9": "Both texts say so clearly.",
+  "far.w10": "So an influence must be checked.",
+  "far.w11": "Nobody has checked every culture.",
+  "far.w12": "For many of them no event is known at all.",
+  "far.w13": "The idea is argued about, and the link is a guess.",
+  "far.w14": "That is a theory, not a finding.",
+  "far.w15": "“Must” needs a road and a date.",
+  "far.w16": "Nobody knows who told it first.",
+  "far.w17": "A possible reading, not certain.",
+  "far.w18": "A fish in a story proves no job.",
+  "far.w19": "A road is possible, but nobody has shown it.",
+  "far.w20": "They show a flood there, not the boat and the birds.",
+  "far.w21": "In Apollodorus there is only a chest and no animals.",
+  "far.w22": "In Atrahasis the noise is the reason.",
+  "far.w23": "Deucalion stands in Greek and Roman books.",
+  "far.w24": "There the storm lasts six days and seven nights.",
+  "far.w25": "Genesis has one God.",
+  "far.w26": "It was in the water for his hands.",
+  "far.w27": "Atrahasis is about 1,700 years older.",
+  "far.w28": "The bow in the clouds is in Genesis.",
+  "far.w29": "They lie in museums today.",
+  "far.w30": "Manu is alone, and in Greece there are two."
+ }
+}

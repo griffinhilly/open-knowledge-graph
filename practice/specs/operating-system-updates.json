@@ -34,7 +34,7 @@
   },
   "takes-new-for-safe": {
    "looks": "takes a new feature for a safety fix",
-   "suggests": "both come in the same package",
+   "suggests": "may be taking a new feature for a safety fix, or the reverse",
    "next": "ask: what could somebody have done before?"
   },
   "wrong-group": {

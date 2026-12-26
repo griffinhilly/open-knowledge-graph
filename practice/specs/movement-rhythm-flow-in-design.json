@@ -1,0 +1,796 @@
+{
+ "topic": "movement-rhythm-flow-in-design",
+ "learner": "self",
+ "understand": {
+  "shown": "a still picture can show that something moves: blur, lines behind it, a pose that cannot be held, the same figure several times, things in the air",
+  "beat": "visual rhythm: something comes back at intervals; the rule of the intervals can be written down",
+  "kinds": "regular (always the same gap), alternating (two gaps or two things in turn), progressive (each step grows or shrinks by a rule)",
+  "break": "a break in a rhythm is only seen after the rule has been set: about three repeats",
+  "apart": "motion shown and rhythm are two things: a row of posts has rhythm and shows no motion; a leaping cat shows motion and has no rhythm",
+  "flow": "flow is a word for how easily a reader gets through; it is tested with readers, not seen in the lines"
+ },
+ "can": {
+  "rule": {
+   "claim": "explain",
+   "does": "finds the rule of a rhythm, goes on with it and finds the break"
+  },
+  "mr": {
+   "claim": "recognize",
+   "does": "tells motion shown in a picture from rhythm, and from neither"
+  },
+  "beat": {
+   "claim": "produce",
+   "does": "writes a rhythm as numbers, draws it, and breaks it once with a purpose"
+  },
+  "motion": {
+   "claim": "transfer",
+   "does": "shows motion in a still picture by three means"
+  }
+ },
+ "errors": {
+  "mixes-rhythm-and-motion": {
+   "looks": "takes a repeat for motion, or motion for a repeat",
+   "suggests": "both are called movement in many books",
+   "next": "does something come back? does something move?"
+  },
+  "keeps-the-last-gap": {
+   "looks": "repeats the last gap",
+   "suggests": "may see only the last step",
+   "next": "write the gaps as numbers and look at the steps between them"
+  },
+  "adds-instead-of-times": {
+   "looks": "adds although the steps multiply, or the reverse",
+   "suggests": "the first two steps often fit both rules",
+   "next": "test the rule on the third step"
+  },
+  "misses-the-turn": {
+   "looks": "takes the wrong one of two that take turns",
+   "suggests": "may have lost count",
+   "next": "write A and B under the row"
+  },
+  "sees-a-break-too-soon": {
+   "looks": "calls a change a break before there is a rule",
+   "suggests": "two things make no rule yet",
+   "next": "which rule did the reader know by then?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-rule-of-the-beat",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Gaps between posts, in inches: 3, 5, 7, 9.",
+      "a": "11",
+      "no": {
+       "9": "keeps-the-last-gap",
+       "13": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Gaps between posts, in inches: 4, 7, 10, 13.",
+      "a": "16",
+      "no": {
+       "13": "keeps-the-last-gap",
+       "19": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Gaps between posts, in inches: 20, 17, 14, 11.",
+      "a": "8",
+      "no": {
+       "11": "keeps-the-last-gap",
+       "5": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gaps between posts, in inches: 30, 25, 20, 15.",
+      "a": "10",
+      "no": {
+       "15": "keeps-the-last-gap",
+       "5": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Circles in a row, in millimeters across: 2, 4, 8, 16.",
+      "a": "32",
+      "no": {
+       "16": "keeps-the-last-gap",
+       "24": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Circles in a row, in millimeters across: 1, 3, 9, 27.",
+      "a": "81",
+      "no": {
+       "27": "keeps-the-last-gap",
+       "45": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Circles in a row, in millimeters across: 64, 32, 16, 8.",
+      "a": "4",
+      "no": {
+       "8": "keeps-the-last-gap",
+       "0": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Circles in a row, in millimeters across: 5, 10, 20, 40.",
+      "a": "80",
+      "no": {
+       "40": "keeps-the-last-gap",
+       "60": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A border goes: sun, moon, sun, moon, and so on.",
+      "a": "sun",
+      "no": {
+       "moon": "misses-the-turn",
+       "one cannot know": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A border goes: stripe, dot, stripe, dot, and so on.",
+      "a": "dot",
+      "no": {
+       "stripe": "misses-the-turn",
+       "one cannot know": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A border goes: leaf, bud, leaf, bud, and so on.",
+      "a": "leaf",
+      "no": {
+       "bud": "misses-the-turn",
+       "one cannot know": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A border goes: fish, shell, fish, shell, and so on.",
+      "a": "shell",
+      "no": {
+       "fish": "misses-the-turn",
+       "one cannot know": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Tiles: red, red, blue, red, red, blue, and so on.",
+      "a": "red",
+      "no": {
+       "blue": "misses-the-turn",
+       "green": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Windows: tall, low, low, tall, low, low, and so on.",
+      "a": "tall",
+      "no": {
+       "low": "misses-the-turn",
+       "none of the two": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A row begins: gap 2, gap 4.",
+      "a": "One cannot tell yet.",
+      "no": {
+       "6, for sure": "adds-instead-of-times",
+       "8, for sure": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Bars: 1, 1, 1, 1, 5, 1, 1, 1.",
+      "a": "at bar 5",
+      "no": {
+       "at bar 1": "sees-a-break-too-soon",
+       "nowhere": "keeps-the-last-gap"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A page shows one large star and then one small star. The designer says: “Here I break the rhythm.”",
+      "a": "Two stars have set no rhythm yet.",
+      "no": {
+       "Stars cannot make a rhythm.": "mixes-rhythm-and-motion",
+       "The large star had to be last.": "sees-a-break-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three sketches: A has equal gaps. B has gaps of 1, 2, 3, 4. C has gaps of 3, 1, 4, 2 with no rule.",
+      "a": "B",
+      "no": {
+       "A": "keeps-the-last-gap",
+       "C": "sees-a-break-too-soon"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A row of dots: a pair, a gap, a pair, a gap, a pair.",
+      "a": "the pair with its gap",
+      "no": {
+       "the single dot only": "misses-the-turn",
+       "nothing: gaps are not things": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A fence is drawn with a post every 6 feet along a road of 60 feet, with a post at each end.",
+      "a": "11",
+      "no": {
+       "10": "keeps-the-last-gap",
+       "12": "keeps-the-last-gap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Someone says: “This flow is excellent.”",
+      "a": "Three readers find the date without help.",
+      "no": {
+       "The gaps are all the same size.": "mixes-rhythm-and-motion",
+       "The designer reads it through once more.": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A garden path: slab, slab, grass, slab, slab, grass. One slab is missing at place 7.",
+      "a": "the first",
+      "no": {
+       "the second": "misses-the-turn",
+       "neither: 7 is grass": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Gaps between posts, in inches: 30, 24, 18, 12.",
+      "a": "6",
+      "no": {
+       "12": "keeps-the-last-gap",
+       "8": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Circles in a row, in millimeters across: 81, 27, 9.",
+      "a": "3",
+      "no": {
+       "9": "keeps-the-last-gap",
+       "6": "adds-instead-of-times"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A border goes: circle, square, triangle, circle, square, triangle, and so on.",
+      "a": "square",
+      "no": {
+       "circle": "misses-the-turn",
+       "triangle": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Flags: red, white, white, white, red, white, white, white, and so on.",
+      "a": "red",
+      "no": {
+       "white": "misses-the-turn",
+       "one cannot know": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Sketch A: six posts with equal gaps. Sketch B: one bird in the air with spread wings.",
+      "a": "A has rhythm, B shows motion.",
+      "no": {
+       "Both of them have rhythm.": "mixes-rhythm-and-motion",
+       "A shows motion, B has rhythm.": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Gaps: 1, 3, 1, 3, 1, 5.",
+      "a": "at the sixth gap",
+      "no": {
+       "at the second gap": "sees-a-break-too-soon",
+       "nowhere: the gaps differ anyway": "misses-the-turn"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A strip will have eight gaps. One of them is to be wider, so that viewers see it as a break.",
+      "a": "at the fifth gap",
+      "no": {
+       "at the first gap": "sees-a-break-too-soon",
+       "at the second gap": "sees-a-break-too-soon"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Gaps between claps: 2, 1, 1, 2, 1, 1, 2.",
+      "a": "1",
+      "no": {
+       "2": "keeps-the-last-gap",
+       "3": "adds-instead-of-times"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "moving-or-repeating",
+   "can": "mr",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mr",
+    "groups": {
+     "m": "something is shown moving",
+     "r": "something comes back by a rule",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "A cup in the air above a table edge.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A skater leaning far to one side on one foot.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Short strokes trail behind a ball.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A runner, sharp, in front of a smeared street.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A flag stands out straight from its pole.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A cat with all four paws off the ground.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Water hangs in drops above a broken puddle.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A dancer’s skirt swings out to the left.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "One arm of the drummer is a gray smear.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A dog’s ears fly back.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A tree bends, its leaves torn away to the right.",
+      "g": "m",
+      "e": {
+       "r": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Lamps at every tenth step along a wall.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A border: leaf, berry, leaf, berry.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Bars that are 1, 2, 3, 4 and 5 inches high.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Windows in rows with equal gaps.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Tiles: two white, one black, all the way around.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A keyboard: groups of two and three black keys.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Rings, each twice as wide as the last.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Stripes with gaps of 8, 6, 4 and 2.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Every third fence post has a round top.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "Dots in pairs, with the same space after each pair.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A page with a small star after each paragraph.",
+      "g": "r",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "n": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A stone lies on a table.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A closed door in a gray wall.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A bowl, a key and a book on a bench.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A sleeping cat on a chair.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A single tree on a hill, no wind.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A map of an island.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A face that looks straight at you.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A word in the middle of an empty page.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A chair beside a stove.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A boat tied up on a flat lake.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     },
+     {
+      "t": "A pair of glasses on a newspaper.",
+      "g": "n",
+      "e": {
+       "m": "mixes-rhythm-and-motion",
+       "r": "mixes-rhythm-and-motion"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "beat-then-break",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "2, 2, 2, 2, 2, 2",
+      "k": "regular"
+     },
+     {
+      "r": "1, 3, 1, 3, 1, 3",
+      "k": "alternating"
+     },
+     {
+      "r": "1, 2, 3, 4, 5, 6",
+      "k": "progressive"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "gaps in centimeters: {r} | kind: {k}",
+   "ask": "draw a row of short strokes with these gaps, with a ruler | clap it: longer gap, longer wait | make a second row and change one gap, so that a listener notices | a partner hears or feels the row (strokes of dried glue or a row of paper clips under a finger work too) and says where it breaks | alone: record your clapping, listen tomorrow | write: what could stand at the break on a poster?",
+   "watch": [
+    {
+     "see": "the break is at the first or second gap",
+     "means": "nobody can know the rule by then",
+     "next": "move it to the fourth or later"
+    },
+    {
+     "see": "the change is one tenth of a gap",
+     "means": "it passes for a mistake or is missed",
+     "next": "make it at least half as large again"
+    },
+    {
+     "see": "claps and strokes do not match",
+     "means": "the wait after a stroke was taken for the stroke",
+     "next": "say the numbers aloud: one, one-two, one-two-three"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "still-but-moving",
+   "can": "motion",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a ball that comes down some stairs"
+     },
+     {
+      "x": "a person who runs for a bus"
+     },
+     {
+      "x": "a kite in strong wind"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "scene: {x}",
+   "ask": "draw it three times, small and simple | first: catch a moment that cannot last | second: draw the way behind it, with strokes or a smear | third: draw the same thing several times, one step further each time | which one shows best where it came from? which one shows best where it goes? | write a caption that gives the same news to somebody who cannot see it",
+   "watch": [
+    {
+     "see": "the first drawing looks as if it stood still",
+     "means": "the pose can be held",
+     "next": "lift it off the ground or tip it over"
+    },
+    {
+     "see": "the third looks like a crowd",
+     "means": "the steps are far apart or equally dark",
+     "next": "let them overlap, and make the last one darkest"
+    },
+    {
+     "see": "the caption says only “it moves”",
+     "means": "where from, where to and how fast are missing",
+     "next": "add one word for each"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "speeding up and slowing down as a feeling": "rhythm-pacing-and-visual-flow",
+  "where the eye goes": "visual-movement-directing-the-eye and visual-path-and-compositional-flow-direction",
+  "pattern against rhythm": "batch 26"
+ },
+ "sources": [
+  "https://www.tate.org.uk/art/student-resource/exam-help/rhythm (address from an earlier batch, not opened again)",
+  "https://bop.unibe.ch/JEMR/article/view/6922"
+ ],
+ "lines": {
+  "rule.i1": "How wide is the next gap, if the rule goes on?",
+  "rule.i1.why": "Each gap is 2 inches wider than the one before.",
+  "rule.i2": "How wide is the next gap, if the rule goes on?",
+  "rule.i2.why": "Each gap is 3 inches wider than the one before.",
+  "rule.i3": "How wide is the next gap, if the rule goes on?",
+  "rule.i3.why": "Each gap is 3 inches narrower than the one before.",
+  "rule.i4": "How wide is the next gap, if the rule goes on?",
+  "rule.i4.why": "Each gap is 5 inches narrower than the one before.",
+  "rule.i5": "How large is the next one?",
+  "rule.i5.why": "Each circle is twice the size of the one before.",
+  "rule.i6": "How large is the next one?",
+  "rule.i6.why": "Each circle is three times the size of the one before.",
+  "rule.i7": "How large is the next one?",
+  "rule.i7.why": "Each circle is half the size of the one before.",
+  "rule.i8": "How large is the next one?",
+  "rule.i8.why": "Each circle is twice the size of the one before.",
+  "rule.i9": "What is number 9?",
+  "rule.i9.why": "The odd numbers are sun, the even ones moon; 9 is odd.",
+  "rule.i10": "What is number 12?",
+  "rule.i10.why": "The odd numbers are stripe, the even ones dot; 12 is even.",
+  "rule.i11": "What is number 15?",
+  "rule.i11.why": "The odd numbers are leaf, the even ones bud; 15 is odd.",
+  "rule.i12": "What is number 10?",
+  "rule.i12.why": "The odd numbers are fish, the even ones shell; 10 is even.",
+  "rule.i13": "What color is tile 20?",
+  "rule.i13.why": "Every third tile is blue: 3, 6, ... 18, 21. Tile 20 is not one of them.",
+  "rule.i14": "What is window 22?",
+  "rule.i14.why": "Tall ones are 1, 4, 7, ... 19, 22: always one more than a multiple of three.",
+  "rule.i15": "What is the next gap?",
+  "rule.i15.why": "Add 2 and times 2 both fit; a third gap would decide.",
+  "rule.i16": "Where is the rhythm broken?",
+  "rule.i16.why": "Four equal bars set the rule; the fifth breaks it.",
+  "rule.i17": "What is wrong?",
+  "rule.i17.why": "A break needs a rule that the viewer already knows.",
+  "rule.i18": "Which one has a progressive rhythm?",
+  "rule.i18.why": "In B each gap grows by one; A stays the same, C follows no rule.",
+  "rule.i19": "What comes back here?",
+  "rule.i19.why": "The unit is two dots and a gap; that whole piece repeats.",
+  "rule.i20": "How many posts are there?",
+  "rule.i20.why": "60 ÷ 6 is 10 gaps, and a row has one post more than gaps.",
+  "rule.i21": "Which test could show it?",
+  "rule.i21.why": "Flow means that readers get through; so readers have to try.",
+  "rule.i22": "Which piece is missing: the first or the second of its pair?",
+  "rule.i22.why": "Grass is at 3 and 6, so a new pair starts at 7.",
+  "mr": "what does the picture have?",
+  "mr.m": "The picture catches a moment that cannot stay as it is, or draws the way that was gone.",
+  "mr.r": "A shape or a gap returns by a rule; nothing in the picture has to move.",
+  "mr.n": "Nothing is shown moving, and nothing comes back by a rule.",
+  "rule.i23": "How wide is the next gap, if the rule goes on?",
+  "rule.i23.why": "Each gap is 6 inches narrower than the one before.",
+  "rule.i24": "How large is the next one, if the rule goes on?",
+  "rule.i24.why": "Each circle is one third of the size of the one before.",
+  "rule.i25": "What is number 11?",
+  "rule.i25.why": "Every third one is a triangle: 3, 6, 9. Then 10 is a circle and 11 a square.",
+  "rule.i26": "What color is flag 17?",
+  "rule.i26.why": "Red ones are 1, 5, 9, 13 and 17: always four apart.",
+  "rule.i27": "What does each sketch have?",
+  "rule.i27.why": "The gap comes back in A, and nothing moves there. In B something moves, and nothing comes back.",
+  "rule.i28": "Where is the rhythm broken?",
+  "rule.i28.why": "1 and 3 take turns. After the fifth gap, 1, a 3 should come, not a 5.",
+  "rule.i29": "Where should it stand?",
+  "rule.i29.why": "By the fifth gap viewers have seen four equal ones, so they know the rule.",
+  "rule.i30": "What is the next gap, if the rule goes on?",
+  "rule.i30.why": "The piece 2, 1, 1 comes back. The last 2 begins it again, so a 1 follows."
+ }
+}

@@ -23,53 +23,91 @@ status: validated
 # Perspective in Interior Spaces
 
 ## Core Idea
-Interior spaces demonstrate perspective principles clearly: walls, floors, ceilings, and furniture converge to vanishing points. One-point perspective (looking down a hallway) and two-point perspective (corner view) are common setups. Understanding how light falls across planes adds believability.
+A room is a box, and you are inside it. When you face the back wall, all edges that run toward it aim at one point at the height of your eyes. Floor edges climb to this point, and ceiling edges come down to it. Eye height is also your measuring stick. A table half as high as your eyes reaches halfway up to the horizon line, near or far.
+
+## How It's Best Learned
+
+1. Sit or stand facing a wall, and find your eye height on it.
+2. Draw the wall as a rectangle. Draw the horizon line across it, with one point on the line.
+3. Draw lines from the point through the four corners. The floor, ceiling and side walls appear.
+4. Add a table near the wall and one close to you. Measure each as a part of the way from floor to line.
+5. Check each shelf. Below the line you see its top, and above it you see its underside.
+
+If you are stuck, begin with the back wall only. Then hold a book at three heights. What do you see of it?
+
+## Common Misconceptions
+
+- “The horizon line belongs to the room.” It belongs to your eyes: sit down, and it comes down.
+- “Ceiling edges go up toward the back.” On the paper they come down to the point.
+- “Far tables are measured with the same ruler length.” Use the height of the line at the place where the table stands.
+- “A turned chair has its own horizon.” It has its own points, but on the same line.
 
 ## Questions
 
 ```yaml
-- question: "You are setting up a perspective drawing of a bedroom. You sit down in a chair to draw, lowering your eye level from 5 feet to about 3.5 feet. What must change in your drawing?"
+- question: "You draw a wall 8 feet high. Your eyes are 4 feet up. Where on the wall is the horizon line?"
   type: multiple-choice
   options:
-    - "The number of vanishing points increases from one to two"
-    - "The horizon line drops lower on the picture plane, and all horizontal edges converge to this new, lower horizon"
-    - "The horizon line stays fixed — it represents the room's geometry, not the viewer's position"
-    - "Only the floor lines change; ceiling edges are unaffected by eye level shifts"
-  answer: 1
-  explanation: "The horizon line represents the viewer's eye level — it is not a fixed property of the room. When you sit down, your eye level drops, and so does the horizon line in the drawing. Since every horizontal edge in the room converges to the horizon line, all of them shift: the ceiling line appears higher in the picture plane relative to the horizon, and the floor tiles compress below it. Getting the horizon right is the first step because everything else derives from it."
+    - "At the ceiling"
+    - "At the floor"
+    - "Above the door"
+    - "Halfway up"
+  answer: 3
+  explanation: "The line lies at eye height, and 4 is half of 8; stand up, and it moves up the wall."
 
-- question: "You're drawing a room in two-point perspective. You notice that the chair in the corner seems to have slightly different vanishing points than the room's walls. What does this most likely indicate?"
+- question: "A chair is turned in a room. Its level edges run to two points of their own. What must be true?"
   type: multiple-choice
   options:
-    - "The chair is drawn correctly — objects in a room always have independent vanishing points"
-    - "The chair is not parallel to the walls, or it has been drawn without obeying the room's shared horizon line"
-    - "The chair is too close to the viewer, which always shifts its vanishing points"
-    - "Two-point perspective cannot accurately represent furniture — it only works for architectural elements"
-  answer: 1
-  explanation: "Vanishing points are determined by the direction of parallel lines — if the chair is angled relative to the walls, its edges will recede to different vanishing points than the walls do. But all of them must share the same horizon line, because the horizon represents a single eye level. If the chair's implied horizon differs from the room's, the drawing will feel spatially wrong even if each element looks correct in isolation. A chair rotated 30° to the walls has its own two vanishing points, but they must still sit on the same horizon."
+    - "Both lie on the room’s horizon line."
+    - "Both lie at the room’s own point."
+    - "Both lie below the horizon line."
+    - "Both lie at the feet of the chair."
+  answer: 0
+  explanation: "The seat is level, and one eye looks at the room and the chair."
 
-- question: "When drawing an interior in one-point perspective, convergence lines surround the viewer on all sides — floor, ceiling, and side walls all converge toward the same vanishing point."
+- question: "In a room seen with one point, the ceiling edges come down to the point and the floor edges go up to it."
   type: true-false
   answer: true
-  explanation: "True, and this is the key difference between drawing interiors and drawing exterior scenes. In an exterior, convergence lines mostly recede away from you. In an interior, you are inside the box: the floor converges downward toward the vanishing point, the ceiling converges upward toward it, and the side walls converge from both sides toward it. This enveloping quality is what makes interiors feel spatially immersive and also what makes them a particularly useful exercise for understanding perspective — all surfaces are in play simultaneously."
+  explanation: "The point is at eye height, below the ceiling and above the floor."
 
-- question: "In a one-point interior perspective, the ceiling edges and floor edges converge to different vanishing points."
+- question: "You see the top of every shelf in a room, whatever its height."
   type: true-false
   answer: false
-  explanation: "False. In one-point perspective, all horizontal edges parallel to the viewer's line of sight — including both floor edges and ceiling edges — converge to the single vanishing point directly ahead. The floor edges angle upward toward the VP, the ceiling edges angle downward toward it, and both reach the same point on the horizon line. This is what makes the room feel like a coherent box. If floor and ceiling converged to different points, the space would be structurally impossible."
+  explanation: "You see the top only if the shelf is lower than your eyes; from a higher shelf you see the underside."
 
-- question: "Why must all objects in an interior perspective drawing share the same horizon line, and what happens visually when they don't?"
+- question: "Your eyes are 5 feet up. A table is 2.5 feet high. How do you find its height in the drawing, wherever it stands?"
   type: short-answer
-  answer: "The horizon line represents the viewer's eye level — a single fixed point in space for a given drawing. All horizontal edges throughout the room converge to vanishing points on this line because they are all being viewed from the same eye level. If a chair's perspective implies a different horizon than the room's walls, the chair appears to be drawn from a different viewpoint, making it look like a cut-and-paste element rather than an object in the space. The viewer can usually feel that something is wrong even without being able to name it. Sharing the horizon line is what makes the space read as a unified, coherent environment."
-  explanation: "This is the practical test for whether an interior perspective is working: can you find a single horizon line that all elements in the scene agree with? It's also the diagnostic for what's wrong when a drawing 'looks off' — hunting for conflicting horizon lines almost always reveals the problem."
+  answer: "Put its foot on the floor, measure from there up to the horizon line, and take half."
+  explanation: "At each place the way from floor to line stands for 5 feet, so half of it stands for 2.5 feet."
 ```
 
 ## Explainer
 
-You already understand how one-point and two-point perspective work in principle — parallel lines converge to vanishing points on the horizon line, and objects appear smaller as they recede. Interior spaces are where these principles become tangible and immediately useful, because rooms are essentially boxes, and boxes are the simplest perspective constructions. A hallway viewed straight on is a textbook one-point perspective setup: the floor tiles, ceiling edges, and wall moldings all converge to a single vanishing point directly ahead. A room corner viewed at an angle is classic two-point perspective: two sets of wall edges recede to vanishing points on either side.
+When you draw a room, you sit inside the box that you draw.
 
-The key difference between drawing interiors and drawing exterior scenes is that in an interior, **you are inside the perspective box**. The ceiling plane recedes upward toward the vanishing point, the floor plane recedes downward toward it, and the walls close in from the sides. This means convergence lines surround you rather than simply stretching away from you. To set up an interior drawing, establish your horizon line first — this represents your eye level. If you are standing, the horizon line will be roughly five feet up the back wall. If you are sitting, it drops to about three and a half feet. Every horizontal edge in the room — the tops of doors, the edges of shelves, the baseboard, the ceiling line — converges to vanishing points on this horizon line. Vertical edges remain vertical.
+Work in this order.
 
-**Furniture and objects** within the room follow the same rules but introduce additional complexity. A table seen at an angle has its own two vanishing points (which may differ from the room's vanishing points if it is not aligned with the walls). A bookshelf against the back wall shares the room's single vanishing point in a one-point setup, so its shelves appear to tilt slightly as they recede. The critical skill is checking that every object in the scene obeys the same horizon line. If a chair's perspective implies a different eye level than the room's walls, the drawing will feel wrong even if the viewer cannot articulate why.
+1. Draw the horizon line at your eye height.
+2. Draw the back wall.
+3. Put one point on the line.
+4. Draw lines from the point through the four corners of the wall.
 
-Light in interiors typically enters from windows, creating predictable patterns: bright planes facing the light source, shadowed planes facing away, and cast shadows that follow the room's geometry. A window on the left wall illuminates the back wall and floor while leaving the right wall in shadow. The shadow edges cast by furniture follow perspective lines just as the furniture edges do — they converge to their own vanishing point, which sits directly below the light source on the horizon line. Practice by drawing the room you are sitting in: establish the horizon at your eye level, identify whether you are looking at a one-point or two-point setup, draw the room's box first, then place furniture and shadows within it. Starting from the room's structure and working inward is far more reliable than trying to draw individual objects and fitting them together.
+From near to far, the floor edges climb to the point, and the ceiling edges fall to it.
+
+**A worked example.** The wall is 10 by 8 feet. Draw it 20 by 16 cm, so 1 foot is 2 cm.
+
+1. Your eyes are 5 feet up, so the line is 10 cm above the floor.
+2. A table 2.5 feet high stands at the wall. Draw it 5 cm high.
+3. Move the same table nearer. There, floor to line measures 16 cm, so the table is 8 cm high.
+
+It is half of the way from floor to line in both places.
+
+**Tops and undersides.** A shelf below the line shows its top. A shelf above it shows its underside. A shelf exactly at the line shows only its edge.
+
+Furniture that stands along the walls shares the room’s point. Turned furniture has two points of its own, on the same line.
+
+**Light.** With the sun in front of you, the shadows of upright things run to the point on the horizon line right below the sun. That does not work for a lamp in the room. For a lamp, begin at the spot on the floor right below it. The shadows run away from that spot.
+
+Eye height depends on you. It is about 5 feet when many adults stand, and lower when they sit.
+
+**Other ways.** Some old Japanese pictures leave the roof out. You look into the rooms from above and see what happens in several rooms at once. Their plan is to tell a story, and it is not a mistake.

@@ -53,6 +53,11 @@
    "looks": "mixes up energy and power",
    "suggests": "the words are used loosely",
    "next": "ask: is it an amount, or an amount per second?"
+  },
+  "takes-stuff-for-energy": {
+   "looks": "takes an amount of food or fuel for an amount of energy",
+   "suggests": "people talk of food and fuel as energy",
+   "next": "ask whether you could put it on a plate by itself"
   }
  },
  "tasks": [
@@ -428,77 +433,77 @@
       "t": "30 grams of oats",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "half a liter of milk",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "twelve walnuts",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "a cup of rice",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "5 grams of salt",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "3 grams of fiber",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "two slices of bread",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "40 grams of water in a pear",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "a kilogram of coal",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "20 grams of starch",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {
       "t": "a spoonful of honey",
       "g": "g",
       "e": {
-       "e": "takes-energy-for-stuff"
+       "e": "takes-stuff-for-energy"
       }
      },
      {

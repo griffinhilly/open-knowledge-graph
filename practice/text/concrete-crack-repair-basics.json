@@ -61,6 +61,10 @@
   "counts-the-missing-parts": {
    "means": "You took the fraction with the fewest parts missing. The parts differ in size.",
    "next": "Compare both with a half."
+  },
+  "fills-what-can-wait": {
+   "means": "This fills a crack that only needs watching. Every crack may look like a job.",
+   "next": "Ask whether it has grown, lets water in or trips anybody."
   }
  },
  "tasks": {

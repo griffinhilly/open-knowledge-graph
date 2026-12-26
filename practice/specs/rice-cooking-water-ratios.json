@@ -1,0 +1,868 @@
+{
+ "topic": "rice-cooking-water-ratios",
+ "learner": "self",
+ "understand": {
+  "ratio": "water = rice × the number of its kind; per 1 cup: white long 2, medium 1½, short 1¼, brown 2¼, parboiled 2¼, wild 3, risotto 4; the packet decides",
+  "swell": "1 cup of dry rice gives about 3 cups cooked",
+  "time": "more rice of the same kind needs nearly the same minutes; brown takes 40 to 45",
+  "lid": "a lid keeps the steam that belongs to the count",
+  "cooker": "a rice cooker has its own cup and lines",
+  "cold": "cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F), in shallow containers; eat it within a day and heat it once, steaming all through (UK advice); the US rule for leftovers is 3 to 4 days; out too long: throw it out, since heating again does not destroy the poison"
+ },
+ "can": {
+  "amount": {
+   "claim": "produce",
+   "does": "works out water or rice for any amount"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds the cause of rice that went wrong and of rice that is unsafe"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "makes a table that a cook can read at a glance"
+  },
+  "after": {
+   "claim": "transfer",
+   "does": "plans the hours after the rice is done"
+  }
+ },
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "looks": "adds the same extra cup for every amount",
+   "suggests": "works by chance for one cup",
+   "next": "make a table: 1 cup, 2 cups, 3 cups"
+  },
+  "one-rule-for-all": {
+   "looks": "uses the water of another kind of rice",
+   "suggests": "two to one is the best-known rule",
+   "next": "say the kind first, then the number"
+  },
+  "dry-and-cooked-mixed-up": {
+   "looks": "mixes up dry rice and cooked rice",
+   "suggests": "both are called a cup of rice",
+   "next": "draw a small dry cup and a big cooked heap beside it"
+  },
+  "guesses-the-cause": {
+   "looks": "blames a thing that did not change",
+   "suggests": "the pot was shut, so nobody saw it",
+   "next": "ask: too much water, too little, or did steam get out?"
+  },
+  "leaves-rice-warm": {
+   "looks": "does not see the danger of rice that stands in the warm",
+   "suggests": "rice looks dry and harmless",
+   "next": "count the hours since the heat went off"
+  },
+  "warm-and-cold-mixed-up": {
+   "looks": "takes chilled rice for unsafe rice",
+   "suggests": "rice from yesterday sounds old",
+   "next": "ask: how long was it warm, how long cold?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "water-for-this-rice",
+   "can": "amount",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 cup white long grain takes 2 cups of water.",
+      "a": "3 cups",
+      "no": {
+       "2½ cups": "adds-instead-of-multiplying",
+       "3½ cups": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lunch for ten: 2½ cups of white long grain go into the pot, at 2 to 1.",
+      "a": "5 cups",
+      "no": {
+       "3½ cups": "adds-instead-of-multiplying",
+       "4½ cups": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Medium grain, packet: “1½ parts water to 1 part rice.” Noor has 3 cups of rice.",
+      "a": "4½ cups",
+      "no": {
+       "3½ cups": "adds-instead-of-multiplying",
+       "6 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 cup short grain takes 1¼ cups of water.",
+      "a": "2½ cups",
+      "no": {
+       "2¼ cups": "adds-instead-of-multiplying",
+       "4 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sushi for a class: 4 cups of short grain, and 1¼ cups of water for each.",
+      "a": "5 cups",
+      "no": {
+       "4¼ cups": "adds-instead-of-multiplying",
+       "8 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 cup brown rice takes 2¼ cups of water.",
+      "a": "4½ cups",
+      "no": {
+       "3¼ cups": "adds-instead-of-multiplying",
+       "4 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Brown rice for a neighborhood dinner, 4 cups dry, 2¼ to 1.",
+      "a": "9 cups",
+      "no": {
+       "5¼ cups": "adds-instead-of-multiplying",
+       "8 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wild rice drinks three times its own amount. Only half a cup is left in the bag.",
+      "a": "1½ cups",
+      "no": {
+       "2½ cups": "adds-instead-of-multiplying",
+       "1 cup": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A risotto for two: ¾ cup of rice, and four times as much stock.",
+      "a": "3 cups",
+      "no": {
+       "3¾ cups": "adds-instead-of-multiplying",
+       "1½ cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "There are 5 cups of water in the pot, for medium grain at 1½ to 1.",
+      "a": "3⅓ cups",
+      "no": {
+       "4½ cups": "adds-instead-of-multiplying",
+       "2½ cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cook has 6 cups of water in the pot and white long grain at 2 to 1.",
+      "a": "3 cups",
+      "no": {
+       "5 cups": "adds-instead-of-multiplying",
+       "4 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1 cup of dry rice becomes about 3 cups.",
+      "a": "4 cups",
+      "no": {
+       "12 cups": "dry-and-cooked-mixed-up",
+       "36 cups": "dry-and-cooked-mixed-up"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Eight people, ¾ cup of cooked rice each.",
+      "a": "2 cups",
+      "no": {
+       "6 cups": "dry-and-cooked-mixed-up",
+       "18 cups": "dry-and-cooked-mixed-up"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cook used 2 cups of water for 1 cup, and 3 cups for 2 cups: “one more each time”.",
+      "a": "hard, it lacks a cup",
+      "no": {
+       "just right": "adds-instead-of-multiplying",
+       "mushy, it has too much": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The recipe says: 2 cups cooked rice. In the bag it is dry.",
+      "a": "about ⅔ cup",
+      "no": {
+       "2 cups": "dry-and-cooked-mixed-up",
+       "6 cups": "dry-and-cooked-mixed-up"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A soup kitchen cooks 10 cups of parboiled rice at 2¼ to 1.",
+      "a": "22½ cups",
+      "no": {
+       "12¼ cups": "adds-instead-of-multiplying",
+       "20 cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A rice cooker has its own small cup, 6 ounces, and lines inside.",
+      "a": "the small cup and the lines",
+      "no": {
+       "a big cup and the lines": "one-rule-for-all",
+       "any cup, twice the water": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Basmati from two bags: one says 1½ to 1, one says 2 to 1.",
+      "a": "each for its own bag",
+      "no": {
+       "2 to 1 for both, it is the rule": "one-rule-for-all",
+       "1½ to 1 for both, to be safe": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rice was soaked for 30 minutes and drained.",
+      "a": "a little less water is needed",
+      "no": {
+       "twice the water is needed": "adds-instead-of-multiplying",
+       "nothing, only dry rice counts": "dry-and-cooked-mixed-up"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Double the rice, same kind, a wider pot.",
+      "a": "it stays nearly the same",
+      "no": {
+       "it doubles as well": "adds-instead-of-multiplying",
+       "it is cut in half": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pasta-style pot: rice boils in lots of water and is drained.",
+      "a": "none, water is left over",
+      "no": {
+       "exactly 2 to 1": "one-rule-for-all",
+       "exactly 1 to 1": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "For 6 cooked cups a cook takes 2 cups of brown rice.",
+      "a": "4½ cups",
+      "no": {
+       "6 cups": "dry-and-cooked-mixed-up",
+       "3¼ cups": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The packet says: 2 cups of water for 1 cup of rice. A cook has ¾ cup of rice left.",
+      "a": "1½ cups",
+      "no": {
+       "2¾ cups": "adds-instead-of-multiplying",
+       "1¾ cups": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "9 cups of cooked rice are needed for a party. It is white long grain, 2 to 1.",
+      "a": "3 cups of rice, 6 cups of water",
+      "no": {
+       "9 cups of rice, 18 cups of water": "dry-and-cooked-mixed-up",
+       "3 cups of rice, 5 cups of water": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "There are 9 cups of water for brown rice at 2¼ to 1.",
+      "a": "4 cups",
+      "no": {
+       "6¾ cups": "adds-instead-of-multiplying",
+       "4½ cups": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A cook mixes brown and white long grain in one pot, with water for white rice.",
+      "a": "the brown grains stay hard",
+      "no": {
+       "the white grains stay hard": "guesses-the-cause",
+       "all are done together": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Short grain at 1¼ to 1. A cook makes 1 cup, then 3 cups.",
+      "a": "2½ cups more",
+      "no": {
+       "2 cups more": "adds-instead-of-multiplying",
+       "3¾ cups more": "guesses-the-cause"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "6 people want ½ cup of cooked rice each.",
+      "a": "1 cup",
+      "no": {
+       "3 cups": "dry-and-cooked-mixed-up",
+       "9 cups": "dry-and-cooked-mixed-up"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A recipe in grams: 200 grams of rice, 400 grams of water. The cook takes 350 grams of rice.",
+      "a": "700 grams",
+      "no": {
+       "550 grams": "adds-instead-of-multiplying",
+       "800 grams": "guesses-the-cause"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Wild rice at 3 to 1, and 7½ cups of water in the pot.",
+      "a": "2½ cups",
+      "no": {
+       "4½ cups": "adds-instead-of-multiplying",
+       "3¾ cups": "one-rule-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-turn-out-so",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "m": "too much water for the rice",
+     "l": "too little water stayed in the pot",
+     "h": "the rice stood in the warm for too long",
+     "f": "nothing is wrong"
+    },
+    "items": [
+     {
+      "t": "1 cup of sushi rice, 2 cups of water: paste.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Long grain at 2 to 1, and the cook added a cup “just in case”.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "2 cups of medium grain, 5 cups of water. A spoon stands in it.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Soaked rice, not drained, then the full amount of water: soft and burst.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "Rice cooker: big cup of water for each small cup of rice, far above the line.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "The brown rice table was used for white short grain.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "3 cups of water for 1 cup of jasmine rice; it looks like porridge.",
+      "g": "m",
+      "e": {
+       "l": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Brown rice at 1½ to 1. The middle is chalky.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The lid was lifted eight times. Dry on top, hard inside.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Wild rice, 2 cups of water, closed and tough.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A lid with a big gap, high flame: dry pot, hard grains.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "4 cups of long grain, 6 cups of water: “two more than the rice”.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Water boiled away for ten minutes before the rice went in.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "1 cup of long grain with 1¼ cups of water, as on the sushi packet.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      }
+     },
+     {
+      "t": "Perfect rice, cooked at noon, on the stove until five.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      }
+     },
+     {
+      "t": "Fried rice from a pot that stood on the counter all night.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      }
+     },
+     {
+      "t": "A lunch box with warm rice, packed at seven, no ice, eaten at noon.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      }
+     },
+     {
+      "t": "Rice for a party at 95°F, on the table for an hour and a half.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A big deep bowl of hot rice, in the refrigerator all night, warm in the middle at bedtime.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Rice salad in the sun from one until four.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      }
+     },
+     {
+      "t": "The cooker was switched off at eight, the lid stayed shut until midnight.",
+      "g": "h",
+      "e": {
+       "m": "leaves-rice-warm",
+       "l": "leaves-rice-warm",
+       "f": "leaves-rice-warm"
+      }
+     },
+     {
+      "t": "1 cup of long grain, 2 cups of water, lid on, 17 minutes, loose grains.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      }
+     },
+     {
+      "t": "Short grain at 1¼ to 1. It clumps, and chopsticks pick it up.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Brown rice, 2¼ to 1, 42 minutes, a little chewy.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Risotto with four cups of stock for one of rice, creamy.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Rice in flat boxes, in the cold after 40 minutes, eaten the next day, steaming hot.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      }
+     },
+     {
+      "t": "Wild rice at 3 to 1 for 45 minutes; some grains have split open.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      }
+     },
+     {
+      "t": "Congee: 1 cup of rice, 8 cups of water, soft as soup.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Parboiled rice, 2 cups, with 2 cups of water. The pot is dry.",
+      "g": "l",
+      "e": {
+       "m": "guesses-the-cause",
+       "h": "guesses-the-cause",
+       "f": "one-rule-for-all"
+      },
+      "w": "wx1"
+     },
+     {
+      "t": "Yesterday’s rice, kept cold, heated once until it steams all through.",
+      "g": "f",
+      "e": {
+       "m": "guesses-the-cause",
+       "l": "guesses-the-cause",
+       "h": "warm-and-cold-mixed-up"
+      },
+      "w": "wx2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rice-table",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "white long grain",
+      "rule": "1 cup of rice, 2 cups of water, 15 to 18 minutes",
+      "key": "1½ and 3; 2 and 4; 2½ and 5; 3 and 6"
+     },
+     {
+      "kind": "white medium grain",
+      "rule": "1 cup of rice, 1½ cups of water, 15 to 18 minutes",
+      "key": "1½ and 2¼; 2 and 3; 2½ and 3¾; 3 and 4½"
+     },
+     {
+      "kind": "white short grain",
+      "rule": "1 cup of rice, 1¼ cups of water, 15 to 18 minutes",
+      "key": "1½ and 1⅞; 2 and 2½; 2½ and 3⅛; 3 and 3¾"
+     },
+     {
+      "kind": "brown rice",
+      "rule": "1 cup of rice, 2¼ cups of water, 40 to 45 minutes",
+      "key": "1½ and 3⅜; 2 and 4½; 2½ and 5⅝; 3 and 6¾"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the rice: {kind} | the rule: {rule}",
+   "ask": "make a table for 1, 1½, 2, 2½ and 3 cups of rice | add a line: cooked cups, about 3 for each dry cup | add a line: how many people, at ¾ cup each | write under it: the packet decides | compare: {key} | which amount would you cook for your table?",
+   "watch": [
+    {
+     "see": "If each line grows by one cup",
+     "means": "You added in place of multiplying.",
+     "next": "Start again with 2 cups of rice: what is twice the water?"
+    },
+    {
+     "see": "If you got odd parts such as eighths",
+     "means": "They are right, and nobody can measure them well.",
+     "next": "Write a little under or over beside them."
+    },
+    {
+     "see": "If the time grows with the rice",
+     "means": "Grains cook side by side.",
+     "next": "Set the same minutes in every line."
+    },
+    {
+     "see": "If a cook could use your table without asking",
+     "means": "It is done.",
+     "next": "Offer it to whoever cooks rice."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "rice-after-dinner",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "heat off at 6:30 p.m., 4 cups are left",
+      "key": "in flat boxes in the cold by 7:30 if you can, 8:30 at the latest; eat tomorrow"
+     },
+     {
+      "case": "heat off at 12:15 p.m., picnic at 92°F",
+      "key": "in the ice box at once, or eaten by 1:15 p.m.; what stood longer is thrown out"
+     },
+     {
+      "case": "heat off at 7:00 p.m., somebody comes home at 10:00 p.m.",
+      "key": "a plate goes into the cold soon; it is heated once, steaming all through"
+     },
+     {
+      "case": "heat off at 5:45 p.m., 10 cups for a neighborhood meal tomorrow",
+      "key": "flat boxes in the cold by 6:45 if you can, 7:45 at the latest; kept cold on the way; steaming hot before serving"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the case: {case}",
+   "ask": "draw a time line from the end of cooking | mark one hour and two hours | write who does what; hot rice is moved by a grown-up | write the label | compare: {key} | what do you say to someone who wants to heat rice that stood all night?",
+   "watch": [
+    {
+     "see": "If your line has no clock times",
+     "means": "Later is not a plan.",
+     "next": "Put an hour at each mark."
+    },
+    {
+     "see": "If you wrote heat it well for rice that stood all night",
+     "means": "Heating does not destroy that poison.",
+     "next": "Write throw it out, and give the reason."
+    },
+    {
+     "see": "If you marked one hour as the goal and two as the limit",
+     "means": "That is the rule for rice.",
+     "next": "Say the hot-day rule as well."
+    },
+    {
+     "see": "If throwing food away feels wrong to you",
+     "means": "That is a good feeling, and it belongs earlier.",
+     "next": "Plan the cold for next time."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking and draining": "steam and boiling water: a grown-up does it",
+  "finger rule and altitude": "no tested source",
+  "method against method": "steaming, soaking and resting are in rice-and-grain-cooking"
+ },
+ "lines": {
+  "wat.i1": "how much for 1½ cups of rice?",
+  "wat.i1.why": "1½ × 2 = 3",
+  "wat.i2": "how much water does the cook pour?",
+  "wat.i2.why": "2½ × 2 = 5",
+  "wat.i3": "what goes in with it?",
+  "wat.i3.why": "3 × 1½ = 4½",
+  "wat.i4": "how much for 2 cups of rice?",
+  "wat.i4.why": "2 × 1¼ = 2½",
+  "wat.i5": "how much water is that?",
+  "wat.i5.why": "4 × 1¼ = 5",
+  "wat.i6": "how much for 2 cups of rice?",
+  "wat.i6.why": "2 × 2¼ = 4½",
+  "wat.i7": "how much water is needed?",
+  "wat.i7.why": "4 × 2¼ = 9",
+  "wat.i8": "how much water fits?",
+  "wat.i8.why": "½ × 3 = 1½",
+  "wat.i9": "how much stock is warmed?",
+  "wat.i9.why": "¾ × 4 = 3",
+  "wat.i10": "for how much rice is that?",
+  "wat.i10.why": "5 ÷ 1½ = 3⅓",
+  "wat.i11": "how much rice fits?",
+  "wat.i11.why": "6 ÷ 2 = 3",
+  "wat.i12": "how much dry rice makes 12 cooked cups?",
+  "wat.i12.why": "12 ÷ 3 = 4",
+  "wat.i13": "how much dry rice goes in?",
+  "wat.i13.why": "8 × ¾ = 6 cooked, and 6 ÷ 3 = 2 dry",
+  "wat.i14": "what will the second pot be like?",
+  "wat.i14.why": "2 cups of rice need 4 cups of water; the rule multiplies",
+  "wat.i15": "how much is measured out?",
+  "wat.i15.why": "2 ÷ 3 = ⅔",
+  "wat.i16": "how much water?",
+  "wat.i16.why": "10 × 2¼ = 22½",
+  "wat.i17": "what does the cook use?",
+  "wat.i17.why": "the lines are made for that cup; mixing two systems spoils the count",
+  "wat.i18": "which one is right?",
+  "wat.i18.why": "age and treatment of the grain differ; the packet has tested its own rice",
+  "wat.i19": "what changes?",
+  "wat.i19.why": "part of the water is already in the grain",
+  "wat.i20": "what happens to the time?",
+  "wat.i20.why": "the grains cook side by side; only heating the water takes longer",
+  "wat.i21": "which ratio is needed?",
+  "wat.i21.why": "a grown-up drains it when it is tender",
+  "wat.i22": "how much water?",
+  "wat.i22.why": "2 × 2¼ = 4½",
+  "why": "the notes of a rice cook: what is the matter?",
+  "why.m": "grains take up more than they need, burst and turn soft",
+  "why.l": "too little went in, or steam got out, so the middle stays hard",
+  "why.h": "germ spores survive cooking and make a poison that heating does not destroy",
+  "why.f": "water, lid and time fit",
+  "why.w1": "short grain takes about 1¼ cups",
+  "why.w2": "2 × 1½ = 3 cups",
+  "why.w3": "porridge is a fine dish, called congee, when it is wanted",
+  "why.w4": "brown rice takes about 2¼ cups",
+  "why.w5": "each look lets steam out",
+  "why.w6": "wild rice takes about 3 cups",
+  "why.w7": "4 × 2 = 8 cups",
+  "why.w8": "above 90°F (32°C) the limit is 1 hour",
+  "why.w9": "deep heaps cool too slowly; flat boxes are needed",
+  "why.w10": "short grain is meant to cling",
+  "why.w11": "brown rice stays chewy: it has its bran",
+  "why.w12": "risotto is meant to flow",
+  "why.w13": "congee is meant to be soft",
+  "wat.i23": "How much water?",
+  "wat.i23.why": "¾ × 2 = 1½.",
+  "wat.i24": "How much dry rice and water?",
+  "wat.i24.why": "9 ÷ 3 = 3 dry, and 3 × 2 = 6.",
+  "wat.i25": "How much rice goes in?",
+  "wat.i25.why": "9 ÷ 2¼ = 4.",
+  "wat.i26": "What will happen?",
+  "wat.i26.why": "Brown rice takes more water and more than twice the time. They are cooked apart.",
+  "wat.i27": "How much more water does the second pot take?",
+  "wat.i27.why": "3 × 1¼ = 3¾, and 3¾ − 1¼ = 2½.",
+  "wat.i28": "How much dry rice is that?",
+  "wat.i28.why": "6 × ½ = 3 cooked, and 3 ÷ 3 = 1 dry.",
+  "wat.i29": "How much water?",
+  "wat.i29.why": "400 ÷ 200 = 2, and 350 × 2 = 700. The rule works with any unit.",
+  "wat.i30": "How much wild rice fits?",
+  "wat.i30.why": "7½ ÷ 3 = 2½.",
+  "why.wx1": "2 × 2¼ = 4½ cups",
+  "why.wx2": "one day in the cold and one heating are within the rule"
+ },
+ "sources": [
+  "https://www.usarice.com/thinkrice/how-to/how-to-cook-rice",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "UK advice on rice: practice/SAFETY-FACTS.md and the sister spec rice-and-grain-cooking (not opened again)",
+  "soaking, rice cooker cup of about 6 ounces: from memory",
+  "portion of ¾ cup: only a number to calculate with, no advice",
+  "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice (opened: cold within about an hour, eaten within 24 hours, heated once)"
+ ]
+}

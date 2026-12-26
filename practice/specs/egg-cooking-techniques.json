@@ -56,6 +56,16 @@
    "looks": "puts it in another group, with no clear pattern",
    "suggests": "may be guessing, or the groups are not clear yet",
    "next": "take two items together and say the reason aloud for each"
+  },
+  "expects-a-danger": {
+   "looks": "sees a risk where all is as it should be",
+   "suggests": "may expect a danger in every egg dish",
+   "next": "ask: are white and yolk firm, or were the eggs pasteurized?"
+  },
+  "takes-it-for-overdone": {
+   "looks": "wants less heat for an egg that is not done",
+   "suggests": "may have missed that this egg is not done yet",
+   "next": "ask: is the middle firm already?"
   }
  },
  "tasks": [
@@ -266,7 +276,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -274,7 +284,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -282,7 +292,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -290,7 +300,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -298,7 +308,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       },
       "w": "w9"
      },
@@ -307,7 +317,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       },
       "w": "w10"
      },
@@ -316,7 +326,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -324,7 +334,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -332,7 +342,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      },
      {
@@ -340,7 +350,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       },
       "w": "w11"
      },
@@ -349,7 +359,7 @@
       "g": "g",
       "e": {
        "f": "wrong-group",
-       "r": "takes-ugly-for-unsafe"
+       "r": "expects-a-danger"
       }
      }
     ]
@@ -465,40 +475,40 @@
       "t": "A boiled egg after 5 minutes in gentle water: the yolk still runs.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "The quiche is pale; 140°F in the center; the oven is right.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "Scrambled eggs on low, taken off while they still flow.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "A gentle poached egg: the white is firm, the yolk liquid.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "A big goose egg was cooked as long as a hen’s egg: soft inside.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       },
       "w": "w1"
      },
@@ -506,32 +516,32 @@
       "t": "The egg casserole wobbles in the center; the edge is just set, not brown.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "An egg from the refrigerator got the minutes of a recipe for a warm egg: the yolk is soft.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "An egg muffin, 150°F inside, light yellow.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "High in the mountains an egg boiled 10 minutes is not firm.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       },
       "w": "w2"
      },
@@ -539,16 +549,16 @@
       "t": "The omelet, on low heat, was folded while the top was still wet.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {
       "t": "Twelve eggs at once cooled the water; after the usual minutes the yolks are soft.",
       "g": "t",
       "e": {
-       "l": "blames-the-egg",
-       "c": "blames-the-egg"
+       "l": "takes-it-for-overdone",
+       "c": "takes-it-for-overdone"
       }
      },
      {

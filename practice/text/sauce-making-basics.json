@@ -1,0 +1,185 @@
+{
+ "title": "Making sauces",
+ "intro": "You are learning the four ways a sauce gets thick, and how to repair one that went wrong.",
+ "errors": {
+  "mixes-up-the-thickeners": {
+   "means": "All sauces end up thick, so the ways may blur.",
+   "next": "Ask yourself: what holds the water here: starch, tiny drops or less water?"
+  },
+  "lumps-backwards": {
+   "means": "Hot and fast may sound better.",
+   "next": "Ask yourself: what does the outside of a flour clump do in hot liquid?"
+  },
+  "saves-with-more-of-the-same": {
+   "means": "The thing in your hand may seem the thing to add.",
+   "next": "Ask yourself: too much or too little of what?"
+  },
+  "counts-wrong": {
+   "means": "Three numbers have to change together.",
+   "next": "Write the small recipe and the big one side by side."
+  },
+  "hot-pan-alone": {
+   "means": "It is only a minute, so a hot pan may seem safe alone.",
+   "next": "Ask yourself: is there hot fat, steam or a flame?"
+  }
+ },
+ "tasks": {
+  "what-makes-it-thick": {
+   "title": "What makes it thick?",
+   "about": "This checks that you can tell what makes a sauce thick."
+  },
+  "sauce-doctor": {
+   "title": "Sauce doctor",
+   "about": "This checks that you can find why a sauce went wrong and name a repair."
+  },
+  "shake-and-watch": {
+   "title": "Shake and watch",
+   "materials": "Two small plastic jars with tight lids, oil, vinegar or lemon juice, a teaspoon, a clock, salt and one extra from the card",
+   "setup": "Ask first who is allergic to what.\nIn each jar, put 3 teaspoons of oil, 1 teaspoon of vinegar and a pinch of salt.\nJar one stays as it is. Into jar two goes:\n{add}",
+   "say": "Close both tightly and shake for 20 seconds.\nDraw them at once, after 2 minutes and after 10.\nWhich one parts first?\nExplain it with the word “drops”.\nCompare with this answer:\n{why}\nThe dressing goes on salad or bread, the rest into the cold.",
+   "watch": [
+    {
+     "see": "If oil and vinegar part again:",
+     "means": "That is normal: the drops meet and join.",
+     "next": "Shake again and time it."
+    },
+    {
+     "see": "If you changed two things in jar two:",
+     "means": "You cannot tell which one helped.",
+     "next": "Start with one change."
+    },
+    {
+     "see": "If you can say what sits between the drops:",
+     "means": "You have explained mayonnaise too.",
+     "next": "Say what egg yolk does there."
+    },
+    {
+     "see": "If a guest has an allergy to the extra:",
+     "means": "Then it is the wrong extra.",
+     "next": "Choose another one and read its label."
+    }
+   ],
+   "safety": "Cold work only: no stove, no blade. Wipe drips of oil from the floor at once: they are slippery.",
+   "values": {
+    "nothing more": "Nothing more.",
+    "nothing holds the drops, so oil and vinegar part within minutes": "Nothing holds the drops, so oil and vinegar part within minutes.",
+    "half a teaspoon of mustard": "Half a teaspoon of mustard.",
+    "mustard sits around the drops and keeps them apart for longer; mustard is an allergen for some people": "Mustard sits around the drops and keeps them apart for longer.\nMustard is an allergen for some people.",
+    "a teaspoon of plain yogurt": "A teaspoon of plain yogurt.",
+    "milk protein holds the drops; not for anybody with a milk allergy": "Milk protein holds the drops.\nNot for anybody with a milk allergy.",
+    "a teaspoon of tahini": "A teaspoon of tahini.",
+    "crushed sesame thickens it; sesame is a common allergen": "Crushed sesame thickens it.\nSesame is a common allergen."
+   }
+  },
+  "family-of-sauces": {
+   "title": "A family of sauces",
+   "materials": "Paper and a pencil",
+   "setup": "The base:\n{base}",
+   "say": "Draw a tree with the base below and three branches above.\nOn each branch, write one new thing and one dish.\nWrite what makes the base thick, if it is thick.\nMark allergens: milk, wheat, soy, sesame, egg and nuts.\nCompare with these ideas:\n{ideas}\nWhich branch could you eat tonight with what is there?",
+   "watch": [
+    {
+     "see": "If a branch has five new things:",
+     "means": "It is a new sauce, not a branch.",
+     "next": "Keep the one that changes the taste most."
+    },
+    {
+     "see": "If every branch names a dish:",
+     "means": "Your tree can be used.",
+     "next": "Hang it where the cook can see it."
+    },
+    {
+     "see": "If you marked no allergen:",
+     "means": "Bases often hide two or three.",
+     "next": "Read the base word by word."
+    },
+    {
+     "see": "If you got stuck after one branch:",
+     "means": "Think of a country and its dishes.",
+     "next": "Ask someone at home what they put into it."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "white sauce: butter, flour, milk": "White sauce: butter, flour, milk.",
+    "cheese for macaroni; mustard for eggs; spinach and nutmeg for lasagna": "Cheese for macaroni.\nMustard for eggs.\nSpinach and nutmeg for lasagna.",
+    "tomato sauce: tomato, onion, oil": "Tomato sauce: tomato, onion, oil.",
+    "chili and beans; cumin and egg for shakshuka; cream for pasta": "Chili and beans.\nCumin and egg for shakshuka.\nCream for pasta.",
+    "yogurt sauce: yogurt, salt, lemon": "Yogurt sauce: yogurt, salt, lemon.",
+    "cucumber and mint: raita or tzatziki; tahini for falafel; curry powder for rice": "Cucumber and mint: raita or tzatziki.\nTahini for falafel.\nCurry powder for rice.",
+    "soy sauce, vinegar, a little sugar": "Soy sauce, vinegar, a little sugar.",
+    "ginger for dumplings; sesame for noodles; chili for tofu": "Ginger for dumplings.\nSesame for noodles.\nChili for tofu."
+   }
+  }
+ },
+ "lines": {
+  "thick": "What makes this one thick? Tap one. Then tap the check mark.",
+  "thick.s": "Grains of flour, cornstarch or potato soak up hot water and swell.",
+  "thick.d": "Small drops of oil or fat hang in water; mustard or egg yolk keeps them from joining.",
+  "thick.r": "The pot stays open, water leaves as steam, the rest gets thicker.",
+  "thick.c": "Small bits of vegetable, bean, nut or fruit fill the liquid.",
+  "thick.w1": "Roux is flour cooked in fat; the starch in it swells.",
+  "thick.w2": "Garlic holds the drops of oil.",
+  "thick.w3": "Pasteurized eggs are safer when a sauce stays raw.",
+  "thick.w4": "Ground nuts fill it; nuts are a common allergy: ask first.",
+  "doc.i1": "Why? Tap one. Then tap the check mark.",
+  "doc.i1.why": "A wet skin closes around dry flour; stirred with cold water first, the grains are apart.",
+  "doc.i2": "What is a good repair? Tap one. Then tap the check mark.",
+  "doc.i2.why": "A grown-up pours it through; a whisk helps with small lumps.",
+  "doc.i3": "What was too short? Tap one. Then tap the check mark.",
+  "doc.i3.why": "Flour needs some minutes of simmering.",
+  "doc.i4": "What does it need? Tap one. Then tap the check mark.",
+  "doc.i4.why": "The drops found each other again; mustard would hold them longer.",
+  "doc.i5": "What was wrong? Tap one. Then tap the check mark.",
+  "doc.i5.why": "The first drops have to be beaten small before more comes.",
+  "doc.i6": "What helps? Tap one. Then tap the check mark.",
+  "doc.i6.why": "The swollen starch needs more water.",
+  "doc.i7": "What thickens it and changes the taste least? Tap one. Then tap the check mark.",
+  "doc.i7.why": "Boiling down makes it stronger and saltier.",
+  "doc.i8": "What helps with both? Tap one. Then tap the check mark.",
+  "doc.i8.why": "Water leaves, and the taste stays in less liquid.",
+  "doc.i9": "What truly makes it less salty? Tap one. Then tap the check mark.",
+  "doc.i9.why": "A potato soaks up salty water, not salt alone; more sauce spreads the same salt.",
+  "doc.i10": "What is better next time? Tap one. Then tap the check mark.",
+  "doc.i10.why": "Too hot, and the cheese squeezes out fat and clumps.",
+  "doc.i11": "Is it spoiled? Tap one. Then tap the check mark.",
+  "doc.i11.why": "Heat made its protein clump; next time it goes in off the heat, with a spoon of flour.",
+  "doc.i12": "What happened? Tap one. Then tap the check mark.",
+  "doc.i12.why": "Cornstarch goes in near the end.",
+  "doc.i13": "What loosens them? Tap one. Then tap the check mark.",
+  "doc.i13.why": "Liquid dissolves them; it spits and steams, so nobody else stands near.",
+  "doc.i14": "What will the sauce taste like? Tap one. Then tap the check mark.",
+  "doc.i14.why": "Burnt bits are left out, and the pan is washed when it is cold.",
+  "doc.i15": "How does a cook check that? Tap one. Then tap the check mark.",
+  "doc.i15.why": "The cook lets the spoon cool for a moment before drawing the line.",
+  "doc.i16": "Which one keeps the sauce thick? Tap one. Then tap the check mark.",
+  "doc.i16.why": "Cornstarch has no wheat; the cook still reads the label and uses a clean pan.",
+  "doc.i17": "What is a possible swap? Tap one. Then tap the check mark.",
+  "doc.i17.why": "Both are free of milk by nature; the labels still have to be read.",
+  "doc.i18": "What now? Tap one. Then tap the check mark.",
+  "doc.i18.why": "2 hours is the limit, and 1 hour if it is hotter than 90°F. Egg sauce is a favorite place for germs.",
+  "doc.i19": "Which ones are the safer choice? Tap one. Then tap the check mark.",
+  "doc.i19.why": "Pasteurized eggs were warmed just enough to kill germs; store mayonnaise is made that way.",
+  "doc.i20": "Is there a counterexample? Tap one. Then tap the check mark.",
+  "doc.i20.why": "Nuoc cham is thin on purpose: it only has to flavor.",
+  "doc.i21": "And for 6 people? Tap one. Then tap the check mark.",
+  "doc.i21.why": "6 is one and a half times 4, and both amounts change alike.",
+  "doc.i22": "How much water left? Tap one. Then tap the check mark.",
+  "doc.i22.why": "1 − ¼ = ¾.",
+  "doc.i23": "How many spoons? Tap one. Then tap the check mark.",
+  "doc.i23.why": "One spoon for each cup.",
+  "doc.i24": "How much of each? Tap one. Then tap the check mark.",
+  "doc.i24.why": "4 parts make 8 spoons, so one part is 2 spoons.",
+  "doc.i25": "What loosens it? Tap one. Then tap the check mark.",
+  "doc.i25.why": "Crushed food fills the liquid. With more liquid between the bits it gets softer.",
+  "doc.i26": "Which one is thicker? Tap one. Then tap the check mark.",
+  "doc.i26.why": "Under a lid the steam turns back to water and drips into the pot.",
+  "doc.i27": "Will it work? Tap one. Then tap the check mark.",
+  "doc.i27.why": "In cold liquid the starch sinks to the bottom. Mustard helps a cold dressing.",
+  "doc.i28": "What will happen? Tap one. Then tap the check mark.",
+  "doc.i28.why": "The lid has to be tight. Oil on the floor is wiped up at once.",
+  "doc.i29": "How much stock is that? Tap one. Then tap the check mark.",
+  "doc.i29.why": "1½ ÷ 3 = ½ for each person, and 5 × ½ = 2½.",
+  "doc.i30": "What else can hold the drops of oil? Tap one. Then tap the check mark.",
+  "doc.i30.why": "Mustard and some plant proteins hold drops too. Egg white is egg."
+ }
+}

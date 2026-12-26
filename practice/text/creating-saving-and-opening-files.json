@@ -21,6 +21,18 @@
   "trusts-every-autosave": {
    "means": "You may be relying on automatic saving. Programs differ here.",
    "next": "Ask how you know that this program does it."
+  },
+  "empties-the-window": {
+   "means": "You may think that a saved text is in the file only. The window still shows it.",
+   "next": "Ask yourself what you would see in the window now."
+  },
+  "overlooks-the-saved-text": {
+   "means": "You may have missed that the file already holds this text.",
+   "next": "Ask what was in the file at the last saving."
+  },
+  "still-sees-it-in-the-window": {
+   "means": "You may have missed that no open window shows this text now.",
+   "next": "Ask yourself what you would see in the window now."
   }
  },
  "tasks": {

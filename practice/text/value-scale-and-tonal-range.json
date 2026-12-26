@@ -1,0 +1,220 @@
+{
+ "title": "The value scale and range",
+ "intro": "You are learning to use a value scale as a ruler for light and dark. Then you can fit a scene into the tones your pencil has.",
+ "errors": {
+  "counts-the-steps-not-the-gaps": {
+   "means": "You may be counting the patches, not the steps between them.",
+   "next": "Count the moves: from 3 to 5 is two steps."
+  },
+  "one-off": {
+   "means": "You may have lost count, or guessed.",
+   "next": "Use the row 1 to 9 and move a finger along it."
+  },
+  "reads-one-end": {
+   "means": "You may have read the darkest value as the range.",
+   "next": "Find both ends, then subtract."
+  },
+  "counts-the-tones-used": {
+   "means": "Range may sound to you like “how many”.",
+   "next": "Measure the distance between the two ends."
+  },
+  "does-not-turn-the-scale": {
+   "means": "The same number may feel safe to you.",
+   "next": "Find white on both scales first."
+  },
+  "breaks-the-order": {
+   "means": "One patch may have been treated alone.",
+   "next": "Read the whole row again."
+  },
+  "runs-out-of-the-range": {
+   "means": "You may have kept the old numbers.",
+   "next": "Write the two ends of the new range first."
+  },
+  "darker-is-better": {
+   "means": "Dark may look strong to you.",
+   "next": "Ask what the scene needs."
+  },
+  "says-even": {
+   "means": "You may have looked at the ends only.",
+   "next": "Say the difference for each pair."
+  },
+  "says-gap": {
+   "means": "You may have misread a pair.",
+   "next": "Work out every difference, one after another."
+  },
+  "says-twin": {
+   "means": "You may have seen two numbers as alike.",
+   "next": "Look for the same number twice in a row."
+  },
+  "says-order": {
+   "means": "You may be reading from the other end.",
+   "next": "Check whether the row always goes the same way."
+  }
+ },
+ "tasks": {
+  "read-and-turn-the-ruler": {
+   "title": "Use the ruler",
+   "about": "This checks that you can read a range, turn a scale round and fit a scene into a smaller range."
+  },
+  "what-is-wrong-with-this-scale": {
+   "title": "What is wrong here?",
+   "about": "This checks that you can find what is wrong with a value scale."
+  },
+  "your-pencil-has-an-end": {
+   "title": "Your pencil has an end",
+   "materials": "paper, {p}, blunt scissors; a sheet with a hole as wide as a finger",
+   "setup": "Make a scale of seven steps with {p}.",
+   "say": "First find the ends: bare paper, and the darkest you can make without tearing it. Then make the middle, then the middles between. Cut the seven patches apart, shuffle them and lay them in order with your eyes nearly shut. Which two did you mix up? Mend one. Lay the hole over each pair of neighbors: is each jump about as large? Write the pencil and layers on the back. Slide one patch along a gray photo: where does it vanish?",
+   "watch": [
+    {
+     "see": "If steps 5, 6 and 7 look alike:",
+     "means": "The pencil has reached its end.",
+     "next": "Lighten the middle ones instead of darkening the last."
+    },
+    {
+     "see": "If the patches shine:",
+     "means": "Graphite pressed hard reflects the lamp.",
+     "next": "Use more light layers and less pressure."
+    },
+    {
+     "see": "If the middle is much too dark:",
+     "means": "Most people start too dark.",
+     "next": "Leave it and make a new middle."
+    },
+    {
+     "see": "If you get a perfect order at once:",
+     "means": "Then you can make it harder.",
+     "next": "Add a step between two neighbors."
+    }
+   ],
+   "safety": "Cut on the table, away from your other hand."
+  },
+  "one-scene-two-ranges": {
+   "title": "One scene, two ranges",
+   "materials": "paper, pencil, your scale or a row of numbers 1 to 9",
+   "setup": "Draw {s} twice, small.",
+   "say": "Write the values you see at six places, from 1 (white) to 9. In the first drawing, use the full range. In the second, use only {r}: before you draw, write the new number beside each old one. Check the order: what was lighter must stay lighter. Hold both at arm’s length. What does each say about the light: fog, noon, night, a dim room? Write what each one is good for.",
+   "watch": [
+    {
+     "see": "If the order breaks at one place:",
+     "means": "That patch was changed alone.",
+     "next": "Write the six numbers in a row, old over new."
+    },
+    {
+     "see": "If the second drawing is as dark as the first:",
+     "means": "Your hand goes where it is used to.",
+     "next": "Keep the scale beside it and compare."
+    },
+    {
+     "see": "If the small range looks empty:",
+     "means": "It is quiet, not wrong.",
+     "next": "See whether all six places can still be told apart."
+    }
+   ],
+   "values": {
+    "2 to 5": "2 to 5",
+    "5 to 9": "5 to 9",
+    "3 to 6": "3 to 6"
+   }
+  }
+ },
+ "lines": {
+  "ruler.i1": "How large is the range of these values? Tap one. Then tap the check mark.",
+  "ruler.i1.why": "From 1 to 4 there are 3 steps.",
+  "ruler.i2": "Count the distance between the two ends. How many steps? Tap one. Then tap the check mark.",
+  "ruler.i2.why": "Take the ends, 3 and 6: 6 − 3 = 3.",
+  "ruler.i3": "What is the tonal range here, in steps? Tap one. Then tap the check mark.",
+  "ruler.i3.why": "The two ends are 7 and 1. They lie 6 apart.",
+  "ruler.i4": "How many steps is it from the lightest to the darkest? Tap one. Then tap the check mark.",
+  "ruler.i4.why": "The darkest is 8 and the lightest 1, so 8 − 1 = 7.",
+  "ruler.i5": "How large is the range of these values? Tap one. Then tap the check mark.",
+  "ruler.i5.why": "From 2 to 8 there are 6 steps.",
+  "ruler.i6": "Count the distance between the two ends. How many steps? Tap one. Then tap the check mark.",
+  "ruler.i6.why": "Take the ends, 4 and 8: 8 − 4 = 4.",
+  "ruler.i7": "What is the tonal range here, in steps? Tap one. Then tap the check mark.",
+  "ruler.i7.why": "The two ends are 8 and 5. They lie 3 apart.",
+  "ruler.i8": "Turn it to our scale, where 1 is white. Which value? Tap one. Then tap the check mark.",
+  "ruler.i8.why": "White swaps ends, so 2 on that scale is 8 here.",
+  "ruler.i9": "Which value is that on this page? Tap one. Then tap the check mark.",
+  "ruler.i9.why": "Turn the scale round: 10 − 3 = 7. Both scales have 5 in the middle.",
+  "ruler.i10": "On this page’s scale, which number is it? Tap one. Then tap the check mark.",
+  "ruler.i10.why": "Ten minus 4 gives 6, because the two scales run opposite ways.",
+  "ruler.i11": "Turn it to our scale, where 1 is white. Which value? Tap one. Then tap the check mark.",
+  "ruler.i11.why": "White swaps ends, so 6 on that scale is 4 here.",
+  "ruler.i12": "Which value is that on this page? Tap one. Then tap the check mark.",
+  "ruler.i12.why": "Turn the scale round: 10 − 7 = 3. Both scales have 5 in the middle.",
+  "ruler.i13": "On this page’s scale, which number is it? Tap one. Then tap the check mark.",
+  "ruler.i13.why": "Ten minus 8 gives 2, because the two scales run opposite ways.",
+  "ruler.i14": "Which row can stand in: inside the range, with light still lighter? Tap one. Then tap the check mark.",
+  "ruler.i14.why": "Both ends fit, 3 and 7, and the order is kept.",
+  "ruler.i15": "Which row keeps the order of light and dark and stays in that range? Tap one. Then tap the check mark.",
+  "ruler.i15.why": "The lightest becomes 4, the darkest 8, and what was lighter stays lighter.",
+  "ruler.i16": "Pick the row that fits the new range in the right order. Tap one. Then tap the check mark.",
+  "ruler.i16.why": "The right row runs from 2 to 5 and swaps no places.",
+  "ruler.i17": "Which row can stand in: inside the range, with light still lighter? Tap one. Then tap the check mark.",
+  "ruler.i17.why": "Both ends fit, 5 and 8, and the order is kept.",
+  "ruler.i18": "Which row keeps the order of light and dark and stays in that range? Tap one. Then tap the check mark.",
+  "ruler.i18.why": "The lightest becomes 2, the darkest 4, and what was lighter stays lighter.",
+  "ruler.i19": "Pick the row that fits the new range in the right order. Tap one. Then tap the check mark.",
+  "ruler.i19.why": "The right row runs from 3 to 8 and swaps no places.",
+  "ruler.i20": "What helps more? Tap one. Then tap the check mark.",
+  "ruler.i20.why": "Each pencil has a darkest tone. After that the paper only gets smooth and shiny.",
+  "ruler.i21": "Which patch do you change? Tap one. Then tap the check mark.",
+  "ruler.i21.why": "A lighter 7 closes the jump to 6 and opens a step to 8.",
+  "ruler.i22": "Which patch is a good one to do next? Tap one. Then tap the check mark.",
+  "ruler.i22.why": "Halving keeps the jumps even: first 5, then 3 and 7, then the rest.",
+  "ruler.i23": "What can you do? Tap one. Then tap the check mark.",
+  "ruler.i23.why": "If 7 is the darkest thing in the picture, it can stand for black.",
+  "ruler.i24": "Can the lamp be lighter than the paper? Tap one. Then tap the check mark.",
+  "ruler.i24.why": "So make the lit paper a little gray, and the lamp stays the lightest.",
+  "ruler.i25": "What is true of this drawing? Tap one. Then tap the check mark.",
+  "ruler.i25.why": "The range is chosen for the scene. It is no measure of quality.",
+  "ruler.i26": "Where the strip vanishes, what do you know? Tap one. Then tap the check mark.",
+  "ruler.i26.why": "Two equal values melt together. That is how a value finder works.",
+  "ruler.i27": "What does this show? Tap one. Then tap the check mark.",
+  "ruler.i27.why": "Half of the light looks much lighter than halfway. The eye is keen on dark steps.",
+  "ruler.i28": "What do the first drops do? Tap one. Then tap the check mark.",
+  "ruler.i28.why": "Black is strong in white. So even drops give uneven steps.",
+  "ruler.i29": "Which one has the larger range? Tap one. Then tap the check mark.",
+  "ruler.i29.why": "More steps cut the same distance into finer pieces.",
+  "ruler.i30": "What has changed? Tap one. Then tap the check mark.",
+  "ruler.i30.why": "Stretching spreads the values. It cannot show what the photo did not hold.",
+  "scale": "A scale should go one way, in even steps. First see whether it ever turns back, then check the steps. What is wrong with this one? Tap one. Then tap the check mark.",
+  "scale.even": "Nothing: the steps are even.",
+  "scale.gap": "One jump is too wide.",
+  "scale.twin": "Two neighbors are alike.",
+  "scale.order": "It turns back on its way.",
+  "scale.w1": "Each step is 1.",
+  "scale.w2": "From 6 to 2 it jumps by 4, elsewhere by 1.",
+  "scale.w3": "3 stands there twice.",
+  "scale.w4": "The row changes direction where 7 follows 5.",
+  "scale.w5": "Every neighbor differs by 2.",
+  "scale.w6": "Only between 3 and 6 is the jump 3 wide.",
+  "scale.w7": "Two neighbors share the value 3.",
+  "scale.w8": "Going from 8 to 7 runs against the rest.",
+  "scale.w9": "All the jumps are 1 wide.",
+  "scale.w10": "The pair 4 and 7 lies 3 apart, the others 1.",
+  "scale.w11": "You find 1 next to another 1.",
+  "scale.w12": "At 4, just after 5, the row goes backwards.",
+  "scale.w13": "From patch to patch you always move 2.",
+  "scale.w14": "Look between 1 and 5: that step is 4.",
+  "scale.w15": "The number 5 comes two times in a row.",
+  "scale.w16": "After 6 comes 4, so the row turns back.",
+  "scale.w17": "Each step is 2.",
+  "scale.w18": "From 1 to 4 it jumps by 3, elsewhere by 1.",
+  "scale.w19": "2 stands there twice.",
+  "scale.w20": "The row changes direction where 3 follows 2.",
+  "scale.w21": "Every neighbor differs by 1.",
+  "scale.w22": "Only between 6 and 2 is the jump 4 wide.",
+  "scale.w23": "Two neighbors share the value 4.",
+  "scale.w24": "Going from 3 to 4 runs against the rest.",
+  "scale.w25": "All the jumps are 2 wide.",
+  "scale.w26": "The pair 5 and 2 lies 3 apart, the others 1.",
+  "scale.w27": "You find 4 next to another 4.",
+  "scale.w28": "At 7, just after 5, the row goes backwards.",
+  "scale.w29": "From patch to patch you always move 1.",
+  "scale.w30": "Look between 1 and 4: that step is 3.",
+  "scale.w31": "The number 4 comes two times in a row.",
+  "scale.w32": "After 8 comes 7, so the row turns back."
+ }
+}

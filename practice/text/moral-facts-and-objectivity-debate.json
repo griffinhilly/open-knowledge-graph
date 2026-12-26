@@ -1,0 +1,115 @@
+{
+ "title": "Are there moral facts?",
+ "intro": "You are learning about a debate: are some moral claims true whatever anybody thinks?",
+ "errors": {
+  "takes-another-position": {
+   "means": "You may be stopping at whether the view says yes or no.",
+   "next": "Ask two things: does the sentence try to state a fact? Is there such a fact?"
+  },
+  "mixes-up-the-grounds": {
+   "means": "You may be going by the side that the argument takes.",
+   "next": "Cover the end of the argument and look only at the reason."
+  },
+  "made-for-found": {
+   "means": "Both views say that there are right answers, so they can sound alike.",
+   "next": "Ask: is it there before anybody thinks, or does fair thinking bring it out?"
+  }
+ },
+ "tasks": {
+  "which-position-is-it": {
+   "title": "Which position?",
+   "about": "This checks whether you can tell four positions about moral facts apart."
+  },
+  "what-is-the-argument-built-on": {
+   "title": "Built on what?",
+   "about": "This checks whether you can find what an argument is built on."
+  },
+  "too-quick-a-proof": {
+   "title": "Too quick a proof",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A quick proof:\n“{q}”",
+   "say": "Write the reason and the conclusion, which is what is said to follow, on two lines.\nFind a case from another field where the same step goes wrong. One possible case:\n{x}\nWhat would have to be added to make the step better?\nWrite a careful version with “This speaks for ...” Does it still say something interesting?",
+   "watch": [
+    {
+     "see": "If you attack the conclusion:",
+     "means": "The conclusion may still be true.",
+     "next": "Stay with the word “so”."
+    },
+    {
+     "see": "If your case from another field fits only in part:",
+     "means": "Cases never fit perfectly.",
+     "next": "Say where it fits and where it does not."
+    },
+    {
+     "see": "If the careful version says almost nothing:",
+     "means": "That shows how much the quick one had promised.",
+     "next": "Add what kind of agreement or test would count for more."
+    },
+    {
+     "see": "If you find that both sides use quick proofs:",
+     "means": "That happens on both sides.",
+     "next": "Mend one from each side."
+    }
+   ],
+   "values": {
+    "Nearly everybody thinks that it is wrong. So it is a fact that it is wrong.": "Nearly everybody thinks that it is wrong. So it is a fact that it is wrong.",
+    "People in different lands disagree about it. So there is no fact.": "People in different lands disagree about it. So there is no fact.",
+    "There are no moral facts. So everything is allowed.": "There are no moral facts. So everything is allowed.",
+    "I cannot prove it like a sum. So it is only my opinion.": "I cannot prove it like a sum. So it is only my opinion.",
+    "nearly everybody once thought that the sun moves around the earth": "Nearly everybody once thought that the sun moves around the earth.",
+    "people disagree about how old the earth is, and it has an age": "People disagree about how old the earth is, and it has an age.",
+    "there are no facts about chess in nature, and still you may not move the king five squares; and many who deny such facts fight hard for what they think right": "There are no facts about chess in nature, and still you may not move the king five squares. Many who deny moral facts fight hard for what they think right.",
+    "a doctor cannot prove it like a sum either, and her judgment is better than a guess": "A doctor cannot prove it like a sum either, and her judgment is better than a guess."
+   }
+  },
+  "one-sentence-four-hats": {
+   "title": "One sentence, four views",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One sentence:\n“{s}”",
+   "say": "Explain it four times, two sentences each: as a realist, a constructivist, an expressivist and an error theorist.\nEach time, what does the speaker do, and can the sentence be true? What would that person do about the case tomorrow?\nA hint:\n{x}\nWhat do all four share in daily life? Where would you notice a difference?",
+   "watch": [
+    {
+     "see": "If your expressivist sounds as if nothing mattered:",
+     "means": "The attitude can be the strongest one a person has.",
+     "next": "Add a reason that the expressivist would give."
+    },
+    {
+     "see": "If your realist only says “because it is so”:",
+     "means": "Realists give reasons too.",
+     "next": "Let the realist name what in the act makes it wrong."
+    },
+    {
+     "see": "If the constructivist and the realist sound the same:",
+     "means": "Both say that there is a right answer.",
+     "next": "Ask each: would it be true if nobody had ever thought about it?"
+    },
+    {
+     "see": "If your error theorist becomes a villain:",
+     "means": "That view is about what sentences claim, not about how to behave.",
+     "next": "Let that person do something kind and explain it."
+    }
+   ],
+   "values": {
+    "It is wrong to blame Tom for what he did not do.": "It is wrong to blame Tom for what he did not do.",
+    "A promise ought to be kept.": "A promise ought to be kept.",
+    "Nobody should be laughed at for an accent.": "Nobody should be laughed at for an accent.",
+    "It was good of her to share the prize.": "It was good of her to share the prize.",
+    "all four may well speak up for Tom": "All four may well speak up for Tom.",
+    "the error theorist may keep promises too, because life goes better so": "The error theorist may keep promises too, because life goes better so.",
+    "the expressivist can say this with full force and give reasons": "The expressivist can say this with full force and give reasons.",
+    "the constructivist asks which rule about prizes all could accept": "The constructivist asks which rule about prizes all could accept."
+   }
+  }
+ },
+ "lines": {
+  "position": "Which position is this? Tap one. Then tap the check mark.",
+  "position.r": "It says that there are moral facts that nobody’s opinion makes.",
+  "position.c": "It says that there are right answers that good thinking brings out.",
+  "position.x": "It says that moral sentences do not try to report facts.",
+  "position.e": "It says that moral sentences try to report facts, and none are there.",
+  "basis": "Cover the conclusion. What is the argument built on? Tap one. Then tap the check mark.",
+  "basis.a": "The argument starts from what people think in different places or times.",
+  "basis.k": "The argument starts from how anybody could find such a thing out.",
+  "basis.t": "The argument starts from what we do with moral words."
+ }
+}

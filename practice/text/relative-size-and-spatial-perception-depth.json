@@ -1,0 +1,147 @@
+{
+ "title": "Size and distance in pictures",
+ "intro": "You are learning how picture size changes with distance, and why size alone does not tell how far.",
+ "errors": {
+  "halves-by-steps": {
+   "means": "You may think that size falls evenly with distance.",
+   "next": "Work out size times distance. Does the product stay the same?"
+  },
+  "adds-instead-of-scaling": {
+   "means": "You may be comparing by difference.",
+   "next": "Ask: how many times as far?"
+  },
+  "mixes-up-direct-and-inverse": {
+   "means": "You may be multiplying where the rule divides.",
+   "next": "Check with your hand. Hold it near, then far."
+  },
+  "size-settles-distance": {
+   "means": "You may be forgetting the small thing nearby.",
+   "next": "Think of a toy car and a real one in one photo."
+  },
+  "divides-twice": {
+   "means": "You may be using the rule once for the distance and once for the size.",
+   "next": "Multiply the new size by the new distance. Is it the old product?"
+  },
+  "thinks-the-thing-shrinks": {
+   "means": "You may be leaving out the word “looks.”",
+   "next": "Say both numbers: how large it is and how large it looks."
+  }
+ },
+ "tasks": {
+  "farther-and-smaller": {
+   "title": "Farther and smaller",
+   "about": "This checks that you can work with the fixed product of distance and picture size."
+  },
+  "large-near-or-small-far": {
+   "title": "Large and near, or small?",
+   "about": "This checks that you can use the rule and see what size alone leaves open."
+  },
+  "thumb-measure": {
+   "title": "Measure with your arm",
+   "materials": "{t}, a ruler, paper, a pencil and room to walk",
+   "setup": "Mark places {a} big steps away from it.",
+   "say": "Stand at each place. With your arm straight and one eye shut, read how many centimeters of the ruler it covers.\nBet first: how much will it be at double the distance?\nWrite a table: steps, centimeters, and the two multiplied. Do the products roughly agree?\nDraw the thing three times in the measured sizes, all on one floor.\nSay in one sentence what the table shows, without the word “smaller.”",
+   "watch": [
+    {
+     "see": "If your products differ a little:",
+     "means": "Steps and arm are not exact.",
+     "next": "Measure the distance with shoe lengths."
+    },
+    {
+     "see": "If your arm bends between two places:",
+     "means": "The scale then changes.",
+     "next": "Lock your elbow each time."
+    },
+    {
+     "see": "If your sizes go down by equal steps:",
+     "means": "They were perhaps guessed, not read.",
+     "next": "Measure the farthest place again."
+    },
+    {
+     "see": "If you measure from the eye end down:",
+     "means": "The start does not matter, only the top and the bottom.",
+     "next": "Line up zero with the top and slide your thumb to the bottom."
+    }
+   ],
+   "safety": "Walk only where the floor is free. Hold the ruler away from your eye and never point it at your face."
+  },
+  "big-or-near": {
+   "title": "Big or near?",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "The pair: {p}.",
+   "say": "Draw the same pair twice, in exactly the same sizes.\nIn the first picture, add one thing that says “equal, but far away.”\nIn the second, add one thing that says “really larger, side by side.”\nUse no words and no lines that run together.\nTest each on a viewer: is it big or near?\nThen the hard one: a third picture in which nobody can know.",
+   "watch": [
+    {
+     "see": "If both pictures say “far”:",
+     "means": "The added thing may be a haze or a horizon in both.",
+     "next": "Put a person next to each and think how tall a person there is."
+    },
+    {
+     "see": "If the sizes changed:",
+     "means": "Then the test is not fair.",
+     "next": "Trace the pair."
+    },
+    {
+     "see": "If your third picture is read as near and as far:",
+     "means": "That is good, because it stays open.",
+     "next": "Ask two viewers and count."
+    },
+    {
+     "see": "If you use a road that gets narrow:",
+     "means": "That is another clue, and it is not allowed today.",
+     "next": "Use overlap, a person or a fence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "reason.i1": "A photo shows a car and, beside it, a second car half as tall. What is sure? Tap one. Then tap the check mark.",
+  "reason.i1.why": "Twice as far is right if the cars are equal; a smaller car nearby gives the same picture.",
+  "reason.i2": "What would settle it? Tap one. Then tap the check mark.",
+  "reason.i2.why": "You know about how tall people are; a larger print makes both cars larger alike.",
+  "reason.i3": "A tower looks as tall as your thumb. What has shrunk? Tap one. Then tap the check mark.",
+  "reason.i3.why": "The tower keeps its real height; the distance makes it look small.",
+  "reason.i4": "Which row of heights fits equal posts at 10, 20, 30 and 40 feet? Tap one. Then tap the check mark.",
+  "reason.i4.why": "The product stays 120: 10 times 12, 20 times 6, 30 times 4, 40 times 3.",
+  "reason.i5": "Equal posts at 10, 20, 30 and 40 feet are drawn 12, 6, 4 and 3 cm tall. Where is the biggest jump? Tap one. Then tap the check mark.",
+  "reason.i5.why": "The drops are 6, 2 and 1: near things change most.",
+  "reason.i6": "Equal posts at 10, 20, 30, 40 feet were drawn 12, 9, 6 and 3 cm tall. What is wrong? Tap one. Then tap the check mark.",
+  "reason.i6.why": "With 12 at 10 feet, the others must be 6, 4 and 3; the last one happens to be right.",
+  "reason.i7": "A coin held near your eye covers the Moon. What does this show? Tap one. Then tap the check mark.",
+  "reason.i7.why": "Size and distance trade off: what counts is one divided by the other.",
+  "reason.i8": "Which of these looks as tall as a child of 4 feet who stands 8 feet away? Tap one. Then tap the check mark.",
+  "reason.i8.why": "4 divided by 8 is one half, and so is 8 divided by 16.",
+  "reason.i9": "Which one looks tallest? Tap one. Then tap the check mark.",
+  "reason.i9.why": "One half against one third and one third: real height divided by distance decides.",
+  "reason.i10": "A painting has a large and a small plain circle and nothing else. Which sentence is right? Tap one. Then tap the check mark.",
+  "reason.i10.why": "A circle has no known size, so large and small, or near and far, both fit.",
+  "reason.i11": "What breaks the rule? Tap one. Then tap the check mark.",
+  "reason.i11.why": "If real sizes differ, the largest in the photo may stand behind.",
+  "reason.i12": "An artist wants a giant in the picture. People are 6 feet tall. What works best? Tap one. Then tap the check mark.",
+  "reason.i12.why": "Alone, a large figure may just be near; beside a man of known size he must be a giant.",
+  "reason.i13": "You walk toward a wall. From 20 feet to 10 feet it doubles in your view. From 10 to 5 feet? Tap one. Then tap the check mark.",
+  "reason.i13.why": "Half the distance means twice the size, wherever you begin.",
+  "reason.i14": "Why do film makers put a small model close to the camera? Tap one. Then tap the check mark.",
+  "reason.i14.why": "A model at a tenth of the size and a tenth of the distance fills the same part of the picture.",
+  "reason.i15": "A person looks 2 cm tall in a drawing, and a door beside this person looks 1.5 cm tall. Both stand at one place. What follows? Tap one. Then tap the check mark.",
+  "reason.i15.why": "At one place the sizes in the picture compare as the real sizes do.",
+  "reason.i16": "Which measure stays the same when a lamp is carried from 5 to 10 feet away? Tap one. Then tap the check mark.",
+  "reason.i16.why": "Distance doubles and picture size halves, so the product stays.",
+  "reason.i17": "A friend says: “Ten times as far means ten centimeters shorter.” What is the best reply? Tap one. Then tap the check mark.",
+  "reason.i17.why": "The rule works with factors, not with differences.",
+  "reason.i18": "Three equal trees should stand at equal steps of 20 feet: at 20, 40 and 60 feet. The first is drawn 12 cm tall. How tall are the others? Tap one. Then tap the check mark.",
+  "reason.i18.why": "Twice as far gives a half of 12, three times as far a third of 12.",
+  "reason.i19": "How tall is the far lamp in the picture? Tap one. Then tap the check mark.",
+  "reason.i19.why": "2 times as far, so 12 divided by 2.",
+  "reason.i20": "How tall is the far tent in the picture? Tap one. Then tap the check mark.",
+  "reason.i20.why": "3 times as far, so 9 divided by 3.",
+  "reason.i21": "How tall is the far post in the picture? Tap one. Then tap the check mark.",
+  "reason.i21.why": "4 times as far, so 8 divided by 4.",
+  "reason.i22": "How tall is the far door in the picture? Tap one. Then tap the check mark.",
+  "reason.i22.why": "2.5 times as far, so 10 divided by 2.5.",
+  "reason.i23": "How tall is the far flagpole in the picture? Tap one. Then tap the check mark.",
+  "reason.i23.why": "2.5 times as far, so 15 divided by 2.5.",
+  "reason.i24": "How tall is the near statue in the picture? Tap one. Then tap the check mark.",
+  "reason.i24.why": "The distance is a third, so the picture is three times as tall."
+ }
+}

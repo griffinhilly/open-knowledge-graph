@@ -37,6 +37,10 @@
   "sees-one-side": {
    "means": "Your child sees only those who gained, or only those who lost. One side of the story is easier to see.",
    "next": "Ask, \"Who was glad about the machine, and who was not?\""
+  },
+  "does-not-know-its-age": {
+   "means": "Your child may not know how old this work is.",
+   "next": "Ask, \"Did people do this before Grandma’s grandma was born?\""
   }
  },
  "tasks": {

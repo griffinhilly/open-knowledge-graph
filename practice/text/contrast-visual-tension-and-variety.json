@@ -1,0 +1,178 @@
+{
+ "title": "How contrast is spread",
+ "intro": "You are learning to read the contrast of a whole picture: how big the steps are and where they lie.",
+ "errors": {
+  "goes-by-the-darkest": {
+   "means": "The darkest square is not always beside the biggest step. A step needs two neighbors.",
+   "next": "Subtract neighbors. Which difference is largest?"
+  },
+  "takes-a-smaller-step": {
+   "means": "There is a bigger step on this map. You may have stopped at the first big one.",
+   "next": "Write the difference between each two neighbors."
+  },
+  "misses-the-quiet-part": {
+   "means": "The strong contrast is in one place only. You may be seeing just that place.",
+   "next": "What is said about the rest of the picture?"
+  },
+  "misses-the-strong-place": {
+   "means": "One place differs strongly here. The general mood may have led you.",
+   "next": "Look for a word such as “only” or “one”."
+  },
+  "takes-calm-for-strong": {
+   "means": "These differences are small. Different colors can still be close in tone.",
+   "next": "Would you see it in thick fog?"
+  },
+  "overlooks-the-spread": {
+   "means": "The contrast here is strong and comes back in every part. One spot, or the even look, may have led you.",
+   "next": "Check the edges and corners too."
+  }
+ },
+ "tasks": {
+  "the-biggest-step": {
+   "title": "The biggest step",
+   "about": "This checks that you can find the strongest contrast between neighbors on a map of tones."
+  },
+  "gathered-spread-or-low": {
+   "title": "Gathered, all over or low?",
+   "about": "This checks that you can say how contrast is spread in a described picture."
+  },
+  "one-scene-three-spreads": {
+   "title": "One scene, three plans",
+   "materials": "pencil and paper",
+   "setup": "Your scene is {z}. In the first plan, {o} is what counts.",
+   "say": "Draw the scene three times in small frames, with simple shapes. Use four tones: white, light, dark, black. Plan one: contrast gathered at what counts. Plan two: strong contrast all over. Plan three: low contrast all over. Write the tone number in each shape before you shade: 0, 3, 6 or 9. Then say what each plan is good for. Show a partner one plan at a time, or look two seconds at each. Note what was found first.",
+   "watch": [
+    {
+     "see": "If plan one has two places of strong contrast:",
+     "means": "Attention is split.",
+     "next": "Bring one of them closer to its neighbors."
+    },
+    {
+     "see": "If the shading comes out gray all over:",
+     "means": "The tones are too close.",
+     "next": "Leave one area white and press hard in another."
+    },
+    {
+     "see": "If plan three seems useless:",
+     "means": "It may suit mist, snow or rest.",
+     "next": "Find a title that needs it."
+    }
+   ]
+  },
+  "defend-the-forbidden-plan": {
+   "title": "Break the contrast rule",
+   "materials": "paper, a pencil",
+   "setup": "Somebody states a rule: “{q}”",
+   "say": "Argue against it. Find one good picture that breaks the rule. A place to look: {h}. Sketch it or describe it in four sentences. Say what the picture is for, and why this plan serves it. Then say one case in which the rule would give good advice. Rewrite the rule so that it starts with “If you want …”. Read your rewrite to a partner, or aloud to yourself, and test it on your sketch.",
+   "watch": [
+    {
+     "see": "If your example still has strong contrast in one spot:",
+     "means": "It does not break the rule yet.",
+     "next": "Ask whether that spot could be calmed."
+    },
+    {
+     "see": "If you say only that you like it:",
+     "means": "A liking is fine, and it is not yet a reason.",
+     "next": "Name what the picture has to do."
+    },
+    {
+     "see": "If the rewrite says “always” again:",
+     "means": "One case will break it.",
+     "next": "Name the aim in the first half."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step.i1": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i1.why": "From 8 to 4 is a step of 4. No other two neighbors differ by more than 3.",
+  "step.i2": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i2.why": "From 2 to 7 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i3": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i3.why": "From 9 to 1 is a step of 8. No other two neighbors differ by more than 7.",
+  "step.i4": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i4.why": "From 7 to 0 is a step of 7. No other two neighbors differ by more than 6. The darkest square, 8, has closer neighbors.",
+  "step.i5": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i5.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 3.",
+  "step.i6": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i6.why": "From 7 to 3 is a step of 4. No other two neighbors differ by more than 2. The darkest square, 8, has closer neighbors.",
+  "step.i7": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i7.why": "From 9 to 3 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i8": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i8.why": "From 1 to 5 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 6, has closer neighbors.",
+  "step.i9": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i9.why": "From 2 to 9 is a step of 7. No other two neighbors differ by more than 5.",
+  "step.i10": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i10.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i11": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i11.why": "From 9 to 2 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i12": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i12.why": "From 4 to 0 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 5, has closer neighbors.",
+  "step.i13": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i13.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i14": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i14.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 3. The darkest square, 7, has closer neighbors.",
+  "step.i15": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i15.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i16": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i16.why": "From 3 to 8 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 9, has closer neighbors.",
+  "step.i17": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i17.why": "From 5 to 9 is a step of 4. No other two neighbors differ by more than 3.",
+  "step.i18": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i18.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i19": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i19.why": "From 0 to 7 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i20": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i20.why": "From 8 to 1 is a step of 7. No other two neighbors differ by more than 5. The darkest square, 9, has closer neighbors.",
+  "step.i21": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i21.why": "From 2 to 8 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i22": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i22.why": "From 1 to 7 is a step of 6. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i23": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i23.why": "From 3 to 7 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 9, has closer neighbors.",
+  "step.i24": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i24.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 7, has closer neighbors.",
+  "step.i25": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i25.why": "From 1 to 7 is a step of 6. No other two neighbors differ by more than 5.",
+  "step.i26": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i26.why": "From 1 to 6 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i27": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i27.why": "From 0 to 5 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i28": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i28.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 2. The darkest square, 8, has closer neighbors.",
+  "step.i29": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i29.why": "From 7 to 0 is a step of 7. No other two neighbors differ by more than 6.",
+  "step.i30": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i30.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i31": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i31.why": "From 8 to 1 is a step of 7. No other two neighbors differ by more than 5.",
+  "step.i32": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i32.why": "From 5 to 1 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 6, has closer neighbors.",
+  "step.i33": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i33.why": "From 8 to 3 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i34": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i34.why": "From 5 to 0 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 7, has closer neighbors.",
+  "step.i35": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i35.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 4.",
+  "step.i36": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i36.why": "From 6 to 1 is a step of 5. No other two neighbors differ by more than 4. The darkest square, 8, has closer neighbors.",
+  "step.i37": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i37.why": "From 7 to 1 is a step of 6. No other two neighbors differ by more than 4.",
+  "step.i38": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i38.why": "From 1 to 5 is a step of 4. No other two neighbors differ by more than 3. The darkest square, 7, has closer neighbors.",
+  "step.i39": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i39.why": "From 1 to 8 is a step of 7. No other two neighbors differ by more than 5. The darkest square, 9, has closer neighbors.",
+  "step.i40": "A map of tones, 0 is white, 9 is black. Between which neighbors is the contrast strongest?",
+  "step.i40.why": "From 7 to 2 is a step of 5. No other two neighbors differ by more than 3. The darkest square, 8, has closer neighbors.",
+  "spread": "How is the contrast spread in this picture?",
+  "spread.g": "One place has a strong difference, and the rest is kept close.",
+  "spread.e": "Strong differences come back in every part.",
+  "spread.l": "Nowhere are neighbors far apart.",
+  "spread.w5": "Only at the collar do light and dark meet.",
+  "spread.w7": "The strong difference is one of size, and it is in one place.",
+  "spread.w10": "The strong difference is between sharp and soft, and only one face has it.",
+  "spread.w12": "Light and dark meet at every edge of every square.",
+  "spread.w26": "The colors differ, but both are light and close to each other.",
+  "spread.w27": "Dark on dark is a small difference too."
+ }
+}

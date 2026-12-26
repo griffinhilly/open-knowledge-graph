@@ -23,59 +23,89 @@ status: validated
 # Hydration and Beverages Nutrition
 
 ## Core Idea
-Water and beverages significantly impact overall health and nutrition outcomes. Hydration needs vary by activity level, climate, and health status. Beyond water, tea and coffee offer polyphenols; milk and plant-based drinks provide protein and minerals; sugary drinks contribute excess calories. Strategic beverage choices support long-term nutritional goals.
+Your body needs water all day long. Water is the everyday drink, and milk or a plant drink with calcium is another good one. On hot days, in sport and with a fever, you need more. The front of a bottle sells, and the list on the back tells you what is inside. Energy drinks are not for children or teenagers, because of the caffeine.
 
 ## How It's Best Learned
-Track water and beverage intake for one week, then calculate total calories, sugars, and nutrients from all drinks consumed.
+You can do this alone or with a partner. Cooking is for doing with a grown-up, who works at the stove and oven and with sharp knives. Everything here needs only bottles, a table and paper.
+
+1. Collect four empty bottles or cans, or look at them in a shop.
+2. Cover the list and say what the front promises.
+3. Read the list. Do you find water, sugar or syrup, milk, soy, nuts, caffeine or guarana?
+4. Draw an honest front for one of them.
+5. Find the places in your town or school where you can refill a bottle for free.
+6. Plan the drinks for a hot day with friends.
+7. Learn the signs of too much heat. Dizzy, sick or a headache: shade, sips and a grown-up. Confused or fainting: 911.
+
+If you are stuck, ask: what stands first in the list?
+
+If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.
 
 ## Common Misconceptions
-All beverages hydrate equally; water is the only healthy drink; electrolyte drinks are necessary for routine exercise.
+- “Energy drinks help in sport.” They bring caffeine, which can make the heart race. They are not for you.
+- “Everyone needs 8 glasses.” Needs differ, and food brings water too.
+- “Every sport needs a sport drink.” For most training, water is enough.
+- “Zero sugar means harmless.” It says nothing about caffeine.
+- “You cannot drink too much water.” A huge amount in a short time is dangerous. Never do it as a dare.
 
 ## Questions
 
 ```yaml
-- question: "You've just finished a 40-minute moderate workout. A friend recommends you drink a sports electrolyte beverage to 'replenish electrolytes.' What does the evidence say?"
+- question: "You played basketball for 40 minutes in a cool gym. Which drink fits?"
   type: multiple-choice
   options:
-    - "You should always drink an electrolyte drink after any workout to replace sodium and potassium"
-    - "For moderate-length exercise, water is sufficient — electrolyte drinks are designed for prolonged exercise over 60–90 minutes"
-    - "Coffee is a better option because it restores energy and provides net hydration"
-    - "You should avoid all beverages for 30 minutes after exercise to let your body rebalance"
+    - "an energy drink"
+    - "water"
+    - "iced coffee"
+    - "cola with extra ice"
   answer: 1
-  explanation: "Electrolyte drinks are designed for a specific scenario: prolonged exercise (60–90+ minutes) where significant sodium and potassium are lost through sweat. For a 40-minute workout, fluid and electrolyte losses are modest and easily replenished through normal dietary intake. Drinking a sports beverage after routine exercise adds unnecessary sugar and calories without a corresponding physiological need. Water is the appropriate default for moderate activity."
+  explanation: "Water is enough for most sport. Sport drinks are made for long, hard sport or heavy sweat. Energy drinks are not for young people at all."
 
-- question: "You're comparing almond milk and soy milk to use as a protein source in your diet. Which is the most important nutritional difference between them?"
+- question: "A guest is allergic to tree nuts. Which drink stays closed?"
   type: multiple-choice
   options:
-    - "Soy milk has significantly more protein and most closely approximates cow's milk in that regard"
-    - "Almond milk has more calcium because almonds are naturally high in calcium"
-    - "Both provide equivalent protein because they are both plant-based"
-    - "Soy milk has more carbohydrates and should be avoided by people monitoring sugar intake"
-  answer: 0
-  explanation: "Soy milk is the plant-based milk that most closely matches cow's milk in protein content (around 7–8g per cup). Almond milk is primarily water with added vitamins and contains very little protein (typically ~1g per cup). This distinction matters significantly when beverages serve as a meaningful nutrient source. The 'plant-based' label says nothing about protein content — the source plant determines the nutritional profile."
+    - "the oat drink"
+    - "the rice drink"
+    - "the almond drink"
+    - "the sparkling water"
+  answer: 2
+  explanation: "Almonds are tree nuts. You read the label of the others too, because some carry traces of nuts."
 
-- question: "Unsweetened coffee and tea contribute net fluid to your daily hydration, despite containing caffeine."
+- question: "A can that says zero sugar can still hold much caffeine."
   type: true-false
   answer: true
-  explanation: "Although caffeine is a mild diuretic, the volume of fluid in coffee and tea exceeds the mild diuretic effect — the net result is a contribution to hydration, not a reduction. Research consistently shows moderate coffee and tea consumption counts toward daily fluid intake. Both beverages also deliver polyphenols with potential health benefits. The folk belief that 'coffee dehydrates you' overstates the diuretic effect."
+  explanation: "Sugar and caffeine are two different things. Look for caffeine, guarana, mate or tea in the list."
 
-- question: "Most plant-based milks (almond, soy, oat) provide roughly equivalent nutrition to cow's milk."
+- question: "All people need the same amount of water every day."
   type: true-false
   answer: false
-  explanation: "Plant-based milks vary substantially. Soy milk most closely matches cow's milk in protein (~7–8g per cup). Oat milk is higher in carbohydrates. Almond milk is mostly water with added vitamins and very low protein (~1g per cup). Fortification adds vitamins and calcium to most plant milks, but the protein profile differs dramatically by source. Treating them as interchangeable is a meaningful nutritional error, particularly for children, older adults, or those with limited dietary variety."
+  explanation: "Heat, moving, fever and the person make a difference. Soup, fruit and milk bring water too."
 
-- question: "Why is it misleading to say that water is the 'only healthy beverage,' and what is a more accurate way to think about beverage choices?"
+- question: "In the heat a teammate gets dizzy and feels sick. What do you do, and when do you call 911?"
   type: short-answer
-  answer: "Water is the ideal default for hydration, but many other beverages contribute genuine nutritional value alongside fluid. Unsweetened coffee and tea deliver polyphenols and net hydration. Milk and soy milk provide protein, calcium, and fat. Framing water as the only healthy option causes people to overlook both the benefits of other beverages (polyphenols, protein) and their costs (sugar, excess calories). A better framework: use water as the default, count unsweetened coffee and tea as contributors, evaluate plant milks for their actual nutritional profile, and treat sugary drinks as an occasional food rather than a hydration source."
-  explanation: "Different beverages serve different nutritional roles and cannot be ranked on a single 'healthy/unhealthy' axis. The key skill is reading beverages as nutrition — understanding what each contributes and costs — rather than treating water as uniquely virtuous and everything else as a compromise."
+  answer: "Bring the teammate into the shade, tell a grown-up, give small sips of water. If the teammate is confused, faints or has very hot skin, call 911 at once. Cool the skin with water."
+  explanation: "These are signs of too much heat. Nobody plays on with them."
 ```
 
 ## Explainer
 
-Your foundation in basic nutrition tells you that the body is mostly water and that nearly every biological process — from digesting food to regulating temperature to transporting nutrients in the blood — depends on adequate fluid. **Hydration** is the process of maintaining that fluid balance. The body loses water continuously through breath, sweat, urine, and digestion, and those losses must be replaced. The baseline recommendation of roughly 2–3 liters of total fluid per day is just a starting point; the actual amount needed varies meaningfully with body size, physical activity, climate, and health conditions like fever or pregnancy.
+Two cans stand side by side, both with a runner on the front. One says SPORT and the other says ENERGY. What is the difference? Turn them round.
 
-Water is the gold standard for hydration because it replaces lost fluid with zero caloric cost and no competing substances to process. But it is not the only option, and framing it as "the only healthy drink" leads people to ignore the nutritional content — both positive and negative — of everything else they consume. **Coffee and tea**, for example, are mild diuretics but contribute net fluid gain despite their caffeine content; they also deliver **polyphenols**, plant compounds associated with reduced inflammation and cardiovascular risk. Unsweetened coffee and tea are nutritionally active beverages, not just flavored water.
+Water carries things through your body. It also cools you when you sweat. How much you need differs, so there is no fixed number. Thirst, heat, sport and fever all count.
 
-**Milk and fortified plant-based milks** (soy, oat, almond) serve a different role: they provide protein, calcium, and fat alongside their fluid content. Soy milk most closely approximates cow's milk in protein content; almond milk is primarily water with added vitamins and very little protein. These differences matter when beverages are functioning as a meaningful source of nutrients — for children, older adults, or people with limited food variety. **Sugary drinks** (soda, juice, sports drinks, sweetened coffee) are where beverage choices most visibly affect overall nutrition: a single 350ml soda contributes 35–40g of sugar — nearly the daily added-sugar limit — with no other nutritional benefit.
+**One example.** You read the list on the ENERGY can: water, sugar, taurine, guarana, caffeine 160 mg. The list starts with what there is most of. Here that is water, then sugar. Guarana is caffeine again. So this can is not for anybody under 18.
 
-Electrolyte drinks like sports beverages are designed for a specific scenario: prolonged exercise (typically more than 60–90 minutes) where significant sodium and potassium are lost through sweat. For routine daily exercise or moderate activity, plain water replaces fluid loss adequately; the sodium and potassium in a normal varied diet replenish electrolytes without supplementation. The practical approach is to use water as the default, treat coffee and tea as contributors to daily fluid intake, read the nutrition labels on plant-based milks to understand what you're actually getting, and treat sugary drinks as an occasional food rather than a hydration source.
+Caffeine can bring a racing heart, shaking and poor sleep. If a heart races or beats unevenly after such a drink, get a grown-up and medical help at once.
+
+Milk brings water and more. Among plant drinks, soy is closest to milk in protein, and others differ. Calcium is added to many of them. Watch for allergies to milk, soy and tree nuts.
+
+Juice is sweet. Children’s doctors say at most a cup a day from ages 7 to 18. A whole fruit still has its fiber. Sweet drinks at a party are not poison, but water and milk are for every day.
+
+Heat can make you dizzy or sick, or give you a headache. Then go to a shady or cool place, sip water and tell a grown-up. If it does not get better, a grown-up calls 911.
+
+If someone is very hot and confused, slurs words, faints or has a seizure, call 911 at once. Call yourself if no grown-up is there. Someone stays with the person. Move them into the shade and take off outer clothes. Put cool water or wet cloths on the skin and fan them. Give them nothing to drink.
+
+“Zero sugar” on a can says nothing about caffeine, so look for it in the list. There is also such a thing as too much water. A huge amount in a short time is dangerous, so it is never a dare.
+
+In most US towns, tap water is tested and costs very little. City notices say when it has to be boiled.
+
+If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.

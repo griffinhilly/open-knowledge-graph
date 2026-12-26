@@ -1,0 +1,894 @@
+{
+ "topic": "moral-pluralism-values",
+ "learner": "self",
+ "understand": {
+  "pluralism": "several values count by themselves, such as fairness, freedom, care, honesty and loyalty; none is only a road to another",
+  "monism": "one value stands behind all the others, such as well-being or respect; the others count as roads to it",
+  "two ways to count": "something can be valued for the sake of something else (a ticket for the concert) or for its own sake (the music); or for both",
+  "work": "name the values at stake, say what each asks here, weigh them for this case, say what gives way",
+  "not relativism": "pluralists hold that these values count for everybody",
+  "best points": "for many values: regret that makes sense even after the right choice; for one value: it explains how we can compare at all",
+  "lists": "W. D. Ross listed several duties, the followers of Mozi several goods",
+  "twin": "moral-pluralism-incommensurability has the missing common unit; this page has naming the values and asking whether one goes back to another"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "names the value that a speaker appeals to"
+  },
+  "road": {
+   "claim": "explain",
+   "does": "tells valued as a means, for its own sake, or both"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "maps the values in a case and weighs them"
+  },
+  "one": {
+   "claim": "transfer",
+   "does": "makes the best case for one value and for many"
+  }
+ },
+ "errors": {
+  "takes-another-value": {
+   "looks": "names another value",
+   "suggests": "may go by whether the speaker sounds kind or strict",
+   "next": "ask: what would be lost if the speaker were not heeded?"
+  },
+  "means-for-end": {
+   "looks": "mixes up valued as a means and valued for its own sake",
+   "suggests": "may look at the thing and not at the reason",
+   "next": "ask: would the speaker still want it if it led to nothing further?"
+  },
+  "misses-the-both": {
+   "looks": "overlooks that a thing can be valued in both ways",
+   "suggests": "one reason or two: that is easy to misjudge",
+   "next": "count what the speaker names: a use, a worth of its own, or both?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-value-is-named",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "value",
+    "groups": {
+     "j": "fairness",
+     "f": "freedom",
+     "c": "care",
+     "h": "honesty",
+     "l": "loyalty"
+    },
+    "items": [
+     {
+      "t": "“She has had three turns, and I have had none.”",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "The same rule must hold for the captain's son.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "If two do the same work, they should get the same pay.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Why do the late ones get seats, and those who waited none?",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Weigh both sides before you decide, and with the same scale.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "He carried half of the boxes, so half of the cake is his.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "One team plays uphill all the time. Let them change sides.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Nobody should have a better place in line because of his name.",
+      "g": "j",
+      "e": {
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "“It is my room, and I would like to paint it black.”",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "You can advise her, but it is she who picks her profession.",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "No one should have to say why he wants to be alone.",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Let them try their own way, even if ours is quicker.",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "A rule for every step of the day! Where are we to breathe?",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "He may believe what he likes, and she too.",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "“Do not push me. I shall say yes or no when I am ready.”",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Whoever wants to leave the club can go, without a fee and without a speech.",
+      "g": "f",
+      "e": {
+       "j": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "The little one is shivering. Never mind the plan, get a blanket.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Do not read out the list now. Paul has tears in his eyes.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Somebody ought to sit with the old man tonight. He is afraid of the dark.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "“I can see that your foot hurts. We will take the short way.”",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Before we talk about who was right: has everybody eaten?",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Those birds have hatched. Leave the hedge until June.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "He is new and lost. Go and show him around.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Tell her gently. It will be hard for her.",
+      "g": "c",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "h": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "“I would rather hear it straight than find out later.”",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "The label must say what is in the jar.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "Do not call it a gift if you want something back for it.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "We got the number wrong, so we write that we got it wrong.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "A map without the swamp on it is a lie, even a pretty one.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "She told them about the scratch before they had seen it.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "No, the picture was not made by me. My cousin drew it.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "If you do not know, say that you do not know.",
+      "g": "h",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "l": "takes-another-value"
+      }
+     },
+     {
+      "t": "“We have been a band since fourth grade. I will not play for the others.”",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "They laughed at him, and I sat down next to him. He is my friend.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "When the shop was in trouble, its old customers kept coming.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "You do not leave the team in the last week of the season.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "He stayed with his crew, though a richer ship had called him.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "My sister and I may quarrel at home. Outside I am on her side.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "After forty years he still writes to those who hid him.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     },
+     {
+      "t": "The better band wanted her. She would not walk out on her old one.",
+      "g": "l",
+      "e": {
+       "j": "takes-another-value",
+       "f": "takes-another-value",
+       "c": "takes-another-value",
+       "h": "takes-another-value"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "road-or-goal",
+   "can": "road",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "road",
+    "groups": {
+     "r": "as a means: only for what it leads to",
+     "g": "for its own sake",
+     "b": "in both ways"
+    },
+    "items": [
+     {
+      "t": "Honesty? It pays. If it did not pay, I would think again.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Rules of fairness keep the peace. That is what they are good for, and that is all.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "What do I want freedom for? To earn more. A richer servant would be better off.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Friends are useful in hard times. That is why people should have some.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Truth matters because lies make people unhappy. Where no one is made unhappy, it does not matter.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Be kind to customers, then they come back. After closing time you can stop.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Loyalty holds an army together. In peace nobody needs it.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "We share, since sharing makes all of us better off. The day it stops doing so, we stop.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Knowledge is worth what one can do with it, and not a penny more.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Take good care of the horse, says the coachman. A sick one pulls nothing.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "A promise is a tool for planning. When there is nothing to plan, it has done its job.",
+      "g": "r",
+      "e": {
+       "g": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Even if nobody were better off for it, I would want to know the truth.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "I do not ask what my friend is good for. She is my friend.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Being free is worth something also to the man who does nothing with it.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Fair is fair. Whether it brings peace or trouble is beside the point.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Why should one listen to music? For nothing. For the music.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "It would be right to thank the dead, though they cannot hear it.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "The old forest should stand. Not for us, not for the wood, but because it is there and alive.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "To respect a person is not a way to get something. It is what a person is owed.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "She learned the dying language that hardly anyone speaks. “What is it for?” “It is beautiful to know it.”",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Suppose that kindness changed nothing in the world. It would still be good to have been kind.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Courage in a lost cause is no waste, says the old song.",
+      "g": "g",
+      "e": {
+       "r": "means-for-end",
+       "b": "misses-the-both"
+      }
+     },
+     {
+      "t": "Honesty makes life easier for all. And if it did not, I would still owe it to you.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "We should be free to choose, since we know best what suits us, and also because it is our own life.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Friends make us healthier, they say. Fine! I would have them if they made me ill.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "A fair rule keeps the group together. It is also simply right.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Learning gets you a job. The best thing about it, though, is the learning.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Sport is good for my heart, and I run because I love to run.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "The river gives us water. Leave that aside, and it is still worth keeping clean.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Being polite opens doors. More than that, it is a way to respect the person who stands in the door.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Whoever keeps promises is trusted. That is welcome, and it is not the only reason why I keep mine.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Peace lets trade grow. It would be worth having if we stayed poor.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     },
+     {
+      "t": "Loyalty has carried us through bad years. I also think that it is good in itself.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-both",
+       "g": "misses-the-both"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-of-the-case",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A school wants cameras in the hallways, because bags have been stolen.",
+      "x": "safety, freedom from being watched, trust, fairness to those who are suspected"
+     },
+     {
+      "c": "Your choir may sing at a big festival, but only without the three weakest singers.",
+      "x": "loyalty, achievement, honesty toward the three, joy"
+     },
+     {
+      "c": "A village can keep its Sunday quiet or open a market that would bring work.",
+      "x": "rest and faith, work, freedom to trade, community"
+     },
+     {
+      "c": "A friend shows you his plan to leave the team and asks you to keep it to yourself. The coach is planning the next match.",
+      "x": "loyalty, honesty, fairness to the team, his freedom to tell it himself"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a case: {c}",
+   "ask": "write the case in the middle of the page | around it write each value that is at stake, and next to each what it asks for here | draw a line between values that pull apart | thicken the ones that weigh most in this case, and say why | some values: {x} | decide, and write one sentence about what gives way and how it can still be honored | change one fact and look at which line grows thicker",
+   "watch": [
+    {
+     "see": "there is only one value on your page",
+     "means": "the other side has one too",
+     "next": "ask what somebody who disagrees is afraid to lose"
+    },
+    {
+     "see": "you have ten values",
+     "means": "some may be the same under another name",
+     "next": "join those that ask for the same thing here"
+    },
+    {
+     "see": "two people weigh them differently",
+     "means": "that can happen with the same list",
+     "next": "find the fact or the experience behind it"
+    },
+    {
+     "see": "nothing gives way in your solution",
+     "means": "good if it is true",
+     "next": "look again at the weakest person in the case"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-root-or-many",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "honesty",
+      "x": "one root: lies hurt people; many roots: a lie that nobody ever finds out and that makes all happy, is something wrong with it?"
+     },
+     {
+      "v": "fairness",
+      "x": "one root: unfair groups fall apart; many roots: a happy group in which one person is quietly cheated"
+     },
+     {
+      "v": "freedom",
+      "x": "one root: people know best what is good for them; many roots: somebody else always chooses well for you; is anything missing?"
+     },
+     {
+      "v": "friendship",
+      "x": "one root: friends make us happy; many roots: somebody only pretends to be your friend, and you never notice"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a value: {v}",
+   "ask": "first speak for one root: show that this value matters only because of something deeper, such as well-being or respect | then speak for many roots: invent a case in which the deeper thing is not touched and the value still seems to count | some thoughts: {x} | let the first side answer | which question would you have to settle to know who is right? | you need not decide",
+   "watch": [
+    {
+     "see": "your first speech proves too little",
+     "means": "the friend of one root has to explain all of it",
+     "next": "add: “and where it does no good, we only hold on to it from habit”"
+    },
+    {
+     "see": "your case is very strange",
+     "means": "such cases are allowed, they single out one thing",
+     "next": "say what has been taken away and what is left"
+    },
+    {
+     "see": "the first side says: “deep down it does harm”",
+     "means": "its usual reply",
+     "next": "ask whether that is known or only hoped"
+    },
+    {
+     "see": "you use “well-being” for everything that is good",
+     "means": "then one root is true by a trick",
+     "next": "say what well-being is, without the word “good”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who is right, one or many": "never scored",
+  "the missing unit, the town and the mill": "moral-pluralism-incommensurability",
+  "liberty against equality as politics": "replaced by cameras, choir and market"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/value-pluralism/",
+  "https://plato.stanford.edu/entries/william-david-ross/",
+  "https://plato.stanford.edu/entries/mohism/",
+  "https://plato.stanford.edu/entries/consequentialism/"
+ ],
+ "lines": {
+  "value": "which value does the speaker appeal to?",
+  "value.j": "it is about equal treatment, turns or a just share",
+  "value.f": "it is about being able to choose for oneself",
+  "value.c": "it is about somebody's need or hurt",
+  "value.h": "it is about what is true and not hiding it",
+  "value.l": "it is about standing by one's people or one's word to them",
+  "road": "how does the speaker value it?",
+  "road.r": "the speaker would drop it if it led nowhere",
+  "road.g": "the speaker would keep it even if nothing further came of it",
+  "road.b": "the speaker names something that it leads to, and holds to it apart from that as well"
+ }
+}

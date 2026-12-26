@@ -1,0 +1,794 @@
+{
+ "topic": "drawing-animals-basic-construction",
+ "learner": "self",
+ "understand": {
+  "plan": "most four-legged mammals can be begun with three shapes: head, rib cage, hips, joined by the line of the back",
+  "same": "legs of mammals have the same parts as our arms and legs, in other lengths",
+  "joints": "front leg: elbow high at the chest, wrist in the middle of a horse’s leg; hind leg: knee high near the belly, heel in the middle; the heel points back",
+  "toes": "dogs and cats walk on their toes, a horse on the tip of one toe; bears and people put the heel down",
+  "weight": "a standing horse carries about 60 percent of its weight on the front legs",
+  "measure": "compare lengths: how many times does the head go into the back?",
+  "look": "a photo or a film is a good model; wild and strange animals are not to be followed, fed or touched"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "matches a joint of an animal to the human one"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "works with head lengths and weight, and finds what goes wrong in a construction"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds an animal from a photo in three shapes and checks its proportions"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "turns one construction into another animal by changing lengths only"
+  }
+ },
+ "errors": {
+  "knee-in-the-middle": {
+   "looks": "takes the joint in the middle of the leg for a knee",
+   "suggests": "on us the knee is in the middle of the leg",
+   "next": "start at the body and count: hip, knee, heel, toes"
+  },
+  "front-for-hind": {
+   "looks": "mixes up front and hind leg",
+   "suggests": "the legs look alike at first sight",
+   "next": "front legs hang on the shoulder blade, hind legs on the hips"
+  },
+  "details-first": {
+   "looks": "begins with fur, eyes or stripes",
+   "suggests": "details make an animal easy to know",
+   "next": "cover them: is the body right?"
+  },
+  "counts-wrong": {
+   "looks": "miscounts a proportion",
+   "suggests": "may have divided the wrong way round",
+   "next": "write: how many times does the head fit in?"
+  },
+  "all-animals-alike": {
+   "looks": "carries one animal over to all",
+   "suggests": "one plan helps, but lengths differ",
+   "next": "measure this animal"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-joint-is-it",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "limb",
+    "groups": {
+     "w": "our wrist",
+     "e": "our elbow",
+     "k": "our knee",
+     "a": "our ankle and heel"
+    },
+    "items": [
+     {
+      "t": "the bend in the middle of a horse’s front leg, called its knee",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the joint right above a cat’s front paw",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the front bend of a bird’s folded wing, near its breast",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the joint in a bat’s wing from which the long fingers spread",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the joint above a dog’s front foot, which folds when it gives its paw",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "the joint of a seal’s front flipper, where forearm and hand meet",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the bend halfway up a cow’s front leg",
+      "g": "w",
+      "e": {
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "the joint of a dog’s front leg close to its chest, pointing back",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the uppermost bend of a horse’s front leg, right under the body",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the joint a lying cat rests on when its forearms lie flat before it",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "the bend in a bird’s wing between shoulder and wrist",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the joint that points back at a lion’s chest when it stands",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the middle joint of a gorilla’s arm when it walks on its knuckles",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the joint of a mole’s short digging arm above the forearm",
+      "g": "e",
+      "e": {
+       "w": "front-for-hind",
+       "k": "knee-in-the-middle",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the joint of a horse’s hind leg high up near the belly",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "the joint of a dog’s hind leg that points forward",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the joint of a bird’s leg that is mostly hidden under its feathers",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the highest point of a sitting frog’s folded hind leg, pointing forward and out",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the first joint below a cow’s hip",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the joint of a cat’s hind leg that nearly touches its belly when it crouches",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the joint between the thigh and the lower leg of an elephant",
+      "g": "k",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "a": "knee-in-the-middle"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the joint in the middle of a horse’s hind leg that points back",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "the backward bend of a heron’s long leg",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the pointed joint above a dog’s hind foot",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "the part of a rabbit’s long hind foot that lies at the back when it sits",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the backward joint of a deer’s hind leg, halfway up",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "the joint above a kangaroo’s very long hind foot",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the spot of a bear’s hind foot that touches the ground at the back",
+      "g": "a",
+      "e": {
+       "w": "front-for-hind",
+       "e": "front-for-hind",
+       "k": "knee-in-the-middle"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-and-mend",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "anim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a photo a horse’s head is 4 cm long, its body from chest to tail 10 cm.",
+      "a": "2 1/2",
+      "no": {
+       "6": "counts-wrong",
+       "40": "counts-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a photo the head goes 2 1/2 times into the body. In your drawing the head is 6 cm long.",
+      "a": "15 cm",
+      "no": {
+       "8 1/2 cm": "counts-wrong",
+       "12 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cat in a photo: head 3 cm, back 9 cm. Your drawing: head 5 cm, back 12 cm.",
+      "a": "make the back 15 cm",
+      "no": {
+       "make the back 11 cm": "counts-wrong",
+       "make the head 6 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A standing horse weighs 500 kg. The front legs carry about 60 percent.",
+      "a": "300 kg",
+      "no": {
+       "200 kg": "front-for-hind",
+       "60 kg": "counts-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pupil draws all four legs of a horse as equal posts.",
+      "a": "hind legs with a backward bend",
+      "no": {
+       "front legs with a backward bend": "front-for-hind",
+       "four legs without any bend": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You drew stripes and whiskers first. Now the tiger’s body looks too short.",
+      "a": "body shapes, legs, stripes",
+      "no": {
+       "stripes, legs, body shapes": "details-first",
+       "whiskers, body shapes, stripes": "details-first"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A dog’s hind leg in your sketch bends forward at the middle joint.",
+      "a": "the heel",
+      "no": {
+       "the elbow": "front-for-hind",
+       "the wrist": "front-for-hind"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“All four-legged animals have the same proportions.”",
+      "a": "a giraffe and a badger",
+      "no": {
+       "two horses of the same height": "all-animals-alike",
+       "a dog and its photo": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You begin a cow with two ovals of the same height for ribs and hips. The photo shows a deeper chest.",
+      "a": "make the rib oval larger",
+      "no": {
+       "make the hip oval larger": "front-for-hind",
+       "draw the udder, then look again": "details-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A fox sits. Its hind legs seem to have vanished.",
+      "a": "folded beside the belly",
+      "no": {
+       "stretched out behind it": "knee-in-the-middle",
+       "under the front paws": "front-for-hind"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You have drawn a horse in shapes. Now you want a giraffe.",
+      "a": "longer neck and legs",
+      "no": {
+       "spots all over the body": "details-first",
+       "a larger head": "counts-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bird stands on one leg. The leg bends “the wrong way” in the middle.",
+      "a": "its ankle",
+      "no": {
+       "its knee": "knee-in-the-middle",
+       "its wrist": "front-for-hind"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A lizard and a dog walk. The lizard’s feet stand far out at the sides.",
+      "a": "upper legs that go out sideways",
+      "no": {
+       "legs straight under the body": "all-animals-alike",
+       "heels high off the ground": "knee-in-the-middle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You copy only the outline of a running dog. Tomorrow you want it to sit.",
+      "a": "the inner shapes",
+      "no": {
+       "the direction of the fur": "details-first",
+       "the color of the fur": "details-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A line for the back is straight in your cat, but the cat in the photo stretches.",
+      "a": "one bent line from head to tail",
+      "no": {
+       "one straight line for each leg": "details-first",
+       "one level line for the ground": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An elephant’s leg looks like a post. A pupil says: “It has no knee.”",
+      "a": "It has one, but folds it little.",
+      "no": {
+       "It has none, for posts cannot bend.": "knee-in-the-middle",
+       "It has its knee where a horse has its heel.": "knee-in-the-middle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a photo taken from the front a dog’s body looks shorter than its head.",
+      "a": "No, the body points at us.",
+      "no": {
+       "Yes, a body is longer than a head.": "all-animals-alike",
+       "Yes, it must be another breed.": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You measure a model with a pencil at arm’s length: the head fits 3 times. Then you step closer; it fits 3 times again.",
+      "a": "Distance does not matter.",
+      "no": {
+       "The animal has become larger.": "counts-wrong",
+       "The pencil measures centimeters.": "counts-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A made-up animal is to jump far.",
+      "a": "the hind legs",
+      "no": {
+       "the ears": "details-first",
+       "the front legs": "front-for-hind"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A pony’s front leg is drawn with the middle joint pointing back.",
+      "a": "The wrist folds the foot back, but points forward.",
+      "no": {
+       "The elbow has been drawn too high.": "front-for-hind",
+       "The heel has been drawn too low.": "knee-in-the-middle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two ovals and a head stand on the page. Nobody can tell whether it is a sheep or a wolf.",
+      "a": "leg length and neck",
+      "no": {
+       "wool and teeth": "details-first",
+       "eye color": "details-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your sketch of a dachshund looks like a greyhound. Head: 1. Body: 2 heads. Legs: 2 heads.",
+      "a": "the legs",
+      "no": {
+       "the head": "counts-wrong",
+       "none of them": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You see a squirrel in the park and want to draw it.",
+      "a": "look from here, draw later",
+      "no": {
+       "follow it until it sits still": "all-animals-alike",
+       "lay out nuts to bring it close": "all-animals-alike"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A friend’s cow has the udder between the front legs.",
+      "a": "the hips",
+      "no": {
+       "the rib cage": "front-for-hind",
+       "the head": "details-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-shapes-and-a-back",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a horse",
+      "q": "how many times does the head go into the body?"
+     },
+     {
+      "a": "a cat that walks",
+      "q": "where is the heel, where is the knee?"
+     },
+     {
+      "a": "a cow",
+      "q": "how deep is the chest, compared with the legs?"
+     },
+     {
+      "a": "a dog that sits",
+      "q": "which leg parts are folded up?"
+     }
+    ]
+   },
+   "materials": "a printed photo or a book with {a}, seen from the side; thin paper, pencil, ruler",
+   "setup": "your animal: {a}",
+   "ask": "lay the thin paper over the photo; draw one line for head, neck, back and tail | add three shapes: egg for the ribs, smaller egg for the hips, a shape for the head | mark each joint with a dot: shoulder, elbow, wrist; hip, knee, heel | answer: {q} | take the photo away and draw the same construction larger on a new sheet, by eye | check: divide body by head in the photo and in your drawing; are the two numbers close? | now draw the outline round the shapes; eyes, fur and hooves last",
+   "watch": [
+    {
+     "see": "the middle joint of the hind leg is marked as the knee",
+     "means": "the most common slip",
+     "next": "count from the hip: knee first, then heel"
+    },
+    {
+     "see": "the two numbers differ by more than a half",
+     "means": "head or body slipped",
+     "next": "keep the head and make the body fit"
+    },
+    {
+     "see": "the animal stands like a table",
+     "means": "the back line was straight, or the hind legs have no bend",
+     "next": "begin with the line of the back again"
+    },
+    {
+     "see": "the fur looks good, the body does not",
+     "means": "details came first",
+     "next": "lay thin paper on top and look for the three shapes"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | photos, books, toys or films only; do not go near, follow, feed or touch strange or wild animals"
+  },
+  {
+   "id": "stretch-it-into-another",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a dog",
+      "t": "longer legs and neck, smaller head"
+     },
+     {
+      "f": "a horse",
+      "t": "shorter legs, longer body"
+     },
+     {
+      "f": "a cat",
+      "t": "longer hind legs, longer feet, shorter front legs"
+     }
+    ]
+   },
+   "materials": "your construction of {f}, or a new quick one; paper, pencil",
+   "setup": "start: {f}; change only these lengths: {t}",
+   "ask": "write down the start in head lengths: body, neck, front leg, hind leg | change the numbers as the task says, for example twice as long or half as long | draw the new animal from the numbers: line of the back, three shapes, dots for the joints | keep the order of the joints: shoulder, elbow, wrist; hip, knee, heel | which real animal does it look like most? if none, what could it do well: jump, run, dig? | check with a picture of that animal: which number was farthest off? | let it walk: lift one front foot and one hind foot; does it still stand over its feet?",
+   "watch": [
+    {
+     "see": "a joint is missing in the long leg",
+     "means": "a longer leg has longer parts, not fewer joints",
+     "next": "put the dots back"
+    },
+    {
+     "see": "it still looks like the first animal",
+     "means": "the changes are too small",
+     "next": "double one length"
+    },
+    {
+     "see": "it tips over",
+     "means": "the weight is not over the feet",
+     "next": "move the feet under ribs and hips"
+    },
+    {
+     "see": "somebody says that such an animal does not exist",
+     "means": "it need not; the frame is what counts",
+     "next": "show where its joints are"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "muscles by name": "not needed",
+  "fur and feathers": "texture-rendering-through-mark-making",
+  "drawing live animals close up": "a photo, a film, a toy or your own calm pet from a distance"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Skeletal_system_of_the_horse",
+  "from memory, please check: dogs and cats walk on their toes, bears put the heel down; the backward joint of a bird’s leg is its ankle"
+ ],
+ "lines": {
+  "limb": "Which part of our own body matches this joint?",
+  "limb.w": "It lies between forearm and hand, on a front limb.",
+  "limb.e": "It lies between upper arm and forearm.",
+  "limb.k": "It lies between thigh and lower leg.",
+  "limb.a": "It lies between lower leg and foot.",
+  "limb.w1": "Riders call it the knee, but it sits where our wrist sits.",
+  "limb.w2": "The front paw is the hand, so the joint above it is the wrist.",
+  "limb.w3": "A wing is an arm. The forward bend is the wrist.",
+  "limb.w4": "Fingers begin beyond the wrist.",
+  "limb.w5": "The paw folds down at the wrist.",
+  "limb.w6": "The flipper hides an arm. Between forearm and hand lies the wrist.",
+  "limb.w7": "A cow stands on the tips of its fingers, so the wrist is far up.",
+  "limb.w8": "High at the chest, pointing back: the elbow.",
+  "limb.w9": "Above it lies the upper arm, below it the forearm.",
+  "limb.w10": "Forearms on the floor: it rests on its elbows.",
+  "limb.w11": "Shoulder, elbow, wrist: the same order as in our arm.",
+  "limb.w12": "It points back like our elbow.",
+  "limb.w13": "Between upper arm and forearm.",
+  "limb.w14": "However short the arm, the joint above the forearm is the elbow.",
+  "limb.w15": "The true knee of a horse is close to the belly, not in the middle of the leg.",
+  "limb.w16": "Thigh above, lower leg below, pointing forward like our knee.",
+  "limb.w17": "A bird’s knee lies high up under the feathers.",
+  "limb.w18": "Thigh and lower leg meet there.",
+  "limb.w19": "First comes the hip, then the knee.",
+  "limb.w20": "Below the thigh, pointing forward: the knee.",
+  "limb.w21": "Between thigh and lower leg is always the knee.",
+  "limb.w22": "It is called the hock, and it matches our ankle and heel.",
+  "limb.w23": "It looks like a knee turned round, but it is the ankle.",
+  "limb.w24": "A dog walks on its toes, so its heel is off the ground.",
+  "limb.w25": "The back end of the foot is the heel.",
+  "limb.w26": "Deer walk on the tips of their toes, with the heel high up.",
+  "limb.w27": "Foot and lower leg meet there.",
+  "limb.w28": "Bears put the whole foot down, with the heel.",
+  "anim.i1": "How many heads long is the body?",
+  "anim.i1.why": "10 divided by 4 is 2 1/2.",
+  "anim.i2": "How long is the body?",
+  "anim.i2.why": "6 times 2 1/2 is 15.",
+  "anim.i3": "What do you change?",
+  "anim.i3.why": "The head goes three times into the back: 3 times 5 is 15.",
+  "anim.i4": "How much is that?",
+  "anim.i4.why": "60 percent of 500 is 300. The hind legs carry the other 200.",
+  "anim.i5": "What does a photo of a horse show?",
+  "anim.i5.why": "The heel of the hind leg stands out to the back. The front leg is straighter.",
+  "anim.i6": "Which order would help?",
+  "anim.i6.why": "Large shapes settle the length. Stripes come last.",
+  "anim.i7": "Which joint did you turn round?",
+  "anim.i7.why": "The knee, high up, points forward. The heel, in the middle, points back.",
+  "anim.i8": "Which pair breaks this rule at once?",
+  "anim.i8.why": "The plan is alike, the lengths are not.",
+  "anim.i9": "What do you do?",
+  "anim.i9.why": "Follow the photo. The ribs are the bigger shape here.",
+  "anim.i10": "Where are thigh and lower leg?",
+  "anim.i10.why": "In sitting, hip, knee and heel fold up tightly. Draw the fold as one egg shape.",
+  "anim.i11": "Which change does most of the work?",
+  "anim.i11.why": "Lengths make the animal, spots only decorate it.",
+  "anim.i12": "What bends there?",
+  "anim.i12.why": "The knee is hidden higher up under the feathers.",
+  "anim.i13": "What does the drawing of the lizard need?",
+  "anim.i13.why": "Dogs carry the body over the legs. Lizards spread theirs.",
+  "anim.i14": "What are you missing?",
+  "anim.i14.why": "Shapes and joints can be turned and folded, an outline cannot.",
+  "anim.i15": "Which line do you begin with?",
+  "anim.i15.why": "The line of the back shows what the animal is doing.",
+  "anim.i16": "What is right?",
+  "anim.i16.why": "Elephants have knees like other mammals. Thick skin hides them.",
+  "anim.i17": "Is the photo wrong?",
+  "anim.i17.why": "What points at us looks short.",
+  "anim.i18": "What does this show?",
+  "anim.i18.why": "Head and body both look bigger, by the same factor.",
+  "anim.i19": "Which part do you enlarge, if you look at frogs and kangaroos?",
+  "anim.i19.why": "Both push off with long, strong hind legs.",
+  "anim.i20": "What is wrong?",
+  "anim.i20.why": "The front “knee” is a wrist. When it folds, the hoof goes back and the joint points forward.",
+  "anim.i21": "What do you check next?",
+  "anim.i21.why": "Try with lengths first. Coat and teeth come at the end.",
+  "anim.i22": "Which number is most out of place for a dachshund?",
+  "anim.i22.why": "A dachshund has very short legs for its body.",
+  "anim.i23": "What is the best plan?",
+  "anim.i23.why": "Wild animals need distance. A photo or a film helps with the rest.",
+  "anim.i24": "Which big shape helps to place it?",
+  "anim.i24.why": "The udder hangs between the hind legs, under the hips."
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Faces and gestures",
+ "intro": "You are learning what gestures can do in a talk, and why a face is no proof of a feeling.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "mixes-the-jobs": {
+   "means": "You mixed up what a gesture does. Many gestures do two jobs.",
+   "next": "Ask if there is a number, a shape, a place, or a request to the listeners."
+  },
+  "takes-a-face-for-proof": {
+   "means": "You drew a conclusion about the inside from a face. Nearly everybody does it many times a day.",
+   "next": "Ask if somebody could look like that and feel the opposite."
+  },
+  "overlooks-the-clash": {
+   "means": "You may have missed that hand and word say different things. The word can sound stronger.",
+   "next": "Read only the gesture, and ask what you would understand."
+  }
+ },
+ "tasks": {
+  "what-does-the-hand-do": {
+   "title": "What does the hand do?",
+   "about": "This checks that you can tell what job a gesture does."
+  },
+  "fits-clashes-or-unknown": {
+   "title": "Fit, clash, or unknown?",
+   "about": "This checks that you can tell whether hands and words agree, and when nobody can tell."
+  },
+  "one-sentence-three-hands": {
+   "title": "One sentence, three ways",
+   "materials": "nothing; a partner if you like",
+   "setup": "A sentence:\n{l}",
+   "say": "Say it once with your hands still.\nSay it with a gesture that shows shape or movement.\nSay it with a gesture that gives something a place.\nIf you cannot or do not want to use your hands, use your eyes, head, voice or a drawing.\nWhich version adds something the words do not say?\nLeave out one gesture. Is anything missing?\nIf you sign, which sign would you make larger, and where would you pause?",
+   "watch": [
+    {
+     "see": "If one gesture showed more than the words.",
+     "means": "That is what it is for.",
+     "next": "Keep it, and leave the rest."
+    },
+    {
+     "see": "If the hands felt strange.",
+     "means": "They do for nearly everybody who thinks about them.",
+     "next": "Think of the river, not of the hand."
+    },
+    {
+     "see": "If you liked it best with still hands.",
+     "means": "That is a good version too.",
+     "next": "Put the pause where the gesture would have been."
+    }
+   ],
+   "safety": "Make room for your arms, and let nobody stand close."
+  },
+  "test-a-popular-claim": {
+   "title": "Test a claim",
+   "materials": "paper and pencil",
+   "setup": "A popular claim:\n{c}",
+   "say": "What would have to be true for it to be right?\nWhat was found:\n{f}\nA small test:\n{t}\nWrite a sentence that is right and still short.\nWhy do such claims spread so well?\nLast, whom does this claim hurt?",
+   "watch": [
+    {
+     "see": "If your sentence says what is known and where it ends.",
+     "means": "That is hard, and rare.",
+     "next": "Look for the claim in an ad for a course."
+    },
+    {
+     "see": "If you say “Then body language does not matter.”",
+     "means": "That goes too far to the other side.",
+     "next": "Find a sentence that a gesture makes clearer."
+    },
+    {
+     "see": "If people have judged you by your face.",
+     "means": "That is unfair, and it happens to many.",
+     "next": "You can say: “My face often looks like that. I am listening.”"
+    }
+   ],
+   "safety": "Make no gestures meant as an insult toward real people.",
+   "values": {
+    "try it: tell somebody the way to the station without words": "Tell somebody the way to the station without words.",
+    "there is no such sure sign; people do both for many reasons, honest ones too": "There is no such sure sign. People do both for many reasons, honest ones too.",
+    "collect five honest reasons for each": "Collect five honest reasons for each.",
+    "ask people from different places what they do for yes, no and come here": "Ask people from different places what they do for yes, no and come here.",
+    "faces differ: habit, illness, medicine, grief, a paralyzed face, being autistic; the person can tell what they feel, the face often cannot": "Faces differ because of habit, illness, medicine, grief, a paralyzed face or being autistic. The person can tell what they feel, and the face often cannot.",
+    "the numbers come from experiments with single words, tones and photos of faces; it was about liking or disliking; the researcher himself wrote that the numbers hold only when somebody talks about feelings or attitudes": "The numbers come from experiments with single words, tones and photos of faces. It was about liking or disliking. The researcher himself wrote that the numbers hold only when somebody talks about feelings or attitudes.",
+    "invent three situations in which somebody feels a lot and shows little": "Invent three situations in which somebody feels a lot and shows little.",
+    "in some places it may mean something else; signs with the hand are learned, like words": "In some places it may mean something else. Signs with the hand are learned, like words."
+   }
+  }
+ },
+ "lines": {
+  "job": "This is a gesture in an invented talk. What does it do? Tap one. Then tap the check mark.",
+  "job.c": "The fingers show how many, or which number in a row.",
+  "job.s": "The hand draws what the thing is like.",
+  "job.p": "An idea gets a spot in the air to which the speaker can return.",
+  "job.r": "It asks for quiet, an answer, a look or a turn.",
+  "match": "Look at the words and the hands or face of an invented speaker. What can one say? Tap one. Then tap the check mark.",
+  "match.f": "Hand and word support each other.",
+  "match.c": "A listener gets two messages that do not go together.",
+  "match.u": "The face or body does not show what somebody feels or means. There are many possible reasons.",
+  "match.w3": "The face or body does not show what somebody feels or means, and there are many possible reasons. Grief looks different in everybody, and for some the face does not move for medical reasons.",
+  "match.w4": "The face or body does not show what somebody feels or means. There are many possible reasons. Many people smile when they are uneasy.",
+  "match.w5": "The face or body does not show what somebody feels or means. There are many possible reasons. Cold, comfortable, unsure: nobody knows.",
+  "match.w6": "The face or body does not show what somebody feels or means. There are many possible reasons. It is no sign of a lie.",
+  "match.w7": "The face or body does not show what somebody feels or means. There are many possible reasons. Many people listen better that way."
+ }
+}

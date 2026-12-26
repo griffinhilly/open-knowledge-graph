@@ -13,6 +13,10 @@
   "waits-too-long": {
    "means": "Your child may not know how fast this gets worse.",
    "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "overlooks-a-small-fault": {
+   "means": "Your child may think that a small fault is no fault.",
+   "next": "Ask, \"What could happen if nobody repairs it this month?\""
   }
  },
  "tasks": {

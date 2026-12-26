@@ -33,6 +33,10 @@
   "not-in-the-story": {
    "means": "Your child may have read fast, or may be guessing.",
    "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "takes-ask-for-danger": {
+   "means": "Your child may think that what one may not do alone must be dangerous.",
+   "next": "Ask, \"Is it dangerous, or do we only have to ask first?\""
   }
  },
  "tasks": {

@@ -67,6 +67,11 @@
    "looks": "picks a group that does not fit",
    "suggests": "may be guessing, or may not know yet what the question means",
    "next": "say in your own words what the question asks, then try one easy number"
+  },
+  "sees-a-bad-reason-but-not-why": {
+   "looks": "sees a bad reason, but names the wrong fault",
+   "suggests": "may see that the reason is bad, but not why",
+   "next": "ask first, \"Is it true of this one?\" Then go through the others"
   }
  },
  "tasks": [
@@ -412,7 +417,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w2"
      },
@@ -448,7 +453,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w6"
      },
@@ -484,7 +489,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w10"
      },
@@ -538,7 +543,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w16"
      },
@@ -556,7 +561,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w18"
      },
@@ -565,7 +570,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w19"
      },
@@ -592,7 +597,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w22"
      },
@@ -610,7 +615,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w24"
      },
@@ -637,7 +642,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w27"
      },
@@ -655,7 +660,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w29"
      },
@@ -673,7 +678,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w31"
      },
@@ -682,7 +687,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w32"
      },
@@ -727,7 +732,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w37"
      },
@@ -763,7 +768,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w41"
      },
@@ -790,7 +795,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w44"
      },
@@ -817,7 +822,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w47"
      },
@@ -844,7 +849,7 @@
       "g": "two",
       "e": {
        "ok": "does-not-check-the-others",
-       "false": "rejects-a-good-reason"
+       "false": "sees-a-bad-reason-but-not-why"
       },
       "w": "w50"
      },

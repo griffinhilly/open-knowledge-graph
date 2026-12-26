@@ -178,10 +178,7 @@
     "items": [
      {
       "t": "“An old dog slept.” Picture: the dog is asleep.",
-      "g": "w",
-      "e": {
-       "o": "open-taken-as-wrong"
-      }
+      "g": "w"
      },
      {
       "t": "“She ran in the rain.” Picture: rain is falling.",
@@ -281,10 +278,7 @@
      },
      {
       "t": "“The tall girl whispered.” Picture: she speaks very softly.",
-      "g": "w",
-      "e": {
-       "o": "open-taken-as-wrong"
-      }
+      "g": "w"
      },
      {
       "t": "“The tall girl whispered.” Picture: her shoes are green.",
@@ -304,10 +298,7 @@
      },
      {
       "t": "“Three birds sat on a wire.” Picture: none of them is flying.",
-      "g": "w",
-      "e": {
-       "o": "open-taken-as-wrong"
-      }
+      "g": "w"
      },
      {
       "t": "“Three birds sat on a wire.” Picture: all three are black.",

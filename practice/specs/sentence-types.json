@@ -66,6 +66,11 @@
    "looks": "calls a statement that begins with what or how an exclamation",
    "suggests": "may go by the first word",
    "next": "read to the end: what she said is only who or what it is about; then we are told that it was true"
+  },
+  "no-person-named": {
+   "looks": "takes a command for a statement",
+   "suggests": "no person is named, so your child may not hear that somebody is told to do something",
+   "next": "ask: is somebody told to do something?"
   }
  },
  "tasks": [
@@ -183,7 +188,7 @@
       "t": "do not wake the bear",
       "g": "c",
       "e": {
-       "s": "command-not-seen"
+       "s": "no-person-named"
       }
      },
      {
@@ -194,14 +199,14 @@
       "t": "help me with this box",
       "g": "c",
       "e": {
-       "s": "command-not-seen"
+       "s": "no-person-named"
       }
      },
      {
       "t": "rest for a minute",
       "g": "c",
       "e": {
-       "s": "command-not-seen"
+       "s": "no-person-named"
       }
      },
      {

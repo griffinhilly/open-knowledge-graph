@@ -1,0 +1,866 @@
+{
+ "topic": "value-structure-and-compositional-organization",
+ "learner": "self",
+ "understand": {
+  "plan": "value structure is the plan of big light, middle and dark shapes in a whole picture",
+  "groups": "put the nine steps into three groups: light 1 to 3, middle 4 to 6, dark 7 to 9",
+  "key": "high key: mostly light; low key: mostly dark; middle key: mostly middle; count the area",
+  "join": "neighbors of one tone join into one shape, even if they are different things with different colors",
+  "point": "the largest step between neighbors is a strong invitation to look; faces, size and what you search for count as well",
+  "choice": "full range or part of it is a choice, and which plan is best is not scored",
+  "twin": "this page: reading the plan of a finished picture; trying out plans before you start is on value-studies-and-tonal-range; one edge at a time is on value-tone-and-contrast"
+ },
+ "can": {
+  "read": {
+   "claim": "transfer",
+   "does": "names the key and the place of the largest step from a map of values"
+  },
+  "join": {
+   "claim": "recognize",
+   "does": "tells what joins, what splits and what leaves the plan"
+  },
+  "trace": {
+   "claim": "produce",
+   "does": "reduces a picture to three tones and names its plan"
+  },
+  "shift": {
+   "claim": "produce",
+   "does": "moves the center of a picture by changing tones only"
+  }
+ },
+ "errors": {
+  "counts-the-extremes-only": {
+   "looks": "goes by the few lightest or darkest fields",
+   "suggests": "extremes catch the eye",
+   "next": "count the fields of each group"
+  },
+  "takes-the-loudest-for-the-most": {
+   "looks": "takes a small strong part for the main one",
+   "suggests": "what is loud seems large",
+   "next": "count the area"
+  },
+  "chooses-the-darkest-patch": {
+   "looks": "chooses the darkest patch",
+   "suggests": "may take dark for contrast",
+   "next": "look for light right beside dark"
+  },
+  "forgets-the-neighbor": {
+   "looks": "looks at one field alone",
+   "suggests": "a step needs two",
+   "next": "name the neighbor"
+  },
+  "takes-the-smaller-step": {
+   "looks": "takes the smaller of two steps",
+   "suggests": "both fields differ from the rest",
+   "next": "subtract for each of them"
+  },
+  "goes-by-the-hue": {
+   "looks": "goes by the hue",
+   "suggests": "colors have names, tones do not",
+   "next": "think of a gray copy"
+  },
+  "goes-by-detail": {
+   "looks": "goes by details",
+   "suggests": "details are interesting",
+   "next": "nearly close your eyes"
+  },
+  "takes-a-habit-for-a-law": {
+   "looks": "takes a habit for a law",
+   "suggests": "the sentence is often repeated",
+   "next": "look for one picture that breaks it"
+  },
+  "says-join": {
+   "looks": "says that shapes join",
+   "suggests": "may think of things that belong together",
+   "next": "do they touch, and do they have one tone?"
+  },
+  "says-split": {
+   "looks": "says that a shape is split",
+   "suggests": "may think of two names",
+   "next": "is there a step of tone inside it?"
+  },
+  "says-leave": {
+   "looks": "says that the plan stays",
+   "suggests": "may look at the change of hue or detail only",
+   "next": "does any field move to another group?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-plan",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A garden wall, with the numbers beside the picture:\n█░▒░ (8 3 5 3)\n▒░░░ (5 3 1 1)\n█░░░ (9 1 3 1)",
+      "a": "high key: mostly light",
+      "no": {
+       "middle key: mostly middle": "takes-the-loudest-for-the-most",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A market, with the numbers beside the picture:\n█░█▒ (8 3 7 5)\n██▒█ (7 8 4 8)\n███▒ (7 7 7 4)",
+      "a": "low key: mostly dark",
+      "no": {
+       "high key: mostly light": "counts-the-extremes-only",
+       "middle key: mostly middle": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A kitchen, with the numbers beside the picture:\n▒▒█▒ (6 5 7 6)\n▒▒░▒ (5 5 1 4)\n█▒░▒ (8 5 2 5)",
+      "a": "middle key: mostly middle",
+      "no": {
+       "high key: mostly light": "takes-the-loudest-for-the-most",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A beach, with the numbers beside the picture:\n█░░█ (8 1 1 7)\n█░░░ (7 1 1 1)\n░░▒░ (1 2 5 3)",
+      "a": "high key: mostly light",
+      "no": {
+       "middle key: mostly middle": "counts-the-extremes-only",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A stairway, with the numbers beside the picture:\n██▒░ (7 9 4 2)\n███▒ (7 7 9 4)\n░███ (1 9 9 8)",
+      "a": "low key: mostly dark",
+      "no": {
+       "high key: mostly light": "takes-the-loudest-for-the-most",
+       "middle key: mostly middle": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A workshop, with the numbers beside the picture:\n▒▒░▒ (4 6 3 4)\n▒██▒ (5 9 7 6)\n▒▒█▒ (5 6 9 4)",
+      "a": "middle key: mostly middle",
+      "no": {
+       "high key: mostly light": "counts-the-extremes-only",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A classroom, with the numbers beside the picture:\n░░█░ (3 3 9 1)\n▒█░░ (6 8 1 3)\n▒░░░ (6 2 3 2)",
+      "a": "high key: mostly light",
+      "no": {
+       "middle key: mostly middle": "takes-the-loudest-for-the-most",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A station, with the numbers beside the picture:\n▒█▒█ (5 9 6 9)\n██░▒ (9 8 2 6)\n████ (7 7 9 8)",
+      "a": "low key: mostly dark",
+      "no": {
+       "high key: mostly light": "counts-the-extremes-only",
+       "middle key: mostly middle": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A courtyard, with the numbers beside the picture:\n▒▒▒▒ (6 4 6 4)\n▒▒▒▒ (5 5 5 6)\n█░█░ (7 2 9 1)",
+      "a": "middle key: mostly middle",
+      "no": {
+       "high key: mostly light": "takes-the-loudest-for-the-most",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A lake, with the numbers beside the picture:\n█░░░ (9 3 2 2)\n░░█░ (1 3 8 3)\n░░▒█ (3 1 6 9)",
+      "a": "high key: mostly light",
+      "no": {
+       "middle key: mostly middle": "counts-the-extremes-only",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A cellar door, with the numbers beside the picture:\n░███ (1 7 8 9)\n█▒██ (9 5 8 7)\n██░▒ (7 7 2 6)",
+      "a": "low key: mostly dark",
+      "no": {
+       "high key: mostly light": "takes-the-loudest-for-the-most",
+       "middle key: mostly middle": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A library, with the numbers beside the picture:\n██▒░ (9 8 6 2)\n▒▒▒▒ (5 4 6 6)\n▒▒█▒ (5 6 9 5)",
+      "a": "middle key: mostly middle",
+      "no": {
+       "high key: mostly light": "counts-the-extremes-only",
+       "low key: mostly dark": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A harbor, with the numbers beside the picture:\n░█████ (1 9 9 9 9 8)\n███▒██ (8 8 9 6 9 9)\n██████ (9 8 8 9 9 9)",
+      "a": "on the left",
+      "no": {
+       "in the middle": "takes-the-smaller-step",
+       "on the right": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A square, with the numbers beside the picture:\n▒▒▒▒▒▒ (5 6 5 6 5 5)\n▒▒▒█▒▒ (5 6 6 9 5 5)\n▒▒▒▒▒▒ (5 5 6 5 6 6)",
+      "a": "in the middle",
+      "no": {
+       "on the left": "forgets-the-neighbor",
+       "on the right": "takes-the-smaller-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A field, with the numbers beside the picture:\n█████░ (9 9 8 9 8 2)\n▒█████ (6 9 8 9 9 8)\n██████ (9 8 9 8 9 9)",
+      "a": "on the right",
+      "no": {
+       "on the left": "takes-the-smaller-step",
+       "in the middle": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A pond, with the numbers beside the picture:\n▒▒▒▒▒▒ (5 6 5 5 6 6)\n▒▒▒▒▒▒ (6 6 6 5 5 6)\n▒█▒▒▒▒ (5 9 6 5 5 5)",
+      "a": "on the left",
+      "no": {
+       "in the middle": "forgets-the-neighbor",
+       "on the right": "takes-the-smaller-step"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A desk, with the numbers beside the picture:\n░░░█░░ (2 2 3 8 2 2)\n▒░░░░░ (4 3 3 2 2 3)\n░░░░░░ (3 3 2 2 2 2)",
+      "a": "in the middle",
+      "no": {
+       "on the left": "takes-the-smaller-step",
+       "on the right": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A shop window, with the numbers beside the picture:\n░░░▒░░ (2 2 3 4 3 3)\n░░░░░░ (3 2 3 3 3 3)\n░░░░█░ (3 3 2 3 8 2)",
+      "a": "on the right",
+      "no": {
+       "on the left": "forgets-the-neighbor",
+       "in the middle": "takes-the-smaller-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A bridge, with the numbers beside the picture:\n▒█▒▒▒▒ (5 9 5 5 5 6)\n▒▒▒▒▒▒ (6 5 5 6 5 5)\n▒▒▒▒▒▒ (6 6 5 5 6 6)",
+      "a": "on the left",
+      "no": {
+       "in the middle": "takes-the-smaller-step",
+       "on the right": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A playground, with the numbers beside the picture:\n░░░░░▒ (3 2 3 2 2 4)\n░░░░░░ (2 3 3 2 2 3)\n░░░█░░ (3 2 2 9 2 2)",
+      "a": "in the middle",
+      "no": {
+       "on the left": "forgets-the-neighbor",
+       "on the right": "takes-the-smaller-step"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9. A barn, with the numbers beside the picture:\n██████ (9 8 8 8 9 9)\n████░█ (8 8 8 8 2 9)\n▒█████ (6 8 9 8 9 9)",
+      "a": "on the right",
+      "no": {
+       "on the left": "takes-the-smaller-step",
+       "in the middle": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A dark figure stands in a dark room. Behind its head is a bright window.",
+      "a": "round the head",
+      "no": {
+       "round the shoes": "forgets-the-neighbor",
+       "in the darkest corner": "chooses-the-darkest-patch"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A plan has light, middle and dark in equal parts, spread like a chessboard.",
+      "a": "No group covers more than the others.",
+      "no": {
+       "There are too few tones.": "counts-the-extremes-only",
+       "Chessboards have no light parts.": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A stormy sea: nearly all is dark. One small sail is white.",
+      "a": "The strongest step gets smaller.",
+      "no": {
+       "The picture turns high key.": "takes-the-loudest-for-the-most",
+       "Nothing: the sail is small.": "takes-the-loudest-for-the-most"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A plan is too scattered: ten small dark spots on a light ground.",
+      "a": "Link some spots with dark between them.",
+      "no": {
+       "Outline each of the ten spots.": "goes-by-detail",
+       "Give each spot another hue.": "goes-by-the-hue"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A red coat, a green bush and a brown wall all have value 6.",
+      "a": "one",
+      "no": {
+       "three, one for each hue": "goes-by-the-hue",
+       "none, since 6 is not dark": "counts-the-extremes-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Someone says, “Each good picture needs pure white and pure black.”",
+      "a": "Many fine pictures use only part of the range.",
+      "no": {
+       "Nothing: it is a law of art.": "takes-a-habit-for-a-law",
+       "White and black are not values.": "counts-the-extremes-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone says, “A low-key picture is always sad.”",
+      "a": "It is mostly dark.",
+      "no": {
+       "It is about a sad event.": "takes-a-habit-for-a-law",
+       "Its painter was sad.": "takes-a-habit-for-a-law"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A crowd of twenty people, all in light clothes, on a light square. One wears a dark coat.",
+      "a": "two: light crowd and square, dark coat",
+      "no": {
+       "twenty-one: each person alone": "goes-by-detail",
+       "one: people are people": "forgets-the-neighbor"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want people to notice the letter in a woman’s hand, not the lamp behind her.",
+      "a": "Dim the lamp; put dark behind the letter.",
+      "no": {
+       "Draw more details on the lamp.": "goes-by-detail",
+       "Put light behind the white letter.": "forgets-the-neighbor"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-split-or-leave",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "groups": {
+     "j": "It joins two shapes into one.",
+     "s": "It splits one shape in two.",
+     "l": "It leaves the plan as it is."
+    },
+    "items": [
+     {
+      "t": "A tree, 8, stands before a hill, 5. The hill becomes 8.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A white cup, 1, stands on a gray cloth, 5. The cloth becomes 2.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Hair, 8, and a wall, 4. The wall is shaded to 7.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Fog lifts the dark boat from 8 to 3. The sea around it is 3.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A red coat, 7, touches a green bush, 5. The bush becomes 7.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The gap between two dark houses, 2, is filled with shadow, 8.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A gray cat, 5, lies on a dark rug, 9. The rug fades to 5.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A light path, 2, crosses a middle field, 5. Leaves cover it, and it turns 5.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A dark beard, 8, meets a light collar, 2. The collar becomes 8.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The lit side of a tower, 3, stands before a sky, 5. The sky pales to 2.",
+      "g": "j",
+      "e": {
+       "s": "says-split",
+       "l": "says-leave"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A field is 5 all over. A white road, 1, is laid through the middle.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A black coat, 9. A broad white scarf, 1, hangs down its whole front.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A light wall, 2. The shadow of a pole, 7, falls from top to bottom.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A dark forest, 8. Mist, 3, lies right across its middle.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A gray table, 5. A dark cloth, 8, is laid across the middle from edge to edge.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A calm lake, 3. A dark bridge, 9, runs from shore to shore.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A pale sky, 2. A band of storm cloud, 7, covers it from side to side.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A dark curtain, 8, is opened, and a light gap, 1, runs from top to bottom.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A light sleeve, 2. A broad dark band, 8, goes round the arm.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A middle-gray hill, 5. A lit wall, 1, runs over it from foot to foot.",
+      "g": "s",
+      "e": {
+       "j": "says-join",
+       "l": "says-leave"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A blue door, 7, is painted red, also 7.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A wall, 2, gets a tiny crack drawn with a fine pen.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A dark coat goes from 8 to 9.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Leaves are drawn one by one into a tree, all between 7 and 9.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A sky goes from 1 to 2.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A middle-gray road, 5, gets small stones of 4 and 6.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A green lawn, 5, turns yellowish, still 5.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The light tablecloth, 2, gets thin folds of 3.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The dark horse, 8, gets a brown shine of 7.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You sign the picture in a corner with a small thin line.",
+      "g": "l",
+      "e": {
+       "j": "says-join",
+       "s": "says-split"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-tones-only",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo from a newspaper or a magazine"
+     },
+     {
+      "p": "a painting in a book or on a museum’s web page"
+     },
+     {
+      "p": "the view from your window, held still for ten minutes"
+     }
+    ]
+   },
+   "materials": "{p}; paper and pencil",
+   "setup": "turn {p} into three tones",
+   "ask": "draw a frame as large as a playing card | nearly close your eyes and look for the biggest shapes, seven at most | leave the light ones white, shade the middle ones lightly, make the dark ones dark | join what touches and has one tone, even if it is two things | say the key: mostly light, dark or middle | mark the largest step with a cross; do your own eyes go there first? | write what else pulls your eye: a face, a word, a big thing",
+   "watch": [
+    {
+     "see": "there are twenty shapes",
+     "means": "details crept in",
+     "next": "halve the number by joining neighbors"
+    },
+    {
+     "see": "each thing has its own shape",
+     "means": "you drew names, not tones",
+     "next": "find two things that melt together"
+    },
+    {
+     "see": "the cross is not where you look first",
+     "means": "faces and words pull too",
+     "next": "that is no mistake; write it down"
+    },
+    {
+     "see": "hard to decide between middle and dark",
+     "means": "some places lie on the border",
+     "next": "choose, and be the same all over the picture"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "move-the-center",
+   "can": "shift",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a street with a door, a lamp and a dog"
+     },
+     {
+      "s": "a table with a jug, an apple and a letter"
+     },
+     {
+      "s": "a beach with a boat, a rock and a child"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "one simple scene, twice the same outline: {s}",
+   "ask": "draw the scene small and copy it, or trace it at a window | plan 1: the largest step lies at the first thing | plan 2: the largest step lies at the last thing | nothing else may change: no sizes, no places, no details | say the key of each plan | ask a partner where they look first, or turn the sheets upside down and test yourself | write which fields you had to change around the thing, not on it",
+   "watch": [
+    {
+     "see": "both plans look alike",
+     "means": "only the thing was changed",
+     "next": "change the ground behind it"
+    },
+    {
+     "see": "the eye still goes to the old place",
+     "means": "it still has a strong step, or a face",
+     "next": "quiet that place down"
+    },
+    {
+     "see": "all is dark now",
+     "means": "the light has no room",
+     "next": "leave at least one light shape large"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "small trial sketches": "value-studies-and-tonal-range",
+  "the steps themselves": "value-scale-and-tonal-range",
+  "which plan is most beautiful": "taste, not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/High-key_lighting",
+  "https://en.wikipedia.org/wiki/Low-key_lighting",
+  "https://www.proko.com/course-lesson/project-value-composition-thumbnails/assignments"
+ ],
+ "lines": {
+  "plan.i1": "Which key does this picture have?",
+  "plan.i1.why": "Of 12 fields, 8 are light, 2 middle and 2 dark.",
+  "plan.i2": "Which key does this picture have?",
+  "plan.i2.why": "Of 12 fields, 1 are light, 3 middle and 8 dark.",
+  "plan.i3": "Which key does this picture have?",
+  "plan.i3.why": "Of 12 fields, 2 are light, 8 middle and 2 dark.",
+  "plan.i4": "Which key does this picture have?",
+  "plan.i4.why": "Of 12 fields, 8 are light, 1 middle and 3 dark.",
+  "plan.i5": "Which key does this picture have?",
+  "plan.i5.why": "Of 12 fields, 2 are light, 2 middle and 8 dark.",
+  "plan.i6": "Which key does this picture have?",
+  "plan.i6.why": "Of 12 fields, 1 are light, 8 middle and 3 dark.",
+  "plan.i7": "Which key does this picture have?",
+  "plan.i7.why": "Of 12 fields, 8 are light, 2 middle and 2 dark.",
+  "plan.i8": "Which key does this picture have?",
+  "plan.i8.why": "Of 12 fields, 1 are light, 3 middle and 8 dark.",
+  "plan.i9": "Which key does this picture have?",
+  "plan.i9.why": "Of 12 fields, 2 are light, 8 middle and 2 dark.",
+  "plan.i10": "Which key does this picture have?",
+  "plan.i10.why": "Of 12 fields, 8 are light, 1 middle and 3 dark.",
+  "plan.i11": "Which key does this picture have?",
+  "plan.i11.why": "Of 12 fields, 2 are light, 2 middle and 8 dark.",
+  "plan.i12": "Which key does this picture have?",
+  "plan.i12.why": "Of 12 fields, 1 are light, 8 middle and 3 dark.",
+  "plan.i13": "Where does the strongest step from light to dark lie?",
+  "plan.i13.why": "The 1 lies beside a 9: a step of 8. The other odd field, with 6, makes a much smaller step.",
+  "plan.i14": "Where does the strongest step from light to dark lie?",
+  "plan.i14.why": "The field with 9 lies beside fields of about 5: a step of 4. The other odd field, with 6, makes a much smaller step.",
+  "plan.i15": "Where does the strongest step from light to dark lie?",
+  "plan.i15.why": "The field with 2 lies beside fields of about 8: a step of 6. The other odd field, with 6, makes a much smaller step.",
+  "plan.i16": "Where does the strongest step from light to dark lie?",
+  "plan.i16.why": "The field with 9 lies beside fields of about 5: a step of 4. The other odd field, with 6, makes a much smaller step.",
+  "plan.i17": "Where does the strongest step from light to dark lie?",
+  "plan.i17.why": "The field with 8 lies beside fields of about 2: a step of 6. The other odd field, with 4, makes a much smaller step.",
+  "plan.i18": "Where does the strongest step from light to dark lie?",
+  "plan.i18.why": "The field with 8 lies beside fields of about 2: a step of 6. The other odd field, with 4, makes a much smaller step.",
+  "plan.i19": "Where does the strongest step from light to dark lie?",
+  "plan.i19.why": "The field with 9 lies beside fields of about 5: a step of 4. The other odd field, with 6, makes a much smaller step.",
+  "plan.i20": "Where does the strongest step from light to dark lie?",
+  "plan.i20.why": "The field with 9 lies beside fields of about 2: a step of 7. The other odd field, with 4, makes a much smaller step.",
+  "plan.i21": "Where does the strongest step from light to dark lie?",
+  "plan.i21.why": "The field with 2 lies beside fields of about 8: a step of 7. The other odd field, with 6, makes a much smaller step.",
+  "plan.i22": "Where will the eye find the strongest edge?",
+  "plan.i22.why": "There dark meets light. Elsewhere dark meets dark.",
+  "plan.i23": "Why is it hard to say what the picture is mostly like?",
+  "plan.i23.why": "A key needs one group that covers most.",
+  "plan.i24": "You make the sail middle gray. What changes in the plan?",
+  "plan.i24.why": "The sail made the largest step. The key stays low.",
+  "plan.i25": "What joins them into fewer big shapes?",
+  "plan.i25.why": "Spots that touch in one tone are seen as one shape.",
+  "plan.i26": "How many shapes does the value plan show there?",
+  "plan.i26.why": "With one value and no gap between them, the three melt together.",
+  "plan.i27": "What speaks against it?",
+  "plan.i27.why": "A picture of fog may live between 2 and 5. Which range you choose is a plan.",
+  "plan.i28": "What can you say for certain?",
+  "plan.i28.why": "The key describes the tones. A dark picture can show a merry feast by candlelight.",
+  "plan.i29": "The plan for this picture has how many main parts?",
+  "plan.i29.why": "The plan counts tones that belong together, not persons.",
+  "plan.i30": "Which change to the plan does that?",
+  "plan.i30.why": "The largest step should lie at the letter.",
+  "join": "light 1 to 3, middle 4 to 6, dark 7 to 9. what does this do to the plan of big shapes?",
+  "join.j": "It joins two shapes into one.",
+  "join.s": "It splits one shape in two.",
+  "join.l": "It leaves the plan as it is.",
+  "join.w1": "Tree and hill are now both dark, and they touch.",
+  "join.w2": "Both belong to the light group now.",
+  "join.w3": "Hair and wall melt into one dark shape.",
+  "join.w4": "Boat and sea are one light shape.",
+  "join.w5": "The hues differ, the tone does not.",
+  "join.w6": "The shadow links them.",
+  "join.w7": "Cat and rug are both middle now.",
+  "join.w8": "The path is gone from the plan.",
+  "join.w9": "Beard and collar make one dark shape.",
+  "join.w10": "Tower side and sky are both light.",
+  "join.w11": "The light road cuts the middle shape in two.",
+  "join.w12": "The dark shape is cut in two.",
+  "join.w13": "A dark stripe divides the light wall.",
+  "join.w14": "There is dark above and dark below now.",
+  "join.w15": "Two middle parts are left, one on each side.",
+  "join.w16": "The bridge cuts the light lake.",
+  "join.w17": "Light above and light below the band.",
+  "join.w18": "Two dark shapes hang left and right.",
+  "join.w19": "The sleeve is in two light parts.",
+  "join.w20": "The hill is divided by a light line broad enough to see.",
+  "join.w21": "Only the hue has changed.",
+  "join.w22": "A detail is no big shape.",
+  "join.w23": "It stays in the dark group.",
+  "join.w24": "The tree is still one dark shape.",
+  "join.w25": "It stays light.",
+  "join.w26": "All stay in the middle group.",
+  "join.w27": "The tone is the same.",
+  "join.w28": "They are still light.",
+  "join.w29": "Still dark.",
+  "join.w30": "No big shape has changed."
+ }
+}

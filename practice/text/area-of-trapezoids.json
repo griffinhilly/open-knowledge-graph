@@ -1,0 +1,169 @@
+{
+ "title": "Area of trapezoids",
+ "intro": "You are learning how much surface a trapezoid covers: a shape with two parallel sides.",
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "means": "An area counts squares, as rows times squares in each row.",
+   "next": "Draw one row of squares along the base."
+  },
+  "takes-the-slanted-side-for-the-height": {
+   "means": "The height goes straight across, at a right angle to the bases.",
+   "next": "Hold the corner of a sheet against a base."
+  },
+  "uses-sides-that-are-not-parallel": {
+   "means": "The two bases are the parallel sides.",
+   "next": "Find the two sides that would never meet."
+  },
+  "goes-around-instead": {
+   "means": "Adding up the sides gives the way around, not the area.",
+   "next": "Ask whether squares or lengths are wanted."
+  },
+  "forgets-to-double": {
+   "means": "The area is only half of the base sum times the height.",
+   "next": "Multiply the area by 2 first."
+  },
+  "changes-one-part-only": {
+   "means": "The mean of the bases and the height both count.",
+   "next": "Write both areas out with numbers."
+  },
+  "takes-the-larger-base-only": {
+   "means": "The longer base alone gives a parallelogram that is too large.",
+   "next": "See what is cut off at the sides."
+  },
+  "does-not-picture-it": {
+   "means": "Joined along a base, the two pieces make a shape with a bend.",
+   "next": "Cut out two trapezoids and try it."
+  },
+  "goes-by-the-look": {
+   "means": "The parallel sides can point in any direction.",
+   "next": "Find the two sides that never meet, however long they get."
+  },
+  "gives-the-other-part": {
+   "means": "You gave the area of the trapezoid, but the rest was asked.",
+   "next": "Take it away from the rectangle."
+  },
+  "thinks-the-parts-are-equal": {
+   "means": "The two triangles have the same height but not the same base.",
+   "next": "Work out each triangle."
+  },
+  "forgets-the-units": {
+   "means": "Feet and inches cannot be added as they are.",
+   "next": "Write the unit beside each number."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "halves-twice": {
+   "means": "You took half again, but the mean of the bases already holds the half.",
+   "next": "Multiply the mean by the height, nothing more."
+  }
+ },
+ "tasks": {
+  "area-of-the-trapezoid": {
+   "title": "Find the area",
+   "about": "This checks that you can find the area of a trapezoid."
+  },
+  "which-shape-which-rule": {
+   "title": "Which rule?",
+   "about": "This checks that you can pick the right area rule for a shape."
+  },
+  "bases-heights-and-halves": {
+   "title": "Bases and heights",
+   "about": "This checks that you can reason about bases, heights and halves."
+  },
+  "two-make-one": {
+   "title": "Two make one",
+   "materials": "squared paper, a pencil and scissors with round tips",
+   "setup": "Draw a trapezoid with parallel sides of {a} and {b} boxes, height {h} boxes and any slant.\nCut it out. Make a second one just like it.",
+   "say": "1. Turn the second one upside down. Push both into a parallelogram. Which sides touch?\n2. How long is its base, and how high is it? Check: {s}.\n3. Write its area, then the area of one trapezoid. Check: {r}.\n4. Write the rule in your own words. Where does the half come from?\n5. Cut one trapezoid corner to corner. Add both triangle areas. Check: {t}.\n6. Why must both ways agree?\n7. Try the second way on a trapezoid with a very long slant.",
+   "watch": [
+    {
+     "see": "If your two pieces make a shape with six corners:",
+     "means": "They touch along a base.",
+     "next": "Push a slanted side against a slanted side."
+    },
+    {
+     "see": "If you measured the slanted side as the height:",
+     "means": "The slanted side is longer than the height.",
+     "next": "Count boxes straight up."
+    },
+    {
+     "see": "If you say the half is there because you take the mean:",
+     "means": "That says it another way, but gives no reason yet.",
+     "next": "Show the two equal pieces."
+    }
+   ],
+   "safety": "Use scissors with round tips and cut while you sit at a table."
+  }
+ },
+ "lines": {
+  "trap.i1": "Which numbers do you not need? Tap one. Then tap the check mark.",
+  "trap.i1.why": "Only the parallel sides and the height go into the rule.",
+  "trap.i2": "What is the mean of the parallel sides, and the area? Tap one. Then tap the check mark.",
+  "trap.i2.why": "The mean is (6 + 10) ÷ 2 = 8, and 8 × 3 = 24.",
+  "trap.i3": "How high is it? Tap one. Then tap the check mark.",
+  "trap.i3.why": "The mean of the sides is 5, and 5 × 6 = 30.",
+  "trap.i4": "How long is the other base? Tap one. Then tap the check mark.",
+  "trap.i4.why": "The mean is 44 ÷ 4 = 11, so both bases make 22, and 22 − 9 = 13.",
+  "trap.i5": "What happens to the area? Tap one. Then tap the check mark.",
+  "trap.i5.why": "The mean of the bases doubles, and nothing else changes.",
+  "trap.i6": "What happens to the area? Tap one. Then tap the check mark.",
+  "trap.i6.why": "Twice the mean times twice the height.",
+  "trap.i7": "Which has the larger area? Tap one. Then tap the check mark.",
+  "trap.i7.why": "Both pairs add up to 12, and the heights match.",
+  "trap.i8": "What kind of figure is it? Tap one. Then tap the check mark.",
+  "trap.i8.why": "Two parallel sides of the same length: the other two are parallel as well.",
+  "trap.i9": "In the rule (b + c) ÷ 2 × h, the upper base c shrinks to 0. Which rule is left? Tap one. Then tap the check mark.",
+  "trap.i9.why": "With c = 0, (b + 0) ÷ 2 × h is half of base times height.",
+  "trap.i10": "What is missing? Tap one. Then tap the check mark.",
+  "trap.i10.why": "The number 70 counts two of them, so one has 35.",
+  "trap.i11": "What went wrong? Tap one. Then tap the check mark.",
+  "trap.i11.why": "Add first: (4 + 10) ÷ 2 = 7, so the area is 35.",
+  "trap.i12": "Where do they touch? Tap one. Then tap the check mark.",
+  "trap.i12.why": "One is turned upside down and pushed against a slanted side. Then a long and a short base lie in one line.",
+  "trap.i13": "How long is its base? Tap one. Then tap the check mark.",
+  "trap.i13.why": "A long and a short base lie in one line: 7 + 3.",
+  "trap.i14": "How large is the wall? Tap one. Then tap the check mark.",
+  "trap.i14.why": "The upright edges are parallel, so take (7 + 11) ÷ 2 × 8.",
+  "trap.i15": "Which measure plays the part of the height in the rule? Tap one. Then tap the check mark.",
+  "trap.i15.why": "The height of the rule is the distance between the parallel edges, and these stand upright.",
+  "trap.i16": "How do you find its bases? Tap one. Then tap the check mark.",
+  "trap.i16.why": "Turning a figure does not change which sides are parallel.",
+  "trap.i17": "How many bags does it need? Tap one. Then tap the check mark.",
+  "trap.i17.why": "The area is 10 × 5 = 50 square meters.",
+  "trap.i18": "What are the areas of the two triangles? Tap one. Then tap the check mark.",
+  "trap.i18.why": "Both triangles have the same height: 6 × 4 ÷ 2 and 10 × 4 ÷ 2.",
+  "trap.i19": "How long is the rectangle? Tap one. Then tap the check mark.",
+  "trap.i19.why": "The length lies halfway between 5 and 11.",
+  "trap.i20": "What is true? Tap one. Then tap the check mark.",
+  "trap.i20.why": "A slanted side can be longer than a base.",
+  "trap.i21": "How much of the rectangle is left over? Tap one. Then tap the check mark.",
+  "trap.i21.why": "The rectangle has 40 and the trapezoid 32, so 8 is left at the corners.",
+  "trap.i22": "What is the area? Tap one. Then tap the check mark.",
+  "trap.i22.why": "The mean already holds the half, so take 7.5 × 6.",
+  "trap.i23": "What is the area, in square feet? Tap one. Then tap the check mark.",
+  "trap.i23.why": "The mean of the bases is 1 foot.",
+  "trap.i24": "What must be true of the bases of the first one? Tap one. Then tap the check mark.",
+  "trap.i24.why": "Less height needs more length for the same area.",
+  "trap.i25": "What is true of both areas together? Tap one. Then tap the check mark.",
+  "trap.i25.why": "Cutting a figure into parts does not change the total: 25 × 8.",
+  "trap.i26": "What comes out? Tap one. Then tap the check mark.",
+  "trap.i26.why": "The sum 6 + 14 is the same as 14 + 6.",
+  "trap.i27": "What do you do first? Tap one. Then tap the check mark.",
+  "trap.i27.why": "Use one unit, then (9 + 12) ÷ 2 × 4 = 42 square inches.",
+  "trap.i28": "What is its area now? Tap one. Then tap the check mark.",
+  "trap.i28.why": "The mean of the bases is 7 and the new height is 8: 7 × 8 = 56.",
+  "trap.i29": "What is the area of the triangle? Tap one. Then tap the check mark.",
+  "trap.i29.why": "The trapezoid has 40 and the rectangle 30. The triangle has 4 × 5 ÷ 2 = 10 as well.",
+  "trap.i30": "By how many square feet does the area grow? Tap one. Then tap the check mark.",
+  "trap.i30.why": "The mean of the bases grows by 1 foot, and 1 × 5 = 5."
+ },
+ "words": {
+  "Ola: b₁ and b₂ are the two longest sides.": "In the area rule, Ola says:\n“b₁ and b₂ are the two longest sides.”"
+ }
+}

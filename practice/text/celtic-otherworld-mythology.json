@@ -29,6 +29,10 @@
   "misses-the-tale-that-has-it": {
    "means": "You may have forgotten one of the four tales.",
    "next": "Go through the four one by one."
+  },
+  "thinks-of-other-tales": {
+   "means": "You may be thinking of another tale of an otherworld.",
+   "next": "Go through the four one by one and look for it."
   }
  },
  "tasks": {

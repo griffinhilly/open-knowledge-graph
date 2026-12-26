@@ -1,0 +1,726 @@
+{
+ "topic": "conflict-resolution-skills",
+ "learner": "self",
+ "understand": {
+  "pos": "a position is what somebody demands; an interest is the reason behind it",
+  "many": "one position can often be met in one way only, an interest in many",
+  "steps": "steps: say the matter in neutral words; each tells their side; name the interests; collect ideas without judging; choose one and try it; look again later",
+  "kinds": "ends of a conflict: both get what they need; each gives up something; one gets all; nothing is settled for now",
+  "fine": "a compromise is not always the best end: sometimes there is something that serves both, and sometimes one side is simply right",
+  "equal": "it needs two people who are free to speak; with bullying, threats, violence or a grown-up who hurts, it is the wrong tool",
+  "stop": "you may break off a talk, and take a third person along",
+  "end": "some conflicts stay open, and some friendships end; that need not be anybody’s failure"
+ },
+ "can": {
+  "layer": {
+   "claim": "recognize",
+   "does": "tells a demand, the reason behind it and an attack apart"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "tells the ends of a conflict apart"
+  },
+  "behind": {
+   "claim": "produce",
+   "does": "finds interests behind two demands and collects several solutions"
+  },
+  "tool": {
+   "claim": "transfer",
+   "does": "decides whether a talk, a third person or protection is needed"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-the-demand-for-the-reason": {
+   "looks": "mixes up a demand and the reason behind it",
+   "suggests": "a demand can sound like a need",
+   "next": "ask: what would they have, if they got it?"
+  },
+  "overhears-the-attack": {
+   "looks": "does not notice that the sentence is about the person",
+   "suggests": "it may be said quietly",
+   "next": "ask: is it about a thing or about what somebody is?"
+  },
+  "takes-half-for-both": {
+   "looks": "mixes up halves and an end that serves both",
+   "suggests": "half sounds fair",
+   "next": "ask: did each give something up?"
+  },
+  "overlooks-the-loser": {
+   "looks": "overlooks that one side came away with nothing",
+   "suggests": "the quarrel is over, after all",
+   "next": "ask each of them: what do you have now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "demand-reason-or-attack",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "layer",
+    "groups": {
+     "p": "a demand: a position",
+     "i": "a reason: an interest",
+     "a": "an attack on the person"
+    },
+    "items": [
+     {
+      "t": "“The window stays open!”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I want the top bunk.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“We meet at my place or not at all.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“Give me the tablet at five.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“The dog has to stay out of my room.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I am the one who gives the talk.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“Music off, now.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“We play my game first.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“You have to pay me ten dollars.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“Nobody sits on that chair but me.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“The project will be about volcanoes.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I get the last week of vacation.”",
+      "g": "p",
+      "e": {
+       "i": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I get a headache from stale air.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I am afraid that nobody will listen to my idea.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I have a test tomorrow, and I cannot learn with noise.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“My grandmother calls at five, and I want to see her face.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I am allergic to his fur.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“It hurts me when plans are made without me.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“That was my father’s chair.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I saved up for it for half a year.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I get lost easily in places that I do not know.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I would like to do something that I have not failed at yet.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“When it is loud, I cannot fall asleep.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“I do not want to be the last one again.”",
+      "g": "i",
+      "e": {
+       "p": "takes-the-demand-for-the-reason"
+      }
+     },
+     {
+      "t": "“You are so selfish.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“Typical. You always have to be the boss.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“With you one cannot do anything.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“You are just jealous.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“Only a baby would cry about that.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“You have no manners.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“Somebody like you would not understand.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“You are exactly like your brother.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“Even my dog is smarter than that.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“You are lazy, that is all.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“No wonder nobody likes you.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     },
+     {
+      "t": "“You ruin every game, as ever.”",
+      "g": "a",
+      "e": {
+       "p": "overhears-the-attack",
+       "i": "overhears-the-attack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-end-is-it",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "end",
+    "groups": {
+     "b": "both get what they need",
+     "h": "each gives up something: a compromise",
+     "o": "one gets it, the other does not",
+     "s": "not settled yet"
+    },
+    "items": [
+     {
+      "t": "He needs quiet and she needs music: she puts on headphones.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "She wants the peel for a cake, he wants the juice.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "One likes to cook, the other to bake. They share the work that way.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "He wants to see the map, she wants to steer: he sits next to her.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "She is cold, he needs air: she takes the bed far from the window.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "Both want the book today: they read it aloud together, and like it.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "He wants to win, she wants to talk: he plays chess with Ali, she walks with Bea.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "One wants money for old toys, one wants space: they hold a sale.",
+      "g": "b",
+      "e": {
+       "h": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "Each gets the tablet for half an hour, though both wanted an hour.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "They meet halfway; both have to ride the bus.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "One film of hers this week, one of his next week.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "The music stays on, but softer than she likes and louder than he likes.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "He wanted ten dollars, she offered four. It is seven.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "The wall turns green: neither had it as a first choice.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "He gives up Saturday, she gives up Sunday.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "The party goes until ten, not until eight and not until midnight.",
+      "g": "h",
+      "e": {
+       "b": "takes-half-for-both"
+      }
+     },
+     {
+      "t": "The older one takes the seat, and the younger one stands.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      }
+     },
+     {
+      "t": "She gives in again, so that there is quiet.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The coach decides: Noah plays, Omar sits out.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      }
+     },
+     {
+      "t": "He shouts until she lets go of the ball.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      }
+     },
+     {
+      "t": "They toss a coin, and Lea gets the whole prize.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "He is allergic, so the cat may not come in.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "She sells the bike without asking him.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      }
+     },
+     {
+      "t": "They vote five to one for the lake. Tim stays home.",
+      "g": "o",
+      "e": {
+       "b": "overlooks-the-loser",
+       "h": "overlooks-the-loser"
+      }
+     },
+     {
+      "t": "They agree to talk about it on Monday.",
+      "g": "s"
+     },
+     {
+      "t": "Both walk off in different directions.",
+      "g": "s"
+     },
+     {
+      "t": "“Let us sleep on it,” she says.",
+      "g": "s"
+     },
+     {
+      "t": "Nobody mentions it, but they sit apart.",
+      "g": "s"
+     },
+     {
+      "t": "They write three ideas down and choose none so far.",
+      "g": "s"
+     },
+     {
+      "t": "He waits for her answer.",
+      "g": "s"
+     },
+     {
+      "t": "They see it differently and leave it at that for today.",
+      "g": "s"
+     },
+     {
+      "t": "They ask an aunt; she will come tomorrow.",
+      "g": "s"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-behind-it",
+   "can": "behind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“The light stays on!”",
+      "b": "“The light goes off!”",
+      "w": "one sister is afraid in the dark; the other wakes up from every bit of light",
+      "i": "a small lamp behind the shelf; a sleep mask; light until one is asleep; move the beds"
+     },
+     {
+      "a": "“We take the bus.”",
+      "b": "“We walk.”",
+      "w": "one has a knee that hurts; the other gets sick on buses",
+      "i": "ask somebody for a ride; sit in front; meet there; choose a nearer place"
+     },
+     {
+      "a": "“I write the ending.”",
+      "b": "“No, I do.”",
+      "w": "one is afraid that it gets boring; the other had the idea for the whole story",
+      "i": "plan it together, one writes, the other revises; two endings; the idea is named on the title page"
+     },
+     {
+      "a": "“Leo gets the room.”",
+      "b": "“I get the room.”",
+      "w": "one needs quiet for homework; the other wants a door that can be shut",
+      "i": "times on the door; a curtain; a quiet corner elsewhere; swap after half a year"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two invented people: {a} – {b}",
+   "ask": "say the matter in one sentence that both would sign, with no blame in it | behind each demand there is a reason: write two questions that could bring it out | possible reasons: {w} | collect six ideas, and at first strike out none, not even silly ones | some: {i} | choose one and write how long to try it, and when to look again | last: what if one of them does not want to say the reason?",
+   "watch": [
+    {
+     "see": "one of your ideas meets both reasons",
+     "means": "that is more than a compromise",
+     "next": "check: does anybody lose something that they have not said yet?"
+    },
+    {
+     "see": "all your ideas are halves",
+     "means": "halves are quick to find",
+     "next": "go back to the reasons, not to the demands"
+    },
+    {
+     "see": "your sentence says who began",
+     "means": "then only one of them will sign",
+     "next": "begin with “It is about ...”"
+    },
+    {
+     "see": "one of them could be you",
+     "means": "then it is hard to see the other reason",
+     "next": "write their side as if you were their lawyer; not if somebody hurts or threatens you: then tell a grown-up you trust"
+    }
+   ],
+   "safety": "invented quarrels"
+  },
+  {
+   "id": "is-talking-the-right-tool",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Two friends both want the lead role. They have not spoken for three days.",
+      "a": "talk: both are free to speak; one could write first: “Shall we talk at noon?”"
+     },
+     {
+      "c": "Ella’s classmates have hidden her things for weeks. The teacher says: “Sit down together and make up.”",
+      "a": "no talk between them: that is bullying; it is not a quarrel between equals; a grown-up has to stop it, and Ella need not sit with them"
+     },
+     {
+      "c": "Two brothers fight about the computer. Since yesterday one of them has been hitting.",
+      "a": "first the hitting has to stop, and a grown-up sees to it; about the computer they can talk later"
+     },
+     {
+      "c": "Sam’s mother hits him when they argue about homework. Sam thinks he has to argue better.",
+      "a": "no: it is not Sam’s fault, and he has nothing to solve; a grown-up outside has to know today; Childhelp 1-800-422-4453, call day or night, or text GO"
+     },
+     {
+      "c": "Neighbors and young people quarrel about the noise at the court.",
+      "a": "a talk with a third person who takes no side; both write down times and reasons"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c}",
+   "ask": "can both say what they think without being afraid afterward? | is somebody being hurt, threatened or shut out? | choose: talk, talk with a third person, or first protection | one answer: {a} | which detail decided it for you? change it, so that the answer flips | last: “There are always two sides to a quarrel.” Find or invent a case that breaks this sentence",
+   "watch": [
+    {
+     "see": "you look at first whether both are free",
+     "means": "that comes before every method",
+     "next": "write a sentence with which one can break off a talk"
+    },
+    {
+     "see": "you want them all to make peace",
+     "means": "a kind wish; in some cases it helps the stronger one",
+     "next": "ask who has to be afraid after the talk"
+    },
+    {
+     "see": "you say: “Both are to blame”",
+     "means": "in a quarrel that can be true; when somebody is hit or shut out it is not",
+     "next": "name only what each one did"
+    },
+    {
+     "see": "one of the cases is like yours",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented cases | nobody goes alone to talk with somebody who hurts or threatens them"
+  }
+ ],
+ "left_out": {
+  "first steps for younger ones": "dealing-with-conflict has them",
+  "anger in the talk": "managing-anger-constructively has it",
+  "the well-known story of two people and one fruit": "only one line of it; the cards have our own cases"
+ },
+ "sources": [
+  "plain reasoning; position and interest: a common distinction in books on negotiation, from memory",
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/"
+ ],
+ "lines": {
+  "layer": "a sentence from an invented quarrel. what is it?",
+  "layer.p": "it names one particular solution",
+  "layer.i": "it says what somebody needs or is afraid of; that can be met in several ways",
+  "layer.a": "it says what somebody is, and brings no solution closer",
+  "end": "an invented conflict has ended like this. which end is it?",
+  "end.b": "the reasons of both are met; nobody had to give up what mattered to them",
+  "end.h": "each gets a part and gives up a part",
+  "end.o": "one side decides, by strength, by giving in or by a rule",
+  "end.s": "there is no solution so far; that can be a wise break, or the matter comes back",
+  "end.w1": "one side decides, by strength, by giving in or by a rule | quiet is not the same as solved",
+  "end.w2": "one side decides, by strength, by giving in or by a rule | a fair way, and still only one has it",
+  "end.w3": "one side decides, by strength, by giving in or by a rule | here that is right: health counts for more than a wish"
+ }
+}

@@ -1,0 +1,827 @@
+{
+ "topic": "consequentialist-frameworks",
+ "learner": "self",
+ "understand": {
+  "core": "consequentialism: whether an act is right depends, in the end, only on what comes of it",
+  "family": "act consequentialism looks at each act; rule consequentialism asks which rule, if people followed it, would turn out best; utilitarianism counts the well-being of everybody equally; the priority view gives extra weight to those who are worse off",
+  "old": "the followers of Mozi in China argued this way more than two thousand years ago; Bentham and Mill made utilitarianism famous",
+  "trust": "broken promises, lies and favors have results far beyond the moment; a careful consequentialist counts them",
+  "objections": "it asks too much; nobody can know all results; it may be unfair to one person for the good of many",
+  "replies": "yes, it asks a lot, perhaps rightly; use good rules of thumb; or judge rules and not single acts",
+  "twin": "consequences-in-moral-evaluation has expected and actual results and the adding up; this page has the family of views and its objections"
+ },
+ "can": {
+  "member": {
+   "claim": "explain",
+   "does": "tells which member of the family speaks"
+  },
+  "object": {
+   "claim": "recognize",
+   "does": "tells three standard objections apart"
+  },
+  "ripple": {
+   "claim": "transfer",
+   "does": "follows the results of an act beyond the moment"
+  },
+  "reply": {
+   "claim": "produce",
+   "does": "answers an objection as a consequentialist would, and says what remains"
+  }
+ },
+ "errors": {
+  "act-for-rule": {
+   "looks": "mixes up judging the single act and judging the rule",
+   "suggests": "may see that both count results and stop there",
+   "next": "ask: does the speaker look at this one time, or at what happens when everybody has the rule?"
+  },
+  "overlooks-the-worse-off": {
+   "looks": "misses that the worse off count extra",
+   "suggests": "plain adding up and extra weight for the worse off both count results, so they can look alike",
+   "next": "ask: would the speaker choose a smaller gain because it goes to those who have least?"
+  },
+  "no-results-here": {
+   "looks": "takes a reason without results for a consequentialist one, or the reverse",
+   "suggests": "may go by whether the advice is good",
+   "next": "ask: would the reason still stand if the results were the same either way?"
+  },
+  "mixes-up-objections": {
+   "looks": "mixes up two objections",
+   "suggests": "may hear only that somebody is against it",
+   "next": "ask what goes wrong: it costs me too much, I cannot know, or somebody is treated badly?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-member-speaks",
+   "can": "member",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "member",
+    "groups": {
+     "a": "results of this one act (act consequentialism)",
+     "r": "results of having the rule (rule consequentialism)",
+     "p": "results, and the worse off count extra (priority view)",
+     "n": "not about results (not consequentialist)"
+    },
+    "items": [
+     {
+      "t": "My silence makes more people glad today, in this case. So I say nothing.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Forget what is usually best. What does the most good right now?",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Going or staying? This once, staying makes three people glad and going makes ten. So going it is.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Breaking the promise helps five and upsets one, and nobody will hear of it. This time I may.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "The rule says wait. But waiting here costs an hour and helps nobody, so go.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Whether I should lend my drill depends on what happens if I lend it this afternoon.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "No two cases are alike. People who keep to what usually works may do less good here than they could.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Take the short way across the grass: it is frozen, no blade is harmed, and we catch the bus.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "That single gift did more good than anything else she could have done that day. So it was right.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "The sign says no bikes. The path is empty, we save time, nobody is bothered, and it will not catch on. So ride.",
+      "g": "a",
+      "e": {
+       "r": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "If everybody kept only the promises that suit them, nobody could plan. So I keep mine.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "In our building people ask before they borrow, and all get on better for it. So I ask too, even when nobody would mind.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "A town where people wait at red lights is safer than one where each decides for himself. So wait, even at night.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "One lie may do no harm. A habit of lying in the whole land would do a great deal. Hence: no lies.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "We should have this rule: “First come, first served.” Lines go more smoothly with it.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Do not ask what this one act brings. Ask what comes of it if all may do it.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Doctors must keep secrets, this one too. Where they do, people dare to come, and more of them get well.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "I would gain by taking a flower here. But parks in which picking is allowed soon have no flowers.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Teach children to share. Groups in which that is the custom do better in the long run.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "The best code is the one that would do the most good if nearly all accepted it. I go by that code.",
+      "g": "r",
+      "e": {
+       "a": "act-for-rule",
+       "p": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Both plans bring the same amount of joy. Choose the one that brings it to those who have little.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "An hour of help does more moral good for a tired family than two hours for people at ease.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Both will be glad of the coat. The one who is cold gets it, even if the other would be a little gladder.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "The rich village would gain more by the new well. I would still dig it in the poor one, where each gallon counts for more.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Count everybody's good, and count it more the worse off they are.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Today more people would ride the new bus in the center. It should go to the far quarter, which has never had one.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "Ten points for the strongest class or seven for the weakest? Seven for the weakest is the better result.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "What comes of it matters, above all what comes of it for those at the bottom.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "We can cheer up the winners or the losers. The losers need it more, so there it counts more.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "The library gets fewer visitors in that street. Yet it changes more for people who own no books, and that tips the scale.",
+      "g": "p",
+      "e": {
+       "a": "overlooks-the-worse-off",
+       "r": "overlooks-the-worse-off",
+       "n": "no-results-here"
+      }
+     },
+     {
+      "t": "I gave my word, to somebody who relies on it. That is the whole reason, today and next week.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "The letter is hers. More good may come of it if I open it, and I will not.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "An honest person does not do such a thing, not in this case and not in any other.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "My faith tells me to welcome the stranger, and so I do.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "He was here first. So the seat is his, whoever would enjoy it most today.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "It would be useful to trick him this time. He is a person and no tool, so I leave it.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "We made this rule together and shook hands on it. So we are bound to keep it.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "She is my sister. That is why I stand by her.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "To take the credit would be theft, even if everybody were happier for it.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     },
+     {
+      "t": "Loyal friends do not talk behind each other's backs. I want to be one.",
+      "g": "n",
+      "e": {
+       "a": "no-results-here",
+       "r": "no-results-here",
+       "p": "no-results-here"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-objection",
+   "can": "object",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "objection",
+    "groups": {
+     "d": "it asks too much of a person",
+     "k": "nobody can know or measure all that",
+     "u": "it can wrong one person for the good of others"
+    },
+    "items": [
+     {
+      "t": "If I read a novel, somebody somewhere needed that hour more. So I could never read one.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "It would turn every free afternoon into a debt.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Am I to give away my guitar, my trips and my hobbies, just because others could gain more?",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "It makes no difference between what is good to do and what I must do. Nobody could live up to that.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "If I gave my own sister a birthday present, I would need an excuse.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "It treats me as a machine for making the world better. Where are my own plans?",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Saints may live like that. A theory for ordinary people must allow a day off.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "However much I have done, the view says: more.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Whoever takes it seriously has no room left for a craft that only she loves.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "According to this I act wrongly each time I bake for friends and not for the shelter.",
+      "g": "d",
+      "e": {
+       "k": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "How should I know what will come of this in fifty years? Fifty years ago nobody foresaw what we have now.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Is one hour of music worth two hours of sleep? If there is a scale for that, I have never seen it.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Results have results, and those have results again. Where do I stop?",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Two experts looked at the same plan. One foresaw gain, the other loss, and both had good reasons.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "A joke at breakfast can change somebody's day, and nobody will ever find out how.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Before I have worked it all out, the moment to act is gone.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "You ask me for the sum of all joy. In what unit should I count it, if no two people feel alike?",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Whatever I do sets off things that I shall never hear about.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "It sounds like arithmetic, but the numbers in it are guesses.",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "We cannot even tell which small act of last year mattered. How should we tell for next year?",
+      "g": "k",
+      "e": {
+       "d": "mixes-up-objections",
+       "u": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "The class is happier if we blame Tom, though he did not do it. That cannot be right.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Twelve would enjoy her prize money more than she does. So the team may take it?",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Nine laugh, one is laughed at. The sum says: go on.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "A promise to me would fall as soon as three others would like something else.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "My diary would amuse the whole school. According to the sum somebody should read it aloud.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Someone who did all the work could lose her pay, if spreading it out made more people glad.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "It asks how much good there is, not whether anybody was cheated to get it.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "A small group could be made to do all the dirty work, as long as the others gain enough.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "Rights are there so that one person does not get lost in the total. This view has only the total.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     },
+     {
+      "t": "The village would be calmer without its critic. A good total, and yet he has a claim to speak.",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-objections",
+       "k": "mixes-up-objections"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ripples-of-one-act",
+   "can": "ripple",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Lin breaks a promise to help set up chairs, because a cousin has come to visit.",
+      "x": "today: a glad cousin, tired helpers; later: they ask somebody else next time; many: nobody can plan a feast"
+     },
+     {
+      "a": "A shop owner lets one customer pay less, because she likes him.",
+      "x": "today: one glad person; later: others hear of it; many: prices no longer mean anything"
+     },
+     {
+      "a": "Amir tells his friend that the dull play was great.",
+      "x": "today: a happy friend; later: praise from Amir is worth less; many: nobody can trust applause"
+     },
+     {
+      "a": "Somebody takes one shell from a beach where it is not allowed.",
+      "x": "today: a nice shell and hardly any harm; later: a habit; many: a beach without shells"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an act: {a}",
+   "ask": "draw a dot for the act and three rings around it | first ring: what comes of it today, for whom? | second ring: what comes of it in a month, for trust, for habits? | third ring: what happens if many people do the same? | some thoughts: {x} | now judge twice: as an act consequentialist, who weighs this one act with all its results, and as a rule consequentialist, who asks which rule would go best | do they agree?",
+   "watch": [
+    {
+     "see": "the rings hold only bad things",
+     "means": "most acts have both",
+     "next": "add one good result to each ring"
+    },
+    {
+     "see": "the rings hold only what happens to the one who acts",
+     "means": "this view counts everybody",
+     "next": "write a name into each ring that is not yet there"
+    },
+    {
+     "see": "both judges say the same",
+     "means": "that is common once trust and habit are counted",
+     "next": "change the act until nobody could ever learn of it, and ask again"
+    },
+    {
+     "see": "you are not sure about the third ring",
+     "means": "nobody is; that is one of the objections",
+     "next": "mark guesses with a question mark"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-the-objection",
+   "can": "reply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "It asks too much. I could never rest.",
+      "x": "rested people do more good over the years; or: yes, it asks a lot, and maybe we do too little; or: only the rules count, and good rules leave room"
+     },
+     {
+      "o": "Nobody can know all the results.",
+      "x": "nobody can, on any view; we use experience and rules of thumb, as a sailor uses a forecast"
+     },
+     {
+      "o": "It would let us blame an innocent person to calm the class.",
+      "x": "count fear and lost trust when it comes out; or: a rule that allows this would do terrible harm; what remains: would it be fine if it never came out?"
+     },
+     {
+      "o": "It has no place for friendship. I would have to treat my friend like a stranger.",
+      "x": "friendship is among the best results there are; people who keep friends do more good; what remains: is that why you value your friend?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an objection: {o}",
+   "ask": "say the objection as strongly as you can, in two sentences | answer it as a consequentialist, in three | possible answers: {x} | then step back: what is left of the objection? one sentence | you need not say on which side you are",
+   "watch": [
+    {
+     "see": "your objection sounds weak",
+     "means": "you may already be answering it",
+     "next": "say it as somebody who is really worried"
+    },
+    {
+     "see": "your reply says “but that would never happen”",
+     "means": "it may be true and still leave the question open",
+     "next": "add: “and if it did happen, then ...”"
+    },
+    {
+     "see": "something of the objection remains",
+     "means": "every view in ethics has such a rest",
+     "next": "name the rest in one honest sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether consequentialism is right": "never scored",
+  "one life against five": "left out; a blamed classmate and a read diary show the same objection",
+  "adding up and the worst off in numbers": "consequences-in-moral-evaluation",
+  "machines that make you happy, theories of value": "only one sentence in the lesson"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/consequentialism/",
+  "https://plato.stanford.edu/entries/utilitarianism-history/",
+  "https://plato.stanford.edu/entries/mohism/"
+ ],
+ "lines": {
+  "member": "which view speaks here?",
+  "member.a": "it looks at what comes of this act, this time",
+  "member.r": "it asks how things go if people in general have or keep the rule",
+  "member.p": "it looks at results and gives more weight to those who have less",
+  "member.n": "the reason would still stand if the results were the same either way",
+  "objection": "which objection to consequentialism is this?",
+  "objection.d": "the complaint is that the view leaves no room for a life, plans or people of one's own",
+  "objection.k": "the complaint is that results lie too far away or cannot be compared",
+  "objection.u": "the complaint is that somebody's claim is given up for a larger sum"
+ }
+}

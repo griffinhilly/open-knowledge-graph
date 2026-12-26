@@ -81,6 +81,11 @@
    "looks": "leaves out how far one turn moves",
    "suggests": "turns are easy to count",
    "next": "ask: how far does one turn take it?"
+  },
+  "holds-so-a-screw": {
+   "looks": "calls something a screw that does not turn",
+   "suggests": "may think that what holds or closes things must have a thread",
+   "next": "ask: do you turn it? Is there a ridge that winds round?"
   }
  },
  "lines": {
@@ -243,14 +248,14 @@
       "t": "A nail",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
       "t": "A push pin",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
@@ -264,21 +269,21 @@
       "t": "A zipper that you pull shut",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
       "t": "A lid that snaps onto a lunch box",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
       "t": "A clothespin",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
@@ -306,14 +311,14 @@
       "t": "A button on a shirt",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {
       "t": "A pair of salad tongs",
       "g": "n",
       "e": {
-       "y": "turning-is-enough"
+       "y": "holds-so-a-screw"
       }
      },
      {

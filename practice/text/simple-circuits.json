@@ -15,7 +15,7 @@
    "next": "Ask, \"What does the string do? Does it go round, or come from both sides?\""
   },
   "gap-does-not-matter": {
-   "means": "Your child may have missed a gap, or something that carries no current. A tiny gap is easy to overlook.",
+   "means": "Your child may have missed a gap, something that carries no current, or two wires at the same end of the battery.",
    "next": "Trace the loop together with a finger, without lifting it."
   },
   "misses-the-loop": {

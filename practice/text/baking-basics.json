@@ -1,0 +1,186 @@
+{
+ "title": "Baking basics",
+ "intro": "You are learning what each ingredient does in a dough: what makes it rise, what holds it and what keeps it soft.",
+ "errors": {
+  "more-means-better": {
+   "means": "You may think that more of a good thing always helps.",
+   "next": "Ask yourself: what is too much of it like?"
+  },
+  "wrong-helper": {
+   "means": "You may have given this thing the job of another one.",
+   "next": "Ask yourself: who makes the gas, who holds it, who keeps it soft?"
+  },
+  "heat-misread": {
+   "means": "You may not see what the oven did, since nobody sees into it.",
+   "next": "Check the signs: pale, dark or sunken, outside or inside?"
+  },
+  "knead-everything": {
+   "means": "You may treat every dough like bread, because kneading is the best-known step.",
+   "next": "Ask yourself: should it be chewy or tender?"
+  },
+  "counts-wrong": {
+   "means": "Parts of cups are awkward, and a number may have slipped.",
+   "next": "Write one line for each thing."
+  },
+  "raw-is-harmless": {
+   "means": "Raw dough is sweet and smells good, so it may seem safe.",
+   "next": "Name each raw food in it."
+  }
+ },
+ "tasks": {
+  "who-does-what": {
+   "title": "Who does what?",
+   "about": "This checks that you can tell what each thing does in a dough."
+  },
+  "read-the-cake": {
+   "title": "Read the cake",
+   "about": "This checks that you can read from a bake what happened and pick one change."
+  },
+  "dough-detective": {
+   "title": "Dough detective",
+   "materials": "Paper and a pencil",
+   "setup": "Here are two recipes:\n{pair}",
+   "say": "Underline what makes gas. Circle what holds it. Draw a wavy line under what makes it tender.\nDraw each one cut open, with the size of its holes and its height.\nWrite three words for the bite of each.\nThen compare with this answer:\n{key}\nInvent a third recipe that lies between the two.",
+   "watch": [
+    {
+     "see": "If you judged by the longer list:",
+     "means": "The amounts and the handling matter more.",
+     "next": "Look at fat, water and minutes of mixing."
+    },
+    {
+     "see": "If your two drawings look alike:",
+     "means": "Something makes them differ.",
+     "next": "Name the one thing that changed."
+    },
+    {
+     "see": "If you explained the holes with gas and net:",
+     "means": "That is the heart of baking.",
+     "next": "Explain a pancake in the same way."
+    },
+    {
+     "see": "If nothing on your page makes gas:",
+     "means": "Look for steam or beaten egg.",
+     "next": "Flat things rise too, a little."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "A: 3 cups flour, 1 cup water, 1 tsp yeast, kneaded 10 min; B: 2 cups flour, 1 cup butter, ½ cup sugar, hardly mixed": "A: 3 cups flour, 1 cup water, 1 tsp yeast, kneaded 10 min.\nB: 2 cups flour, 1 cup butter, ½ cup sugar, hardly mixed.",
+    "A chewy bread with big holes; B crumbly shortbread; net against fat": "A chewy bread with big holes.\nB crumbly shortbread.\nNet against fat.",
+    "A: muffins of 2 cups flour, 1 cup milk, 1 egg, ¼ cup oil, 1 tbsp baking powder, stirred 15 turns; B: the same batter, stirred 5 minutes": "A: muffins of 2 cups flour, 1 cup milk, 1 egg, ¼ cup oil, 1 tbsp baking powder, stirred 15 turns.\nB: the same batter, stirred 5 minutes.",
+    "A tender with a round top; B tough with tunnels; stirring builds the net": "A tender with a round top.\nB tough with tunnels.\nStirring builds the net.",
+    "A: 1 cup buttermilk and ½ tsp baking soda; B: 1 cup milk and ½ tsp baking soda": "A: 1 cup buttermilk and ½ tsp baking soda.\nB: 1 cup milk and ½ tsp baking soda.",
+    "A light; B flat, a little soapy; soda needs something sour": "A light.\nB flat, a little soapy.\nSoda needs something sour.",
+    "A: sponge with 4 beaten eggs, no baking powder; B: the same eggs, not beaten": "A: sponge with 4 beaten eggs, no baking powder.\nB: the same eggs, not beaten.",
+    "A high and airy; B flat and rubbery; beaten egg carries air": "A high and airy.\nB flat and rubbery.\nBeaten egg carries air."
+   }
+  },
+  "bake-day-plan": {
+   "title": "Bake day plan",
+   "materials": "Paper and a pencil",
+   "setup": "Here is the plan:\n{bake}",
+   "say": "Write the times backward from the end.\nUse two colors. The grown-up turns on the oven, puts in and takes out trays, cuts and stands at the pan. You measure, sift, mix, shape and call the time.\nWrite the question to ask: who is allergic to wheat, egg, milk or nuts?\nCompare with this answer:\n{key}\nWhat will you do while it cools?",
+   "watch": [
+    {
+     "see": "If your color is beside the oven door:",
+     "means": "Hot metal and steam burn at once.",
+     "next": "Give that step to the grown-up."
+    },
+    {
+     "see": "If the oven has no line of its own:",
+     "means": "It needs 10 to 15 minutes to get hot.",
+     "next": "Add it."
+    },
+    {
+     "see": "If you planned to taste the batter:",
+     "means": "Raw flour and egg can carry germs.",
+     "next": "Write: taste when it has cooled."
+    },
+    {
+     "see": "If you thought of allergies before the shopping:",
+     "means": "Nobody is left out.",
+     "next": "Write the swap beside the thing."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "12 corn muffins with a neighbor, ready at 4:00; mix 10 min, bake 20 min, cool 10 min; oven heats 15 min": "12 corn muffins with a neighbor, ready at 4:00.\nMix 10 min, bake 20 min, cool 10 min.\nOven heats 15 min.",
+    "oven on at 3:15; mix from 3:20; in at 3:30; out at 3:50": "Oven on at 3:15.\nMix from 3:20.\nIn at 3:30.\nOut at 3:50.",
+    "flatbreads for 6 with Grandfather, ready at 6:30; mix 10 min, rest 30 min, pan 20 min": "Flatbreads for 6 with Grandfather, ready at 6:30.\nMix 10 min, rest 30 min, pan 20 min.",
+    "mix at 5:30; rest from 5:40; pan from 6:10": "Mix at 5:30.\nRest from 5:40.\nPan from 6:10.",
+    "an apple crumble with an aunt, ready at 7:00; cut and mix 20 min, bake 40 min, cool 15 min; oven heats 15 min": "An apple crumble with an aunt, ready at 7:00.\nCut and mix 20 min, bake 40 min, cool 15 min.\nOven heats 15 min.",
+    "start at 5:45; oven on at 5:50; in at 6:05; out at 6:45": "Start at 5:45.\nOven on at 5:50.\nIn at 6:05.\nOut at 6:45."
+   }
+  }
+ },
+ "lines": {
+  "who": "What is it mostly there for in this one? Tap one. Then tap the check mark.",
+  "who.g": "Gas bubbles grow in the heat and lift the dough.",
+  "who.n": "Its net or its set egg keeps the bubbles in place.",
+  "who.t": "Fat and sugar get in the way of the net and hold water.",
+  "who.b": "The bread or cake would stand without it.",
+  "who.w1": "It makes a gel that holds the gas as gluten would.",
+  "who.w2": "Almonds have no gluten; the egg holds it up.",
+  "who.w3": "Taste and color; the egg and flour hold them up.",
+  "cak.i1": "Why did they sink? Tap one. Then tap the check mark.",
+  "cak.i1.why": "Too much gas breaks the walls before they set.",
+  "cak.i2": "What was the oven? Tap one. Then tap the check mark.",
+  "cak.i2.why": "The crust was done long before heat reached the middle.",
+  "cak.i3": "Which change is best? Tap one. Then tap the check mark.",
+  "cak.i3.why": "Cold fat melts later, so the edge sets first.",
+  "cak.i4": "What happened? Tap one. Then tap the check mark.",
+  "cak.i4.why": "Look through the window until the last few minutes.",
+  "cak.i5": "What is likely? Tap one. Then tap the check mark.",
+  "cak.i5.why": "Yeast is alive; in warm water with sugar it should foam in about 10 minutes.",
+  "cak.i6": "What is the change? Tap one. Then tap the check mark.",
+  "cak.i6.why": "Stirring builds a net of gluten; bread wants it, muffins do not.",
+  "cak.i7": "What does it need? Tap one. Then tap the check mark.",
+  "cak.i7.why": "The net grows by kneading, and by time as well.",
+  "cak.i8": "What follows? Tap one. Then tap the check mark.",
+  "cak.i8.why": "Flour packs together; cups of it differ.",
+  "cak.i9": "How much flour is too much? Tap one. Then tap the check mark.",
+  "cak.i9.why": "2 × ¾ = 1½ ounces more than the writer used.",
+  "cak.i10": "How much sugar? Tap one. Then tap the check mark.",
+  "cak.i10.why": "36 ÷ 24 = 1½, and 1½ × ¾ = 1⅛.",
+  "cak.i11": "What is missing? Tap one. Then tap the check mark.",
+  "cak.i11.why": "Soda gives gas only with an acid: buttermilk, yogurt, lemon, vinegar.",
+  "cak.i12": "What will you notice? Tap one. Then tap the check mark.",
+  "cak.i12.why": "Salt gives taste and slows the yeast.",
+  "cak.i13": "What does a double amount do? Tap one. Then tap the check mark.",
+  "cak.i13.why": "Slow dough has more taste.",
+  "cak.i14": "What may happen? Tap one. Then tap the check mark.",
+  "cak.i14.why": "The net gets tired and lets the gas go.",
+  "cak.i15": "What is the trouble? Tap one. Then tap the check mark.",
+  "cak.i15.why": "Both can carry germs; doughs sold for eating raw say so on the label.",
+  "cak.i16": "Is it? Tap one. Then tap the check mark.",
+  "cak.i16.why": "Heat in the oven makes it safe.",
+  "cak.i17": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "cak.i17.why": "With a few dry crumbs on the pick it is done.",
+  "cak.i18": "Why not turn it out at once? Tap one. Then tap the check mark.",
+  "cak.i18.why": "A grown-up turns it out when it holds together; the pan is still hot.",
+  "cak.i19": "What helps? Tap one. Then tap the check mark.",
+  "cak.i19.why": "A grown-up swaps them; or one tray after the other.",
+  "cak.i20": "What lifts it? Tap one. Then tap the check mark.",
+  "cak.i20.why": "In a very hot pan the water turns to steam between two skins.",
+  "cak.i21": "What do you do with the dough? Tap one. Then tap the check mark.",
+  "cak.i21.why": "Little water and much fat: hardly any net.",
+  "cak.i22": "What was missing? Tap one. Then tap the check mark.",
+  "cak.i22.why": "Psyllium or egg can do it; kneading builds no net without gluten.",
+  "cak.i23": "How much water? Tap one. Then tap the check mark.",
+  "cak.i23.why": "Both numbers are halved.",
+  "cak.i24": "What does the baker do? Tap one. Then tap the check mark.",
+  "cak.i24.why": "Ovens differ; the cake shows when it is done.",
+  "cak.i25": "How many grams is that? Tap one. Then tap the check mark.",
+  "cak.i25.why": "240 ÷ 2 = 120 for one cup, and 3 × 120 = 360.",
+  "cak.i26": "What does the baker do? Tap one. Then tap the check mark.",
+  "cak.i26.why": "Yeast works slowly when it is cool. The size of the dough counts, not the clock.",
+  "cak.i27": "What now? Tap one. Then tap the check mark.",
+  "cak.i27.why": "The lumps take up water in the oven. More stirring would make the muffins tough.",
+  "cak.i28": "Which one can raise it alone? Tap one. Then tap the check mark.",
+  "cak.i28.why": "Baking powder holds soda and a dry acid. Water and heat wake them.",
+  "cak.i29": "Which change helps? Tap one. Then tap the check mark.",
+  "cak.i29.why": "Cold bits of fat keep the layers apart. Kneading builds a tough net.",
+  "cak.i30": "What comes after it? Tap one. Then tap the check mark.",
+  "cak.i30.why": "Raw flour can carry germs, so it is cleaned up like any raw food."
+ }
+}

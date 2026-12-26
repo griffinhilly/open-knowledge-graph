@@ -41,6 +41,10 @@
   "starts-at-the-end": {
    "means": "Your child may be reading from the answer back.",
    "next": "Ask, \"With which digits of the number do we begin?\""
+  },
+  "mixes-up-the-places": {
+   "means": "Your child may have mixed up the names of the places.",
+   "next": "Ask, \"How many digits does the number have? What is the first place called?\""
   }
  },
  "tasks": {

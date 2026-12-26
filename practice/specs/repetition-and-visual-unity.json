@@ -1,0 +1,972 @@
+{
+ "topic": "repetition-and-visual-unity",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: a set is held together by a rule: some features are fixed, some are free; repetition tells people what belongs together",
+  "fixed": "fixed: must come back in each piece; free: may change",
+  "signal": "what comes back works as a sign: people take pieces with the same mark for one family",
+  "stray": "a piece that breaks a fixed feature looks like a stranger or gets another meaning",
+  "false": "the same mark on things that do not belong together misleads",
+  "learned": "what a mark means has to be learned: the look tells “same family”, not which family"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "applies a rule with fixed and free features"
+  },
+  "signal": {
+   "claim": "explain",
+   "does": "says what a repeated mark tells people, and what it does not"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "writes a rule for a set so clear that others can add a piece"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds the rule of a real set and its strays"
+  }
+ },
+ "errors": {
+  "breaks-a-fixed-feature": {
+   "looks": "chooses a piece that breaks a fixed feature",
+   "suggests": "may check only the first condition",
+   "next": "tick each condition for each piece"
+  },
+  "forbids-what-is-free": {
+   "looks": "rejects a piece because a free feature differs",
+   "suggests": "may want all pieces equal",
+   "next": "free means: this may change"
+  },
+  "reads-too-much": {
+   "looks": "reads more from the mark than it says",
+   "suggests": "known marks make us guess",
+   "next": "it says: same family. What else do you really know?"
+  },
+  "reads-too-little": {
+   "looks": "overlooks that the mark ties the things together",
+   "suggests": "may look at each thing by itself",
+   "next": "what comes back, and where does it not?"
+  },
+  "trusts-the-mark-blindly": {
+   "looks": "relies on the mark although it is used wrongly here",
+   "suggests": "marks usually work",
+   "next": "does the thing itself fit?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-piece-belongs",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Fixed: circles, no outline\nFree: tone, dots, size",
+      "a": "small dark circle, no outline, no dot",
+      "no": {
+       "large pale triangle, no outline, no dot": "breaks-a-fixed-feature",
+       "large dark circle, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Fixed: pale, two dots inside, small\nFree: shape, outline",
+      "a": "small pale circle, no outline, two dots inside",
+      "no": {
+       "small dark circle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Fixed: circles, no outline, one dot inside\nFree: tone, size",
+      "a": "large dark circle, no outline, one dot inside",
+      "no": {
+       "small pale circle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale square, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Fixed: circles, pale, two dots inside\nFree: outline, size",
+      "a": "large pale circle, thick outline, two dots inside",
+      "no": {
+       "large dark circle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "large pale circle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Fixed: dark, one dot inside, small\nFree: shape, outline",
+      "a": "small dark square, no outline, one dot inside",
+      "no": {
+       "small dark triangle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale circle, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Fixed: squares, thick outline, no dot\nFree: tone, size",
+      "a": "small pale square, thick outline, no dot",
+      "no": {
+       "small dark square, no outline, no dot": "breaks-a-fixed-feature",
+       "large pale square, thick outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Fixed: thick outline, large\nFree: shape, tone, dots",
+      "a": "large dark triangle, thick outline, no dot",
+      "no": {
+       "small dark circle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "large dark circle, no outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Fixed: pale, no dot, small\nFree: shape, outline",
+      "a": "small pale circle, thick outline, no dot",
+      "no": {
+       "small pale square, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "small dark triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fixed: circles, no dot, large\nFree: tone, outline",
+      "a": "large dark circle, thick outline, no dot",
+      "no": {
+       "small pale circle, thick outline, no dot": "breaks-a-fixed-feature",
+       "large dark triangle, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Fixed: triangles, one dot inside, large\nFree: tone, outline",
+      "a": "large pale triangle, thick outline, one dot inside",
+      "no": {
+       "large pale triangle, no outline, no dot": "breaks-a-fixed-feature",
+       "large pale square, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Fixed: dark, thick outline\nFree: shape, dots, size",
+      "a": "small dark square, thick outline, no dot",
+      "no": {
+       "small pale square, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small dark circle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Fixed: squares, thick outline, small\nFree: tone, dots",
+      "a": "small pale square, thick outline, two dots inside",
+      "no": {
+       "small pale square, no outline, no dot": "breaks-a-fixed-feature",
+       "small pale triangle, thick outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fixed: no dot, large\nFree: shape, tone, outline",
+      "a": "large pale circle, thick outline, no dot",
+      "no": {
+       "large dark triangle, no outline, one dot inside": "breaks-a-fixed-feature",
+       "small pale square, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Fixed: thick outline, large\nFree: shape, tone, dots",
+      "a": "large dark square, thick outline, one dot inside",
+      "no": {
+       "small dark triangle, thick outline, no dot": "breaks-a-fixed-feature",
+       "large pale circle, no outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Fixed: triangles, pale, large\nFree: outline, dots",
+      "a": "large pale triangle, no outline, no dot",
+      "no": {
+       "large dark triangle, thick outline, no dot": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Fixed: two dots inside, small\nFree: shape, tone, outline",
+      "a": "small pale circle, no outline, two dots inside",
+      "no": {
+       "large dark triangle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Fixed: circles, thick outline, small\nFree: tone, dots",
+      "a": "small dark circle, thick outline, one dot inside",
+      "no": {
+       "large pale circle, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale circle, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Fixed: dark, two dots inside\nFree: shape, outline, size",
+      "a": "small dark square, thick outline, two dots inside",
+      "no": {
+       "small pale square, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "large dark triangle, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Fixed: no outline, large\nFree: shape, tone, dots",
+      "a": "large dark square, no outline, no dot",
+      "no": {
+       "small pale circle, no outline, no dot": "breaks-a-fixed-feature",
+       "large pale circle, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fixed: pale, large\nFree: shape, outline, dots",
+      "a": "large pale circle, thick outline, no dot",
+      "no": {
+       "large dark triangle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Fixed: pale, no dot\nFree: shape, outline, size",
+      "a": "small pale square, no outline, no dot",
+      "no": {
+       "large pale circle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small dark circle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Fixed: circles, no outline, no dot\nFree: tone, size",
+      "a": "small pale circle, no outline, no dot",
+      "no": {
+       "small pale circle, thick outline, no dot": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Fixed: no outline, one dot inside, small\nFree: shape, tone",
+      "a": "small pale square, no outline, one dot inside",
+      "no": {
+       "small dark circle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale square, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Fixed: pale, no dot, small\nFree: shape, outline",
+      "a": "small pale square, thick outline, no dot",
+      "no": {
+       "small dark square, thick outline, no dot": "breaks-a-fixed-feature",
+       "large pale triangle, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Fixed: squares, dark\nFree: outline, dots, size",
+      "a": "small dark square, thick outline, two dots inside",
+      "no": {
+       "large dark circle, no outline, no dot": "breaks-a-fixed-feature",
+       "small pale square, no outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Fixed: squares, two dots inside\nFree: tone, outline, size",
+      "a": "large dark square, no outline, two dots inside",
+      "no": {
+       "small dark triangle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale square, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Fixed: dark, no outline\nFree: shape, dots, size",
+      "a": "large dark square, no outline, no dot",
+      "no": {
+       "small dark circle, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "small pale triangle, no outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Fixed: dark, one dot inside\nFree: shape, outline, size",
+      "a": "large dark square, thick outline, one dot inside",
+      "no": {
+       "small pale square, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "large dark triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Fixed: no outline, two dots inside\nFree: shape, tone, size",
+      "a": "large pale square, no outline, two dots inside",
+      "no": {
+       "large pale circle, no outline, one dot inside": "breaks-a-fixed-feature",
+       "small dark square, thick outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Fixed: thick outline, one dot inside, large\nFree: shape, tone",
+      "a": "large pale circle, thick outline, one dot inside",
+      "no": {
+       "large dark triangle, no outline, one dot inside": "breaks-a-fixed-feature",
+       "small pale circle, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Fixed: dark, one dot inside, large\nFree: shape, outline",
+      "a": "large dark triangle, thick outline, one dot inside",
+      "no": {
+       "large pale square, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "large dark square, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Fixed: thick outline, no dot, large\nFree: shape, tone",
+      "a": "large pale circle, thick outline, no dot",
+      "no": {
+       "large pale circle, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "large pale circle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Fixed: dark, two dots inside, small\nFree: shape, outline",
+      "a": "small dark square, thick outline, two dots inside",
+      "no": {
+       "small dark circle, thick outline, no dot": "breaks-a-fixed-feature",
+       "large dark circle, no outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Fixed: squares, no outline, small\nFree: tone, dots",
+      "a": "small pale square, no outline, two dots inside",
+      "no": {
+       "large dark square, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small dark circle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Fixed: squares, dark\nFree: outline, dots, size",
+      "a": "large dark square, no outline, one dot inside",
+      "no": {
+       "large pale square, thick outline, two dots inside": "breaks-a-fixed-feature",
+       "small dark triangle, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Fixed: circles, pale\nFree: outline, dots, size",
+      "a": "small pale circle, thick outline, no dot",
+      "no": {
+       "small dark circle, no outline, one dot inside": "breaks-a-fixed-feature",
+       "small pale square, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Fixed: triangles, no dot\nFree: tone, outline, size",
+      "a": "large pale triangle, no outline, no dot",
+      "no": {
+       "small dark triangle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small pale square, thick outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Fixed: no outline, one dot inside, small\nFree: shape, tone",
+      "a": "small pale circle, no outline, one dot inside",
+      "no": {
+       "small pale circle, no outline, two dots inside": "breaks-a-fixed-feature",
+       "small dark square, thick outline, one dot inside": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Fixed: squares, no dot, large\nFree: tone, outline",
+      "a": "large pale square, thick outline, no dot",
+      "no": {
+       "large pale square, thick outline, one dot inside": "breaks-a-fixed-feature",
+       "large dark triangle, no outline, no dot": "breaks-a-fixed-feature"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Fixed: circles, dark, no outline\nFree: dots, size",
+      "a": "large dark circle, no outline, no dot",
+      "no": {
+       "large pale circle, no outline, no dot": "breaks-a-fixed-feature",
+       "large dark triangle, no outline, two dots inside": "breaks-a-fixed-feature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-mark-tell",
+   "can": "signal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "signal",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a station all signs to the way out are green. One green sign leads to the bicycles.",
+      "a": "People will follow it to look for the way out",
+      "no": {
+       "People will see at once that it is different": "reads-too-little",
+       "People will think that the bicycles there are green": "reads-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Four boxes on a shelf have a red corner, five have none.",
+      "a": "The four seem to belong together",
+      "no": {
+       "The four boxes hold one and the same thing": "reads-too-much",
+       "The corners say nothing at all": "reads-too-little"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A made-up bakery prints one blue wheat ear on bags, van and window.",
+      "a": "Bag, van and window look like one shop",
+      "no": {
+       "The bread must be very good": "reads-too-much",
+       "The van must belong to some other shop in town": "reads-too-little"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On a map all rivers are blue, and one road is drawn in the same blue.",
+      "a": "Some will take the road for a river",
+      "no": {
+       "This road must lie under water": "trusts-the-mark-blindly",
+       "The color makes no difference": "reads-too-little"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In a deck of cards each seven has seven signs in the middle, whether hearts or clubs.",
+      "a": "You can tell its number from the signs",
+      "no": {
+       "All the sevens are the best cards": "reads-too-much",
+       "You need to know who printed it": "reads-too-little"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Every chapter of a book begins with a large letter in a box. In chapter 5 it is missing.",
+      "a": "Readers may miss that a chapter begins",
+      "no": {
+       "Chapter 5 is less important than the others": "reads-too-much",
+       "Nobody uses such letters": "reads-too-little"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two teams play. Team one wears yellow. Two players of team two have yellow shoes.",
+      "a": "The shirts still show who belongs where",
+      "no": {
+       "The two players have changed over to team one": "trusts-the-mark-blindly",
+       "Colors never help in a game": "reads-too-little"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A quilt repeats one small house in 40 blocks. In the last block the house has no door.",
+      "a": "You notice the change, but not its reason",
+      "no": {
+       "The maker ran out of cloth": "reads-too-much",
+       "All of the houses differ": "reads-too-little"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a workbook a pencil sign stands before each writing task.",
+      "a": "After a few pages the sign says “write”",
+      "no": {
+       "The sign says what to write": "reads-too-much",
+       "The sign only fills the space": "reads-too-little"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A visitor who has never seen the workbook opens it in the middle.",
+      "a": "They may have to guess the sign",
+      "no": {
+       "The sign explains itself to all": "reads-too-much",
+       "The sign cannot be learned": "reads-too-little"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Every page of a website has its menu on top. On one page it is at the bottom.",
+      "a": "Visitors will look for it on top",
+      "no": {
+       "Visitors will think that it looks prettier there": "reads-too-much",
+       "Visitors do not remember pages": "reads-too-little"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Jars with a black lid hold salt, jars with a white lid sugar. Somebody swaps two lids.",
+      "a": "The lids now give false news",
+      "no": {
+       "The salt has turned into sugar": "trusts-the-mark-blindly",
+       "The lids never helped anybody": "reads-too-little"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A weaver’s cloths all have one thin green line near the edge.",
+      "a": "The line can help to know the cloths",
+      "no": {
+       "The line shows that they are old": "reads-too-much",
+       "The line must be a mistake": "reads-too-little"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three stalls sell under one striped roof pattern. A fourth copies the pattern.",
+      "a": "Buyers may take the fourth for a sister",
+      "no": {
+       "The fourth must be the best": "reads-too-much",
+       "The pattern belongs to nobody": "reads-too-little"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In your notes you underline new words in red. Today you also underlined jokes in red.",
+      "a": "Red no longer marks new words only",
+      "no": {
+       "The jokes are now words to learn": "trusts-the-mark-blindly",
+       "Red ink has lost its color": "reads-too-little"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A picture book shows the hero in a yellow hat on each page.",
+      "a": "You find the hero even in a crowd",
+      "no": {
+       "The hero is a cheerful person": "reads-too-much",
+       "The hat must be worth quite a lot of money": "reads-too-much"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Of nine tiles in a hall, eight show a bird that looks left, one a bird that looks right.",
+      "a": "The ninth stands out from the set",
+      "no": {
+       "The ninth tile shows the way out of the hall": "reads-too-much",
+       "All nine tiles are equal": "reads-too-little"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A hospital uses one letter shape, one arrow and one blue on all signs.",
+      "a": "Signs are easy to know as signs",
+      "no": {
+       "All of the signs say the same": "trusts-the-mark-blindly",
+       "The blue shows that people are ill": "reads-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Posters for ten lakes: same frame, same letters, each lake in another color.",
+      "a": "It is one series about ten places",
+      "no": {
+       "It is one lake at ten hours": "reads-too-much",
+       "It is ten posters that hang there by chance": "reads-too-little"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The same poster series gets an eleventh sheet with another frame and other letters, but about a lake.",
+      "a": "By its look it is a stranger",
+      "no": {
+       "By its look it is the leader": "reads-too-much",
+       "Its look fits, since it shows a lake": "trusts-the-mark-blindly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a set of road signs a red ring always means that something is not allowed. A shop paints a red ring as its logo.",
+      "a": "It may be mistaken for a ban",
+      "no": {
+       "The shop is not allowed to sell": "trusts-the-mark-blindly",
+       "Rings mean nothing outside roads": "reads-too-little"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A class sews one flag each; all use the same three cloths, nobody the same design.",
+      "a": "The cloths make them one family",
+      "no": {
+       "The designs were copied": "reads-too-much",
+       "Different designs cannot be a set": "reads-too-little"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One page repeats a tiny star 200 times, all over and for no reason.",
+      "a": "The star stops marking anything",
+      "no": {
+       "Each of the stars marks a key word": "trusts-the-mark-blindly",
+       "The page has two hundred topics": "reads-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Every bus of line 5 is orange, all other buses are gray. Today a gray bus shows “5”.",
+      "a": "The number counts more than the color",
+      "no": {
+       "The gray bus has the wrong number": "trusts-the-mark-blindly",
+       "There is no line 5 today": "trusts-the-mark-blindly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a cookbook a small flame marks dishes that are served warm. One cold salad also has the flame.",
+      "a": "Readers may expect a warm salad",
+      "no": {
+       "The salad must be the best dish of all": "reads-too-much",
+       "The flame has no use in a cookbook": "reads-too-little"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a school the doors to the yard are yellow, and all others are white.",
+      "a": "Yellow means yard here",
+      "no": {
+       "Yellow doors are newer than white ones": "reads-too-much",
+       "The color of a door tells nothing here": "reads-too-little"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Ten songs of one album have covers with the same moon, each in another phase.",
+      "a": "The moon ties them, the phase sets them apart",
+      "no": {
+       "All ten songs are about the night": "reads-too-much",
+       "The ten covers have nothing in common": "reads-too-little"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cook ties a knot around each jar with nuts. Today the knot is on a jar of jam.",
+      "a": "The knot may mislead here",
+      "no": {
+       "There must be nuts in this jam jar": "trusts-the-mark-blindly",
+       "A knot can never mean anything at all": "reads-too-little"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Five letters from one office carry the same gray stripe. A sixth has the stripe and a strange address.",
+      "a": "The stripe alone does not prove where it comes from",
+      "no": {
+       "The sixth letter must be from the office": "trusts-the-mark-blindly",
+       "Stripes never belong to an office": "reads-too-little"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In a game every trap so far had a cracked tile in front of it. You see a cracked tile.",
+      "a": "Expect a trap behind it",
+      "no": {
+       "The maker of the game was careless": "reads-too-much",
+       "Cracked tiles are only decoration here": "reads-too-little"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-others-can-follow",
+   "can": "sheet",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "bookmarks for a library",
+      "f": "which edge, which corner, which kind of line?"
+     },
+     {
+      "s": "labels for jars in a shared kitchen",
+      "f": "where is the name, what frame, what sign for “hot”?"
+     },
+     {
+      "s": "badges for five groups at a camp",
+      "f": "what is on every badge, what tells the groups apart?"
+     },
+     {
+      "s": "cards for a memory game about birds",
+      "f": "same back, same frame, what may change on the front?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the set: {s}",
+   "ask": "draw two pieces that belong together | write the rule: FIXED: two or three features; FREE: at least two; think of {f} | add one line: never ... | give only the rule, without the drawings, to somebody, or read it aloud; they make the third piece; alone: wait a day and make it from the rule only | does the new piece look like a member? if not, was it the piece or the rule? | mend the rule: change one word | without sight: do it with sounds: a fixed beginning, a free end",
+   "watch": [
+    {
+     "see": "the new piece surprises you, but breaks no rule",
+     "means": "the rule leaves something free that you wanted fixed",
+     "next": "add it to FIXED, or enjoy it"
+    },
+    {
+     "see": "the rule fixes everything",
+     "means": "then only copies are left",
+     "next": "set two features free"
+    },
+    {
+     "see": "the rule says “beautiful” or “fitting”",
+     "means": "nobody can check that",
+     "next": "use words for shape, place, number, thickness"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-rule-of-a-real-set",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "coins of one country"
+     },
+     {
+      "o": "the signs in one building or street"
+     },
+     {
+      "o": "the pages of one schoolbook"
+     },
+     {
+      "o": "a deck of cards, a board game, or a set of cups"
+     }
+    ]
+   },
+   "materials": "paper, pencil; look or feel, and do not take signs or things that are not yours",
+   "setup": "the set: {o}",
+   "ask": "look at five pieces | make three lists: always the same; changes with a meaning; changes without a meaning | write the rule in two sentences | search for a stray: one piece that breaks it | is the stray older, a mistake, or meant? what would you need to know? | invent one more piece that would fit | tell somebody the rule and let them check it on a sixth piece",
+   "watch": [
+    {
+     "see": "the list “always the same” is empty",
+     "means": "you may be looking at details only",
+     "next": "step back: size, material, place of the text"
+    },
+    {
+     "see": "one of five breaks your rule",
+     "means": "your rule may be too narrow",
+     "next": "write “four of five”, then look at more pieces"
+    },
+    {
+     "see": "you know the reason for the stray at once",
+     "means": "it may be a guess",
+     "next": "write how somebody could check it"
+    }
+   ],
+   "safety": "stay where you may stand safely when you look at signs; no roadway"
+  }
+ ],
+ "left_out": {
+  "four ties": "unity-harmony-and-consistency",
+  "theme and its limits": "unity-and-variety-complementary-balance",
+  "brand names": "no real firms; made-up ones",
+  "merge": "with unity-and-variety-complementary-balance: what stays and what changes, then the rule"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://en.wikipedia.org/wiki/Kuba_textiles"
+ ],
+ "lines": {
+  "rule.i1": "A set has this rule. Which piece belongs to it?",
+  "rule.i1.why": "It keeps all that is fixed. One of the others breaks the rule for shape, the other the rule for outline.",
+  "rule.i2": "A set has this rule. Which piece belongs to it?",
+  "rule.i2.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for dots.",
+  "rule.i3": "A set has this rule. Which piece belongs to it?",
+  "rule.i3.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for shape.",
+  "rule.i4": "A set has this rule. Which piece belongs to it?",
+  "rule.i4.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for dots.",
+  "rule.i5": "A set has this rule. Which piece belongs to it?",
+  "rule.i5.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for tone.",
+  "rule.i6": "A set has this rule. Which piece belongs to it?",
+  "rule.i6.why": "It keeps all that is fixed. One of the others breaks the rule for outline, the other the rule for dots.",
+  "rule.i7": "A set has this rule. Which piece belongs to it?",
+  "rule.i7.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for outline.",
+  "rule.i8": "A set has this rule. Which piece belongs to it?",
+  "rule.i8.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for tone.",
+  "rule.i9": "A set has this rule. Which piece belongs to it?",
+  "rule.i9.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for shape.",
+  "rule.i10": "A set has this rule. Which piece belongs to it?",
+  "rule.i10.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for shape.",
+  "rule.i11": "A set has this rule. Which piece belongs to it?",
+  "rule.i11.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for outline.",
+  "rule.i12": "A set has this rule. Which piece belongs to it?",
+  "rule.i12.why": "It keeps all that is fixed. One of the others breaks the rule for outline, the other the rule for shape.",
+  "rule.i13": "A set has this rule. Which piece belongs to it?",
+  "rule.i13.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for size.",
+  "rule.i14": "A set has this rule. Which piece belongs to it?",
+  "rule.i14.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for outline.",
+  "rule.i15": "A set has this rule. Which piece belongs to it?",
+  "rule.i15.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for size.",
+  "rule.i16": "A set has this rule. Which piece belongs to it?",
+  "rule.i16.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for dots.",
+  "rule.i17": "A set has this rule. Which piece belongs to it?",
+  "rule.i17.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for outline.",
+  "rule.i18": "A set has this rule. Which piece belongs to it?",
+  "rule.i18.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for dots.",
+  "rule.i19": "A set has this rule. Which piece belongs to it?",
+  "rule.i19.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for outline.",
+  "rule.i20": "A set has this rule. Which piece belongs to it?",
+  "rule.i20.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for size.",
+  "rule.i21": "A set has this rule. Which piece belongs to it?",
+  "rule.i21.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for tone.",
+  "rule.i22": "A set has this rule. Which piece belongs to it?",
+  "rule.i22.why": "It keeps all that is fixed. One of the others breaks the rule for outline, the other the rule for shape.",
+  "rule.i23": "A set has this rule. Which piece belongs to it?",
+  "rule.i23.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for outline.",
+  "rule.i24": "A set has this rule. Which piece belongs to it?",
+  "rule.i24.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for size.",
+  "rule.i25": "A set has this rule. Which piece belongs to it?",
+  "rule.i25.why": "It keeps all that is fixed. One of the others breaks the rule for shape, the other the rule for tone.",
+  "rule.i26": "A set has this rule. Which piece belongs to it?",
+  "rule.i26.why": "It keeps all that is fixed. One of the others breaks the rule for shape, the other the rule for dots.",
+  "rule.i27": "A set has this rule. Which piece belongs to it?",
+  "rule.i27.why": "It keeps all that is fixed. One of the others breaks the rule for outline, the other the rule for tone.",
+  "rule.i28": "A set has this rule. Which piece belongs to it?",
+  "rule.i28.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for dots.",
+  "rule.i29": "A set has this rule. Which piece belongs to it?",
+  "rule.i29.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for outline.",
+  "rule.i30": "A set has this rule. Which piece belongs to it?",
+  "rule.i30.why": "It keeps all that is fixed. One of the others breaks the rule for outline, the other the rule for size.",
+  "rule.i31": "A set has this rule. Which piece belongs to it?",
+  "rule.i31.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for dots.",
+  "rule.i32": "A set has this rule. Which piece belongs to it?",
+  "rule.i32.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for outline.",
+  "rule.i33": "A set has this rule. Which piece belongs to it?",
+  "rule.i33.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for size.",
+  "rule.i34": "A set has this rule. Which piece belongs to it?",
+  "rule.i34.why": "It keeps all that is fixed. One of the others breaks the rule for size, the other the rule for shape.",
+  "rule.i35": "A set has this rule. Which piece belongs to it?",
+  "rule.i35.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for shape.",
+  "rule.i36": "A set has this rule. Which piece belongs to it?",
+  "rule.i36.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for shape.",
+  "rule.i37": "A set has this rule. Which piece belongs to it?",
+  "rule.i37.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for shape.",
+  "rule.i38": "A set has this rule. Which piece belongs to it?",
+  "rule.i38.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for outline.",
+  "rule.i39": "A set has this rule. Which piece belongs to it?",
+  "rule.i39.why": "It keeps all that is fixed. One of the others breaks the rule for dots, the other the rule for shape.",
+  "rule.i40": "A set has this rule. Which piece belongs to it?",
+  "rule.i40.why": "It keeps all that is fixed. One of the others breaks the rule for tone, the other the rule for shape.",
+  "signal.i1": "What does the repetition tell people here?",
+  "signal.i1.why": "The color has come to mean “way out”. Used for something else, it misleads.",
+  "signal.i2": "What does the repetition tell people here?",
+  "signal.i2.why": "The mark says “same group”. What is in the boxes, you do not know yet.",
+  "signal.i3": "What does the repetition tell people here?",
+  "signal.i3.why": "Repetition makes it easy to know the shop again. It says nothing about the bread.",
+  "signal.i4": "What does the repetition tell people here?",
+  "signal.i4.why": "The same mark for two kinds of things breaks the rule of the map.",
+  "signal.i5": "What does the repetition tell people here?",
+  "signal.i5.why": "The rule holds for each card, so one look at the signs is enough.",
+  "signal.i6": "What does the repetition tell people here?",
+  "signal.i6.why": "A sign that always came back is expected again.",
+  "signal.i7": "What does the repetition tell people here?",
+  "signal.i7.why": "The fixed feature is the shirt. Shoes are free.",
+  "signal.i8": "What does the repetition tell people here?",
+  "signal.i8.why": "A strict repeat makes a change easy to find. Why it is there, only the maker could say.",
+  "signal.i9": "What does the repetition tell people here?",
+  "signal.i9.why": "Use has taught you what it stands for.",
+  "signal.i10": "What does the repetition tell people here?",
+  "signal.i10.why": "What a mark means has to be learned. A short key on page one helps.",
+  "signal.i11": "What does the repetition tell people here?",
+  "signal.i11.why": "What came back many times is looked for in the same place.",
+  "signal.i12": "What does the repetition tell people here?",
+  "signal.i12.why": "The rule was good as long as it was kept. Check what is inside.",
+  "signal.i13": "What does the repetition tell people here?",
+  "signal.i13.why": "It comes back each time, so it can work like a signature.",
+  "signal.i14": "What does the repetition tell people here?",
+  "signal.i14.why": "A look can be copied. The likeness suggests a tie that is not there.",
+  "signal.i15": "What does the repetition tell people here?",
+  "signal.i15.why": "One mark for two things is a weaker mark.",
+  "signal.i16": "What does the repetition tell people here?",
+  "signal.i16.why": "The hat comes back, so it works as a name tag. A character trait is a guess.",
+  "signal.i17": "What does the repetition tell people here?",
+  "signal.i17.why": "It breaks the direction. Whether that is a hint or an accident is open.",
+  "signal.i18": "What does the repetition tell people here?",
+  "signal.i18.why": "Fixed look, free text: that is a rule for a set.",
+  "signal.i19": "What does the repetition tell people here?",
+  "signal.i19.why": "What is fixed says “series”, what is free says “another place”.",
+  "signal.i20": "What does the repetition tell people here?",
+  "signal.i20.why": "The topic fits, but the fixed features are gone.",
+  "signal.i21": "What does the repetition tell people here?",
+  "signal.i21.why": "People bring what they have learned with them.",
+  "signal.i22": "What does the repetition tell people here?",
+  "signal.i22.why": "Fixed: the cloths. Free: the design.",
+  "signal.i23": "What does the repetition tell people here?",
+  "signal.i23.why": "A mark works by being here and not there.",
+  "signal.i24": "What does the repetition tell people here?",
+  "signal.i24.why": "The color is a help. The number is what the bus really says.",
+  "signal.i25": "What does the repetition tell people here?",
+  "signal.i25.why": "The flame has come to mean “warm”. Readers carry that meaning to the salad.",
+  "signal.i26": "What does the repetition tell people here?",
+  "signal.i26.why": "The color comes back on just these doors, so it works as a sign for the yard.",
+  "signal.i27": "What does the repetition tell people here?",
+  "signal.i27.why": "Fixed: the moon. Free: its phase.",
+  "signal.i28": "What does the repetition tell people here?",
+  "signal.i28.why": "The mark is only as good as the hand that ties it. Look at the label too.",
+  "signal.i29": "What does the repetition tell people here?",
+  "signal.i29.why": "A stripe is easy to copy. Other signs, such as the address, have to fit as well.",
+  "signal.i30": "What does the repetition tell people here?",
+  "signal.i30.why": "The game has taught you the sign. It may fool you once, but the guess is a good one."
+ }
+}

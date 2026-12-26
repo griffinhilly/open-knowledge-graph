@@ -1,0 +1,861 @@
+{
+ "topic": "myth-function-cosmological",
+ "learner": "self",
+ "jobs": {
+  "which-question": "recognize the three kinds of work",
+  "where-would-you-check": "what evidence a claim needs; the claim that cannot be checked",
+  "three-readings-of-one": "apply all three to one short story",
+  "who-gains": "argue; a story as a charter"
+ },
+ "understand": {
+  "three": "you can ask three questions of a myth: what does it say about the world? what does it say about how people should live together? what does it do for the person who hears it?",
+  "names": "scholars call these the cosmological, the social and the psychological function; “function” means the work a story does",
+  "one-many": "one story can do several kinds of work, and different people may use it for different ones",
+  "check": "each claim about a function needs its own evidence: the text, the life of the people who tell it, or the listeners themselves",
+  "people": "Bronislaw Malinowski called myth a charter, a paper that gives rights; Joseph Campbell spoke of four functions; both are theories",
+  "care": "“the myth exists in order to” is hard to prove; “it was used to” can be shown"
+ },
+ "can": {
+  "lens": {
+   "claim": "recognize",
+   "does": "tells which kind of work of a story a speaker is talking about"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "says where the evidence for a claim about a myth would have to be found"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "asks three questions of one short story and backs each answer"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "looks at a story as a charter and lets the other side answer"
+  }
+ },
+ "errors": {
+  "picks-lens-w": {
+   "looks": "thinks it is about the world",
+   "suggests": "ask whether people’s rules or feelings are the point",
+   "next": "look for sky, earth, death, animals, seasons"
+  },
+  "picks-lens-s": {
+   "looks": "thinks it is about living together",
+   "suggests": "look for a rule, a right or a group",
+   "next": "ask who may do what because of the story"
+  },
+  "picks-lens-i": {
+   "looks": "thinks it is about the inner life",
+   "suggests": "look for one single listener and what changes in him",
+   "next": "ask who feels something here"
+  },
+  "picks-check-t": {
+   "looks": "thinks the text would be enough",
+   "suggests": "ask whether the claim is about words or about people",
+   "next": "imagine you had only the book: could you decide?"
+  },
+  "picks-check-p": {
+   "looks": "thinks one must look at the people’s life",
+   "suggests": "perhaps it stands in the text, or only a listener can say it",
+   "next": "ask: which court, feast or field would show it?"
+  },
+  "picks-check-l": {
+   "looks": "thinks one must ask the listeners",
+   "suggests": "ask whether it is about a feeling",
+   "next": "if one could film it at a feast, it is not a feeling"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-question",
+   "can": "lens",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lens",
+    "groups": {
+     "w": "what the world is like",
+     "s": "how people live together",
+     "i": "what happens inside a person"
+    },
+    "items": [
+     {
+      "t": "“It tells why the sea is salty.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“In this story the sky once lay so low that people bumped their heads.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“First there was water, then a hill, then light: that is the order in which it tells it.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“It says what holds up the earth: four bulls.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Because of the quarrel of the two sisters, day and night never meet.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The story draws a map: above the gods, in the middle we, below the dead.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“It answers why there is anything at all and not nothing.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“According to it winter comes each year when the giant breathes out.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“From this story you learn why snakes have no legs and people must die.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“It says that time runs in a circle and not in a line.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“There was a first tree, and all the plants we eat are its children.”",
+      "g": "w",
+      "e": {
+       "s": "picks-lens-s",
+       "i": "picks-lens-i"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Our clan may fish here, for our foremother found the bay.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“With this story they explained why only the king may wear blue.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Whoever tells it at the feast says with it: we belong together.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“In Rome the emperor’s family traced itself back to the goddess Venus.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“It says how a guest must be treated, and that a god may stand before the door.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“When the two villages quarrel, both refer to the brothers in the myth.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The first weaver was a woman. Since then the men may not touch the loom.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“She who broke her oath in the story became a stone. So they swear beside this stone.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“The founders shared the last bread. For this reason nobody eats alone on that day.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“It tells the young ones who sits where, and why the old people speak first.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“The rebels had their own version: in theirs the slaves are the children of the sun.”",
+      "g": "s",
+      "e": {
+       "w": "picks-lens-w",
+       "i": "picks-lens-i"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“When I am afraid of the dark, I think of the girl who walked through it.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“After Grandfather’s funeral she wanted to hear only this story, again and again.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“He says that in the monster he recognized his own temper.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“It gave me words for something I did not know how to say.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“For a boy who is just leaving home it feels different from the way it feels to his little brother.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“I was angry with the hero for a week. Then I saw why.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“In the story one may hate one’s sister and still save her. That did me good.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The nurse tells it before an operation, because the children breathe more calmly then.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“He had been ashamed of his limp until he heard of the god who limps and forges.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“At fifteen I read it as a story about freedom, at fifty as one about farewell.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“She dreams of the dragon less since she has drawn it.”",
+      "g": "i",
+      "e": {
+       "w": "picks-lens-w",
+       "s": "picks-lens-s"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-would-you-check",
+   "can": "proof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "check",
+    "groups": {
+     "t": "in the text of the story",
+     "p": "in the life of the people who told it",
+     "l": "with the listeners themselves"
+    },
+    "items": [
+     {
+      "t": "“In the story the moon is older than the sun.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The goddess speaks only three sentences.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Nobody asks the farmer’s wife what she wants.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The fire is stolen twice.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The hero lies before he is lied to.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The word ‘guest’ comes up in every scene.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The oldest version has no monster.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The dead king is never given a name.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The river answers him in rhyme.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Of the four winds one is left out.”",
+      "g": "t",
+      "e": {
+       "p": "picks-check-p",
+       "l": "picks-check-l"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“It was read aloud when a new king was crowned.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“In court they swore by the hero’s name.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Only people from three families were allowed to tell it.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“They plowed the first field on the day of the story.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The tax for the temple was justified with this myth.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“After the lost war it was suddenly painted on every wall.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“The city had the twins on its coins.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Whoever broke the rule of the story had to leave the village.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Two towns fought over which of them had the hero’s grave.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Weavers closed their shops on the goddess’s day.”",
+      "g": "p",
+      "e": {
+       "t": "picks-check-t",
+       "l": "picks-check-l"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“It makes people less afraid of death.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Whoever hears it as a child never forgets the wolf.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“The end feels like a relief.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“Girls recognize themselves in the younger sister.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“It gives hope to somebody who is ill.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Today’s readers find the hero hard to like.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“It leaves you with a guilty conscience.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“Fathers find the end sadder than their sons do.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“The second time it seems shorter.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“You feel braver after the last line.”",
+      "g": "l",
+      "e": {
+       "t": "picks-check-t",
+       "p": "picks-check-p"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-readings-of-one",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Prometheus (Greece, Hesiod): the gods have hidden fire. Prometheus steals it in a hollow stalk and brings it to people. Zeus has him put in chains.",
+      "k": "world: why people have fire and gods do not share everything; living together: who may take what from those above; inner life: is it right to break a rule in order to help?"
+     },
+     {
+      "m": "Philemon and Baucis (Rome, Ovid): two gods knock as poor travelers at a thousand doors. Only an old couple lets them in. The village sinks into a lake; the hut becomes a temple.",
+      "k": "world: how the lake and the two trees came to be; living together: open the door to a guest; inner life: the wish not to be left alone"
+     },
+     {
+      "m": "A made-up people: Sister Rain and Brother Dust could not share the house. So their mother gave each of them half a year.",
+      "k": "world: rainy and dry season; living together: a quarrel is settled by taking turns; inner life: anger with a brother or a sister is allowed"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the story, in short: {m}",
+   "ask": "write what it says about the world | write what it says about living together | write what it could do for a listener | put behind each answer: “I see this in ...” | mark the answer for which you have the weakest evidence | compare: {k} | write one thing that none of the three questions catches",
+   "watch": [
+    {
+     "see": "you find only one of the three",
+     "means": "perhaps this one is the strongest here",
+     "next": "write why the others are weak; that is an answer"
+    },
+    {
+     "see": "you wrote “the story exists in order to”",
+     "means": "nobody can look into the head of the first teller",
+     "next": "write “it can be used to” or “it was used to”"
+    },
+    {
+     "see": "the third answer is about you",
+     "means": "that is allowed, and you need not share it",
+     "next": "write “a listener might”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-gains",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "In a made-up town they tell: “The first baker was a friend of the sun. That is why bakers pay no tax.”",
+      "o": "a shoemaker",
+      "h": "does the story say that the friendship is inherited?"
+     },
+     {
+      "c": "In a made-up valley they tell: “The river spoke to the people on the left bank first. That is why they get water first.”",
+      "o": "a girl from the right bank",
+      "h": "what else might the river have said?"
+     },
+     {
+      "c": "In a made-up school they tell: “The founder lost her hat in this yard. That is why only the oldest class may wear hats.”",
+      "o": "the smallest pupil",
+      "h": "who began to tell this, and when?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the story and the rule: {c}",
+   "ask": "write who gains by the rule and who loses | write the best speech for those who gain, 60 words | let {o} answer, 60 words | think about: {h} | change the story in one place so that another rule follows from it | write one sentence: does a good story make a good rule?",
+   "watch": [
+    {
+     "see": "you laugh at the story",
+     "means": "those who live by it do not",
+     "next": "write their speech so that they would nod"
+    },
+    {
+     "see": "the answer only says “that is not true”",
+     "means": "then nobody moves",
+     "next": "show that the rule does not follow even if the story is true"
+    },
+    {
+     "see": "your new version favors the others just as much",
+     "means": "a story can be turned round",
+     "next": "write who would tell each version, and why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Oedipus and Freud": "a father killed and a mother married; not for this page",
+  "what a myth is": "myth-definition-cultural-narrative",
+  "Jung’s reading": "myth-psychological-interpretation-jung",
+  "the claim that myth keeps women or lower ranks down in a certain living religion": "a matter for its members and for history; here only made-up peoples and ancient Rome"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Myth",
+  "https://en.wikipedia.org/wiki/Joseph_Campbell (four functions)",
+  "https://en.wikipedia.org/wiki/Bronis%C5%82aw_Malinowski (from memory; “charter” confirmed in a study guide, summary only)",
+  "own spec: myth-definition-cultural-narrative"
+ ],
+ "lines": {
+  "lens": "which work of the story is this speaker talking about?",
+  "lens.w": "how things came to be and how they are ordered",
+  "lens.s": "rules, rights, ranks and belonging",
+  "lens.i": "fear, comfort, courage, growing up",
+  "lens.w1": "a feature of the world gets its reason",
+  "lens.w2": "It says what the world was like at first.",
+  "lens.w3": "it gives the order of beginnings",
+  "lens.w4": "a picture of how the world is built",
+  "lens.w5": "day and night are explained",
+  "lens.w6": "it orders the levels of the world",
+  "lens.w7": "the largest question about the world",
+  "lens.w8": "the seasons get a cause",
+  "lens.w9": "animals and death are given a reason",
+  "lens.w10": "a view of time itself",
+  "lens.w11": "the plants get an origin",
+  "lens.w12": "the story gives a right",
+  "lens.w13": "it holds up a rank",
+  "lens.w14": "it binds a group",
+  "lens.w15": "the descent supports a ruler",
+  "lens.w16": "it gives a rule for guests",
+  "lens.w17": "the story is used in a quarrel over rights",
+  "lens.w18": "it divides the work",
+  "lens.w19": "it guards the oath",
+  "lens.w20": "a custom rests on it",
+  "lens.w21": "it sets the order in the group",
+  "lens.w22": "a story can also be used against the rulers",
+  "lens.w23": "a listener finds courage",
+  "lens.w24": "it comforts one person",
+  "lens.w25": "he sees himself in it",
+  "lens.w26": "a feeling finds words",
+  "lens.w27": "it depends on where a listener stands in life",
+  "lens.w28": "a listener learns about herself",
+  "lens.w29": "mixed feelings are allowed",
+  "lens.w30": "it calms the listener",
+  "lens.w31": "shame grows smaller",
+  "lens.w32": "the reader’s age changes it",
+  "lens.w33": "the picture helps with fear",
+  "check": "where would you have to look first to check this claim?",
+  "check.t": "it is about what is told",
+  "check.p": "it is about customs, laws, feasts, rulers",
+  "check.l": "it is about what somebody feels or thinks",
+  "check.w1": "read who comes first",
+  "check.w2": "count her sentences",
+  "check.w3": "go through the scenes",
+  "check.w4": "find both places",
+  "check.w5": "check the order of the scenes",
+  "check.w6": "search for the word",
+  "check.w7": "open the oldest version",
+  "check.w8": "look through the names",
+  "check.w9": "look at the river’s lines",
+  "check.w10": "list the winds in the text",
+  "check.w11": "reports of the crowning would show it",
+  "check.w12": "look into court records",
+  "check.w13": "ask who told it and who did not",
+  "check.w14": "the calendar of the farmers tells it",
+  "check.w15": "tax lists and orders are needed",
+  "check.w16": "the walls and their dates show it",
+  "check.w17": "the coins can be found",
+  "check.w18": "one needs cases from village life",
+  "check.w19": "letters and chronicles of the towns help",
+  "check.w20": "look at what was done on that day",
+  "check.w21": "only they can say so",
+  "check.w22": "ask those who heard it as children",
+  "check.w23": "a feeling is not in the ink",
+  "check.w24": "the girls would have to tell you",
+  "check.w25": "the ill person knows",
+  "check.w26": "ask today’s readers",
+  "check.w27": "that happens in the listener",
+  "check.w28": "both would have to tell you",
+  "check.w29": "how long it seems only the hearer can tell",
+  "check.w30": "each one has to look into himself"
+ }
+}

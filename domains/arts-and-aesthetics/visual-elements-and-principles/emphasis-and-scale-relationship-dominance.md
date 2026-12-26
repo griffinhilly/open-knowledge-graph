@@ -30,59 +30,87 @@ status: validated
 # Emphasis Through Scale: Size and Dominance in Composition
 
 ## Core Idea
-Scale (relative size) is a direct way to create emphasis and hierarchy in visual composition. Larger elements naturally draw attention and feel more important, while smaller elements recede. The relationship between sizes creates a visual hierarchy that guides the viewer's eye and communicates what matters most. Effective composition carefully controls scale relationships.
+Size works by comparison: a thing is large beside something small. Divide to compare, since 60 beside 12 is five times as large, but 90 beside 80 is hardly larger. Large can mean important, near, really big, or read this first. Even a very large thing can be overlooked if it is pale and something small is vivid.
 
 ## How It's Best Learned
-Create compositions where a single dominant element is emphasized through scale alone, then add supporting smaller elements.
+1. Write a title and four short lines, all the same size.
+2. Make the title a little larger. Then make it twice, and then five times, as large as the lines.
+3. Look from across the room. From which step on does the title clearly lead?
+4. Now leave the title alone and shrink the lines instead.
+5. Draw a small thing beside the title in a vivid color or dark tone. See whether it wins.
+
+If you get stuck, divide the larger size by the smaller. As a rule of thumb, a step under one and a half is easy to miss, so test yours.
 
 ## Common Misconceptions
-Assuming all large elements need to be focal points; not considering how scale interacts with other emphasis techniques like contrast and isolation.
+- “A big number makes a big title.” What counts is how many times larger it is than its neighbors.
+- “The largest thing is always noticed first.” A pale giant can lose against a small dark spot.
+- “Artists who drew kings larger could not draw.” Size showed rank.
 
 ## Questions
 
 ```yaml
-- question: "A poster has one enormous headline and many small bullet points below it. A viewer's eye goes to the headline instantly. What is the PRIMARY cause of this effect?"
+- question: "In which poster does the title lead most clearly by size?"
   type: multiple-choice
   options:
-    - "The headline is positioned at the top of the poster"
-    - "The headline is written in a more interesting font than the bullet points"
-    - "The size contrast between the headline and all other elements signals priority to the viewer's visual system"
-    - "Dark colors in the headline create more visual weight than lighter colors"
+    - "Title 90, text 80"
+    - "Title 60, text 50"
+    - "Title 36, text 9"
+    - "Title 72, text 48"
   answer: 2
-  explanation: "Scale-based dominance works through contrast — the headline draws attention because it is dramatically larger than everything else, making the size difference itself the visual event. Position and color may reinforce the effect, but the primary mechanism is size contrast. If everything were the same size, nothing would dominate regardless of position or color. The headline's priority is created by its size RELATIVE to everything else, not by its size in absolute terms."
+  explanation: "36 is four times 9. The others are only between one and one and a half times as large as their text."
 
-- question: "An artist places a tiny human figure at the base of an enormous cliff in a landscape painting. The figure makes the cliff feel even more vast than it would without the figure. Which principle best explains this?"
+- question: "A brass plaque from Benin shows a chief twice as tall as the men beside him, all on one line. What does his size show?"
   type: multiple-choice
   options:
-    - "The figure serves as a color contrast element against the cliff's neutral tones"
-    - "The figure establishes a human-scale reference — its relative smallness amplifies the cliff's perceived size"
-    - "The figure creates a competing focal point that redirects attention back toward the cliff"
-    - "The figure's position at the bottom creates upward visual movement toward the cliff"
+    - "He stands nearer to us"
+    - "He holds a higher rank"
+    - "He was a giant"
+    - "The others are children"
   answer: 1
-  explanation: "This is relative size operating as a mutual reinforcement mechanism: the figure makes the cliff feel large (because the figure is small relative to the cliff), and the cliff makes the figure feel small (because the cliff is vast relative to the figure). Each element's scale gives meaning to the other. Without the figure, the cliff might feel large but ambiguously so; the human-scale reference makes the vastness quantifiable and emotionally felt — a classic technique in Romantic landscape painting."
+  explanation: "They stand side by side, so distance does not explain it. In this art, as in ancient Egypt, rank gave size."
 
-- question: "Making an element larger than everything else in a composition always guarantees that it will be the viewer's primary focal point."
+- question: "The largest part of a picture is always the first thing people notice."
   type: true-false
   answer: false
-  explanation: "Size is a powerful hierarchy cue but not an absolute guarantee of dominance. A large element with low contrast — a pale gray shape on a light background — may attract less attention than a small element in a high-contrast, saturated color placed in strong isolation. Scale must interact with other emphasis tools to dominate reliably. The most effective compositions use scale as the primary hierarchy signal and reinforce it with contrast, position, and isolation — when these signals conflict, a large, muted element can be outcompeted by a small, vivid one."
+  explanation: "A very large pale shape may give way to a small dark or vivid one. Size is one tool among several."
 
-- question: "Elements of equal or similar size in a composition create equal competition for the viewer's attention, preventing a clear focal hierarchy from emerging."
+- question: "A tiny person at the foot of a cliff can make the cliff look larger."
   type: true-false
   answer: true
-  explanation: "This is the core principle of scale-based dominance: if every element is the same size, nothing dominates and the eye wanders without direction. The size difference itself is what creates the visual event. This is why 'committing' to a dominant element — making it significantly larger than others — is a key compositional decision. Distributing sizes evenly may feel 'balanced' but collapses hierarchy, forcing the viewer to choose their own reading order rather than following the one the composition intends."
+  explanation: "We know how tall people are, so the person serves as a measure. The Chinese painter Fan Kuan set a tiny mule train below a huge cliff."
 
-- question: "Explain why scale relationships, rather than absolute size, create visual emphasis. What does this mean for how a designer or artist should think about composition?"
+- question: "A title of size 72 beside text of size 60 hardly stands out. How can you help it without enlarging it?"
   type: short-answer
-  answer: "Emphasis comes from contrast — how an element compares to its neighbors — not from its size in absolute terms. A 72pt headline surrounded mostly by 60pt text barely stands out, even though 72pt is large. The same headline surrounded by 12pt text is dramatically dominant. A tiny object placed alone in a large white field can draw enormous attention because of its isolation and scale contrast with the surrounding emptiness. Designers and artists should think about the SIZE RELATIONSHIPS in a composition: what is the ratio between the dominant element and everything else? Is there enough contrast for the hierarchy to read clearly?"
-  explanation: "The practical implication is that you cannot evaluate any element's visual weight in isolation — only relative to what surrounds it. Adding a large element to a composition that already contains large elements may not create emphasis at all. Dramatically reducing surrounding elements can make the dominant element feel more powerful without changing it. Composition is a relational system where every change in one element changes the perceived weight of all others — which is why scale-based emphasis requires thinking in relationships, not absolute measurements."
+  answer: "Make the text much smaller, for example 18. Then the title is four times as large."
+  explanation: "Emphasis by size comes from the comparison, so you can change either side."
 ```
 
 ## Explainer
 
-You already understand that emphasis creates focal points — places where the viewer's eye lands first — and that proportion and scale describe the relative size relationships between elements. **Scale-based dominance** is the most instinctive of all emphasis tools: make something bigger and people look at it first. This works because our visual system is wired to prioritize large objects as potentially important (or threatening), a bias so deep it operates before conscious thought.
+Is 60 large? Beside 12, yes. Beside 55, no. A size means little until you compare it.
 
-Consider a poster with a single enormous word and several lines of small text beneath it. Your eye goes to the big word instantly — not because of color or position, but purely because of its size relative to everything else. This is **visual hierarchy through scale**: the largest element reads as most important, the next-largest as second, and so on down. Newspapers use this principle with headline sizes; website designers use it with hero images and heading levels. The principle is the same whether you are composing a Renaissance altarpiece or a mobile app screen — relative size communicates relative importance.
+**Scale** is size compared with something else. To compare two sizes, divide the larger by the smaller.
 
-But scale-based emphasis is most powerful when it creates **contrast** rather than uniformity. If every element in a composition is the same size, nothing dominates and the eye wanders without direction. If one element is dramatically larger than everything else, the size difference itself becomes the visual event. Think of a tiny figure standing at the base of an enormous cliff in a Romantic landscape painting — the cliff's dominance isn't just about being big, it's about being big *relative to the figure*. The small figure makes the cliff feel vast; the vast cliff makes the figure feel vulnerable. Each element's scale gives meaning to the other.
+Here is a worked example. Poster A has a title of size 90 and text of size 80. Poster B has a title of 48 and text of 12.
 
-Scale interacts with every other emphasis technique you know. A large element in a low-contrast color may actually draw less attention than a small element in a high-contrast color — size alone does not guarantee dominance. The most effective compositions use scale as the primary hierarchy and then reinforce or counterpoint it with contrast, position, and isolation. When you want to subvert expectations, deliberately make the most important element small and surround it with large supporting elements — the unexpected scale reversal forces the viewer to search, creating engagement and visual tension. The key principle is that **scale relationships, not absolute sizes**, create emphasis.
+1. Subtract first: the differences are 10 and 36.
+2. Now divide: 90 by 80 gives 1.125.
+3. Then 48 by 12 gives 4.
+4. So the title of B leads more, though it is smaller than the title of A.
+5. Shrink the text of A to 18. Its title is now five times as large.
+
+Large can mean several things.
+
+**Rank.** In brass plaques from Benin and in Egyptian tomb paintings, people of higher rank are larger. So is the king Naram-Sin on his stone slab, called a stele. Maya artists showed rank by size too.
+
+**Distance.** A hand held just before a camera lens looks enormous, because it is near.
+
+**Real size.** About a thousand years ago, Fan Kuan painted a scroll nearly seven feet tall. A cliff fills it. You find the mule train below only on a second look. The tiny animals tell you how large the cliff is.
+
+**Reading order.** A large headline says, “Read me first.”
+
+The same drawing can look huge or tiny. Its neighbor decides. A tree beside a tiny ladder looks vast. Beside a huge boot, it looks small.
+
+Size has limits. A huge pale shape can give way to a small vivid one. The most important thing may even be small on purpose, so that you have to search.
+
+So when you want something large, ask two questions. Larger than what? And what should the size say?

@@ -22,55 +22,96 @@ status: validated
 # Moral Constraints vs Promotion
 
 ## Core Idea
-Some ethical theories emphasize constraints—prohibitions against violating rights, using people as mere means, or harming innocents—while others emphasize promotion of good outcomes, virtues, or flourishing. Constraint-based theories restrict what we may do even to achieve good; promotion-based theories require maximizing value. This structural choice affects how to handle conflicts: a constraint prevents torturing innocents; a promotion framework might permit it to prevent greater harm.
+You think that lies are bad. Does that mean “I must not lie”, or “There should be as few lies as possible”? The first is a limit on your own deeds, called a constraint. The second is a goal: promote honesty, whoever is honest. The two part when one lie of yours could prevent four lies by others. Some set a limit that gives way only when very much is at stake.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Choose something small that you find wrong, such as reading other people’s messages.
+2. Write it as a limit: “I do not ...” Then write it as a goal: “As little as possible of ...”
+3. Invent a case in which one such deed would prevent five.
+4. Answer once by the limit and once by the goal.
+5. Raise the number. Is there a point at which the limit should give way?
+6. Say what speaks for each answer.
+
+If you are stuck, draw a fence and a scale. On the scale everything can be outweighed. At the fence you ask who stands behind it.
+
+## Common Misconceptions
+
+- “Whoever has limits does not care about results.” One can do much good inside the fence.
+- “Whoever looks at the total has no morals.” The aim is that people are wronged less often.
+- “If I do not prevent it, I have done it.” That is just what the two sides disagree about.
+- “A limit with a threshold is no limit.” It holds against all ordinary gains.
+- “A constraint means that it must never happen anywhere.” It means that I may not do it.
 
 ## Questions
 
 ```yaml
-- question: "A runaway trolley will kill five people unless diverted onto a side track where it will kill one person. According to a strict consequentialist promotion framework, what should a bystander with access to the lever do?"
+- question: "One lie by Nele would stop four lies by others. She only wants as few lies as possible, whoever tells them. What follows for her?"
   type: multiple-choice
   options:
-    - "Not pull the lever — using a person as a means to save others is prohibited regardless of the numbers"
-    - "Pull the lever — the outcome (one death instead of five) is better, and promotion requires bringing about the best available outcome"
-    - "Not pull the lever — actively causing harm is always worse than allowing it to happen"
-    - "Pull the lever only if the person on the side track would consent to being sacrificed"
+    - "She may not lie, whatever happens."
+    - "She should tell the one lie."
+    - "She should wait until somebody asks."
+    - "Nothing follows from such a view."
   answer: 1
-  explanation: "Pure consequentialist promotion views require the action that produces the best outcome. Five deaths are worse than one death, so pulling the lever produces the better outcome and is therefore not just permitted but obligatory. There are no absolute prohibitions on a strict promotion view — only better and worse outcomes. Option A reflects a constraint view, not a promotion view. Option C also reflects a constraint or agent-causation view. The trolley problem was designed to isolate exactly this structural difference."
+  explanation: "One is fewer than four, and who tells them does not matter to her. Somebody with a limit on her own deeds would come to another answer."
 
-- question: "According to a strict constraint-based framework, why might it be impermissible to torture one innocent person to prevent the torture of ten others?"
+- question: "“I do not read other people's messages, not even to find out who read ten others.” What kind of view is this?"
   type: multiple-choice
   options:
-    - "Because the suffering of ten people is actually less severe in aggregate than one intense case of torture"
-    - "Because the constraint against torturing an innocent person is agent-relative — it prohibits you from committing that act regardless of what others will do or what the net outcome is"
-    - "Because consequentialist arithmetic is too unreliable to justify rights violations"
-    - "Because you cannot know with sufficient certainty that torturing one will prevent the torture of ten"
-  answer: 1
-  explanation: "Agent-relative constraints focus on what *you* do, not on aggregate outcomes. The prohibition is against *you* being the agent of torture — it does not depend on what others might do or on the net number of tortures in the world. This is Nozick's 'side constraint' concept: the moral barrier is not a factor in a calculation but a limit on what kinds of actions you may take. A pure promoter would run the numbers and act; a constraint theorist says 'there are things I may not do, regardless of what good it would produce.'"
+    - "a goal that the whole world shares"
+    - "a limit with a threshold"
+    - "a limit on one's own deeds"
+    - "a guess about what will happen"
+  answer: 2
+  explanation: "The speaker names what he himself does not do, and no number changes it. With a threshold there would be an “unless”."
 
-- question: "A promotion-based ethical framework permits some actions that a constraint-based framework prohibits, but seldom requires them — those actions remain merely optional on a promotion view."
-  type: true-false
-  answer: false
-  explanation: "Pure promotion frameworks not only permit harm-causing actions when they maximize good outcomes — they *require* them. If redirecting the trolley produces the best outcome, a strict consequentialist is obligated to do it, not merely permitted to. On a pure promotion view, there are no supererogatory acts (doing more than morality demands) — only optimal actions and suboptimal ones. This is one of the most challenging features of strict consequentialism: it eliminates the category of 'going beyond what duty requires.'"
-
-- question: "Moral constraints are agent-relative: the prohibition is against you taking a certain action, not simply against that action happening in the world."
+- question: "Whoever wants to promote a value as much as possible may have to do the very thing that he is against."
   type: true-false
   answer: true
-  explanation: "This is the defining structural feature of agent-relative constraints. It is prohibited for *me* to push the trolley victim, even if my doing so would prevent five identical pushings by others. The prohibition attaches to my agency, not to the outcome-state. This is why constraint views resist the 'numbers game': five unjust killings are worse than one in aggregate, but the constraint against me committing the one still holds. Promotion views, by contrast, care about outcomes in the world regardless of who causes them."
+  explanation: "If one lie prevents four, the goal “few lies” asks for the lie. Critics find this odd, and others find it consistent."
 
-- question: "Explain the difference between a moral constraint and a moral consideration that can be outweighed by consequences. Why does this distinction matter for cases like trolley problems?"
+- question: "A constraint against lying says that I may not lie; it does not say that I must prevent every lie."
+  type: true-false
+  answer: true
+  explanation: "It speaks to each person about his or her own deeds. To prevent lies can be a good aim besides."
+
+- question: "Explain the picture of the fence and the scale. What does a threshold add?"
   type: short-answer
-  answer: "A moral consideration that can be outweighed by consequences is just a factor in the overall calculation — it counts against an action but can be overridden when consequences are good enough. A moral constraint, by contrast, is a side constraint that limits which actions are available regardless of consequences. The constraint doesn't figure in the calculation at all; it removes certain actions from the menu. This distinction matters for trolley problems because promotion views treat 'killing one' as a serious consideration that five deaths can outweigh, while constraint views treat 'killing one' as prohibited regardless of the count — making the two views reach opposite verdicts using the same factual description."
-  explanation: "The practical difference: if killing one person to save five is just a very weighty consideration, then there will always be some number of people saved that makes it permissible. If it is a true constraint, no number of lives saved can make it permissible (or only a catastrophic threshold can override it, and only as a tragic exception). Trolley problems are useful precisely because they strip away uncertainty and enforce a clean choice, isolating whether the ethical structure is calculative (promotion) or limiting (constraint)."
+  answer: "On a scale everything can be outweighed by enough on the other side. A fence takes some deeds out of the choice before anything is weighed. A threshold is a gate that opens only when very much is at stake."
+  explanation: "The pictures help to see how two people can be against the same thing and still act differently."
 ```
 
 ## Explainer
 
-Your prerequisite work on normative ethics introduced the landscape of ethical theories — consequentialism, deontology, virtue ethics, and others. The distinction between **moral constraints** and **moral promotion** cuts across these theories and identifies a fundamental structural choice every ethical framework must make: does morality tell you what you may not do, or what you must bring about?
+Nele hates lies. The class has been lying about a broken lamp. With one lie of her own, she could get four others to stop. Should she tell it?
 
-A **promotion** framework says that morality is fundamentally about making the world better. You have an ongoing obligation to increase good outcomes — more welfare, more justice, more flourishing. Consequentialism is the clearest example: the right action is always the one that produces the best consequences. There are no actions that are prohibited *no matter what* on a pure promotion view; everything depends on what will produce the most good. If torturing one person prevents the torture of ten others, a strict promoter must say you should do it. The moral demand is open-ended: you are always obligated to do whatever maximizes value.
+“Lies are bad” can mean two things.
 
-A **constraint** framework says that morality places limits on what you may do, regardless of outcomes. Some actions are prohibited — not because they usually lead to bad results, but because they violate a constraint that holds unconditionally or near-unconditionally. **Agent-relative constraints** are prohibitions on *you* taking certain actions, even when doing so would prevent more of the same bad thing from happening. The classic example: you may not push one person in front of a runaway trolley to save five, even though five deaths are worse than one. The constraint is against *you* killing the one person; it does not track net deaths. This structure is central to deontological ethics and to ordinary moral intuitions about rights.
+First, there should be as few lies as possible. That is a goal. Whoever has it wants to **promote** honesty, which means to bring about as much of it as possible. There would be four lies fewer and one more, so tell it.
 
-The practical difference is sharpest in **dilemmas involving numbers**. Promotion views straightforwardly permit — and often require — violating individual welfare when the aggregate calculation favors it. Constraint views resist this: a right is a kind of fence around a person that cannot be crossed for aggregate benefit. Robert Nozick's phrase for why rights constrain rather than merely figure in a calculus is that they are **side constraints** — limits on action, not factors to be traded off. The moral landscape on a constraint view is not a surface to be maximized but a terrain full of barriers. This does not mean constraints can never be overridden — most deontologists allow that constraints can be **thresholds** beyond which catastrophic consequences override them. But the burden of justification is high and the override is described as a moral tragedy, not a clean calculation.
+Second, I do not lie. That is a limit on my own deeds, called a **constraint**. What the others say is for them to answer for. So do not tell it.
 
-Understanding this distinction helps you map the internal debates within utilitarianism (act vs rule utilitarianism is partly a debate about whether rules can function as genuine constraints), interpret trolley problems (they are specifically designed to isolate the constraint structure by varying whether you are the agent of harm), and understand the debate about moral rights (whether rights are best understood as side constraints or as very weighty considerations that generally but not always override). The underlying question is one of moral architecture: is morality a goal-directed project of making things as good as possible, or is it a system of prohibitions and permissions that defines what kinds of agency are permissible, independent of what they produce?
+Both views are against lies, and they come to opposite answers.
+
+Try it with numbers, step by step.
+
+1. **What is prevented?** Four lies.
+2. **Whose deed is the new lie?** Nele’s.
+3. **By the goal:** one against four, so tell it.
+4. **By the limit:** the number does not count, so leave it.
+5. **By a limit with a threshold**, the point where it gives way, say at fifty: four is far below, so leave it. With eighty lies prevented, the answer would change.
+
+Two pictures help. On a **scale**, everything can be outweighed. A **fence** takes some ways out before the weighing begins. Robert Nozick spoke of **side constraints**, limits of just this kind.
+
+What speaks for the scale? If a thing is bad, less of it is better. And who thinks of the four people who are lied to?
+
+What speaks for the fence? The people whom Nele would deceive trust her now. They are persons, and not items in a sum.
+
+Each side has its riddle. The fence must explain why one should let more wrongs happen. The scale must explain why anybody can still rely on you.
+
+Some thinkers put a gate into the fence, which opens only when very much is at stake. Then they must say how much.
+
+Most of the time you can have both: choose the most good among the ways that wrong nobody.

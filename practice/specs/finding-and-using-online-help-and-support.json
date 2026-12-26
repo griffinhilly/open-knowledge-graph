@@ -61,6 +61,26 @@
    "looks": "puts private things into the search or the question",
    "suggests": "it belongs to the case, one thinks",
    "next": "ask: does the fault depend on my name?"
+  },
+  "takes-good-help-for-the-maker": {
+   "looks": "takes somebody else’s advice for the maker’s help",
+   "suggests": "may take good help for the maker’s own",
+   "next": "ask who wrote it: the maker, or somebody else"
+  },
+  "overlooks-what-it-wants": {
+   "looks": "takes a trap for advice",
+   "suggests": "may have missed what it wants from you",
+   "next": "ask whether it wants money, a password, a code, access or a quick click"
+  },
+  "does-not-see-the-maker": {
+   "looks": "takes the maker’s own help for somebody’s advice",
+   "suggests": "may have missed that this comes from the maker",
+   "next": "ask where it stands: in the program, in its box or at the maker’s address?"
+  },
+  "suspects-the-maker-too": {
+   "looks": "takes the maker’s own help for a trap",
+   "suggests": "after so many warnings even the maker looks suspicious",
+   "next": "ask where it stands: in the program, in its box or at the maker’s address?"
   }
  },
  "tasks": [
@@ -86,8 +106,8 @@
       "t": "help.paintly.example: “Layers do not show”",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "w1"
      },
@@ -95,24 +115,24 @@
       "t": "The menu Help in the program itself, then “Search”",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       }
      },
      {
       "t": "paintly.example/support, typed by yourself",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       }
      },
      {
       "t": "The printed booklet from the box of the program",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "w4"
      },
@@ -120,8 +140,8 @@
       "t": "paintly.example/community: an answer marked “Paintly staff”",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "w5"
      },
@@ -129,24 +149,24 @@
       "t": "The maker’s status page: status.paintly.example, “All systems run”",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       }
      },
      {
       "t": "A tip that appears when you rest the pointer on a button in Paintly",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       }
      },
      {
       "t": "paintly.example/release-notes: what is new in version 8",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "w8"
      },
@@ -154,7 +174,7 @@
       "t": "A forum for drawing: “Had the same in version 7, this helped me”, 41 thanks",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w9"
@@ -163,7 +183,7 @@
       "t": "A video by an art teacher: “Paintly for beginners”",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       }
      },
@@ -171,7 +191,7 @@
       "t": "A blog from 2016: “My ten best Paintly tricks”",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w11"
@@ -180,7 +200,7 @@
       "t": "Your aunt, who has worked with it for years",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w12"
@@ -189,7 +209,7 @@
       "t": "The library’s sheet: “First steps in Paintly”",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       }
      },
@@ -197,7 +217,7 @@
       "t": "An answer by an AI helper: “Go to Menu, Layers, Repair”",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w14"
@@ -206,7 +226,7 @@
       "t": "An encyclopedia page about Paintly",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w15"
@@ -215,7 +235,7 @@
       "t": "A question in a forum with two answers that contradict each other",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "w16"
@@ -234,7 +254,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w18"
      },
@@ -243,7 +263,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w19"
      },
@@ -252,7 +272,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w20"
      },
@@ -261,7 +281,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w21"
      },
@@ -270,7 +290,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w22"
      },
@@ -279,7 +299,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w23"
      },
@@ -288,7 +308,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "w24"
      },
@@ -296,8 +316,8 @@
       "t": "docs.paintly.example: the manual for version 8, page by page",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "x1"
      },
@@ -305,8 +325,8 @@
       "t": "The window “About” in Paintly, with the version and the maker’s address",
       "g": "m",
       "e": {
-       "a": "takes-the-logo-for-the-maker",
-       "f": "throws-out-good-advice"
+       "a": "does-not-see-the-maker",
+       "f": "suspects-the-maker-too"
       },
       "w": "x2"
      },
@@ -314,7 +334,7 @@
       "t": "A page by an art class: “How we solved it”",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "x3"
@@ -323,7 +343,7 @@
       "t": "A library book: “Paintly step by step”, for version 6",
       "g": "a",
       "e": {
-       "m": "first-is-best",
+       "m": "takes-good-help-for-the-maker",
        "f": "throws-out-good-advice"
       },
       "w": "x4"
@@ -333,7 +353,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "x5"
      },
@@ -342,7 +362,7 @@
       "g": "f",
       "e": {
        "m": "takes-the-logo-for-the-maker",
-       "a": "first-is-best"
+       "a": "overlooks-what-it-wants"
       },
       "w": "x6"
      }
@@ -548,7 +568,7 @@
       "a": "note the message and look it up at the library",
       "no": {
        "wait until it goes away": "searches-too-wide",
-       "call the number in a pop-up": "first-is-best"
+       "call the number in a pop-up": "follows-blindly"
       }
      },
      {

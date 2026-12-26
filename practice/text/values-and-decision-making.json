@@ -1,0 +1,124 @@
+{
+ "title": "Values and decisions",
+ "intro": "You are learning what your values are for when you decide, and what to do when two of them pull apart.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "goes-by-the-topic": {
+   "means": "You went by the topic and not by the reason given. The same act can come from different values.",
+   "next": "Read the reason again and ask what would be lost if they did otherwise."
+  },
+  "mixes-value-and-feeling": {
+   "means": "You mixed up a feeling of the moment and a value. A strong feeling can seem important.",
+   "next": "Ask if it will still count next month."
+  },
+  "mixes-fact-and-value": {
+   "means": "You mixed up something checkable and a value. Many sentences hold both.",
+   "next": "Ask if you could look it up or count it."
+  }
+ },
+ "tasks": {
+  "which-value-speaks": {
+   "title": "Which value speaks?",
+   "about": "This checks that you can hear the value behind a reason."
+  },
+  "value-fact-or-mood": {
+   "title": "Value, fact, or mood?",
+   "about": "This checks that you can tell what matters, what can be checked and what is felt just now."
+  },
+  "two-good-things-pull": {
+   "title": "Two good things pull",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{s}\nTwo values: {v}.",
+   "say": "Write the best case for the first value, as somebody who holds it would.\nDo the same for the second.\nWhat does each choice cost, and whom?\nIs there a third way that saves most of both?\nOne possibility:\n{t}\nThen say which you would choose, and what would change your mind.\nLast, which other case shows that your rule does not always hold?",
+   "watch": [
+    {
+     "see": "If you gave both sides a strong case.",
+     "means": "Then your choice is worth something.",
+     "next": "Let the losing side have the last word."
+    },
+    {
+     "see": "If you found a third way at once.",
+     "means": "That is good, but sometimes it only hides the choice.",
+     "next": "Ask what happens if the third way is closed."
+    },
+    {
+     "see": "If you think that there is always one right answer.",
+     "means": "In some cases careful people choose differently.",
+     "next": "One case is not weighed: somebody is being hurt. Then you tell, whatever you promised."
+    },
+    {
+     "see": "If you and a partner end up on different sides.",
+     "means": "That can happen with good reasons on both.",
+     "next": "Each repeats the other’s reason until the other says “Yes, that is what I mean.”"
+    },
+    {
+     "see": "If you are keeping a promise about somebody being hurt, yourself or another.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These cases are invented. You need not tell what you, your family or your faith believe.",
+   "values": {
+    "he can say: “Please ask him yourself”, and tell his friend first that he will not lie": "He can say “Please ask him yourself,” and tell his friend first that he will not lie.",
+    "she calls the club today, says why, and offers another day": "She calls the club today, says why, and offers another day.",
+    "they agree beforehand how much each one plays, and keep to it": "They agree beforehand how much each one plays, and keep to it.",
+    "he lends a part, and they agree on a day when it comes back; or they ask the family together": "He lends a part, and they agree on a day when it comes back. Or they ask the family together."
+   }
+  },
+  "a-rule-and-its-breaking-point": {
+   "title": "Where a rule breaks",
+   "materials": "paper and pencil",
+   "setup": "A rule:\n“{r}”",
+   "say": "When is it a good rule? Give one case.\nNow find a case in which it goes wrong.\nSome cases:\n{c}\nWhich value is stronger there?\nMend the rule in one sentence, so that it fits both cases.\nOne way:\n{m}\nLast, attack your mended rule. Does it hold?",
+   "watch": [
+    {
+     "see": "If your mended rule is still short.",
+     "means": "A rule that nobody can remember helps nobody.",
+     "next": "Test it on a third case."
+    },
+    {
+     "see": "If you threw the rule away because of one case.",
+     "means": "One exception shows a limit and does not make all of it wrong.",
+     "next": "Write down where it still holds."
+    },
+    {
+     "see": "If you wrote ten exceptions.",
+     "means": "Then perhaps the rule rests on another value.",
+     "next": "Ask what the rule was meant to protect."
+    },
+    {
+     "see": "If you acted against your own rule once and feel bad.",
+     "means": "Everybody has, and that does not make you false.",
+     "next": "Think of one thing that you could put right, if you want to."
+    }
+   ],
+   "values": {
+    "a stranger’s nose; a surprise party": "A stranger’s nose. A surprise party.",
+    "a friend is hurting somebody": "A friend is hurting somebody.",
+    "you learn that the facts were wrong": "You learn that the facts were wrong.",
+    "most people walk past somebody who lies on the ground": "Most people walk past somebody who lies on the ground.",
+    "do not say false things; not everything true has to be said": "Do not say false things. Not everything true has to be said.",
+    "stand by the person, not by everything that they do": "Stand by the person, not by everything that they do.",
+    "change it for a reason, not for applause": "Change it for a reason, not for applause.",
+    "look at what most do, and then ask why": "Look at what most do, and then ask why."
+   }
+  }
+ },
+ "lines": {
+  "value": "An invented person gives a reason. Which value speaks in it? Tap one. Then tap the check mark.",
+  "value.h": "The reason is about what is true.",
+  "value.l": "The reason is about standing by somebody.",
+  "value.f": "The reason is about equal chances or a just share.",
+  "value.i": "The reason is about deciding for oneself.",
+  "value.w1": "The reason is about equal chances or a just share. For friends too, that is fairness, even where loyalty pulls the other way.",
+  "kind": "Somebody uses this sentence while deciding. What kind of sentence is it? Tap one. Then tap the check mark.",
+  "kind.v": "It says what should count. No measuring can settle it, but one can give reasons.",
+  "kind.f": "One can look it up, count it or try it. It may also turn out false.",
+  "kind.m": "It says how somebody feels right now. It is worth knowing, and it may pass.",
+  "kind.w1": "One can look it up, count it or try it. It may also turn out false. That they voted so can be counted. Whether they are right is another question.",
+  "kind.w3": "One can look it up, count it or try it, and it may turn out false. It is usually true, and it can be measured."
+ }
+}

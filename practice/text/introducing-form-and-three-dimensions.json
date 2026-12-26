@@ -1,0 +1,162 @@
+{
+ "title": "Shape, form and depth",
+ "intro": "You are learning how a flat shape differs from a form with depth, and how four simple forms look from different sides.",
+ "errors": {
+  "mixes-shape-and-form": {
+   "means": "You may be using “circle” and “sphere” as one word.",
+   "next": "Ask: could I hold it, or only draw it?"
+  },
+  "overlooks-a-surface": {
+   "means": "You may be thinking of one view only.",
+   "next": "Turn a can or a cup in your hands and run a finger over all of it."
+  },
+  "keeps-one-outline": {
+   "means": "You may be remembering the most usual view.",
+   "next": "Look from right above, then level from the side."
+  },
+  "shades-flat-like-round": {
+   "means": "You may be using one kind of shading for all solids.",
+   "next": "Put a box and a can side by side near a window."
+  }
+ },
+ "tasks": {
+  "flat-or-curved-surfaces": {
+   "title": "Flat or curved?",
+   "about": "This checks that you can sort solids by their surfaces, all the way around."
+  },
+  "one-form-many-views": {
+   "title": "One form, many views",
+   "about": "This checks that you can predict outlines, light and names of basic forms."
+  },
+  "three-faces-one-lamp": {
+   "title": "A box and a can",
+   "materials": "a closed box and a can, paper, a soft pencil, and daylight from one side or a lamp that is already on",
+   "setup": "Set the box and the can side by side; {p}.",
+   "say": "First say what you expect: on which one does the light change suddenly, and on which slowly?\nDraw both lightly. Give the box three tones, one for each face that you see. Let the can go from light to dark without a line.\nClose one eye and half shut the other. Do your drawings agree with the things?\nNo box and can? Describe in words how the light would run over each.",
+   "watch": [
+    {
+     "see": "If your box has soft changes all over:",
+     "means": "The shading for round things was used.",
+     "next": "Give each face one tone, and stop at the edge."
+    },
+    {
+     "see": "If your can has a sharp line down the middle:",
+     "means": "The shading for boxes was used.",
+     "next": "Make the step smaller, then smaller again."
+    },
+    {
+     "see": "If one face of the box is not even:",
+     "means": "You are right: faces are often a little lighter near the light.",
+     "next": "Keep the jump at the edge bigger than the change within a face."
+    },
+    {
+     "see": "If both look flat with the light behind your shoulder:",
+     "means": "Front light shows little form.",
+     "next": "Move the things or yourself so that the light comes from the side."
+    }
+   ],
+   "safety": "Look at the things, never into the lamp or the sun. Do not touch a hot lamp."
+  },
+  "guess-the-solid": {
+   "title": "Guess the solid",
+   "materials": "paper and pencil",
+   "setup": "Riddle: {v}. Which solid is it?",
+   "say": "Draw the solid.\nThen write two riddles of your own, each with two outlines. Give them to a partner, or solve them yourself the next day.\nNow the hard question: does the riddle have a second answer? Try to find one for each.\nSay why two views may not be enough.",
+   "watch": [
+    {
+     "see": "If your answers are a cylinder, a square pyramid or a cone:",
+     "means": "Those are the usual answers.",
+     "next": "Look for an unusual one, such as a can with a bump on the hidden side."
+    },
+    {
+     "see": "If you answer with a flat shape:",
+     "means": "A riddle about views asks for a solid.",
+     "next": "Say which depth your solid has."
+    },
+    {
+     "see": "If you say that there is only one answer:",
+     "means": "The two views leave something open.",
+     "next": "Change a part that neither view shows."
+    },
+    {
+     "see": "If your riddle uses the name of the solid:",
+     "means": "Then nothing is left to guess.",
+     "next": "Use only the names of flat shapes."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "surf": "Run a finger over the whole outside in your mind. What kind of surfaces does this solid have? Tap one. Then tap the check mark.",
+  "surf.f": "Every side is a flat face; faces meet in straight edges.",
+  "surf.c": "The finger never finds a flat face.",
+  "surf.b": "The finger finds at least one flat face and at least one curved surface.",
+  "surf.w1": "It has six flat sides and two flat ends.",
+  "surf.w2": "The profile is round all over, so no place on it is flat.",
+  "surf.w3": "The wall is curved, the top and the bottom are flat.",
+  "surf.w4": "The base is flat, the rest is curved.",
+  "surf.w5": "The cut is flat, the peel is curved.",
+  "surf.w6": "Two flat faces and a thin curved rim.",
+  "surf.w7": "Two flat cuts and a curved rind.",
+  "view.i1": "A can stands on the table. What outline do you see from right above? Tap one. Then tap the check mark.",
+  "view.i1.why": "From above only the round lid shows; a cylinder is a solid, not an outline.",
+  "view.i2": "A can stands on the table. Your eye is level with its middle, and you are far away. What is its outline? Tap one. Then tap the check mark.",
+  "view.i2.why": "The lid and the bottom look like straight lines from there.",
+  "view.i3": "A cone stands on its base. What outline shows from far away, level from the side? Tap one. Then tap the check mark.",
+  "view.i3.why": "The two sides run to the tip; from above it would be a circle.",
+  "view.i4": "Which form has the same outline from every side? Tap one. Then tap the check mark.",
+  "view.i4.why": "A ball looks round from everywhere; a cube can show a square or a six-sided outline.",
+  "view.i5": "You see a circle as the outline. Which form can it not be? Tap one. Then tap the check mark.",
+  "view.i5.why": "No view of a cube has a curved outline.",
+  "view.i6": "How many faces of a closed box can you see at once, at most, with one eye? Tap one. Then tap the check mark.",
+  "view.i6.why": "A corner turned toward you shows three faces; the opposite three are hidden.",
+  "view.i7": "Which word is missing? Tap one. Then tap the check mark.",
+  "view.i7.why": "The sphere is the solid; a line and a square are flat.",
+  "view.i8": "A box stands beside a window. One face is turned to the window, one away. How does the light change at the edge between them? Tap one. Then tap the check mark.",
+  "view.i8.why": "Each flat face has about one tone, and the tone jumps where the faces meet.",
+  "view.i9": "A smooth white can stands beside a window. How does the light change around its side? Tap one. Then tap the check mark.",
+  "view.i9.why": "The wall turns away from the window bit by bit, so it darkens bit by bit.",
+  "view.i10": "What is wrong here? Tap one. Then tap the check mark.",
+  "view.i10.why": "The soft change belongs to curved surfaces; on a cube the tone jumps from face to face.",
+  "view.i11": "A sculptor says: “Only a statue has real form.” What is true in this? Tap one. Then tap the check mark.",
+  "view.i11.why": "The statue has real depth; the drawing gives the look of it.",
+  "view.i12": "Which simple form is the best start for a tree trunk? Tap one. Then tap the check mark.",
+  "view.i12.why": "The trunk is long and round; a circle is flat.",
+  "view.i13": "Which two forms help to begin a sharpened round pencil? Tap one. Then tap the check mark.",
+  "view.i13.why": "The shaft is a long cylinder, the point a cone; circle and triangle are flat.",
+  "view.i14": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "view.i14.why": "The sphere is a start; a real apple has a dip, a stem and bumps.",
+  "view.i15": "A die shows you 1, 2 and 3 at once. How many of its faces are hidden? Tap one. Then tap the check mark.",
+  "view.i15.why": "A cube has six faces, and you see three.",
+  "view.i16": "A paper disk and a ball are both 3 inches wide. What tells them apart when you look with one eye and may move? Tap one. Then tap the check mark.",
+  "view.i16.why": "From the side the disk shrinks to a line, and the ball stays round.",
+  "view.i17": "You cut a cylinder straight across. What is the new face? Tap one. Then tap the check mark.",
+  "view.i17.why": "Each straight cut across shows the same circle as the ends; a cut along its length would give a rectangle.",
+  "view.i18": "You cut a cone straight across, halfway up. How wide is the new circle? Tap one. Then tap the check mark.",
+  "view.i18.why": "The width shrinks evenly from the base to the tip, so halfway up half is left.",
+  "view.i19": "Which list holds only forms? Tap one. Then tap the check mark.",
+  "view.i19.why": "Square, circle and triangle are flat.",
+  "view.i20": "Which list holds only flat shapes? Tap one. Then tap the check mark.",
+  "view.i20.why": "Cone and ball are solids.",
+  "view.i21": "How can a drawing show a cube so that nobody takes it for a square? Tap one. Then tap the check mark.",
+  "view.i21.why": "A single face straight from the front is a square; a second face shows the depth.",
+  "view.i22": "A shadow on the wall is a perfect square. What can the solid be? Tap one. Then tap the check mark.",
+  "view.i22.why": "A can as high as it is wide throws a square shadow from the side; one shadow does not fix the solid.",
+  "view.i23": "A glass cube is drawn with all its edges, also the hidden ones. How many edges are there? Tap one. Then tap the check mark.",
+  "view.i23.why": "Four at the top, four at the bottom, four upright; nine is what you see of a cube that is not of glass.",
+  "view.i24": "How many flat faces has a closed can? Tap one. Then tap the check mark.",
+  "view.i24.why": "The lid and the bottom are flat. The wall between them is curved.",
+  "view.i25": "You cut a ball straight through with one cut. What outline has the cut face? Tap one. Then tap the check mark.",
+  "view.i25.why": "Every straight cut through a ball gives a circle. A sphere is the whole solid.",
+  "view.i26": "A coin stands on its edge. You walk once around it. What happens to its outline? Tap one. Then tap the check mark.",
+  "view.i26.why": "Straight from the front the coin shows its round face. From the side you see only the thin rim.",
+  "view.i27": "A pyramid has a square base. How many faces has it in all? Tap one. Then tap the check mark.",
+  "view.i27.why": "Four triangles run up to the tip, and the square base makes five.",
+  "view.i28": "Which drawing shows a cylinder and not a flat rectangle? Tap one. Then tap the check mark.",
+  "view.i28.why": "The oval shows a round end seen from a little above. A thick outline or even gray adds no depth.",
+  "view.i29": "A drawn ball has a hard line down its middle, light on one side and dark on the other. What does it look like? Tap one. Then tap the check mark.",
+  "view.i29.why": "Tone that jumps says that two faces meet. A ball needs a slow change.",
+  "view.i30": "A can lies on its side, with its lid toward your eyes. What outline do you see? Tap one. Then tap the check mark.",
+  "view.i30.why": "You look straight at the round end. Lying down does not change the form, only the side you see."
+ }
+}

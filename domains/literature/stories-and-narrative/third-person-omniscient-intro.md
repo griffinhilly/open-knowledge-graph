@@ -19,61 +19,87 @@ status: draft
 # Third-Person Omniscient: Knowing Everything
 
 ## Core Idea
-In third-person omniscient narration, the narrator has access to the thoughts, feelings, and perceptions of all characters. This perspective allows readers to see the full picture—multiple viewpoints, hidden information, and consequences characters don't know about. It creates a broader perspective but can sacrifice intimate connection.
+A third-person omniscient narrator stands outside the story and says “he”, “she” and “they”. Omniscient means knowing everything: this narrator can look into every mind and be in every place. The narrator can also look ahead, look back and give an opinion. So you may know something that no character knows. The narrator need not tell it all, and holding something back is a choice.
 
 ## How It's Best Learned
-Read an omniscient passage that moves between multiple characters' thoughts. Notice how this perspective affects what readers know and how we interpret events differently than if we were limited to one character's view. What are the advantages and costs of this perspective?
+You can do this alone or with any partner.
+
+1. Make a list of the characters in the scene.
+2. Put a check mark for each one whose thoughts you are told.
+3. Look for a sentence that nobody in the scene could say: another place, the future or a secret.
+4. Look for an opinion that belongs to no character.
+5. Write down what you know that they do not.
+6. Cover that sentence. How does the scene feel now?
+7. With only one check mark and no such sentence, it may be a limited narrator.
+
+If you are stuck, ask of each sentence: “Who could have told me this?”
 
 ## Common Misconceptions
-- Thinking omniscient narration is always distant or impersonal; it can feel intimate despite accessing multiple minds.
-- Confusing omniscience with third-person narrative (all omniscient narration is third-person, but not all third-person is omniscient).
-- Assuming omniscient is easier to write; controlling what readers know across multiple perspectives is actually challenging.
+- “‘He’ and ‘she’ mean that the narrator knows everything.” A third-person narrator can stay in one mind.
+- “The narrator knows all, so we learn all.” A lot can be held back until the last page.
+- “The narrator is the author.” It is a voice, and may be stricter, funnier or sillier than the writer.
+- “There is no tension if we know more.” We can be afraid for somebody who does not know.
+- “A guess is a look into a mind.” “She seemed tired” can be said from outside.
 
 ## Questions
 
 ```yaml
-- question: 'A passage reads: ''Sarah entered the room hoping Michael would notice her new outfit. Michael, preoccupied with work stress, barely glanced up. Sarah felt hurt, never knowing that Michael''s coldness had nothing to do with her.'' Whose perspective is this?'
+- question: "“Tom hoped for snow. His sister hoped for sun. The cloud over the hill had not decided yet.” Who tells this?"
   type: multiple-choice
   options:
-  - It's third-person limited to Sarah
-  - It's third-person omniscient. We know Sarah's hope and hurt, Michael's preoccupation, and the narrator tells us Michael's coldness wasn't about Sarah. We have access to all characters' internal states and an objective understanding of the situation that neither character has
-  - It's first-person narration
-  - It's objective narration
-  answer: 1
-  explanation: Omniscient narration moves freely between characters' inner lives and provides information none of them have. The final sentence—telling us Michael's behavior had nothing to do with Sarah—is information neither character possesses but readers do. This is omniscience.
+  - "Tom, who is waiting for the snow"
+  - "his sister, who is waiting for the sun"
+  - "a narrator who knows several minds"
+  - "somebody who sees them only from outside"
+  answer: 2
+  explanation: "We learn the wishes of both, and there is even a joke about the cloud. From outside nobody could see what the two hope for."
 
-- question: In a novel, the omniscient narrator frequently enters different characters' thoughts, sometimes even multiple characters within a single scene. Does this create more or less suspense than third-person limited?
+- question: "Which sentence could only an all-knowing narrator say of a scene in which Kira is alone in the kitchen?"
   type: multiple-choice
   options:
-  - More suspense—more information is always better
-  - Often less suspense. When readers know what all characters are thinking and planning, there's less mystery and anticipation. Third-person limited can create suspense through information control. However, skilled omniscient narrators can maintain suspense by choosing which information to reveal and when, creating dramatic irony rather than mystery
-  - The same amount of suspense
-  - Omniscience guarantees excitement
-  answer: 1
-  explanation: Omniscience removes certain kinds of suspense (not knowing what characters are planning) but can create others (readers know consequences coming that characters don't). Different perspectives create different effects.
+  - "Kira put down the cup and listened for a long while."
+  - "Kira was thinking of the lake where she swam."
+  - "It seemed to have grown colder."
+  - "Out in the yard, seen by nobody, the gate swung open."
+  answer: 3
+  explanation: "“Seen by nobody” gives it away. A narrator who stays with Kira could tell the other three as well."
 
-- question: 'True or False: An omniscient narrator is always the author expressing their own views.'
+- question: "When a story says “he” and “she”, its narrator must be omniscient."
   type: true-false
   answer: false
-  explanation: An omniscient narrator is still a narrative voice created by the author. The author may share the narrator's values and judgments, or the narrator may have distinct biases, irony, or perspective. Omniscience doesn't make the narrator the author.
+  explanation: "Many third-person narrators stay in one mind only. That is called third-person limited."
 
-- question: 'True or False: Omniscient narration makes it impossible to have an unreliable narrator.'
+- question: "A narrator who knows everything may keep something from the reader."
   type: true-false
-  answer: false
-  explanation: An omniscient narrator can still be unreliable—they might misinterpret events, make unfair judgments about characters, or provide false information. Omniscience means access to characters' thoughts, but doesn't guarantee truthfulness or fairness in interpreting those thoughts.
+  answer: true
+  explanation: "Knowing and telling are two things. The solution may be saved for the last page."
 
-- question: 'Two versions of a scene: Version A (third-person limited from Character A): ''She watched him carefully, trying to read his expression, wondering what he was really thinking.'' Version B (omniscient): ''She tried to read his expression, but his thoughts were his own: he was planning to leave her.'' Both are about the same moment, but they create different reader experience. What''s lost and gained?'
+- question: "“Jo hid behind the tree and held his breath. Mia had seen him long ago. She walked past slowly, so that he would have his fun.” What do you know that Jo does not? What would be different if the narrator stayed with Jo?"
   type: short-answer
-  answer: Version A creates suspense and mystery—readers share the character's uncertainty and want to know what he's thinking. Version B removes that suspense but creates dramatic irony—readers know what's coming while the character doesn't. We watch events unfold knowing the character is headed toward heartbreak. Different readers prefer different effects. Version A creates intimacy with one character's confusion. Version B creates broader understanding and the painful pleasure of watching someone move toward consequences we see coming. Each sacrifice something—intimacy and mystery in Version B, broader perspective in Version A.
-  explanation: This tests understanding that omniscience is a trade-off. It provides broader perspective but can sacrifice intimacy and mystery. Authors choose omniscience deliberately when the broader perspective serves their stories better than limited perspective would.
+  answer: "Mia has seen him, and she only pretends. If the narrator stayed with Jo, we would believe, as he does, that he is well hidden."
+  explanation: "To know more than a character is called dramatic irony. Here it makes the scene warm and funny."
 ```
 
 ## Explainer
 
-Third-person omniscient narration gives readers complete access—to all characters' thoughts, feelings, and secret knowledge. The narrator knows everything: what each character is thinking, what they're planning, what the consequences of their actions will be. This creates a god's-eye view, a perspective no single character possesses. Readers understand the full complexity of situations, the multiple conflicting perspectives, and the irony of people acting without knowing information readers know.
+“Ada closed the window. She did not know that somebody had just opened the door on the other side of the house.” Who tells you this? It is not Ada.
 
-The power of omniscience lies in this complete picture. Readers can understand why people misunderstand each other, can see multiple sides of a conflict, can grasp consequences characters are moving toward. This creates dramatic irony: readers watch characters make decisions without understanding their full implications. A character might believe they're protecting someone by lying, while readers know the lie will destroy them. This creates a sophisticated kind of tension—not the suspense of "what will happen?" but the complex emotion of watching consequences unfold.
+In third person, the narrator is not in the story and says “he”, “she” and “they”. Omniscient means knowing everything.
 
-However, omniscience sacrifices certain effects. Limited perspective creates mystery and suspense: readers wonder what characters are thinking, planning, or hiding. Omniscience removes this mystery. Limited perspective creates intimacy: readers share one character's confusion, attachment, and perspective. Omniscience distributes focus across multiple minds, creating distance. These are trade-offs: omniscience gains breadth while losing depth and mystery.
+Such a narrator has four powers. First, to look into every mind: “Ben was bored, and his aunt was nervous.” Second, to be in every place: “At the station, a train was leaving.” Third, to look back and ahead: “Years later he would laugh about it.” Fourth, to give an opinion: “It was a silly plan.”
 
-Skilled omniscient narration doesn't reveal everything at once. The narrator might know all characters' thoughts but choose to reveal some information later, creating dramatic effect. The narrator might enter one character's mind more fully than another, creating emphasis. The narrator might judge characters' actions and interpretations, providing commentary. These choices make omniscience an active, crafted perspective, not simply "showing everything." Authors choose omniscience when the broader perspective, dramatic irony, and ability to show multiple conflicting viewpoints serve their stories better than limited perspective would.
+Here is an example. “Mrs. Novak carried the pot across the street. It was the best soup that she had ever made. The new neighbor watched her come and thought, ‘Oh dear, she wants to borrow something.’ He turned off the light. The soup was still warm at midnight.”
+
+Step 1: find the minds. Hers knows it is her best soup. His thinks “Oh dear”.
+
+Step 2: find a jump. “The soup was still warm at midnight” leaves both minds and skips some hours.
+
+Step 3: say what you know. She brings a gift, and he expects a request. Neither knows about the other.
+
+When the reader knows more than a character, the school term is dramatic irony.
+
+Compare a telling from his side only. We would think as he does, and be ashamed with him later.
+
+The narrator may also keep a secret from you. To know everything does not mean to tell everything.
+
+This voice is not the author. It was invented, like the characters. It can also choose which mind to show you next. So ask what you learn from each look, and what stays closed to you.

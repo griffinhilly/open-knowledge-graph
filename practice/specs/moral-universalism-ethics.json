@@ -1,0 +1,761 @@
+{
+ "topic": "moral-universalism-ethics",
+ "learner": "self",
+ "understand": {
+  "universalism": "some moral principles hold for all people, everywhere and at all times",
+  "relativism": "moral principles hold only relative to a group, culture or person; its strong points: customs do differ, and it warns against arrogance",
+  "report": "that customs differ is a fact that both accept; what follows from it is the question",
+  "below the custom": "people can do opposite things for the same reason: burying or burning the dead, both to honor them",
+  "forms": "one universal principle is enough for universalism; some defend many; a universal principle may allow for circumstances",
+  "voices": "a form of the golden rule stands in the Gospels and in the sayings of Confucius; the Akan thinkers of Ghana mean their maxims for all people; the Universal Declaration of Human Rights of 1948",
+  "tolerance": "“never interfere with others” is itself a rule for all; so it is no simple consequence of relativism",
+  "twin": "moral-facts-and-objectivity-debate asks what makes a principle true; this page asks for whom it holds"
+ },
+ "can": {
+  "scope": {
+   "claim": "recognize",
+   "does": "tells a claim for all, a claim for a group, and a report about customs"
+  },
+  "below": {
+   "claim": "explain",
+   "does": "finds out why two customs differ"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests a principle for all with hard cases and mends it"
+  },
+  "leap": {
+   "claim": "explain",
+   "does": "finds the gap between “customs differ” and a conclusion"
+  }
+ },
+ "errors": {
+  "report-for-verdict": {
+   "looks": "mixes up a report about customs and a claim about what is right",
+   "suggests": "to say what people think and to say what is right can sound alike",
+   "next": "ask: could a traveler write this down without having an opinion?"
+  },
+  "group-for-all": {
+   "looks": "mixes up a claim for all and a claim for a group",
+   "suggests": "may pass over words such as everywhere or among us",
+   "next": "ask: would the speaker say it about people far away too?"
+  },
+  "custom-for-value": {
+   "looks": "takes another custom for another value",
+   "suggests": "may stop at what people do",
+   "next": "ask what each side wants to reach or to avoid"
+  },
+  "fact-for-circumstance": {
+   "looks": "mixes up another belief and another situation",
+   "suggests": "may see that something differs and not what",
+   "next": "ask: do they live differently, or do they think that the world is different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "for-whom-does-it-hold",
+   "can": "scope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scope",
+    "groups": {
+     "u": "it holds for all people (universalism)",
+     "r": "it holds only within a group (relativism)",
+     "d": "people in fact do or think so (a report)"
+    },
+    "items": [
+     {
+      "t": "Whoever takes in a guest must not harm him, in the desert and in the city.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Cruelty for fun is wrong. Ask me about any land and any age: the answer stays.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "All human beings are born free and equal in dignity and rights.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "No king and no custom can make it right to sell a person.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "“It was usual then.” That explains it. It was wrong then too.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "People owe one another respect because they are people, not because they share a flag.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "What you do not want done to you, do not do to others, here or at the end of the world.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "The Akan saying that virtue is better than gold is meant for every town on earth.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "A child has a right to care, whatever village it is born in.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "I say it to my own people and to strangers: you may not break faith with one who trusts you.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Where a whole nation thinks it fine to cheat foreigners, a whole nation is mistaken.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "What you owe a friend you also owe a stranger: the truth. There are lands where it is hard. There is none where it does not count.",
+      "g": "u",
+      "e": {
+       "r": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "They must share the catch, and we need not. Each duty is real where it is taught, and there is no further question.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "“Right” is short for “right by the rules of my people.”",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "There is no view from above. A culture can break its own rules, but it cannot be mistaken as a whole.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "In the year 1200 it really was a duty to kneel before one's lord. It is none now, for that way of life is gone.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "You may judge a custom only by the measure of those who live by it, for there is no other measure.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Say “wrong,” and I ask: wrong for whom? Without that the word is unfinished.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "As it depends on the land which side of the road is correct, so it depends on the land what is just.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Both peoples are right about duty, although they say opposite things.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Morals are like languages: none is the true one, and each is right at home.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "If a group changes its mind about what is good, then what is good for the group has changed.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Our ban on it binds us. That it should bind people with other ways is a mistake about what a ban is.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Good is what a way of life makes good. Outside of it the word hangs in the air.",
+      "g": "r",
+      "e": {
+       "u": "group-for-all",
+       "d": "report-for-verdict"
+      }
+     },
+     {
+      "t": "In some countries people think it wrong to eat with the left hand and right to use the other.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Herodotus tells of a people who burned their dead and of another that was shocked by it.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Most of those who were asked in the two cities find lying to a friend worse than lying to an office.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Three hundred years ago hardly anyone here thought about the rights of animals.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "The islanders take off their shoes at the door and expect it of guests, who are sometimes surprised.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "“What you would not like yourself, do not do to others.” Many old books have a saying of that kind, some of them from lands far apart.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Opinions about when a debt is forgiven differ from valley to valley.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Among the sailors it was the custom to share the last bread, also with the youngest boy on board.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Younger people in this survey call it unfair more often than older ones do.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "The two villages have quarreled for ages over what one owes a cousin.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "Travelers report that guests there are served before the family, and that nobody there finds this wrong.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     },
+     {
+      "t": "In 1948 the United Nations adopted a declaration of human rights.",
+      "g": "d",
+      "e": {
+       "u": "report-for-verdict",
+       "r": "report-for-verdict"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-do-the-customs-differ",
+   "can": "below",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "below",
+    "groups": {
+     "s": "the situation: same aim, other circumstances",
+     "b": "a belief about the world",
+     "v": "what matters more to them (values)"
+    },
+    "items": [
+     {
+      "t": "In the dry land it is rude to let water run. By the great lake nobody minds. Both teach: waste nothing that others need.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Here one knocks. There one calls from the garden gate, because the houses have no doors. Both think that a visit should surprise nobody.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "The mountain people store food for two years, the river people for two weeks. In the mountains the snow can close the road. Neither would let anyone go hungry.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "One people greets a guest with hot soup, the other with cold water. The first lives in the ice, the second in the heat. Each means: I am glad that you came.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "In the city you lock your door. In the village, where all know one another, it stands open. Both believe that a home should be safe.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Shepherds share their fire with any stranger, for the nights are deadly cold. In the warm harbor there is an inn for strangers. A guest must come to no harm, say both.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Up north the school begins late because of the dark. Down south it begins early because of the heat. Both are sure that children need a clear head.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Those in the crowded town speak softly in the street. Those on the wide plain shout across the fields. Both would like to be heard and to disturb nobody.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "One village has the old people decide, the other has all vote. In the first there are thirty people who know one another, in the second ten thousand. Both want to be led wisely.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "At sea the captain alone gives orders. At home the same crew votes on everything. Safety comes first, they say, and a storm leaves no time for a vote.",
+      "g": "s",
+      "e": {
+       "b": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both villages want healthy children. One gives them the root tea, the other forbids it. Medicine, say the first. Poison, say the others.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "This people never cuts the old tree, for their forebears live in it. That people cuts it: a tree is a tree. Both honor their forebears.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "The one side leaves the wolves alone: they take only sick sheep. The other side drives them off: they take the best ones. All want the flock to thrive.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Two towns wish for safe streets. More lamps drive the thieves away, says the one. More lamps show the thieves the way, says the other.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Here they wake a sleepwalker at once. There they never do, because the shock is said to harm him. Everyone wants to protect him.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both schools would like their pupils to enjoy reading. The first pays for each book, to get them started. The second pays for none, because pay kills the joy.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "One group burns the letters of the dead, so that the words can reach them. The other keeps them, for nothing reaches the dead. Honor comes first for both.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "On this island nobody fishes at full moon: the sea takes revenge on all. On the next one they do fish, for the sea takes no revenge. Neither puts its neighbors in danger.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "The one clan feeds the snakes in the barn, since snakes bring luck. The other chases them out, since snakes bring bad luck. Both are after the same: a lucky house.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both families love their grandmother. This one tells her the bad news, for whoever knows it heals better. That one hides it, for it would weaken her.",
+      "g": "b",
+      "e": {
+       "s": "fact-for-circumstance",
+       "v": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both know that the festival costs a month's wages. The first people says: joy together comes before savings. The second says: safety first.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "The two cities agree on every report about the old quarter. One keeps it for its beauty, the other pulls it down for the sake of new homes.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "Everyone agrees that the contest makes some proud and some sad. Over here striving counts more, over there that nobody is left behind.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "Two peoples live alike and think alike about the world. For one, a promise to a stranger weighs as much as one to a brother. For the other, the brother comes first.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both groups believe that a frank word hurts. The one prizes frankness all the same, the other the peace at table.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "The bell would wake people, and no one disputes it. This town holds the old call to prayer higher, that town a long sleep.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "They have counted together what the quiet Sunday costs. For the one side rest for all is worth it. The other side would rather let each one choose.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "If the young move away, the old are lonely: of this both are sure. Here a person's own path has the first place, and there it is care for the old at home.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "Honor or a long life? The two houses in the old tale know the danger equally well and choose differently.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     },
+     {
+      "t": "Both schools have read the same studies and believe them. One of them puts knowledge above all, the other puts friendship.",
+      "g": "v",
+      "e": {
+       "s": "custom-for-value",
+       "b": "custom-for-value"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-for-everybody",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Always tell the truth.",
+      "x": "a surprise party, a joke, a secret that belongs to a friend; perhaps: “do not deceive people who rely on you”"
+     },
+     {
+      "p": "Do not do to others what you do not want done to you.",
+      "x": "somebody who loves being teased; perhaps: what you would not want if you were they"
+     },
+     {
+      "p": "Guests come first.",
+      "x": "the guest wants the last medicine of the house; perhaps: a guest must not come to harm under your roof"
+     },
+     {
+      "p": "Respect the old.",
+      "x": "an old man who gives cruel orders; perhaps: respect everybody, and thank those who came before"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: this holds for all people, everywhere: “{p}”",
+   "ask": "say what speaks for it: whom does it protect? | then try to break it: find a place, a time or a situation in which it seems wrong | some thoughts: {x} | mend it: make it more exact, not longer than twenty words | test it again | what did you learn: is it not for all, or was it only said badly? | last: imagine somebody from a place that you know little about. what would you want to ask them before you go on?",
+   "watch": [
+    {
+     "see": "you broke the rule with one odd case",
+     "means": "the case may hit the wording and not the idea",
+     "next": "say what the rule was meant to protect"
+    },
+    {
+     "see": "your mended rule has five exceptions",
+     "means": "then the idea behind it is not found yet",
+     "next": "look for one sentence from which the exceptions follow"
+    },
+    {
+     "see": "you believe that no rule holds for all",
+     "means": "relativists think so",
+     "next": "try to find a land in which betraying a friend for fun would be right"
+    },
+    {
+     "see": "you believe that it holds for all as it stands",
+     "means": "universalists may think so",
+     "next": "ask what somebody who breaks it for a good reason would say"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "customs-differ-so-what",
+   "can": "leap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Customs differ from land to land. So nothing is right for all.",
+      "x": "views about medicine differ too; a relativist needs more: for example, that there is no way at all to settle the dispute"
+     },
+     {
+      "c": "All peoples forbid theft in some form. So it is wrong for all.",
+      "x": "all could be mistaken, or have the same need for order; a universalist needs more: a reason that holds for each person"
+     },
+     {
+      "c": "Right and wrong depend on the culture. So nobody may ever judge or interfere.",
+      "x": "“nobody may ever” is a rule for all cultures; what if a culture finds interfering right?"
+     },
+     {
+      "c": "Our people used to do it. Today we call it wrong. So we have become better.",
+      "x": "a relativist asks: better by which measure? a universalist has one and must say how we know it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody concludes: {c}",
+   "ask": "write the reason and the conclusion on two lines | what would a universalist say about the step? what would a relativist say? both may find fault with it | some thoughts: {x} | write a better argument for the same conclusion, the best you can | then write the best one against it",
+   "watch": [
+    {
+     "see": "you defend only the side that you like",
+     "means": "the task is the step, not the side",
+     "next": "find the fault first, whatever you think of the ending"
+    },
+    {
+     "see": "you say that relativists allow everything",
+     "means": "they hold that the rules of a group do bind its members",
+     "next": "say it so that a relativist would nod"
+    },
+    {
+     "see": "you say that universalists want to rule others",
+     "means": "one can hold a principle for all and still listen and not interfere",
+     "next": "say it so that a universalist would nod"
+    },
+    {
+     "see": "both best arguments look good",
+     "means": "the debate is thousands of years old",
+     "next": "write what each still owes the other"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who is right": "never scored",
+  "what makes principles true": "moral-facts-and-objectivity-debate",
+  "cruel customs of real peoples": "not used; no living people is made the bad example",
+  "what the two peoples in Herodotus ate": "left out; burying and burning are enough"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-relativism/",
+  "https://plato.stanford.edu/entries/african-ethics/",
+  "https://plato.stanford.edu/entries/confucius/",
+  "https://plato.stanford.edu/entries/rights-human/",
+  "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+ ],
+ "lines": {
+  "scope": "what does the speaker say?",
+  "scope.u": "the speaker makes a moral claim and lets no border limit it",
+  "scope.r": "the speaker says that right and wrong themselves depend on the group",
+  "scope.d": "the speaker tells what customs or opinions there are, and judges nothing",
+  "below": "two groups act differently. What differs underneath?",
+  "below.s": "both want the same, and where they live asks for another way",
+  "below.b": "both care about the same thing and disagree on what is so or what will happen",
+  "below.v": "they agree on the facts and put different things first"
+ }
+}

@@ -29,6 +29,18 @@
   "only-the-mayor": {
    "means": "The government has the power, so your child may leave it all there.",
    "next": "Ask, \"Which part could neighbors do?\""
+  },
+  "start-for-check": {
+   "means": "People look and count both times, so your child may be mixing them up.",
+   "next": "Ask, \"Has anything been changed yet?\""
+  },
+  "plan-for-check": {
+   "means": "Your child may take talk about a plan for a check of it.",
+   "next": "Ask, \"Has anything been changed yet?\""
+  },
+  "overlooks-the-deed": {
+   "means": "Your child may have missed that something has already been done.",
+   "next": "Ask, \"Is anything different outside already?\""
   }
  },
  "tasks": {

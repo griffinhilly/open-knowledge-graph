@@ -21,6 +21,10 @@
   "later-is-fine": {
    "means": "Your cook may want to finish first.",
    "next": "Ask, \"Who walks here next?\""
+  },
+  "trusts-being-careful": {
+   "means": "Your cook may think that being careful is enough.",
+   "next": "Say, \"First take the danger away: sleeves up, feet on the floor.\""
   }
  },
  "tasks": {

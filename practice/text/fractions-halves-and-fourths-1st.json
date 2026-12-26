@@ -14,13 +14,13 @@
    "means": "A wrong number of parts gets picked. Your child may have lost count, or looked only for equal parts.",
    "next": "Count the parts aloud, with a finger on each."
   },
-  "misses-equal-ones": {
-   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
-   "next": "Work out both and write them side by side."
-  },
   "counts-the-pieces-only": {
    "means": "Any 4 pieces are called fourths. Your child may count the pieces and not compare them.",
    "next": "Lay the pieces on each other and ask, \"Are they the same size?\""
+  },
+  "overlooks-the-equal-pieces": {
+   "means": "Your child may have missed that all the pieces have the same size.",
+   "next": "Ask, \"Are the pieces all the same size? How many are there?\""
   }
  },
  "tasks": {

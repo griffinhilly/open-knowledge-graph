@@ -1,0 +1,172 @@
+{
+ "title": "What talk shows about a character",
+ "intro": "You are learning to hear what a person is like from what they say, how they say it and what they leave out.",
+ "errors": {
+  "other-habit": {
+   "means": "You may have gone by the subject of the line, not the way of speaking.",
+   "next": "Look at how the sentence is built: short, long or a question."
+  },
+  "judges-by-speech": {
+   "means": "A way of speaking may have been read as a sign of cleverness, origin or worth.",
+   "next": "Point to the word that would say that. If none does, the line does not tell."
+  },
+  "overlooks-the-sign": {
+   "means": "You may have looked only at the subject of the line.",
+   "next": "Read the line again and ask how it is said."
+  },
+  "clash-overlooked": {
+   "means": "The claim may have been trusted before the line was checked.",
+   "next": "Say the claim and the line one after the other."
+  }
+ },
+ "tasks": {
+  "who-says-this": {
+   "title": "Who says this?",
+   "about": "This checks that you can match a line to a speaker by the way the person talks."
+  },
+  "do-the-words-back-it": {
+   "title": "Do the words back it?",
+   "about": "This checks that you can tell whether a line shows a claim, shows the opposite or does not tell."
+  },
+  "same-message-other-mouth": {
+   "title": "Same message, other mouth",
+   "materials": "paper and pencil",
+   "setup": "The message:\n“{m}”\nSpeaker 1:\n{a}\nSpeaker 2:\n{b}",
+   "say": "Write the message as speaker 1 would say it, in one or two sentences.\nDo the same for speaker 2.\nDo not name the kind of person in the line.\nUnder each line, write what you changed: the length, the words, a question or a gap.\nOne possible way: {h}.\nRead both lines to a partner, who says what each speaker is like. Alone, cover the descriptions tomorrow and guess.",
+   "watch": [
+    {
+     "see": "If both lines use the same words in another order:",
+     "means": "The content has changed, but the voice has not.",
+     "next": "Make one of the lines half as long."
+    },
+    {
+     "see": "If one of your speakers sounds stupid or silly:",
+     "means": "This may come from a prejudice about a way of speaking.",
+     "next": "Give this speaker a good reason."
+    },
+    {
+     "see": "If the line explains the person, as in “I, who never praise”:",
+     "means": "That is telling, not showing.",
+     "next": "Take that part out and see whether the line still works."
+    },
+    {
+     "see": "If you found another way than the one above:",
+     "means": "There are many good ways.",
+     "next": "Check that a listener gets the right idea."
+    }
+   ]
+  },
+  "talk-without-names": {
+   "title": "Talk without names",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene:\n{s}\nThe voices:\n{v}",
+   "say": "Write twelve lines of talk without names, “he said” or “she said”.\nGive each speaker one habit and keep to it.\nIn line ten, let one speaker talk quite differently, because something has become serious.\nA partner marks each line A, B or C. Talk about where you disagree.\nAlone, mark the lines yourself after a day.\nMake fun of nobody for an accent or a mistake.",
+   "watch": [
+    {
+     "see": "If your partner cannot tell two voices apart:",
+     "means": "The habits are too much alike.",
+     "next": "Change the length of the sentences for one of them."
+    },
+    {
+     "see": "If a habit shows in every single line and gets tiring:",
+     "means": "A voice is not a trick.",
+     "next": "Keep the habit in about half of the lines."
+    },
+    {
+     "see": "If line ten is only louder:",
+     "means": "A change can also be a silence or a polite word.",
+     "next": "Find something this speaker would never normally say."
+    },
+    {
+     "see": "If all of them talk alike but say different things:",
+     "means": "That is not wrong, since in many good stories the difference is small.",
+     "next": "Let what they say do the work."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "whose.i1": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i1.why": "It is a question given as an answer; it has six words, two too many for Bruno.",
+  "whose.i2": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i2.why": "Four words, no question, no kitchen.",
+  "whose.i3": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i3.why": "A plan does not belong in an oven; only one of the three talks like that.",
+  "whose.i4": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i4.why": "A thousand people do not fit into a kitchen: that is exaggeration.",
+  "whose.i5": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i5.why": "“May” and “I did not see it” are careful, as she always is.",
+  "whose.i6": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i6.why": "Two orders, one after the other.",
+  "whose.i7": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i7.why": "He is asked for a key and begins with an uncle.",
+  "whose.i8": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i8.why": "The other one is hurt, and he speaks of his own arms.",
+  "whose.i9": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i9.why": "She says sorry, though it is her foot.",
+  "whose.i10": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i10.why": "“Port” is the left side of a ship, and here it is said of a pram.",
+  "whose.i11": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i11.why": "What should be said to her? The sentence stops before it gets there.",
+  "whose.i12": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i12.why": "She has kept count: six times.",
+  "whose.i13": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i13.why": "Boots on a book are a reason to shout; this is said with perfect manners.",
+  "whose.i14": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i14.why": "The roof has come down, and the answer is a joke.",
+  "whose.i15": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i15.why": "There is nothing new in it; it is what was just said.",
+  "whose.i16": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i16.why": "She praises the buttons and does not say whether she wants the coat.",
+  "whose.i17": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i17.why": "A plain no, and the plain reason for it.",
+  "whose.i18": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i18.why": "Before any answer comes the question what the other one thinks.",
+  "whose.i19": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i19.why": "Two people are spoken of, and neither gets a name.",
+  "whose.i20": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i20.why": "One man, one egg, and “we”.",
+  "whose.i21": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i21.why": "Sun, and no pulling: she speaks of Anna as of a young plant.",
+  "whose.i22": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i22.why": "The first word is missing three times: who went, who saw, who came?",
+  "whose.i23": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i23.why": "Two times in one sentence.",
+  "whose.i24": "Who says this line? Tap one. Then tap the check mark.",
+  "whose.i24.why": "The sentence goes round by the cousin and the paint before it gets to the point.",
+  "back": "Do the words of the line back this claim? Tap one. Then tap the check mark.",
+  "back.w1": "“Might I” and “if it is not too much” are polite forms, two in one sentence.",
+  "back.y": "Yes, the words show it.",
+  "back.w2": "Somebody in a hurry would say “Salt!” This takes its time.",
+  "back.n": "No, the words show the opposite.",
+  "back.w3": "Fine words show manners; they do not measure cleverness.",
+  "back.o": "The line does not tell.",
+  "back.w4": "The speaker has counted the bolts.",
+  "back.w5": "“Won’t hold” leaves no doubt; there is no “maybe”.",
+  "back.w6": "Short, casual speech says nothing about school. The judgment itself is a sharp one.",
+  "back.w7": "First “my idea”, then “Sefa’s idea”: the speaker takes the claim back.",
+  "back.w8": "The praise is passed on to Sefa.",
+  "back.w9": "Only the name is there; how they are related is not said.",
+  "back.w10": "Food, a seat, the wet clothes: every sentence is about the other one.",
+  "back.w11": "The question is asked and answered by the same person, without a pause.",
+  "back.w12": "An uncle, a neighbor or a friend could say it too.",
+  "back.w13": "The speaker draws a fine line between “lied” and “the clock says something else”.",
+  "back.w14": "That is just what the speaker avoids saying.",
+  "back.w15": "Anybody can speak carefully; no office is named.",
+  "back.w16": "There are four plans in one breath.",
+  "back.w17": "The exclamation marks and the many changes speak against it.",
+  "back.w18": "“You” and “both of us” are there as well; one line does not settle what somebody is like.",
+  "back.w19": "“Not at five past” says it, and so does the boat that waits for nobody.",
+  "back.w20": "There is no question in it; it is an order.",
+  "back.w21": "Being strict about the time is not the same as not liking people.",
+  "back.w22": "“In my village we say” announces the saying.",
+  "back.w23": "It is said by a picture, not plainly; the listener has to work it out.",
+  "back.w24": "A village and a saying tell nothing about where somebody has been.",
+  "back.w25": "Three words of praise, and then “do what you want”: that is giving up, not joy.",
+  "back.w26": "The bench, the side and the color of the bag are all there.",
+  "back.w27": "Languages can be learned in many ways; money is not mentioned.",
+  "back.w28": "“Um”, “maybe” and “only if you want” stand in the way of a simple question.",
+  "back.w29": "Whoever counts them cares.",
+  "back.w30": "This is a dialect with its own rules. The speaker says where and since when, which is quite exact."
+ }
+}

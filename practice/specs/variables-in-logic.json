@@ -1,0 +1,852 @@
+{
+ "topic": "variables-in-logic",
+ "learner": "self",
+ "understand": {
+  "stand": "a letter such as P stands for a whole statement that is true or false",
+  "form": "letters show the form of an argument; arguments with the same form stand or fall together",
+  "keep": "within one argument a letter always means the same statement",
+  "any": "the letters themselves mean nothing; A and B do as well as P and Q",
+  "words": "“but” joins like “and”; “P only if Q” says “if P, then Q”"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "sees the form behind a story"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "writes statements with letters, checks a key, puts words back in, finds slips"
+  },
+  "skeleton": {
+   "claim": "explain",
+   "does": "finds the form of an argument and fills it with another story"
+  }
+ },
+ "errors": {
+  "takes-a-letter-for-a-thing": {
+   "looks": "takes the letter for a thing, a person or a number",
+   "suggests": "in algebra it is a number, here a whole statement",
+   "next": "can you say “it is true that ...” before it?"
+  },
+  "changes-the-meaning": {
+   "looks": "lets one letter mean two things",
+   "suggests": "each letter keeps its statement",
+   "next": "read the key again"
+  },
+  "loses-the-not": {
+   "looks": "drops or adds a “not”",
+   "suggests": "small words change the statement",
+   "next": "read it back in words"
+  },
+  "turns-the-if-around": {
+   "looks": "swaps the two parts of the if",
+   "suggests": "after “if” comes the condition",
+   "next": "which one brings about the other?"
+  },
+  "goes-by-the-topic": {
+   "looks": "goes by what the sentences are about",
+   "suggests": "the form is what is left without the topic",
+   "next": "replace each sentence by its letter"
+  },
+  "mixes-and-with-or": {
+   "looks": "mixes up “and” and “or”",
+   "suggests": "“and” claims both, “or” at least one",
+   "next": "must both be true?"
+  },
+  "misses-the-second-line": {
+   "looks": "does not look at the second line",
+   "suggests": "the first line is the same in many forms",
+   "next": "what does the second line say: P, Q, or a “not”?"
+  },
+  "goes-by-the-word-not": {
+   "looks": "goes by the word “not” or “no” alone",
+   "suggests": "a “not” can belong to P itself",
+   "next": "what is P here, word for word?"
+  },
+  "takes-a-question-for-a-statement": {
+   "looks": "takes a question or an order for a statement",
+   "suggests": "these are not true or false",
+   "next": "can somebody answer “that is false”?"
+  },
+  "mixes-if-and-and": {
+   "looks": "mixes up “if ..., then” and “and”",
+   "suggests": "“and” claims both parts, “if” claims neither one",
+   "next": "is it said that the sun shines?"
+  },
+  "mixes-if-and-or": {
+   "looks": "mixes up “if” and “or”",
+   "suggests": "the first line has another form",
+   "next": "which small word joins the two parts?"
+  },
+  "brings-in-something-else": {
+   "looks": "puts another statement in the place of “not P”",
+   "suggests": "“not P” only says that P is false",
+   "next": "is there a third way?"
+  },
+  "thinks-the-letter-has-a-meaning": {
+   "looks": "thinks the letter itself matters",
+   "suggests": "it is a label, chosen freely",
+   "next": "change all letters: is the form still the same?"
+  },
+  "thinks-a-statement-can-be-half-true": {
+   "looks": "allows values between true and false",
+   "suggests": "in this logic there are two only",
+   "next": "make the statement more exact"
+  },
+  "mixes-valid-and-true": {
+   "looks": "takes the form for a promise of truth",
+   "suggests": "the form only carries truth on from the premises",
+   "next": "what if a premise is false?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "reads-only-if-as-if": {
+   "looks": "reads “only if” like “if”",
+   "suggests": "“only if” names what is needed, and it may not be enough",
+   "next": "is a ticket alone enough?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-form",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "form",
+    "groups": {
+     "a": "If P, then Q. P. So Q.",
+     "b": "If P, then Q. Q. So P.",
+     "c": "If P, then Q. Not Q. So not P."
+    },
+    "items": [
+     {
+      "t": "If it rains, we stay in. It rains. So we stay in.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "If the bell rings, class is over. The bell rings. So class is over.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "If a number is even, it is divisible by 2. 14 is even. So 14 is divisible by 2.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "If the battery is empty, the phone is off. The battery is empty. So the phone is off.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "If Ben sings, the dog howls. Ben sings. So the dog howls.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "If it does not snow, the bus runs. It does not snow. So the bus runs.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "goes-by-the-word-not"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "If the shop is closed, we go home. The shop is closed. So we go home.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "If you add 1 to an odd number, you get an even one. You add 1 to an odd number. So you get an even one.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "If the light is red, cars stop. The light is red. So cars stop.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "If the milk is sour, the cake fails. The milk is sour. So the cake fails.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-if-around",
+       "c": "loses-the-not"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "If it rains, the street is wet. The street is wet. So it rains.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "If Mia is ill, she stays home. She stays home. So Mia is ill.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "If a figure is a square, it has four sides. It has four sides. So it is a square.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "If the cat is hungry, it cries. The cat cries. So it is hungry.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "If you win, you smile. You smile. So you win.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "If a number ends in 0, it is divisible by 5. 15 is divisible by 5. So 15 ends in 0.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "If the oven is on, the kitchen is warm. The kitchen is warm. So the oven is on.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "If there is no wind, the lake is calm. The lake is calm. So there is no wind.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "goes-by-the-word-not"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "If Dan is late, he runs. He runs. So Dan is late.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "loses-the-not"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "If a plant gets no water, it droops. It droops. So it gets no water.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-second-line",
+       "c": "goes-by-the-word-not"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "If it rains, the street is wet. The street is not wet. So it does not rain.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "If the alarm works, it rings at 7. It does not ring at 7. So it does not work.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "If a number is divisible by 4, it is even. 7 is not even. So 7 is not divisible by 4.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "If Eva has the key, the door is open. The door is not open. So Eva does not have the key.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "If the soup is hot, it steams. It does not steam. So it is not hot.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "If the team trains, it wins. It does not win. So it does not train.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "If the lamp is plugged in, it glows. It does not glow. So it is not plugged in.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "If a figure is a triangle, it has three corners. This one does not have three corners. So it is not a triangle.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "If the snow melts, the river rises. The river does not rise. So the snow does not melt.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "If Lou calls, the phone rings. The phone does not ring. So Lou does not call.",
+      "g": "c",
+      "e": {
+       "a": "loses-the-not",
+       "b": "loses-the-not"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "letters-and-words",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "let",
+    "items": [
+     {
+      "id": "i1",
+      "a": "Tuesday is a school day.",
+      "no": {
+       "Tuesday": "takes-a-letter-for-a-thing",
+       "Is Tuesday a school day?": "takes-a-question-for-a-statement"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "5 is greater than 8.",
+      "no": {
+       "5 + 8": "takes-a-letter-for-a-thing",
+       "Add 5 and 8!": "takes-a-question-for-a-statement"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "P: the sun shines. Q: we swim.",
+      "a": "If the sun shines, we swim.",
+      "no": {
+       "If we swim, the sun shines.": "turns-the-if-around",
+       "The sun shines and we swim.": "mixes-if-and-and"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "P: the sun shines. Q: we swim.",
+      "a": "Q and not P",
+      "no": {
+       "Q or not P": "mixes-and-with-or",
+       "not Q and P": "loses-the-not"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "P: it is cold. Q: I wear a hat.",
+      "a": "If P, then Q",
+      "no": {
+       "If Q, then P": "turns-the-if-around",
+       "P and Q": "mixes-if-and-and"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P: you may ride. Q: you have a ticket.",
+      "a": "If P, then Q",
+      "no": {
+       "If Q, then P": "reads-only-if-as-if",
+       "P or Q": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "P: Kay plays. Q: Lee plays.",
+      "a": "not P and not Q",
+      "no": {
+       "not P or not Q": "mixes-and-with-or",
+       "P and not Q": "loses-the-not"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "P: Kay plays. Q: Lee plays.",
+      "a": "P or Q",
+      "no": {
+       "P and Q": "mixes-and-with-or",
+       "not P or not Q": "loses-the-not"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "P: the door is not locked.",
+      "a": "The door is locked.",
+      "no": {
+       "The door is not locked.": "loses-the-not",
+       "The door is open.": "brings-in-something-else"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "P means: it is Monday.",
+      "a": "It is not Monday.",
+      "no": {
+       "It is Tuesday.": "brings-in-something-else",
+       "It is Sunday.": "brings-in-something-else"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "P: x is even, for one certain whole number x.",
+      "a": "x is odd.",
+      "no": {
+       "x is negative.": "brings-in-something-else",
+       "x is even, but small.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Key: P for “it rains”. Later: P for “the picnic is off”.",
+      "a": "One letter means two statements.",
+      "no": {
+       "P may only stand for rain.": "goes-by-the-topic",
+       "The letters must be R and O.": "thinks-the-letter-has-a-meaning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "P stands for “the tap drips” in line 1 of an argument.",
+      "a": "the tap drips",
+      "no": {
+       "whatever line 4 is about": "changes-the-meaning",
+       "the tap does not drip": "loses-the-not"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone uses A and B in place of P and Q.",
+      "a": "nothing, if each letter keeps its statement",
+      "no": {
+       "the argument is no longer valid": "thinks-the-letter-has-a-meaning",
+       "A must be truer than B": "thinks-the-letter-has-a-meaning"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In algebra x can be 3 or 7.",
+      "a": "true or false",
+      "no": {
+       "any number": "takes-a-letter-for-a-thing",
+       "a little true": "thinks-a-statement-can-be-half-true"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The box is heavy.”",
+      "a": "what “heavy” means here",
+      "no": {
+       "who owns the box": "may-be-guessing",
+       "which letter comes first": "thinks-the-letter-has-a-meaning"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "If the dog is fed, it sleeps. If the oven is hot, the bread bakes.",
+      "a": "the form “If P, then Q”",
+      "no": {
+       "the statement P": "goes-by-the-topic",
+       "nothing at all": "goes-by-the-topic"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“If P, then Q. P. So Q.”",
+      "a": "If I run, I sweat. I run. So I sweat.",
+      "no": {
+       "If I run, I sweat. I sweat. So I run.": "turns-the-if-around",
+       "I run. I sweat. So I run and sweat.": "goes-by-the-topic"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“P or Q. Not P. So Q.”",
+      "a": "Tea or milk. No tea. So milk.",
+      "no": {
+       "Tea or milk. Tea. So no milk.": "loses-the-not",
+       "If tea, then milk. No tea. So milk.": "mixes-if-and-or"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "All forms “If P, then Q. P. So Q.” are valid.",
+      "a": "You check it once for all topics.",
+      "no": {
+       "All conclusions are then true.": "mixes-valid-and-true",
+       "You need no premises any more.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "P is true, Q is false.",
+      "a": "P or Q",
+      "no": {
+       "P and Q": "mixes-and-with-or",
+       "not P": "loses-the-not"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "P is false, Q is true.",
+      "a": "not P and Q",
+      "no": {
+       "P and Q": "mixes-and-with-or",
+       "not Q": "loses-the-not"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If the car is out of gas, it stops. The car does not stop.” P: the car is out of gas.",
+      "a": "not Q",
+      "no": {
+       "not P": "changes-the-meaning",
+       "Q": "loses-the-not"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: P: it snows. Q: the road is white.\nLine 2: If it snows, the road is white: If P, then Q\nLine 3: The road is not white: not P",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Key: P for “Ana and Ben sing”.",
+      "a": "Then each part can be denied alone.",
+      "no": {
+       "One letter may only stand for one person.": "takes-a-letter-for-a-thing",
+       "Because a letter can have no “and”.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "P: the shop is open. Q: the light is on.",
+      "a": "If not P, then not Q",
+      "no": {
+       "If not Q, then not P": "turns-the-if-around",
+       "If P, then Q": "loses-the-not"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“P and Q. So P.”",
+      "a": "It is cold and dark. So it is cold.",
+      "no": {
+       "It is cold or dark. So it is cold.": "mixes-and-with-or",
+       "It is cold. So it is cold and dark.": "goes-by-the-topic"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "P: Ana sings. Q: Ben sings.",
+      "a": "when neither of them sings",
+      "no": {
+       "when only one of them sings": "mixes-and-with-or",
+       "when both of them sing": "mixes-and-with-or"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "P is a false statement.",
+      "a": "true",
+      "no": {
+       "false": "loses-the-not",
+       "neither true nor false": "thinks-a-statement-can-be-half-true"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "P: the gate is shut. Q: the dog is in.",
+      "a": "The gate is shut, but the dog is not in.",
+      "no": {
+       "The gate is not shut, but the dog is in.": "loses-the-not",
+       "If the gate is shut, the dog is not in.": "mixes-if-and-and"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-bones-new-skin",
+   "can": "skeleton",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "If the ice is thin, the pond is closed. The ice is thin. So the pond is closed.",
+      "k": "P: the ice is thin; Q: the pond is closed",
+      "f": "If P, then Q. P. So Q.",
+      "v": "yes"
+     },
+     {
+      "a": "If the cake is done, the kitchen smells good. The kitchen smells good. So the cake is done.",
+      "k": "P: the cake is done; Q: the kitchen smells good",
+      "f": "If P, then Q. Q. So P.",
+      "v": "no: something else may smell good"
+     },
+     {
+      "a": "The cat is in the barn or on the roof. It is not on the roof. So it is in the barn.",
+      "k": "P: the cat is in the barn; Q: the cat is on the roof",
+      "f": "P or Q. Not Q. So P.",
+      "v": "yes"
+     },
+     {
+      "a": "If the train is on time, Noa is here by six. Noa is not here by six. So the train is not on time.",
+      "k": "P: the train is on time; Q: Noa is here by six",
+      "f": "If P, then Q. Not Q. So not P.",
+      "v": "yes"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the argument: {a}",
+   "ask": "underline each complete statement and give it a letter; write the key ({k}) | write the argument with letters only ({f}) | cover the first text; fill the form with a story of your own about something quite different | does the conclusion have to be true, if the premises are? answer for the form, not for the story ({v}) | give the form to somebody, or read it again tomorrow: can the first story still be guessed from it? why not? | what is won by the letters, and what is lost?",
+   "watch": [
+    {
+     "see": "the key has single words such as “ice”",
+     "means": "a word is not true or false",
+     "next": "make a whole sentence of it"
+    },
+    {
+     "see": "“not” went into the key and is written again in the form",
+     "means": "then it counts twice",
+     "next": "keep the key without “not”, if you can"
+    },
+    {
+     "see": "the new story changes the second line",
+     "means": "then it has another form",
+     "next": "put your finger on each letter and read the story along"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "arguments with fresh sentences": "no form for logic; two fixed lists",
+  "truth tables, signs such as ∧ and →": "later topics"
+ },
+ "sources": [
+  "https://cs.hmc.edu/courses/2023/fall/cs81/english-to-wffs",
+  "https://iep.utm.edu/val-snd/"
+ ],
+ "lines": {
+  "form": "Which form does it have?",
+  "form.r1": "P is “it rains”. The second line says P.",
+  "form.r2": "The second line says the first part of the rule.",
+  "form.r3": "The second line says that the first part is true for 14.",
+  "form.r4": "P is “the battery is empty”, and it is given.",
+  "form.r5": "The second line says P.",
+  "form.r6": "P is “it does not snow”. The “not” belongs to P, and the second line says P.",
+  "form.r7": "P is “the shop is closed”.",
+  "form.r8": "The first part is given.",
+  "form.r9": "The second line says P.",
+  "form.r10": "P is “the milk is sour”.",
+  "form.r11": "The second line says Q, the second part of the rule.",
+  "form.r12": "Q is “she stays home”. The argument goes from Q back to P.",
+  "form.r13": "The second line says Q.",
+  "form.r14": "From the second part back to the first.",
+  "form.r15": "Q is “you smile”.",
+  "form.r16": "The second line says Q, and the end shows how badly this form can go.",
+  "form.r17": "From Q back to P.",
+  "form.r18": "P is “there is no wind”. The second line says Q.",
+  "form.r19": "Q is “he runs”.",
+  "form.r20": "The second line says Q, and the conclusion says P.",
+  "form.r21": "The second line says “not Q”.",
+  "form.r22": "Not Q, so not P.",
+  "form.r23": "The second part is denied.",
+  "form.r24": "Q is “the door is open”, and it is denied.",
+  "form.r25": "Not Q, so not P.",
+  "form.r26": "The second line denies Q.",
+  "form.r27": "Not Q, so not P.",
+  "form.r28": "The second part is denied.",
+  "form.r29": "Q is “the river rises”.",
+  "form.r30": "Not Q, so not P.",
+  "let.i1": "Which one can the letter P stand for in logic?",
+  "let.i1.why": "P stands for something that is true or false.",
+  "let.i2": "Which one can the letter Q stand for in logic?",
+  "let.i2.why": "The statement is false, and that is allowed.",
+  "let.i3": "What does “If P, then Q” say?",
+  "let.i3.why": "Put each statement in the place of its letter.",
+  "let.i4": "How do you write “We swim, but the sun does not shine”?",
+  "let.i4.why": "“But” claims both parts, like “and”.",
+  "let.i5": "How do you write “I wear a hat if it is cold”?",
+  "let.i5.why": "The condition comes after “if”, wherever it stands in the sentence.",
+  "let.i6": "How do you write “You may ride only if you have a ticket”?",
+  "let.i6.why": "Whoever may ride has a ticket. A ticket alone may not be enough.",
+  "let.i7": "How do you write “Neither of them plays”?",
+  "let.i7.why": "Both are denied.",
+  "let.i8": "How do you write “At least one of them plays”?",
+  "let.i8.why": "In logic “or” allows both.",
+  "let.i9": "What does “not P” say?",
+  "let.i9.why": "The two nots cancel. A door can be unlocked and still shut.",
+  "let.i10": "Which one is “not P”?",
+  "let.i10.why": "“Not P” is true on all six other days.",
+  "let.i11": "What is “not P”?",
+  "let.i11.why": "A whole number that is not even is odd.",
+  "let.i12": "What is wrong with this key?",
+  "let.i12.why": "Take a second letter for the second statement.",
+  "let.i13": "What does P stand for in line 4?",
+  "let.i13.why": "A letter keeps its statement to the end.",
+  "let.i14": "What changes?",
+  "let.i14.why": "The letters are only labels.",
+  "let.i15": "What can a letter in logic be?",
+  "let.i15.why": "It stands for a statement, and that has one of two values.",
+  "let.i16": "What must be fixed before you use it as P?",
+  "let.i16.why": "Say, for example, “over 40 pounds”. Then it is true or false.",
+  "let.i17": "What do both have in common?",
+  "let.i17.why": "The topics differ, the form is the same.",
+  "let.i18": "Which story has this form?",
+  "let.i18.why": "The second line must repeat the part after “if”.",
+  "let.i19": "Which story has this form?",
+  "let.i19.why": "One of two is left.",
+  "let.i20": "Why is that so useful?",
+  "let.i20.why": "The form is the same for every topic. True premises then always give a true conclusion.",
+  "let.i21": "Which one is true?",
+  "let.i21.why": "“Or” needs at least one true part.",
+  "let.i22": "Which one is true?",
+  "let.i22.why": "“Not P” is true, and Q is true.",
+  "let.i23": "What does the second sentence say? Q: the car stops.",
+  "let.i23.why": "It denies the second part of the rule.",
+  "let.i24": "Where is the first mistake?",
+  "let.i24.why": "“The road is not white” denies Q, so it is “not Q”.",
+  "let.i25": "Why can it be better to use two letters?",
+  "let.i25.why": "“Ana sings, but Ben does not” cannot be written with that one letter.",
+  "let.i26": "How do you write “If the shop is not open, the light is not on”?",
+  "let.i26.why": "Each statement gets its own “not”. The condition stays after “if”.",
+  "let.i27": "Which story has this form?",
+  "let.i27.why": "First both are claimed, and then one of them alone.",
+  "let.i28": "When is “P or Q” false?",
+  "let.i28.why": "One singer is enough to make it true. In logic, two are fine as well.",
+  "let.i29": "What is “not P”?",
+  "let.i29.why": "The statement “not P” says that P is false, and that is so.",
+  "let.i30": "What does “P and not Q” say?",
+  "let.i30.why": "The “not” belongs to Q only, and “but” joins like “and”."
+ }
+}

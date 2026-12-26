@@ -63,6 +63,21 @@
    "looks": "finds evidence in a bare claim",
    "suggests": "may be convinced by a strong word",
    "next": "point to the thing seen or heard on the stage"
+  },
+  "overlooks-the-effect": {
+   "looks": "misses that an effect is named",
+   "suggests": "may have missed that it names an effect on the audience",
+   "next": "ask whether it says what the audience feels, thinks or does"
+  },
+  "takes-praise-for-an-effect": {
+   "looks": "takes praise for an effect",
+   "suggests": "may have taken praise for an effect",
+   "next": "ask whether it says what the audience feels, thinks or does"
+  },
+  "does-not-see-the-wall": {
+   "looks": "says there is no wall where one stands unbroken",
+   "suggests": "may notice the wall only when somebody breaks it",
+   "next": "ask whether the people in the story act as if no one is watching"
   }
  },
  "tasks": [
@@ -89,7 +104,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -97,7 +112,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -105,7 +120,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -113,7 +128,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -121,7 +136,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -129,7 +144,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -137,7 +152,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -145,7 +160,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -153,7 +168,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -161,7 +176,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -169,7 +184,7 @@
       "g": "s",
       "e": {
        "b": "sees-a-break-in-any-odd-thing",
-       "n": "overlooks-the-break"
+       "n": "does-not-see-the-wall"
       }
      },
      {
@@ -265,7 +280,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -273,7 +288,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -281,7 +296,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -289,7 +304,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -297,7 +312,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -305,7 +320,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -313,7 +328,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -321,7 +336,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -329,7 +344,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -337,7 +352,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      },
      {
@@ -345,7 +360,7 @@
       "g": "n",
       "e": {
        "b": "forgets-the-time",
-       "s": "overlooks-the-break"
+       "s": "forgets-the-time"
       }
      }
     ]
@@ -415,7 +430,7 @@
       "t": "“The break is brilliant.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -423,7 +438,7 @@
       "t": "“It works really well here.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -431,7 +446,7 @@
       "t": "“The writer uses this device skillfully.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -439,7 +454,7 @@
       "t": "“The scene is unforgettable.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -447,7 +462,7 @@
       "t": "“This moment is very interesting.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -455,7 +470,7 @@
       "t": "“The look into the camera is super effective.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -463,7 +478,7 @@
       "t": "“It is a clever trick by the director.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -471,7 +486,7 @@
       "t": "“The break gives the play something special.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -479,7 +494,7 @@
       "t": "“The director has found a truly wonderful answer to a very hard scene.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -487,7 +502,7 @@
       "t": "“It is by far the best and boldest moment of the whole long evening.”",
       "g": "c",
       "e": {
-       "e": "sees-evidence-where-none-is",
+       "e": "takes-praise-for-an-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -495,7 +510,7 @@
       "t": "“It makes the audience feel guilty.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -503,7 +518,7 @@
       "t": "“It makes us trust the narrator less.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -511,7 +526,7 @@
       "t": "“The break turns fear into laughter.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -519,7 +534,7 @@
       "t": "“We stop feeling with the hero and begin to judge.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -527,7 +542,7 @@
       "t": "“It makes us accomplices of the thief.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -535,7 +550,7 @@
       "t": "“It reminds us that we are only watching.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -543,7 +558,7 @@
       "t": "“It slows the story and makes us think.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -551,7 +566,7 @@
       "t": "“The audience feels closer to her than to the others.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -559,7 +574,7 @@
       "t": "“It takes away our hope that the family will still find a way out.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },
@@ -567,7 +582,7 @@
       "t": "“By the end it has turned the whole audience from guests into judges.”",
       "g": "e",
       "e": {
-       "c": "overlooks-the-evidence",
+       "c": "overlooks-the-effect",
        "p": "sees-evidence-where-none-is"
       }
      },

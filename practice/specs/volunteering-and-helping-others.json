@@ -34,7 +34,7 @@
   },
   "must-overlooked": {
    "looks": "overlooks that somebody has to do it",
-   "suggests": "no money is named",
+   "suggests": "nobody is paid, so your child may miss that somebody has to do it",
    "next": "ask: could this person say no?"
   },
   "free-will-overlooked": {
@@ -61,6 +61,16 @@
    "looks": "thinks one helps to be praised",
    "suggests": "being thanked is nice",
    "next": "ask: and if nobody saw it?"
+  },
+  "a-job-is-a-must": {
+   "looks": "takes paid work for a duty",
+   "suggests": "a job has duties, so your child may think that the person has to do it",
+   "next": "ask: does the person get money for it?"
+  },
+  "looks-like-a-job": {
+   "looks": "takes a duty for paid work",
+   "suggests": "it is work or has to do with money, so your child may think that it is paid",
+   "next": "ask: does the person get money, or must they do it?"
   }
  },
  "tasks": [
@@ -93,7 +103,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -101,7 +111,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -117,7 +127,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -125,7 +135,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -141,7 +151,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -149,7 +159,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -165,7 +175,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -173,7 +183,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -189,7 +199,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -197,7 +207,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -213,7 +223,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -221,7 +231,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -237,7 +247,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -245,7 +255,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -261,7 +271,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -269,7 +279,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -285,7 +295,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -293,7 +303,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -309,7 +319,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -317,7 +327,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      },
      {
@@ -333,7 +343,7 @@
       "g": "p",
       "e": {
        "v": "pay-overlooked",
-       "m": "must-overlooked"
+       "m": "a-job-is-a-must"
       }
      },
      {
@@ -341,7 +351,7 @@
       "g": "m",
       "e": {
        "v": "must-overlooked",
-       "p": "pay-overlooked"
+       "p": "looks-like-a-job"
       }
      }
     ]

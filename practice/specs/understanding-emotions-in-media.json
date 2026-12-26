@@ -53,6 +53,11 @@
    "looks": "does not see that something is wanted from the viewer",
    "suggests": "may read it as information",
    "next": "look for the verb: buy, tap, share, vote"
+  },
+  "takes-a-fact-for-a-feeling": {
+   "looks": "takes a statement one can check for a feeling",
+   "suggests": "it may touch you or sound like praise, but one can check it",
+   "next": "ask: could you count it, measure it or look it up?"
   }
  },
  "tasks": [
@@ -368,63 +373,63 @@
       "t": "The bridge was closed on May 3.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "This film lasts 104 minutes.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "One shoe weighs 280 grams.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "Our team won 2 to 1.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "Her song came out in 2019.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "It is a series in eight parts.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "There are two hospitals in town.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "On Mondays the museum is closed.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {
       "t": "Nine out of ten people in our test liked it.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       },
       "w": "w1"
      },
@@ -432,7 +437,7 @@
       "t": "The moon is made of cheese.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       },
       "w": "w2"
      },
@@ -440,7 +445,7 @@
       "t": "The bus was 40 minutes late.",
       "g": "f",
       "e": {
-       "m": "takes-feeling-for-fact"
+       "m": "takes-a-fact-for-a-feeling"
       }
      },
      {

@@ -1,0 +1,112 @@
+{
+ "title": "What moral words do",
+ "intro": "You are learning what people do when they say “good”, “wrong” or “ought”.",
+ "errors": {
+  "purpose-for-moral": {
+   "means": "The same “good” or “should” can do different jobs.",
+   "next": "Ask “Good for what?” If there is an answer, it is the purpose use."
+  },
+  "taste-for-moral": {
+   "means": "A liking and a judgment can use the same words.",
+   "next": "Ask: would the speaker say that others are wrong if they disagree?"
+  },
+  "takes-another-theory": {
+   "means": "You may be going by the example, not by what the sentence is said to do.",
+   "next": "Ask: does it state, voice or guide?"
+  }
+ },
+ "tasks": {
+  "which-good-is-meant": {
+   "title": "Which “good”?",
+   "about": "This checks whether you can tell three uses of good, right and ought."
+  },
+  "what-does-the-sentence-do": {
+   "title": "Which theory?",
+   "about": "This checks whether you can tell which theory of moral talk is described."
+  },
+  "is-that-what-good-means": {
+   "title": "Is that what good means?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says:\n{d}",
+   "say": "Put the definition in the place of the word in three sentences of your own. Does each still say the same?\nThen ask Moore’s question: “It is ..., but is it good?” Is that a real question, or an empty one? An empty one is “He is a bachelor, but is he unmarried?”\nSome thoughts:\n{x}\nLast, how could the person who gave the definition reply?",
+   "watch": [
+    {
+     "see": "If all three sentences still work:",
+     "means": "You may have picked easy ones.",
+     "next": "Take a sentence in which somebody disagrees with the crowd."
+    },
+    {
+     "see": "If Moore’s question sounds silly to you:",
+     "means": "That would speak for the definition.",
+     "next": "Ask somebody else whether it sounds silly to them."
+    },
+    {
+     "see": "If you want to say that the word has no meaning then:",
+     "means": "G. E. Moore did not think so.",
+     "next": "Say that it has a meaning, and perhaps no shorter word for it."
+    },
+    {
+     "see": "If the definition fits “good knife” but not “good deed”:",
+     "means": "These are two uses of one word.",
+     "next": "Say which use the definition is about."
+    }
+   ],
+   "values": {
+    "“Good” just means: pleasant.": "“Good” just means “pleasant”.",
+    "“Right” just means: allowed by law.": "“Right” just means “allowed by law”.",
+    "“Good” just means: what most of us are for.": "“Good” just means “what most of us are for”.",
+    "“Good” just means: it helps people to live well.": "“Good” just means “it helps people to live well”.",
+    "“the prank was pleasant, but was it good?” sounds like a real question; reply: maybe we only have not thought it through": "“The prank was pleasant, but was it good?” sounds like a real question. A reply: maybe we have only not thought it through.",
+    "“it is legal, but is it right?” people ask that all the time; reply: perhaps they mean a law as it should be, and that takes us back to right": "“It is legal, but is it right?” People ask that all the time. A reply: perhaps they mean a law as it should be, and that takes us back to right.",
+    "“most are for it, but is it good?” is just what a minority asks; reply: maybe the minority hopes that more will be for it later": "“Most are for it, but is it good?” is just what a minority asks. A reply: maybe the minority hopes that more will be for it later.",
+    "“it helps them to live well, but is it good?” already sounds stranger; some thinkers defend this one; reply: a true definition can still surprise, as water was found to be H2O": "“It helps them to live well, but is it good?” already sounds stranger. Some thinkers defend this one. A reply: a true definition can still surprise us."
+   }
+  },
+  "boo-and-if": {
+   "title": "Boo and if",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A theory of moral talk:\n{t}",
+   "say": "Explain it in two sentences with the example “Breaking promises is wrong.” What does it explain well?\nThen try it on these:\n1. “Is breaking promises wrong?”\n2. “If breaking promises is wrong, then getting your brother to do it is wrong too.”\n3. “I used to think it was fine. I was mistaken.”\nWhich is hard for the theory? Some thoughts:\n{x}\nWrite the best reply you can find.",
+   "watch": [
+    {
+     "see": "If you say that emotivists find morality unimportant:",
+     "means": "They cheer and boo for what matters most to them.",
+     "next": "Write what a caring emotivist would say."
+    },
+    {
+     "see": "If all three sentences seem easy:",
+     "means": "The words may be hiding the trouble.",
+     "next": "Say them with “boo” or “do not” in place of “wrong”, and mark the one that breaks."
+    },
+    {
+     "see": "If you mix up “voices” and “reports”:",
+     "means": "“Ouch!” voices pain, and “I am in pain” reports it.",
+     "next": "Try the same with “Boo!” and “I dislike it”."
+    },
+    {
+     "see": "If your reply is weak:",
+     "means": "Philosophers have worked on this for decades.",
+     "next": "Write what would have to be shown."
+    }
+   ],
+   "values": {
+    "Emotivism: moral sentences voice an attitude, like “boo!”": "Emotivism: moral sentences voice an attitude, like “boo!”",
+    "Prescriptivism: moral sentences guide action, like an order to all.": "Prescriptivism: moral sentences guide action, like an order to all.",
+    "Cognitivism: moral sentences state beliefs that are true or false.": "Cognitivism: moral sentences state beliefs that are true or false.",
+    "explains why moral talk is heated and moves us; hard: “if boo, then ...” makes no sense; reply: we also voice attitudes about how attitudes fit together": "It explains why moral talk is heated and moves us. Hard: “If boo, then ...” makes no sense. A reply: we also voice attitudes about how attitudes fit together.",
+    "explains why saying and doing belong together; hard: an order cannot be “mistaken”; reply: I can take back an order that I would not want for all": "It explains why saying and doing belong together. Hard: an order cannot be “mistaken”. A reply: I can take back an order that I would not want for all.",
+    "explains questions, “if” sentences and mistakes easily; hard: what are these truths about, and why do they move us? reply: numbers cannot be seen either": "It explains questions, “if” sentences and mistakes easily. Hard: what are these truths about, and why do they move us? A reply: numbers cannot be seen either."
+   }
+  }
+ },
+ "lines": {
+  "use": "What does the word do here? Tap one. Then tap the check mark.",
+  "use.m": "The word judges how to treat others or what kind of person to be.",
+  "use.p": "The word answers to “Good for what?” or “To do what?”",
+  "use.t": "The word tells of a taste, and another taste is no mistake.",
+  "theory": "Somebody explains moral talk. Which theory is it? Tap one. Then tap the check mark.",
+  "theory.s": "The sentence is said to describe, so it can be correct or mistaken.",
+  "theory.v": "The sentence is said to let out a feeling, and to state nothing.",
+  "theory.g": "The sentence is said to guide action, like an order for all like cases."
+ }
+}

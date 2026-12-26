@@ -24,47 +24,68 @@ status: validated
 # Composition and Visual Organization
 
 ## Core Idea
-Composition is the intentional arrangement of visual elements to create meaning and guide viewer attention. Effective composition considers spatial relationships, visual weight distribution, focal points, and the movement of the viewer's eye through the image. It determines what viewers see first, where they look next, and what they remember. Strong composition makes the difference between a scattered collection of elements and a cohesive, purposeful whole that communicates effectively.
+Composition is how the parts of a picture are arranged. You choose the frame, the place, the size, what is in front and which way things turn. The same parts can say something else when you arrange them in another way. To find out what a choice does, change only that one and compare. No arrangement is right for everything.
 
 ## How It's Best Learned
-Analyze the composition of successful artworks and designs by sketching where attention goes and tracing eye movement. Create multiple compositions with the same elements arranged differently to see how composition directly affects communication.
+1. Draw five things on slips, each in two sizes.
+2. Lay them in a frame so that they say one sentence, for example: the child is lost.
+3. Sketch the arrangement in one minute.
+4. Lay the same things again so that they say another sentence.
+5. Write which choice did it: frame, place, size, overlap or turn.
+6. Let somebody match the sketches with the sentences.
+
+If you are stuck, change only one thing. Make the change very large and look again. Then ask what the picture says now that it did not say before.
 
 ## Common Misconceptions
-- Thinking composition is about symmetrical, centered arrangements—many effective compositions are asymmetrical and off-center.
-- Assuming good composition happens by accident—in reality, it's typically intentional, planned, and refined through iteration.
+- “The main thing belongs in the middle.” It can go there. At the edge it says something else.
+- “The main thing must never be in the middle.” Thirds are a helper for trying places, not a law.
+- “Composition is what is in the picture.” It is how the parts stand. The same parts can be laid in many ways.
+- “Good composition makes everybody look the same way.” In a test, people found the main places, but in different orders.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following best explains how a designer creates a clear focal point in a composition?"
+- question: "Two pictures show the same boy and dog. In the second, the edge of the picture cuts off the dog. Which choice was changed?"
   type: multiple-choice
   options:
-    - "By centering the most important element and surrounding it with symmetrical elements"
-    - "By placing the most important element in the exact center of the frame"
-    - "By giving the focal element higher visual weight through contrast, size, or isolation relative to its surroundings"
-    - "By repeating the focal element multiple times so the viewer cannot miss it"
-  answer: 2
-  explanation: "A focal point is created by contrast — the focal element must differ from its surroundings in some meaningful visual property (size, color, value, texture, isolation). Centering works in some contexts but is not the defining mechanism. Repetition of an element actually distributes attention rather than concentrating it."
+    - "the frame"
+    - "the size"
+    - "the place"
+    - "the turn"
+  answer: 0
+  explanation: "The scene is the same, and only the edge was moved. The dog has neither grown nor walked."
 
-- question: "Symmetrical compositions are inherently stronger and more professional than asymmetrical ones."
+- question: "A picture with its main thing in the middle is badly composed."
   type: true-false
   answer: false
-  explanation: "Symmetry creates balance but can also produce static, predictable compositions with limited visual energy. Many of the most effective compositions in art and design are asymmetrical — they distribute visual weight unevenly to create tension, movement, and interest. The goal is effective communication, not adherence to a symmetry rule."
+  explanation: "A clock in the middle of a sign is easy to find. The middle and the edge say different things."
 
-- question: "How does visual weight influence the path a viewer's eye takes through a composition?"
+- question: "You have a house, a child and a dog. Arrange them so that the picture says “the child is lost”. Which choices do you use, and how would you check it?"
   type: short-answer
-  answer: "Elements with higher visual weight (larger size, higher contrast, bright or saturated colors, complex textures, or human faces) attract the eye first. By deliberately distributing visual weight, a designer can sequence what the viewer sees — drawing attention to the focal point first, then guiding it through secondary and supporting elements in an intentional order."
-  explanation: "The eye does not move randomly through a composition. It is drawn to elements with the most visual weight, then moves to the next most prominent, following a path determined by how weight is distributed and balanced. Understanding this allows designers to sequence information and control narrative order within a single image."
+  answer: "For example: draw the child small, leave wide room around it, put the house at the far edge. Show it without a title and ask: What is going on here?"
+  explanation: "Size, place and empty room carry the message. If others read something else, change one choice and ask again."
 ```
 
 ## Explainer
 
-Composition is the foundational act of visual decision-making: you are choosing what appears in the frame, where it appears, how large it is relative to other elements, and how all the pieces relate spatially. Everything else — color, texture, typography, detail — is layered on top of compositional structure. A well-composed image with weak color still communicates; a beautifully colored image with poor composition confuses. This is why understanding composition is the entry point into visual design thinking.
+Composition is the way the parts of a picture are arranged inside a frame. The parts are what you show. The composition is how you show them.
 
-The most important compositional concept is **focal point**: the one element that draws the viewer's attention first. A composition without a focal point distributes attention equally, leaving the viewer unsure where to look and unable to extract a primary message. A focal point is created by **contrast** — the focal element must differ from its surroundings in some visual dimension. It can be larger than surrounding elements, brighter or more saturated when everything else is muted, isolated when everything else is clustered, or sharply detailed when everything else is soft. The specific mechanism matters less than the principle: the focal element must stand out.
+You have five main choices. The frame sets what is inside the picture. Place sets where each thing stands. Size sets how large it is. Overlap sets what is in front. Turn sets which way a thing faces or points.
 
-Beyond the focal point, good composition guides the eye through the rest of the image in an intentional sequence. **Visual weight** is the perceived heaviness of an element — how strongly it pulls attention. Heavy elements include large shapes, high-contrast areas, warm or saturated colors, complex textures, and human faces (the eye is drawn to faces by deep perceptual habit). By distributing visual weight across the composition, a designer creates a path: the eye arrives at the heaviest element first, then moves to the next, creating a flow through the image. Artists speak of leading the eye — literally directing the viewer's gaze through deliberate arrangement.
+Here is a worked example. You are making a poster against leaving dogs in hot cars. Your parts are a car, a dog, the sun and one line of text.
 
-**Balance** is how visual weight is distributed across the compositional space. Symmetrical balance places equal weight on both sides of a central axis; it creates stability and calm but can feel static. Asymmetrical balance places different elements of equivalent visual weight at different positions — a small, bright element can balance a large, muted one. Asymmetry creates tension and dynamism while still feeling resolved. Neither approach is superior; the choice depends on what emotional register the composition should occupy.
+In your first sketch, all the things have the same size and stand in a row. A friend looks and says, “Something about cars.”
 
-The key mental shift in learning composition is moving from passive arrangement (put things where they fit) to active arrangement (put things where they need to be to communicate). A photographer deciding where to stand, a graphic designer choosing where to place a headline, a painter deciding where to put the lightest value — all are making compositional decisions that determine whether the final work communicates its intent. Composition is not a constraint on creativity but the structure that gives creative decisions meaning.
+In your second sketch, you change only the size. Now the sun is huge and the car is small. Your friend says, “A hot day.”
+
+In your third sketch, you move the frame in close. Now one sees the car window and the dog behind it. Your friend says, “The dog is too hot.” That is the message you wanted.
+
+Change one choice at a time. Then you know which change did the work.
+
+Helpers give you places to try. Cut the frame into thirds and try putting things on those lines. For a frame 30 inches wide, the upright lines stand at 10 inches and 20 inches. Try the middle as well.
+
+What a frame leaves out matters. A man who seems to fall may really be jumping into a pool. Cut off the pool, and the reason for the jump is gone.
+
+You can also put a composition in words for somebody who listens. Say where each thing is and how large it is. Say what is empty and what is cut off.
+
+No arrangement is right for everything. Ask what this picture has to say, try it, and compare.

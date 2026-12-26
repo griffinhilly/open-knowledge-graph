@@ -61,6 +61,21 @@
    "looks": "puts it in another group, with no clear pattern",
    "suggests": "may be guessing, or the groups are not clear yet",
    "next": "take two items together and say the reason aloud for each"
+  },
+  "overlooks-the-warm-time": {
+   "looks": "says the clock has not started though the food stood warm",
+   "suggests": "may have missed that the food stood out of the cold",
+   "next": "add all the times out of the cold on one line"
+  },
+  "adds-the-time-wrong": {
+   "looks": "calls it within the limit though the time is over",
+   "suggests": "may have missed a stretch of time, or slipped in adding",
+   "next": "add all the times out of the cold on one line"
+  },
+  "overlooks-the-safe-temperature": {
+   "looks": "counts the hours though the food was cold or hot enough",
+   "suggests": "may look at the time and not at the temperature",
+   "next": "look at the temperature first: is it 40°F or colder, or 140°F or hotter?"
   }
  },
  "tasks": [
@@ -96,7 +111,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w2"
      },
@@ -105,7 +120,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w3"
      },
@@ -114,7 +129,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w4"
      },
@@ -123,7 +138,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w5"
      },
@@ -132,7 +147,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w6"
      },
@@ -141,7 +156,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w7"
      },
@@ -159,7 +174,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w9"
      },
@@ -168,7 +183,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w10"
      },
@@ -177,7 +192,7 @@
       "g": "k",
       "e": {
        "o": "sees-danger-everywhere",
-       "n": "starts-the-clock-late"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w11"
      },
@@ -186,7 +201,7 @@
       "g": "o",
       "e": {
        "k": "forgets-the-hot-day",
-       "n": "forgets-the-hot-day"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w12"
      },
@@ -194,8 +209,8 @@
       "t": "Rice: 1 hour at the meal, 1 hour 30 minutes on the stove, heat off. Room: 70°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       },
       "w": "w13"
      },
@@ -212,16 +227,16 @@
       "t": "Chicken soup: 4 hours on the table, then boiled hard. Room: 70°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "heat-mends-all",
+       "n": "overlooks-the-warm-time"
       }
      },
      {
       "t": "Pizza: from 9:00 in the evening to 7:00 in the morning. Room: 66°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       }
      },
      {
@@ -229,7 +244,7 @@
       "g": "o",
       "e": {
        "k": "forgets-the-hot-day",
-       "n": "forgets-the-hot-day"
+       "n": "overlooks-the-warm-time"
       },
       "w": "w15"
      },
@@ -237,8 +252,8 @@
       "t": "Cream cake: out from 2:00 to 4:30. Room: 71°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       },
       "w": "w16"
      },
@@ -246,8 +261,8 @@
       "t": "Cooked beans: 50 minutes to cool, 45 minutes at the meal, 40 minutes to clear up. Room: 72°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       },
       "w": "w17"
      },
@@ -264,8 +279,8 @@
       "t": "Ham sandwich, no ice pack: packed at 7:30, eaten at 12:00. Bag: 72°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       },
       "w": "w19"
      },
@@ -273,8 +288,8 @@
       "t": "Fried fish: out from 6:00 to 8:45. Room: 70°F.",
       "g": "o",
       "e": {
-       "k": "starts-the-clock-late",
-       "n": "starts-the-clock-late"
+       "k": "adds-the-time-wrong",
+       "n": "overlooks-the-warm-time"
       },
       "w": "w20"
      },
@@ -283,7 +298,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -291,7 +306,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -299,7 +314,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -307,7 +322,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -315,7 +330,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -323,7 +338,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -331,7 +346,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -339,7 +354,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -347,7 +362,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -355,7 +370,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      },
      {
@@ -363,7 +378,7 @@
       "g": "n",
       "e": {
        "k": "wrong-group",
-       "o": "sees-danger-everywhere"
+       "o": "overlooks-the-safe-temperature"
       }
      }
     ]

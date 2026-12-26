@@ -1,0 +1,815 @@
+{
+ "topic": "gestalt-principles-in-visual-perception",
+ "learner": "self",
+ "understand": {
+  "group": "we do not see single dots first: we see rows, pairs and shapes; psychologists in Germany described the rules from 1912 on (Wertheimer, Koffka, Köhler)",
+  "prox": "proximity: things close together are seen as a group",
+  "sim": "similarity: things that look alike are seen as a group",
+  "clos": "closure: gaps are filled, and we see a whole form",
+  "cont": "good continuation: at a crossing we follow the smooth path, not the corner",
+  "fate": "common fate: things that move together are seen as a group",
+  "fight": "two principles can work against each other; which one wins depends on how strong each is",
+  "limits": "the principles describe what people mostly see; critics say that they do not explain how it comes about; what you know plays a part too"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the principle that holds a group together"
+  },
+  "dots": {
+   "claim": "explain",
+   "does": "predicts groups, sets two principles against each other, sees limits"
+  },
+  "fight": {
+   "claim": "produce",
+   "does": "draws a contest of two principles and finds the turning point"
+  },
+  "around": {
+   "claim": "transfer",
+   "does": "finds the principles in the surroundings and tests them by a change"
+  }
+ },
+ "errors": {
+  "names-another-principle": {
+   "looks": "names a principle that is not at work",
+   "suggests": "may know the names and not the test",
+   "next": "ask: what would I change to make the group fall apart?"
+  },
+  "counts-instead-of-grouping": {
+   "looks": "counts single dots or looks at the whole field only",
+   "suggests": "may not ask which dots hold together",
+   "next": "half shut your eyes: what holds together?"
+  },
+  "one-principle-always-wins": {
+   "looks": "thinks that one principle is always the strongest",
+   "suggests": "may have kept one example as a law",
+   "next": "make the gaps larger step by step: when does the group change?"
+  },
+  "describing-is-explaining": {
+   "looks": "takes the name of a principle for its cause",
+   "suggests": "may think that a name answers why",
+   "next": "ask: how would I find out why?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-principle-holds",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "p": "closeness",
+     "s": "likeness",
+     "c": "closing a gap",
+     "f": "following a smooth path"
+    },
+    "items": [
+     {
+      "t": "Six equal dots, two and two: pair, gap, pair, gap, pair.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Equal dots stand in a square field. The gaps from left to right are small, the gaps from top to bottom large: you see rows.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A handful of coins in one corner of the table, another handful in the other corner.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Stars of equal brightness; seven of them stand near one another in an otherwise thin part of the sky.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Equal upright strokes, two narrow, one wide space, two narrow, one wide space.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Words on a line: the letters of one word stand tight, and between words there is a space.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Equal birds on a wire: three together, then a yard of wire, then four.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Footprints in the snow come in twos.",
+      "g": "p",
+      "e": {
+       "s": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A square field of dots with equal gaps. One row is black, the next white: you see rows.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Twelve red and twelve blue dots are mixed evenly over a page. You see the reds and the blues.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "In an even field of circles, some are swapped for squares, and these seem to form a letter.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Players of two teams run all over the field. The shirts tell who belongs together.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "An even row of strokes; every third one is thick.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "In an even sheet of small arrows, those that point left stand out as one patch.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "On an evenly set shelf the green books are seen as one set, although others stand between them.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Evenly spaced beads: large, large, small, small, large, large, small, small.",
+      "g": "s",
+      "e": {
+       "p": "names-another-principle",
+       "c": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A circle drawn with four breaks in its line. You see a circle.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Three black disks, each with a wedge cut out, make you see a triangle that nobody drew.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A panda in black patches only; nobody drew the edge of its white back.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "The letters of a stencil have bridges, and still each one is read as a whole letter.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Eight short dashes stand around an empty field, and you see a box.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A few brush strokes, with white between them, are read as a horse.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "A word on an old wall has lost some bits of its letters, and you still see each letter whole.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Four corner marks on a sheet are seen as one rectangle.",
+      "g": "c",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "f": "names-another-principle"
+      }
+     },
+     {
+      "t": "Two wavy lines cross. You see two waves, not four arms that meet.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "A road on a map runs under a bridge and comes out in the same direction. You see one road.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "An X is seen as two straight strokes, not as two corners that touch.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "A river of dots bends gently, a second one crosses it, and each keeps its course.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "Two cables cross behind each other in a tangle; you trace one by its even bend.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "A branch passes behind a pole. The two pieces lie in one line and are seen as one branch.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "In a knot pattern, a band is seen to go on in its curve at each crossing.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     },
+     {
+      "t": "At a crossing of two paths in the snow, you see each path go straight on.",
+      "g": "f",
+      "e": {
+       "p": "names-another-principle",
+       "s": "names-another-principle",
+       "c": "names-another-principle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dots-that-hold",
+   "can": "dots",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dots",
+    "items": [
+     {
+      "id": "i1",
+      "show": "●●      ●●      ●●\n(Six equal dots in a line: two, a wide gap, two, a wide gap, two.)",
+      "a": "three pairs",
+      "no": {
+       "two groups of three": "counts-instead-of-grouping",
+       "six single dots": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "●  ●  ●  ●\n○  ○  ○  ○\n●  ●  ●  ●\n○  ○  ○  ○\n(Four lines of four dots, all gaps alike. Lines one and three are black, lines two and four are rings.)",
+      "a": "rows that run across",
+      "no": {
+       "columns that run down": "names-another-principle",
+       "a single square without any parts": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "●  ○  ●  ○\n●  ○  ●  ○\n●  ○  ●  ○\n●  ○  ●  ○\n(Four lines of four dots, all gaps alike. In each line black and ring take turns; below each dot is one like it.)",
+      "a": "columns",
+      "no": {
+       "rows": "names-another-principle",
+       "slanting lines": "names-another-principle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "●      ●      ●      ●\n●      ●      ●      ●\n●      ●      ●      ●\n(Equal dots. The gaps from left to right are wide, those from top to bottom are narrow. Columns are seen.)",
+      "a": "closeness, since the dots in a column are nearer",
+      "no": {
+       "likeness, since all the dots are black": "names-another-principle",
+       "closure, since the columns have no line around them": "names-another-principle"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "●○      ●○      ●○\n(Six dots in a line: black and ring close together, a wide gap, black and ring, a wide gap, black and ring.)",
+      "a": "closeness and likeness",
+      "no": {
+       "closure and closeness": "names-another-principle",
+       "likeness and smooth path": "names-another-principle"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "the one by closeness",
+      "no": {
+       "the one by likeness": "names-another-principle",
+       "both, at the same rate": "one-principle-always-wins"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "with a field in which the gaps differ only a little and the colors a lot",
+      "no": {
+       "with a field in which all dots look alike": "names-another-principle",
+       "with a definition": "describing-is-explaining"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "The eight become one group.",
+      "no": {
+       "Nothing new, for all birds are equal.": "counts-instead-of-grouping",
+       "Each of the eight becomes a group of its own.": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "moving together",
+      "no": {
+       "likeness": "names-another-principle",
+       "closing a gap": "names-another-principle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "●  ●  ●  ●\n●  ●  ●  ●\n●  ●  ●  ●\n(Three lines of four equal black dots, all gaps alike.)",
+      "a": "turn every second column into rings",
+      "no": {
+       "turn every second line into rings": "names-another-principle",
+       "push the columns apart": "names-another-principle"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "It stands out from the others.",
+      "no": {
+       "The field falls into rows.": "names-another-principle",
+       "The field falls into columns.": "names-another-principle"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "when so little is left that other forms fit as well",
+      "no": {
+       "as soon as there is one gap": "one-principle-always-wins",
+       "never, if you know what a circle is": "one-principle-always-wins"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "X",
+      "a": "Each stroke goes straight on.",
+      "no": {
+       "The two halves are alike.": "names-another-principle",
+       "The four ends lie close together.": "names-another-principle"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "a cause",
+      "no": {
+       "an example of near dots": "describing-is-explaining",
+       "the name of the law": "describing-is-explaining"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "Most people, most of the time, see such groups.",
+      "no": {
+       "Everybody sees exactly the same thing each time.": "one-principle-always-wins",
+       "Only trained people see groups.": "describing-is-explaining"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "Six equal dots: two close, a wide gap, two close, a wide gap, two close.",
+      "no": {
+       "There are six dots, and they look quite nice in a line.": "counts-instead-of-grouping",
+       "It is a pattern that shows closeness very well.": "describing-is-explaining"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "The groups stay when all gaps are made equal.",
+      "no": {
+       "The groups stay when all dots are made black.": "names-another-principle",
+       "The groups stay when the page is turned upside down.": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "What you know plays a part.",
+      "no": {
+       "Closure is the only principle that people have to learn at school.": "one-principle-always-wins",
+       "The strokes differ from one viewer to the next.": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "They get clearer.",
+      "no": {
+       "They cancel each other out, and single dots are left.": "one-principle-always-wins",
+       "They split into twice as many.": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "●●●      ○○○      ●●●\n(Nine dots in a line: three black, a wide gap, three rings, a wide gap, three black.)",
+      "a": "three groups; the outer two look related",
+      "no": {
+       "two groups, one black, one of rings": "names-another-principle",
+       "one group of nine": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "You see a face in the clouds, then look for its nose.",
+      "no": {
+       "You count nine dots one by one, then add them up.": "counts-instead-of-grouping",
+       "You measure each side of a box with a ruler.": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "●●      ●●      ●●\n(Six equal dots: pair, wide gap, pair, wide gap, pair.)",
+      "a": "one wide gap, in the middle",
+      "no": {
+       "three wide gaps": "counts-instead-of-grouping",
+       "no gap": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A: large black ring. B: small red disk. C: large red disk. D: small black ring.",
+      "a": "A and B",
+      "no": {
+       "A and C": "names-another-principle",
+       "B and C": "names-another-principle"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "●●●●      ●●●●      ●●●●\n(Twelve equal dots in a line: four close together, a wide gap, four, a wide gap, four.)",
+      "a": "three",
+      "no": {
+       "four": "counts-instead-of-grouping",
+       "twelve": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "●  ●  ○  ○  ●  ●  ○  ○\n(Eight marks in a line, all gaps alike: two dots, two rings, two dots, two rings.)",
+      "a": "four pairs, by likeness",
+      "no": {
+       "four pairs, by closeness": "names-another-principle",
+       "two halves, by closeness": "names-another-principle"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "Widen the gaps between the rows.",
+      "no": {
+       "Turn every second row into rings.": "names-another-principle",
+       "Widen the gaps within each row.": "names-another-principle"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "smooth path and likeness",
+      "no": {
+       "closeness and closing a gap": "names-another-principle",
+       "likeness and closing a gap": "names-another-principle"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "a wider gap between small and large",
+      "no": {
+       "a wider gap after every single dot": "counts-instead-of-grouping",
+       "the same size for all of the dots": "counts-instead-of-grouping"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "Ten of them turn away at once.",
+      "no": {
+       "All twenty fly a little faster.": "names-another-principle",
+       "You learn the name of the bird.": "describing-is-explaining"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“The dots form groups because our eyes group them.”",
+      "a": "how eye and brain do the grouping",
+      "no": {
+       "a longer name for the principle": "describing-is-explaining",
+       "more pictures in which it happens": "describing-is-explaining"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-against-each-other",
+   "can": "fight",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "closeness",
+      "b": "likeness of tone",
+      "s": "the gaps between the groups"
+     },
+     {
+      "a": "closeness",
+      "b": "likeness of form",
+      "s": "the gaps between the groups"
+     },
+     {
+      "a": "likeness of tone",
+      "b": "likeness of size",
+      "s": "the difference in size"
+     }
+    ]
+   },
+   "materials": "paper with squares, if you have some | pencil | ruler",
+   "setup": "your two principles: {a} against {b}",
+   "ask": "draw a field of dots, four by four, in which {a} says rows and {b} says columns | what do you see first? | draw it three more times and change only one thing, step by step: {s} | at which step does your eye change sides? | show the four fields to a viewer: rows or columns? if you are alone, look again tomorrow | write one sentence: which one won, and under which condition?",
+   "watch": [
+    {
+     "see": "both principles say rows",
+     "means": "then there is no contest",
+     "next": "write R or C beside each before you draw"
+    },
+    {
+     "see": "two things change at once",
+     "means": "you cannot tell which one did it",
+     "next": "trace the first field and change one thing"
+    },
+    {
+     "see": "the viewer changes sides at another step",
+     "means": "normal; people differ a little",
+     "next": "note both steps"
+    },
+    {
+     "see": "one always wins",
+     "means": "the steps may be too small",
+     "next": "go to an extreme: huge gaps or none"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "principles-around-you",
+   "can": "around",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a kitchen shelf or a desk"
+     },
+     {
+      "w": "the view from a window"
+     },
+     {
+      "w": "a page of a newspaper or a book"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "look at {w}",
+   "ask": "find four groups that your eye makes by itself | write for each: what holds it together? closeness, likeness, a closed form, a smooth path | test each one in your mind or with your hands: which change would break the group? | find a place where two principles disagree | find a group that you see only because you know something | describe one group so that a listener who cannot see it could draw it",
+   "watch": [
+    {
+     "see": "names things that belong together, like cup and saucer",
+     "means": "that is knowledge, not yet a pattern for the eye",
+     "next": "would a stranger from another planet group them?"
+    },
+    {
+     "see": "only closeness is found",
+     "means": "it is the easiest one",
+     "next": "cover the near ones: what else is alike?"
+    },
+    {
+     "see": "the test change does not break the group",
+     "means": "another principle holds it too",
+     "next": "change that one as well"
+    },
+    {
+     "see": "the description lists things only",
+     "means": "the listener needs gaps and looks",
+     "next": "say how far apart, and what is alike"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "forms, signs and maps": "gestalt-principles-in-design",
+  "figure and ground": "figure-ground-relationship",
+  "flips": "figure-ground-ambiguity-and-reversal"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Principles_of_grouping",
+  "https://en.wikipedia.org/wiki/Gestalt_psychology"
+ ],
+ "lines": {
+  "name": "what holds the group together here?",
+  "name.p": "take away the difference in distance, and the groups are gone",
+  "name.s": "the distances are equal; only the look of the parts makes the groups",
+  "name.c": "parts of the outline are missing, and we still see the whole form",
+  "name.f": "at a crossing or a break, the eye goes on in the same direction",
+  "dots.i1": "which groups do most people see?",
+  "dots.i1.why": "the small gaps hold two and two together",
+  "dots.i2": "what do most people see?",
+  "dots.i2.why": "the gaps are alike, so the look decides, and it is the same along each line",
+  "dots.i3": "what do most people see?",
+  "dots.i3.why": "like stands under like, so the groups run from top to bottom",
+  "dots.i4": "which principle is at work here?",
+  "dots.i4.why": "The narrow gaps run from top to bottom. The look is the same everywhere, so it cannot make one group rather than another.",
+  "dots.i5": "two principles disagree here. which two?",
+  "dots.i5.why": "closeness makes mixed pairs; likeness would join the three black ones and the three rings",
+  "dots.i6": "A line of dots has three pairs, each a black dot close to a ring. The wide gaps between the pairs shrink until all gaps are equal. Which grouping gets weaker?",
+  "dots.i6.why": "the difference in distance goes away, the difference in look stays",
+  "dots.i7": "Tim says: “Closeness always beats likeness.” how can he be shown to be wrong?",
+  "dots.i7.why": "one field in which people group by color is enough; either principle can win, depending on strength",
+  "dots.i8": "twenty equal birds fly mixed up. eight of them turn left at the same moment. what do you see?",
+  "dots.i8.why": "moving together holds things together; this is called common fate",
+  "dots.i9": "a gray lizard on gray bark cannot be seen until it runs. which principle helps you?",
+  "dots.i9.why": "likeness hides it in the bark; when it runs, all its spots move as one",
+  "dots.i10": "how would you make this field fall into columns by likeness, without moving a dot?",
+  "dots.i10.why": "pushing apart would also give columns, but by closeness, and it moves dots",
+  "dots.i11": "In an even field of black dots, one single dot is made a ring. What is likely?",
+  "dots.i11.why": "the others are alike and hold together, and the odd one is left alone",
+  "dots.i12": "a circle has gaps in its line. at which point does closing fail?",
+  "dots.i12.why": "a few bits of a curve could belong to an egg, a wave or a circle",
+  "dots.i13": "why do you read this as two lines that cross?",
+  "dots.i13.why": "a V standing on its head and a V would touch at a corner; the straight way is the smoother one",
+  "dots.i14": "“We group near dots because of the law of closeness.” what is missing in this answer?",
+  "dots.i14.why": "the law says that we group near dots; it does not say how eye and brain do it",
+  "dots.i15": "what do the principles claim about people?",
+  "dots.i15.why": "they are tendencies, found by asking many viewers",
+  "dots.i16": "a listener cannot see the dots. which sentence tells enough to predict the groups?",
+  "dots.i16.why": "distances and looks are what the groups depend on",
+  "dots.i17": "which test shows that likeness, not closeness, makes the groups?",
+  "dots.i17.why": "equal gaps take closeness away; if the groups are still there, the look has made them",
+  "dots.i18": "people who read letters every day see a word in a few broken strokes; others see only strokes. what does this suggest?",
+  "dots.i18.why": "the strokes are the same; experience was named among the principles from early on",
+  "dots.i19": "two principles point the same way: near dots are also alike. what happens to the groups?",
+  "dots.i19.why": "both say the same, so there is hardly any other way to see it",
+  "dots.i20": "which groups do closeness and likeness give together?",
+  "dots.i20.why": "the gaps cut the line in three, and the color links first and last",
+  "dots.i21": "a page says: “The whole is seen before its parts.” which case supports it best?",
+  "dots.i21.why": "the form comes first, and the parts get their role from it",
+  "dots.i22": "which change turns three pairs into two groups of three?",
+  "dots.i22.why": "with small gaps between the first three and the last three, one wide gap parts them",
+  "dots.i23": "likeness can come from many traits. which pair of dots is alike in no trait named here?",
+  "dots.i23.why": "A and C are both large, B and C are both red disks; A and B differ in size, color and filling",
+  "dots.i24": "How many groups do most people see?",
+  "dots.i24.why": "The two wide gaps cut the line into three parts of four dots.",
+  "dots.i25": "Which groups do most people see?",
+  "dots.i25.why": "All gaps are alike, so closeness cannot part anything. The look changes after every second mark.",
+  "dots.i26": "A field has five rows of five equal dots, all gaps alike. You want people to see rows, by closeness alone. What do you change?",
+  "dots.i26.why": "Then the dots of one row are nearer to each other than to the next row. Rings would work by likeness.",
+  "dots.i27": "Two straight lines cross like an X. The two upper arms are painted red, the two lower arms blue. Which two principles now disagree?",
+  "dots.i27.why": "The smooth path joins each upper arm to the lower arm across from it. Color joins the two upper arms.",
+  "dots.i28": "Three small and three large dots stand in a line, with equal gaps. Which change makes the two groups clearer by a second principle?",
+  "dots.i28.why": "Likeness parts them already. One wide gap in the same place adds closeness.",
+  "dots.i29": "Twenty equal birds fly as one group. What would split them into two groups for your eye?",
+  "dots.i29.why": "Things that move together are seen together, so two movements make two groups.",
+  "dots.i30": "What would turn this sentence into an explanation?",
+  "dots.i30.why": "A name and more cases describe what we see. A cause tells how it comes about."
+ }
+}

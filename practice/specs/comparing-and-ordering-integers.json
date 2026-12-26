@@ -1,0 +1,512 @@
+{
+ "topic": "comparing-and-ordering-integers",
+ "learner": "self",
+ "understand": {
+  "line": "on the number line the number farther right is the greater one",
+  "below": "of two negative numbers the one closer to zero is greater: −2 > −8",
+  "zero": "zero is greater than every negative number and less than every positive one",
+  "sign": "< and > open toward the greater number; −5 < 3 and 3 > −5 say the same",
+  "apart": "greater and farther from zero are two questions"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "finds the least and the greatest of four numbers"
+  },
+  "far": {
+   "claim": "recognize",
+   "does": "keeps “greatest” and “farthest from zero” apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "orders lists, reads signs, tests rules, finds slips in stories"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "orders a mixed set and explains the order without a rule by heart"
+  }
+ },
+ "errors": {
+  "reads-the-sign-backward": {
+   "looks": "reads < as greater or > as less",
+   "suggests": "may look at the point, not at the opening",
+   "next": "the wide side stands beside the greater number"
+  },
+  "orders-the-negatives-by-size": {
+   "looks": "puts the negative numbers in the order of their sizes",
+   "suggests": "right for positive numbers",
+   "next": "which of them is the coldest?"
+  },
+  "turns-the-order-around": {
+   "looks": "gives the list from the other end",
+   "suggests": "may have missed where to begin",
+   "next": "does the list begin with the least or with the greatest?"
+  },
+  "puts-zero-first": {
+   "looks": "takes zero as the least number",
+   "suggests": "true among counting numbers",
+   "next": "what lies left of zero?"
+  },
+  "forgets-that-equal-counts": {
+   "looks": "leaves out the number itself, or lets it in",
+   "suggests": "“less than” and “at most” are different",
+   "next": "may the number itself be meant?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every case",
+   "next": "try a case that looks quite different"
+  }
+ },
+ "tasks": [
+  {
+   "id": "least-and-greatest",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signedOrder",
+   "items": 9,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "asks": [
+     "least",
+     "greatest"
+    ]
+   }
+  },
+  {
+   "id": "greatest-or-farthest",
+   "can": "far",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signedOrder",
+   "items": 9,
+   "params": {
+    "forms": [
+     "int"
+    ]
+   }
+  },
+  {
+   "id": "lists-signs-and-rules",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "comp",
+    "items": [
+     {
+      "id": "i1",
+      "a": "−7, −3, −1, 0, 4",
+      "no": {
+       "−1, −3, −7, 0, 4": "orders-the-negatives-by-size",
+       "0, −1, −3, 4, −7": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "5, 2, 0, −4, −9",
+      "no": {
+       "−9, −4, 0, 2, 5": "turns-the-order-around",
+       "5, 2, 0, −9, −4": "orders-the-negatives-by-size"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "−12, 7, −15, 3",
+      "a": "−12",
+      "no": {
+       "−15": "stops-one-step-early",
+       "3": "turns-the-order-around"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "<",
+      "no": {
+       ">": "ignores-the-minus",
+       "=": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "a": ">",
+      "no": {
+       "<": "ignores-the-minus",
+       "=": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "−6 < −5",
+      "no": {
+       "−6 > −5": "ignores-the-minus",
+       "0 < −5": "puts-zero-first"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "−3 > 1",
+      "no": {
+       "−3 > −8": "orders-the-negatives-by-size",
+       "0 > −4": "puts-zero-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Four towns: −6, 2, −11 and 0 degrees.",
+      "a": "the one with −6",
+      "no": {
+       "the one with −11": "stops-one-step-early",
+       "the one with 0": "puts-zero-first"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two divers: Ana at −14 meters, Ben at −9 meters.",
+      "a": "Ben",
+      "no": {
+       "Ana": "ignores-the-minus",
+       "They are equally high.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Golf scores: Kim −3, Lou 2, Max −5. The lowest score wins.",
+      "a": "Max",
+      "no": {
+       "Lou": "turns-the-order-around",
+       "Kim": "orders-the-negatives-by-size"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ria: −8 is greater than −2, because 8 is greater than 2.",
+      "a": "how far the numbers are from zero",
+      "no": {
+       "where the numbers lie on the line": "ignores-the-minus",
+       "how far the numbers are from each other": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One rule says: the greater the size, the greater the number.",
+      "a": "−9 and −4",
+      "no": {
+       "4 and 9": "takes-one-example-for-all",
+       "0 and 4": "takes-one-example-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "a and b are negative, and a lies farther from zero.",
+      "a": "a < b",
+      "no": {
+       "a > b": "ignores-the-minus",
+       "You cannot know.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "a is negative and b is positive.",
+      "a": "a < b",
+      "no": {
+       "−a < b": "does-not-test-the-claim",
+       "a is farther from zero": "takes-one-example-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "a < b",
+      "a": "−a > −b",
+      "no": {
+       "−a < −b": "does-not-test-the-claim",
+       "−a = −b": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x is an integer, and −4 < x < 1.",
+      "a": "4",
+      "no": {
+       "5": "forgets-that-equal-counts",
+       "6": "forgets-that-equal-counts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x is an integer and less than −7.",
+      "a": "−8",
+      "no": {
+       "−7": "forgets-that-equal-counts",
+       "−6": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x is an integer and greater than −7.",
+      "a": "−6",
+      "no": {
+       "−7": "forgets-that-equal-counts",
+       "−8": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A freezer must stay at −18 degrees or colder.",
+      "a": "−15 degrees",
+      "no": {
+       "−18 degrees": "does-not-test-the-claim",
+       "−21 degrees": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "−8",
+      "no": {
+       "8": "loses-the-minus",
+       "−5": "orders-the-negatives-by-size"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "−9 < ? < −2",
+      "a": "−4",
+      "no": {
+       "−1": "orders-the-negatives-by-size",
+       "−12": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ed orders: −2, −5, −9, 1, 6. He says: least to greatest.",
+      "a": "only the three negative numbers",
+      "no": {
+       "the whole list, from the other end": "turns-the-order-around",
+       "nothing at all": "orders-the-negatives-by-size"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "3 > −5",
+      "a": "−5 < 3",
+      "no": {
+       "−5 > 3": "reads-the-sign-backward",
+       "5 > −3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Zero, a negative number and a positive number stand in order from least to greatest.",
+      "a": "in the middle",
+      "no": {
+       "at the beginning": "puts-zero-first",
+       "It depends on the numbers.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Three accounts in a game: Ava −20 coins, Bo −35 coins, Cy 5 coins.",
+      "a": "Bo",
+      "no": {
+       "Ava": "may-be-guessing",
+       "Cy": "turns-the-order-around"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Years on a line, with a minus sign for years BC: −44, −300, 79.",
+      "a": "−300",
+      "no": {
+       "−44": "ignores-the-minus",
+       "79": "turns-the-order-around"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The list −1, −4, −16, −64 goes on in the same way.",
+      "a": "They get less and less.",
+      "no": {
+       "They get greater and greater.": "ignores-the-minus",
+       "They come closer to zero.": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "−2",
+      "no": {
+       "0": "goes-the-wrong-way",
+       "1": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tia reads “−3 > −7” as “negative three is less than negative seven”.",
+      "a": "She reads the sign the wrong way around.",
+      "no": {
+       "The statement itself is false.": "ignores-the-minus",
+       "Nothing, she reads it right.": "reads-the-sign-backward"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Five integers in order: −6, −2, ?, 3, 8",
+      "a": "4",
+      "no": {
+       "5": "forgets-that-equal-counts",
+       "6": "forgets-that-equal-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "order-without-a-rule",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "−9, 4, −3, 0, 7, −12, 1, −1",
+      "r": "−12, −9, −3, −1, 0, 1, 4, 7",
+      "d": "0, then 1 and −1, −3, 4, 7, −9, −12; 1 and −1 are equally near",
+      "g": "−9 and −3, for example −5"
+     },
+     {
+      "n": "−20, 15, −15, 3, −2, 0, 8, −7",
+      "r": "−20, −15, −7, −2, 0, 3, 8, 15",
+      "d": "0, −2, 3, −7, 8, then 15 and −15, −20; 15 and −15 are equally near",
+      "g": "−7 and −2, for example −4"
+     },
+     {
+      "n": "−6, 6, −11, 10, −1, 2, 0, −4",
+      "r": "−11, −6, −4, −1, 0, 2, 6, 10",
+      "d": "0, −1, 2, −4, then 6 and −6, 10, −11; 6 and −6 are equally near",
+      "g": "−11 and −6, for example −8"
+     },
+     {
+      "n": "−100, 5, −10, −50, 0, 50, −5, 20",
+      "r": "−100, −50, −10, −5, 0, 5, 20, 50",
+      "d": "0, then 5 and −5, −10, 20, then 50 and −50, −100",
+      "g": "−50 and −10, for example −30"
+     }
+    ]
+   },
+   "materials": "8 slips of paper, a pencil",
+   "setup": "write one number on each slip: {n}; mix them",
+   "ask": "lay them in a row from least to greatest, as fast as you can | check from left to right: is each one colder than the next? ({r}) | now lay them by their distance from zero, nearest first; which slips trade places? why? ({d}) | write two true statements with < and one with > | make a ninth slip that fits exactly between {g} | explain in three sentences to somebody who puts −3 before −9; use a story, not a rule",
+   "watch": [
+    {
+     "see": "the negative slips stand in the order of their sizes",
+     "means": "sizes and numbers run opposite ways below zero",
+     "next": "ask of two slips: which day is colder?"
+    },
+    {
+     "see": "zero stands at the left end",
+     "means": "among counting numbers it is the least",
+     "next": "lay zero down first, then put the others on its two sides"
+    },
+    {
+     "see": "the explanation says “it is just the other way around”",
+     "means": "right, but it does not say why",
+     "next": "show it: farther left on the line"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typing < or > between two fresh integers, and putting fresh sets in order": "no form; the list and the card have it"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/integers/",
+  "https://par.nsf.gov/servlets/purl/10123108 (summary only)"
+ ],
+ "lines": {
+  "comp.i1": "Which list goes from least to greatest?",
+  "comp.i1.why": "From left to right on the line: −7 lies farthest left.",
+  "comp.i2": "Which list goes from greatest to least?",
+  "comp.i2.why": "From right to left on the line: 5 first, −9 last.",
+  "comp.i3": "Which number comes second, when you go from least to greatest?",
+  "comp.i3.why": "The order is −15, −12, 3, 7.",
+  "comp.i4": "Which sign belongs between −14 and −9?",
+  "comp.i4.why": "−14 lies farther left, so it is less.",
+  "comp.i5": "Which sign belongs between −1 and −100?",
+  "comp.i5.why": "−1 is almost at zero, −100 lies far to the left.",
+  "comp.i6": "Which statement is true?",
+  "comp.i6.why": "−6 lies one step to the left of −5.",
+  "comp.i7": "Which statement is false?",
+  "comp.i7.why": "−3 lies left of zero and 1 lies right of it.",
+  "comp.i8": "Which town is the second coldest?",
+  "comp.i8.why": "From cold to warm: −11, −6, 0, 2.",
+  "comp.i9": "Who is higher up?",
+  "comp.i9.why": "−9 is greater than −14. Ben is closer to the surface.",
+  "comp.i10": "Who wins?",
+  "comp.i10.why": "−5 < −3 < 2.",
+  "comp.i11": "What did she compare?",
+  "comp.i11.why": "8 and 2 are the distances from zero. Farther left of zero means less.",
+  "comp.i12": "Which pair breaks the rule?",
+  "comp.i12.why": "−9 has the greater size, but it is the lesser number.",
+  "comp.i13": "Which one is true?",
+  "comp.i13.why": "Farther from zero means farther left, when both are negative. Try −9 and −4.",
+  "comp.i14": "Which one is always true?",
+  "comp.i14.why": "Every negative number lies left of every positive one.",
+  "comp.i15": "What is true of the opposites, −a and −b?",
+  "comp.i15.why": "Turning over at zero turns the order around: 2 < 5, but −2 > −5.",
+  "comp.i16": "How many numbers fit?",
+  "comp.i16.why": "−3, −2, −1 and 0.",
+  "comp.i17": "Which number is the greatest that fits?",
+  "comp.i17.why": "−7 itself is not less than −7. The next one to the left is −8.",
+  "comp.i18": "Which number is the least that fits?",
+  "comp.i18.why": "−7 itself is not greater than −7. The next one to the right is −6.",
+  "comp.i19": "Which reading is not all right?",
+  "comp.i19.why": "−15 is warmer than −18.",
+  "comp.i20": "Which number lies between −10 and −6?",
+  "comp.i20.why": "−10 < −8 < −6.",
+  "comp.i21": "Which number fits?",
+  "comp.i21.why": "It must lie right of −9 and left of −2.",
+  "comp.i22": "What must he mend?",
+  "comp.i22.why": "−9, −5, −2 is right for the first three. 1 and 6 already stand right.",
+  "comp.i23": "Which one says the same?",
+  "comp.i23.why": "If you change the places, the sign turns around too.",
+  "comp.i24": "Where does zero stand?",
+  "comp.i24.why": "Every negative number is less than zero, every positive one is greater.",
+  "comp.i25": "Who needs the most coins to get to zero?",
+  "comp.i25.why": "−35 is 35 steps below zero. It is also the least number.",
+  "comp.i26": "Which year came first?",
+  "comp.i26.why": "Farther left is earlier.",
+  "comp.i27": "What happens to the numbers?",
+  "comp.i27.why": "The sizes grow, so the numbers move to the left.",
+  "comp.i28": "Which number is one less than −1?",
+  "comp.i28.why": "One step to the left of −1.",
+  "comp.i29": "What is wrong?",
+  "comp.i29.why": "The wide side stands beside −3, the greater number.",
+  "comp.i30": "How many different integers fit in place of the question mark?",
+  "comp.i30.why": "−1, 0, 1 and 2 lie between −2 and 3."
+ }
+}

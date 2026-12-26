@@ -56,6 +56,11 @@
    "looks": "makes a law of one study or one number",
    "suggests": "numbers sound final",
    "next": "ask: who was studied, how long, compared with what?"
+  },
+  "wants-to-miss-nothing": {
+   "looks": "bundles what can be off",
+   "suggests": "may want to miss nothing, but this only tries to bring you back",
+   "next": "ask what you would lose if it never came"
   }
  },
  "tasks": [
@@ -217,7 +222,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w17"
      },
@@ -226,7 +231,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w18"
      },
@@ -235,7 +240,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       }
      },
      {
@@ -243,7 +248,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w20"
      },
@@ -252,7 +257,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w21"
      },
@@ -261,7 +266,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w22"
      },
@@ -270,7 +275,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "w23"
      },
@@ -279,7 +284,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       }
      },
      {
@@ -323,7 +328,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "x5"
      },
@@ -332,7 +337,7 @@
       "g": "o",
       "e": {
        "n": "loud-means-urgent",
-       "b": "loud-means-urgent"
+       "b": "wants-to-miss-nothing"
       },
       "w": "x6"
      }

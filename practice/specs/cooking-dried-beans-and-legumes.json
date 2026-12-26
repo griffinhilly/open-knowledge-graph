@@ -56,6 +56,11 @@
    "looks": "puts it in another group, with no clear pattern",
    "suggests": "may be guessing, or the groups are not clear yet",
    "next": "take two items together and say the reason aloud for each"
+  },
+  "misses-the-hard-boil": {
+   "looks": "does not see that the pot has boiled hard",
+   "suggests": "may have missed that this pot boiled hard for long enough",
+   "next": "ask: dry or canned? which bean? did it boil hard?"
   }
  },
  "tasks": [
@@ -81,8 +86,8 @@
       "t": "Red kidney beans: soaked overnight, drained, 30 minutes of hard boil in fresh water, then simmered soft.",
       "g": "y",
       "e": {
-       "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "n": "misses-the-hard-boil",
+       "c": "wrong-group"
       }
      },
      {
@@ -90,7 +95,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w1"
      },
@@ -98,8 +103,8 @@
       "t": "White cannellini beans: soaked 10 hours, new water, hard boil 35 minutes, then an hour of simmering until soft.",
       "g": "y",
       "e": {
-       "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "n": "misses-the-hard-boil",
+       "c": "wrong-group"
       }
      },
      {
@@ -107,7 +112,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w2"
      },
@@ -116,7 +121,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w3"
      },
@@ -125,7 +130,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w4"
      },
@@ -133,16 +138,16 @@
       "t": "Kidney beans: soaked 6 hours, drained, boiled hard for 30 minutes, frozen, warmed to 165°F.",
       "g": "y",
       "e": {
-       "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "n": "misses-the-hard-boil",
+       "c": "wrong-group"
       }
      },
      {
       "t": "Black beans: soaked, drained, boiled hard in fresh water, simmered until soft all through.",
       "g": "y",
       "e": {
-       "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "n": "misses-the-hard-boil",
+       "c": "wrong-group"
       }
      },
      {
@@ -150,7 +155,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w5"
      },
@@ -159,7 +164,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w6"
      },
@@ -168,7 +173,7 @@
       "g": "y",
       "e": {
        "n": "sees-danger-everywhere",
-       "c": "sees-danger-everywhere"
+       "c": "wrong-group"
       },
       "w": "w7"
      },
@@ -177,7 +182,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       }
      },
      {
@@ -185,7 +190,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       }
      },
      {
@@ -193,7 +198,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w8"
      },
@@ -202,7 +207,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w9"
      },
@@ -211,7 +216,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       }
      },
      {
@@ -219,7 +224,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w10"
      },
@@ -228,7 +233,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w11"
      },
@@ -237,7 +242,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w12"
      },
@@ -246,7 +251,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w13"
      },
@@ -255,7 +260,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       },
       "w": "w14"
      },
@@ -264,7 +269,7 @@
       "g": "n",
       "e": {
        "y": "skips-the-boil",
-       "c": "skips-the-boil"
+       "c": "wrong-group"
       }
      },
      {

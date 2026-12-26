@@ -17,30 +17,42 @@ status: validated
 # Comparing and Ordering Integers
 
 ## Core Idea
-Comparing integers means determining which is greater, lesser, or if they are equal using the symbols <, >, and =. On the number line, the number further to the right is always greater. This is straightforward for positive numbers but requires careful reasoning with negatives: −2 > −8 because −2 is to the right of −8 on the number line, even though 2 < 8. Ordering integers means arranging a set from least to greatest (or greatest to least). This skill is prerequisite for understanding inequalities, number line representations of solutions, and data ordering for statistics.
+On a number line, the number farther right is the greater one.
+So −2 is greater than −8, because −2 lies farther right.
+Every negative number is less than zero, and zero is less than every positive number.
+The signs < (less than) and > (greater than) open toward the greater number: −8 < −2.
 
 ## How It's Best Learned
-Always reference the number line when comparing negatives. Use temperature analogies: −2 degrees is warmer than −8 degrees, so −2 > −8. Practice ordering mixed sets of positive and negative integers. Include zero in comparisons. Use inequality symbols and verbal descriptions interchangeably.
+1. Draw a number line from −10 to 10 and mark −8, −2, 0 and 5.
+2. Read them from left to right. That order goes from least to greatest.
+3. Compare two at a time, such as −8 and −2. Ask which day is colder. Write −8 < −2.
+4. Turn it around: −2 > −8 says the same.
+5. Order six numbers. First split them into negative, zero and positive. Put the negative one farthest from zero first.
+6. Ask a second question about the same numbers. Which one is farthest from zero? It is not always the greatest.
+
+If you are stuck, put both numbers on a thermometer.
 
 ## Common Misconceptions
-- Thinking −8 > −2 because 8 > 2 — students apply whole-number thinking to negative numbers.
-- Confusing the direction of inequality symbols (the "alligator mouth" opens toward the larger number).
-- Forgetting that zero is greater than all negative numbers.
+- “−8 is greater than −2, because 8 is greater than 2.” Instead, −8 lies farther left, and −8 degrees is colder.
+- “Zero is the least number.” Every negative number is less than zero.
+- “The sign < means greater.” The wide side stands beside the greater number: −8 < −2.
+- “The greatest number is the one farthest from zero.” Of −9 and 4, −9 is farther from zero, but 4 is greater.
+- “If a < b, then −a < −b.” The order turns around: 2 < 5, but −2 > −5.
 
 ## Questions
 
 ```yaml
-- question: "A student claims that −8 > −2 because 8 is greater than 2. What is wrong with this reasoning?"
+- question: "Ria says: −8 > −2, because 8 is greater than 2. What is wrong?"
   type: multiple-choice
   options:
-    - "The student is using the wrong inequality symbol"
-    - "The student is applying whole-number magnitude thinking to negative numbers, which reverses the actual comparison"
-    - "The student forgot that negative numbers cannot be compared with inequality symbols"
-    - "Nothing — the student is actually correct"
+    - "She used the wrong sign for greater than."
+    - "She compared the distances from zero."
+    - "Negative numbers cannot be compared."
+    - "Nothing is wrong."
   answer: 1
-  explanation: "This is the most common misconception when comparing negative integers. On the number line, −2 is to the RIGHT of −8, which means −2 is greater. 'Greater' means 'further right on the number line,' not 'larger absolute value.' With negative numbers, the one closer to zero (smaller absolute value) is the greater number. Temperature is a good check: −2°F is warmer than −8°F, so −2 > −8."
+  explanation: "The numbers 8 and 2 say how far the numbers are from zero. On the line −8 lies farther left, so −8 < −2. The sign > does mean greater than, so she wrote what she meant."
 
-- question: "Which of the following correctly orders the set {−3, 4, −7, 0, −1} from least to greatest?"
+- question: "Which list has −3, 4, −7, 0 and −1 from least to greatest?"
   type: multiple-choice
   options:
     - "4, 0, −1, −3, −7"
@@ -48,30 +60,50 @@ Always reference the number line when comparing negatives. Use temperature analo
     - "−1, −3, −7, 0, 4"
     - "−7, −1, −3, 0, 4"
   answer: 1
-  explanation: "Least to greatest means moving from left to right on the number line. Among negatives, the most negative (furthest left) comes first: −7 is furthest left, then −3, then −1. Zero is in the middle. Then positive numbers: 4. The key is that among negatives, the one with the largest absolute value is the LEAST. Option B (−7, −3, −1, 0, 4) is correct."
+  explanation: "Read the line from left to right, where −7 lies farthest left. A list that starts with 4 runs from greatest to least. The order −1, −3, −7 goes by the sizes."
 
 - question: "On the number line, −5 is to the right of −9, so −5 > −9."
   type: true-false
   answer: true
-  explanation: "This is correct. The number line rule is simple and absolute: whichever number is further to the right is greater. −5 is closer to zero than −9, placing it to the right of −9. So −5 > −9, even though 5 < 9 in terms of absolute value. Using the number line as a visual anchor eliminates the confusion that comes from thinking about magnitude alone."
+  explanation: "The number farther to the right is greater. The number −5 is 5 steps left of zero, and −9 is 9 steps left. So −5 lies to the right."
 
-- question: "Among negative integers, the one with the larger absolute value is the greater number."
+- question: "Of two negative numbers, the one farther from zero is greater."
   type: true-false
   answer: false
-  explanation: "This is the central misconception for negative number comparisons. Among negatives, larger absolute value means further from zero, which means further LEFT on the number line — which means LESS, not greater. −8 has a larger absolute value than −2, but −8 < −2. The correct rule: among negatives, the one with the SMALLER absolute value (closer to zero) is the greater number."
+  explanation: "When both are negative, farther from zero means farther left. The number −8 is farther from zero than −2, and −8 < −2. For two positive numbers the sentence would be true."
 
 - question: "Explain why −2 > −8, even though 2 < 8. Use the number line in your explanation."
   type: short-answer
-  answer: "On the number line, −2 is closer to zero and sits to the RIGHT of −8. 'Greater' means 'further right,' not 'larger absolute value.' With negative numbers, being closer to zero means being less negative — which is higher on the scale. A useful analogy: −2°F is warmer (closer to freezing) than −8°F. The absolute values follow the opposite order of the numbers themselves when both are negative."
-  explanation: "This question targets the core insight: the number line gives meaning to 'greater than' that the absolute-value intuition reverses for negative numbers. Students who can explain this in their own words genuinely understand the concept rather than having memorized a rule."
+  answer: "On the number line, −2 lies farther right than −8, so −2 is greater. The sizes 2 and 8 only say how far each number is from zero. Below zero, the larger size lies farther left."
+  explanation: "Greater means farther to the right on the line. For two negative numbers, the one nearer to zero is greater. So −2°F is warmer than −8°F."
 ```
 
 ## Explainer
 
-You already know how to place integers on the number line — positives to the right of zero, negatives to the left. Comparing integers is simply reading that number line: whichever number sits further to the right is **greater**. The symbols < (less than) and > (greater than) record which direction you would travel to get from one number to the other. If you're at −3 and need to move right to reach 5, then −3 < 5.
+Which is colder, −2 degrees or −8 degrees? You know already that −8 degrees is colder. That is all you need to compare numbers below zero.
 
-The tricky part is applying this to two negative numbers. Take −2 and −8. On the number line, −2 is closer to zero — it's further to the right. So −2 > −8, even though 2 < 8. The key insight: with negative numbers, the one with the smaller absolute value (closer to zero) is the greater number. Temperature is a perfect analogy — −2 degrees is warmer (closer to freezing) than −8 degrees. "Greater" doesn't mean "bigger absolute value"; it means "further right on the number line."
+**Integers** are the whole numbers, their opposites and zero. On a number line, the number farther right is the greater one. Picture the line with zero in the middle. Positive numbers go to the right and negative numbers go to the left.
 
-Zero occupies a special role: it is greater than every negative number and less than every positive number. This means when ordering a mixed set like {−5, 3, 0, −1, 7}, you can use zero as an anchor. All negatives go left of zero, all positives go right, and you order within each group by magnitude going outward: −5, −1, 0, 3, 7.
+Two signs help you write this down. The sign < means “less than”, and > means “greater than”. The wide side of the sign stands beside the greater number.
 
-To order a large set efficiently, try this approach: first separate negatives from positives, then order the positives by size (smallest to largest), then order the negatives by reversing their size (largest absolute value is least). Finally, place zero in the middle. Combining these into a single sorted list gives you the ordering from least to greatest. The inequality symbols then let you express any comparison: −5 < −1 < 0 < 3 < 7 reads as a chain, each number less than the next.
+With two negative numbers, be careful. You write −8 < −2, although 8 > 2. The number −8 lies farther from zero, on the left side. Zero is greater than every negative number, and less than every positive one.
+
+Here is a worked example. Put these numbers in order from least to greatest:
+3, −5, 0, −1, 7, −12
+
+First split them into three groups:
+negative: −5, −1, −12
+zero: 0
+positive: 3, 7
+
+The positive ones are already in order: 3, then 7. For the negative ones, the one farthest from zero is the least. So they run −12, −5, −1.
+
+Now put the three groups together:
+−12, −5, −1, 0, 3, 7
+
+You can write the same thing as a chain:
+−12 < −5 < −1 < 0 < 3 < 7
+
+Check it with the weather. Read from the coldest day to the warmest, and the list makes sense.
+
+There is a second question you can ask about these numbers. Which one is farthest from zero? The answer is −12. Yet −12 is the least number here, not the greatest. How far a number is from zero and how great it is are two different things. Always check which of the two you are asked.

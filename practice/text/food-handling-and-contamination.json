@@ -1,0 +1,203 @@
+{
+ "title": "Germs and food handling",
+ "intro": "You are learning how germs and allergens travel to food, and how to stop them on the way.",
+ "errors": {
+  "heat-fixes-everything": {
+   "means": "You may trust heat for everything, since it is the best-known defense.",
+   "next": "Ask yourself: is there a food in the story that is never cooked?"
+  },
+  "rinse-is-enough": {
+   "means": "A rinsed thing looks clean, so a rinse may seem enough.",
+   "next": "Say the full wash: soap, 20 seconds, rinse, dry."
+  },
+  "only-meat-counts": {
+   "means": "Meat is the best-known source, so others may slip past you.",
+   "next": "Think of eggs, flour, sprouts, unwashed produce, hands and cloths."
+  },
+  "danger-everywhere": {
+   "means": "Once you look for germs, they can seem to be everywhere.",
+   "next": "Name the road: from what, by what, to what."
+  },
+  "time-forgotten": {
+   "means": "Nothing seems to happen while food waits, so time is easy to miss.",
+   "next": "Write the clock time beside each step."
+  },
+  "allergen-is-no-germ": {
+   "means": "Germs and allergens travel the same way, so they may seem alike.",
+   "next": "Ask yourself: does heat change an allergen? It does not."
+  },
+  "wrong-road": {
+   "means": "You saw the danger, but the last step to the food was another one.",
+   "next": "Ask yourself: what touched the food last: a hand, a thing or a drop?"
+  },
+  "missed-road": {
+   "means": "The slip is one small step, so it is easy to read past it.",
+   "next": "Ask yourself: where did something raw or dirty meet the food?"
+  }
+ },
+ "tasks": {
+  "find-the-road": {
+   "title": "Find the road",
+   "about": "This checks that you can name the way by which germs or allergens reached the food."
+  },
+  "stop-the-story": {
+   "title": "Stop the story",
+   "about": "This checks that you can find the best moment to stop a germ road and explain it."
+  },
+  "one-board-kitchen": {
+   "title": "One board kitchen",
+   "materials": "Paper strips and a pencil",
+   "setup": "The kitchen has one board and one knife. The meal is:\n{meal}",
+   "say": "Write each step on a strip.\nPut them in an order in which raw meat, fish or egg meets nothing that is eaten raw.\nAdd the strips “soap, 20 seconds” and “clean plate” where they belong.\nWrite a grown-up’s name beside the raw meat and the blade.\nCompare with this answer:\n{key}\nWhat may you do yourself?",
+   "watch": [
+    {
+     "see": "If raw meat comes first:",
+     "means": "Then everything has to be washed before the salad.",
+     "next": "Try the other way round and count the washes."
+    },
+    {
+     "see": "If the soap strip lies right after the raw meat:",
+     "means": "That is its best place.",
+     "next": "Ask what was touched in between: tap, phone, drawer."
+    },
+    {
+     "see": "If you forgot the plate:",
+     "means": "It is the most common slip at a grill.",
+     "next": "Add a strip: clean plate."
+    },
+    {
+     "see": "If you gave yourself washing greens, setting the table and calling the time:",
+     "means": "These are real jobs.",
+     "next": "Offer them at the next meal."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chicken tacos with fresh salsa and lettuce": "Chicken tacos with fresh salsa and lettuce.",
+    "salsa and lettuce first, into closed bowls; chicken last; then board, knife, sink and hands with soap; clean plate for the cooked chicken": "Salsa and lettuce first, into closed bowls.\nChicken last.\nThen board, knife, sink and hands with soap.\nClean plate for the cooked chicken.",
+    "fish cakes with cucumber salad": "Fish cakes with cucumber salad.",
+    "cucumber first; fish and egg next; soap; clean plate": "Cucumber first.\nFish and egg next.\nSoap.\nClean plate.",
+    "burgers with tomato and onion": "Burgers with tomato and onion.",
+    "tomato and onion first; shape the meat; soap for 20 seconds; new plate and clean tongs": "Tomato and onion first.\nShape the meat.\nSoap for 20 seconds.\nNew plate and clean tongs.",
+    "stir-fry with pork, peppers and fresh herbs on top": "Stir-fry with pork, peppers and fresh herbs on top.",
+    "herbs first, set aside; peppers; pork last; soap before anybody touches the herbs": "Herbs first, set aside.\nPeppers.\nPork last.\nSoap before anybody touches the herbs."
+   }
+  },
+  "two-roads": {
+   "title": "Two roads",
+   "materials": "Paper and a pencil",
+   "setup": "The guest:\n{guest}",
+   "say": "Draw two columns: germ and allergen.\nFill in: how does it travel? Does soap help? Does heat help? How little is enough?\nWrite four sentences to the cook.\nCompare with this answer:\n{key}\nWhat would you ask the guest before the meal?",
+   "watch": [
+    {
+     "see": "If you wrote that heat helps against allergens:",
+     "means": "It does not.",
+     "next": "Cross it out and write clean tools."
+    },
+    {
+     "see": "If you wrote picking it off:",
+     "means": "Traces stay.",
+     "next": "Write a new plate from a clean pan."
+    },
+    {
+     "see": "If you planned to ask the guest in private:",
+     "means": "That is kind and gets better answers.",
+     "next": "Write your question down."
+    },
+    {
+     "see": "If the guest should bring their own food and sit apart:",
+     "means": "Being safe should not mean being alone.",
+     "next": "Find one dish that all can eat."
+    },
+    {
+     "see": "If a guest’s lips swell or breathing gets hard:",
+     "means": "That can be a severe reaction.",
+     "next": "Tell a grown-up at once: epinephrine first if it is there, then 911."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "Alma, allergic to peanuts; satay is on the menu": "Alma, allergic to peanuts.\nSatay is on the menu.",
+    "her food first, in clean pans with clean tools, or a menu without peanuts for all; heat does not help": "Her food first, in clean pans with clean tools, or a menu without peanuts for all.\nHeat does not help.",
+    "Ben has celiac disease; there is wheat pasta": "Ben has celiac disease.\nThere is wheat pasta.",
+    "his own pot, colander and spoon; no shared water; heat does not help": "His own pot, colander and spoon.\nNo shared water.\nHeat does not help.",
+    "Chidi is allergic to egg; there is fried rice": "Chidi is allergic to egg.\nThere is fried rice.",
+    "his portion without egg from a clean pan before the others; read the label of every sauce": "His portion without egg from a clean pan before the others.\nRead the label of every sauce.",
+    "Dana is allergic to shellfish; there is shrimp soup": "Dana is allergic to shellfish.\nThere is shrimp soup.",
+    "another pot; the same oil or broth is not shared; heat does not help": "Another pot.\nThe same oil or broth is not shared.\nHeat does not help."
+   }
+  }
+ },
+ "lines": {
+  "road": "A grown-up cooks; by which road did trouble reach the food? Tap one. Then tap the check mark.",
+  "road.h": "Hands touched something raw or dirty and then the food.",
+  "road.t": "A thing was used twice without a proper wash.",
+  "road.d": "Liquid fell or sprayed onto other food.",
+  "road.n": "Raw and ready food never met, or the thing was washed in between.",
+  "road.w1": "The phone passed it back to the hand.",
+  "road.w2": "A rinse without soap is no wash.",
+  "road.w3": "Gloves carry germs like skin; they are changed.",
+  "road.w4": "Here it is not a germ but wheat that travels.",
+  "road.w5": "Used marinade has to boil first.",
+  "stp.i1": "What do you say? Tap one. Then tap the check mark.",
+  "stp.i1.why": "Splashes carry germs to the sink, the counter and other food; heat does the work.",
+  "stp.i2": "Is it clean? Tap one. Then tap the check mark.",
+  "stp.i2.why": "Soap, hot water, rinse, air or a clean towel.",
+  "stp.i3": "Which food is the risk? Tap one. Then tap the check mark.",
+  "stp.i3.why": "The lettuce never gets hot.",
+  "stp.i4": "Why this order? Tap one. Then tap the check mark.",
+  "stp.i4.why": "Even with one board only: salad first, then meat, then the wash.",
+  "stp.i5": "What is a safe plan? Tap one. Then tap the check mark.",
+  "stp.i5.why": "Order and soap do the job of a second board.",
+  "stp.i6": "Is the pot safe for her? Tap one. Then tap the check mark.",
+  "stp.i6.why": "Allergens are no germs; soap, water and separate tools are needed.",
+  "stp.i7": "What is wrong? Tap one. Then tap the check mark.",
+  "stp.i7.why": "A trace can be enough; she gets a fresh plate made with clean tools.",
+  "stp.i8": "Is that safe? Tap one. Then tap the check mark.",
+  "stp.i8.why": "Flour is a raw food; there are doughs made to be eaten raw, and their label says so.",
+  "stp.i9": "What is the trouble? Tap one. Then tap the check mark.",
+  "stp.i9.why": "The FDA says that children, older people, pregnant women and people with a weak immune system should not eat raw sprouts.",
+  "stp.i10": "Why, if nobody eats the peel? Tap one. Then tap the check mark.",
+  "stp.i10.why": "The blade goes through the skin into the fruit.",
+  "stp.i11": "Wash it again? Tap one. Then tap the check mark.",
+  "stp.i11.why": "The FDA says such bags need no second wash.",
+  "stp.i12": "With what? Tap one. Then tap the check mark.",
+  "stp.i12.why": "Soap can stay in the skin and make you ill.",
+  "stp.i13": "Is that good practice? Tap one. Then tap the check mark.",
+  "stp.i13.why": "Some germs leave poisons that heat does not destroy.",
+  "stp.i14": "How long should it be? Tap one. Then tap the check mark.",
+  "stp.i14.why": "The time is needed to rub palms, backs, between the fingers and under the nails.",
+  "stp.i15": "What is right? Tap one. Then tap the check mark.",
+  "stp.i15.why": "Germs from the gut travel by hands; he stays away from other people’s food for two days after it ends.",
+  "stp.i16": "What is needed besides? Tap one. Then tap the check mark.",
+  "stp.i16.why": "Bandages get wet and slip off.",
+  "stp.i17": "What do you ask for? Tap one. Then tap the check mark.",
+  "stp.i17.why": "Cooked meat never goes back onto the raw plate.",
+  "stp.i18": "What is the best use for it? Tap one. Then tap the check mark.",
+  "stp.i18.why": "Damp cloth is a good home for germs; paper towels go into the trash after raw meat.",
+  "stp.i19": "What is missing? Tap one. Then tap the check mark.",
+  "stp.i19.why": "5 hours without cold are too long.",
+  "stp.i20": "What is a fair answer? Tap one. Then tap the check mark.",
+  "stp.i20.why": "Habits come from people we love; the reason can change, and the love stays.",
+  "stp.i21": "Can you tell which food it was? Tap one. Then tap the check mark.",
+  "stp.i21.why": "The time between eating and illness goes from hours to weeks.",
+  "stp.i22": "What is done? Tap one. Then tap the check mark.",
+  "stp.i22.why": "Also with fever above 102°F, more than 3 days of diarrhea, or when no drink stays down.",
+  "stp.i23": "What is better? Tap one. Then tap the check mark.",
+  "stp.i23.why": "Mouths have germs too.",
+  "stp.i24": "What do you change? Tap one. Then tap the check mark.",
+  "stp.i24.why": "Drops run down onto food that is never cooked.",
+  "stp.i25": "Where are the germs now? Tap one. Then tap the check mark.",
+  "stp.i25.why": "The wash that counts comes after the raw meat, before anything else is touched.",
+  "stp.i26": "What is the color good for? Tap one. Then tap the check mark.",
+  "stp.i26.why": "The color does nothing by itself. It helps everyone to keep to the plan.",
+  "stp.i27": "What was needed in between? Tap one. Then tap the check mark.",
+  "stp.i27.why": "Juice from the meat stays in the sink. The lettuce takes it along.",
+  "stp.i28": "Is the rinse wasted? Tap one. Then tap the check mark.",
+  "stp.i28.why": "Germs sit on the peel. The blade goes through it into the fruit.",
+  "stp.i29": "What does the pan need before the guest’s food? Tap one. Then tap the check mark.",
+  "stp.i29.why": "Wiping leaves traces, and heat does not remove an allergen.",
+  "stp.i30": "What is the best order? Tap one. Then tap the check mark.",
+  "stp.i30.why": "Gloves carry germs just as skin does. The next cook takes hold of the same salt."
+ }
+}

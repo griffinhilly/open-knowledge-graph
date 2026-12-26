@@ -1,0 +1,147 @@
+{
+ "title": "Making a figure stand out",
+ "intro": "You are learning four means that set a thing off from its surroundings, and how to repair a page where it is lost.",
+ "errors": {
+  "trusts-color-alone": {
+   "means": "You may see the colors very well yourself.",
+   "next": "Imagine the page printed in gray."
+  },
+  "mixes-the-means": {
+   "means": "You may see that it stands out, and not why.",
+   "next": "Ask what would have to change to make it vanish."
+  },
+  "misreads-the-ratio": {
+   "means": "You may be reading the number like a rank.",
+   "next": "Black on white has 21, and two equal grays have 1."
+  },
+  "bigger-is-the-cure": {
+   "means": "You may be thinking of one means only.",
+   "next": "Keep the size and change what is around it."
+  },
+  "everything-must-shout": {
+   "means": "You may be forgetting that strong needs weak beside it.",
+   "next": "Count what should be found first."
+  }
+ },
+ "tasks": {
+  "what-sets-it-off": {
+   "title": "What sets it off?",
+   "about": "This checks that you can name the one means that separates a figure from its ground."
+  },
+  "measure-and-mend": {
+   "title": "Measure and mend",
+   "about": "This checks that you can read contrast ratios, predict failures and mend pages."
+  },
+  "four-ways-to-find-it": {
+   "title": "Four ways to stand out",
+   "materials": "paper, a pencil, and something with a second color if you have it",
+   "setup": "Draw four frames, each with the same twelve small things: {f}.",
+   "say": "Set the one off, each time by one means only: tone, outline, free space, then form or color. Keep all else equal.\nShow each frame to a viewer for one second and ask where it is.\nAlone, turn the sheet over, turn it back and note where your eye lands.\nWhich would survive a gray copy? Which would survive half-shut eyes?\nWrite a rule for a sign that must work in bad light.",
+   "watch": [
+    {
+     "see": "If you used two means at once:",
+     "means": "Then you do not know which one worked.",
+     "next": "Take one away."
+    },
+    {
+     "see": "If the one with free space is not noticed:",
+     "means": "The gap is too small beside the others.",
+     "next": "Double it."
+    },
+    {
+     "see": "If color is the fastest:",
+     "means": "That holds for those who see it.",
+     "next": "Add a second means for the others."
+    },
+    {
+     "see": "If your odd one is larger as well:",
+     "means": "Size sneaked in.",
+     "next": "Trace all twelve from one pattern."
+    }
+   ]
+  },
+  "repair-the-page": {
+   "title": "Repair the page",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Draw this quickly: {p}.",
+   "say": "Who needs it, and what must this person find first?\nSay which means is missing: tone, outline, space or form.\nMend it with at most three changes, and none may be “larger.”\nMake something quieter, too.\nTest with half-shut eyes: what is left?\nTell the maker in three sentences what was hard, why, and what you changed. No word about taste.",
+   "watch": [
+    {
+     "see": "If each change makes something stronger:",
+     "means": "Nothing became quiet.",
+     "next": "Take tone or space away from the picture."
+    },
+    {
+     "see": "If you mend the map with new colors only:",
+     "means": "A gray copy would lose it again.",
+     "next": "Make the rivers dashed or double."
+    },
+    {
+     "see": "If your note says “ugly”:",
+     "means": "The maker cannot use that.",
+     "next": "Write what a reader could not find."
+    },
+    {
+     "see": "If you make more than three changes:",
+     "means": "That is a new design, not a repair.",
+     "next": "Choose the three that help the first thing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "means": "Only one thing sets the figure off here. Which one? Tap one. Then tap the check mark.",
+  "means.v": "One is light and the other dark; a gray print would still show it.",
+  "means.o": "Inside and outside are alike; only the line parts them.",
+  "means.s": "Nothing differs but the room around it.",
+  "means.c": "Both are equally bright, so a gray print would lose it.",
+  "measure.i1": "The web guideline WCAG 2.2 (level AA) asks for a contrast ratio of at least 4.5 to 1 for normal text. Which text passes? Tap one. Then tap the check mark.",
+  "measure.i1.why": "7 is more than 4.5; the other two are less.",
+  "measure.i2": "For large text the guideline asks for at least 3 to 1. Where is pure red on white (4 to 1) allowed by it? Tap one. Then tap the check mark.",
+  "measure.i2.why": "4 lies between 3 and 4.5.",
+  "measure.i3": "Which pair has the ratio 1 to 1? Tap one. Then tap the check mark.",
+  "measure.i3.why": "1 to 1 means equally bright; black and white have 21 to 1.",
+  "measure.i4": "Pure yellow is printed on white, and the ratio is about 1.07 to 1. What will readers say? Tap one. Then tap the check mark.",
+  "measure.i4.why": "Yellow and white are almost equally bright; yellow on black has more than 19 to 1.",
+  "measure.i5": "A gray on white has 4.48 to 1. Somebody rounds it to 4.5 and says: passed. What does the guideline say? Tap one. Then tap the check mark.",
+  "measure.i5.why": "The computed value itself must reach 4.5.",
+  "measure.i6": "On a page, wrong answers are red and right ones are green, both equally dark. Who is left out? Tap one. Then tap the check mark.",
+  "measure.i6.why": "For them both are one color; a sign such as a check or a cross helps.",
+  "measure.i7": "Which change helps most here? Tap one. Then tap the check mark.",
+  "measure.i7.why": "Ring and disk differ in form, and this works in gray as well.",
+  "measure.i8": "Black text lies on a photo with dark trees and a bright sky. Half of it cannot be read. Which change mends it without moving the text? Tap one. Then tap the check mark.",
+  "measure.i8.why": "The field gives the same bright ground to every letter.",
+  "measure.i9": "A poster has ten things in strong contrast, all equally large. A viewer finds nothing. Which step comes first? Tap one. Then tap the check mark.",
+  "measure.i9.why": "If all are strong, none stands out; then the others can be made quieter.",
+  "measure.i10": "How can you test light-dark contrast without any tool? Tap one. Then tap the check mark.",
+  "measure.i10.why": "Gray keeps only light and dark; what vanishes there hung on color alone.",
+  "measure.i11": "A moth sits on bark of the same tone and pattern. A bird does not see it. Then it walks, and the bird sees it. What set it off? Tap one. Then tap the check mark.",
+  "measure.i11.why": "Color, tone and pattern stayed the same; only the movement was new.",
+  "measure.i12": "A white cup must stand out in a photo, on white cloth. Which plan keeps cup and cloth white? Tap one. Then tap the check mark.",
+  "measure.i12.why": "Side light makes one side of the cup dark and throws a shadow; front light makes all white alike.",
+  "measure.i13": "Which button is hardest to find? Tap one. Then tap the check mark.",
+  "measure.i13.why": "All four means are missing; one of them is enough to help.",
+  "measure.i14": "What does free space do for a word? Tap one. Then tap the check mark.",
+  "measure.i14.why": "Letters and tone stay as they are; only the distance to the others grows.",
+  "measure.i15": "A warning is in pale gray at the foot of a page: “Do not close this window.” What follows from its look? Tap one. Then tap the check mark.",
+  "measure.i15.why": "Weak contrast and a place at the edge both make it hard to find.",
+  "measure.i16": "Ink costs money, and a flyer may use one gray only. Which means are left to set off the title? Tap one. Then tap the check mark.",
+  "measure.i16.why": "With one gray on white, tone and color are fixed; form and place are free.",
+  "measure.i17": "Which sentence can be checked? Tap one. Then tap the check mark.",
+  "measure.i17.why": "The ratio is computed from the two colors. “Elegant” and “shy” are opinions.",
+  "measure.i18": "Text in a logo has no contrast rule in the guideline. What does this mean? Tap one. Then tap the check mark.",
+  "measure.i18.why": "An exception from the rule changes nothing in the eye of the reader.",
+  "measure.i19": "Camouflage is the opposite of a clear figure. What does a good camouflage pattern break up? Tap one. Then tap the check mark.",
+  "measure.i19.why": "Patches that run over the edge make it hard to see where the thing ends.",
+  "measure.i20": "Pure blue text stands on black: 2.4 to 1. Which single change gives the best contrast? Tap one. Then tap the check mark.",
+  "measure.i20.why": "The same blue on white has more than 8 to 1; size does not change the ratio.",
+  "measure.i21": "A title with 2.9 to 1 is set in large type. Does it reach 3 to 1? Tap one. Then tap the check mark.",
+  "measure.i21.why": "Large type has the lower limit of 3, and 2.9 is below it.",
+  "measure.i22": "Which one is found first by most people? Tap one. Then tap the check mark.",
+  "measure.i22.why": "Free space sets it off, though it looks like the others.",
+  "measure.i23": "A white label on white paper has only a thin gray line around it. The line is taken away. What is left to see? Tap one. Then tap the check mark.",
+  "measure.i23.why": "The outline was the only means that set it off.",
+  "measure.i24": "A sign must work in fog, at night and for people who do not tell colors apart. On what should it rely? Tap one. Then tap the check mark.",
+  "measure.i24.why": "Tone works without color; thin lines vanish first."
+ }
+}

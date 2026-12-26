@@ -62,6 +62,11 @@
    "looks": "rejects a right answer",
    "suggests": "may miss the ending -ly",
    "next": "ask: what does the word tell about?"
+  },
+  "reason-spoils-the-answer": {
+   "looks": "says no to a right answer because its reason is weak",
+   "suggests": "the weak reason may have put the reader off",
+   "next": "judge the answer first, and only then the reason"
   }
  },
  "tasks": [
@@ -504,7 +509,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "goes-by-the-ending"
       }
      },
      {
@@ -520,7 +525,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -528,7 +533,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -552,7 +557,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -568,7 +573,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "goes-by-the-ending"
       }
      },
      {
@@ -576,7 +581,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -592,7 +597,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -600,7 +605,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "wrong-group"
       }
      },
      {
@@ -608,7 +613,7 @@
       "g": "a",
       "e": {
        "r": "wrong-group",
-       "w": "doubts-a-right-answer"
+       "w": "goes-by-the-ending"
       }
      },
      {
@@ -616,7 +621,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w1"
      },
@@ -625,7 +630,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w2"
      },
@@ -634,7 +639,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w3"
      },
@@ -643,7 +648,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w4"
      },
@@ -652,7 +657,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w5"
      },
@@ -661,7 +666,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w6"
      },
@@ -670,7 +675,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w7"
      },
@@ -679,7 +684,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w8"
      },
@@ -688,7 +693,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w9"
      },
@@ -697,7 +702,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w10"
      },
@@ -706,7 +711,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w11"
      },
@@ -715,7 +720,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w12"
      },
@@ -724,7 +729,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w13"
      },
@@ -733,7 +738,7 @@
       "g": "r",
       "e": {
        "a": "trusts-the-reason",
-       "w": "doubts-a-right-answer"
+       "w": "reason-spoils-the-answer"
       },
       "w": "w14"
      },

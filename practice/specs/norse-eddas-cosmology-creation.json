@@ -57,6 +57,16 @@
    "looks": "two of the three steps have changed places",
    "suggests": "may know the parts but not the link between them",
    "next": "ask of each pair: which one makes the other possible?"
+  },
+  "missed-in-both": {
+   "looks": "takes a denied sentence for an addition",
+   "suggests": "it is not in the old texts, so you may take it for something added. But they say the opposite",
+   "next": "name the line that speaks against it"
+  },
+  "does-not-fit-the-picture": {
+   "looks": "thinks the texts deny what they tell",
+   "suggests": "it may not fit your picture of gods and beginnings, so you may think the texts say otherwise",
+   "next": "look at the lesson: which line tells it?"
   }
  },
  "tasks": [
@@ -152,7 +162,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w1"
      },
@@ -161,7 +171,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w2"
      },
@@ -170,7 +180,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w3"
      },
@@ -179,7 +189,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w4"
      },
@@ -188,7 +198,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w5"
      },
@@ -197,7 +207,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w6"
      },
@@ -206,7 +216,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w7"
      },
@@ -215,7 +225,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w8"
      },
@@ -224,7 +234,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w9"
      },
@@ -233,7 +243,7 @@
       "g": "y",
       "e": {
        "g": "thinks-it-is-added",
-       "x": "thinks-the-text-denies-it"
+       "x": "does-not-fit-the-picture"
       },
       "w": "w10"
      },
@@ -332,7 +342,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w21"
      },
@@ -341,7 +351,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w22"
      },
@@ -350,7 +360,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w23"
      },
@@ -359,7 +369,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w24"
      },
@@ -368,7 +378,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w25"
      },
@@ -377,7 +387,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w26"
      },
@@ -386,7 +396,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w27"
      },
@@ -395,7 +405,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w28"
      },
@@ -404,7 +414,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w29"
      },
@@ -413,7 +423,7 @@
       "g": "x",
       "e": {
        "y": "thinks-it-is-in-the-text",
-       "g": "thinks-it-is-added"
+       "g": "missed-in-both"
       },
       "w": "w30"
      }

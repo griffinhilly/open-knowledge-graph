@@ -1,0 +1,212 @@
+{
+ "title": "Planning depth in a landscape",
+ "intro": "You are learning to plan a landscape in planes from near to far. Then you can find the plane that jumps forward and mend it.",
+ "errors": {
+  "points-to-the-farthest": {
+   "means": "The rule talks most about the farthest plane, so you may have picked it.",
+   "next": "Compare each plane with the one before it."
+  },
+  "points-to-the-nearest": {
+   "means": "You may have compared only one end of the range.",
+   "next": "Look at the darkest number of each plane."
+  },
+  "sees-no-break": {
+   "means": "The numbers may look alike at first.",
+   "next": "Write the darkest numbers in a row."
+  },
+  "sees-a-break-that-is-not-there": {
+   "means": "The question may seem to ask for a break.",
+   "next": "Check whether the row falls all the way."
+  },
+  "makes-far-always-blue": {
+   "means": "You may be relying on blue, since blue hills are well known.",
+   "next": "Try it in gray first."
+  },
+  "turns-near-and-far-round": {
+   "means": "Weak and near may have got mixed up.",
+   "next": "On a hazy day, keep near strong and far weak."
+  },
+  "paints-what-it-knows": {
+   "means": "What you know may be stronger than what you see.",
+   "next": "Ask whether you could count them from here."
+  },
+  "changes-one-thing-only": {
+   "means": "You may have changed something that hardly matters.",
+   "next": "Start with light and dark."
+  },
+  "takes-the-rule-for-a-law": {
+   "means": "The rule works so often that it may seem like a law.",
+   "next": "Ask where the light falls today."
+  },
+  "says-near": {
+   "means": "You may be thinking of strength.",
+   "next": "Ask whether you would see it across a valley."
+  },
+  "says-far": {
+   "means": "You may be thinking of the picture as a whole.",
+   "next": "Ask whether the haze would leave it there."
+  },
+  "says-weather": {
+   "means": "The weather decides much, but maybe not this.",
+   "next": "Ask whether it is so on each hazy day."
+  }
+ },
+ "tasks": {
+  "which-plane-jumps": {
+   "title": "Which plane jumps?",
+   "about": "This checks that you can find the plane that breaks the order and mend it."
+  },
+  "near-far-or-weather": {
+   "title": "Near, far or weather?",
+   "about": "This checks that you can give a decision to the near plane, the far plane or the weather."
+  },
+  "four-planes": {
+   "title": "Four planes",
+   "materials": "paper, pencil, ruler; a strip with values 1 to 9, or just the numbers",
+   "setup": "Plan and draw, from near to far: {s}.",
+   "say": "Draw four strips, one above another, the nearest at the bottom. Write a range for each, such as 1 to 9, then 2 to 7. The darkest number must fall and the span must shrink. Shade a sample beside each strip. Draw the scene over the plan, the farthest plane first: near things single, far things as one shape. Nearly close your eyes. Does a plane jump forward? Mend its darkest dark first. Let a path or river run through two planes.",
+   "watch": [
+    {
+     "see": "If the mountain is as dark as the fence:",
+     "means": "You know that rock is dark.",
+     "next": "Lift it with the eraser, or darken the fence."
+    },
+    {
+     "see": "If the far wood has leaves:",
+     "means": "You drew what you know.",
+     "next": "Give it one tone and one edge."
+    },
+    {
+     "see": "If the four planes look like boards:",
+     "means": "Each has a hard lower edge.",
+     "next": "Let one fade out at its foot."
+    },
+    {
+     "see": "If all is pale:",
+     "means": "The near plane lacks its darks.",
+     "next": "Put the 9 in the front."
+    }
+   ]
+  },
+  "same-hill-other-weather": {
+   "title": "Same hill, other weather",
+   "materials": "paper, pencil; colors or color names if you like",
+   "setup": "Draw one simple landscape with three planes, twice: in {a} and in {b}.",
+   "say": "Copy the outlines, or trace them at a window. For each weather, write how fast things get paler and which color the veil has. Add what cannot be seen at all. Give each plane a range from 1 (white) to 9, twice. Shade both. Cover the titles: can a partner name the weather? Write one place where the usual order is turned round, or why there is none.",
+   "watch": [
+    {
+     "see": "If both look alike:",
+     "means": "The ranges were copied.",
+     "next": "Change the far plane most."
+    },
+    {
+     "see": "If you drew mist as a white line:",
+     "means": "Mist lies between things.",
+     "next": "Lighten all that is behind it."
+    },
+    {
+     "see": "If the far hills are pale in the storm, though they lie in shadow:",
+     "means": "Habit won.",
+     "next": "Give them the dark they need today."
+    }
+   ],
+   "safety": "Do not go out in a storm to draw. Use your memory."
+  }
+ },
+ "lines": {
+  "jumps.i1": "Does a plane jump forward? If so, which? Tap one. Then tap the check mark.",
+  "jumps.i1.why": "The darkest values fall, 8, 7, 6, 5, and the spans shrink too.",
+  "jumps.i2": "Which plane comes forward when it should stay back? Tap one. Then tap the check mark.",
+  "jumps.i2.why": "The nearer fence reaches only 8, yet this plane reaches 9.",
+  "jumps.i3": "One plane may be out of line. Which one? Tap one. Then tap the check mark.",
+  "jumps.i3.why": "A farther plane should be weaker, but it has 8 and the lake shore has 7.",
+  "jumps.i4": "Read the darkest values from near to far. Which plane breaks the row? Tap one. Then tap the check mark.",
+  "jumps.i4.why": "Compare with the island in front: 8 here against 7 there.",
+  "jumps.i5": "Does a plane jump forward? If so, which? Tap one. Then tap the check mark.",
+  "jumps.i5.why": "Each farther plane is weaker: 9, 8, 6, 5.",
+  "jumps.i6": "Which plane jumps forward out of the order? Tap one. Then tap the check mark.",
+  "jumps.i6.why": "Its darkest value is 9, above the 8 of the nearer fence.",
+  "jumps.i7": "Which plane comes forward when it should stay back? Tap one. Then tap the check mark.",
+  "jumps.i7.why": "The nearer lake shore reaches only 7, yet this plane reaches 8.",
+  "jumps.i8": "Is any plane out of line? Pick your answer. Tap one. Then tap the check mark.",
+  "jumps.i8.why": "Darks get lighter from near to far: 9, 6, 5, 4.",
+  "jumps.i9": "Read the darkest values from near to far. Which plane breaks the row? Tap one. Then tap the check mark.",
+  "jumps.i9.why": "Compare with the meadow in front: 9 here against 8 there.",
+  "jumps.i10": "Where does the depth go wrong? Tap one. Then tap the check mark.",
+  "jumps.i10.why": "It is darker than the field before it: 8, not below 7.",
+  "jumps.i11": "Which plane jumps forward out of the order? Tap one. Then tap the check mark.",
+  "jumps.i11.why": "Its darkest value is 7, above the 6 of the nearer forest.",
+  "jumps.i12": "Which plane comes forward when it should stay back? Tap one. Then tap the check mark.",
+  "jumps.i12.why": "The nearer rocks reach only 8, yet the pier reaches 9.",
+  "jumps.i13": "One plane may be out of line. Which one? Tap one. Then tap the check mark.",
+  "jumps.i13.why": "A farther plane should be weaker, but it has 9 and the wood has 8.",
+  "jumps.i14": "Read the darkest values from near to far. Which plane breaks the row? Tap one. Then tap the check mark.",
+  "jumps.i14.why": "Compare with the village in front: 6 here against 5 there.",
+  "jumps.i15": "Does a plane jump forward? If so, which? Tap one. Then tap the check mark.",
+  "jumps.i15.why": "Each farther plane is weaker: 9, 7, 5, 4.",
+  "jumps.i16": "Which plane jumps forward out of the order? Tap one. Then tap the check mark.",
+  "jumps.i16.why": "Its darkest value is 9, above the 8 of the nearer rocks.",
+  "jumps.i17": "Which plane comes forward when it should stay back? Tap one. Then tap the check mark.",
+  "jumps.i17.why": "The nearer wood reaches only 8, yet this plane reaches 9.",
+  "jumps.i18": "One plane may be out of line. Which one? Tap one. Then tap the check mark.",
+  "jumps.i18.why": "A farther plane should be weaker, but it has 7 and the village has 6.",
+  "jumps.i19": "Does a plane jump forward? If so, which? Tap one. Then tap the check mark.",
+  "jumps.i19.why": "Darks get lighter from near to far: 9, 7, 6, 4.",
+  "jumps.i20": "Where does the depth go wrong? Tap one. Then tap the check mark.",
+  "jumps.i20.why": "It is darker than the rocks before it: 9, not below 8.",
+  "jumps.i21": "What is the best first step? Tap one. Then tap the check mark.",
+  "jumps.i21.why": "Equal lines pull all planes to one distance.",
+  "jumps.i22": "What pulls it forward? Tap one. Then tap the check mark.",
+  "jumps.i22.why": "From there you could not see single trees.",
+  "jumps.i23": "What has gone? Tap one. Then tap the check mark.",
+  "jumps.i23.why": "That can be right in haze. If you want to see the range, keep one step between them.",
+  "jumps.i24": "How can the depth come back? Tap one. Then tap the check mark.",
+  "jumps.i24.why": "Depth lies in the difference between near and far.",
+  "jumps.i25": "Must you make the far hills paler than the field? Tap one. Then tap the check mark.",
+  "jumps.i25.why": "The rule compares like with like. Light and shadow can be stronger than the veil.",
+  "jumps.i26": "Why does it hardly move back? Tap one. Then tap the check mark.",
+  "jumps.i26.why": "The veil lowers contrast. Blue alone does not.",
+  "jumps.i27": "How many planes do you need? Tap one. Then tap the check mark.",
+  "jumps.i27.why": "What lies behind the fog is not seen, even if you know that it is there.",
+  "jumps.i28": "What will happen? Tap one. Then tap the check mark.",
+  "jumps.i28.why": "Mix it toward the color of the haze, or use it on purpose as an accent.",
+  "jumps.i29": "What carries the distance? Tap one. Then tap the check mark.",
+  "jumps.i29.why": "Contrast does most of the work, and gray can show it.",
+  "jumps.i30": "What may help? Tap one. Then tap the check mark.",
+  "jumps.i30.why": "A path, a river or a slope leads from one plane into the next.",
+  "plane": "You paint a landscape on a hazy day. Where does this decision belong? Tap one. Then tap the check mark.",
+  "plane.n": "The near plane.",
+  "plane.f": "The far plane.",
+  "plane.w": "It depends on weather and light.",
+  "plane.w1": "Least air lies before it.",
+  "plane.w2": "Contrast is strongest close by.",
+  "plane.w3": "Only here could you see them.",
+  "plane.w4": "They are visible only from close by.",
+  "plane.w5": "Colors are strongest with little air between.",
+  "plane.w6": "Both sides can differ widely here.",
+  "plane.w7": "Fine marks belong close by.",
+  "plane.w8": "Small dark gaps are lost farther away.",
+  "plane.w9": "Farther off the span shrinks.",
+  "plane.w10": "From afar the wires cannot be seen.",
+  "plane.w11": "Single trees cannot be told apart.",
+  "plane.w12": "Little contrast is left.",
+  "plane.w13": "Haze weakens its color.",
+  "plane.w14": "Its folds have gone in the haze.",
+  "plane.w15": "It has come close to the color of the haze.",
+  "plane.w16": "The veil has evened them out.",
+  "plane.w17": "Windows and doors are too small and too weak.",
+  "plane.w18": "The dark has been lifted by the light of the air.",
+  "plane.w19": "The step between them is gone.",
+  "plane.w20": "Nothing inside it can be seen.",
+  "plane.w21": "It takes the color of the air and of the light in it.",
+  "plane.w22": "Slowly in clean air, quickly in mist.",
+  "plane.w23": "Fog hides them, wind may clear the view.",
+  "plane.w24": "Mist leaves two, a clear day five.",
+  "plane.w25": "It depends on where the clouds are.",
+  "plane.w26": "That is a matter of the hour.",
+  "plane.w27": "Look at the air of that day.",
+  "plane.w28": "Only on a dusty day.",
+  "plane.w29": "In fog after a few steps, on a clear day after kilometers.",
+  "plane.w30": "Only if there is snow, and light on it."
+ }
+}

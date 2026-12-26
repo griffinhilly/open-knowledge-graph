@@ -33,6 +33,14 @@
   "direction-counts": {
    "means": "Your child may think the direction changes the amount. Plus and minus on a line may be behind it.",
    "next": "Ask, \"Does the box slide less if we roll from the other side?\""
+  },
+  "overlooks-the-speed": {
+   "means": "Your child may have missed that only the speed differs here.",
+   "next": "Ask, \"Which one is faster?\""
+  },
+  "overlooks-the-weight": {
+   "means": "Your child may have missed that only the weight differs here.",
+   "next": "Ask, \"Which one would be harder to stop with your foot?\""
   }
  },
  "lines": {

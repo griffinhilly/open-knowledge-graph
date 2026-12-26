@@ -1,0 +1,132 @@
+{
+ "title": "Mirror, turn and slide",
+ "intro": "You are learning the motions behind symmetry: mirror, turn and slide. You also learn what a planned break does.",
+ "errors": {
+  "takes-a-turn-for-a-mirror": {
+   "means": "A half turn swaps left and right, and it also puts the top at the bottom.",
+   "next": "Follow one corner square. Did it stay in its row?"
+  },
+  "takes-a-mirror-for-a-slide": {
+   "means": "This piece is flipped, not slid. The same squares in the same rows can look alike.",
+   "next": "Read the first row of both halves from left to right."
+  },
+  "overlooks-a-change": {
+   "means": "Something changed, and one square is easy to miss.",
+   "next": "Compare the halves row by row."
+  },
+  "finds-no-rule": {
+   "means": "There is a motion here. You may have tried only one.",
+   "next": "Read it straight, backward and upside down."
+  },
+  "forgets-the-turn": {
+   "means": "The fold works, but so does a half turn.",
+   "next": "Turn the page upside down and look again."
+  },
+  "forgets-the-fold": {
+   "means": "The turn works, but so does a fold.",
+   "next": "Try a line down the middle and one across."
+  },
+  "misses-a-slide": {
+   "means": "This piece is neither flipped nor turned. It only moved over.",
+   "next": "Read the first row of both halves from left to right."
+  },
+  "sees-a-motion-that-fails": {
+   "means": "It nearly works, but one part ends up in the wrong place or faces the wrong way.",
+   "next": "Name one part and say where it lands."
+  }
+ },
+ "tasks": {
+  "how-was-the-second-half-made": {
+   "title": "How was the second half made?",
+   "about": "This checks that you can find the motion that made the second half."
+  },
+  "fold-turn-both-or-neither": {
+   "title": "Fold, turn, both or neither?",
+   "about": "This checks that you can sort letters and things by fold and half turn."
+  },
+  "one-motif-three-borders": {
+   "title": "One motif, three borders",
+   "materials": "squared paper and pencil; cardboard if you want a stencil",
+   "setup": "Draw {m}, small, with no mirror line of its own.",
+   "say": "Make three borders from it. First: slide it, again and again. Second: flip every other copy. Third: turn every other copy halfway. A cardboard stencil helps. Name under each border its motion. Show them mixed to a partner and ask which is which. Alone, cover the names until tomorrow. Which would you use {w}, and why?",
+   "watch": [
+    {
+     "see": "If two borders look the same:",
+     "means": "Your motif may mirror itself.",
+     "next": "Add a detail on one side only."
+    },
+    {
+     "see": "If the copies drift in size:",
+     "means": "The motion is no longer exact.",
+     "next": "Trace instead of drawing anew."
+    },
+    {
+     "see": "If a flipped copy was turned by mistake:",
+     "means": "The two are easy to mix.",
+     "next": "Check whether the top is still on top."
+    }
+   ],
+   "safety": "If you cut cardboard, use blunt scissors and sit down."
+  },
+  "one-planned-break": {
+   "title": "One planned break",
+   "materials": "paper, pencil, a colored pencil",
+   "setup": "Draw {k}. Plan one break: {b}.",
+   "say": "Draw two copies side by side, one exact, one with the break. Show a partner the broken one for three seconds. Ask what they noticed. Alone, look from afar. Then make a copy with five breaks and test again. Write what was easy to name each time. Do not write what people must feel. Say what the break could mean in your picture, and ask if the partner sees it that way.",
+   "watch": [
+    {
+     "see": "If the single break is missed:",
+     "means": "It was too small, or the rest is not strict enough.",
+     "next": "Tidy the rule first, then test again."
+    },
+    {
+     "see": "If five breaks all get named:",
+     "means": "Your viewer looked closely.",
+     "next": "Show it for one second only."
+    },
+    {
+     "see": "If the partner reads another meaning:",
+     "means": "A break shows that something differs, not why.",
+     "next": "Add a clue if the reason matters to you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "motion": "The field is 6 squares wide. How was the right half made from the left half?",
+  "motion.m": "Each row of the right half is the row of the left half, read backward. No row changed its height.",
+  "motion.t": "The top row of the left half, read backward, is the bottom row of the right half.",
+  "motion.s": "Each row of the right half reads exactly like the row beside it.",
+  "motion.n": "No flip, half turn or slide gives this piece.",
+  "motion.w4": "It is nearly the flipped piece, but one square in the first row of the right half is different.",
+  "motion.w8": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w12": "It is nearly the slid piece, but one square in the third row of the right half is different.",
+  "motion.w16": "It is nearly the slid piece, but one square in the third row of the right half is different.",
+  "motion.w20": "It is nearly the flipped piece, but one square in the third row of the right half is different.",
+  "motion.w24": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w28": "It is nearly the flipped piece, but one square in the second row of the right half is different.",
+  "motion.w32": "It is nearly the turned piece, but one square in the second row of the right half is different.",
+  "motion.w36": "It is nearly the slid piece, but one square in the first row of the right half is different.",
+  "motion.w40": "It is nearly the turned piece, but one square in the third row of the right half is different.",
+  "signs": "Take the letters as plain printed capitals. Which motion leaves the sign or thing unchanged? A turn may be a half turn or a smaller one.",
+  "signs.f": "It has a mirror line. Upside down it looks different.",
+  "signs.t": "Turned part of the way around it looks the same. No line gives mirror halves.",
+  "signs.b": "It has a mirror line, and it also looks the same after part of a turn.",
+  "signs.n": "No line gives mirror halves, and only a full turn brings it back.",
+  "signs.w2": "The line runs across: top and bottom mirror each other. Upside down the arms point the other way.",
+  "signs.w3": "The line runs through the U. Upside down, M looks like W.",
+  "signs.w10": "Turn it halfway: S again. A mirror would make it face the other way.",
+  "signs.w11": "Halfway around it is Z again. A mirror turns its slanted line the other way.",
+  "signs.w12": "Halfway around it reads NOON again. In a mirror each N would be the wrong way round.",
+  "signs.w13": "Halfway around, M becomes W and the word reads SWIMS again.",
+  "signs.w14": "In a mirror the blades would bend the other way.",
+  "signs.w16": "In a mirror they would run the other way.",
+  "signs.w20": "It folds down the middle and across. Halfway around it is H again.",
+  "signs.w21": "It folds through the X, and halfway around it reads OXO again.",
+  "signs.w27": "It folds two ways, down and across, and a half turn leaves it as it was.",
+  "signs.w30": "Backward it reads POP, but a mirror also turns each P around.",
+  "signs.w31": "The thumb is on one side only.",
+  "signs.w33": "Spout and handle are different things.",
+  "signs.w35": "A spiral has no mirror line, and it winds inward, so no turn brings it back."
+ }
+}

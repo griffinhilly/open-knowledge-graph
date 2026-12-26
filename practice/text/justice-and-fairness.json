@@ -1,0 +1,111 @@
+{
+ "title": "What is fair",
+ "intro": "You are learning about justice: each person gets what he or she is due.",
+ "errors": {
+  "takes-another-measure": {
+   "means": "You may be going by whether the share seems fair, not by the reason given.",
+   "next": "Ask what the speaker points to: heads, needs, deeds, or how it came about."
+  },
+  "share-for-way": {
+   "means": "Somebody is unhappy in both cases, so the two complaints can sound alike.",
+   "next": "Ask: would the complaint go away if the decision were made again in a fair way?"
+  },
+  "repair-overlooked": {
+   "means": "A bad decision, a bad share and a wrong never made good can all sound like “unfair”.",
+   "next": "Ask: did somebody do harm or cheat before, and is the complaint that it was never put right?"
+  }
+ },
+ "tasks": {
+  "which-measure-of-fair": {
+   "title": "Which measure?",
+   "about": "This checks whether you can tell which measure of a fair share is used."
+  },
+  "what-is-the-complaint-about": {
+   "title": "What is wrong?",
+   "about": "This checks whether you can find what a complaint is about."
+  },
+  "rules-without-a-name-tag": {
+   "title": "Rules without a name",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up place needs a rule:\n{p}",
+   "say": "Write four very different people who live there.\nWrite the rule without knowing which of the four you will be.\nDraw one of them by lot. Could you live with the rule? Then check the other three.\nMend the rule until you could be any of them.\nOne trap:\n{x}\nDoes your rule let some have more than others? For what reason?",
+   "watch": [
+    {
+     "see": "If your rule fits the person you like best:",
+     "means": "Then you knew who you were.",
+     "next": "Let the lot decide, and read the rule again."
+    },
+    {
+     "see": "If everybody gets exactly the same:",
+     "means": "That rule is strong, but the same may not be worth the same to all.",
+     "next": "Look at the person with the greatest need."
+    },
+    {
+     "see": "If some get more than others:",
+     "means": "John Rawls allowed that if it also helps those who have least.",
+     "next": "Write whom the extra helps, and how."
+    },
+    {
+     "see": "If you want to ask how the things came to be there:",
+     "means": "Robert Nozick would ask that too.",
+     "next": "Add one sentence: who made it, and what was agreed?"
+    }
+   ],
+   "values": {
+    "An island has one well. Water is short in July.": "An island has one well. Water is short in July.",
+    "A ship has four cabins, and one of them has a window.": "A ship has four cabins, and one of them has a window.",
+    "A band earned a thousand dollars for one night.": "A band earned a thousand dollars for one night.",
+    "A school has one music room and forty people who want it.": "A school has one music room and forty people who want it.",
+    "the farmer needs more, the old man cannot carry it, the family has five children, the guest has no pail": "The farmer needs more, and the old man cannot carry it. The family has five children, and the guest has no pail.",
+    "if only the strongest choose, you may be the weakest; if they take turns, who starts?": "If only the strongest choose, you may be the weakest. If they take turns, who starts?",
+    "the singer drew the crowd, the driver drove all night, one was ill, one wrote the songs long ago": "The singer drew the crowd, the driver drove all night, one was ill, and one wrote the songs long ago.",
+    "beginners need it most, the best bring the prizes, some can only come at noon": "Beginners need it most, the best bring the prizes, and some can only come at noon."
+   }
+  },
+  "one-flute-three-claims": {
+   "title": "Three claims, one thing",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "There is only one:\n{t}",
+   "say": "Let three people speak, each for one measure of fairness.\nGive each the best case in three sentences. Nobody is lazy, greedy or lying.\nThen ask of each measure: what would go wrong if it were used for everything?\nSay which measure you find best here. In which other case would you take a different one?",
+   "watch": [
+    {
+     "see": "If one of the three has no good words:",
+     "means": "Then you have already decided.",
+     "next": "Write that part again as this person’s lawyer."
+    },
+    {
+     "see": "If you want to cut the thing in half:",
+     "means": "That is often a good way, but here it does not work.",
+     "next": "Think of turns, of sharing the use, or of giving something in return."
+    },
+    {
+     "see": "If you would choose by lot:",
+     "means": "A lot treats all claims as equal.",
+     "next": "Ask whether the claims are equal."
+    },
+    {
+     "see": "If you choose need here and merit there:",
+     "means": "Most people use more than one measure.",
+     "next": "Finish this sentence: “I go by need when ...”"
+    }
+   ],
+   "values": {
+    "a flute. Ada plays it best, Bo made it with his own hands, Cem owns nothing else to play with": "A flute. Ada plays it best, Bo made it with his own hands, and Cem owns nothing else to play with.",
+    "a seat on the trip. Dina has never been away, Emre raised the most money for the trip, Fay was first on the list": "A seat on the trip. Dina has never been away, Emre raised the most money for the trip, and Fay was first on the list.",
+    "a garden bed. Gus grows food for his family, Hana has weeded it for a year, Ivo was promised it by the last gardener": "A garden bed. Gus grows food for his family. Hana has weeded it for a year. Ivo was promised it by the last gardener.",
+    "a grown apple tree. Jo planted it, Kim lives next to it and has no other fruit, Lou bought the land it stands on": "A grown apple tree. Jo planted it. Kim lives next to it and has no other fruit. Lou bought the land it stands on."
+   }
+  }
+ },
+ "lines": {
+  "measure": "Which measure of a fair share is used? Tap one. Then tap the check mark.",
+  "measure.e": "The speaker gives the same to each and looks at nothing else.",
+  "measure.n": "The speaker looks at what somebody is missing.",
+  "measure.d": "The speaker looks at what somebody has done or achieved.",
+  "measure.h": "The speaker looks at how somebody came to have it: a find, a deal, a gift or an agreed rule.",
+  "complaint": "What is the complaint about? Tap one. Then tap the check mark.",
+  "complaint.w": "The complaint is about the rule, the judge or the hearing.",
+  "complaint.s": "The complaint is about who has how much, even if the way was clean.",
+  "complaint.r": "The complaint is about harm or cheating that has not been made good."
+ }
+}

@@ -75,6 +75,11 @@
    "looks": "picks an answer the clue does not fit",
    "suggests": "may be new, or a guess",
    "next": "read the clue again and say in own words what it tells"
+  },
+  "more-seems-louder": {
+   "looks": "hears loudness where a new player is named",
+   "suggests": "may think that one more player makes it louder, and often it does",
+   "next": "ask: what does the clue tell: who plays, or how loud?"
   }
  },
  "tasks": [
@@ -124,7 +129,7 @@
       "t": "A second drum joins in.",
       "g": "i",
       "e": {
-       "l": "follows-the-name"
+       "l": "more-seems-louder"
       }
      },
      {

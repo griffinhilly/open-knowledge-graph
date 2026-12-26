@@ -1,0 +1,559 @@
+{
+ "topic": "area-of-trapezoids",
+ "learner": "self",
+ "understand": {
+  "bases": "a trapezoid has two parallel sides, the bases; the height is the distance straight across between them",
+  "double": "two equal trapezoids, one turned upside down and joined along a slanted side, make a parallelogram with the base b₁ + b₂",
+  "mean": "the area is the mean of both bases times the height",
+  "family": "equal bases give the parallelogram, a base of zero the triangle"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the area from a drawing"
+  },
+  "pick": {
+   "claim": "produce",
+   "does": "tells which rule belongs to a triangle, a parallelogram and a trapezoid"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "picks out the bases and the height, works backward, tests claims, finds slips"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "builds a parallelogram out of two trapezoids and explains the rule"
+  }
+ },
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "looks": "adds the side and the height",
+   "suggests": "an area counts squares: rows times squares in a row",
+   "next": "draw one row of squares along the base"
+  },
+  "takes-the-slanted-side-for-the-height": {
+   "looks": "uses a slanted side as the height",
+   "suggests": "the height stands at a right angle to the bases",
+   "next": "hold the corner of a sheet against the base"
+  },
+  "uses-sides-that-are-not-parallel": {
+   "looks": "adds the slanted sides",
+   "suggests": "the two bases are the parallel ones",
+   "next": "which two sides would never meet?"
+  },
+  "goes-around-instead": {
+   "looks": "adds up the sides",
+   "suggests": "that is the way around",
+   "next": "are squares or lengths asked?"
+  },
+  "forgets-to-double": {
+   "looks": "forgets to undo the half",
+   "suggests": "the area is half of base sum times height",
+   "next": "multiply the area by 2 first"
+  },
+  "changes-one-part-only": {
+   "looks": "thinks that only one measure matters",
+   "suggests": "the mean of the bases and the height both count",
+   "next": "write both areas with numbers"
+  },
+  "takes-the-larger-base-only": {
+   "looks": "reckons with the longer base alone",
+   "suggests": "that would be a parallelogram around it",
+   "next": "what is cut off at the sides?"
+  },
+  "does-not-picture-it": {
+   "looks": "joins them along a base",
+   "suggests": "that gives a figure with a bend at each side",
+   "next": "cut out two and try it"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how the figure lies",
+   "suggests": "the parallel sides can lie in any direction",
+   "next": "which two sides never meet, however long they get?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the trapezoid itself",
+   "suggests": "the rest is asked",
+   "next": "take it away from the rectangle"
+  },
+  "thinks-the-parts-are-equal": {
+   "looks": "takes both parts as equal",
+   "suggests": "they have the same height, but not the same base",
+   "next": "work out each triangle"
+  },
+  "forgets-the-units": {
+   "looks": "mixes inches and feet",
+   "suggests": "a sum needs one unit",
+   "next": "write the unit beside each number"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "halves-twice": {
+   "looks": "takes half again",
+   "suggests": "the mean of the bases already holds the half",
+   "next": "multiply the mean by the height, nothing more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "area-of-the-trapezoid",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "trapezoid"
+    ]
+   }
+  },
+  {
+   "id": "which-shape-which-rule",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle",
+     "parallelogram",
+     "trapezoid"
+    ]
+   }
+  },
+  {
+   "id": "bases-heights-and-halves",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Parallel sides 5 cm and 9 cm, slanted sides 5 cm and 5 cm, height 4.6 cm.",
+      "a": "the two 5 cm of the slanted sides",
+      "no": {
+       "the 9 cm and the 4.6 cm": "may-be-guessing",
+       "the 4.6 cm of the height": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Parallel sides 6 and 10, height 3.",
+      "a": "8 and 24",
+      "no": {
+       "16 and 48": "forgets-to-halve",
+       "8 and 11": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A trapezoid has an area of 30 square feet. Its parallel sides are 4 and 6 feet.",
+      "a": "6 feet",
+      "no": {
+       "3 feet": "forgets-to-double",
+       "5 feet": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A trapezoid has an area of 44 square cm and a height of 4 cm. One base is 9 cm.",
+      "a": "13 cm",
+      "no": {
+       "11 cm": "stops-one-step-early",
+       "2 cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Both bases of a trapezoid get twice as long. The height stays.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "changes-one-part-only",
+       "It gets 4 times as large.": "multiplies-instead-of-adding"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The bases and the height of a trapezoid all get twice as long.",
+      "a": "It gets 4 times as large.",
+      "no": {
+       "It doubles.": "changes-one-part-only",
+       "It gets 8 times as large.": "multiplies-instead-of-adding"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two trapezoids have the same height. One has bases 3 and 9, the other 5 and 7.",
+      "a": "Both are equal.",
+      "no": {
+       "the one with the 9": "takes-the-larger-base-only",
+       "the one with the 5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A figure has four sides. Two of them are parallel, and both of these are 8 long.",
+      "a": "a parallelogram",
+      "no": {
+       "a triangle": "may-be-guessing",
+       "a figure that cannot exist": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In the rule for a trapezoid, the upper base shrinks to 0.",
+      "a": "the one for a triangle",
+      "no": {
+       "the one for a parallelogram": "may-be-guessing",
+       "the one for a circle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bases 4 and 10, height 5.\nLine 1: 4 + 10 = 14\nLine 2: 14 × 5 = 70\nLine 3: area 70",
+      "a": "taking half at the end",
+      "no": {
+       "adding the slanted sides": "uses-sides-that-are-not-parallel",
+       "multiplying 4 by 10": "multiplies-instead-of-adding"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bases 4 and 10, height 5.\nLine 1: 4 + 10 ÷ 2 = 9\nLine 2: 9 × 5 = 45",
+      "a": "Only one base was halved.",
+      "no": {
+       "The bases should be multiplied.": "multiplies-instead-of-adding",
+       "The height should be halved too.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two equal trapezoids are joined to make a parallelogram.",
+      "a": "along a slanted side",
+      "no": {
+       "along the longer base": "does-not-picture-it",
+       "along the shorter base": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two equal trapezoids with bases 3 and 7 and height 4 make a parallelogram.",
+      "a": "10",
+      "no": {
+       "14": "takes-the-larger-base-only",
+       "5": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A wall under a sloping roof is 8 feet wide. It is 7 feet high at one end and 11 feet at the other.",
+      "a": "72 square feet",
+      "no": {
+       "88 square feet": "takes-the-larger-base-only",
+       "144 square feet": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A wall under a sloping roof is 8 feet wide. It is 7 feet high at one end and 11 feet at the other.",
+      "a": "the 8 feet",
+      "no": {
+       "the 7 feet": "goes-by-the-look",
+       "the 11 feet": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A trapezoid stands on its slanted side.",
+      "a": "Look for the two parallel sides.",
+      "no": {
+       "Take the lowest and the highest side.": "goes-by-the-look",
+       "Take the two longest sides.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A garden is 12 m long on one side and 8 m on the parallel side. It is 5 m wide. One bag of soil covers 10 square m.",
+      "a": "5",
+      "no": {
+       "10": "forgets-to-halve",
+       "6": "takes-the-larger-base-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You cut a trapezoid with bases 6 and 10 and height 4 along a line from corner to corner.",
+      "a": "12 and 20",
+      "no": {
+       "16 and 16": "thinks-the-parts-are-equal",
+       "24 and 40": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A trapezoid with bases 5 and 11 has a rectangle with the same height and the same area.",
+      "a": "8",
+      "no": {
+       "16": "forgets-to-halve",
+       "11": "takes-the-larger-base-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ola: b₁ and b₂ are the two longest sides.",
+      "a": "They are the two parallel sides.",
+      "no": {
+       "Ola is right in every trapezoid.": "goes-by-the-look",
+       "They are the two slanted sides.": "uses-sides-that-are-not-parallel"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A trapezoid fits into a rectangle that is 10 long and 4 high. Its lower base is 10, its upper one 6.",
+      "a": "8",
+      "no": {
+       "32": "gives-the-other-part",
+       "16": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The mean of the bases is 7.5 and the height is 6.",
+      "a": "45",
+      "no": {
+       "22.5": "halves-twice",
+       "90": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bases 1/2 foot and 1 1/2 feet, height 3 feet.",
+      "a": "3",
+      "no": {
+       "6": "forgets-to-halve",
+       "2 1/4": "multiplies-instead-of-adding"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two trapezoids have the same area. The first one is lower than the second.",
+      "a": "Together they are longer.",
+      "no": {
+       "Together they are shorter.": "goes-the-wrong-way",
+       "Together they are equally long.": "changes-one-part-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A field is a trapezoid. Its parallel sides are 20 m and 30 m long, and it is 8 m wide. A string cuts it into two parts.",
+      "a": "They make 200 square meters.",
+      "no": {
+       "They make less than before.": "does-not-test-the-claim",
+       "It depends on where you cut.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A trapezoid has the bases 6 and 14 and the area 50. Someone swaps the two bases in the rule.",
+      "a": "the same area",
+      "no": {
+       "a larger area": "does-not-test-the-claim",
+       "a smaller area": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Bases 9 inches and 1 foot, height 4 inches.",
+      "a": "write 1 foot as 12 inches",
+      "no": {
+       "add 9 and 1": "forgets-the-units",
+       "multiply 9 by 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A trapezoid has bases 5 and 9 and height 4. The height gets twice as long, the bases stay.",
+      "a": "56",
+      "no": {
+       "28": "stops-one-step-early",
+       "112": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A trapezoid has bases 6 and 10 and height 5. One side stands at a right angle to the bases. You cut off a rectangle of 6 by 5, and a triangle is left.",
+      "a": "10",
+      "no": {
+       "20": "forgets-to-halve",
+       "40": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A trapezoid is 5 feet high. One base gets 2 feet longer.",
+      "a": "5",
+      "no": {
+       "10": "forgets-to-halve",
+       "2": "changes-one-part-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-make-one",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "8",
+      "b": "4",
+      "h": "5",
+      "s": "12 long, 5 high",
+      "r": "60, so 30",
+      "t": "20 + 10 = 30"
+     },
+     {
+      "a": "9",
+      "b": "5",
+      "h": "4",
+      "s": "14 long, 4 high",
+      "r": "56, so 28",
+      "t": "18 + 10 = 28"
+     },
+     {
+      "a": "10",
+      "b": "3",
+      "h": "6",
+      "s": "13 long, 6 high",
+      "r": "78, so 39",
+      "t": "30 + 9 = 39"
+     },
+     {
+      "a": "7",
+      "b": "6",
+      "h": "4",
+      "s": "13 long, 4 high",
+      "r": "52, so 26",
+      "t": "14 + 12 = 26"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, scissors with round tips",
+   "setup": "draw a trapezoid with the parallel sides {a} and {b} boxes and the height {h} boxes, any slant you like; cut it out and draw a second one just like it",
+   "ask": "turn the second one upside down and push both together so that they make a parallelogram; along which sides do they touch? | how long is its base now? ({s}) how high is it? | write its area, then the area of one trapezoid ({r}) | write the rule in your own words; where does the half come from? | now another way: cut one trapezoid from corner to corner into two triangles; work out both areas and add ({t}) | why must both ways give the same? | does the second way also work for a trapezoid with a very long slant? try it",
+   "watch": [
+    {
+     "see": "the pieces make a shape with six corners",
+     "means": "they touch along a base",
+     "next": "push a slanted side against a slanted side"
+    },
+    {
+     "see": "the slanted side is measured for the height",
+     "means": "the slant is longer than the height",
+     "next": "count boxes straight up"
+    },
+    {
+     "see": "“the half is there because you take the mean”",
+     "means": "that is another way to say it, not yet a reason",
+     "next": "show the two equal pieces"
+    }
+   ],
+   "safety": "scissors with round tips; cut while you sit at a table"
+  }
+ ],
+ "left_out": {
+  "finding a base or the height from the area, with fresh numbers": "no form; the list has it"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/area-of-a-trapezoid"
+ ],
+ "lines": {
+  "trap.i1": "Which numbers do you not need?",
+  "trap.i1.why": "Only the parallel sides and the height go into the rule.",
+  "trap.i2": "What is the mean of the parallel sides, and the area?",
+  "trap.i2.why": "(6 + 10) ÷ 2 = 8, and 8 × 3 = 24.",
+  "trap.i3": "How high is it?",
+  "trap.i3.why": "The mean of the sides is 5, and 5 × 6 = 30.",
+  "trap.i4": "How long is the other base?",
+  "trap.i4.why": "44 ÷ 4 = 11 is the mean, so both together are 22, and 22 − 9 = 13.",
+  "trap.i5": "What happens to the area?",
+  "trap.i5.why": "The mean of the bases doubles, and nothing else changes.",
+  "trap.i6": "What happens to the area?",
+  "trap.i6.why": "Twice the mean times twice the height.",
+  "trap.i7": "Which has the larger area?",
+  "trap.i7.why": "Both pairs add up to 12.",
+  "trap.i8": "What kind of figure is it?",
+  "trap.i8.why": "Two parallel sides of the same length: the other two are parallel as well.",
+  "trap.i9": "Which rule is left?",
+  "trap.i9.why": "(b + 0) ÷ 2 × h is half of base times height.",
+  "trap.i10": "What is missing?",
+  "trap.i10.why": "70 is the area of two of them. One has 35.",
+  "trap.i11": "What went wrong?",
+  "trap.i11.why": "(4 + 10) ÷ 2 = 7, so the area is 35.",
+  "trap.i12": "Where do they touch?",
+  "trap.i12.why": "One is turned upside down and pushed against a slanted side. Then a long and a short base lie in one line.",
+  "trap.i13": "How long is its base?",
+  "trap.i13.why": "A long and a short base lie in one line: 7 + 3.",
+  "trap.i14": "How large is the wall?",
+  "trap.i14.why": "The upright edges are parallel: (7 + 11) ÷ 2 × 8.",
+  "trap.i15": "Which measure plays the part of the height in the rule?",
+  "trap.i15.why": "The height of the rule is the distance between the parallel edges, and these stand upright.",
+  "trap.i16": "How do you find its bases?",
+  "trap.i16.why": "Turning a figure does not change which sides are parallel.",
+  "trap.i17": "How many bags does it need?",
+  "trap.i17.why": "The area is 10 × 5 = 50 square meters.",
+  "trap.i18": "What are the areas of the two triangles?",
+  "trap.i18.why": "Each triangle has one base and the same height: 6 × 4 ÷ 2 and 10 × 4 ÷ 2.",
+  "trap.i19": "How long is the rectangle?",
+  "trap.i19.why": "It lies halfway between 5 and 11.",
+  "trap.i20": "What is true?",
+  "trap.i20.why": "A slanted side can be longer than a base.",
+  "trap.i21": "How much of the rectangle is left over?",
+  "trap.i21.why": "40 − 32 = 8. The corners cut off are triangles.",
+  "trap.i22": "What is the area?",
+  "trap.i22.why": "The half is already in the mean: 7.5 × 6.",
+  "trap.i23": "What is the area, in square feet?",
+  "trap.i23.why": "The mean of the bases is 1 foot.",
+  "trap.i24": "What must be true of the bases of the first one?",
+  "trap.i24.why": "Less height needs more length for the same area.",
+  "trap.i25": "What is true of both areas together?",
+  "trap.i25.why": "Cutting a figure into parts does not change the total: 25 × 8.",
+  "trap.i26": "What comes out?",
+  "trap.i26.why": "6 + 14 and 14 + 6 are equal.",
+  "trap.i27": "What do you do first?",
+  "trap.i27.why": "All lengths need the same unit. Then (9 + 12) ÷ 2 × 4 = 42 square inches.",
+  "trap.i28": "What is its area now?",
+  "trap.i28.why": "The mean of the bases is 7 and the new height is 8: 7 × 8 = 56.",
+  "trap.i29": "What is the area of the triangle?",
+  "trap.i29.why": "The trapezoid has 40 and the rectangle 30. The triangle has 4 × 5 ÷ 2 = 10 as well.",
+  "trap.i30": "By how many square feet does the area grow?",
+  "trap.i30.why": "The mean of the bases grows by 1 foot, and 1 × 5 = 5."
+ }
+}

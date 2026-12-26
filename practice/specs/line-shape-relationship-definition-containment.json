@@ -1,0 +1,704 @@
+{
+ "topic": "line-shape-relationship-definition-containment",
+ "learner": "self",
+ "understand": {
+  "edge": "a shape needs a boundary; a line can draw it, but so can a change of color, a row of things or the ends of many strokes",
+  "closed": "a closed outline has no gap: you cannot leave without crossing it; it cuts the sheet into an inside and an outside",
+  "open": "an open outline has a gap: strictly there is no inside, though the eye may still see the shape",
+  "count": "inside or outside? go straight out to the edge of the sheet and count the crossings: odd means inside, even means outside",
+  "share": "one line can be the edge of two shapes at once",
+  "same": "thick, thin or dashed: the shape stays the same kind, only the look of its border changes"
+ },
+ "can": {
+  "close": {
+   "claim": "recognize",
+   "does": "says whether an outline is closed, open, or whether something else makes the edge"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "reasons about gaps, crossings, shared edges and shapes without lines"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes the same shape with five kinds of border"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "proves with crossings whether a point is inside"
+  }
+ },
+ "errors": {
+  "takes-the-gap-for-a-wall": {
+   "looks": "calls an open outline closed",
+   "suggests": "may see the finished shape and overlook the gap",
+   "next": "put a fingertip inside: can it walk out without crossing the line?"
+  },
+  "thinks-only-lines-make-shapes": {
+   "looks": "finds no shape where no line is drawn",
+   "suggests": "may think each shape needs an outline",
+   "next": "look at a shadow: where does it end, and who drew that?"
+  },
+  "guesses-the-inside": {
+   "looks": "judges by how deep the point seems to lie",
+   "suggests": "may go by the look of the figure",
+   "next": "go straight out and count each crossing"
+  },
+  "mixes-look-and-kind": {
+   "looks": "thinks another line makes another kind of shape",
+   "suggests": "may mix the look of the border with the shape",
+   "next": "trace both on thin paper and lay them over each other"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-there-an-inside",
+   "can": "close",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "close",
+    "groups": {
+     "c": "a closed line",
+     "o": "a line with a gap",
+     "n": "no line, but something else"
+    },
+    "items": [
+     {
+      "t": "A pen draws a circle and ends exactly where it began.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Four ruled lines meet at all four corners.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A thick wobbly line runs around a puddle and joins up.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A rubber band is traced once all the way around.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Three ruled lines meet at three corners.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The outline of a star, drawn in one go and finished at its starting point.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A figure eight, drawn without lifting the pen, back to the start.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A thin pencil line around a hand, and along the wrist to its start.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A coin is traced, and the last bit is filled in with care.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A line follows the coast of an island on a map, once around.",
+      "g": "c",
+      "e": {
+       "o": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The letter C, written with a pen.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A horseshoe, drawn as one bent line.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Three sides of a square; the fourth is missing.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A spiral that winds inward and stops.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A ring in dashes, with bare paper between them.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The letter U, drawn very wide and nearly shut.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A drawn fence with one open gate.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A circle that breaks off for a finger’s width at the top.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A hand is traced from one side of the wrist to the other; the wrist stays empty.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Two bent lines face each other like brackets and do not touch.",
+      "g": "o",
+      "e": {
+       "c": "takes-the-gap-for-a-wall",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A blue paper disk lies on white paper.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "The shadow of a chair falls on a bright wall.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "Twelve buttons are laid in the form of a heart.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "A field of short upright strokes ends all around where a moon should be.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "Light from a round lamp makes a bright spot on the floor.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "Spilled tea has left a dark patch on the wood.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Yellow paint meets gray paint in the form of a leaf.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "Children stand close together in the form of a star on the lawn.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "A stamp leaves a solid black square.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "t": "Snow has melted in a round patch, and grass shows.",
+      "g": "n",
+      "e": {
+       "c": "thinks-only-lines-make-shapes",
+       "o": "thinks-only-lines-make-shapes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-boundary-does",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "items": [
+     {
+      "id": "i1",
+      "a": "the kind and size of the shape",
+      "no": {
+       "the look of its border": "mixes-look-and-kind",
+       "the feeling that each viewer has": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A square is drawn. One straight line runs from its top left corner to its lower right corner.",
+      "a": "two triangles that share an edge",
+      "no": {
+       "one square and one triangle": "takes-the-gap-for-a-wall",
+       "four triangles that share a corner": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "to both, as the edge of each",
+      "no": {
+       "to the bigger one": "guesses-the-inside",
+       "to none, since it only decorates the map": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "the letter O",
+      "no": {
+       "the letter C": "takes-the-gap-for-a-wall",
+       "the letter S": "takes-the-gap-for-a-wall"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "D",
+      "no": {
+       "L": "takes-the-gap-for-a-wall",
+       "V": "takes-the-gap-for-a-wall"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "Its edge is where the color stops.",
+      "no": {
+       "He should draw a line around it first.": "thinks-only-lines-make-shapes",
+       "Leaves are too irregular to be shapes.": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "The outline is open now.",
+      "no": {
+       "Nobody can see a circle any more.": "takes-the-gap-for-a-wall",
+       "The circle has become an oval.": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "The outline has a small gap.",
+      "no": {
+       "The outline is too thin.": "mixes-look-and-kind",
+       "The outline is drawn in black.": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "that the ends of the line meet",
+      "no": {
+       "that the line is thick": "mixes-look-and-kind",
+       "that the line is perfectly round": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rule: Without a drawn line there is no shape.",
+      "a": "the shadow of a hand on a wall",
+      "no": {
+       "a triangle drawn with a ruler": "thinks-only-lines-make-shapes",
+       "a loose thread on a table": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: Every line makes a shape.",
+      "a": "a line that runs across the page and stops",
+      "no": {
+       "a line that comes back to its start": "takes-the-gap-for-a-wall",
+       "a line around a coin": "takes-the-gap-for-a-wall"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "three dots and nothing between them",
+      "no": {
+       "a triangle with thin sides": "thinks-only-lines-make-shapes",
+       "a closed outline in dots": "takes-the-gap-for-a-wall"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "three",
+      "no": {
+       "two": "guesses-the-inside",
+       "four": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "three",
+      "no": {
+       "two": "guesses-the-inside",
+       "four": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "two",
+      "no": {
+       "one": "guesses-the-inside",
+       "three": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "whatever its key says",
+      "no": {
+       "that the shape is not finished": "mixes-look-and-kind",
+       "that the shape is far away": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "Both follow the same outline.",
+      "no": {
+       "The second mug is heavier.": "mixes-look-and-kind",
+       "The first mug is more modern.": "mixes-look-and-kind"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "a whole ball",
+      "no": {
+       "a ball with a hole": "takes-the-gap-for-a-wall",
+       "two separate bent lines": "thinks-only-lines-make-shapes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plain oval. On the way straight out from P to the edge of the sheet you cross the line once.",
+      "a": "inside",
+      "no": {
+       "outside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "P lies in the bay of a kidney-shaped outline. On the way straight out from P to the edge of the sheet you cross the line 2 times.",
+      "a": "outside",
+      "no": {
+       "inside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A winding outline like a maze. On the way straight out from P to the edge of the sheet you cross the line 3 times.",
+      "a": "inside",
+      "no": {
+       "outside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A closed line, folded like a snake. On the way straight out from P to the edge of the sheet you cross the line 4 times.",
+      "a": "outside",
+      "no": {
+       "inside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A star with bent arms. On the way straight out from P to the edge of the sheet you cross the line 5 times.",
+      "a": "inside",
+      "no": {
+       "outside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A very wiggly island on a map. On the way straight out from P to the edge of the sheet you cross the line 6 times.",
+      "a": "outside",
+      "no": {
+       "inside": "guesses-the-inside",
+       "it cannot be known": "guesses-the-inside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-ways-to-an-edge",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a circle as big as a mug"
+     },
+     {
+      "s": "a leaf as long as your hand"
+     },
+     {
+      "s": "a house with a pointed roof"
+     }
+    ]
+   },
+   "materials": "paper | a soft pencil | a ruler | a mug to trace, if you like",
+   "setup": "your shape: {s}. draw it very lightly five times, or trace it",
+   "ask": "one: a whole thin line | two: a whole thick line | three: dashes | four: no outline; shade only the inside, right up to the edge | five: no outline; shade only the outside | rub out the light lines | check with a fingertip: from which of the five could an ant walk out without crossing a mark? | then ask somebody, or yourself tomorrow: which one looks heaviest? that answer is an effect, and people may differ",
+   "watch": [
+    {
+     "see": "in four or five a dark outline is still there",
+     "means": "the habit of drawing lines is strong",
+     "next": "let the strokes end at the edge, and rub out the line"
+    },
+    {
+     "see": "says that five has no shape",
+     "means": "the shape is the part that stayed white",
+     "next": "cover the gray with your eyes half shut: what is left?"
+    },
+    {
+     "see": "the ant leaves the dashed one",
+     "means": "right: strictly it is open, though the eye closes it",
+     "next": "make the gaps smaller until the ant is stuck"
+    },
+    {
+     "see": "the five differ in size",
+     "means": "then the border is not the only change",
+     "next": "trace all five from one cutout or mug"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "inside-or-outside",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "8 bends"
+     },
+     {
+      "n": "12 bends"
+     },
+     {
+      "n": "a spiral part in the middle"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw one closed line that winds a lot, with {n}, and never crosses itself. put a dot P deep in the tangle",
+   "ask": "first bet: inside or outside? | lay the ruler from P straight out to the edge of the sheet and count the crossings | odd: inside; even: outside | do it again in two other directions: do all three agree on odd or even? | shade the whole inside to check | now explain in two sentences why every direction must agree | last: open a small gap in the line. what does the question mean now?",
+   "watch": [
+    {
+     "see": "one direction gives odd, another even",
+     "means": "a crossing was missed, or the ruler only touches a bend",
+     "next": "turn the ruler a little and count again"
+    },
+    {
+     "see": "bets by how deep P seems to lie",
+     "means": "the look of a tangle fools most people",
+     "next": "trust the count, then shade to see it"
+    },
+    {
+     "see": "cannot say why it works",
+     "means": "start at the far end: out there you are surely outside",
+     "next": "say: each crossing changes sides"
+    },
+    {
+     "see": "says that P is still inside when there is a gap",
+     "means": "the eye closes the gap",
+     "next": "let a pencil walk from P through the gap to the edge"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to describe the line itself": "line-types-qualities-expression",
+  "the background as a shape": "figure-ground pages",
+  "thick lines for near edges": "told in the lesson; drawers differ"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Shape_and_form_(visual_arts)",
+  "https://en.wikipedia.org/wiki/Principles_of_grouping"
+ ],
+ "lines": {
+  "close": "what makes the border of the shape here?",
+  "close.c": "the line comes back to its start, so nothing gets out without crossing it",
+  "close.o": "the line does not close: there is a way out",
+  "close.n": "no line is drawn; the edge is where one color, light or thing ends",
+  "close.w1": "the three lines leave no gap around the triangle, so nothing gets out of it without crossing one",
+  "close.w2": "between the dashes there is bare paper, so there are ways out; the eye closes the ring, the line does not",
+  "close.w3": "nobody drew a line: the stain ends where the wood was dry",
+  "edge.i1": "one circle is drawn with a thin pen line, one with thick crumbly charcoal. both are 3 inches across. what is the same?",
+  "edge.i1.why": "the border differs in weight and edge; both are circles 3 inches across",
+  "edge.i2": "What does the slanting line cut the square into?",
+  "edge.i2.why": "the slanting line cuts the square once; it is an edge of both parts",
+  "edge.i3": "one line is the border between two countries on a map. to which country does the line belong?",
+  "edge.i3.why": "a shared edge bounds the shape on its left and the shape on its right",
+  "edge.i4": "water is poured into flat trays with walls like these outlines. which tray keeps it?",
+  "edge.i4.why": "only a closed wall holds water; C and S have a way out",
+  "edge.i5": "which of these letters has a closed part, whatever the plain style of print?",
+  "edge.i5.why": "the bow and the post of D meet at both ends; L and V are open",
+  "edge.i6": "Kofi says: “This cutout leaf has no outline, so it is not a shape.” What is the best reply?",
+  "edge.i6.why": "a boundary is enough, and a change of color is a boundary",
+  "edge.i7": "An artist rubs out a small piece of a circle. What has changed for certain?",
+  "edge.i7.why": "the gap opens the line; most people still see a circle, because the eye fills in small gaps",
+  "edge.i8": "in a paint program you pour red into an outline and the whole page turns red. what is the likely cause?",
+  "edge.i8.why": "the color runs out through a gap; a thin closed line would hold it",
+  "edge.i9": "what is needed so that the paint stays in?",
+  "edge.i9.why": "closed is what counts; thickness and form do not matter",
+  "edge.i10": "which case breaks the rule?",
+  "edge.i10.why": "the shadow has a form and an edge, and no line; the triangle has a line, and the thread closes nothing",
+  "edge.i11": "which case breaks the rule?",
+  "edge.i11.why": "a line that stops midway has no inside; the other two close",
+  "edge.i12": "three dots stand far apart, as corners. many people see a triangle. what is on the paper?",
+  "edge.i12.why": "the sides are added by the eye; the paper has only the dots",
+  "edge.i13": "a rectangle is drawn. a second, smaller one is drawn inside it, and they do not touch. how many areas has the sheet now?",
+  "edge.i13.why": "outside, between the two, and inside the small one",
+  "edge.i14": "two closed outlines, one square and one round, share no point, and neither lies in the other. how many areas has the sheet?",
+  "edge.i14.why": "the inside of the square, the inside of the circle, and all the rest",
+  "edge.i15": "a figure eight is drawn as one closed line. how many separate insides does it have?",
+  "edge.i15.why": "the line crosses itself in the middle and closes one loop above and one below",
+  "edge.i16": "what does a dashed outline on a cutting sheet tell you?",
+  "edge.i16.why": "dashes are a code in plans and patterns; the key tells which one",
+  "edge.i17": "Rosa traces a mug, first in a thin line, then in a line that is thick on the left. which statement can be checked?",
+  "edge.i17.why": "lay one over the other and the outlines match; heavier and more modern are effects or guesses",
+  "edge.i18": "An artist leaves the outline of a ball open where the light hits. What do viewers usually still see?",
+  "edge.i18.why": "the eye fills a small gap in a simple form",
+  "edge.i19": "is point P inside or outside the closed outline?",
+  "edge.i19.why": "once is odd: the way ends outside, and each crossing changes sides, so P is inside",
+  "edge.i20": "is point P inside or outside the closed outline?",
+  "edge.i20.why": "2 is even: the way ends outside, and an even number of changes leads back to the same side, so P is outside",
+  "edge.i21": "is point P inside or outside the closed outline?",
+  "edge.i21.why": "3 is odd: the way ends outside, and each crossing changes sides, so P is inside",
+  "edge.i22": "is point P inside or outside the closed outline?",
+  "edge.i22.why": "4 is even: the way ends outside, and an even number of changes leads back to the same side, so P is outside",
+  "edge.i23": "is point P inside or outside the closed outline?",
+  "edge.i23.why": "5 is odd: the way ends outside, and each crossing changes sides, so P is inside",
+  "edge.i24": "is point P inside or outside the closed outline?",
+  "edge.i24.why": "6 is even: the way ends outside, and an even number of changes leads back to the same side, so P is outside"
+ }
+}

@@ -51,6 +51,21 @@
    "looks": "relies on automatic saving",
    "suggests": "some programs do it, some only online, some every ten minutes",
    "next": "ask: how do you know that this program does it?"
+  },
+  "empties-the-window": {
+   "looks": "thinks that a saved text has left the window",
+   "suggests": "may think that saving moves the text out of the window",
+   "next": "ask yourself what you would see in the window now"
+  },
+  "overlooks-the-saved-text": {
+   "looks": "misses that the file holds the text",
+   "suggests": "may have missed that the file already holds this text",
+   "next": "ask what was in the file at the last saving"
+  },
+  "still-sees-it-in-the-window": {
+   "looks": "misses that the window no longer shows it",
+   "suggests": "may have missed that no open window shows this text now",
+   "next": "ask yourself what you would see in the window now"
   }
  },
  "tasks": [
@@ -146,8 +161,8 @@
       "t": "You saved, closed the window and went to lunch.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "w9"
      },
@@ -155,8 +170,8 @@
       "t": "You open a saved story, delete its last page in the window, and do not save. The last page?",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "w10"
      },
@@ -164,8 +179,8 @@
       "t": "The program crashed one second after you saved.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "w11"
      },
@@ -173,16 +188,16 @@
       "t": "You restart the computer. Your text was saved before.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       }
      },
      {
       "t": "You replace the word “lake” by “river” in the window and do not save. The word “lake”?",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "w13"
      },
@@ -190,24 +205,24 @@
       "t": "Your friend has your saved poem on a USB drive in a pocket.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       }
      },
      {
       "t": "You saved a list yesterday, and have not opened it today.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       }
      },
      {
       "t": "You close the window and answer “Don’t save”. The part you had saved an hour ago?",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "w16"
      },
@@ -215,16 +230,16 @@
       "t": "You press Save and do nothing more.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       }
      },
      {
       "t": "You open a saved letter and only read it.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w18"
      },
@@ -232,8 +247,8 @@
       "t": "You saved, then moved the pointer about and scrolled down.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w19"
      },
@@ -241,8 +256,8 @@
       "t": "You saved, then typed a word and removed it again by Undo. The rest of the text?",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w20"
      },
@@ -250,8 +265,8 @@
       "t": "You press Save three times in a row.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w21"
      },
@@ -259,8 +274,8 @@
       "t": "You use Save as with a new name and stop there. The text?",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w22"
      },
@@ -268,8 +283,8 @@
       "t": "You press Ctrl and S on Windows, or Command and S on a Mac, right after the last word.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w23"
      },
@@ -277,8 +292,8 @@
       "t": "You save, and then the internet goes down. The file lies on your own device.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "w24"
      },
@@ -304,8 +319,8 @@
       "t": "Your saved story lies in the folder School. The program is not running.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "x3"
      },
@@ -313,8 +328,8 @@
       "t": "The power failed just after you had saved. The computer is still off.",
       "g": "f",
       "e": {
-       "w": "thinks-all-is-lost",
-       "b": "thinks-the-window-is-the-file"
+       "w": "overlooks-the-saved-text",
+       "b": "still-sees-it-in-the-window"
       },
       "w": "x4"
      },
@@ -322,8 +337,8 @@
       "t": "You open a saved poem and zoom in, so that the words look larger.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "x5"
      },
@@ -331,8 +346,8 @@
       "t": "You saved, then copied a line and have not pasted it anywhere.",
       "g": "b",
       "e": {
-       "w": "thinks-all-is-lost",
-       "f": "mixes-close-and-save"
+       "w": "overlooks-the-saved-text",
+       "f": "empties-the-window"
       },
       "w": "x6"
      }

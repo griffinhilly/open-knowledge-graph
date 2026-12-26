@@ -21,6 +21,10 @@
   "speaks-against": {
    "means": "You may have heard only the feeling in this place.",
    "next": "Read the reading and the place one after the other. Do they agree?"
+  },
+  "misses-the-return": {
+   "means": "You may have passed over how often it comes back, since it looks like a small thing.",
+   "next": "Count: in how many scenes is it there?"
   }
  },
  "tasks": {

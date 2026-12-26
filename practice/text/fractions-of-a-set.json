@@ -19,7 +19,7 @@
    "next": "Deal the things out into that many piles."
   },
   "divides-by-the-top": {
-   "means": "The answer says 2/3 of 14 comes out because 14 can be halved. Your child may use the top number for the split.",
+   "means": "The answer says that it comes out, and it does not. Your child may use the top number for the split.",
    "next": "Ask, \"How many equal groups does the fraction want?\""
   },
   "does-not-check-the-split": {

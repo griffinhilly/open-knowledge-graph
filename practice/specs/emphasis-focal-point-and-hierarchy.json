@@ -1,0 +1,921 @@
+{
+ "topic": "emphasis-focal-point-and-hierarchy",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: several levels: put importance in order, and give each level a look, so that both orders agree",
+  "levels": "first: what it is about; second: what you need in order to act; third: what you can miss",
+  "agree": "a hierarchy fails when a less important part looks stronger than a more important one",
+  "tools": "contrast, room, place and size each can lift a part",
+  "places": "people who read from right to left begin elsewhere; no corner is first for all",
+  "study": "viewers visit the planned places, but not always in the planned order"
+ },
+ "can": {
+  "rank": {
+   "claim": "recognize",
+   "does": "finds the part whose size is above its rank"
+  },
+  "level": {
+   "claim": "transfer",
+   "does": "sorts information into three levels by its purpose"
+  },
+  "layout": {
+   "claim": "produce",
+   "does": "gives three levels a look and tests it"
+  },
+  "other": {
+   "claim": "explain",
+   "does": "changes the order for another reader and says why"
+  }
+ },
+ "errors": {
+  "names-the-smallest": {
+   "looks": "names a part that is small, but small with good reason",
+   "suggests": "may look for the odd size only",
+   "next": "compare two orders: importance and size"
+  },
+  "names-the-top-one": {
+   "looks": "names the most important part",
+   "suggests": "may take the largest for the mistake",
+   "next": "the most important may be large"
+  },
+  "puts-it-too-high": {
+   "looks": "puts a detail too high",
+   "suggests": "may go by how interesting it is",
+   "next": "could you still come, or act, without it?"
+  },
+  "puts-it-too-low": {
+   "looks": "puts something needed too low",
+   "suggests": "may think that small facts are extras",
+   "next": "what goes wrong if the reader misses it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-orders-that-disagree",
+   "can": "rank",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rank",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In order of importance, with letter size:\nLost cat: 54\nphone number: 70\nwhere last seen: 32\nthanks to the helpers: 16",
+      "a": "phone number",
+      "no": {
+       "Lost cat": "names-the-top-one",
+       "thanks to the helpers": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In order of importance, with letter size:\nChoir concert: 66\ndate and time: 50\nplace: 42\nlist of songs: 60",
+      "a": "list of songs",
+      "no": {
+       "Choir concert": "names-the-top-one",
+       "place": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In order of importance, with letter size:\nRoad closed: 68\nway around: 58\ndates of the work: 34\nname of the builder: 44",
+      "a": "name of the builder",
+      "no": {
+       "Road closed": "names-the-top-one",
+       "dates of the work": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In order of importance, with letter size:\nGarage sale: 58\nstreet: 20\nhours: 52\na drawing of a lamp: 14",
+      "a": "hours",
+      "no": {
+       "Garage sale": "names-the-top-one",
+       "a drawing of a lamp": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In order of importance, with letter size:\nSwimming course: 42\nfirst day: 60\nwhere to sign up: 30\nwords of a former pupil: 12",
+      "a": "first day",
+      "no": {
+       "Swimming course": "names-the-top-one",
+       "words of a former pupil": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In order of importance, with letter size:\nFree kittens: 70\nphone number: 20\nage of the kittens: 28\ntheir names: 12",
+      "a": "age of the kittens",
+      "no": {
+       "Free kittens": "names-the-top-one",
+       "their names": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In order of importance, with letter size:\nPower off on Monday: 36\nhours: 28\nstreets concerned: 44\nslogan of the company: 20",
+      "a": "streets concerned",
+      "no": {
+       "Power off on Monday": "names-the-top-one",
+       "slogan of the company": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In order of importance, with letter size:\nSchool play: 68\nevening and hour: 54\nprice: 62\nnames of the stage crew: 10",
+      "a": "price",
+      "no": {
+       "School play": "names-the-top-one",
+       "names of the stage crew": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In order of importance, with letter size:\nDo not drink this water: 44\nwhere to get drinking water: 72\nuntil when: 30\nemblem of the town: 16",
+      "a": "where to get drinking water",
+      "no": {
+       "Do not drink this water": "names-the-top-one",
+       "emblem of the town": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In order of importance, with letter size:\nBicycle repair: 62\nopening hours: 46\nstreet: 36\nfounded in 1988: 52",
+      "a": "founded in 1988",
+      "no": {
+       "Bicycle repair": "names-the-top-one",
+       "street": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In order of importance, with letter size:\nLost cat: 68\nphone number: 52\nwhere last seen: 10\nthanks to the helpers: 42",
+      "a": "thanks to the helpers",
+      "no": {
+       "Lost cat": "names-the-top-one",
+       "where last seen": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In order of importance, with letter size:\nChoir concert: 68\ndate and time: 50\nplace: 12\nlist of songs: 40",
+      "a": "list of songs",
+      "no": {
+       "Choir concert": "names-the-top-one",
+       "place": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In order of importance, with letter size:\nRoad closed: 52\nway around: 64\ndates of the work: 34\nname of the builder: 24",
+      "a": "way around",
+      "no": {
+       "Road closed": "names-the-top-one",
+       "name of the builder": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In order of importance, with letter size:\nGarage sale: 60\nstreet: 34\nhours: 28\na drawing of a lamp: 66",
+      "a": "a drawing of a lamp",
+      "no": {
+       "Garage sale": "names-the-top-one",
+       "hours": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In order of importance, with letter size:\nSwimming course: 68\nfirst day: 28\nwhere to sign up: 48\nwords of a former pupil: 10",
+      "a": "where to sign up",
+      "no": {
+       "Swimming course": "names-the-top-one",
+       "words of a former pupil": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In order of importance, with letter size:\nFree kittens: 64\nphone number: 34\nage of the kittens: 16\ntheir names: 50",
+      "a": "their names",
+      "no": {
+       "Free kittens": "names-the-top-one",
+       "age of the kittens": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In order of importance, with letter size:\nPower off on Monday: 58\nhours: 68\nstreets concerned: 52\nslogan of the company: 44",
+      "a": "hours",
+      "no": {
+       "Power off on Monday": "names-the-top-one",
+       "slogan of the company": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In order of importance, with letter size:\nSchool play: 70\nevening and hour: 30\nprice: 54\nnames of the stage crew: 20",
+      "a": "price",
+      "no": {
+       "School play": "names-the-top-one",
+       "names of the stage crew": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In order of importance, with letter size:\nDo not drink this water: 70\nwhere to get drinking water: 38\nuntil when: 28\nemblem of the town: 56",
+      "a": "emblem of the town",
+      "no": {
+       "Do not drink this water": "names-the-top-one",
+       "until when": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In order of importance, with letter size:\nBicycle repair: 60\nopening hours: 38\nstreet: 72\nfounded in 1988: 28",
+      "a": "street",
+      "no": {
+       "Bicycle repair": "names-the-top-one",
+       "founded in 1988": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In order of importance, with letter size:\nLost cat: 48\nphone number: 62\nwhere last seen: 40\nthanks to the helpers: 20",
+      "a": "phone number",
+      "no": {
+       "Lost cat": "names-the-top-one",
+       "thanks to the helpers": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In order of importance, with letter size:\nChoir concert: 60\ndate and time: 32\nplace: 10\nlist of songs: 22",
+      "a": "list of songs",
+      "no": {
+       "Choir concert": "names-the-top-one",
+       "place": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In order of importance, with letter size:\nRoad closed: 48\nway around: 24\ndates of the work: 14\nname of the builder: 66",
+      "a": "name of the builder",
+      "no": {
+       "Road closed": "names-the-top-one",
+       "dates of the work": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In order of importance, with letter size:\nGarage sale: 72\nstreet: 30\nhours: 14\na drawing of a lamp: 50",
+      "a": "a drawing of a lamp",
+      "no": {
+       "Garage sale": "names-the-top-one",
+       "hours": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In order of importance, with letter size:\nSwimming course: 60\nfirst day: 70\nwhere to sign up: 42\nwords of a former pupil: 26",
+      "a": "first day",
+      "no": {
+       "Swimming course": "names-the-top-one",
+       "words of a former pupil": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In order of importance, with letter size:\nFree kittens: 26\nphone number: 20\nage of the kittens: 40\ntheir names: 12",
+      "a": "age of the kittens",
+      "no": {
+       "Free kittens": "names-the-top-one",
+       "their names": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In order of importance, with letter size:\nPower off on Monday: 70\nhours: 40\nstreets concerned: 32\nslogan of the company: 64",
+      "a": "slogan of the company",
+      "no": {
+       "Power off on Monday": "names-the-top-one",
+       "streets concerned": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In order of importance, with letter size:\nSchool play: 60\nevening and hour: 22\nprice: 16\nnames of the stage crew: 44",
+      "a": "names of the stage crew",
+      "no": {
+       "School play": "names-the-top-one",
+       "price": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In order of importance, with letter size:\nDo not drink this water: 64\nwhere to get drinking water: 72\nuntil when: 42\nemblem of the town: 14",
+      "a": "where to get drinking water",
+      "no": {
+       "Do not drink this water": "names-the-top-one",
+       "emblem of the town": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In order of importance, with letter size:\nBicycle repair: 72\nopening hours: 32\nstreet: 58\nfounded in 1988: 22",
+      "a": "street",
+      "no": {
+       "Bicycle repair": "names-the-top-one",
+       "founded in 1988": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "In order of importance, with letter size:\nLost cat: 52\nphone number: 22\nwhere last seen: 64\nthanks to the helpers: 14",
+      "a": "where last seen",
+      "no": {
+       "Lost cat": "names-the-top-one",
+       "thanks to the helpers": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "In order of importance, with letter size:\nChoir concert: 66\ndate and time: 34\nplace: 16\nlist of songs: 44",
+      "a": "list of songs",
+      "no": {
+       "Choir concert": "names-the-top-one",
+       "place": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "In order of importance, with letter size:\nRoad closed: 44\nway around: 70\ndates of the work: 26\nname of the builder: 12",
+      "a": "way around",
+      "no": {
+       "Road closed": "names-the-top-one",
+       "name of the builder": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "In order of importance, with letter size:\nGarage sale: 50\nstreet: 40\nhours: 58\na drawing of a lamp: 22",
+      "a": "hours",
+      "no": {
+       "Garage sale": "names-the-top-one",
+       "a drawing of a lamp": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "In order of importance, with letter size:\nSwimming course: 62\nfirst day: 52\nwhere to sign up: 10\nwords of a former pupil: 24",
+      "a": "words of a former pupil",
+      "no": {
+       "Swimming course": "names-the-top-one",
+       "where to sign up": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "In order of importance, with letter size:\nFree kittens: 40\nphone number: 28\nage of the kittens: 50\ntheir names: 12",
+      "a": "age of the kittens",
+      "no": {
+       "Free kittens": "names-the-top-one",
+       "their names": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "In order of importance, with letter size:\nPower off on Monday: 46\nhours: 52\nstreets concerned: 24\nslogan of the company: 10",
+      "a": "hours",
+      "no": {
+       "Power off on Monday": "names-the-top-one",
+       "slogan of the company": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "In order of importance, with letter size:\nSchool play: 66\nevening and hour: 58\nprice: 14\nnames of the stage crew: 34",
+      "a": "names of the stage crew",
+      "no": {
+       "School play": "names-the-top-one",
+       "price": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "In order of importance, with letter size:\nDo not drink this water: 50\nwhere to get drinking water: 38\nuntil when: 28\nemblem of the town: 64",
+      "a": "emblem of the town",
+      "no": {
+       "Do not drink this water": "names-the-top-one",
+       "until when": "names-the-smallest"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "In order of importance, with letter size:\nBicycle repair: 34\nopening hours: 24\nstreet: 18\nfounded in 1988: 46",
+      "a": "founded in 1988",
+      "no": {
+       "Bicycle repair": "names-the-top-one",
+       "street": "names-the-smallest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-second-or-third-level",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "level",
+    "groups": {
+     "a": "first level",
+     "b": "second level",
+     "c": "third level"
+    },
+    "items": [
+     {
+      "t": "Poster for a flea market: the words “Flea market”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Library door: “Closed today”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Front page about a flood: “River over its banks”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Lost-dog note: “Lost: brown dog with one white ear”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Weather app, opened in the morning: “Rain from noon”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Label of a jar in a shared kitchen: “Nuts”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Sign at a trail: “Bridge out”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Invitation: “Amina turns twelve: party!”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Book cover: the title",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "A leaflet about burns: the heading “First aid for burns”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Chart: “More rain each spring since 1990”",
+      "g": "a",
+      "e": {
+       "b": "puts-it-too-low",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Flea market: “Sunday, 8 to 2, Mill Square”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Lost-dog note: the phone number",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Trail with a broken bridge: “Way around: 2 miles, follow the blue dots”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Party invitation: “Please answer by Tuesday”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Concert: where to get tickets",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Paint can: “Let it dry for six hours”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Swimming course: “Sign up at the desk”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Notice that the water will be off: from when until when",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Competition for young writers: “At most 800 words”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Bus change: “Use the stop in Elm Street”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Museum tour in sign language: “Meet at the blue door at 3”",
+      "g": "b",
+      "e": {
+       "a": "puts-it-too-high",
+       "c": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "Flea market: “For the tenth time!”",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Lost-dog note: how the dog got its name",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Concert poster: the name of the printer",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Trail sign: the year when the old bridge was built",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Swimming course: a sketch of a dolphin",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Party invitation: a border of stars",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Paint can: “A family firm since 1921”",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Museum label: the number in the store room",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Bus change: “We thank you for your patience”",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Competition: a photo of last year’s jury",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "Weather app: the slogan of the maker",
+      "g": "c",
+      "e": {
+       "a": "puts-it-too-high",
+       "b": "puts-it-too-high"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-levels-one-glance",
+   "can": "layout",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a yard sale next Saturday",
+      "x": "street, hours, “coffee for everybody”, a drawing"
+     },
+     {
+      "t": "a bridge that is closed for walkers",
+      "x": "way around, until when, who repairs it"
+     },
+     {
+      "t": "a chess club that looks for members",
+      "x": "day and room, age, founded when, a joke"
+     },
+     {
+      "t": "free seedlings at a gate",
+      "x": "what kinds, how many each, how to water them, thanks"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your notice: {t}. You also have: {x}.",
+   "ask": "write each piece on its own scrap of paper | sort the scraps: first, second, third level; put a scrap down only if you can say why | give each level one look: size, thickness, room or place; the same look for the same level | lay it out and copy it | test: show it while you count one, two; cover it; what do they know? show it again for five seconds: what now? alone: do this tomorrow | does the order of what they know match your levels?",
+   "watch": [
+    {
+     "see": "five things are on the first level",
+     "means": "then it is no level",
+     "next": "ask of each: could the notice do without this line at the top?"
+    },
+    {
+     "see": "they remember the drawing and not the news",
+     "means": "the drawing outranks it",
+     "next": "make the drawing smaller or let it show the news"
+    },
+    {
+     "see": "they read in another order than you planned",
+     "means": "that happens; nobody can force an order",
+     "next": "check only that the first level came through"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "new-reader-new-order",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the page about a museum",
+      "a": "a family that wants to go today",
+      "b": "a pupil who writes about its history"
+     },
+     {
+      "s": "the label of a soup can",
+      "a": "somebody with an allergy",
+      "b": "somebody who is hungry and in a hurry"
+     },
+     {
+      "s": "the sheet about a train",
+      "a": "a traveler on the platform",
+      "b": "the person who repairs the train"
+     },
+     {
+      "s": "the page about a storm",
+      "a": "somebody who lives on the coast",
+      "b": "somebody who collects weather records"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "{s}: once for {a}, once for {b}.",
+   "ask": "list six facts that could stand there | put them in order for the first reader | put the same six in order for the second reader | which fact jumped the farthest, and why? | sketch the top third of both versions | finish the sentence: importance does not lie in the fact itself, but ... | one more step: a reader of Arabic or Hebrew starts at the right; what changes in your sketch, and what stays?",
+   "watch": [
+    {
+     "see": "both orders are the same",
+     "means": "the two readers want the same thing, or you thought of only one",
+     "next": "say what each will do in the next ten minutes"
+    },
+    {
+     "see": "the order is explained by “it is interesting”",
+     "means": "interesting to whom?",
+     "next": "name the reader in every reason"
+    },
+    {
+     "see": "you mirror the letters in the last step",
+     "means": "the text keeps its own direction",
+     "next": "move the blocks, not the letters"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the odd one out": "contrast-and-focal-emphasis",
+  "how large is large enough": "emphasis-and-scale-relationship-dominance",
+  "how to quiet a drawing": "emphasis-contrast-and-focal-points",
+  "the fixed path of the eye": "taken off the page: a study with 65 viewers found the places visited, not the order",
+  "rule of thirds as a law": "taken off"
+ },
+ "sources": [
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7963460/fullTextXML",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ],
+ "lines": {
+  "rank.i1": "Which part looks more important than it is?",
+  "rank.i1.why": "“phone number” is number 2 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i2": "Which part looks more important than it is?",
+  "rank.i2.why": "“list of songs” is number 4 in importance, but it is larger than “date and time”. Nothing else outranks a more important part.",
+  "rank.i3": "Which part looks more important than it is?",
+  "rank.i3.why": "“name of the builder” is number 4 in importance, but it is larger than “dates of the work”. Nothing else outranks a more important part.",
+  "rank.i4": "Which part looks more important than it is?",
+  "rank.i4.why": "“hours” is number 3 in importance, but it is larger than “street”. Nothing else outranks a more important part.",
+  "rank.i5": "Which part looks more important than it is?",
+  "rank.i5.why": "“first day” is number 2 in importance, but it is larger than “Swimming course”. Nothing else outranks a more important part.",
+  "rank.i6": "Which part looks more important than it is?",
+  "rank.i6.why": "“age of the kittens” is number 3 in importance, but it is larger than “phone number”. Nothing else outranks a more important part.",
+  "rank.i7": "Which part looks more important than it is?",
+  "rank.i7.why": "“streets concerned” is number 3 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i8": "Which part looks more important than it is?",
+  "rank.i8.why": "“price” is number 3 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i9": "Which part looks more important than it is?",
+  "rank.i9.why": "“where to get drinking water” is number 2 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i10": "Which part looks more important than it is?",
+  "rank.i10.why": "“founded in 1988” is number 4 in importance, but it is larger than “opening hours”. Nothing else outranks a more important part.",
+  "rank.i11": "Which part looks more important than it is?",
+  "rank.i11.why": "“thanks to the helpers” is number 4 in importance, but it is larger than “where last seen”. Nothing else outranks a more important part.",
+  "rank.i12": "Which part looks more important than it is?",
+  "rank.i12.why": "“list of songs” is number 4 in importance, but it is larger than “place”. Nothing else outranks a more important part.",
+  "rank.i13": "Which part looks more important than it is?",
+  "rank.i13.why": "“way around” is number 2 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i14": "Which part looks more important than it is?",
+  "rank.i14.why": "“a drawing of a lamp” is number 4 in importance, but it is larger than “Garage sale”. Nothing else outranks a more important part.",
+  "rank.i15": "Which part looks more important than it is?",
+  "rank.i15.why": "“where to sign up” is number 3 in importance, but it is larger than “first day”. Nothing else outranks a more important part.",
+  "rank.i16": "Which part looks more important than it is?",
+  "rank.i16.why": "“their names” is number 4 in importance, but it is larger than “phone number”. Nothing else outranks a more important part.",
+  "rank.i17": "Which part looks more important than it is?",
+  "rank.i17.why": "“hours” is number 2 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i18": "Which part looks more important than it is?",
+  "rank.i18.why": "“price” is number 3 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i19": "Which part looks more important than it is?",
+  "rank.i19.why": "“emblem of the town” is number 4 in importance, but it is larger than “where to get drinking water”. Nothing else outranks a more important part.",
+  "rank.i20": "Which part looks more important than it is?",
+  "rank.i20.why": "“street” is number 3 in importance, but it is larger than “Bicycle repair”. Nothing else outranks a more important part.",
+  "rank.i21": "Which part looks more important than it is?",
+  "rank.i21.why": "“phone number” is number 2 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i22": "Which part looks more important than it is?",
+  "rank.i22.why": "“list of songs” is number 4 in importance, but it is larger than “place”. Nothing else outranks a more important part.",
+  "rank.i23": "Which part looks more important than it is?",
+  "rank.i23.why": "“name of the builder” is number 4 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i24": "Which part looks more important than it is?",
+  "rank.i24.why": "“a drawing of a lamp” is number 4 in importance, but it is larger than “street”. Nothing else outranks a more important part.",
+  "rank.i25": "Which part looks more important than it is?",
+  "rank.i25.why": "“first day” is number 2 in importance, but it is larger than “Swimming course”. Nothing else outranks a more important part.",
+  "rank.i26": "Which part looks more important than it is?",
+  "rank.i26.why": "“age of the kittens” is number 3 in importance, but it is larger than “Free kittens”. Nothing else outranks a more important part.",
+  "rank.i27": "Which part looks more important than it is?",
+  "rank.i27.why": "“slogan of the company” is number 4 in importance, but it is larger than “hours”. Nothing else outranks a more important part.",
+  "rank.i28": "Which part looks more important than it is?",
+  "rank.i28.why": "“names of the stage crew” is number 4 in importance, but it is larger than “evening and hour”. Nothing else outranks a more important part.",
+  "rank.i29": "Which part looks more important than it is?",
+  "rank.i29.why": "“where to get drinking water” is number 2 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i30": "Which part looks more important than it is?",
+  "rank.i30.why": "“street” is number 3 in importance, but it is larger than “opening hours”. Nothing else outranks a more important part.",
+  "rank.i31": "Which part looks more important than it is?",
+  "rank.i31.why": "“where last seen” is number 3 in importance, but it is larger than “Lost cat”. Nothing else outranks a more important part.",
+  "rank.i32": "Which part looks more important than it is?",
+  "rank.i32.why": "“list of songs” is number 4 in importance, but it is larger than “date and time”. Nothing else outranks a more important part.",
+  "rank.i33": "Which part looks more important than it is?",
+  "rank.i33.why": "“way around” is number 2 in importance, but it is larger than “Road closed”. Nothing else outranks a more important part.",
+  "rank.i34": "Which part looks more important than it is?",
+  "rank.i34.why": "“hours” is number 3 in importance, but it is larger than “Garage sale”. Nothing else outranks a more important part.",
+  "rank.i35": "Which part looks more important than it is?",
+  "rank.i35.why": "“words of a former pupil” is number 4 in importance, but it is larger than “where to sign up”. Nothing else outranks a more important part.",
+  "rank.i36": "Which part looks more important than it is?",
+  "rank.i36.why": "“age of the kittens” is number 3 in importance, but it is larger than “Free kittens”. Nothing else outranks a more important part.",
+  "rank.i37": "Which part looks more important than it is?",
+  "rank.i37.why": "“hours” is number 2 in importance, but it is larger than “Power off on Monday”. Nothing else outranks a more important part.",
+  "rank.i38": "Which part looks more important than it is?",
+  "rank.i38.why": "“names of the stage crew” is number 4 in importance, but it is larger than “price”. Nothing else outranks a more important part.",
+  "rank.i39": "Which part looks more important than it is?",
+  "rank.i39.why": "“emblem of the town” is number 4 in importance, but it is larger than “Do not drink this water”. Nothing else outranks a more important part.",
+  "rank.i40": "Which part looks more important than it is?",
+  "rank.i40.why": "“founded in 1988” is number 4 in importance, but it is larger than “Bicycle repair”. Nothing else outranks a more important part.",
+  "level": "First level: what it is about. Second: what you need to act on it. Third: you could miss it and still act. Which level?",
+  "level.a": "It says what the whole thing is about.",
+  "level.b": "Whoever wants to act on it needs this.",
+  "level.c": "It is nice to know, but you can act without it.",
+  "level.w13": "Without the number nobody can bring the dog home."
+ }
+}

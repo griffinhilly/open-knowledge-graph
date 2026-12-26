@@ -1,0 +1,177 @@
+{
+ "title": "Drawing eyes and expression",
+ "intro": "You are learning to draw lids round a ball and to show where someone looks. You also learn to change one thing that changes the mood.",
+ "errors": {
+  "looks-at-the-mood": {
+   "means": "You may be naming a part by the mood and not by what moved.",
+   "next": "Cover the face and say only what changed place."
+  },
+  "mixes-lids-and-brows": {
+   "means": "You may be mixing up lids and brows, since they often move together.",
+   "next": "Remember: the lids touch the ball, and the brows are the hair above."
+  },
+  "mixes-gaze-and-light": {
+   "means": "You may be mixing up the iris with the highlight, since both are spots on the ball.",
+   "next": "Remember: the iris turns with the look, and the highlight stays with the lamp."
+  },
+  "reads-minds": {
+   "means": "You may be taking a drawn or seen eye as proof of a feeling. People often say it, but it does not hold.",
+   "next": "Say what you see, then: “It could mean …”"
+  },
+  "forgets-the-ball": {
+   "means": "You may be treating the eye as a flat shape, like the sign for an eye.",
+   "next": "Think of a ball behind a slit."
+  }
+ },
+ "tasks": {
+  "what-was-moved": {
+   "title": "What was moved?",
+   "about": "This checks that you can name which part of a drawn eye changed."
+  },
+  "light-look-or-guess": {
+   "title": "Light, look or guess",
+   "about": "This checks that you can place highlights and irises and judge what eyes can show."
+  },
+  "lids-round-a-ball": {
+   "title": "Lids round a ball",
+   "materials": "an orange or a ball that size, a strip of paper or cloth, pencil, paper; no mirror or photo",
+   "setup": "Your eye looks {d}. The lamp is at the {l}.",
+   "say": "1. Lay the strip on the ball and watch its edge bend.\n2. Draw a ball, then two lids round it with narrow rims.\n3. Place the iris where the look goes, oval toward the side.\n4. Add a second ball one width away, same look.\n5. Put both highlights toward the {l}. Gray under upper lids.\n6. Turn upside down. Are both irises shifted alike?\n7. Cover the irises. Do the lids still look round?\n8. Lower upper lids 2 mm. What changes?",
+   "watch": [
+    {
+     "see": "If the lids are two straight lines:",
+     "means": "The ball got lost.",
+     "next": "Lay the strip over the orange again and follow its edge."
+    },
+    {
+     "see": "If the irises are shifted by different amounts:",
+     "means": "Then the eyes look at two places.",
+     "next": "Measure from the inner corner in both eyes."
+    },
+    {
+     "see": "If the highlights mirror each other:",
+     "means": "There would have to be two lamps.",
+     "next": "Move one of them to the side of the lamp."
+    },
+    {
+     "see": "If your drawn eyes look different from the eyes in other drawings:",
+     "means": "Eyes differ, and there is no model shape.",
+     "next": "Go on with your own."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nShine no light into eyes, and nobody touches an eye."
+  },
+  "what-do-others-see": {
+   "title": "What do others see?",
+   "materials": "pencil, paper, thin paper to trace on or a window by day, small paper slips",
+   "setup": "Draw made-up eyes with brows, no mouth, no real person. Then change {c}.",
+   "say": "1. Trace it three times. Change only this: {a}.\n2. Number the sheets and write no moods.\n3. Ask three people you know what could be going on. Alone, write three stories per sheet.\n4. Table their words by sheet.\n5. Where do the words agree most? Least?\n6. Add a small scene, such as rain, to the least agreed sheet. Ask again.\n7. Finish: “These eyes can suggest …, but they do not show …”",
+   "watch": [
+    {
+     "see": "If all give the same word:",
+     "means": "These people read this change alike.",
+     "next": "Ask somebody older or younger, or from another place."
+    },
+    {
+     "see": "If every word is different:",
+     "means": "Eyes alone leave much open, and that is a result, not a failure.",
+     "next": "See what the scene changes."
+    },
+    {
+     "see": "If somebody says what mood a real person is in:",
+     "means": "A drawing test cannot tell that.",
+     "next": "Say what you see, and ask the person if you want to know."
+    },
+    {
+     "see": "If two things were changed at once:",
+     "means": "Then you cannot tell which one worked.",
+     "next": "Trace again and change one."
+    }
+   ],
+   "safety": "Use made-up faces only. Nobody’s real face is judged, copied or photographed. Nobody has to tell how they feel."
+  }
+ },
+ "lines": {
+  "part": "Somebody changed one thing in a drawing of eyes. Which part was changed? Tap one. Then tap the check mark.",
+  "part.b": "The change is in the hair above the eye.",
+  "part.l": "The change is in the covers that touch the ball.",
+  "part.g": "The change is in the place of the colored ring.",
+  "part.h": "The change is in the bright spot or the shade.",
+  "part.w1": "The hair lines above the eyes are the brows.",
+  "part.w2": "Hair on the forehead above the eye is the brow.",
+  "part.w3": "Only one brow moved.",
+  "part.w4": "The slope of the brows changed.",
+  "part.w5": "The brows moved toward each other and folded the skin between them.",
+  "part.w6": "The opening did not change, so only the brow went up.",
+  "part.w7": "The strip of hair above the eye is the brow.",
+  "part.w8": "Upper and lower cover came closer together.",
+  "part.w9": "The upper lid went up and uncovered more of the ball.",
+  "part.w10": "The lower lid moved up.",
+  "part.w11": "The upper lid sank.",
+  "part.w12": "The rim of the lid has a thickness.",
+  "part.w13": "Both lids meet in that line.",
+  "part.w14": "This fold belongs to the upper lid. Not everybody has one that shows.",
+  "part.w15": "The eyes have turned to one side.",
+  "part.w16": "The eyes have rolled up, so the ring went with them.",
+  "part.w17": "Both eyes turn in to look at something very near.",
+  "part.w18": "A ring on a ball looks narrower when it turns away from us.",
+  "part.w19": "The eyes have turned down.",
+  "part.w20": "The two rings no longer point the same way.",
+  "part.w21": "The direction of the look changed, and lids and brows did not.",
+  "part.w22": "The dot is the mirror picture of the lamp, so the lamp moved.",
+  "part.w23": "Shade was added on the ball.",
+  "part.w24": "The highlight shows the window that lights the room.",
+  "part.w25": "The highlight is gone.",
+  "part.w26": "Two lamps make two highlights.",
+  "part.w27": "Shade makes the ball look round.",
+  "part.w28": "A large, soft light makes a large, soft highlight.",
+  "light.i1": "Where does it belong in the other eye? Tap one. Then tap the check mark.",
+  "light.i1.why": "Both eyes look at the same window from almost the same place.",
+  "light.i2": "What is the fault? Tap one. Then tap the check mark.",
+  "light.i2.why": "One lamp gives nearly the same place in both eyes.",
+  "light.i3": "What happens to the highlight? Tap one. Then tap the check mark.",
+  "light.i3.why": "The highlight belongs to the lamp, the iris to the look.",
+  "light.i4": "What helps? Tap one. Then tap the check mark.",
+  "light.i4.why": "The lid throws a little shade, and the ball turns away at the corners.",
+  "light.i5": "What is missing? Tap one. Then tap the check mark.",
+  "light.i5.why": "The lids are soft covers with a rim, lying on a ball.",
+  "light.i6": "What can the eyes really tell here? Tap one. Then tap the check mark.",
+  "light.i6.why": "There is no sign in the eyes that proves a lie.",
+  "light.i7": "What follows for an artist? Tap one. Then tap the check mark.",
+  "light.i7.why": "Viewers read joy into them. What the person felt is another question.",
+  "light.i8": "What could you try? Tap one. Then tap the check mark.",
+  "light.i8.why": "In a strong smile the cheeks push the lower lids up. Try it and ask again.",
+  "light.i9": "What do you move? Tap one. Then tap the check mark.",
+  "light.i9.why": "Both eyes turn together to the thing they look at.",
+  "light.i10": "What do many viewers see? Tap one. Then tap the check mark.",
+  "light.i10.why": "In a relaxed eye the upper lid usually covers a little of the iris.",
+  "light.i11": "What do you conclude? Tap one. Then tap the check mark.",
+  "light.i11.why": "Without mouth, body and story there is little to go by.",
+  "light.i12": "What changed the reading? Tap one. Then tap the check mark.",
+  "light.i12.why": "The eyes are the same. We read them together with what happens.",
+  "light.i13": "Which step came too early? Tap one. Then tap the check mark.",
+  "light.i13.why": "Lashes grow on the rim of the lids, so the lids have to be there first.",
+  "light.i14": "Which part of the eye do the strips stand for? Tap one. Then tap the check mark.",
+  "light.i14.why": "The lids lie on the ball and bend with it.",
+  "light.i15": "What would look rounder? Tap one. Then tap the check mark.",
+  "light.i15.why": "The ring turns away sideways, so it gets narrower sideways.",
+  "light.i16": "What is true? Tap one. Then tap the check mark.",
+  "light.i16.why": "Eyelids differ. Draw what is there.",
+  "light.i17": "Who can be right? Tap one. Then tap the check mark.",
+  "light.i17.why": "The same brows go with several reasons.",
+  "light.i18": "Where do you often find it? Tap one. Then tap the check mark.",
+  "light.i18.why": "The pupil is an opening into the dark inside of the eye.",
+  "light.i19": "Did the direction of the look change? Tap one. Then tap the check mark.",
+  "light.i19.why": "Only the irises show the direction.",
+  "light.i20": "Why change only one thing? Tap one. Then tap the check mark.",
+  "light.i20.why": "If two things change, you cannot tell which one the viewers answered to.",
+  "light.i21": "What shape can a careful painter give the highlight? Tap one. Then tap the check mark.",
+  "light.i21.why": "The highlight is a tiny mirror picture on a curved surface.",
+  "light.i22": "What stays visible of the ball? Tap one. Then tap the check mark.",
+  "light.i22.why": "The closed lids still bulge over the ball. That is why a closed eye is not flat.",
+  "light.i23": "What would make it clearer? Tap one. Then tap the check mark.",
+  "light.i23.why": "Raised brows and lids go with both. The story decides.",
+  "light.i24": "What is this check good for? Tap one. Then tap the check mark.",
+  "light.i24.why": "Upside down the habit of seeing a face is weaker, so sizes are easier to compare."
+ }
+}

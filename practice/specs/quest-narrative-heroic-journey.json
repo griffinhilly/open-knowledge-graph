@@ -1,0 +1,951 @@
+{
+ "topic": "quest-narrative-heroic-journey",
+ "learner": "self",
+ "jobs": {
+  "how-does-the-search-end": "recognize; four kinds of endings",
+  "what-does-this-part-do": "use on new scenes",
+  "change-the-goal": "produce; what the goal does to a plot",
+  "is-it-a-quest": "definition, counterexample, new place"
+ },
+ "understand": {
+  "what": "a quest story is held together by a search: somebody wants or needs something, sets out for it, and meets what stands in the way",
+  "object": "the thing that is sought can be an object, a person, a place, a cure or an answer",
+  "end": "quests end in different ways: found and kept, found and lost again, never found, or something else turns out to matter",
+  "change": "the search can change the seeker; it does not have to",
+  "border": "not every journey is a quest: a flight, a walk for fun or getting lost has no goal that pulls the story; and Campbell’s hero’s journey is a theory about hero stories, treated in its own lesson"
+ },
+ "can": {
+  "end": {
+   "claim": "recognize",
+   "does": "tells four endings of a search apart"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "names what a scene does in a quest"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans one quest twice, with two goals, and shows what the goal does"
+  },
+  "define": {
+   "claim": "explain",
+   "does": "tests the definition of a quest on hard cases and on a new field"
+  }
+ },
+ "errors": {
+  "picks-end-k": {
+   "looks": "thinks it is found and kept",
+   "suggests": "look at the very end: who has it then?",
+   "next": "read the last sentence again"
+  },
+  "picks-end-l": {
+   "looks": "thinks it is found and lost",
+   "suggests": "ask whether the seeker ever had it",
+   "next": "look for the moment of holding it"
+  },
+  "picks-end-n": {
+   "looks": "thinks it is never found",
+   "suggests": "perhaps it was found for a short time, or something better came",
+   "next": "look for a word that shows success"
+  },
+  "picks-end-o": {
+   "looks": "thinks that something else matters more",
+   "suggests": "ask whether the seeker says or does so",
+   "next": "find the sentence in which the wish changes"
+  },
+  "picks-part-g": {
+   "looks": "thinks it sets the goal",
+   "suggests": "ask whether we learn here what is wanted",
+   "next": "look for “until you bring”, “I must find”"
+  },
+  "picks-part-b": {
+   "looks": "thinks it is an obstacle",
+   "suggests": "ask whether the seeker is slower or in danger after it",
+   "next": "say what would happen without this scene"
+  },
+  "picks-part-a": {
+   "looks": "thinks it helps",
+   "suggests": "ask what the seeker can do now that he could not do before",
+   "next": "look for a gift, a word or a hand"
+  },
+  "picks-part-c": {
+   "looks": "thinks the seeker has changed",
+   "suggests": "look for a comparison with earlier",
+   "next": "find two scenes with the same choice and different answers"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-the-search-end",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "k": "found and kept",
+     "l": "found and lost or given up",
+     "n": "never found",
+     "o": "something else turns out to matter"
+    },
+    "items": [
+     {
+      "t": "Jason sails to Colchis for the Golden Fleece and brings it back to Greece.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Odysseus looks for the way home for ten years. Now he sits in his own house on Ithaca.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In the Grimms’ tale the youngest son fetches the water of life, and the king gets well.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Telemachus goes out for news of his father, and in the end stands beside him.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The princess sews, keeps silent for years and wins back her six brothers.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Three stations, two wrong addresses, then Aunt Rosa opens the door. “I knew you would come.”",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After forty tries Yara has the exact blue of the old tile. It is on the kitchen wall today.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The village has looked for water at five places. At the sixth the bucket comes up full, and still does.",
+      "g": "k",
+      "e": {
+       "l": "picks-end-l",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Gilgamesh brings up a plant that makes the old young. While he bathes, a snake takes it.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Orpheus may lead Eurydice out of the land of the dead. He looks back too early, and she is gone.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "They carry the treasure as far as the river. To save the donkey they cut the ropes, and the chest sinks.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The boy catches the bird with the golden song. In the cage it is silent, so he opens the door.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She wins the magic ring, sees what it does to people and throws it down the well.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The team finds the old map at last. In the night the rain gets into the tent, and in the morning it is pulp.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Ivan reaches the top, picks the white flower and reads that it is the last one. He plants it back.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "They buy back the family’s violin. A year later they must sell it again for the rent.",
+      "g": "l",
+      "e": {
+       "k": "picks-end-k",
+       "n": "picks-end-n",
+       "o": "picks-end-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Three ships go out to look for the island of the old maps. They come home. No island.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Many knights ride out for the Grail in the old romances. Most of them never see it.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The king sends doctors to all lands for a medicine against sleep. The last one comes back with empty hands.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Until her last day she wrote to archives about the name of the ship. No answer had it.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He walked every beach for the bottle with his brother’s letter. The sea kept it.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "For ten summers they dug for the golden city. Then the money ran out, and the grass grew over the holes.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Is this the song?” “No.” They listen to the last tape. It is not on that one either.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The dog that Mina looked for was seen in many streets and never on hers again.",
+      "g": "n",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "o": "picks-end-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A rich man rides out for the happiest man’s shirt. When he finds him, the man owns no shirt. He rides home and laughs.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The brothers dig for gold in the field. There is none, but now the field bears fruit, and that is what they live on.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She wanted to find the thief. She finds a hungry boy, and next morning there are two cups on the table.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "He climbs up to the wise woman for one word that wins wars. He comes down and signs the peace.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The knight wants fame. On the way he learns to nurse the sick, and stays in the hospital.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "They were after the first prize in the race. At the turn they lift the fallen girl, walk in last and frame the photo.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Two sisters look for their grandmother’s secret recipe. In the end they have cooked together for a year.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Amal wants to find the best place on earth. After nine countries she says that it was the bench with the three old men.",
+      "g": "o",
+      "e": {
+       "k": "picks-end-k",
+       "l": "picks-end-l",
+       "n": "picks-end-n"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-part-do",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "g": "it sets the goal",
+     "b": "it stands in the way",
+     "a": "it helps on",
+     "c": "it shows that the seeker has changed"
+    },
+    "items": [
+     {
+      "t": "“Bring me a feather of the fire bird,” says the king, “or do not come back.”",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The well is dry on the first day of May. Somebody has to go up to the source.",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A letter without a sender: “Your sister is alive. She is in the north.”",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On the wall she sees the empty hook. That is where the bell of the village hung.",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The doctor writes a name on paper. “This herb. It does not grow here.”",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“I will not marry anybody who cannot tell me what the sea says at night.”",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The two of them put their pieces of the coin together. A third piece is missing.",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Grandfather can no longer remember the end of the story. “Then I will ask everybody who knew it,” says Noor.",
+      "g": "g",
+      "e": {
+       "b": "picks-part-b",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The ferryman crosses only when the moon is full. That is in twelve days.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "In the inn the music is so good that nobody asks for the road any more.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The bridge is there. The guard on it is, too. “Your name?” “Not today.”",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The left path and the right path have the same stone, the same tree, the same bird.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "At night a companion takes the map and is gone.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "It snows into the footprints.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Stay,” says the queen. “Here you need nothing, and nobody grows old.”",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The old book is written in letters that none of them can read.",
+      "g": "b",
+      "e": {
+       "g": "picks-part-g",
+       "a": "picks-part-a",
+       "c": "picks-part-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The old woman has eaten her bread. “Do not drink from the first spring,” she says.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The ant crawls back into her house. The boy finds one of its legs in his hand: “Burn it, and we will come.”",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A shepherd draws the pass in the sand with his stick.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "For three evenings the smith shows her how to hold the iron.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The girl on the wall whistles twice. That means that the guards are gone.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“I was there once,” says the blind man. “Count your steps.”",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The horse nobody wanted is the only one that is not afraid of water.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In the lining of the coat there is a key. His mother has sewn it in.",
+      "g": "a",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "c": "picks-part-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In spring he had laughed at the beggar. Now he sits down beside him and shares the bread.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“I will go first,” says the boy who at home did not dare to go down to the cellar.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She has the sword at last. She hangs it on the wall and asks for the plow.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Nobody recognizes the prince, and he does not tell them who he is. He used to begin every sentence with his name.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The brothers divide the last apple without a word. One year ago they cut a house in two with a chalk line.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "She used to ask every mirror about her face. “I had forgotten it,” she tells the mirror merchant today, and means it.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Once he opened every letter. This one is not for him, and he puts it back into the envelope.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“What did you bring us?” they call. “A question,” says the man who always knew everything.",
+      "g": "c",
+      "e": {
+       "g": "picks-part-g",
+       "b": "picks-part-b",
+       "a": "picks-part-a"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-the-goal",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a girl of thirteen on an island, a boat with a hole, a teacher who has stopped speaking",
+      "a": "an object: the missing bell of the school",
+      "b": "an answer: why he no longer speaks"
+     },
+     {
+      "w": "a boy and his grandfather in a big city, a tram that runs at night, a photo without a name",
+      "a": "a person: who is in the photo?",
+      "b": "a place: where was it taken, and is it still there?"
+     },
+     {
+      "w": "two friends in the mountains, a dry spring, a neighbor who wants no visitors",
+      "a": "a cure: water for the sick orchard",
+      "b": "peace: the neighbor should open the gate"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the world: {w}",
+   "ask": "goal one is {a} | goal two is {b} | for each write six lines: goal, reason, first step, what stands in the way, who helps, end | choose for one an ending in which the goal is not reached | compare: which scenes did you need in both? | write one sentence: what does the goal do to the story?",
+   "watch": [
+    {
+     "see": "both plans have the same obstacles",
+     "means": "the goal is not working yet",
+     "next": "ask what would only be hard for this one goal"
+    },
+    {
+     "see": "the end comes by luck",
+     "means": "then the search was for nothing",
+     "next": "let something learned on the way decide it"
+    },
+    {
+     "see": "without the goal the story ends sad or empty",
+     "means": "perhaps the seeker found something else",
+     "next": "write what the seeker has in the last line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-a-quest",
+   "can": "define",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a family flees from a war and reaches another country",
+      "k": "they want to get away from something; if safety in one certain place is the goal, you can call it a quest; say how you use the word, and remember that for real people it is no adventure"
+     },
+     {
+      "x": "a scientist looks for a medicine for eleven years and finds it",
+      "k": "goal, obstacles, helpers and an end are all there; what may be missing is the journey: must a seeker travel?"
+     },
+     {
+      "x": "a girl gets lost in the woods and finds a talking house",
+      "k": "she did not look for anything; it is an adventure; it becomes a quest when she begins to look for the way out"
+     },
+     {
+      "x": "a video game in which you collect a hundred stars",
+      "k": "there is a goal with obstacles; ask whether the stars matter to anybody in the story, or only to your score"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {x}",
+   "ask": "write a definition of a quest story in one sentence, before you judge | does the case fit it? | which part is missing or doubtful? | change either the case or your definition, and say why | compare: {k} | test your last definition on one book or film that you know",
+   "watch": [
+    {
+     "see": "your definition fits every story",
+     "means": "then it says little",
+     "next": "find one story that it must shut out"
+    },
+    {
+     "see": "your definition fits only knights",
+     "means": "then it is too narrow",
+     "next": "take out the horse and the sword and look at what is left"
+    },
+    {
+     "see": "you are not sure about the case",
+     "means": "it is a border case, and that is what it is for",
+     "next": "write what the decision depends on"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Campbell’s stages and their critics": "hero-journey-monomyth-campbell",
+  "Medea and what follows after the Golden Fleece": "a story of murder; not told",
+  "the Grail as part of Christian faith": "named with respect, not explained"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/1727 (Odyssey)",
+  "https://en.wikipedia.org/wiki/Holy_Grail",
+  "https://en.wikipedia.org/wiki/Argonautica",
+  "own spec: mesopotamian-gilgamesh-epic-mortality (sources there)"
+ ],
+ "lines": {
+  "end": "how does this search end?",
+  "end.k": "the seeker has what was sought at the end",
+  "end.l": "it was in the seeker’s hands and does not stay there",
+  "end.n": "the search stops or goes on without it",
+  "end.o": "the seeker ends with another thing, or no longer wants the first",
+  "end.w1": "the fleece comes home with him",
+  "end.w2": "home is his goal, and he has it",
+  "end.w3": "the cure is found and used",
+  "end.w4": "he finds more than news, but it is what he sought",
+  "end.w5": "the brothers were her goal",
+  "end.w6": "the person he looked for is there",
+  "end.w7": "the color was sought, and it stays",
+  "end.w8": "the well goes on giving",
+  "end.w9": "he held it for a short time",
+  "end.w10": "she was already behind him",
+  "end.w11": "they had it and let it go",
+  "end.w12": "he gives up what he had caught",
+  "end.w13": "she could keep it and will not",
+  "end.w14": "the find lasted one evening",
+  "end.w15": "it was in his hand",
+  "end.w16": "it was theirs for a year only",
+  "end.w17": "they had it on paper only",
+  "end.w18": "for them the search fails",
+  "end.w19": "nobody has such a medicine",
+  "end.w20": "the name was never found",
+  "end.w21": "the letter stays away",
+  "end.w22": "the search only stops",
+  "end.w23": "all tapes are heard, and there is nothing",
+  "end.w24": "there are traces, but no dog",
+  "end.w25": "he came for a shirt and takes home a thought",
+  "end.w26": "the harvest is worth more than the gold they wanted",
+  "end.w27": "the thief is no longer the point",
+  "end.w28": "he does not want his first wish any more",
+  "end.w29": "he stays with another work",
+  "end.w30": "the picture shows what matters to them now",
+  "end.w31": "the year is what they keep",
+  "end.w32": "she sought a place and found people",
+  "part": "what does this scene mainly do in the search?",
+  "part.g": "from here on we know what is sought, and why",
+  "part.b": "somebody or something stops, delays or tempts the seeker",
+  "part.a": "the seeker gets something or learns something that he can use",
+  "part.c": "he acts differently from the way he would have acted before",
+  "part.w1": "the feather is now the target",
+  "part.w2": "the need gives the task",
+  "part.w3": "now there is somebody to look for",
+  "part.w4": "the missing bell is what the story will seek",
+  "part.w5": "the herb is the goal, the illness is the reason",
+  "part.w6": "an answer is sought this time",
+  "part.w7": "the gap shows what must be found",
+  "part.w8": "she says what she is going to look for",
+  "part.w9": "he costs them time",
+  "part.w10": "a sweet delay is a delay too",
+  "part.w11": "he does not let them pass",
+  "part.w12": "they do not know where to go",
+  "part.w13": "a traitor sets them back",
+  "part.w14": "the trail is lost",
+  "part.w15": "a good offer can hold you too",
+  "part.w16": "they cannot go on until this is solved",
+  "part.w17": "the warning will save her later",
+  "part.w18": "he can call them now",
+  "part.w19": "now they know the road",
+  "part.w20": "she gets a skill",
+  "part.w21": "a sign at the right time",
+  "part.w22": "his memory is their map",
+  "part.w23": "they have the right companion",
+  "part.w24": "an old gift is found when it is needed",
+  "part.w25": "the same meeting, another deed",
+  "part.w26": "his fear has not the last word any more",
+  "part.w27": "what she wants has become different",
+  "part.w28": "he no longer needs his title",
+  "part.w29": "they have learned to share",
+  "part.w30": "once it was her greatest care",
+  "part.w31": "He leaves alone what he used to open.",
+  "part.w32": "he has learned not to know"
+ }
+}

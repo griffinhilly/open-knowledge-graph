@@ -83,6 +83,16 @@
    "looks": "adds where it should go back",
    "suggests": "most time questions go forward",
    "next": "the start is earlier than the end"
+  },
+  "does-it-too-soon": {
+   "looks": "does beforehand what has to wait",
+   "suggests": "may want to do everything beforehand, but this job has to wait for the heat or the food",
+   "next": "ask what must be there before it can start"
+  },
+  "mixes-up-the-times": {
+   "looks": "knows the job, but not its moment",
+   "suggests": "may know the job, but not when its moment comes",
+   "next": "play the cooking through in your head and see when you need it"
   }
  },
  "tasks": [
@@ -109,7 +119,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r1"
      },
@@ -118,7 +128,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r2"
      },
@@ -127,7 +137,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r3"
      },
@@ -136,7 +146,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r4"
      },
@@ -145,7 +155,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r5"
      },
@@ -154,7 +164,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r6"
      },
@@ -163,7 +173,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r7"
      },
@@ -172,7 +182,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r8"
      },
@@ -181,7 +191,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r9"
      },
@@ -190,7 +200,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r10"
      },
@@ -199,7 +209,7 @@
       "g": "b",
       "e": {
        "d": "starts-the-heat-early",
-       "a": "wrong-order"
+       "a": "mixes-up-the-times"
       },
       "w": "r11"
      },
@@ -207,7 +217,7 @@
       "t": "Turn the pieces when their underside is brown.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r12"
@@ -216,7 +226,7 @@
       "t": "Listen to the hiss.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r13"
@@ -225,7 +235,7 @@
       "t": "Add the garlic for the last minute.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r14"
@@ -234,7 +244,7 @@
       "t": "Pour the mixed sauce over the vegetables.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r15"
@@ -243,7 +253,7 @@
       "t": "Turn the heat down when it spits.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r16"
@@ -252,7 +262,7 @@
       "t": "Stay at the stove.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r17"
@@ -261,7 +271,7 @@
       "t": "Check the thickest piece with the thermometer.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r18"
@@ -270,7 +280,7 @@
       "t": "Push the browned pieces to the side for the next ones.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r19"
@@ -279,7 +289,7 @@
       "t": "Say aloud: hot pan, coming through!",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "r20"
@@ -288,8 +298,8 @@
       "t": "Sprinkle fresh herbs on top.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r21"
      },
@@ -297,8 +307,8 @@
       "t": "Fill the plates.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r22"
      },
@@ -306,8 +316,8 @@
       "t": "Let the pan cool before it is washed.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r23"
      },
@@ -315,8 +325,8 @@
       "t": "Put the leftovers into flat boxes.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r24"
      },
@@ -324,8 +334,8 @@
       "t": "Write on the recipe what you would change.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r25"
      },
@@ -333,8 +343,8 @@
       "t": "Squeeze lemon over the dish.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r26"
      },
@@ -342,8 +352,8 @@
       "t": "Call people to the table with full plates.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r27"
      },
@@ -351,8 +361,8 @@
       "t": "Wipe the stove when it is cold.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r28"
      },
@@ -360,8 +370,8 @@
       "t": "Taste a cooled bite from your plate.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "r29"
      },
@@ -369,7 +379,7 @@
       "t": "Stir the pieces so that no side burns.",
       "g": "d",
       "e": {
-       "b": "starts-the-heat-early",
+       "b": "does-it-too-soon",
        "a": "waits-for-everything"
       },
       "w": "nstir"
@@ -378,8 +388,8 @@
       "t": "Ask the guests how the dish was.",
       "g": "a",
       "e": {
-       "b": "starts-the-heat-early",
-       "d": "wrong-order"
+       "b": "does-it-too-soon",
+       "d": "mixes-up-the-times"
       },
       "w": "nask"
      }

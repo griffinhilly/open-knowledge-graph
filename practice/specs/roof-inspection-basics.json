@@ -56,6 +56,11 @@
    "looks": "gives a dangerous job to somebody who is not trained for it",
    "suggests": "may not see yet what can go wrong",
    "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "thinks-it-shows-from-afar": {
+   "looks": "looks from afar for what is hidden",
+   "suggests": "may think that one can see this from a distance",
+   "next": "ask: what could be hidden here, and who can check it?"
   }
  },
  "tasks": [
@@ -253,40 +258,40 @@
       "t": "the seal around a vent pipe has hairline cracks",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "one nail has worked its way up under a shingle",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "the layer under the shingles has turned brittle",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "a shingle looks whole but has lost its grip on the one below",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "hail has bruised shingles without breaking them",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       },
       "w": "w5"
      },
@@ -294,40 +299,40 @@
       "t": "rust has eaten a pinhole into the metal of a valley",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "wood under the shingles gives way when pressed",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "old sealant has let go of the skylight frame by a hair",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "a screw in a metal roof has lost its rubber ring",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      },
      {
       "t": "two layers of old shingles lie under the new ones",
       "g": "r",
       "e": {
-       "g": "goes-by-the-look",
-       "i": "goes-by-the-look"
+       "g": "thinks-it-shows-from-afar",
+       "i": "thinks-it-shows-from-afar"
       }
      }
     ]

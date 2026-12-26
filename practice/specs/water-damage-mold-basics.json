@@ -414,8 +414,8 @@
       "show": "A grown-up wants to mix bleach with vinegar, since both clean.",
       "a": "Never: that makes poison gas",
       "no": {
-       "Good, two cleaners clean better": "more-is-better",
-       "Better take twice as much vinegar": "does-not-know-it-yet"
+       "Good, two cleaners clean better": "stays-in-danger",
+       "Better take twice as much vinegar": "stays-in-danger"
       }
      },
      {

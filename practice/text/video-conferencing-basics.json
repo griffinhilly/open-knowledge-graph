@@ -21,6 +21,14 @@
   "another-guess": {
    "means": "This may be a guess.",
    "next": "Ask, \"What would the others hear or see then?\""
+  },
+  "switches-passed-over": {
+   "means": "Your child may have passed over one of the two switches. Here both picture and sound are off.",
+   "next": "Ask, \"What goes out now, picture or sound?\""
+  },
+  "thinks-all-goes-out": {
+   "means": "Your child may think that the others always see and hear everything.",
+   "next": "Ask, \"Does the picture show it now? Does the sound go out?\""
   }
  },
  "lines": {

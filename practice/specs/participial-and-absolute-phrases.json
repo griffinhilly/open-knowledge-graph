@@ -45,7 +45,7 @@
   },
   "takes-the-subject-for-an-extra": {
    "looks": "takes the subject or object for something that can go",
-   "suggests": "may see -ing at the front and think: extra",
+   "suggests": "an “-ing” word can look like an extra, at the front or at the end",
    "next": "leave the phrase out: is a sentence left?"
   },
   "two-sentences-one-comma": {

@@ -1,0 +1,835 @@
+{
+ "topic": "directional-light-and-shadow-casting",
+ "learner": "self",
+ "understand": {
+  "away": "a cast shadow lies on the side away from the light; its length depends on how high the light stands",
+  "length": "low light, long shadow; under one Sun, on flat ground, all shadows have the same relation to height",
+  "sun": "sunlight is as good as parallel: things side by side have shadows side by side",
+  "lamp": "a near lamp makes a fan: all shadows point away from the foot of the lamp, the spot right below it",
+  "build": "to build a shadow: one line from the lamp over the top of the thing, one line on the ground from the foot of the lamp through the foot of the thing; where they meet, the shadow ends",
+  "edge": "the shadow is sharper near the thing and softer farther off, because lamps and the Sun are not points",
+  "twin": "this page: predicting where the shadow falls; the names of the parts are on light-and-shadow; light inside the shadow is on reflected-light-in-shadow"
+ },
+ "can": {
+  "predict": {
+   "claim": "transfer",
+   "does": "works out direction and length of a cast shadow"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "finds the shadow plan that cannot be right"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "maps real shadows of one lamp and finds the foot of the lamp from them"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds the shadows in a drawing from a light that is not there"
+  }
+ },
+ "errors": {
+  "toward-the-lamp": {
+   "looks": "lets the shadow fall toward the light",
+   "suggests": "may think of the light and its shadow as a pair on one side",
+   "next": "put a finger from the light to the thing and go on"
+  },
+  "mixes-up-up-and-down": {
+   "looks": "turns only one of the two directions",
+   "suggests": "left and right are done, up and down forgotten",
+   "next": "draw one line from the light through the thing"
+  },
+  "turns-the-length-round": {
+   "looks": "turns the rule for length or size round",
+   "suggests": "high and long sound alike",
+   "next": "think of evening: low Sun, long shadow"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "adds a length where a share is needed",
+   "suggests": "the difference is easier to see",
+   "next": "ask: how many times its height is the stick’s shadow?"
+  },
+  "copies-a-number": {
+   "looks": "takes a number from the text",
+   "suggests": "may have stopped halfway",
+   "next": "say what this number stands for"
+  },
+  "treats-a-lamp-like-the-sun": {
+   "looks": "treats a near lamp like the Sun",
+   "suggests": "has learned that shadows are parallel",
+   "next": "draw the lamp as a dot and lines from it"
+  },
+  "treats-the-sun-like-a-lamp": {
+   "looks": "treats the Sun like a near lamp",
+   "suggests": "may draw the Sun close, as in a picture book",
+   "next": "the Sun is as good as endlessly far away"
+  },
+  "mixes-the-two-shadows": {
+   "looks": "mixes up shadow on the thing, shadow on the ground, or other causes",
+   "suggests": "both are called shadow",
+   "next": "ask: on what does this dark lie?"
+  },
+  "says-ok": {
+   "looks": "calls it possible",
+   "suggests": "may have checked one thing only",
+   "next": "check each shadow against the light"
+  },
+  "says-wrong": {
+   "looks": "calls it impossible",
+   "suggests": "may use the rule for the Sun on a lamp, or the other way round",
+   "next": "ask first: Sun or near lamp?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-will-it-fall",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fall",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A ball on a table, seen from above. The lamp stands at the upper left of the sheet.",
+      "a": "to the lower right",
+      "no": {
+       "to the upper left": "toward-the-lamp",
+       "to the lower left": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A coin standing on edge, seen from above. The lamp stands at the upper right of the sheet.",
+      "a": "to the lower left",
+      "no": {
+       "to the upper right": "toward-the-lamp",
+       "to the lower right": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A chess piece, seen from above. The lamp stands at the left of the sheet.",
+      "a": "to the right",
+      "no": {
+       "to the left": "toward-the-lamp",
+       "straight down": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cup, seen from above. The lamp stands at the right of the sheet.",
+      "a": "to the left",
+      "no": {
+       "to the right": "toward-the-lamp",
+       "straight down": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Early morning: the Sun stands in the east.",
+      "a": "west",
+      "no": {
+       "east": "toward-the-lamp",
+       "north": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Evening: the Sun stands in the west.",
+      "a": "east",
+      "no": {
+       "west": "toward-the-lamp",
+       "south": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Noon in Chicago: the Sun stands in the south.",
+      "a": "north",
+      "no": {
+       "south": "toward-the-lamp",
+       "south-west": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mid-morning in Madrid: the Sun stands in the south-east.",
+      "a": "north-west",
+      "no": {
+       "south-east": "toward-the-lamp",
+       "north-east": "mixes-up-up-and-down"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sunlight on flat ground. A stick 1 m high throws a shadow 2 m long. Beside it stands a tree, 3 m high.",
+      "a": "6 m",
+      "no": {
+       "9 m": "adds-instead-of-multiplying",
+       "8 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The Sun shines on a flat square. A stick of 2 m has a shadow of 1 m. A house next to it is 8 m high.",
+      "a": "4 m",
+      "no": {
+       "3 m": "adds-instead-of-multiplying",
+       "8 m": "copies-a-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sunlight on flat ground. A stick 1 m high throws a shadow 3 m long. Beside it stands a lamp post, 4 m high.",
+      "a": "12 m",
+      "no": {
+       "4 m": "copies-a-number",
+       "6 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On level ground you measure in the sunlight: stick 2 m, its shadow 3 m. The tower close by is 6 m high.",
+      "a": "9 m",
+      "no": {
+       "15 m": "adds-instead-of-multiplying",
+       "11 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sunlight on flat ground. A stick 2 m high throws a shadow 6 m long. Beside it stands a wall, 5 m high.",
+      "a": "15 m",
+      "no": {
+       "5 m": "copies-a-number",
+       "20 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "At one moment of a sunny day, a 4 m stick casts 2 m of shadow on flat ground. Near it is a mast of 10 m.",
+      "a": "5 m",
+      "no": {
+       "4 m": "adds-instead-of-multiplying",
+       "2 m": "copies-a-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sunlight on flat ground. A stick 1 m high throws a shadow 2 m long. Beside it stands a statue, 6 m high.",
+      "a": "12 m",
+      "no": {
+       "18 m": "adds-instead-of-multiplying",
+       "14 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A tent is 4 m high. In the same sunlight, on the same flat ground, a stick of 2 m has a shadow of 5 m.",
+      "a": "10 m",
+      "no": {
+       "4 m": "copies-a-number",
+       "14 m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sunlight on flat ground. Three posts stand far apart.",
+      "a": "side by side, in one direction",
+      "no": {
+       "spread like the ribs of a fan": "treats-the-sun-like-a-lamp",
+       "each one in its own direction": "treats-the-sun-like-a-lamp"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A street lamp stands in the middle. Three posts stand around it.",
+      "a": "away from the foot of the lamp, like a fan",
+      "no": {
+       "all in one direction, side by side": "treats-a-lamp-like-the-sun",
+       "all toward the foot of the lamp": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A drawing with one near lamp. The shadows of two cups point in different directions.",
+      "a": "No, if both point away from the lamp.",
+      "no": {
+       "Yes, all shadows must be parallel.": "treats-a-lamp-like-the-sun",
+       "Yes, cups throw no shadows indoors.": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A drawing of a sunny field. The shadows of two trees side by side point left and right.",
+      "a": "Yes, the Sun gives one direction here.",
+      "no": {
+       "No, each tree has its own shadow side.": "treats-the-sun-like-a-lamp",
+       "No, the wind turns shadows.": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a photo taken toward a low Sun, the shadows of a row of trees spread toward you.",
+      "a": "Yes, they only seem to spread.",
+      "no": {
+       "No, the Sun is a near lamp.": "treats-the-sun-like-a-lamp",
+       "No, each tree bends the light.": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The lamp is moved from low at the side to high above the cup.",
+      "a": "It gets shorter.",
+      "no": {
+       "It gets longer.": "turns-the-length-round",
+       "It moves to the lamp’s side.": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The Sun sinks toward the horizon.",
+      "a": "It gets longer.",
+      "no": {
+       "It gets shorter.": "turns-the-length-round",
+       "It keeps its length and only turns.": "turns-the-length-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A hand is held between a small lamp and the wall. The hand moves toward the lamp.",
+      "a": "It gets larger.",
+      "no": {
+       "It gets smaller.": "turns-the-length-round",
+       "It stays as large as the hand.": "treats-a-lamp-like-the-sun"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A ball lies in lamp light. One side of the ball is dark. On the table lies another dark shape.",
+      "a": "the shape on the table",
+      "no": {
+       "the dark side of the ball": "mixes-the-two-shadows",
+       "both together": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You draw a ball and want to show that it floats above the table.",
+      "a": "Leave a gap between ball and shadow.",
+      "no": {
+       "Let the shadow touch the ball.": "mixes-the-two-shadows",
+       "Put the shadow on top of the ball.": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The shadow of a tall pole in the sunlight is sharp at its foot and soft at its far end.",
+      "a": "The Sun is a disk, not a point.",
+      "no": {
+       "The ground is wetter there.": "mixes-the-two-shadows",
+       "The pole gets thinner at the top.": "copies-a-number"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The day is gray all over. You draw a bench in the park.",
+      "a": "soft and faint, right under the bench",
+      "no": {
+       "long and sharp, to one side": "treats-the-sun-like-a-lamp",
+       "pitch black and all around": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You put the light at the upper left and draw the bright spot of a ball on its lower right.",
+      "a": "The bright spot belongs near the upper left.",
+      "no": {
+       "Nothing: bright spots lie anywhere.": "mixes-the-two-shadows",
+       "The lamp must be drawn as well.": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two lamps light one cup, one on each side.",
+      "a": "two",
+      "no": {
+       "one, in the middle": "treats-a-lamp-like-the-sun",
+       "none, they cancel out": "mixes-the-two-shadows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-this-be",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "can",
+    "groups": {
+     "y": "Yes, one light can do this.",
+     "n": "No, one light cannot do this."
+    },
+    "items": [
+     {
+      "t": "Sunny square: five people, five shadows, all to the right and equally long for equal heights.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One candle on a table: the shadows of the cups spread away from it on all sides.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Street lamp: a man near it has a short shadow, a man of the same height far off has a long one.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Low Sun: the shadow of a small dog is longer than the dog is high.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The shadow of a pole runs over the ground and then climbs up a wall.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The Sun stands at the upper left. The bright spots are upper left, the shadows fall to the lower right.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Gray day: people have only faint, soft dark patches at their feet.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A bird’s shadow lies on the grass, far from the bird.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Noon in the tropics, the Sun straight above: the post has almost no shadow.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One lamp, one hand: the shadow on the wall is much larger than the hand.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A box in the sunlight has one light side and one dark side, and its shadow begins at the dark side.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "One window as the only light: the shadows on the floor point into the room.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Sunny day: a tall tower has a longer shadow than the low shed beside it.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "One lamp in the middle of a round table: the shadows of six glasses form a star.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The shadow of a tall mast is sharp at its foot and soft at its tip.",
+      "g": "y",
+      "e": {
+       "n": "says-wrong"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Sunny field: the left tree’s shadow points left, the right tree’s shadow points right.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A lamp stands on the left. The shadow of the cup points to the left, toward the lamp.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Sunny beach: two umbrellas of one height, one shadow is twice as long as the other. The sand is flat.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The Sun hangs low on the right. All shadows are very short.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One candle between two cups. Both shadows point to the right.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The bright spots of all the apples are at the upper left, and their shadows on the table point to the upper left too.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Noon, the Sun straight above. A post has a shadow three times its height.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "One street lamp. All shadows on the square are parallel, on both sides of it.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A thick gray sky. The bench has a sharp black shadow to the left.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A ball rests on the table. Its cast shadow begins a hand’s breadth away from it.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Sunny day: a high tower has a shorter shadow than the low hut on the same flat ground.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "One window on the right. The right side of the jug is dark, the left side is light.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Sunlight: the shadow of a fence points north, the shadow of the gate beside it points west.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A lamp right above a round table. All the shadows of the cups point to the center.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A hand in front of one lamp comes closer to the lamp, and its shadow on the wall shrinks.",
+      "g": "n",
+      "e": {
+       "y": "says-ok"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-hidden-lamp",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "a table lamp that is already on, standing at one side"
+     },
+     {
+      "l": "a flashlight lying on a pile of books, pointed at the table"
+     },
+     {
+      "l": "the light of one window, with the lamps off"
+     }
+    ]
+   },
+   "materials": "three small things that stand up, such as erasers or bottle caps on edge; a large sheet of paper; pencil and ruler; the light: {l}",
+   "setup": "stand the three things on the sheet, apart from one another; draw round their feet and their shadows",
+   "ask": "before you look at the lines, bet: parallel or a fan? | take the things away and draw one long line through each shadow and its foot | go on with the lines toward the light: do they meet? where? | is that spot below the lamp? | move one thing: where will its shadow fall now? draw it first, then put the thing there | give the sheet to a partner who has not seen the light, or come back tomorrow: can the light be found from the lines?",
+   "watch": [
+    {
+     "see": "the lines do not quite meet",
+     "means": "a lamp is wide, and edges are soft",
+     "next": "take the middle of each shadow"
+    },
+    {
+     "see": "with a window, the lines miss one another",
+     "means": "a window is a large light",
+     "next": "describe how soft the shadows are"
+    },
+    {
+     "see": "the lines are nearly parallel",
+     "means": "the light is far away compared with the table",
+     "next": "move it closer, or note how far it is"
+    },
+    {
+     "see": "there are two sets of shadows",
+     "means": "a second light is on",
+     "next": "switch it off or turn the sheet away from it"
+    }
+   ],
+   "safety": "never look into a lamp or at the Sun; no flashlight into eyes; a lamp that gets hot stays untouched"
+  },
+  {
+   "id": "light-that-is-not-there",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a post, a box and a person on a flat square",
+      "l": "a street lamp in the middle"
+     },
+     {
+      "s": "two trees and a bench",
+      "l": "a low Sun on the left"
+     },
+     {
+      "s": "three bottles on a table",
+      "l": "one candle, drawn only, between them"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "draw it from the side or from above, as simple as a map: {s}; the light: {l}",
+   "ask": "mark the light as a dot, or as an arrow if it is the Sun | near light: mark its foot, right below it on the ground | draw the line on the ground: from the foot of the light through the foot of the thing | for the length make a side view: a line from the light over the top of the thing down to the ground | shade the side of each thing that is turned away | check each shadow: does it point away? | then build in one mistake on purpose and let a partner find it",
+   "watch": [
+    {
+     "see": "all shadows are parallel though the lamp is near",
+     "means": "the rule for the Sun slipped in",
+     "next": "draw lines from the foot of the lamp"
+    },
+    {
+     "see": "the shadow is only a blob under the thing",
+     "means": "the length was not worked out",
+     "next": "make the side view"
+    },
+    {
+     "see": "the dark side of the thing faces the light",
+     "means": "one of the two was drawn by habit",
+     "next": "put your finger on the light and point"
+    },
+    {
+     "see": "the ruler makes it stiff",
+     "means": "that is fine for a plan",
+     "next": "redraw it freely over the plan"
+    }
+   ],
+   "safety": "draw the candle, do not light one"
+  }
+ ],
+ "left_out": {
+  "names of the zones on a ball": "light-and-shadow",
+  "shadows in perspective with vanishing points": "one-point-perspective, two-point-perspective; here only plans from above and from the side"
+ },
+ "sources": [
+  "https://studiochalkboard.evansville.edu/lp-shadow.html",
+  "https://en.wikipedia.org/wiki/Shadow"
+ ],
+ "lines": {
+  "fall.i1": "Which way does the shadow on the table fall?",
+  "fall.i1.why": "The shadow lies on the side away from the lamp.",
+  "fall.i2": "Which way does the shadow on the table fall?",
+  "fall.i2.why": "The shadow lies on the side away from the lamp.",
+  "fall.i3": "Which way does the shadow on the table fall?",
+  "fall.i3.why": "The shadow lies on the side away from the lamp.",
+  "fall.i4": "Which way does the shadow on the table fall?",
+  "fall.i4.why": "The shadow lies on the side away from the lamp.",
+  "fall.i5": "Where does the shadow of a flagpole point?",
+  "fall.i5.why": "A shadow points away from the Sun, and across from east lies west.",
+  "fall.i6": "Where does the shadow of a flagpole point?",
+  "fall.i6.why": "A shadow points away from the Sun, and across from west lies east.",
+  "fall.i7": "Where does the shadow of a flagpole point?",
+  "fall.i7.why": "A shadow points away from the Sun, and across from south lies north.",
+  "fall.i8": "Where does the shadow of a flagpole point?",
+  "fall.i8.why": "A shadow points away from the Sun, and across from south-east lies north-west.",
+  "fall.i9": "How long is the shadow of the tree?",
+  "fall.i9.why": "The stick’s shadow is 2 times its height, and the Sun treats both alike.",
+  "fall.i10": "How long is the shadow of the house?",
+  "fall.i10.why": "The stick’s shadow is half its height, and the Sun treats both alike.",
+  "fall.i11": "How long is the shadow of the lamp post?",
+  "fall.i11.why": "The stick’s shadow is 3 times its height, and the Sun treats both alike.",
+  "fall.i12": "How long is the shadow of the tower?",
+  "fall.i12.why": "The stick’s shadow is 1.5 times its height, and the Sun treats both alike.",
+  "fall.i13": "How long is the shadow of the wall?",
+  "fall.i13.why": "The stick’s shadow is 3 times its height, and the Sun treats both alike.",
+  "fall.i14": "How long is the shadow of the mast?",
+  "fall.i14.why": "The stick’s shadow is half its height, and the Sun treats both alike.",
+  "fall.i15": "How long is the shadow of the statue?",
+  "fall.i15.why": "The stick’s shadow is 2 times its height, and the Sun treats both alike.",
+  "fall.i16": "How long is the shadow of the tent?",
+  "fall.i16.why": "The stick’s shadow is 2.5 times its height, and the Sun treats both alike.",
+  "fall.i17": "How do their shadows lie?",
+  "fall.i17.why": "The Sun is so far away that its rays are as good as parallel.",
+  "fall.i18": "How do their shadows lie?",
+  "fall.i18.why": "A near lamp sends its light in all directions.",
+  "fall.i19": "Is this a mistake?",
+  "fall.i19.why": "Parallel shadows belong to the Sun. With a near lamp they spread.",
+  "fall.i20": "Is this a mistake?",
+  "fall.i20.why": "Side by side on flat ground, both shadows must lie the same way.",
+  "fall.i21": "Are they parallel on the real ground?",
+  "fall.i21.why": "Like rails: parallel lines on the ground seem to run apart toward you.",
+  "fall.i22": "What happens to the shadow?",
+  "fall.i22.why": "Steep light goes past the rim and soon reaches the table.",
+  "fall.i23": "What happens to the shadow of a tree on flat ground?",
+  "fall.i23.why": "Flat light travels far before it touches the ground.",
+  "fall.i24": "What happens to the shadow on the wall?",
+  "fall.i24.why": "Close to the lamp, the hand blocks a wider part of the light.",
+  "fall.i25": "Which one is the cast shadow?",
+  "fall.i25.why": "A cast shadow falls on something else. The dark side is the form shadow.",
+  "fall.i26": "What do you do with the cast shadow?",
+  "fall.i26.why": "If the shadow touches, the ball rests on the table.",
+  "fall.i27": "Why is the far end soft?",
+  "fall.i27.why": "From far away on the ground, a part of the disk shows past the pole’s top. That gives a half-shadow.",
+  "fall.i28": "What about its cast shadow?",
+  "fall.i28.why": "Light comes from the whole sky, so no single side is dark.",
+  "fall.i29": "What is wrong?",
+  "fall.i29.why": "Bright spot and shadow lie on opposite sides of the ball.",
+  "fall.i30": "How many cast shadows can there be?",
+  "fall.i30.why": "Each lamp makes its own, and the other lamp lightens it.",
+  "can": "can this picture be right?",
+  "can.y": "Yes, one light can do this.",
+  "can.n": "No, one light cannot do this.",
+  "can.w1": "One direction, one share: that is the Sun.",
+  "can.w2": "Each points away from the candle.",
+  "can.w3": "Near the lamp the light is steep, far off it is flat.",
+  "can.w4": "Flat light makes all shadows long.",
+  "can.w5": "The shadow follows whatever it falls on.",
+  "can.w6": "Bright spot and shadow lie on opposite sides.",
+  "can.w7": "The whole sky is the lamp.",
+  "can.w8": "It flies, so there is a gap between it and its shadow.",
+  "can.w9": "Light from straight above leaves the shadow under the thing.",
+  "can.w10": "The hand is near the lamp.",
+  "can.w11": "Both darks lie away from the light.",
+  "can.w12": "They point away from the window.",
+  "can.w13": "Same share, larger height.",
+  "can.w14": "Each points outward, away from the lamp.",
+  "can.w15": "The farther from the mast, the softer the edge.",
+  "can.w16": "The Sun would send both the same way.",
+  "can.w17": "Shadows point away from the light.",
+  "can.w18": "Under one Sun, equal heights have equal shadows on flat ground.",
+  "can.w19": "Low light makes long shadows.",
+  "can.w20": "The left cup’s shadow must point left.",
+  "can.w21": "Bright spot and shadow must lie on opposite sides.",
+  "can.w22": "Light from straight above cannot do that.",
+  "can.w23": "A near lamp makes a fan.",
+  "can.w24": "A sky that is evenly bright gives no such shadow.",
+  "can.w25": "If it rests there, shadow and ball touch.",
+  "can.w26": "The higher thing has the longer shadow.",
+  "can.w27": "The side toward the window must be the light one.",
+  "can.w28": "One Sun, one direction.",
+  "can.w29": "They must point outward, away from the lamp.",
+  "can.w30": "It must grow."
+ }
+}

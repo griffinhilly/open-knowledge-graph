@@ -1,0 +1,794 @@
+{
+ "topic": "dialogue-characterization",
+ "learner": "self",
+ "understand": {
+  "what": "characterization is the way a writer shows what a person is like; talk does it through what is said, how it is said, and what is left out",
+  "voice": "a character’s voice is the set of habits in the way the person speaks: short or long sentences, questions, pet words, comparisons",
+  "fair": "a way of speaking shows habits, mood and the relation to the listener; it does not show how clever or how good somebody is",
+  "change": "when somebody suddenly speaks differently, something matters",
+  "notall": "a dialect or an accent is one possible part of a voice, not the only one, and no reason for a joke",
+  "proof": "a claim about a character has to be held by the words of the line"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "finds the speaker of a line by the habit of speech"
+  },
+  "backed": {
+   "claim": "explain",
+   "does": "says whether the words of a line back a claim about the speaker, contradict it, or leave it open"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "rewrites a line for another speaker and names the habit that was changed"
+  },
+  "voices": {
+   "claim": "produce",
+   "does": "writes a talk without names in which a reader can tell the speakers apart"
+  }
+ },
+ "errors": {
+  "other-habit": {
+   "looks": "gives the line to a speaker with another habit",
+   "suggests": "may go by the subject, not by the way of speaking",
+   "next": "how is the sentence built: short, long, a question?"
+  },
+  "judges-by-speech": {
+   "looks": "draws a conclusion about cleverness, origin or worth from the way of speaking",
+   "suggests": "a common prejudice",
+   "next": "which word of the line says that?"
+  },
+  "overlooks-the-sign": {
+   "looks": "says that the line leaves open what its words show",
+   "suggests": "may look only at the subject",
+   "next": "read it again: how is it said?"
+  },
+  "clash-overlooked": {
+   "looks": "says that a line backs a claim which it contradicts",
+   "suggests": "may trust the label",
+   "next": "say the claim and the line one after the other"
+  }
+ },
+ "jobs": [
+  "counterexample to “formal means clever”: game do-the-words-back-it",
+  "find the error: game do-the-words-back-it, the claims that go beyond the line",
+  "new use: card same-message-other-mouth"
+ ],
+ "left_out": {
+  "what a talk does for the plot": "the page on what dialogue does",
+  "what people hide while they speak": "the page on reading between the lines",
+  "quotation marks and new lines": "the page on punctuating dialogue"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "whose.i1": "who says this line?",
+  "whose.i1.why": "It is a question given as an answer; it has six words, two too many for Bruno.",
+  "whose.i2": "who says this line?",
+  "whose.i2.why": "Four words, no question, no kitchen.",
+  "whose.i3": "who says this line?",
+  "whose.i3.why": "A plan does not belong in an oven; only one of the three talks like that.",
+  "whose.i4": "who says this line?",
+  "whose.i4.why": "A thousand people do not fit into a kitchen: that is exaggeration.",
+  "whose.i5": "who says this line?",
+  "whose.i5.why": "“May” and “I did not see it” are careful, as she always is.",
+  "whose.i6": "who says this line?",
+  "whose.i6.why": "Two orders, one after the other.",
+  "whose.i7": "who says this line?",
+  "whose.i7.why": "He is asked for a key and begins with an uncle.",
+  "whose.i8": "who says this line?",
+  "whose.i8.why": "The other one is hurt, and he speaks of his own arms.",
+  "whose.i9": "who says this line?",
+  "whose.i9.why": "She says sorry, though it is her foot.",
+  "whose.i10": "who says this line?",
+  "whose.i10.why": "“Port” is the left side of a ship, and here it is said of a pram.",
+  "whose.i11": "who says this line?",
+  "whose.i11.why": "What should be said to her? The sentence stops before it gets there.",
+  "whose.i12": "who says this line?",
+  "whose.i12.why": "She has kept count: six times.",
+  "whose.i13": "who says this line?",
+  "whose.i13.why": "Boots on a book are a reason to shout; this is said with perfect manners.",
+  "whose.i14": "who says this line?",
+  "whose.i14.why": "The roof has come down, and the answer is a joke.",
+  "whose.i15": "who says this line?",
+  "whose.i15.why": "There is nothing new in it; it is what was just said.",
+  "whose.i16": "who says this line?",
+  "whose.i16.why": "She praises the buttons and does not say whether she wants the coat.",
+  "whose.i17": "who says this line?",
+  "whose.i17.why": "A plain no, and the plain reason for it.",
+  "whose.i18": "who says this line?",
+  "whose.i18.why": "Before any answer comes the question what the other one thinks.",
+  "whose.i19": "who says this line?",
+  "whose.i19.why": "Two people are spoken of, and neither gets a name.",
+  "whose.i20": "who says this line?",
+  "whose.i20.why": "One man, one egg, and “we”.",
+  "whose.i21": "who says this line?",
+  "whose.i21.why": "Sun, and no pulling: she speaks of Anna as of a young plant.",
+  "whose.i22": "who says this line?",
+  "whose.i22.why": "The first word is missing three times: who went, who saw, who came?",
+  "whose.i23": "who says this line?",
+  "whose.i23.why": "Two times in one sentence.",
+  "whose.i24": "who says this line?",
+  "whose.i24.why": "The sentence goes round by the cousin and the paint before it gets to the point.",
+  "back": "do the words of the line back this claim?",
+  "back.w1": "“Might I” and “if it is not too much” are polite forms, two in one sentence.",
+  "back.y": "yes, the words show it",
+  "back.w2": "Somebody in a hurry would say “Salt!” This takes its time.",
+  "back.n": "no, the words show the opposite",
+  "back.w3": "Fine words show manners; they do not measure cleverness.",
+  "back.o": "the line does not tell",
+  "back.w4": "The speaker has counted the bolts.",
+  "back.w5": "“Won’t hold” leaves no doubt; there is no “maybe”.",
+  "back.w6": "Short, casual speech says nothing about school. The judgment itself is a sharp one.",
+  "back.w7": "First “my idea”, then “Sefa’s idea”: the speaker takes the claim back.",
+  "back.w8": "The praise is passed on to Sefa.",
+  "back.w9": "Only the name is there; how they are related is not said.",
+  "back.w10": "Food, a seat, the wet clothes: every sentence is about the other one.",
+  "back.w11": "The question is asked and answered by the same person, without a pause.",
+  "back.w12": "An uncle, a neighbor or a friend could say it too.",
+  "back.w13": "The speaker draws a fine line between “lied” and “the clock says something else”.",
+  "back.w14": "That is just what the speaker avoids saying.",
+  "back.w15": "Anybody can speak carefully; no office is named.",
+  "back.w16": "There are four plans in one breath.",
+  "back.w17": "The exclamation marks and the many changes speak against it.",
+  "back.w18": "“You” and “both of us” are there as well; one line does not settle what somebody is like.",
+  "back.w19": "“Not at five past” says it, and so does the boat that waits for nobody.",
+  "back.w20": "There is no question in it; it is an order.",
+  "back.w21": "Being strict about the time is not the same as not liking people.",
+  "back.w22": "“In my village we say” announces the saying.",
+  "back.w23": "It is said by a picture, not plainly; the listener has to work it out.",
+  "back.w24": "A village and a saying tell nothing about where somebody has been.",
+  "back.w25": "Three words of praise, and then “do what you want”: that is giving up, not joy.",
+  "back.w26": "The bench, the side and the color of the bag are all there.",
+  "back.w27": "Languages can be learned in many ways; money is not mentioned.",
+  "back.w28": "“Um”, “maybe” and “only if you want” stand in the way of a simple question.",
+  "back.w29": "Whoever counts them cares.",
+  "back.w30": "This is a dialect with its own rules. The speaker says where and since when, which is quite exact."
+ },
+ "tasks": [
+  {
+   "id": "who-says-this",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whose",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bruno: never uses more than four words. Adaeze: answers with a question. Mr. Lindt: compares everything with cooking.\nLine: “And why would I do that?”",
+      "a": "Adaeze",
+      "no": {
+       "Bruno": "other-habit",
+       "Mr. Lindt": "other-habit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bruno: never uses more than four words. Adaeze: answers with a question. Mr. Lindt: compares everything with cooking.\nLine: “Too late. Door’s shut.”",
+      "a": "Bruno",
+      "no": {
+       "Adaeze": "other-habit",
+       "Mr. Lindt": "other-habit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bruno: never uses more than four words. Adaeze: answers with a question. Mr. Lindt: compares everything with cooking.\nLine: “This plan has not been in the oven long enough.”",
+      "a": "Mr. Lindt",
+      "no": {
+       "Bruno": "other-habit",
+       "Adaeze": "other-habit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sunniva: says “possibly” and “as far as I know”. Teo: exaggerates. Mrs. Park: gives orders.\nLine: “A thousand people were in that kitchen, at least!”",
+      "a": "Teo",
+      "no": {
+       "Sunniva": "other-habit",
+       "Mrs. Park": "other-habit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sunniva: says “possibly” and “as far as I know”. Teo: exaggerates. Mrs. Park: gives orders.\nLine: “He may have left. I did not see it myself.”",
+      "a": "Sunniva",
+      "no": {
+       "Teo": "other-habit",
+       "Mrs. Park": "other-habit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Sunniva: says “possibly” and “as far as I know”. Teo: exaggerates. Mrs. Park: gives orders.\nLine: “Chairs to the wall. You two, take the lamp.”",
+      "a": "Mrs. Park",
+      "no": {
+       "Teo": "other-habit",
+       "Sunniva": "other-habit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Grandpa Ito: starts a story whenever he is asked something. Zola: says “sorry” in every sentence. Rex: talks only of himself.\nLine: “Where the key is? In the winter of the great snow I had an uncle ...”",
+      "a": "Grandpa Ito",
+      "no": {
+       "Zola": "other-habit",
+       "Rex": "other-habit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Grandpa Ito: starts a story whenever he is asked something. Zola: says “sorry” in every sentence. Rex: talks only of himself.\nLine: “You broke your arm? I once broke two.”",
+      "a": "Rex",
+      "no": {
+       "Zola": "other-habit",
+       "Grandpa Ito": "other-habit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Grandpa Ito: starts a story whenever he is asked something. Zola: says “sorry” in every sentence. Rex: talks only of himself.\nLine: “Sorry, I think you are standing on my foot.”",
+      "a": "Zola",
+      "no": {
+       "Rex": "other-habit",
+       "Grandpa Ito": "other-habit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Captain Reyes: speaks in ship’s words, also on land. Lotte: counts everything. Finn: never finishes a sentence.\nLine: “Steady now, bring the pram round to port.”",
+      "a": "Captain Reyes",
+      "no": {
+       "Finn": "other-habit",
+       "Lotte": "other-habit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Captain Reyes: speaks in ship’s words, also on land. Lotte: counts everything. Finn: never finishes a sentence.\nLine: “If she asks, just say that I, well, you know.”",
+      "a": "Finn",
+      "no": {
+       "Lotte": "other-habit",
+       "Captain Reyes": "other-habit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Captain Reyes: speaks in ship’s words, also on land. Lotte: counts everything. Finn: never finishes a sentence.\nLine: “You have said no to me six times since Monday.”",
+      "a": "Lotte",
+      "no": {
+       "Captain Reyes": "other-habit",
+       "Finn": "other-habit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Dr. Abara: is polite even when angry. Kiki: makes a joke of all that is serious. Sven: repeats what was just said.\nLine: “I would be most grateful if you took your boots off my book.”",
+      "a": "Dr. Abara",
+      "no": {
+       "Kiki": "other-habit",
+       "Sven": "other-habit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Dr. Abara: is polite even when angry. Kiki: makes a joke of all that is serious. Sven: repeats what was just said.\n“The roof is on the lawn.” Line: “Good, then it can get some sun.”",
+      "a": "Kiki",
+      "no": {
+       "Sven": "other-habit",
+       "Dr. Abara": "other-habit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Dr. Abara: is polite even when angry. Kiki: makes a joke of all that is serious. Sven: repeats what was just said.\n“The boat leaves at five.” Line: “At five. The boat.”",
+      "a": "Sven",
+      "no": {
+       "Dr. Abara": "other-habit",
+       "Kiki": "other-habit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Marisol: says no by praising something else. Gus: says exactly what he thinks. Wei: asks what the others think first.\n“Do you want my old coat?” Line: “What beautiful buttons it has!”",
+      "a": "Marisol",
+      "no": {
+       "Gus": "other-habit",
+       "Wei": "other-habit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Marisol: says no by praising something else. Gus: says exactly what he thinks. Wei: asks what the others think first.\n“Do you want my old coat?” Line: “No. It smells of fish.”",
+      "a": "Gus",
+      "no": {
+       "Wei": "other-habit",
+       "Marisol": "other-habit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Marisol: says no by praising something else. Gus: says exactly what he thinks. Wei: asks what the others think first.\n“Shall we take the coat?” Line: “Hm. Would you, if it were yours to choose?”",
+      "a": "Wei",
+      "no": {
+       "Marisol": "other-habit",
+       "Gus": "other-habit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The king: calls himself “we”. The gardener: speaks of people as if they were plants. The spy: never says a name.\nLine: “The one with the hat has met the other one.”",
+      "a": "the spy",
+      "no": {
+       "the king": "other-habit",
+       "the gardener": "other-habit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The king: calls himself “we”. The gardener: speaks of people as if they were plants. The spy: never says a name.\nLine: “We are hungry. Bring us an egg.”",
+      "a": "the king",
+      "no": {
+       "the spy": "other-habit",
+       "the gardener": "other-habit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The king: calls himself “we”. The gardener: speaks of people as if they were plants. The spy: never says a name.\nLine: “Little Anna needs sun, and nobody should pull at her.”",
+      "a": "the gardener",
+      "no": {
+       "the king": "other-habit",
+       "the spy": "other-habit"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ayo: uses long, winding sentences. Bea: swallows the first word. Tuan: always names a time.\nLine: “Went there. Saw nobody. Came back.”",
+      "a": "Bea",
+      "no": {
+       "Ayo": "other-habit",
+       "Tuan": "other-habit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ayo: uses long, winding sentences. Bea: swallows the first word. Tuan: always names a time.\nLine: “At seven I had tea, and at ten past seven it was cold.”",
+      "a": "Tuan",
+      "no": {
+       "Bea": "other-habit",
+       "Ayo": "other-habit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ayo: uses long, winding sentences. Bea: swallows the first word. Tuan: always names a time.\nLine: “I went there, and since the gate, which my cousin had painted, was open, I thought that I might as well go in.”",
+      "a": "Ayo",
+      "no": {
+       "Tuan": "other-habit",
+       "Bea": "other-habit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "do-the-words-back-it",
+   "can": "backed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "back",
+    "groups": {
+     "y": "yes, the words show it",
+     "n": "no, the words show the opposite",
+     "o": "the line does not tell"
+    },
+    "items": [
+     {
+      "t": "Line: “Might I trouble you for the salt, if it is not too much to ask?”\nClaim: The speaker is being very polite.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Line: “Might I trouble you for the salt, if it is not too much to ask?”\nClaim: The speaker is in a great hurry.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Line: “Might I trouble you for the salt, if it is not too much to ask?”\nClaim: The speaker is cleverer than the others.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Line: “Nah. Won’t hold. Two bolts too few.”\nClaim: The speaker has looked closely at the thing.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Line: “Nah. Won’t hold. Two bolts too few.”\nClaim: The speaker is unsure about it.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Line: “Nah. Won’t hold. Two bolts too few.”\nClaim: The speaker never did well at school.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Line: “My idea. Well, all right: Sefa’s idea. I only drew it.”\nClaim: The speaker corrects a wrong claim.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Line: “My idea. Well, all right: Sefa’s idea. I only drew it.”\nClaim: The speaker keeps the praise.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Line: “My idea. Well, all right: Sefa’s idea. I only drew it.”\nClaim: The speaker and Sefa are cousins.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Line: “Have you eaten? Sit. You have not eaten. Look at you, you are all wet!”\nClaim: The speaker cares how the other one is.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Line: “Have you eaten? Sit. You have not eaten. Look at you, you are all wet!”\nClaim: The speaker waits for the answers.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Line: “Have you eaten? Sit. You have not eaten. Look at you, you are all wet!”\nClaim: The speaker is the grandmother.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Line: “I do not say that he lied. I say that the clock says something else.”\nClaim: The speaker chooses the words with care.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Line: “I do not say that he lied. I say that the clock says something else.”\nClaim: The speaker calls him a liar to his face.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Line: “I do not say that he lied. I say that the clock says something else.”\nClaim: The speaker is a judge.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Line: “Me first! No, wait, you. No, me. Oh, both of us!”\nClaim: The speaker keeps changing the plan.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Line: “Me first! No, wait, you. No, me. Oh, both of us!”\nClaim: The speaker is calm.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Line: “Me first! No, wait, you. No, me. Oh, both of us!”\nClaim: The speaker is a selfish person.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Line: “We leave at six. Not at five past. The boat does not know your names.”\nClaim: The speaker wants people to be on time.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Line: “We leave at six. Not at five past. The boat does not know your names.”\nClaim: The speaker is asking the group for its opinion.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Line: “We leave at six. Not at five past. The boat does not know your names.”\nClaim: The speaker does not like the group.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Line: “In my village we say: the well does not run after the thirsty.”\nClaim: The speaker uses a saying to make a point.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Line: “In my village we say: the well does not run after the thirsty.”\nClaim: The speaker tells the listener plainly what to do.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Line: “In my village we say: the well does not run after the thirsty.”\nClaim: The speaker has not seen much of the world.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Line: “Fine. Good. Wonderful. Do what you want.”\nClaim: The speaker does not like the plan.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Line: “It was the third bench from the left, not the second, and she had a green bag.”\nClaim: The speaker has only a dim memory of it.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Line: “I speak three languages, and in all of them I am late.”\nClaim: The speaker comes from a rich family.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Line: “Um, so, maybe we could, I mean, only if you want, go to the pool?”\nClaim: The speaker is nervous about asking.",
+      "g": "y",
+      "e": {
+       "n": "overlooks-the-sign",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Line: “She never thanks anyone. Me, I count such things.”\nClaim: The speaker does not care about thanks.",
+      "g": "n",
+      "e": {
+       "y": "clash-overlooked",
+       "o": "overlooks-the-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Line: “I ain’t seen nobody on that road, and I sat here since noon.”\nClaim: The speaker cannot be trusted.",
+      "g": "o",
+      "e": {
+       "y": "judges-by-speech",
+       "n": "judges-by-speech"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-message-other-mouth",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "The train is gone.",
+      "a": "a person who never wants to frighten anybody",
+      "b": "a person who said so all along",
+      "h": "softening words and a comfort; then “as I said”, or no surprise at all"
+     },
+     {
+      "m": "I need help with this box.",
+      "a": "a person who hates asking",
+      "b": "a person who is used to giving orders",
+      "h": "a remark about how heavy it is, but no request; then a command with a name"
+     },
+     {
+      "m": "I do not know the answer.",
+      "a": "a person who is ashamed of it",
+      "b": "a person who finds it exciting",
+      "h": "a change of subject, or many words; then a question in return"
+     },
+     {
+      "m": "Your drawing is beautiful.",
+      "a": "a person who never praises",
+      "b": "a person who praises everything",
+      "h": "a small, dry remark that means a lot; then big words that mean little"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the message: “{m}” | speaker 1: {a} | speaker 2: {b}",
+   "ask": "write the message as speaker 1 would say it, in one or two sentences | the same for speaker 2 | the kind of person must not be named in the line | write under each: what did you change: the length, the words, a question, what is left out? | one possible way: {h} | read both to a partner, who says what each speaker is like; alone: cover the names tomorrow and guess",
+   "watch": [
+    {
+     "see": "both lines use the same words in another order",
+     "means": "the content was changed, not the voice",
+     "next": "make one of them half as long"
+    },
+    {
+     "see": "one of the speakers sounds stupid or ridiculous",
+     "means": "may be a prejudice about a way of speaking",
+     "next": "give this speaker a good reason"
+    },
+    {
+     "see": "the line explains the person: “I, who never praise”",
+     "means": "telling, not showing",
+     "next": "take that part out: does it still work?"
+    },
+    {
+     "see": "another way than the one above",
+     "means": "there are many good ways",
+     "next": "does a listener get the right idea? then it works"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "talk-without-names",
+   "can": "voices",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "three people are stuck in an elevator for ten minutes",
+      "v": "one counts, one jokes, one says nothing but “hm”"
+     },
+     {
+      "s": "two people choose a color for one shared door",
+      "v": "one speaks in questions, one in very short sentences"
+     },
+     {
+      "s": "a family tries to put up a shelf without the instructions",
+      "v": "one is always sure, one has doubts, one is hungry"
+     },
+     {
+      "s": "two strangers find out that they have the same name",
+      "v": "one is delighted, one is suspicious"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene: {s} | the voices: {v}",
+   "ask": "write twelve lines of talk without any names and without “he said” or “she said” | give each speaker one habit and keep to it | in line ten let one of them speak quite differently from before: something has become serious | a partner marks each line with A, B or C; where do you disagree? | alone: do it yourself after a day | nobody may be made fun of because of an accent or a mistake",
+   "watch": [
+    {
+     "see": "the partner cannot tell two of the voices apart",
+     "means": "the habits are too much alike",
+     "next": "change the length of the sentences in one of them"
+    },
+    {
+     "see": "the habit is there in every single line and becomes tiring",
+     "means": "a voice is not a trick",
+     "next": "keep it in about half of the lines"
+    },
+    {
+     "see": "line ten is only louder",
+     "means": "a change can also be a silence, or a polite word",
+     "next": "what would this speaker never say as a rule?"
+    },
+    {
+     "see": "all of them speak alike, but say different things",
+     "means": "that is not wrong; in many good stories the difference is small",
+     "next": "then what they say has to do the work"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

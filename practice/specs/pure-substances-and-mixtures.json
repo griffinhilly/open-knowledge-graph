@@ -77,6 +77,11 @@
    "looks": "says mixing always makes a new stuff, or never does",
    "suggests": "both happen",
    "next": "ask: can you get the first things back? did something new come, such as bubbles?"
+  },
+  "mixes-cleaners": {
+   "looks": "would mix two cleaners",
+   "suggests": "two may seem stronger than one",
+   "next": "say: never mix cleaners, also not by an open window; some pairs make poison gas"
   }
  },
  "lines": {
@@ -347,8 +352,8 @@
       "show": "A bathroom has two bottles of cleaner. Somebody says: both together must clean twice as well.",
       "a": "Never mix them, not even a little.",
       "no": {
-       "Mix a little of each.": "tastes-to-find-out",
-       "Mix them near an open window.": "tastes-to-find-out"
+       "Mix a little of each.": "mixes-cleaners",
+       "Mix them near an open window.": "mixes-cleaners"
       }
      },
      {

@@ -88,6 +88,11 @@
    "looks": "picks a group that does not fit",
    "suggests": "may be guessing, or may not know yet what the question means",
    "next": "say in your own words what the question asks, then try one easy number"
+  },
+  "expects-smaller-jumps": {
+   "looks": "says that the jumps shrink though each is the same",
+   "suggests": "may have looked at two jumps only, or slipped in one of them",
+   "next": "write each jump between the numbers"
   }
  },
  "tasks": [
@@ -126,7 +131,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w0"
      },
@@ -135,7 +140,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w1"
      },
@@ -144,7 +149,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w2"
      },
@@ -153,7 +158,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w3"
      },
@@ -162,7 +167,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w4"
      },
@@ -171,7 +176,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w5"
      },
@@ -180,7 +185,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w6"
      },
@@ -189,7 +194,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w7"
      },
@@ -198,7 +203,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w8"
      },
@@ -207,7 +212,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w9"
      },
@@ -216,7 +221,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w10"
      },
@@ -225,7 +230,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w11"
      },
@@ -234,7 +239,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w12"
      },
@@ -243,7 +248,7 @@
       "g": "same",
       "e": {
        "more": "thinks-the-growth-changes",
-       "less": "thinks-the-growth-changes"
+       "less": "expects-smaller-jumps"
       },
       "w": "w13"
      },

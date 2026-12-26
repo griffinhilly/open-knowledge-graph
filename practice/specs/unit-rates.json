@@ -1,0 +1,535 @@
+{
+ "topic": "unit-rates",
+ "learner": "self",
+ "understand": {
+  "one": "a unit rate says how much of one thing goes with one of another",
+  "two": "every pair of amounts has two unit rates: dollars for one pound, pounds for one dollar",
+  "word": "“per” tells what the one is: miles per hour is for one hour, so divide by the hours",
+  "compare": "with the same “one” you can compare offers, speeds and mixtures",
+  "even": "it is a mean: 50 miles per hour over a trip does not say that the speed never changed"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "finds the price of one or the way in one hour"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "finds the number for one from a table"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "chooses the useful rate, compares offers, changes units, finds slips"
+  },
+  "shop": {
+   "claim": "explain",
+   "does": "compares made-up offers in two ways and explains why both agree"
+  }
+ },
+ "errors": {
+  "takes-the-other-rate": {
+   "looks": "gives the other of the two unit rates",
+   "suggests": "the number is right, but it answers another question",
+   "next": "for one of what?"
+  },
+  "compares-totals-only": {
+   "looks": "compares only the prices or only the amounts",
+   "suggests": "the packs differ in size",
+   "next": "what does one cost?"
+  },
+  "forgets-to-change-the-unit": {
+   "looks": "leaves minutes, ounces or inches as they are",
+   "suggests": "both amounts need units that fit",
+   "next": "how many minutes are one hour?"
+  },
+  "reads-the-comparison-backward": {
+   "looks": "takes the larger number for the better one",
+   "suggests": "a low price is good, a high speed is fast",
+   "next": "say what the number means in words"
+  },
+  "adds-the-rates-and-halves": {
+   "looks": "takes the mean of the two rates",
+   "suggests": "the times may differ",
+   "next": "whole way divided by whole time"
+  },
+  "takes-a-mean-for-every-moment": {
+   "looks": "takes the mean speed for the speed at every moment",
+   "suggests": "the rate spreads the way evenly over the time",
+   "next": "could the car have stopped once?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "for-one-item-or-hour",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "price",
+     "speed"
+    ]
+   }
+  },
+  {
+   "id": "for-one-in-a-table",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "which-one-and-which-rate",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rate",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3 pounds of apples cost 4.50 dollars.",
+      "a": "1.50 dollars",
+      "no": {
+       "0.67 dollars": "takes-the-other-rate",
+       "13.50 dollars": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3 pounds of apples cost 4.50 dollars.",
+      "a": "two thirds of a pound",
+      "no": {
+       "one and a half pounds": "takes-the-other-rate",
+       "one third of a pound": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A car goes 240 miles on 8 gallons.",
+      "a": "30 miles per gallon",
+      "no": {
+       "32 miles per gallon": "may-be-guessing",
+       "1/30 mile per gallon": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Shop A: 4 bottles for 3.60 dollars. Shop B: 6 bottles for 5.10 dollars.",
+      "a": "in shop B",
+      "no": {
+       "in shop A": "compares-totals-only",
+       "It costs the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Shop A: 2 pounds of rice for 3 dollars. Shop B: 5 pounds for 8 dollars.",
+      "a": "in shop A",
+      "no": {
+       "in shop B": "compares-totals-only",
+       "It costs the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ana runs 6 laps in 9 minutes, Ben runs 8 laps in 12 minutes.",
+      "a": "Both are equally fast.",
+      "no": {
+       "Ben, he runs more laps.": "compares-totals-only",
+       "Ana, she needs fewer minutes.": "compares-totals-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ana needs 1.5 minutes for a lap, Cem 1.4 minutes.",
+      "a": "Cem",
+      "no": {
+       "Ana": "reads-the-comparison-backward",
+       "You cannot tell.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tap A fills 12 liters in 3 minutes, tap B 20 liters in 4 minutes.",
+      "a": "tap B",
+      "no": {
+       "tap A": "compares-totals-only",
+       "Both run equally fast.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A snail crawls 30 inches in 12 minutes.",
+      "a": "150 inches",
+      "no": {
+       "2.5 inches": "stops-one-step-early",
+       "360 inches": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A train goes 90 kilometers in 45 minutes.",
+      "a": "120",
+      "no": {
+       "2": "forgets-to-change-the-unit",
+       "67.5": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You walk 3 miles in the first hour and 1 mile in the second.",
+      "a": "2 miles per hour",
+      "no": {
+       "4 miles per hour": "stops-one-step-early",
+       "3 miles per hour": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You go 60 miles at 30 miles per hour and 60 miles back at 60 miles per hour.",
+      "a": "40 miles per hour",
+      "no": {
+       "45 miles per hour": "adds-the-rates-and-halves",
+       "90 miles per hour": "adds-the-rates-and-halves"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A recipe for 4 people needs 300 grams of pasta.",
+      "a": "75 grams",
+      "no": {
+       "1,200 grams": "multiplies-instead-of-dividing",
+       "296 grams": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "75 grams of pasta for one person",
+      "a": "525 grams",
+      "no": {
+       "82 grams": "adds-instead-of-scaling",
+       "about 11 grams": "divides-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A printer prints 45 pages in 3 minutes.",
+      "a": "8 minutes",
+      "no": {
+       "40 minutes": "divides-by-the-wrong-count",
+       "15 minutes": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A pack says: 0.25 dollars per ounce. The pack weighs 12 ounces.",
+      "a": "3 dollars",
+      "no": {
+       "48 dollars": "divides-instead-of-multiplying",
+       "12.25 dollars": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Offer A: 1.20 dollars per pound. Offer B: 8 cents per ounce. A pound has 16 ounces.",
+      "a": "offer A",
+      "no": {
+       "offer B": "forgets-to-change-the-unit",
+       "They cost the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Juan drives 100 miles in 2 hours and writes: 50.",
+      "a": "the unit, miles per hour",
+      "no": {
+       "the word “about”": "may-be-guessing",
+       "the number of hours, 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Jin wants miles per hour. He divides 3 hours by 150 miles.",
+      "a": "hours for one mile",
+      "no": {
+       "miles for one hour": "takes-the-other-rate",
+       "hours for the whole trip": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You have 10 dollars and want as many oranges as possible.",
+      "a": "oranges per dollar",
+      "no": {
+       "dollars per week": "may-be-guessing",
+       "oranges per bag": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a graph the line goes through (0, 0) and (4, 12). x is hours, y is miles.",
+      "a": "3 miles",
+      "no": {
+       "1/3 mile": "takes-the-other-rate",
+       "8 miles": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "x: 2, 5, 9 hours\ny: 30, 75, 135 dollars",
+      "a": "15 dollars",
+      "no": {
+       "28 dollars": "subtracts-instead",
+       "45 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A trip of 200 miles took 4 hours.",
+      "a": "The mean speed was 50 miles per hour.",
+      "no": {
+       "The car went 50 at every moment.": "takes-a-mean-for-every-moment",
+       "After 1 hour the car had gone 50 miles.": "takes-a-mean-for-every-moment"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 6 pens cost 9 dollars\nLine 2: 6 ÷ 9 = 0.67\nLine 3: one pen costs 0.67 dollars",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "nowhere": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "2 dollars per pound, half a pound per dollar",
+      "no": {
+       "2 dollars per pound, 2 pounds per dollar": "takes-the-other-rate",
+       "2 dollars per pound, 20 pounds per dollar": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A machine fills 3/4 of a tank in 1/2 hour.",
+      "a": "1 1/2 tanks",
+      "no": {
+       "3/8 of a tank": "multiplies-instead-of-dividing",
+       "1 1/4 tanks": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two mixtures: 6 spoons of syrup in 4 cups of water, and 9 spoons in 5 cups.",
+      "a": "the one with 9 spoons",
+      "no": {
+       "the one with 6 spoons": "reads-the-comparison-backward",
+       "They are equally sweet.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Town A: 12,000 people on 4 square miles. Town B: 20,000 people on 10 square miles.",
+      "a": "in town A",
+      "no": {
+       "in town B": "compares-totals-only",
+       "It is the same in both.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ali types 40 words a minute for 6 minutes. Bea types 35 words a minute for 8 minutes.",
+      "a": "Bea",
+      "no": {
+       "Ali": "does-not-test-the-claim",
+       "Both type equally many.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Offer A: 5 cups for 4 dollars. Offer B: 4 cups for 3 dollars.",
+      "a": "in offer B",
+      "no": {
+       "in offer A": "compares-totals-only",
+       "It costs the same in both.": "adds-instead-of-scaling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-offers",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "orange juice",
+      "a": "4 cups for 3 dollars",
+      "b": "10 cups for 7 dollars",
+      "u": "cup",
+      "p": "0.75 and 0.70 dollars",
+      "q": "about 1.33 and 1.43 cups"
+     },
+     {
+      "x": "notebooks",
+      "a": "3 for 4.50 dollars",
+      "b": "8 for 13.60 dollars",
+      "u": "notebook",
+      "p": "1.50 and 1.70 dollars",
+      "q": "about 0.67 and 0.59 notebooks"
+     },
+     {
+      "x": "rice",
+      "a": "2 pounds for 3.20 dollars",
+      "b": "5 pounds for 7.50 dollars",
+      "u": "pound",
+      "p": "1.60 and 1.50 dollars",
+      "q": "0.625 and about 0.67 pounds"
+     },
+     {
+      "x": "ribbon",
+      "a": "6 yards for 4.20 dollars",
+      "b": "15 yards for 12 dollars",
+      "u": "yard",
+      "p": "0.70 and 0.80 dollars",
+      "q": "about 1.43 and 1.25 yards"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a calculator if you like",
+   "setup": "two made-up offers for {x}: A, {a}; B, {b}",
+   "ask": "guess which one is cheaper, before you write | find the price for one {u} in both ({p}) | now the other way: how much do you get for one dollar in both? ({q}) | do both ways choose the same offer? must they always? why? | which other reasons could make somebody take the dearer one? | write a third offer that lies exactly between A and B in its price for one {u}",
+   "watch": [
+    {
+     "see": "the two ways choose different offers",
+     "means": "in one of them the larger number was taken as better in both",
+     "next": "a low price is good, a large amount for one dollar is good"
+    },
+    {
+     "see": "the numbers have no units",
+     "means": "then nobody can say what they mean",
+     "next": "write “dollars for one ...” or “... for one dollar”"
+    },
+    {
+     "see": "the bigger pack is chosen without reckoning",
+     "means": "often right, not always",
+     "next": "look at both offers with numbers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing two fresh offers or speeds": "no form for ages 11 to 15; the list and the card have it",
+  "slope": "topic slope-concept"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/ratio-and-proportion/unit-rate/",
+  "https://im.kendallhunt.com/MS/teachers/1/3/6/preparation.html"
+ ],
+ "lines": {
+  "rate.i1": "What is the price of one pound?",
+  "rate.i1.why": "4.50 ÷ 3 = 1.50.",
+  "rate.i2": "How much do you get for one dollar?",
+  "rate.i2.why": "Now one dollar is the one: 3 ÷ 4.50.",
+  "rate.i3": "Which rate tells how far it goes on one gallon?",
+  "rate.i3.why": "240 ÷ 8 = 30.",
+  "rate.i4": "Where is one bottle cheaper?",
+  "rate.i4.why": "A: 90 cents. B: 85 cents.",
+  "rate.i5": "Where is one pound cheaper?",
+  "rate.i5.why": "A: 1.50 dollars. B: 1.60 dollars. A larger pack is not always cheaper.",
+  "rate.i6": "Who runs faster?",
+  "rate.i6.why": "Both need 1.5 minutes for one lap.",
+  "rate.i7": "Who is faster?",
+  "rate.i7.why": "Less time for the same lap is faster.",
+  "rate.i8": "Which one runs faster?",
+  "rate.i8.why": "A gives 4 liters a minute, B gives 5.",
+  "rate.i9": "How far does it get in one hour at this pace?",
+  "rate.i9.why": "2.5 inches a minute, and one hour has 60 minutes.",
+  "rate.i10": "What is its speed in kilometers per hour?",
+  "rate.i10.why": "45 minutes are 3/4 of an hour: 90 ÷ 3/4.",
+  "rate.i11": "What is your speed over both hours?",
+  "rate.i11.why": "4 miles in 2 hours.",
+  "rate.i12": "What is your mean speed?",
+  "rate.i12.why": "120 miles in 2 + 1 = 3 hours.",
+  "rate.i13": "How much is that for one person?",
+  "rate.i13.why": "300 ÷ 4 = 75.",
+  "rate.i14": "How much do 7 people need?",
+  "rate.i14.why": "7 × 75 = 525.",
+  "rate.i15": "How long does it need for 120 pages?",
+  "rate.i15.why": "15 pages a minute, and 120 ÷ 15 = 8.",
+  "rate.i16": "What does it cost?",
+  "rate.i16.why": "12 × 0.25 = 3.",
+  "rate.i17": "Which one is cheaper?",
+  "rate.i17.why": "B is 16 × 8 = 128 cents, that is 1.28 dollars per pound.",
+  "rate.i18": "What is missing?",
+  "rate.i18.why": "50 could be hours, miles or dollars. The unit says what one stands for.",
+  "rate.i19": "What did he find?",
+  "rate.i19.why": "The amount you divide by becomes the one.",
+  "rate.i20": "Which rate helps you at once?",
+  "rate.i20.why": "10 times the oranges for one dollar gives the answer.",
+  "rate.i21": "What is the way in one hour?",
+  "rate.i21.why": "12 ÷ 4 = 3. The line also goes through (1, 3).",
+  "rate.i22": "What is y for x = 1?",
+  "rate.i22.why": "Each row gives 15: 30 ÷ 2, 75 ÷ 5, 135 ÷ 9.",
+  "rate.i23": "What do you know for certain?",
+  "rate.i23.why": "It may have stopped and then gone faster.",
+  "rate.i24": "Where is the first mistake?",
+  "rate.i24.why": "0.67 is pens for one dollar. One pen costs 9 ÷ 6 = 1.50 dollars.",
+  "rate.i25": "Which statement can be true for the same apples?",
+  "rate.i25.why": "The two rates multiply to 1: 2 × 1/2.",
+  "rate.i26": "How much does it fill in one hour?",
+  "rate.i26.why": "Two half hours: 2 × 3/4.",
+  "rate.i27": "Which one is sweeter?",
+  "rate.i27.why": "1.5 spoons for one cup against 1.8.",
+  "rate.i28": "Where do people live closer together?",
+  "rate.i28.why": "A has 3,000 people on one square mile, B has 2,000.",
+  "rate.i29": "Who types more words?",
+  "rate.i29.why": "Ali types 6 × 40 = 240 words, and Bea types 8 × 35 = 280.",
+  "rate.i30": "In which offer is one cup cheaper?",
+  "rate.i30.why": "One cup costs 80 cents in offer A and 75 cents in offer B."
+ }
+}

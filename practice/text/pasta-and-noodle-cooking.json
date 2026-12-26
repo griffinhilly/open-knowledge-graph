@@ -25,6 +25,10 @@
   "more-heat-is-hotter": {
    "means": "A wilder boil looks hotter.",
    "next": "Boiling water stays at one heat, and more fire makes more steam."
+  },
+  "mixes-up-the-three-jobs": {
+   "means": "You may know that it helps, but not what it helps with.",
+   "next": "Ask what would go wrong without it: a clump, a bare noodle or a soft one?"
   }
  },
  "tasks": {

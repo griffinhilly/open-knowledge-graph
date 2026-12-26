@@ -29,6 +29,18 @@
   "overlooks-its-own-subject": {
    "means": "The opening has a subject of its own. You may think each part without a full verb dangles.",
    "next": "Look inside the opening. Is somebody or something named that does or is it?"
+  },
+  "calls-new-facts-dangling": {
+   "means": "It no longer dangles. You may have felt that something else is wrong.",
+   "next": "Compare who did what before with who does it now."
+  },
+  "overlooks-a-set-phrase": {
+   "means": "You may be looking for a doer. This set phrase belongs to the whole sentence and needs none.",
+   "next": "Leave the phrase out. Does the rest still say the same?"
+  },
+  "ties-it-to-the-main-subject": {
+   "means": "The opening has a subject of its own. You may have tied it to the main subject.",
+   "next": "Look inside the opening. Is somebody or something named that does or is it?"
   }
  },
  "tasks": {

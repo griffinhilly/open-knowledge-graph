@@ -1,0 +1,743 @@
+{
+ "topic": "hard-edges-soft-edges-control",
+ "learner": "self",
+ "understand": {
+  "width": "an edge is hard when the change happens at once, soft when it takes some space; you can measure that space",
+  "cause": "hard: one thing in front of another, a corner, a cast shadow close to the thing; soft: a round form that turns away, a cast shadow far from the thing, a blur",
+  "make": "hard: draw up to a paper mask, press a sharp point, cut a light edge with an eraser; soft: let strokes thin out, blend, layer lightly",
+  "paint": "in paint a soft edge is made while both sides are wet; on a dry layer the edge stays hard unless thin or broken layers soften it",
+  "guide": "hard edges beside soft ones draw attention; all alike give no signal",
+  "contrast": "hard or soft is one thing, how dark and light the two sides are is another"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "says from the cause of an edge whether it is hard or soft"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "reads the width of an edge, finds the wrong step and the case that breaks a rule"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes one edge hard and one soft and measures them"
+  },
+  "direct": {
+   "claim": "transfer",
+   "does": "tests with a viewer whether the edges lead the eye"
+  }
+ },
+ "errors": {
+  "hardens-a-turning-form": {
+   "looks": "calls a slowly turning form hard",
+   "suggests": "may think of the outline of the thing",
+   "next": "ask: does the surface bend slowly there, or stop?"
+  },
+  "softens-a-real-border": {
+   "looks": "calls a real border soft",
+   "suggests": "may think that all shadows and far things are soft",
+   "next": "ask: does one thing stop there and another begin?"
+  },
+  "mixes-width-and-contrast": {
+   "looks": "mixes up how wide the change is with how dark it is",
+   "suggests": "both make an edge show",
+   "next": "ask two questions: how far is it from one gray to the other? how different are they?"
+  },
+  "wrong-tool": {
+   "looks": "chooses a step that does the opposite",
+   "suggests": "may know the tool but not what it does to an edge",
+   "next": "try the step on scrap paper and measure"
+  },
+  "makes-a-rule-too-strong": {
+   "looks": "turns a tip into a law",
+   "suggests": "the tip is right in many pictures",
+   "next": "look for one case in which it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hard-or-soft-by-cause",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "h": "hard: a sudden change",
+     "s": "soft: a slow change"
+    },
+    "items": [
+     {
+      "t": "the corner of a cardboard box, lamp from one side",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the shadow of a cup, right where the cup touches the table",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "white paper cut with scissors, lying on black paper",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a roof against a clear evening sky",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the rim of a coin on a dark cloth",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "pencil shading along a strip of paper that you then lift away",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a stripe of wet paint on dry paper",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a fold pressed flat with a fingernail, light from the side",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the edge of a book that covers part of an apple",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a light line cut into gray with the corner of an eraser",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "the shadow of a windowsill on the wall right below it",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "tape pulled off a painted wall",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the letters on a street sign",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the ink outline of a comic figure",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a black stripe woven into a white towel",
+      "g": "h",
+      "e": {
+       "s": "softens-a-real-border"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "the side of a ball that turns away from the lamp",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the shadow of a tall tree, up where its top falls on the ground",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "blue paint touched into wet blue-gray paper",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the rounded shoulder of a clay jug",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a gray patch whose strokes get lighter and lighter until they stop",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the background of a photo that is out of focus",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "morning fog in front of a wood",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "light and dark rubbed into one another with a paper stump",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the hollow of a pillow",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "the evening sky between orange and blue",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the glow around a street lamp in the rain",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "the shadow of your hand, held high above the table",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "light turning into shade on the round sleeve of a thick sweater",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "two wet paints brushed together on a plate",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a fast bicycle wheel in a photo, spokes smeared",
+      "g": "s",
+      "e": {
+       "h": "hardens-a-turning-form"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-wide-is-the-change",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "width",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Edge A goes from gray 2 to gray 8 within 1 mm. Edge B goes from gray 2 to gray 8 within 20 mm.",
+      "a": "how fast the gray changes",
+      "no": {
+       "how dark the dark side is": "mixes-width-and-contrast",
+       "how light the light side is": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Edge C: from 4 to 5 within 1 mm. Edge D: from 0 to 10 within 30 mm.",
+      "a": "C, though its contrast is small",
+      "no": {
+       "D, because its contrast is big": "mixes-width-and-contrast",
+       "neither, they are alike": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You draw a ball. Its shaded side ends in a thick dark line. It looks like a flat plate.",
+      "a": "Let the gray fade toward the light.",
+      "no": {
+       "Make the dark line still thicker.": "wrong-tool",
+       "Draw a second line inside the first.": "wrong-tool"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plan for a box: 1 light lines. 2 shade two sides in different grays. 3 blend across the corner between them.",
+      "a": "step 3",
+      "no": {
+       "step 1": "wrong-tool",
+       "step 2": "wrong-tool"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want a hard edge of gray without a line. You have pencil and scrap paper.",
+      "a": "Lay the scrap down and shade over its rim.",
+      "no": {
+       "Shade first and then rub the rim with a finger.": "wrong-tool",
+       "Press harder in the middle of the gray.": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You want acrylic paint to blend softly from red to yellow. The red is dry.",
+      "a": "Dry paint no longer mixes.",
+      "no": {
+       "Red and yellow never mix.": "makes-a-rule-too-strong",
+       "Dry paint makes edges softer.": "wrong-tool"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Shadows always have soft edges.”",
+      "a": "the shadow of a mug beside the mug",
+      "no": {
+       "the shadow of a high branch on the ground": "softens-a-real-border",
+       "the shaded side of a balloon": "softens-a-real-border"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Far things always have soft edges.”",
+      "a": "a mountain ridge on a clear day",
+      "no": {
+       "a hill in thick fog": "softens-a-real-border",
+       "an island in rain": "softens-a-real-border"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pencil stands on a table in lamp light. You follow its shadow from the foot to the tip.",
+      "a": "It gets softer toward the tip.",
+      "no": {
+       "It gets harder toward the tip.": "softens-a-real-border",
+       "It stays the same all the way.": "hardens-a-turning-form"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All edges in a poster are hard. One soft cloud lies in the corner.",
+      "a": "the cloud",
+      "no": {
+       "a hard edge in the middle": "makes-a-rule-too-strong",
+       "nothing, soft never does": "makes-a-rule-too-strong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A drawing has only soft edges. The maker wants viewers to find the lighthouse.",
+      "a": "one crisp edge at the lighthouse",
+      "no": {
+       "softer edges everywhere": "wrong-tool",
+       "crisp edges all over the sea and sky": "wrong-tool"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You shade with parallel strokes. You stop them all on the same line.",
+      "a": "hard",
+      "no": {
+       "soft": "wrong-tool",
+       "none at all": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You shade with strokes of different length that end in different places.",
+      "a": "soft",
+      "no": {
+       "hard": "wrong-tool",
+       "none at all": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A paper cone stands in light from the left.",
+      "a": "across its round side",
+      "no": {
+       "at the rim of its foot": "hardens-a-turning-form",
+       "at its outline before the wall": "hardens-a-turning-form"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Trial: the same ball is drawn twice. One has a 1 mm shadow edge, the other 25 mm. Four of five viewers call the second one rounder.",
+      "a": "Here a slow change looked rounder to most.",
+      "no": {
+       "Every viewer must see it that way.": "makes-a-rule-too-strong",
+       "The first ball was drawn with much less care.": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You blend an edge to make it soft. Now the dark side is paler than before.",
+      "a": "Put the dark back, away from the edge.",
+      "no": {
+       "Blend the dark side once more.": "wrong-tool",
+       "Draw a line where the edge was.": "wrong-tool"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A partner points at the first thing they notice in your sketch: the sharp fence, not the soft dog. You wanted the dog.",
+      "a": "soften the fence, sharpen the dog",
+      "no": {
+       "soften the dog still more and leave the fence": "wrong-tool",
+       "sharpen the fence still more": "wrong-tool"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You press a sharp pencil along a ruler, then blend one side of the line with your finger.",
+      "a": "hard on one side, soft on the other",
+      "no": {
+       "soft on both sides": "wrong-tool",
+       "hard on both sides": "wrong-tool"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An egg lies on a table. Three edges: egg against wall, light turning to shade on the egg, crisp shadow under it.",
+      "a": "light turning to shade",
+      "no": {
+       "egg against wall": "hardens-a-turning-form",
+       "shadow right under it": "hardens-a-turning-form"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You measure an edge at three places: 1 mm, 9 mm, 18 mm.",
+      "a": "It gets softer along its way.",
+      "no": {
+       "It gets darker along its way.": "mixes-width-and-contrast",
+       "It gets harder along its way.": "wrong-tool"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“A soft edge is one that I rubbed.”",
+      "a": "strokes that thin out",
+      "no": {
+       "an ink line along a ruler": "wrong-tool",
+       "a paper cut with scissors": "softens-a-real-border"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a photo of a runner the face is crisp and the trees are blurred.",
+      "a": "It made the crisp face stand out.",
+      "no": {
+       "It made the trees behind look nearer.": "makes-a-rule-too-strong",
+       "It made the face look darker.": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sheet 1 shows six squares with equally hard edges. Sheet 2 shows five soft squares and one hard one.",
+      "a": "on sheet 2",
+      "no": {
+       "on sheet 1": "makes-a-rule-too-strong",
+       "equally on both": "mixes-width-and-contrast"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want the rim of a cloud soft and the rim of a bird before it hard. You own a pencil and an eraser.",
+      "a": "cloud first, bird on top of it",
+      "no": {
+       "bird first, then rub the cloud": "wrong-tool",
+       "both at once with one rub": "wrong-tool"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-edges-one-ruler",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a box beside a ball",
+      "b": "hard at the corner of the box, soft on the ball"
+     },
+     {
+      "a": "a mug",
+      "b": "hard at its rim, soft on its round side"
+     },
+     {
+      "a": "a paper cone or a party hat made from paper",
+      "b": "hard at its foot, soft on its side"
+     }
+    ]
+   },
+   "materials": "pencil, paper, eraser, scrap paper with one straight side, ruler with millimeters",
+   "setup": "draw {a}, light from one side; plan: {b}",
+   "ask": "make the hard edge: lay the scrap along the border, shade over its rim, lift it away | make the soft edge: let your strokes get lighter and shorter, layer by layer | measure: how many millimeters does it take from the darkest to the lightest gray? hard: 1 or less; soft: 10 or more | write both numbers beside the drawing | cover the outline with strips of paper; can you still tell which thing is round? | make the soft edge twice as wide on a second drawing; compare: what does the form do?",
+   "watch": [
+    {
+     "see": "the soft edge measures 3 millimeters",
+     "means": "the strokes stop too close together",
+     "next": "add two light layers that reach farther"
+    },
+    {
+     "see": "the hard edge is gray on both sides",
+     "means": "the scrap slipped or the hand smudged",
+     "next": "clean the light side with the corner of the eraser"
+    },
+    {
+     "see": "the ball has a dark ring all round",
+     "means": "the outline is still there",
+     "next": "let it go where light turns to shade"
+    },
+    {
+     "see": "both numbers are as planned",
+     "means": "the edges now say round and flat",
+     "next": "try an egg that leans against a box"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "where-does-the-eye-land",
+   "can": "direct",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "three houses in a row"
+     },
+     {
+      "p": "five fish in a tank"
+     },
+     {
+      "p": "four kites over a field"
+     }
+    ]
+   },
+   "materials": "pencil, paper, eraser, two sheets of thin paper to trace on",
+   "setup": "draw it simply, all things about equally large: {p}",
+   "ask": "trace it twice, so that you have sheet A and sheet B | sheet A: give one thing hard edges and all others soft ones | sheet B: give every thing the same hard edges | decide before you test: which thing should a viewer find first on A? | show A for two seconds to a partner, then B; ask only: what did you see first? alone: turn the sheets over for an hour, then look for two seconds | ask as many people as you can and make a tally | say what your numbers show, and what they cannot show",
+   "watch": [
+    {
+     "see": "viewers find another thing first",
+     "means": "size, place or darkness may be stronger than the edge",
+     "next": "change only one of these and test again"
+    },
+    {
+     "see": "sheet B gives many different answers",
+     "means": "nothing stands out there",
+     "next": "compare how often people agree on A and on B"
+    },
+    {
+     "see": "you explained the drawing before the test",
+     "means": "then viewers follow your words",
+     "next": "show it first, talk later"
+    },
+    {
+     "see": "only two people were asked",
+     "means": "too few to be sure",
+     "next": "write “two of two”, not “everybody”"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "edges that vanish because both sides are the same gray": "lost-and-found-edges",
+  "where the eye goes first in a real picture": "differs by viewer and by content; card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sfumato",
+  "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra (from memory, please check: a cast shadow gets a softer rim the farther it falls)"
+ ],
+ "lines": {
+  "cause": "Look at the cause. Is this edge hard (a sudden change) or soft (a slow change)?",
+  "cause.h": "Something stops there, so the gray changes at once.",
+  "cause.s": "The change is spread over some space.",
+  "cause.w1": "The two sides face different ways and meet in one line.",
+  "cause.w2": "Close to the thing a cast shadow has a crisp rim.",
+  "cause.w3": "The white stops at the cut.",
+  "cause.w4": "The roof stops and the sky begins.",
+  "cause.w5": "Metal ends there, cloth begins.",
+  "cause.w6": "The strip kept one side clean, so the gray stops in a line.",
+  "cause.w7": "On dry paper the paint stays where the brush stopped.",
+  "cause.w8": "The paper changes its direction in one sharp line.",
+  "cause.w9": "The book hides the apple, and that border is sudden.",
+  "cause.w10": "A corner takes gray away along a narrow track.",
+  "cause.w11": "The wall is close to the sill, so the shadow keeps a crisp rim.",
+  "cause.w12": "The tape covered the wall up to a straight line.",
+  "cause.w13": "One color stops where the other begins.",
+  "cause.w14": "A pen line changes from white to black at once.",
+  "cause.w15": "The thread changes color from one row to the next.",
+  "cause.w16": "The surface bends slowly, so the light fades slowly.",
+  "cause.w17": "Far from the thing a cast shadow gets a blurred rim.",
+  "cause.w18": "On wet paper the color spreads.",
+  "cause.w19": "The jug bends slowly, with no corner.",
+  "cause.w20": "Strokes that thin out spread the change over a long way.",
+  "cause.w21": "Blur spreads every border.",
+  "cause.w22": "Fog gets thicker bit by bit.",
+  "cause.w23": "Rubbing mixes the two grays between them.",
+  "cause.w24": "The cloth sinks slowly and rises slowly.",
+  "cause.w25": "One color goes over into the other bit by bit.",
+  "cause.w26": "The light gets weaker step by step.",
+  "cause.w27": "The farther the hand is from the table, the more its shadow blurs.",
+  "cause.w28": "The sleeve is round, so it turns into shade slowly.",
+  "cause.w29": "Wet paints mix where they meet.",
+  "cause.w30": "The movement spreads each spoke over some space.",
+  "width.i1": "What differs?",
+  "width.i1.why": "Both go from 2 to 8. Only the width of the change differs.",
+  "width.i2": "Which one is the harder edge?",
+  "width.i2.why": "Hard means sudden. How different the two grays are is another question.",
+  "width.i3": "What would help most?",
+  "width.i3.why": "A round form shows by its slow change.",
+  "width.i4": "Which step spoils the corner?",
+  "width.i4.why": "Blending spreads the change. A corner needs a sudden one.",
+  "width.i5": "What do you do?",
+  "width.i5.why": "The scrap keeps one side clean, so the gray stops at once.",
+  "width.i6": "What is the trouble?",
+  "width.i6.why": "A soft edge in paint is made while both sides are wet, or in thin layers.",
+  "width.i7": "Which case breaks this rule?",
+  "width.i7.why": "Close to the thing a cast shadow is crisp.",
+  "width.i8": "Which case breaks this rule?",
+  "width.i8.why": "In clear air a far ridge can be cut out sharply.",
+  "width.i9": "How does the rim of the shadow change?",
+  "width.i9.why": "The tip is farther from the table, so its shadow is more blurred.",
+  "width.i10": "What may catch the eye, just because it differs?",
+  "width.i10.why": "The odd one out can draw attention, also when it is soft.",
+  "width.i11": "Which single change helps?",
+  "width.i11.why": "One hard edge among soft ones stands out.",
+  "width.i12": "Which edge do you get?",
+  "width.i12.why": "Strokes that stop together make a border, even without an outline.",
+  "width.i13": "Which edge do you get?",
+  "width.i13.why": "The strokes thin out little by little, so the change takes space.",
+  "width.i14": "Where does its shading change slowly?",
+  "width.i14.why": "The side of a cone bends around. Rim and outline are borders.",
+  "width.i15": "What does the trial show?",
+  "width.i15.why": "Four of five is most, not all, and the care was not tested.",
+  "width.i16": "What do you do next?",
+  "width.i16.why": "Blending carries gray over to the light side. Add it again where it is missing.",
+  "width.i17": "What do you try?",
+  "width.i17.why": "Hard beside soft draws the eye. Swap the two.",
+  "width.i18": "What do you have now?",
+  "width.i18.why": "Only the side you rubbed changes slowly.",
+  "width.i19": "Which one is soft?",
+  "width.i19.why": "The egg bends slowly. The other two are borders or close shadows.",
+  "width.i20": "What does the edge do?",
+  "width.i20.why": "The numbers tell how wide the change is, not how dark.",
+  "width.i21": "Which case shows that this is too narrow?",
+  "width.i21.why": "You can make a soft edge without any rubbing.",
+  "width.i22": "What did the blur of the trees do?",
+  "width.i22.why": "Hard beside soft draws the eye to the hard part.",
+  "width.i23": "On which sheet will viewers agree more on the first square they notice?",
+  "width.i23.why": "On sheet 1 nothing stands out. On sheet 2 one square differs.",
+  "width.i24": "Which order is easier?",
+  "width.i24.why": "Rubbing the cloud later would smear the bird."
+ }
+}

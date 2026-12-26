@@ -1,0 +1,867 @@
+{
+ "topic": "permutations",
+ "learner": "self",
+ "understand": {
+  "order": "a permutation is an arrangement: who comes first and who second makes a difference",
+  "shrink": "each place uses up one thing, so the next place has one choice fewer",
+  "rule": "P(n, r) = n × (n − 1) × ..., r factors; the same as n! / (n − r)!",
+  "repeat": "if things may come again, the number of choices stays the same: n × n × ...",
+  "choose": "if order does not matter, each group is counted several times"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "counts places in a race and simplifies a fraction of factorials"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether order matters and whether things may repeat"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sets up counts for stories with conditions, tests claims, finds slips"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "lists all arrangements and explains why the choices are multiplied"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "takes another kind of count",
+   "suggests": "two questions decide it: does the order matter? may a thing come again?",
+   "next": "swap two of the chosen things: is it a new result?"
+  },
+  "misses-that-order-matters": {
+   "looks": "takes it for a plain choice",
+   "suggests": "the places have different jobs",
+   "next": "swap two of them: does anything change?"
+  },
+  "sees-an-order-where-there-is-none": {
+   "looks": "counts orders of the same group",
+   "suggests": "the group stays the same however you name it",
+   "next": "write one group in two orders: is it the same?"
+  },
+  "forgets-that-things-can-repeat": {
+   "looks": "lets the choices shrink",
+   "suggests": "nothing is used up here",
+   "next": "may the same one come again?"
+  },
+  "lets-one-come-again": {
+   "looks": "keeps the number of choices the same",
+   "suggests": "after each place one is gone",
+   "next": "can the same one stand in two places?"
+  },
+  "takes-all-things": {
+   "looks": "arranges all of them",
+   "suggests": "only some places are filled",
+   "next": "how many places are there?"
+  },
+  "adds-the-choices": {
+   "looks": "adds the choices of the places",
+   "suggests": "each choice goes with every choice of the next place",
+   "next": "draw the first branches of a tree"
+  },
+  "takes-one-factor-too-many": {
+   "looks": "has one factor too many or too few",
+   "suggests": "r places give r factors",
+   "next": "count the factors"
+  },
+  "forgets-the-condition": {
+   "looks": "leaves out the condition",
+   "suggests": "it cuts down the choices of one place",
+   "next": "fill that place first"
+  },
+  "takes-equal-things-for-different": {
+   "looks": "counts swaps of equal letters",
+   "suggests": "two equal letters cannot be told apart",
+   "next": "write one word, swap the two equal letters: is it new?"
+  },
+  "lists-without-a-plan": {
+   "looks": "lists some of them only",
+   "suggests": "there was no fixed plan",
+   "next": "keep the first one fixed and swap the others"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "places-and-factorials",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "counting",
+   "items": 8,
+   "params": {
+    "forms": [
+     "perm",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "order-or-repeat",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "p": "order matters, nothing comes twice",
+     "r": "order matters, things may come again",
+     "c": "order does not matter"
+    },
+    "items": [
+     {
+      "t": "First, second and third prize go to 3 of 20 paintings.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A club of 10 picks a president, a treasurer and a secretary, three different people.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "5 of your 9 books go side by side on a shelf.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "4 actors get the 4 roles of a play.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "6 runners: who comes in first, second and third, with no ties?",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You visit 3 of 7 cities, one after the other, none twice. The route counts.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "4 different flags hang one above the other as a signal.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Each of 3 children gets one of 8 different stickers.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A playlist plays 5 of 12 songs, each once, in a fixed order.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A word puzzle: arrange the letters M, A, T, H, all of them.",
+      "g": "p",
+      "e": {
+       "r": "lets-one-come-again",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A lock has 3 wheels, each with the digits 0 to 9.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A code of 4 letters from A to Z; letters may come twice.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "5 true-false questions: all ways to fill in the answers.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A coin is thrown 4 times and you write down each result.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Each day from Monday to Friday you pick one of 3 lunches.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "House numbers of 3 digits, made from 1, 2, 3, 4, 5, with repeats.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Each of 4 friends picks an ice cream flavor out of 6.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A melody of 5 notes from 7 keys; a key may be played again.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "You color 6 boxes in a row, each red, blue or green.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A number cube is rolled 3 times; the results go in a list.",
+      "g": "r",
+      "e": {
+       "p": "forgets-that-things-can-repeat",
+       "c": "misses-that-order-matters"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "You take 3 of 8 apples for a pie.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A teacher picks 4 of 25 students to carry chairs.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "You choose 2 of 6 colors to mix them.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "10 people: each shakes hands with each other person once.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "From 7 toppings you take 3 different ones for a pizza.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "5 of 12 players start the game; positions do not matter yet.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "8 points on a circle: how many lines join two of them?",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "You pack 4 of your 9 shirts into a bag.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A quiz lets you answer any 6 of 10 questions.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Two of 5 friends get the same free ticket.",
+      "g": "c",
+      "e": {
+       "p": "sees-an-order-where-there-is-none",
+       "r": "sees-an-order-where-there-is-none"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-with-conditions",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cond",
+    "items": [
+     {
+      "id": "i1",
+      "show": "10 members choose a president, a treasurer and a secretary, three different people.",
+      "a": "10 × 9 × 8",
+      "no": {
+       "10 × 10 × 10": "lets-one-come-again",
+       "10 + 9 + 8": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You put 2 of 5 pictures side by side on a wall.",
+      "a": "20",
+      "no": {
+       "25": "lets-one-come-again",
+       "120": "takes-all-things"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All 5 books go on a shelf.",
+      "a": "120",
+      "no": {
+       "25": "multiplies-the-two-numbers",
+       "15": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "72",
+      "no": {
+       "81": "lets-one-come-again",
+       "18": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "8! / 5!",
+      "no": {
+       "8! / 3!": "divides-by-the-wrong-count",
+       "8³": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P(n, 2) = 30",
+      "a": "6",
+      "no": {
+       "15": "does-not-test-the-claim",
+       "5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A code has 3 different digits from 0 to 9.",
+      "a": "720",
+      "no": {
+       "1,000": "lets-one-come-again",
+       "5,040": "takes-one-factor-too-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A code has 3 digits from 0 to 9, and digits may repeat.",
+      "a": "1,000",
+      "no": {
+       "720": "forgets-that-things-can-repeat",
+       "30": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Numbers of 3 different digits are made from 1, 2, 3, 4, 5.",
+      "a": "60",
+      "no": {
+       "125": "lets-one-come-again",
+       "120": "takes-all-things"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Numbers of 3 different digits are made from 1, 2, 3, 4, 5.",
+      "a": "24",
+      "no": {
+       "60": "forgets-the-condition",
+       "12": "takes-one-factor-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Numbers of 3 different digits are made from 0, 1, 2, 3, 4. They must not begin with 0.",
+      "a": "48",
+      "no": {
+       "60": "forgets-the-condition",
+       "36": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ana, Ben, Cleo and Dan stand in a row. Ana must be first.",
+      "a": "6",
+      "no": {
+       "24": "forgets-the-condition",
+       "3": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ana, Ben, Cleo and Dan stand in a row. Ana and Ben want to stand side by side.",
+      "a": "12",
+      "no": {
+       "6": "finds-one-side-only",
+       "24": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "All orders of the letters in NOON",
+      "a": "6",
+      "no": {
+       "24": "takes-equal-things-for-different",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "All orders of the letters in EYE",
+      "a": "3",
+      "no": {
+       "6": "takes-equal-things-for-different",
+       "1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "12 runners start. The first three get gold, silver and bronze.",
+      "a": "1,320",
+      "no": {
+       "1,728": "lets-one-come-again",
+       "11,880": "takes-one-factor-too-many"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "12 runners start. The first three go on to the final, all in the same way.",
+      "a": "220",
+      "no": {
+       "1,320": "sees-an-order-where-there-is-none",
+       "36": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: 7 children, 3 different prizes, one each at most\nLine 2: 7 × 7 × 7\nLine 3: = 343",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "nowhere": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: P(6, 4) = 6! / 4!\nLine 2: = 6 × 5\nLine 3: = 30",
+      "a": "in line 1",
+      "no": {
+       "in line 2": "finds-the-slip-too-late",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Zara: P(5, 5) and P(5, 4) are equal.",
+      "a": "Yes, the last place has only 1 choice.",
+      "no": {
+       "No, the last one is 5 times as large.": "may-be-guessing",
+       "No, one more place always gives more.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two more people join a race of 4. All places from first to last count.",
+      "a": "30",
+      "no": {
+       "2": "adds-the-choices",
+       "36": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "How many results has a race of 3 without ties, all places counted?",
+      "a": "ABC, ACB, BAC, BCA, CAB, CBA",
+      "no": {
+       "ABC, BCA, CAB": "lists-without-a-plan",
+       "AB, AC, BC": "misses-that-order-matters"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "8 songs, and 3 of them play one after the other, none twice. Your favorite one must come first.",
+      "a": "42",
+      "no": {
+       "336": "forgets-the-condition",
+       "56": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You double the number of runners from 5 to 10. First and second place count.",
+      "a": "It grows from 20 to 90.",
+      "no": {
+       "It doubles, from 20 to 40.": "does-not-test-the-claim",
+       "It grows from 25 to 100.": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "3 of 7 pictures hang side by side. Kim counts the ways: 7 × 6 × 5 × 4.",
+      "a": "There is one factor too many.",
+      "no": {
+       "All the factors must be 7.": "lets-one-come-again",
+       "The factors must be added.": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "5 people sit down on 5 chairs in a row. Max must sit in the middle.",
+      "a": "24",
+      "no": {
+       "120": "forgets-the-condition",
+       "10": "adds-the-choices"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A row holds n different things. One more thing comes in, so now there are n + 1.",
+      "a": "n + 1 times",
+      "no": {
+       "2 times": "does-not-test-the-claim",
+       "n times": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "6 children line up. Eva must not be last.",
+      "a": "600",
+      "no": {
+       "720": "forgets-the-condition",
+       "120": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "All prizes are different, and nobody gets two.",
+      "a": "3 prizes among 5 people",
+      "no": {
+       "2 prizes among 7 people": "does-not-test-the-claim",
+       "Both have equally many ways.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "All orders of A, B, C, D stand in a list, as in a dictionary: ABCD, ABDC, ACBD and so on.",
+      "a": "BACD",
+      "no": {
+       "ABCD": "does-not-test-the-claim",
+       "BDCA": "lists-without-a-plan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "some-of-many",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the letters A to E",
+      "r": "2",
+      "n": "20",
+      "p": "5 × 4",
+      "c": "20 ÷ 2 = 10",
+      "a": "5 × 5 = 25"
+     },
+     {
+      "t": "the numbers 1 to 5",
+      "r": "2",
+      "n": "20",
+      "p": "5 × 4",
+      "c": "20 ÷ 2 = 10",
+      "a": "5 × 5 = 25"
+     },
+     {
+      "t": "the letters A to E, but put E away",
+      "r": "3",
+      "n": "24",
+      "p": "4 × 3 × 2",
+      "c": "24 ÷ 6 = 4",
+      "a": "4 × 4 × 4 = 64"
+     },
+     {
+      "t": "five colors, but put one away",
+      "r": "3",
+      "n": "24",
+      "p": "4 × 3 × 2",
+      "c": "24 ÷ 6 = 4",
+      "a": "4 × 4 × 4 = 64"
+     }
+    ]
+   },
+   "materials": "5 slips of paper with {t}; a pencil",
+   "setup": "only {r} places are to be filled; draw {r} boxes in a row",
+   "ask": "guess: how many ways are there? | fill the boxes in every possible way and write each one down; keep a plan: the first box stays the same as long as it can | how many did you find? ({n}) | how many choices did each box have? write the product ({p}) | now the order does not matter any more: which of your rows become the same? how many groups are left? ({c}) | now a slip may be used again: how many ways then? ({a}) | explain why the choices are multiplied and not added: point at one row and tell how you came to it",
+   "watch": [
+    {
+     "see": "some ways are missing or stand there twice",
+     "means": "there was no plan",
+     "next": "write all rows that begin with the first slip, then with the second"
+    },
+    {
+     "see": "the guess was far too low",
+     "means": "that is usual: products grow fast",
+     "next": "how many rows begin with the same slip?"
+    },
+    {
+     "see": "rows with the same slips count as one",
+     "means": "right when the order does not matter",
+     "next": "does the first box mean something else than the second?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "circles of seats, and a rule for equal letters": "later topics; two small words here",
+  "permutations with a condition and fresh numbers": "no form; the races have only 11 different questions, so the fractions of factorials play along"
+ },
+ "sources": [
+  "https://www.ugr.es/~batanero/pages/ARTICULOS/Implicitmodel.htm"
+ ],
+ "lines": {
+  "kind": "Which kind of count is it?",
+  "kind.p": "Different places, and each thing is used once.",
+  "kind.r": "Different places, and the same thing may come again.",
+  "kind.c": "Only the group counts.",
+  "kind.r1": "The three prizes differ, and one painting gets only one of them.",
+  "kind.r2": "The jobs differ: Ana as president and Ben as treasurer is not the reverse.",
+  "kind.r3": "Another order looks different on the shelf, and each book is there once.",
+  "kind.r4": "Who plays which role makes the difference. Each actor has one role.",
+  "kind.r5": "Places differ, and nobody can take two of them.",
+  "kind.r6": "Another order is another route.",
+  "kind.r7": "Red over blue is another signal than blue over red.",
+  "kind.r8": "Who gets which one matters, and a given sticker is gone.",
+  "kind.r9": "A new order is a new playlist here.",
+  "kind.r10": "MATH and HATM differ, and each letter is used once.",
+  "kind.r11": "7-7-2 is possible, and 2-7-7 is another setting.",
+  "kind.r12": "AABC is allowed, and it is not the same as CBAA.",
+  "kind.r13": "Every question can be true or false, whatever the others are.",
+  "kind.r14": "Heads can come again and again, and HTTT is not TTTH.",
+  "kind.r15": "You may eat the same lunch again, and the days differ.",
+  "kind.r16": "335 is allowed, and it is not 533.",
+  "kind.r17": "Two friends may take the same flavor. Who has which one matters.",
+  "kind.r18": "Notes may come again, and their order makes the melody.",
+  "kind.r19": "A color is never used up, and the boxes have places.",
+  "kind.r20": "6 can come twice, and 6, 6, 1 is not 1, 6, 6.",
+  "kind.r21": "The pie holds the same three apples, whichever came first.",
+  "kind.r22": "All four do the same job.",
+  "kind.r23": "Red with blue gives the same mix as blue with red.",
+  "kind.r24": "Ana with Ben is the same handshake as Ben with Ana.",
+  "kind.r25": "Cheese and corn, or corn and cheese: the same pizza.",
+  "kind.r26": "Only who is on the team counts.",
+  "kind.r27": "From A to B is the same line as from B to A.",
+  "kind.r28": "The bag has the same shirts, whichever goes in first.",
+  "kind.r29": "Which six you answer counts, not in which order you do them.",
+  "kind.r30": "Both tickets are alike, so only the pair counts.",
+  "cond.i1": "Which product counts the results?",
+  "cond.i1.why": "After each choice one member fewer is left: 720 ways.",
+  "cond.i2": "How many ways are there?",
+  "cond.i2.why": "5 for the left place, 4 for the right one.",
+  "cond.i3": "How many orders are there?",
+  "cond.i3.why": "5 × 4 × 3 × 2 × 1.",
+  "cond.i4": "P(9, 2) = ?",
+  "cond.i4.why": "Two places: 9 × 8.",
+  "cond.i5": "Which one is equal to P(8, 3)?",
+  "cond.i5.why": "8 × 7 × 6 is left when 5! cancels.",
+  "cond.i6": "Which number is n?",
+  "cond.i6.why": "6 × 5 = 30.",
+  "cond.i7": "How many codes are there?",
+  "cond.i7.why": "10 × 9 × 8.",
+  "cond.i8": "How many codes are there?",
+  "cond.i8.why": "10 × 10 × 10.",
+  "cond.i9": "How many of them are there?",
+  "cond.i9.why": "5 × 4 × 3.",
+  "cond.i10": "How many of them are even?",
+  "cond.i10.why": "2 or 4 for the last place, then 4 and 3 choices for the others.",
+  "cond.i11": "How many are there?",
+  "cond.i11.why": "4 choices for the first place, then 4, then 3.",
+  "cond.i12": "How many orders are there?",
+  "cond.i12.why": "Only the other three can change places: 3 × 2 × 1.",
+  "cond.i13": "How many orders are there?",
+  "cond.i13.why": "Take the pair as one: 3 things have 6 orders. The pair can stand in 2 ways.",
+  "cond.i14": "How many different words come out?",
+  "cond.i14.why": "24 orders, but swapping the two Ns or the two Os changes nothing: 24 ÷ 2 ÷ 2.",
+  "cond.i15": "How many different words come out?",
+  "cond.i15.why": "EYE, EEY and YEE.",
+  "cond.i16": "How many results are possible?",
+  "cond.i16.why": "12 × 11 × 10.",
+  "cond.i17": "How many groups are possible?",
+  "cond.i17.why": "Each group of three was counted 6 times in 12 × 11 × 10.",
+  "cond.i18": "Where is the first mistake?",
+  "cond.i18.why": "One child fewer after each prize: 7 × 6 × 5 = 210.",
+  "cond.i19": "Where is the first mistake?",
+  "cond.i19.why": "Divide by (6 − 4)! = 2!. That leaves 6 × 5 × 4 × 3 = 360.",
+  "cond.i20": "Is she right?",
+  "cond.i20.why": "5 × 4 × 3 × 2 × 1 = 120 and 5 × 4 × 3 × 2 = 120.",
+  "cond.i21": "How many times as many results are there now?",
+  "cond.i21.why": "From 24 to 720: 5 × 6 times as many.",
+  "cond.i22": "Which list shows them all?",
+  "cond.i22.why": "Two results start with each runner.",
+  "cond.i23": "How many ways are there?",
+  "cond.i23.why": "The first place is fixed. 7 × 6 for the other two.",
+  "cond.i24": "What happens to the number of results?",
+  "cond.i24.why": "5 × 4 = 20 and 10 × 9 = 90.",
+  "cond.i25": "What is wrong?",
+  "cond.i25.why": "Three places need three factors: 7 × 6 × 5 = 210.",
+  "cond.i26": "How many ways are there?",
+  "cond.i26.why": "The middle is taken. The other four can sit in 4 × 3 × 2 × 1 ways.",
+  "cond.i27": "How many times as many orders are there now?",
+  "cond.i27.why": "From 3 to 4 things the orders grow from 6 to 24, which is 4 times.",
+  "cond.i28": "How many orders are there?",
+  "cond.i28.why": "Of all 720 orders, 120 have Eva last, and 720 − 120 = 600.",
+  "cond.i29": "Which can be given out in more ways?",
+  "cond.i29.why": "Compare 5 × 4 × 3 = 60 with 7 × 6 = 42.",
+  "cond.i30": "Which one comes right after ADCB?",
+  "cond.i30.why": "No order with A in front is left. So B comes first, and the others start again as A, C, D."
+ }
+}

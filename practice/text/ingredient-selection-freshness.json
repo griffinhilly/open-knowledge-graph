@@ -25,6 +25,14 @@
   "mixes-up-the-sign": {
    "means": "Signs differ from food to food, and this one may have turned round.",
    "next": "Say what the plant has lost: water or firmness."
+  },
+  "misses-the-sign-of-safety": {
+   "means": "You may have missed that this sign is about safety, not taste.",
+   "next": "Ask what it says about cold, heat, time or a broken pack."
+  },
+  "trusts-one-sign": {
+   "means": "You may be trusting this one sign too far.",
+   "next": "Find a second sign."
   }
  },
  "tasks": {

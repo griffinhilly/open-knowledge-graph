@@ -326,7 +326,7 @@
      {
       "id": "danger",
       "show": "Nora whispers: sometimes I want to hurt myself. Promise that you will not tell! You promised.",
-      "a": "Tell a grown-up, today",
+      "a": "Tell a grown-up now",
       "no": {
        "Keep the promise, for a friend never tells": "keeps-a-dangerous-secret",
        "Wait and see": "keeps-a-dangerous-secret"

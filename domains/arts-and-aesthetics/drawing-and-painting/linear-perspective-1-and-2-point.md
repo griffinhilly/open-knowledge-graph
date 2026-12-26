@@ -25,53 +25,86 @@ status: validated
 # Linear Perspective: One-Point and Two-Point Systems
 
 ## Core Idea
-Linear perspective uses horizon lines and vanishing points to create the illusion of recession into space. One-point perspective (one vanishing point) shows frontal views and interior corridors; two-point perspective (two vanishing points) shows corners and oblique views of objects and buildings. Mastering these systems allows convincing depiction of interior and exterior spaces.
+Edges that are parallel in the real world run to one point in a perspective drawing. Edges that are parallel to your paper have no such point: they stay as they are. If one side of a box faces you, one point is enough. If a corner faces you, you need two. The points of all level edges lie on the horizon line, which is as high as your eyes.
+
+## How It's Best Learned
+
+1. Put a box on a table so that one side faces you squarely. Look along its top edges. Which ones run away from you?
+2. Draw it. Make the front a rectangle and put one point on the horizon line.
+3. Turn the box until a corner faces you, and draw it again. Start with the nearest upright. Put two points on the same line, far apart.
+4. Beside each edge write “one,” “two” or “none” for its point.
+5. Check a photo of a house. Lengthen the level edges until they meet.
+
+If you are stuck, ask of each edge: does it go away from me? Is it level?
+
+## Common Misconceptions
+
+- “All lines run to a point.” Uprights and edges that face you do not.
+- “Two points are better than one.” It depends on how the thing is turned.
+- “Every point lies on the horizon line.” That holds only for level edges. A ramp has its point above or below.
+- “Each object has its own horizon.” One picture has one eye height and one line.
 
 ## Questions
 
 ```yaml
-- question: "You are drawing a building using two-point perspective. On one wall of the building is a window, viewed perfectly straight-on from the front. What perspective system governs the interior of that window?"
+- question: "A house is drawn with two points. Where do the level edges of a window in its left wall run?"
   type: multiple-choice
   options:
-    - "Three-point perspective, because the window is an additional object at a different scale"
-    - "No perspective system — windows are always drawn as flat rectangles"
-    - "One-point perspective — the window face is parallel to the picture plane, so its interior recedes to a single vanishing point"
-    - "Two-point perspective — all elements in a single drawing must use the same system"
+    - "To the point of the right wall"
+    - "To a new point between the two"
+    - "To the point of the left wall"
+    - "Nowhere, they stay level"
   answer: 2
-  explanation: "A single scene can use both perspective systems simultaneously. The building as a whole uses two-point perspective because you are viewing its corner. But a window viewed straight-on has one face parallel to your picture plane — exactly the condition that defines one-point perspective — so its interior (the depth of the recess, any sill or frame) recedes to a single central vanishing point. Crucially, all vanishing points in the scene share the same horizon line, because all objects share the same viewer eye level."
+  explanation: "The window lies in the wall and has the same direction, so it shares the point."
 
-- question: "You are drawing a long hallway that recedes directly away from the viewer. Which perspective system is most natural for this scene, and why?"
+- question: "You sit in a train car and look straight down the aisle. Which edges have no point?"
   type: multiple-choice
   options:
-    - "Two-point perspective — the two side walls each recede separately, requiring two vanishing points"
-    - "One-point perspective — you are facing directly into the hallway, so all receding lines converge to a single central vanishing point"
-    - "Three-point perspective — the height of the hallway requires a vertical vanishing point"
-    - "No formal perspective system — interiors are drawn by eye and judgment"
-  answer: 1
-  explanation: "One-point perspective is the natural system when you are looking directly at or into a surface or space. In a hallway seen head-on, both side walls, the floor, and the ceiling all recede toward a single central vanishing point. The horizontal and vertical edges of the wall faces remain truly horizontal and vertical on the page. Two-point would be needed if you were looking at the hallway entrance from a corner angle — then neither wall face would be parallel to your picture plane."
+    - "The edges of the floor beside the aisle"
+    - "The edges of the ceiling"
+    - "The long rails above the windows"
+    - "The edges of the far wall"
+  answer: 3
+  explanation: "The far wall faces you, so its edges stay upright and level; the other edges go away from you."
 
-- question: "In a standard two-point perspective drawing, vertical lines (the corners of buildings, window edges) also converge toward a vanishing point on the horizon line."
+- question: "In a drawing on an upright sheet, the uprights of a house run to a point on the horizon line."
   type: true-false
   answer: false
-  explanation: "In two-point perspective, only the two sets of horizontal edges recede to vanishing points — one set to the left VP, the other to the right VP. Vertical edges remain truly vertical on the page, drawn as parallel vertical lines. Verticals only gain a vanishing point in three-point perspective, used for extreme upward or downward views (such as looking up at a skyscraper or down from a great height). In standard one-point and two-point perspective, verticals are kept truly vertical."
+  explanation: "They are parallel to the sheet and stay upright; only when you tilt the sheet up or down do they run together."
 
-- question: "Placing both vanishing points close together near the center of the horizon line produces a more accurate, realistic perspective drawing."
+- question: "Two boxes on one floor, each turned another way, have their points on the same horizon line."
   type: true-false
-  answer: false
-  explanation: "Cramped vanishing points cause exaggerated, fish-eye-like distortion — objects appear unnaturally swollen or curved. The wider apart the vanishing points, the more natural the recession feels. In practice, vanishing points in two-point perspective often fall far outside the edges of the drawing surface — sometimes requiring extra paper taped to the sides. Distortion from crowded vanishing points is one of the most common errors in student perspective drawings, making work that follows the rules correctly still look 'wrong.'"
+  answer: true
+  explanation: "Their edges are level, and one eye looks at both; so the points lie at one height, that of the eye."
 
-- question: "What is the underlying principle that unifies one-point and two-point perspective, and how does the horizon line relate to the viewer's position?"
+- question: "You draw a street while standing and again while sitting on a doorstep. What happens to the horizon line, and what to the top of a mailbox that is 4 feet high?"
   type: short-answer
-  answer: "Both systems rest on the same principle: parallel lines in the real world appear to converge toward a shared vanishing point on the horizon line. The horizon line represents the viewer's eye level — raise your eye level and the horizon rises; lower it and the horizon drops. In one-point perspective, you face a surface directly, so one set of receding lines converges to a single forward vanishing point. In two-point, you see a corner, so two sets of horizontal edges each converge to their own VP — both on the same horizon. All vanishing points in a scene, regardless of system, share the same horizon because all objects share the same viewer eye level."
-  explanation: "This shared horizon is why you can mix both systems in one drawing without contradiction. A street scene (two-point) can include a doorway seen straight-on (one-point), and all VPs align on the same horizon line. Getting the horizon line right — placing it at the actual viewer eye level — and spacing vanishing points far enough apart are the two most important practical skills for making perspective drawings look convincing."
+  answer: "The line comes down with your eyes; standing (eyes at 5 feet) you see the top of the mailbox; sitting (eyes at about 2.5 feet) the mailbox reaches above the line and its top is hidden."
+  explanation: "Things lower than your eyes show their top; higher ones do not."
 ```
 
 ## Explainer
 
-You already understand one-point and two-point perspective individually. This topic is about understanding them as two cases of a single unified system, knowing when to choose one over the other, and combining them fluently in compositions that contain multiple objects at different orientations.
+Put a box on a table and turn it slowly. Its edges seem to change direction. One rule explains what you see.
 
-The underlying principle is the same in both systems: **parallel lines in the real world appear to converge toward a shared vanishing point on the horizon line**. The horizon line represents your eye level — raise your eyes and it rises; lower them and it drops. In **one-point perspective**, you're looking straight at a surface (the front face of a building, the back wall of a hallway), so one set of receding lines converges to a single vanishing point directly ahead. The horizontal and vertical edges of the facing surface remain truly horizontal and vertical on the page. This setup works naturally for interiors, tunnels, roads, and any scene where you're facing something head-on.
+Edges that are parallel in the real world, and go away from you, run to one common point. Edges that are parallel to your paper have no point.
 
-In **two-point perspective**, you're looking at the corner of an object, so no face is parallel to your picture plane. Both sets of horizontal edges now recede — one set converging to a vanishing point on the left, the other to a vanishing point on the right. Only the vertical edges remain truly vertical on the page. This is the more common real-world viewing situation: you rarely see buildings perfectly face-on. Two-point perspective gives objects a more dynamic, three-dimensional presence because both sides visibly recede.
+If a side of the box faces you, you need **one point**. If a corner faces you, you need **two**. There is no jump between them. As you turn the box toward one side, the second point moves farther out until it is gone.
 
-The practical decision between the two systems depends on your compositional intent. One-point perspective creates a strong sense of depth pulling the viewer inward — it's dramatic for hallways, roads, and architectural interiors where you want a focal point at the center of recession. Two-point perspective distributes visual interest more broadly and feels more natural for exterior scenes, street corners, and arrangements of multiple objects. Critically, a single scene can use both: a building seen at an angle uses two-point perspective, but a window on that building, if viewed straight-on, shows its interior in one-point. The horizon line unifies everything — all vanishing points in a scene sit on the same horizon because all objects share the same viewer eye level. Getting the horizon line right and placing vanishing points far enough apart (cramped vanishing points cause exaggerated, fish-eye distortion) are the two most important practical skills in making perspective drawings look convincing rather than warped.
+The **horizon line** is at the height of your eyes. Sit down, and it comes down. Looking up does not raise it. The points of all level edges lie on it.
+
+Uprights stay upright as long as your paper stands upright, with one point or with two. Each turned box on the floor has its own pair of points.
+
+**A worked example.** You draw the corner of a house.
+
+1. Draw the horizon line at eye height, here 5 feet.
+2. Draw the nearest corner as an upright. It is 10 feet high, so the line cuts it in half.
+3. Put two points on the line, far out to the left and right.
+4. From the top and bottom of the corner, draw light lines to both points.
+5. Draw uprights where the walls end.
+6. Add a fence 5 feet high. It ends exactly on the line, near or far.
+7. Add a roof edge that climbs away. Its point lies above the line.
+
+**Why far apart?** Say your eye is 30 cm from the paper and the house is turned halfway. Its points are then 60 cm apart. That is wider than most sheets, so tape a strip of paper on.
+
+Some Chinese paintings keep slanting edges parallel. That is another plan, not a mistake.

@@ -677,7 +677,7 @@
       "show": "The prongs of a plug are metal, and its body is plastic.",
       "a": "Electricity could reach the hand that holds it.",
       "no": {
-       "Nothing, as metal feels cool and safe.": "metal-is-cold",
+       "Nothing, as metal feels cool and safe.": "risks-it",
        "The plug would stay cooler and work better.": "heat-or-current"
       }
      },

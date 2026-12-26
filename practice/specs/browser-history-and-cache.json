@@ -57,6 +57,16 @@
    "looks": "mixes up copies of page parts and the list of addresses",
    "suggests": "both are made by visiting pages",
    "next": "ask: does it hold a picture or an address?"
+  },
+  "cookies-hold-everything": {
+   "looks": "gives the work of the cache to cookies",
+   "suggests": "may think that cookies store everything a site leaves behind",
+   "next": "say: the cache copies pictures, and cookies know who you are"
+  },
+  "overlooks-an-effect": {
+   "looks": "doubts an effect that clearing does have",
+   "suggests": "may think that clearing has no such effect",
+   "next": "say what each store holds: a list, copies or notes"
   }
  },
  "tasks": [
@@ -182,7 +192,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w12"
      },
@@ -191,7 +201,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w13"
      },
@@ -200,7 +210,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w14"
      },
@@ -209,7 +219,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w15"
      },
@@ -218,7 +228,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w16"
      },
@@ -227,7 +237,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w17"
      },
@@ -236,7 +246,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w18"
      },
@@ -245,7 +255,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w19"
      },
@@ -254,7 +264,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w20"
      },
@@ -263,7 +273,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w21"
      },
@@ -272,7 +282,7 @@
       "g": "c",
       "e": {
        "h": "copies-or-list",
-       "k": "cache-holds-the-sign-in"
+       "k": "cookies-hold-everything"
       },
       "w": "w22"
      },
@@ -407,7 +417,7 @@
       "t": "After the cache is emptied, the first visit to each page takes longer.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w2"
      },
@@ -415,7 +425,7 @@
       "t": "Without its cookie, a site shows itself in the wrong language again.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w3"
      },
@@ -423,7 +433,7 @@
       "t": "An empty history means fewer suggestions in the address bar.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w4"
      },
@@ -439,7 +449,7 @@
       "t": "Delete the list on the laptop, and it can vanish on the phone too.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w6"
      },
@@ -463,7 +473,7 @@
       "t": "Clearing cookies on the family computer may sign your sister out too.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w9"
      },
@@ -471,7 +481,7 @@
       "t": "A stale page may look right again once the cache is empty.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w10"
      },
@@ -479,7 +489,7 @@
       "t": "A cart without an account may be empty when the cookies are gone.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w11"
      },
@@ -599,7 +609,7 @@
       "t": "A page that you open again after clearing the history is on the list again.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w26"
      },
@@ -607,7 +617,7 @@
       "t": "With an empty cache, the next visit uses a little more mobile data.",
       "g": "y",
       "e": {
-       "n": "does-not-trust-the-limit"
+       "n": "overlooks-an-effect"
       },
       "w": "w27"
      },

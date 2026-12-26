@@ -25,6 +25,10 @@
   "takes-it-as-fiction": {
    "means": "It may only be hard to believe.",
    "next": "Ask whether the teller says that it happened."
+  },
+  "overlooks-the-old-source": {
+   "means": "You may have missed that the oldest source already has it.",
+   "next": "Ask which source is the oldest, and what it tells."
   }
  },
  "tasks": {

@@ -25,6 +25,10 @@
   "takes-on-a-trained-job": {
    "means": "You may not see yet what can go wrong.",
    "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "thinks-it-shows-from-afar": {
+   "means": "You may think that one can see this from a distance.",
+   "next": "Ask: what could be hidden here, and who can check it?"
   }
  },
  "tasks": {

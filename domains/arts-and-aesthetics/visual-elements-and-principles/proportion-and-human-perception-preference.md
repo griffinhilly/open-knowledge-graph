@@ -28,59 +28,84 @@ status: validated
 # Proportion and Perception: Universal and Cultural Preferences
 
 ## Core Idea
-Certain proportional relationships—like the golden ratio (1:1.618)—appear frequently in nature and are often perceived as aesthetically pleasing. However, proportion preferences are also culturally and historically influenced. Understanding both universal principles and cultural context helps designers and artists create visually satisfying compositions. Proportion affects not just aesthetics but also functionality and perception of balance.
+What a proportion is, you can measure. Who likes it, you must ask. Tests of likings have found no single best ratio. Habit counts: the paper, screens and rooms you grew up with look normal to you. Other places and times use other systems, and they work. So choose a proportion for its use, then test it with the people it is for.
 
 ## How It's Best Learned
-Measure proportions in natural objects and artworks from different cultures, comparing results and noting variations.
+1. Draw five rectangles of about the same area, from a square to one twice as long as wide.
+2. Ask five people, one at a time, “Which do you like best?” Say nothing else, and shuffle each time.
+3. Count the votes. Write “of the ... people I asked”.
+4. Test again with a row that begins at your longest shape. If the favorite moves, people may be picking the middle.
+5. Measure three things made in different places: a sheet, a screen and a book. What is each shape good for?
+
+If you are stuck, ask of any sentence: would I need a ruler, a list of votes or only my own taste?
 
 ## Common Misconceptions
-Believing the golden ratio is a universal rule that must always be used; ignoring cultural and historical proportion preferences.
+- “People like the golden ratio best.” Some tests find a liking for shapes near it, others do not. No test shows that everybody likes it best.
+- “The shape with the most votes is what most people like.” With five shapes, 30 percent can be the most, while 70 percent chose something else.
+- “What looks right to me is right.” Paper, screens and rooms differ from place to place.
+- “Taste cannot be studied.” You can count whether a thing is liked, and by whom.
 
 ## Questions
 
 ```yaml
-- question: "A Japanese architect designs a building using the traditional ken modular system, producing proportional harmonies that differ from the golden ratio. A Western critic argues the building is 'proportionally wrong' because it doesn't follow the golden ratio. Who has the stronger position, and why?"
+- question: "A builder in Japan plans rooms by floor mats, each about twice as long as wide. A critic says: “Wrong, it is not the golden ratio.” What is the best reply?"
   type: multiple-choice
   options:
-    - "The critic — the golden ratio is a universal mathematical law of aesthetic proportion that all effective design must follow"
-    - "The architect — the golden ratio is one proportional system among many; cultural and historical context significantly shapes what proportions feel harmonious"
-    - "The critic — Western proportional systems are more scientifically grounded because they are based on the Fibonacci sequence"
-    - "Neither — proportion is entirely subjective and no system has more validity than any other"
+    - "The critic is right: 1.618 is a law."
+    - "Mats are a system too; ask how the room works."
+    - "Nobody can say anything about proportions."
+    - "Two to one is almost golden, so it counts."
   answer: 1
-  explanation: "The golden ratio is a useful and widely applicable proportional system, but it is not a universal law. The Japanese ken system, medieval modular proportions, and other cultural systems have each produced aesthetically successful work for their audiences and contexts. Proportion preferences are shaped by cultural familiarity, historical convention, and context — not just evolutionary perceptual preferences. The critic's position confuses one powerful proportional system with the only legitimate one."
+  explanation: "A system is a plan for building, and there are many. Proportions can be measured and rooms can be tested in use. And 2 is not close to 1.618."
 
-- question: "Why might the golden ratio (1:1.618) appear aesthetically pleasing across many different cultures and historical periods?"
+- question: "In a test, the favorite was the middle one of five rectangles. The row is shifted, and now another middle one wins. What is the likeliest reason?"
   type: multiple-choice
   options:
-    - "It was disseminated globally through Greek and Roman colonialism, making it a learned rather than universal preference"
-    - "It is a religious prescription derived from ancient sacred geometry and spread through trade"
-    - "This proportion appears frequently in natural forms, and humans may process it more fluently due to repeated perceptual exposure, registering fluency as aesthetic pleasure"
-    - "Ancient Greek philosophers established it as the official standard of beauty, and subsequent artistic traditions inherited this rule"
-  answer: 2
-  explanation: "The neuroaesthetics explanation for the golden ratio's appeal is grounded in perceptual fluency: proportions that appear repeatedly in nature (facial dimensions, spiral growth patterns, branching ratios) become familiar to human perceptual systems. Familiar proportions are processed more easily, and ease of processing registers as a mild positive experience. This explains both its cross-cultural appeal and why it isn't absolute — cultural context can create different fluencies for different proportional systems."
+    - "The first group had better eyes."
+    - "The golden ratio has changed."
+    - "Rectangles all look alike to people."
+    - "People often pick the middle of a row."
+  answer: 3
+  explanation: "The favorite moved with the row, so its place mattered and not its ratio alone. If all looked alike, no place would win."
 
-- question: "The golden ratio is a universal rule of proportion that all effective visual design and art must follow to achieve aesthetic success."
+- question: "If one shape gets more votes than any other, then more than half of the people chose it."
   type: true-false
   answer: false
-  explanation: "This is the core misconception the topic addresses. The golden ratio is a powerful starting point that aligns with natural proportional patterns and perceptual fluency, but it is not a prescriptive rule. Cultures throughout history have used different proportional systems (medieval whole-number ratios, Japanese modular systems, fashion proportions that shift by decade) and produced aesthetically successful work. Treating the golden ratio as a universal rule leads to mechanical application that ignores context, audience, and purpose."
+  explanation: "With four shapes, 30 of 100 votes can be the most. Then 70 people chose something else."
 
-- question: "Fashion silhouettes have shifted significantly across decades — elongated 1920s proportions, exaggerated 1980s shoulders, slim 2010s fits — suggesting that proportional preferences can be shaped by historical moment and cultural context rather than fixed biology."
+- question: "A result from one group of students does not yet tell what people in other places like."
   type: true-false
   answer: true
-  explanation: "Fashion is among the clearest evidence that proportion preferences are culturally and historically malleable. Each era's 'right' proportions felt natural and aesthetically correct to contemporaries, yet they differ dramatically. If proportional preference were purely biological and universal, fashion silhouettes wouldn't shift this dramatically. This doesn't refute the evolutionary account (some baseline preferences may be universal) but shows that cultural context significantly modifies and overrides those defaults."
+  explanation: "The result belongs to the people asked. Other ages and places have to be asked too."
 
-- question: "Explain the difference between 'universal' and 'culturally specific' accounts of proportional preference. Why does this distinction matter for a practicing designer?"
+- question: "Somebody writes: “A study proves that humans love the golden rectangle.” Write two questions you would ask about the study."
   type: short-answer
-  answer: "The universal account holds that certain proportional relationships — like the golden ratio — feel aesthetically pleasing because they appear frequently in nature and humans are biologically tuned to process them fluently. The culturally specific account holds that proportion preferences are learned through exposure to a particular tradition, context, or historical moment, and therefore vary across cultures and eras. Both accounts are partially correct: some preferences may be broadly shared due to biological perceptual fluency, while others are clearly shaped by cultural convention. For a designer, this matters because it means proportional systems are starting points for refinement, not rigid rules. Using the golden ratio without considering audience and context risks applying a Western default to contexts where different proportional expectations are operative — potentially producing a composition that feels foreign or wrong to its intended viewers."
-  explanation: "Knowing when to apply a proportional system and when to depart from it requires understanding both its universal appeal and its cultural specificity. The best designers use proportional systems fluently enough to know when breaking them creates productive tension versus when it simply produces disharmony."
+  answer: "For example: Who was asked, and how many? Which other shapes could they choose? Were all shapes equally large? Were they told what the study hoped for?"
+  explanation: "Each question looks for something else that could have made the result. Any question of this kind is a good one."
 ```
 
 ## Explainer
 
-From your earlier study of proportion and scale, you understand that relationships between the sizes of parts within a whole shape how we perceive that whole — whether it feels harmonious, awkward, elegant, or imposing. And from the golden ratio, you know that the specific proportion of approximately 1:1.618 appears frequently in nature, from spiral shells to the branching of trees. This topic asks the deeper question: *why* do certain proportions feel right, and how much of that feeling is hardwired biology versus learned culture?
+There are two questions about a shape, and they are different. What is its proportion? A ruler tells you. Who likes it? Only people can tell you.
 
-The case for **universal proportional preferences** is grounded in evolution and perceptual psychology. Humans are pattern-recognition machines, and proportions that appear repeatedly in the natural environment — the ratio of a face's width to its height, the spiraling arrangement of seeds in a sunflower — feel familiar and therefore comfortable. Studies in neuroaesthetics suggest that we process certain proportional relationships more fluently, and that fluency registers as pleasure. The golden ratio and related proportional systems (the rule of thirds, root rectangles) tap into this fluency, which is why they appear independently across cultures and centuries, from Greek temples to Japanese screen painting.
+Here is a worked example. Mia draws five rectangles, from 1 to 1 up to 1 to 2. All have the same area. Then 40 people choose the one they like best.
 
-But proportion is not a formula with one correct answer. **Cultural and historical context** shapes proportional preferences profoundly. Medieval manuscript illuminations used proportional systems based on simple whole-number ratios (1:2, 2:3) that differ from Renaissance ideals. Japanese architecture employs the *ken* modular system, which creates proportional harmonies distinct from European classical orders. Fashion proportions shift dramatically by decade — the elongated silhouettes of 1920s design versus the exaggerated shoulders of the 1980s each felt "right" in their moment. Even within a single culture, context matters: a movie poster and a business card have different proportional expectations despite serving the same audience.
+The votes are 6, 9, 14, 7 and 4. The third shape, 1 to 1.5, leads with 14 of 40, which is 35 percent. But 26 of 40 chose something else. So Mia cannot write “most people”.
 
-The practical takeaway for design and art is to treat proportional systems as **starting points for refinement, not rigid prescriptions**. The golden ratio, the rule of thirds, and modular grids give you proportional relationships that are likely to feel harmonious to most viewers. But effective design also requires sensitivity to context, audience, and intent — sometimes deliberately violating expected proportions creates the tension or surprise that makes a composition memorable. The skill is knowing the conventions well enough to use them fluently and break them purposefully.
+Next she shows a new row, from 1 to 1.5 up to 1 to 2.5. Now 1 to 2 leads. It is again the middle one. So the place in the row matters.
+
+Her report says that 40 people of her school saw two rows. The middle shape was chosen most often. She found no best ratio.
+
+Scientists have had the same trouble. In the 1870s, Fechner found a liking for shapes near 1 to 1.6. Since then, some careful tests have found such a liking, and others have not. That is weak evidence and no law.
+
+Habit counts too. In the United States, a sheet of paper is 8.5 by 11 inches. In most other countries it is A4, which is narrower and longer. Each looks normal to those who use it.
+
+In many Japanese houses, a floor mat about twice as long as wide is a unit for rooms.
+
+Use comes before liking. A door must let people through. That includes people who are tall or who use a wheelchair.
+
+So measure, ask, and always write down who was asked.
+
+Be careful with words such as “best” or “everybody”. One person who chooses otherwise breaks a claim about everybody. A count tells what these people chose, on this day, from these shapes.
+
+Then choose your proportion for its job, and test it with the people it is for.

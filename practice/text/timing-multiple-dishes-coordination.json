@@ -1,0 +1,161 @@
+{
+ "title": "Getting dinner ready together",
+ "intro": "You are learning to fix the end time and count back, so that every dish is ready together.",
+ "errors": {
+  "starts-all-at-once": {
+   "means": "You may have thought that every dish has to be finished at the last moment.",
+   "next": "Ask yourself: does this dish wait well?"
+  },
+  "end-too-early": {
+   "means": "Starting early feels safe.",
+   "next": "Ask yourself: does this dish wait well?"
+  },
+  "two-in-one-place": {
+   "means": "A list does not show places, so two jobs may land in one.",
+   "next": "Draw a line for each burner, the oven and each person."
+  },
+  "counts-wrong": {
+   "means": "Sixty minutes make an hour, not a hundred.",
+   "next": "Jump to the full hour first."
+  },
+  "warm-wait": {
+   "means": "Food under a lid looks fine while it waits.",
+   "next": "Write the limit into the plan: 2 hours, or 1 hour if it is hotter than 90°F."
+  },
+  "wrong-hour": {
+   "means": "The hour changes in the middle.",
+   "next": "Jump to the full hour first."
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "Taking the smaller number from the larger is easier than crossing the hour.",
+   "next": "Go back to the full hour first, then further."
+  },
+  "goes-the-wrong-way": {
+   "means": "The word “minutes” may invite adding.",
+   "next": "Ask yourself: is the start before or after dinner?"
+  },
+  "cold-too-soon": {
+   "means": "Caution may have sent it into the cold.",
+   "next": "Ask yourself: is half an hour over the limit, and would the cold spoil it?"
+  }
+ },
+ "tasks": {
+  "does-it-wait": {
+   "title": "Does it wait?",
+   "about": "This checks that you can tell which dishes wait well and which do not."
+  },
+  "count-back": {
+   "title": "Count back",
+   "about": "This checks that you can count back from dinner to the start."
+  },
+  "two-hands-four-burners": {
+   "title": "Two hands, four burners",
+   "about": "This checks that you can find clashes, long chains and spare time in a plan."
+  },
+  "back-from-dinner": {
+   "title": "Back from dinner",
+   "materials": "Squared paper, where one square is five minutes, a pencil and colors",
+   "setup": "The meal:\n{meal}",
+   "say": "Draw one bar for each dish, ending at dinner.\nWrite the start of each.\nColor what a grown-up does at the stove, and what you do.\nCircle the busiest five minutes.\nCompare with this answer:\n{key}\nWhat could be done an hour earlier?",
+   "watch": [
+    {
+     "see": "If all bars begin on the left:",
+     "means": "You started everything at once.",
+     "next": "Push them to the right until they end together."
+    },
+    {
+     "see": "If you forgot the rest or the heating of the oven:",
+     "means": "They have minutes of their own.",
+     "next": "Add a pale bar."
+    },
+    {
+     "see": "If one moment has three jobs for one person:",
+     "means": "Something will burn.",
+     "next": "Move a job that waits well."
+    },
+    {
+     "see": "If your chart can be read from across the kitchen:",
+     "means": "You are the caller of the evening.",
+     "next": "Hang it up and call the times from the table."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "dinner at 6:30: baked chicken 45 min and 5 min of rest; rice 20 min and 5 min of rest; carrots 12 min; oven heats for 15 min": "Dinner at 6:30: baked chicken 45 min and 5 min of rest.\nRice 20 min and 5 min of rest.\nCarrots 12 min.\nOven heats for 15 min.",
+    "oven 5:25; chicken 5:40; rice 6:05; carrots 6:18": "Oven 5:25.\nChicken 5:40.\nRice 6:05.\nCarrots 6:18.",
+    "dinner at 7:15: lasagna 50 min and 10 min of rest; green salad 10 min; garlic bread 12 min in the same oven at the same heat; oven heats for 15 min": "Dinner at 7:15: lasagna 50 min and 10 min of rest.\nGreen salad 10 min.\nGarlic bread 12 min in the same oven at the same heat.\nOven heats for 15 min.",
+    "oven 6:00; lasagna 6:15; bread 7:03; salad 7:05": "Oven 6:00.\nLasagna 6:15.\nBread 7:03.\nSalad 7:05.",
+    "dinner at 1:00: dal 35 min; rice 20 min and 5 min of rest; flatbreads 12 min, one after the other; yogurt sauce 5 min, waits in the cold": "Dinner at 1:00: dal 35 min.\nRice 20 min and 5 min of rest.\nFlatbreads 12 min, one after the other.\nYogurt sauce 5 min, waits in the cold.",
+    "sauce early; dal 12:25; rice 12:35; flatbreads 12:48": "Sauce early.\nDal 12:25.\nRice 12:35.\nFlatbreads 12:48.",
+    "dinner at 5:45: pork roast 70 min and 15 min of rest; potatoes 40 min on the rack below; green beans 8 min; oven heats for 15 min": "Dinner at 5:45: pork roast 70 min and 15 min of rest.\nPotatoes 40 min on the rack below.\nGreen beans 8 min.\nOven heats for 15 min.",
+    "oven 4:05; roast 4:20; potatoes 5:05; beans 5:37": "Oven 4:05.\nRoast 4:20.\nPotatoes 5:05.\nBeans 5:37."
+   }
+  }
+ },
+ "lines": {
+  "wai": "It is ready 30 minutes before dinner; how does it take the wait? Tap one. Then tap the check mark.",
+  "wai.g": "It may even get better, or it only needs a lid.",
+  "wai.b": "Crisp turns soft, hot melts or sets, foam falls.",
+  "wai.c": "It holds milk, egg, cut fruit or meat and is served cold.",
+  "two.i1": "When does the rice start? Tap one. Then tap the check mark.",
+  "two.i1.why": "25 minutes before 6:30.",
+  "two.i2": "When does it go in? Tap one. Then tap the check mark.",
+  "two.i2.why": "80 + 15 = 95 minutes, that is 1 hour 35 before 7:00.",
+  "two.i3": "What is a good way? Tap one. Then tap the check mark.",
+  "two.i3.why": "An oven has one heat at a time; what can be eaten cold goes first.",
+  "two.i4": "What is ready much too early? Tap one. Then tap the check mark.",
+  "two.i4.why": "They are done at 5:08 and the potatoes at 6:00.",
+  "two.i5": "When do the beans start? Tap one. Then tap the check mark.",
+  "two.i5.why": "8 minutes before 6:00.",
+  "two.i6": "What is the trouble? Tap one. Then tap the check mark.",
+  "two.i6.why": "Spread the ends: sauce earlier, it waits; or a second cook.",
+  "two.i7": "What will happen? Tap one. Then tap the check mark.",
+  "two.i7.why": "Five spare minutes here and there keep the plan alive.",
+  "two.i8": "What do you do? Tap one. Then tap the check mark.",
+  "two.i8.why": "Safe meat comes first; rice under a lid stays hot for a while.",
+  "two.i9": "Where does it wait? Tap one. Then tap the check mark.",
+  "two.i9.why": "Six hours are far over the limit of 2 hours, or 1 hour if it is hotter than 90°F.",
+  "two.i10": "How does a grown-up do it? Tap one. Then tap the check mark.",
+  "two.i10.why": "Hot food has to stay at 140°F (60°C) or hotter.",
+  "two.i11": "Which one sets the length of the evening? Tap one. Then tap the check mark.",
+  "two.i11.why": "They overlap; the longest one is the critical one.",
+  "two.i12": "How long now? Tap one. Then tap the check mark.",
+  "two.i12.why": "Without a second place nothing overlaps: 15 + 25 + 50.",
+  "two.i13": "What is the shortest time? Tap one. Then tap the check mark.",
+  "two.i13.why": "15 and 25 follow each other on one burner, 40 runs on the other.",
+  "two.i14": "Which number goes into the plan? Tap one. Then tap the check mark.",
+  "two.i14.why": "Your kitchen, your hands and your oven are what counts.",
+  "two.i15": "What does it cost? Tap one. Then tap the check mark.",
+  "two.i15.why": "Preheating has its own line in the plan.",
+  "two.i16": "Is that bad? Tap one. Then tap the check mark.",
+  "two.i16.why": "Jobs that wait well go early and clear the last ten minutes.",
+  "two.i17": "What about that? Tap one. Then tap the check mark.",
+  "two.i17.why": "Acid and salt draw water out of leaves; dress them at the end.",
+  "two.i18": "What was the mistake? Tap one. Then tap the check mark.",
+  "two.i18.why": "Counting back would have put rice before the quick dishes.",
+  "two.i19": "What is missing for a helper? Tap one. Then tap the check mark.",
+  "two.i19.why": "Time, person and place make a plan that others can use.",
+  "two.i20": "What does the plan say? Tap one. Then tap the check mark.",
+  "two.i20.why": "Nobody leaves a pan that is on.",
+  "two.i21": "When does it start? Tap one. Then tap the check mark.",
+  "two.i21.why": "15 minutes back is 12:00, 30 more is 11:30.",
+  "two.i22": "For when is dinner best planned? Tap one. Then tap the check mark.",
+  "two.i22.why": "People arrive late and say hello; slack at the end costs nothing.",
+  "two.i23": "What is wrong with the plan? Tap one. Then tap the check mark.",
+  "two.i23.why": "In the refrigerator it takes about a day for each 4 to 5 pounds.",
+  "two.i24": "When does the oven go on? Tap one. Then tap the check mark.",
+  "two.i24.why": "50 + 10 + 15 = 75 minutes, and that is 1 hour 15 before 6:15.",
+  "two.i25": "What does the plan say? Tap one. Then tap the check mark.",
+  "two.i25.why": "The onions keep warm on a plate. The eggs get rubbery.",
+  "two.i26": "How far apart are they? Tap one. Then tap the check mark.",
+  "two.i26.why": "5 before and 5 after dinner make 10 minutes between them.",
+  "two.i27": "What is an honest message to the table? Tap one. Then tap the check mark.",
+  "two.i27.why": "5:50 and 25 minutes is 6:15.",
+  "two.i28": "Who takes which job? Tap one. Then tap the check mark.",
+  "two.i28.why": "Two people can do two jobs at once. Boiling water stays with the grown-up.",
+  "two.i29": "How long do all of them take? Tap one. Then tap the check mark.",
+  "two.i29.why": "4 × 12 = 48. With one place, the times add up.",
+  "two.i30": "Which one ends exactly at dinner? Tap one. Then tap the check mark.",
+  "two.i30.why": "What cannot wait gets the last minutes. What waits well gives you room."
+ }
+}

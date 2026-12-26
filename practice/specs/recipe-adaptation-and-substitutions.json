@@ -1,0 +1,852 @@
+{
+ "topic": "recipe-adaptation-and-substitutions",
+ "learner": "self",
+ "understand": {
+  "job": "ask first who is allergic, then what the thing does: bind, raise, wet, thicken or taste",
+  "free": "what only gives taste may be changed freely; what holds up or raises needs a real stand-in",
+  "swaps": "an egg that binds: 1 tablespoon ground flax in 3 of water; 1 cup buttermilk: 1 tablespoon lemon juice, milk up to 1 cup; 1 teaspoon baking powder: ¼ teaspoon baking soda and ⅝ teaspoon cream of tartar; 2 of flour thicken like 1 of cornstarch; dried herbs about a third",
+  "scale": "amounts are multiplied; time follows thickness, not the number of pieces",
+  "allergy": "nine common ones in the US: milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy, sesame; a trace can be enough; a severe reaction can start within minutes: swelling of face, tongue or throat, hard breathing, faint: tell a grown-up at once; epinephrine at once if it is there; then 911; no grown-up near: you call 911",
+  "one": "one change at a time"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells what a thing does in a recipe"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "chooses a swap that does the job and is safe for the guest"
+  },
+  "guest": {
+   "claim": "produce",
+   "does": "rewrites a recipe for a guest and checks the label"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "plans a change to a recipe as a test"
+  }
+ },
+ "errors": {
+  "job-not-seen": {
+   "looks": "swaps by name or looks",
+   "suggests": "the two things stand side by side in the shop",
+   "next": "ask: what does it do in this dish: bind, raise, wet, thicken, taste?"
+  },
+  "allergen-stays": {
+   "looks": "the swap still holds what the guest cannot have, or brings a new allergen",
+   "suggests": "the names hide it",
+   "next": "read the list and the word contains"
+  },
+  "takes-it-out": {
+   "looks": "leaves out something that holds the dish up",
+   "suggests": "it seems a small amount",
+   "next": "ask: what will fall apart without it?"
+  },
+  "counts-wrong": {
+   "looks": "slips in the amounts",
+   "suggests": "small spoons and parts of cups are mixed",
+   "next": "write one line for each thing"
+  },
+  "scale-is-not-all": {
+   "looks": "multiplies minutes or the pan along with the food",
+   "suggests": "everything else was multiplied",
+   "next": "ask: did the food get thicker, or only wider?"
+  },
+  "over-careful": {
+   "looks": "thinks no recipe may be changed",
+   "suggests": "baking has strict rules",
+   "next": "ask: is this one for taste only?"
+  },
+  "age-forgotten": {
+   "looks": "gives honey to a baby",
+   "suggests": "honey is natural and sweet",
+   "next": "ask: how old is the guest?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "its-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "b": "hold together",
+     "r": "make it rise",
+     "t": "thicken",
+     "f": "only give taste: free to change"
+    },
+    "items": [
+     {
+      "t": "one egg in lentil patties",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "egg on flour, so that breadcrumbs stick to it",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "mashed potato in a fish cake without egg",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "soaked ground flax in a bean burger",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "gluten in noodle dough",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "a mashed banana in pancakes made without egg",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "egg in a meat loaf",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "baking soda with buttermilk in pancakes",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "yeast in pizza dough",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "beaten egg whites in a sponge cake",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "baking powder in scones",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "sourdough starter in bread",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "butter beaten with sugar until it is pale and full of air",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "yeast in steamed buns",
+      "g": "r",
+      "e": {
+       "b": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "cornstarch in a stir-fry sauce",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "flour in gravy",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "okra in gumbo",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "ground cashews in a curry",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "egg yolks in a cooked custard",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "potato, mashed into a soup",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "chia seeds in a berry spread",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "cinnamon in oatmeal",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "parsley on top of potatoes",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "raisins in a cookie",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "lime in place of lemon on fish",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "smoked paprika on roasted corn",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "vanilla in pancakes",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "cumin in a pot of beans",
+      "g": "f",
+      "e": {
+       "b": "over-careful",
+       "r": "over-careful",
+       "t": "over-careful"
+      }
+     },
+     {
+      "t": "egg in a potato pancake",
+      "g": "b",
+      "e": {
+       "r": "job-not-seen",
+       "t": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     },
+     {
+      "t": "breadcrumbs stirred into a thin soup",
+      "g": "t",
+      "e": {
+       "b": "job-not-seen",
+       "r": "job-not-seen",
+       "f": "job-not-seen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap-shop",
+   "can": "swap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "swp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Muffins need 1 egg. A guest is allergic to egg.",
+      "a": "1 spoon of ground flax in 3 spoons of water",
+      "no": {
+       "1 spoon of mayonnaise in 3 spoons of water": "allergen-stays",
+       "nothing: one egg will not be missed": "takes-it-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A guest is allergic to milk. The recipe says butter.",
+      "a": "oil or a spread with no milk in its list",
+      "no": {
+       "butter with less salt in it than before": "allergen-stays",
+       "goat butter from a small farm": "allergen-stays"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sauce holds peanuts. The guest is allergic to peanuts.",
+      "a": "ask first: many must avoid both",
+      "no": {
+       "yes, almonds are never a problem": "allergen-stays",
+       "yes, if only a little is used": "allergen-stays"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A guest with celiac disease comes. The cook wants spelt flour in place of wheat.",
+      "a": "no, spelt is a kind of wheat",
+      "no": {
+       "yes, spelt is an old grain": "allergen-stays",
+       "yes, if the bread is baked long": "allergen-stays"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Soy sauce goes into the marinade. A guest has a wheat allergy.",
+      "a": "most soy sauce is brewed with wheat",
+      "no": {
+       "soy sauce has far too much taste": "job-not-seen",
+       "none, soy is a bean": "allergen-stays"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "No buttermilk at home. There are milk and lemon.",
+      "a": "1 spoon of lemon juice, milk up to 1 cup",
+      "no": {
+       "1 cup of lemon juice and 1 spoon of milk": "counts-wrong",
+       "1 cup of milk and nothing else in it": "job-not-seen"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Baking soda cookies, and buttermilk is swapped for plain milk.",
+      "a": "they stay flat and may taste soapy",
+      "no": {
+       "they rise far too high and burst": "job-not-seen",
+       "nothing, both of them are milk": "job-not-seen"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "No baking powder. The recipe needs 1 teaspoon.",
+      "a": "¼ teaspoon baking soda and some cream of tartar",
+      "no": {
+       "1 teaspoon baking soda and nothing more": "job-not-seen",
+       "1 teaspoon of flour and a pinch of salt": "job-not-seen"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "2 spoons of flour thicken the sauce. There is only cornstarch.",
+      "a": "1 spoon",
+      "no": {
+       "4 spoons": "counts-wrong",
+       "2 spoons": "counts-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Cake for 12 needs 3 eggs. The cook wants 4 cakes’ worth for a school fair.",
+      "a": "12",
+      "no": {
+       "7": "counts-wrong",
+       "4": "counts-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Soup for 6 takes 2 cups of lentils. There are 15 guests.",
+      "a": "5",
+      "no": {
+       "11": "counts-wrong",
+       "3": "counts-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A rub for 12 needs ¾ teaspoon of cumin. 30 people come.",
+      "a": "1⅞ teaspoons",
+      "no": {
+       "2¼ teaspoons": "counts-wrong",
+       "3 teaspoons": "counts-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A recipe for 8 uses ⅔ cup of rice. You are 6.",
+      "a": "½ cup",
+      "no": {
+       "⅓ cup": "counts-wrong",
+       "¾ cup": "counts-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cake batter is doubled and goes into one deep pan. It bakes for 35 minutes as before.",
+      "a": "raw in the middle",
+      "no": {
+       "twice as high and done": "scale-is-not-all",
+       "dry and burned right through": "scale-is-not-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Twelve cookies bake 11 minutes. Now there are 24 on two trays.",
+      "a": "about 11 minutes",
+      "no": {
+       "about 22 minutes": "scale-is-not-all",
+       "about 6 minutes": "scale-is-not-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“No egg? I just leave it out of the veggie burgers.”",
+      "a": "they fall apart",
+      "no": {
+       "they rise too much": "job-not-seen",
+       "they get too salty": "job-not-seen"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“No walnuts? I leave them out of the brownies.”",
+      "a": "nothing bad; they are for bite",
+      "no": {
+       "they fall apart without nuts": "over-careful",
+       "they will not rise any more": "over-careful"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Applesauce in place of an egg in muffins.",
+      "a": "moisture, but hardly any hold",
+      "no": {
+       "as much lift as beaten egg": "job-not-seen",
+       "a thick crust all around": "job-not-seen"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Fresh basil: 3 spoons. There is only dried.",
+      "a": "about 1 spoon",
+      "no": {
+       "about 9 spoons": "counts-wrong",
+       "about 3 spoons": "counts-wrong"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Honey in place of sugar, in a snack for a 9-month-old baby.",
+      "a": "no honey under one year",
+      "no": {
+       "yes, honey is natural": "age-forgotten",
+       "yes, but only half of it": "age-forgotten"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Coconut milk in place of cream in a curry.",
+      "a": "the taste; it is still creamy",
+      "no": {
+       "it will not get warm": "over-careful",
+       "it will turn to butter": "over-careful"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tofu in place of chicken in a stir-fry.",
+      "a": "the 165°F rule of raw poultry",
+      "no": {
+       "the sauce and the vegetables": "over-careful",
+       "the hot pan of the cook": "over-careful"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three changes at once: other flour, no egg, half the sugar. The cake is flat.",
+      "a": "change one thing at a time",
+      "no": {
+       "change three other things now": "job-not-seen",
+       "give up baking for good": "over-careful"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A guest writes: “Allergic to sesame.” The recipe uses tahini.",
+      "a": "a bean puree without tahini",
+      "no": {
+       "white tahini in place of brown": "allergen-stays",
+       "sesame oil, only a few drops": "allergen-stays"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sauce for 4 needs ⅓ cup of yogurt. 12 people come.",
+      "a": "1 cup",
+      "no": {
+       "8⅓ cups": "counts-wrong",
+       "⅔ cup": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A guest is allergic to tree nuts. The pesto has walnuts.",
+      "a": "leave out all nuts",
+      "no": {
+       "swap them for almonds": "allergen-stays",
+       "grind them very fine, so nobody sees them": "allergen-stays"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The recipe wants 1 cup of chopped celery for crunch. The guest dislikes it.",
+      "a": "raw fennel or cucumber",
+      "no": {
+       "a cup of flour": "job-not-seen",
+       "nothing can, celery holds it together": "over-careful"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A loaf without wheat holds rice flour, water, yeast and nothing else. It stays flat.",
+      "a": "something that holds the gas",
+      "no": {
+       "more yeast, three times as much": "job-not-seen",
+       "a hotter oven from the start": "job-not-seen"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A package of oat drink says: “may contain traces of milk”. The guest has a severe milk allergy.",
+      "a": "no, look for another",
+      "no": {
+       "yes, traces are too small to matter": "allergen-stays",
+       "yes, if it is boiled first": "allergen-stays"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Chili powder for 6 is 1 tablespoon. The cook makes it for 18.",
+      "a": "2 tablespoons, then taste",
+      "no": {
+       "9 tablespoons at once": "counts-wrong",
+       "1 tablespoon, it never changes": "counts-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-for-the-guest",
+   "can": "guest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "pancakes: flour, milk, egg, butter, baking powder",
+      "guest": "a guest allergic to milk and one allergic to egg",
+      "key": "oat or soy drink; flax and water; oil; check that no swap brings soy trouble to someone else; clean pan first"
+     },
+     {
+      "dish": "fried rice: rice, egg, soy sauce, peas, sesame oil",
+      "guest": "a guest allergic to egg and wheat",
+      "key": "leave the egg out, tofu if soy is fine; tamari without wheat by its label; clean wok first"
+     },
+     {
+      "dish": "spaghetti with meat sauce and cheese",
+      "guest": "a guest who eats no meat and one with celiac disease",
+      "key": "lentils for the meat; gluten-free pasta in its own pot and colander; cheese at the table"
+     },
+     {
+      "dish": "peanut noodles with lime",
+      "guest": "a guest allergic to peanuts and tree nuts",
+      "key": "sunflower seed butter whose label is free of nuts, or a ginger sauce; sesame only after asking"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish} | who comes: {guest}",
+   "ask": "write beside each thing its job | cross out what the guest cannot have | write a swap that does the same job | write which label has to be read, and what you would ask the guest | how is the guest’s food kept apart from the rest? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your swap has the same allergen under another name",
+     "means": "Butter, whey and casein are all milk.",
+     "next": "Say the allergen, then read the list word by word."
+    },
+    {
+     "see": "If you made a separate plate far from the others",
+     "means": "It is safe, but it feels lonely.",
+     "next": "Find a version all can eat."
+    },
+    {
+     "see": "If you wrote what to ask",
+     "means": "The guest knows best.",
+     "next": "Put the question first, before the cooking."
+    },
+    {
+     "see": "If you said a little will not hurt",
+     "means": "A trace can be enough for a severe reaction.",
+     "next": "Take it out completely."
+    },
+    {
+     "see": "If someone’s lips swell or breathing gets hard",
+     "means": "That can be a severe reaction.",
+     "next": "Tell a grown-up at once: epinephrine first if it is there, then 911."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "one-change",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "cookies with half the sugar",
+      "hint": "sugar also keeps them soft and helps them brown: expect paler, harder cookies"
+     },
+     {
+      "idea": "bread with a third of whole grain flour",
+      "hint": "whole grain takes up more water: expect a stiffer dough"
+     },
+     {
+      "idea": "muffins with oil in place of butter",
+      "hint": "no taste of butter, a moister crumb; take the amount from a tested recipe"
+     },
+     {
+      "idea": "bean soup with sweet potato in place of carrots",
+      "hint": "safe to change: it only gets sweeter and thicker"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the idea: {idea}",
+   "ask": "what is the job of the thing you change? | what stays exactly the same? | write what you expect: look, bite, taste | draw a small table for two versions | a hint: {hint} | who bakes or cooks? a grown-up at the oven; you measure, compare and taste when it has cooled",
+   "watch": [
+    {
+     "see": "If you changed two things",
+     "means": "You cannot tell which one mattered.",
+     "next": "Save the second for next time."
+    },
+    {
+     "see": "If you wrote what you expect",
+     "means": "Now a surprise teaches you something.",
+     "next": "Say why you expect it."
+    },
+    {
+     "see": "If you taste raw dough to compare",
+     "means": "Raw flour and egg can carry germs.",
+     "next": "Compare the baked ones."
+    },
+    {
+     "see": "If the new version is worse",
+     "means": "You have learned what the thing was for.",
+     "next": "Write it beside the recipe."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "baking and cooking": "oven and stove: a grown-up does it",
+  "diet swaps to save calories": "left out on purpose",
+  "high altitude": "no tested source"
+ },
+ "lines": {
+  "job": "if you had to replace it here, what must the new thing do?",
+  "job.b": "without it the dish falls apart",
+  "job.r": "it makes gas or carries air",
+  "job.t": "it turns something thin into something that stays on the spoon",
+  "job.f": "the dish works without it; choose what you like and may eat",
+  "job.w1": "banana binds and wets; it hardly lifts",
+  "job.w2": "cashews are tree nuts: ask about allergies",
+  "swp.i1": "what can bind them?",
+  "swp.i1.why": "flax and water stand for 5 minutes until it is thick; mayonnaise holds egg",
+  "swp.i2": "which one fits?",
+  "swp.i2.why": "goat milk is milk too; some spreads hold milk, so the list is read",
+  "swp.i3": "is almond butter fine?",
+  "swp.i3.why": "almonds are tree nuts, another common allergen, and packed with peanuts in many plants",
+  "swp.i4": "good idea?",
+  "swp.i4.why": "rice, corn or buckwheat flour with a gluten-free label is the way",
+  "swp.i5": "what is the trouble?",
+  "swp.i5.why": "tamari is often made without wheat; the label decides",
+  "swp.i6": "how do you get 1 cup?",
+  "swp.i6.why": "it stands for 5 minutes; the sour part wakes the baking soda",
+  "swp.i7": "what goes wrong?",
+  "swp.i7.why": "baking soda needs something sour",
+  "swp.i8": "which mix does the job?",
+  "swp.i8.why": "soda and a dry acid make gas when they get wet; about ⅝ teaspoon of cream of tartar",
+  "swp.i9": "how much?",
+  "swp.i9.why": "cornstarch thickens about twice as well as flour",
+  "swp.i10": "how many eggs?",
+  "swp.i10.why": "4 × 3 = 12",
+  "swp.i11": "how many cups?",
+  "swp.i11.why": "15 ÷ 6 = 2½, and 2½ × 2 = 5",
+  "swp.i12": "how much cumin?",
+  "swp.i12.why": "2½ × ¾ = 1⅞, a little less than 2; for spices start low",
+  "swp.i13": "how much rice?",
+  "swp.i13.why": "6 ÷ 8 = ¾, and ¾ × ⅔ = ½",
+  "swp.i14": "what will it be like?",
+  "swp.i14.why": "deeper means longer; two pans of the first size keep the time",
+  "swp.i15": "how long does each tray take?",
+  "swp.i15.why": "the cookies are as thick as before; one tray after the other is easiest",
+  "swp.i16": "what happens in the pan?",
+  "swp.i16.why": "egg was the glue; mashed beans, flax or crumbs can take over",
+  "swp.i17": "what happens?",
+  "swp.i17.why": "walnuts hold nothing up",
+  "swp.i18": "what does it bring?",
+  "swp.i18.why": "¼ cup for an egg works in soft cakes, not in a sponge or an omelet",
+  "swp.i19": "how much?",
+  "swp.i19.why": "dried herbs are stronger: about a third",
+  "swp.i20": "what do you say?",
+  "swp.i20.why": "honey can hold germs that make babies very ill",
+  "swp.i21": "what changes?",
+  "swp.i21.why": "both hold much fat; ask about allergies as always",
+  "swp.i22": "what does not carry over?",
+  "swp.i22.why": "tofu is already cooked; it only gets brown and warm",
+  "swp.i23": "what is the next step?",
+  "swp.i23.why": "with three changes nobody knows which one did it",
+  "swp.i24": "which swap works?",
+  "swp.i24.why": "tahini is ground sesame; many breads and dips hold it too",
+  "swp.i25": "How much yogurt?",
+  "swp.i25.why": "12 ÷ 4 = 3, and 3 × ⅓ = 1.",
+  "swp.i26": "What do you do?",
+  "swp.i26.why": "Almonds are tree nuts too, and grinding removes nothing. Basil, oil and cheese make a pesto by themselves, if the guest may eat them.",
+  "swp.i27": "What may take its place?",
+  "swp.i27.why": "The job is crunch, so any crisp vegetable will do.",
+  "swp.i28": "What is missing?",
+  "swp.i28.why": "Rice flour builds no net. Psyllium or egg can do that job, if nobody is allergic to it.",
+  "swp.i29": "Is it a good swap?",
+  "swp.i29.why": "A trace can be enough, and heat does not remove an allergen.",
+  "swp.i30": "What is a careful start?",
+  "swp.i30.why": "18 ÷ 6 = 3, so the full amount is 3 tablespoons. For spices you start lower, because you cannot take them out."
+ },
+ "sources": [
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "https://extension.illinois.edu/food/recipe-substitutions",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "spelt as wheat, soy sauce with wheat: from memory",
+  "amounts: computed",
+  "https://extension.psu.edu/preserving-herbs-by-drying (opened: 1 tablespoon fresh = 1 teaspoon dried)"
+ ]
+}

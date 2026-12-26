@@ -1,0 +1,142 @@
+{
+ "title": "A focal point in your drawing",
+ "intro": "You are learning to make one part of a drawing or painting lead. You can lift that part, or you can quiet the rest.",
+ "errors": {
+  "looks-at-the-focus-only": {
+   "means": "You may be watching the focus and forgetting its rivals.",
+   "next": "Work out both contrasts, then subtract."
+  },
+  "mixes-up-growing-and-shrinking": {
+   "means": "The lead did change, but in the other direction.",
+   "next": "Take the focus contrast and subtract the rival."
+  },
+  "sees-a-change-that-cancels": {
+   "means": "Focus and rival moved by the same amount, so the gap between them stayed.",
+   "next": "Did the rival move too? By how much?"
+  },
+  "mixes-up-the-two-ways": {
+   "means": "Both ways help, but they work in different places.",
+   "next": "Where did the pencil or eraser touch the paper?"
+  },
+  "thinks-all-work-helps": {
+   "means": "Extra work can feel like progress. It may make a rival stronger.",
+   "next": "Check whether the rest got stronger too."
+  },
+  "overlooks-a-gain": {
+   "means": "The focus did gain here, by itself or because its rivals got weaker.",
+   "next": "Compare the focus with its strongest rival, before and after."
+  }
+ },
+ "tasks": {
+  "does-the-lead-grow": {
+   "title": "Did the lead grow?",
+   "about": "This checks that you can work out what a change does to the lead of the focus."
+  },
+  "lift-quiet-or-no-gain": {
+   "title": "Lift, quiet or no gain?",
+   "about": "This checks that you can say whether a change lifts the focus, quiets the rest or gains nothing."
+  },
+  "same-things-other-focus": {
+   "title": "Same things, new focus",
+   "materials": "two sheets of paper, a soft pencil, an eraser, and these things: {z}",
+   "setup": "First focus: {a}. Second focus: {b}.",
+   "say": "Set the things down and do not move them between drawings. Draw them twice, ten minutes each. On sheet one, give your darkest dark, sharpest edges and most detail to the first focus. On sheet two, give them to the second. Keep the rest quiet. Stand both drawings across the room and ask a partner where they looked first. Alone, turn them upside down, wait a minute and look again. Say what you held back.",
+   "watch": [
+    {
+     "see": "If everything has a dark outline:",
+     "means": "No part is allowed to lead.",
+     "next": "Erase or soften the outlines away from the focus."
+    },
+    {
+     "see": "If the first spot seen is somewhere else:",
+     "means": "Something there has strong contrast.",
+     "next": "Find the darkest next to the lightest and calm it."
+    },
+    {
+     "see": "If you disliked holding back:",
+     "means": "That is common, since the parts were fun to draw.",
+     "next": "Make a separate study of one of them."
+    }
+   ]
+  },
+  "rescue-an-even-drawing": {
+   "title": "Rescue an even drawing",
+   "materials": "pencil and paper, or any even drawing of yours that you may change (copy it first)",
+   "setup": "Picture {d}. What matters is {f}.",
+   "say": "Sketch it small and roughly, every part alike. Then make three copies. Rescue one by changing only the focus. Rescue the second by changing only everything else. Rescue the third with room: move or leave out things near the focus. Compare from across the room. Say which rescue you prefer and what it lost. A map or a pattern may be meant to have no focus. If so, say why.",
+   "watch": [
+    {
+     "see": "If a rescue adds lines everywhere:",
+     "means": "The rivals grew too.",
+     "next": "Count what you added and where."
+    },
+    {
+     "see": "If the focus is now a black blot:",
+     "means": "It leads, and its inner detail is gone.",
+     "next": "Keep one light shape inside it."
+    },
+    {
+     "see": "If your partner sees another focus:",
+     "means": "Something else pulls too, or the subject draws them.",
+     "next": "Ask what they saw and why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lead": "Tones from 0 white to 9 black. Contrast is the difference of the two tones. Lead means contrast at the focus minus the strongest contrast elsewhere. What happened to the lead?",
+  "lead.g": "The focus is now farther ahead of the rest.",
+  "lead.w": "The rest has come closer to the focus.",
+  "lead.s": "Both changed by the same amount.",
+  "lead.w1": "Before: 8 minus 7, a lead of 1. After: 7 minus 3, a lead of 4.",
+  "lead.w2": "Before: 8 minus 1, a lead of 7. After: 5 minus 3, a lead of 2.",
+  "lead.w3": "Before: 7 minus 5, a lead of 2. After: 4 minus 2, a lead of 2.",
+  "lead.w4": "Before: 3 minus 1, a lead of 2. After: 6 minus 1, a lead of 5.",
+  "lead.w5": "Before: 7 minus 3, a lead of 4. After: 8 minus 8, a lead of 0.",
+  "lead.w6": "Before: 3 minus 2, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w7": "Before: 5 minus 4, a lead of 1. After: 7 minus 4, a lead of 3.",
+  "lead.w8": "Before: 8 minus 7, a lead of 1. After: 1 minus 1, a lead of 0.",
+  "lead.w9": "Before: 7 minus 2, a lead of 5. After: 8 minus 3, a lead of 5.",
+  "lead.w10": "Before: 3 minus 1, a lead of 2. After: 6 minus 3, a lead of 3.",
+  "lead.w11": "Before: 8 minus 2, a lead of 6. After: 3 minus 1, a lead of 2.",
+  "lead.w12": "Before: 5 minus 3, a lead of 2. After: 3 minus 1, a lead of 2.",
+  "lead.w13": "Before: 7 minus 6, a lead of 1. After: 5 minus 1, a lead of 4.",
+  "lead.w14": "Before: 8 minus 6, a lead of 2. After: 5 minus 4, a lead of 1.",
+  "lead.w15": "Before: 4 minus 2, a lead of 2. After: 3 minus 1, a lead of 2.",
+  "lead.w16": "Before: 5 minus 3, a lead of 2. After: 8 minus 5, a lead of 3.",
+  "lead.w17": "Before: 6 minus 4, a lead of 2. After: 7 minus 7, a lead of 0.",
+  "lead.w18": "Before: 6 minus 5, a lead of 1. After: 4 minus 3, a lead of 1.",
+  "lead.w19": "Before: 8 minus 4, a lead of 4. After: 8 minus 1, a lead of 7.",
+  "lead.w20": "Before: 6 minus 5, a lead of 1. After: 2 minus 2, a lead of 0.",
+  "lead.w21": "Before: 3 minus 2, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w22": "Before: 5 minus 2, a lead of 3. After: 5 minus 1, a lead of 4.",
+  "lead.w23": "Before: 6 minus 1, a lead of 5. After: 3 minus 1, a lead of 2.",
+  "lead.w24": "Before: 5 minus 1, a lead of 4. After: 6 minus 2, a lead of 4.",
+  "lead.w25": "Before: 5 minus 1, a lead of 4. After: 7 minus 2, a lead of 5.",
+  "lead.w26": "Before: 5 minus 1, a lead of 4. After: 5 minus 3, a lead of 2.",
+  "lead.w27": "Before: 4 minus 3, a lead of 1. After: 6 minus 5, a lead of 1.",
+  "lead.w28": "Before: 7 minus 6, a lead of 1. After: 7 minus 1, a lead of 6.",
+  "lead.w29": "Before: 5 minus 3, a lead of 2. After: 2 minus 1, a lead of 1.",
+  "lead.w30": "Before: 6 minus 5, a lead of 1. After: 8 minus 7, a lead of 1.",
+  "lead.w31": "Before: 3 minus 2, a lead of 1. After: 5 minus 2, a lead of 3.",
+  "lead.w32": "Before: 5 minus 2, a lead of 3. After: 3 minus 2, a lead of 1.",
+  "lead.w33": "Before: 8 minus 7, a lead of 1. After: 2 minus 1, a lead of 1.",
+  "lead.w34": "Before: 3 minus 1, a lead of 2. After: 8 minus 1, a lead of 7.",
+  "lead.w35": "Before: 5 minus 1, a lead of 4. After: 5 minus 3, a lead of 2.",
+  "lead.w36": "Before: 3 minus 1, a lead of 2. After: 6 minus 4, a lead of 2.",
+  "lead.w37": "Before: 8 minus 4, a lead of 4. After: 8 minus 1, a lead of 7.",
+  "lead.w38": "Before: 4 minus 2, a lead of 2. After: 2 minus 2, a lead of 0.",
+  "lead.w39": "Before: 5 minus 3, a lead of 2. After: 4 minus 2, a lead of 2.",
+  "act": "The focus is named. What does the change do for it?",
+  "act.u": "The work happens at the focus: more contrast, sharper edges or stronger color there.",
+  "act.q": "The focus is untouched, but its rivals become weaker.",
+  "act.z": "The focus gets no lead: all parts changed alike, or a rival grew.",
+  "act.w22": "All lines gained alike, so the singer gains no lead.",
+  "act.w23": "More detail in the trees makes rivals for the hut.",
+  "act.w25": "You worked on a rival.",
+  "act.w26": "The fence keeps up with the horse.",
+  "act.w28": "The frame surrounds everything, not only the mask.",
+  "act.w30": "The rest got quieter, but the teapot did too.",
+  "act.w32": "The sleeve now competes with the hand."
+ }
+}

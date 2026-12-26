@@ -28,65 +28,99 @@ status: draft
 # Types of Conflict: What Creates the Story's Tension
 
 ## Core Idea
-Conflict is the central struggle or problem that drives a narrative. There are four main types: person vs. person (external conflict with another character), person vs. nature (external conflict with natural forces), person vs. self (internal conflict within a character), and person vs. society (conflict between a character and their social environment). Most stories contain multiple types of conflict working together.
+A character wants something, and something stands in the way. That is a conflict. A common school list has four kinds: another person, nature, society (rules, laws and customs) and oneself. The first three come from outside and are called external, while the last is internal. To test one, ask whether the way would be clear if it were gone.
 
 ## How It's Best Learned
-Identify the main conflict in several stories and categorize it. Then look deeper—are there secondary conflicts of different types? How do these conflicts create tension and drive the plot forward?
+You can do this alone or with any partner. A story often has more than one conflict.
+
+1. Write in one sentence what the character wants.
+2. List what stands in the way.
+3. Test each thing. If it were gone, would the way be clear?
+4. Name the kind: a person, nature, a rule or custom, or the character’s own mind.
+5. With a person at a counter or a gate, ask who wants it so: this person, or a rule?
+6. With a feeling, ask which two wishes pull.
+7. Draw an arrow from one conflict to the one that it sets off.
+
+If you are stuck, imagine the character getting the wish on page two. Why would that not work?
 
 ## Common Misconceptions
-- Thinking every story needs only one type of conflict; complex stories layer multiple conflicts.
-- Confusing conflict with violence; conflict can be quiet, emotional, or intellectual.
-- Assuming internal conflicts are less important than external ones; internal conflicts often determine how characters handle external challenges.
+- “A conflict is a fight.” Two friends who want different things for good reasons have one as well.
+- “The guard is the opponent.” If any other guard would do the same, the rule is what stands in the way.
+- “She is sad, so it is an inner conflict.” A feeling is not enough. Two wishes have to pull.
+- “Rain means person against nature.” Only if the rain stops somebody.
+- “There are exactly four kinds.” Other lists add technology or fate. The list is a tool.
 
 ## Questions
 
 ```yaml
-- question: In the climax of a story, a parent discovers their adult child has made a choice the parent strongly disapproves of. The parent wants the child to change course; the child wants to live their own life. What type of conflict is this?
+- question: "“I am sorry,” says the librarian, “I like you, but only members may borrow books.” What stands in Jin’s way?"
   type: multiple-choice
   options:
-  - Person vs. nature, because feelings are involved
-  - Person vs. society, because families represent society
-  - Person vs. person, because two characters have opposed goals
-  - Person vs. self, because each character must examine their values
-  answer: 2
-  explanation: Person vs. person conflict is when two or more characters have opposed goals or desires. Parent vs. child, teammate vs. teammate, and rival vs. rival are all person vs. person. Even though internal reflection might also be happening, the main conflict here is between the two characters' goals.
+  - "a rule"
+  - "the librarian"
+  - "his own doubt"
+  - "bad luck"
+  answer: 0
+  explanation: "Take the librarian away, and the next one would say the same. Take the rule away, and he has his book."
 
-- question: A character is an excellent swimmer competing to break a world record, but on the day of the competition, a sudden storm prevents the event. The character must decide whether to use a different pool or wait for the outdoor facility and risk losing peak fitness. What type of conflict is this?
+- question: "Heavy snow has closed the road, and Ilse has to bring the midwife to the farm. Which kind of conflict is this?"
   type: multiple-choice
   options:
-  - Person vs. person, because the character competes against other swimmers
-  - Person vs. nature, because the storm is a natural force opposing the character's goal
-  - Person vs. self, because the character must make a personal choice
-  - Person vs. society, because competitions are social events
-  answer: 1
-  explanation: Person vs. nature involves a character struggling against natural forces like weather, illness, animals, or geography. The storm is a natural force blocking the character's goal. While person vs. self elements might exist in this scenario, the primary conflict is with nature itself.
+  - "person against person"
+  - "person against society"
+  - "person against self"
+  - "person against nature"
+  answer: 3
+  explanation: "The snow stops her. There is no opponent and no rule, and she is quite sure of what she wants."
 
-- question: 'True or False: A story can only have one type of conflict.'
+- question: "One story can have an external and an internal conflict at the same time."
+  type: true-false
+  answer: true
+  explanation: "A runner can have a strong rival and also doubt whether she wants to win. One may even set off the other."
+
+- question: "“He is very sad” already describes a conflict within the character."
   type: true-false
   answer: false
-  explanation: Most stories blend multiple types of conflict. A character might face an external opponent while also struggling with inner doubt; a storm might force social conflict to surface; personal growth might require challenging societal rules. Conflict types often interweave.
+  explanation: "It names a feeling. An inner conflict needs two things that pull, such as wanting to go and wanting to stay."
 
-- question: 'True or False: Person vs. self conflict means a character is fighting themselves literally, like having a split personality.'
-  type: true-false
-  answer: false
-  explanation: Person vs. self conflict is internal struggle—with doubt, competing desires, moral dilemmas, fear, or identity. A character might want revenge but also want to forgive; they might desire comfort but also crave adventure. This internal tension is person vs. self, not literal fighting.
-
-- question: A character living in an oppressive society works as a spy to gather evidence of the government's crimes. Identify all the types of conflict in this scenario and explain how they work together.
+- question: "“Nobody may ring the great bell. Aleko’s friend is out in the fog and could find the harbor by the bell. Aleko has promised his mother always to keep to the rules.” Which conflicts do you find for Aleko?"
   type: short-answer
-  answer: 'This scenario contains multiple conflict types: (1) Person vs. society—the character opposes the oppressive government and its laws; (2) Person vs. person—the character may be in direct conflict with government agents or allies who might betray them; (3) Person vs. self—the character may struggle with fear, moral dilemmas about deception, or doubt about their mission. These conflicts interweave: the social injustice drives the character''s actions, which create interpersonal dangers, which force internal moral choices. The external conflicts (society, persons) generate the internal conflict.'
-  explanation: This tests understanding that conflict types are distinct but interconnected. Students should recognize that stories rarely contain only one type and should see how external conflicts create and complicate internal ones.
+  answer: "Against society: the ban on ringing the bell. Against himself: his promise pulls one way, his friend’s need the other."
+  explanation: "Test each: without the ban he could simply ring. Because of the ban his promise matters, so the first conflict sets off the second."
 ```
 
 ## Explainer
 
-Conflict is the force that drives a story forward. Without conflict, there is no tension, no stakes, and no reason for the reader to keep turning pages. Conflict comes in four main types, each creating different kinds of tension and different kinds of stories.
+“Nadja wants to go to the sea. She goes to the sea.” That is hardly a story yet. Put something in her way, and you want to know more.
 
-Person vs. person conflict is the most familiar: two or more characters have opposed goals, desires, or values. This can be an obvious antagonist (hero vs. villain) or a subtle clash between well-meaning people who want different things. Parent vs. child, competitor vs. competitor, friend vs. friend—these all generate person vs. person conflict. What matters is that the characters' goals are at odds.
+A conflict is what stands between a character and what the character wants. If it comes from outside the character, it is called external. If it is within the character, it is called internal.
 
-Person vs. nature conflict puts a character against natural forces: a blizzard, an ocean, a disease, an animal, or the passage of time. In these stories, the character is not fighting another person's will but fighting against circumstance and the physical world. Survival stories, adventures in harsh environments, and struggles with illness often feature person vs. nature conflict.
+A common school list has four kinds. Here is one sentence for each, and each can stop Nadja.
 
-Person vs. society conflict is when a character opposes broader social forces: laws, traditions, prejudices, institutions, or cultural expectations. This type explores how individuals navigate or resist the systems they live in. A character opposing slavery, defying gender roles, or challenging a corrupt government is engaged in person vs. society conflict.
+Person against person: her sister wants the car too.
 
-Person vs. self conflict is internal: the character struggles with doubt, fear, competing desires, moral dilemmas, or identity questions. This might be a character choosing between love and ambition, fighting addiction, overcoming cowardice, or grappling with who they really are. Unlike external conflicts, person vs. self conflict happens inside the character's mind and heart.
+Person against nature: the road is under water.
 
-Most strong stories blend these conflict types. A person might face external opposition (an antagonist, a dangerous environment, or unjust rules) while also struggling internally with doubt, fear, or moral uncertainty. Understanding all four types helps you recognize how stories create complexity and why some conflicts feel more compelling than others.
+Person against society, which means rules, laws and customs: in her town nobody travels on that day.
+
+Person against self: she has promised herself never to go back there.
+
+To test a conflict, take the thing away. Is the way clear now?
+
+Here is an example. “At the border the officer looks at Nadja’s passport. It ran out yesterday. ‘I am sorry,’ he says. ‘I would like to let you through.’”
+
+Step 1: ask what she wants. She wants to cross.
+
+Step 2: ask what is in the way. The officer and the old passport are.
+
+Step 3: take the officer away. The next one would say the same.
+
+Step 4: take the rule away. Now she is through.
+
+Step 5: name the kind. It is person against society, not person against person.
+
+A feeling is not yet a conflict. “Nadja is sad” names a feeling. It becomes a conflict when she wants to go and also wants to stay.
+
+One conflict can set off another. Because of the passport, Nadja calls her sister. She has not spoken with her for years.
+
+Other lists have more kinds, such as person against technology or against fate. Use the names as a tool for thinking. Name what Nadja wants before you name the kind of conflict.

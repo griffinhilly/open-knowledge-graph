@@ -41,6 +41,14 @@
   "does-not-fit": {
    "means": "Your child may be going by a word that sounds true.",
    "next": "Read the whole sentence aloud."
+  },
+  "because-of-seems-to-lean": {
+   "means": "Your child may be misled by \"because of\" or \"until\" with a noun.",
+   "next": "Look at the words after it and ask, \"Who does something there?\""
+  },
+  "each-joining-word-leans": {
+   "means": "Your child may think that any joining word makes a part lean.",
+   "next": "Read each part alone, without the joining word."
   }
  },
  "tasks": {

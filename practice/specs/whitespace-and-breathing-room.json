@@ -1,0 +1,796 @@
+{
+ "topic": "whitespace-and-breathing-room",
+ "learner": "self",
+ "understand": {
+  "group": "near things are read as belonging together; so the gap inside a group is smaller than the gap between groups",
+  "label": "a label stands closer to its own box than to the next one",
+  "small": "small (micro) space: between letters, words, lines, and around the text of a button; large (macro) space: margins, gaps between sections",
+  "lines": "the web standard for easy reading (level AAA) asks for lines at least one and a half spaces apart, and more between paragraphs",
+  "rest": "more room is not always better: room that tears a pair apart does harm, and on a small screen it pushes things out of sight",
+  "sense": "a group made by gaps alone is lost to somebody who listens; a heading says it in words"
+ },
+ "can": {
+  "grp": {
+   "claim": "explain",
+   "does": "reads and sets gaps so that groups are clear"
+  },
+  "fix": {
+   "claim": "recognize",
+   "does": "says which gap has to change"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "groups a list by gaps alone and tests it"
+  },
+  "air": {
+   "claim": "explain",
+   "does": "compares three spacings with readers and separates taste from ease"
+  }
+ },
+ "errors": {
+  "gaps-the-wrong-way-round": {
+   "looks": "makes the gap inside as wide as the gap between, or wider",
+   "suggests": "may give all things the same room",
+   "next": "write both numbers down: inside, between"
+  },
+  "reads-the-far-one": {
+   "looks": "joins things that are farther apart",
+   "suggests": "may read left to right without looking at the gaps",
+   "next": "cover all but three things: which two are closer?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more room always helps",
+   "suggests": "books praise empty space",
+   "next": "what gets torn apart, or pushed out of sight?"
+  },
+  "small-for-large": {
+   "looks": "mixes space inside a text with space between parts of the page",
+   "suggests": "both are called whitespace",
+   "next": "is it inside one block or between blocks?"
+  },
+  "price-for-reason": {
+   "looks": "says that room looks expensive and calls that the reason",
+   "suggests": "ads are often shown as examples",
+   "next": "what can the reader do more easily?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-ones-belong-together",
+   "can": "grp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "■·■····■·■····■·■\nIn words: 6 squares; the gaps from left to right are 1, 4, 1, 4, 1.",
+      "a": "2, 2 and 2",
+      "no": {
+       "3 and 3": "reads-the-far-one",
+       "one group of 6": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "■·■·■·····■·■·■\nIn words: 6 squares; the gaps from left to right are 1, 1, 5, 1, 1.",
+      "a": "3 and 3",
+      "no": {
+       "4 and 2": "reads-the-far-one",
+       "one group of 6": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "■·■·■····■·■\nIn words: 5 squares; the gaps from left to right are 1, 1, 4, 1.",
+      "a": "3 and 2",
+      "no": {
+       "2 and 3": "reads-the-far-one",
+       "one group of 5": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "■····■·■·■····■\nIn words: 5 squares; the gaps from left to right are 4, 1, 1, 4.",
+      "a": "1, 3 and 1",
+      "no": {
+       "2 and 3": "reads-the-far-one",
+       "one group of 5": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "■·■·····■·■·■·····■·■\nIn words: 7 squares; the gaps from left to right are 1, 5, 1, 1, 5, 1.",
+      "a": "2, 3 and 2",
+      "no": {
+       "3 and 4": "reads-the-far-one",
+       "one group of 7": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "■·■·■·■····■·■\nIn words: 6 squares; the gaps from left to right are 1, 1, 1, 4, 1.",
+      "a": "4 and 2",
+      "no": {
+       "3 and 3": "reads-the-far-one",
+       "one group of 6": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A form: each label stands above its box. The gap from a box down to the next label is 24 pixels.",
+      "a": "8 pixels",
+      "no": {
+       "24 pixels": "gaps-the-wrong-way-round",
+       "36 pixels": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A form: each label stands above its box. The gap between a label and its own box is 12 pixels.",
+      "a": "32 pixels",
+      "no": {
+       "12 pixels": "gaps-the-wrong-way-round",
+       "8 pixels": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A form: each label stands above its box. The gap from a box down to the next label is 20 pixels.",
+      "a": "10 pixels",
+      "no": {
+       "20 pixels": "gaps-the-wrong-way-round",
+       "32 pixels": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A form: each label stands above its box. The gap between a label and its own box is 16 pixels.",
+      "a": "40 pixels",
+      "no": {
+       "16 pixels": "gaps-the-wrong-way-round",
+       "10 pixels": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A form: each label stands above its box. The gap from a box down to the next label is 30 pixels.",
+      "a": "10 pixels",
+      "no": {
+       "42 pixels": "gaps-the-wrong-way-round",
+       "30 pixels": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A label stands exactly halfway between two boxes.",
+      "a": "guess which box is meant",
+      "no": {
+       "nothing: the label is there": "gaps-the-wrong-way-round",
+       "read it from the end": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A list of six names, all gaps equal. Three are players, three are helpers.",
+      "a": "a wider gap after the third name",
+      "no": {
+       "wider gaps between all six names": "more-is-better",
+       "narrower gaps between all six names": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The space between two lines of a paragraph.",
+      "a": "small space, inside a block",
+      "no": {
+       "large space, between blocks": "small-for-large",
+       "no whitespace, for text is there": "small-for-large"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The empty strip around all the text on a page.",
+      "a": "large space: the margin",
+      "no": {
+       "small space: the leading": "small-for-large",
+       "small space: the padding": "small-for-large"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Text of 16 pixels. The lines are 24 pixels apart, from one to the next.",
+      "a": "yes: 24 is 1.5 × 16",
+      "no": {
+       "no: it takes 32 pixels": "more-is-better",
+       "no: it takes 25.5 pixels": "small-for-large"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Text of 20 pixels. The lines are 24 pixels apart.",
+      "a": "no: it takes 30 pixels",
+      "no": {
+       "yes: 24 is more than 20": "gaps-the-wrong-way-round",
+       "yes: it takes only 22 pixels": "small-for-large"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A designer doubles every gap on a page: inside the groups and between them.",
+      "a": "They stay as clear as before.",
+      "no": {
+       "They become twice as clear.": "more-is-better",
+       "They disappear completely.": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A price tag stands 2 inches from its jar and 1 inch from the next jar.",
+      "a": "take it for the price of the next jar",
+      "no": {
+       "see at once that it was put there by mistake": "gaps-the-wrong-way-round",
+       "think that the jar is more expensive": "price-for-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The more empty space, the easier the page.”",
+      "a": "a table row torn far apart",
+      "no": {
+       "a title with a wide margin": "more-is-better",
+       "a paragraph with open lines": "more-is-better"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a phone, the wide gaps push the button “Help” below the edge of the screen.",
+      "a": "narrow the gaps between sections",
+      "no": {
+       "widen them, for space is good": "more-is-better",
+       "remove the gaps inside the text": "small-for-large"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two buttons, “Save” and “Delete”, touch each other.",
+      "a": "people whose hands shake",
+      "no": {
+       "people who like empty pages": "price-for-reason",
+       "people who listen to the page": "small-for-large"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page shows groups by gaps only. Somebody listens to it.",
+      "a": "a heading for each group",
+      "no": {
+       "a longer page": "more-is-better",
+       "wider gaps": "more-is-better"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ella: “Lots of white space looks expensive, so our bus timetable needs it.”",
+      "a": "Riders find their line faster.",
+      "no": {
+       "Paper is cheap at the moment.": "price-for-reason",
+       "All timetables look like that.": "price-for-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "■·■······■·■·■\nIn words: 5 squares; the gaps from left to right are 1, 6, 1, 1.",
+      "a": "2 and 3",
+      "no": {
+       "3 and 2": "reads-the-far-one",
+       "one group of 5": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "■···■···■···■···■···■\nIn words: 6 squares; the gaps from left to right are 3, 3, 3, 3, 3.",
+      "a": "one group of 6",
+      "no": {
+       "3 and 3": "reads-the-far-one",
+       "2, 2 and 2": "reads-the-far-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Text of 12 pixels. The lines are 18 pixels apart, from one to the next.",
+      "a": "yes: 18 is 1.5 × 12",
+      "no": {
+       "no: it takes 24 pixels": "more-is-better",
+       "no: it takes 19.5 pixels": "small-for-large"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The blue strip that keeps two sections of a page apart.",
+      "a": "large space, between blocks",
+      "no": {
+       "small space, inside a block": "small-for-large",
+       "no whitespace, for it is blue": "small-for-large"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In a recipe the ingredients and the steps form one block. All gaps are equal.",
+      "a": "one wider gap between the two parts",
+      "no": {
+       "wider gaps between all the lines": "gaps-the-wrong-way-round",
+       "narrower gaps between all the lines": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A phone list has forty rows. The names stand at the far left, the numbers at the far right. People read the wrong number.",
+      "a": "bring the numbers nearer to the names",
+      "no": {
+       "move the numbers even farther out": "more-is-better",
+       "make the margin at the top wider": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-near-or-too-far",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "groups": {
+     "n": "bring two things closer",
+     "w": "put more room between",
+     "o": "nothing: the gaps are right"
+    },
+    "items": [
+     {
+      "t": "The photo is at the top of the page, its caption at the bottom.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "Between “Total” and the sum lie five inches of nothing.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The label “Zip code” floats far to the left of its box.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "A heading stands at the top of the page, its own text at the foot, and nothing between them.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The dot of the i sits a line higher.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The unit “kg” stands at the other side of the page from the number.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The question is on top, its box to tick at the far right edge.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The “Yes” hangs half a page away from its circle.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "In the word “gar den” there is a gap as wide as between words.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The star and its footnote sign are separated by a column.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The bus number is far from the times that go with it.",
+      "g": "n",
+      "e": {
+       "w": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The lines of the paragraph touch: the tail of g hits the top of d below.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "Two paragraphs follow without any sign of a break.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "“Save” and “Delete” touch.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The text runs up to the cut edge of the paper.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "Two columns stand so close that readers cross from one into the other.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The names of the players and those of the helpers form one block.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The word on the button touches the button’s rim.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The words in a line stand so close thatitlookslikethis.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "Three opening times follow one another without a gap, for three shops.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The phone number of the doctor sits right against that of the bakery.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "The last line of the recipe and the first of the next one stand close.",
+      "g": "w",
+      "e": {
+       "n": "gaps-the-wrong-way-round",
+       "o": "gaps-the-wrong-way-round"
+      }
+     },
+     {
+      "t": "Each label is a finger’s width from its box, and two fingers from the next.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Lines stand 1.5 apart; between paragraphs there is more.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Between text and edge there is a margin of an inch.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "The caption touches its photo closely; the next photo is far off.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Heading and text stand close; above the heading there is a wide gap.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Three groups of four links, with a clear gap after each four.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "“Save” and “Delete” are a thumb’s width apart.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Columns with a gutter wider than the space between words.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Number and unit stand side by side, and a wide gap follows.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     },
+     {
+      "t": "Six names in one team, one block, equal gaps.",
+      "g": "o",
+      "e": {
+       "n": "more-is-better",
+       "w": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "only-move-never-add",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "milk, eggs, soap, towels, bread, sponge, butter, brush",
+      "k": "food and cleaning things"
+     },
+     {
+      "x": "bus 4 at 8:10, bus 7 at 8:15, bus 4 at 8:40, bus 7 at 8:45, bus 4 at 9:10",
+      "k": "the two bus lines"
+     },
+     {
+      "x": "Ana: drums, Ben: flute, Chi: lights, Dov: tickets, Eli: guitar, Fay: door",
+      "k": "music and helpers"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "list: {x} | two groups: {k}",
+   "ask": "write each entry on a slip; lay them all with equal gaps and look | now move them so that the two groups show: no color, no line, no heading | measure the gap inside and the gap between; write both numbers down | make the gap between smaller, step by step, until a partner, or you after a break, no longer sees two groups | write down the last ratio that worked | then add what a listener needs: two headings",
+   "watch": [
+    {
+     "see": "the groups show when the gap between is only a little wider",
+     "means": "in a small, quiet list that can be enough",
+     "next": "try it with fifteen entries or from across the room"
+    },
+    {
+     "see": "the gaps inside are uneven",
+     "means": "then small false groups appear",
+     "next": "use a pencil’s width as a measure"
+    },
+    {
+     "see": "somebody groups by meaning and not by gaps",
+     "means": "the words help; that is fine",
+     "next": "test with nonsense words"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-text-three-airs",
+   "can": "air",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "lines that almost touch",
+      "b": "lines one and a half spaces apart",
+      "c": "lines four spaces apart"
+     },
+     {
+      "a": "lines one space apart",
+      "b": "lines two spaces apart",
+      "c": "lines five spaces apart"
+     },
+     {
+      "a": "words almost touching",
+      "b": "words one letter apart",
+      "c": "words five letters apart"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "the same eight lines of text, written three times by hand: A {a} | B {b} | C {c}",
+   "ask": "copy eight lines from any book, three times, in the same handwriting | read each aloud and mark where you slip into a wrong line | ask others too, among them somebody older if you can; mix the order | ask two questions, one after the other: Which was easiest to read? Which looks best? | write down both answers; are they always the same? | which version would you use on a small card, on a poster, for someone who sees badly?",
+   "watch": [
+    {
+     "see": "nobody slips anywhere",
+     "means": "eight lines are little, and handwriting is large",
+     "next": "cover the left half while you jump to the next line"
+    },
+    {
+     "see": "C is slow",
+     "means": "the gaps are so wide that the text falls apart",
+     "next": "try half as much"
+    },
+    {
+     "see": "someone finds A the most beautiful",
+     "means": "taste is free",
+     "next": "ask for the second question: where did you slip?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "area of the empty part": "space-positive-and-negative",
+  "columns and gutters": "grid-systems-and-layout",
+  "line length and contrast": "typography-fundamentals",
+  "other laws of grouping": "batch 27"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/gestalt-proximity/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+ ],
+ "lines": {
+  "grp.i1": "Which groups do the gaps make?",
+  "grp.i1.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i2": "Which groups do the gaps make?",
+  "grp.i2.why": "The narrow gaps are 1 wide, the wide ones 5; a new group begins after each wide gap.",
+  "grp.i3": "Which groups do the gaps make?",
+  "grp.i3.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i4": "Which groups do the gaps make?",
+  "grp.i4.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i5": "Which groups do the gaps make?",
+  "grp.i5.why": "The narrow gaps are 1 wide, the wide ones 5; a new group begins after each wide gap.",
+  "grp.i6": "Which groups do the gaps make?",
+  "grp.i6.why": "The narrow gaps are 1 wide, the wide ones 4; a new group begins after each wide gap.",
+  "grp.i7": "Which gap between a label and its own box makes the pairs clear?",
+  "grp.i7.why": "8 is clearly less than 24, so each label is nearer to its own box.",
+  "grp.i8": "Which gap from a box down to the next label makes the pairs clear?",
+  "grp.i8.why": "32 is clearly more than 12, so each label is nearer to its own box.",
+  "grp.i9": "Which gap between a label and its own box makes the pairs clear?",
+  "grp.i9.why": "10 is clearly less than 20, so each label is nearer to its own box.",
+  "grp.i10": "Which gap from a box down to the next label makes the pairs clear?",
+  "grp.i10.why": "40 is clearly more than 16, so each label is nearer to its own box.",
+  "grp.i11": "Which gap between a label and its own box makes the pairs clear?",
+  "grp.i11.why": "10 is clearly less than 30, so each label is nearer to its own box.",
+  "grp.i12": "What does the reader have to do?",
+  "grp.i12.why": "Both boxes are equally near, so nearness says nothing.",
+  "grp.i13": "What shows the two groups without a new line of text?",
+  "grp.i13.why": "Only a difference between gaps makes groups; if all the gaps are equal, the names make one list.",
+  "grp.i14": "Which kind is that?",
+  "grp.i14.why": "It lies inside one block of text and helps the eye to keep the line.",
+  "grp.i15": "Which kind is that?",
+  "grp.i15.why": "It lies between the whole block and the edge of the page.",
+  "grp.i16": "Does that meet “at least one and a half”?",
+  "grp.i16.why": "1.5 × 16 = 24, and “at least” includes 24 itself.",
+  "grp.i17": "Does that meet “at least one and a half”?",
+  "grp.i17.why": "1.5 × 20 = 30; 24 is only 1.2 times the size.",
+  "grp.i18": "What happens to the groups?",
+  "grp.i18.why": "The ratio between the two gaps has not changed; the page is only longer.",
+  "grp.i19": "What will many shoppers do?",
+  "grp.i19.why": "They go by nearness, and the next jar is nearer.",
+  "grp.i20": "Which case breaks the sentence?",
+  "grp.i20.why": "If name and number are far apart, the eye slips into another row.",
+  "grp.i21": "What would you do?",
+  "grp.i21.why": "The sections stay apart with less room too; lines pressed together would hurt reading.",
+  "grp.i22": "Who gains most from a gap between them?",
+  "grp.i22.why": "A gap makes it less likely to hit the wrong one; for listeners the words count.",
+  "grp.i23": "What gives the listener the same groups?",
+  "grp.i23.why": "Gaps cannot be heard; headings can.",
+  "grp.i24": "What is a better reason?",
+  "grp.i24.why": "Whether they do can be tested; that is a reason from use.",
+  "fix": "what would mend it?",
+  "fix.n": "Two things that need each other lie too far apart.",
+  "fix.w": "Two things that are not a pair, or two lines, are too close.",
+  "fix.o": "What belongs together is near, and the next group is farther away.",
+  "grp.i25": "Which groups do the gaps make?",
+  "grp.i25.why": "The narrow gaps are 1 wide, the wide one 6; a new group begins after the wide gap.",
+  "grp.i26": "Which groups do the gaps make?",
+  "grp.i26.why": "All gaps are equal, so nothing tells where a group could end.",
+  "grp.i27": "Does that meet “at least one and a half”?",
+  "grp.i27.why": "1.5 × 12 = 18, and “at least” includes 18 itself.",
+  "grp.i28": "Which kind is that?",
+  "grp.i28.why": "It lies between two blocks, not inside one. Its color does not matter.",
+  "grp.i29": "What shows the two parts by gaps alone?",
+  "grp.i29.why": "Only a difference between gaps makes groups.",
+  "grp.i30": "What helps by moving things only?",
+  "grp.i30.why": "Name and number are a pair. When they stand near each other, the eye does not slip into the next row."
+ }
+}

@@ -6,10 +6,6 @@
    "means": "Your child may think each holiday has one date for ever, since many do.",
    "next": "Lay two calendars side by side."
   },
-  "forgets-the-weekday": {
-   "means": "Your child may see that the date changes and stop there, because the number jumps to the eye.",
-   "next": "Ask, \"Which day of the week was it both times?\""
-  },
   "moon-moves-a-little": {
    "means": "Your child may be taking a weekday rule for the Moon, or the other way round, since both dates move.",
    "next": "Say, \"A weekday rule moves the date by less than a week. The Moon moves it by ten days or more.\""
@@ -33,6 +29,10 @@
   "wrong-group": {
    "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
    "next": "Do two together and say the reason aloud each time."
+  },
+  "misses-the-same-date": {
+   "means": "Your child may not have compared the two dates. The weekday changes, but the date stays.",
+   "next": "Ask, \"What is the same in both years?\""
   }
  },
  "tasks": {

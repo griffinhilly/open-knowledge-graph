@@ -1,0 +1,812 @@
+{
+ "topic": "kitchen-organization-workflow",
+ "learner": "self",
+ "understand": {
+  "near": "things stand near the place where they are used",
+  "line": "wash, prepare, cook, serve: food moves one way; raw meat stays away from ready food",
+  "space": "order replaces space: one job after the other",
+  "pauses": "clean in the pauses, never while a pan needs eyes",
+  "people": "a kitchen fits the people who work in it",
+  "danger": "handles in, cloth and paper away from burners, knives not in the sink, cleaners away from food, floor dry, way out free, 3 feet (1 meter) around the stove free of children"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "finds what is dangerous, what is slow and what is fine"
+  },
+  "flow": {
+   "claim": "explain",
+   "does": "finds a better place or order and says why"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a kitchen and the way of one dish through it"
+  },
+  "pause": {
+   "claim": "transfer",
+   "does": "finds the pauses in which cleaning up is safe"
+  }
+ },
+ "errors": {
+  "danger-not-seen": {
+   "looks": "leaves something in place that can burn, cut or make someone fall",
+   "suggests": "people are used to it",
+   "next": "ask: what could a small child reach, or a sleeve catch?"
+  },
+  "far-from-its-job": {
+   "looks": "stores a thing far from where it is used",
+   "suggests": "it has always been there",
+   "next": "ask: which hand needs it, and when?"
+  },
+  "looks-before-use": {
+   "looks": "goes by tidy looks",
+   "suggests": "photos of kitchens are bare",
+   "next": "count the steps of one dish"
+  },
+  "all-people-alike": {
+   "looks": "plans for one tall, right-handed adult",
+   "suggests": "that is how most kitchens are built",
+   "next": "ask: who else works here?"
+  },
+  "mixes-raw-and-ready": {
+   "looks": "puts raw meat work beside ready food",
+   "suggests": "space is short",
+   "next": "draw the way of the raw meat"
+  },
+  "sees-a-problem-too-soon": {
+   "looks": "changes what works well",
+   "suggests": "change feels like progress",
+   "next": "ask: who is hindered by it?"
+  },
+  "counts-wrong": {
+   "looks": "leaves out the way back or slips in a sum",
+   "suggests": "one way is easier to picture than two",
+   "next": "write: trips × steps × 2"
+  }
+ },
+ "tasks": [
+  {
+   "id": "look-around",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "loo",
+    "groups": {
+     "d": "a danger: tell a grown-up now",
+     "s": "only slow: a better place saves steps",
+     "f": "fine as it is"
+    },
+    "items": [
+     {
+      "t": "A pan handle sticks out over the edge of the stove.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "A dish towel hangs over the burner knob.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "Drain cleaner stands beside the cooking oil.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A chef’s knife lies under the suds in the sink.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "Oil has dripped on the floor in front of the stove.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "The cord of the kettle hangs down where a toddler plays.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "Heavy pots stand on top of a high cupboard, reached from a chair.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "A stack of paper bags leans on the toaster.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "The way out is blocked by crates.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "The can opener lives in the bedroom closet.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Salt is at the other end of the room from the stove.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Lids are in one place, pots in another.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Six things must be lifted to get the one bowl everybody uses.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "The trash can is outside the door, far from where peel falls.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Spices stand in no order, and one is always looked for.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Mugs are upstairs, the tea is downstairs.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "The big soup pot, used once a year, fills the front shelf.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Clean spoons lie far from the plates, so setting the table takes five trips.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "Wooden spoons in a jar near the stove, not next to the flame.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "A drawer with knives in a holder, blades covered, out of a toddler’s reach.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "The counter is old and scratched, clean and empty.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "All spices in one box that comes to the table.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "The board lies on a damp cloth, so that it does not slip.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "Two hooks: one towel for hands, one for dishes.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "Bowls on a low shelf for the cook who uses a wheelchair.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "One small table does everything, washed with soap between raw and ready food.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "Dry goods in old jars with names and days on them.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "t": "A candle burns beside the curtain.",
+      "g": "d",
+      "e": {
+       "s": "danger-not-seen",
+       "f": "danger-not-seen"
+      }
+     },
+     {
+      "t": "New trash bags are kept in the garage.",
+      "g": "s",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "f": "far-from-its-job"
+      }
+     },
+     {
+      "t": "The cutting board hangs right beside the counter.",
+      "g": "f",
+      "e": {
+       "d": "sees-a-problem-too-soon",
+       "s": "sees-a-problem-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "better-flow",
+   "can": "flow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "flo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Cutting place left of the stove, trash on the far right. Peel is carried past the pans.",
+      "a": "a bowl for peel at the board",
+      "no": {
+       "a bigger trash can on the right": "looks-before-use",
+       "a second stove on the left": "looks-before-use"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cook walks 12 times from refrigerator to board, 4 steps each way.",
+      "a": "96",
+      "no": {
+       "48": "counts-wrong",
+       "16": "counts-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "With a tray it is one walk.",
+      "a": "88",
+      "no": {
+       "84": "counts-wrong",
+       "48": "counts-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Raw chicken is unpacked where the salad bowl stands.",
+      "a": "the place of the salad",
+      "no": {
+       "the color of the salad bowl": "looks-before-use",
+       "the time of the dinner": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two cooks bump into each other between sink and stove.",
+      "a": "each one gets one place",
+      "no": {
+       "both work faster than before": "looks-before-use",
+       "both cook the same dish twice": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Someone walks behind a cook who carries a hot pot.",
+      "a": "“Behind you!”",
+      "no": {
+       "nothing, so as not to disturb": "danger-not-seen",
+       "“Hurry up, please!”": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Everything is wiped and put away in the middle of frying.",
+      "a": "nobody looks at the pan",
+      "no": {
+       "the towels are getting wet": "looks-before-use",
+       "the counter is too clean": "looks-before-use"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Dirty bowls pile up until there is no space to put the hot pan down.",
+      "a": "clear a place before the heat goes on",
+      "no": {
+       "put the pan on the floor": "danger-not-seen",
+       "hold the pan until someone comes": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A left-handed helper always reaches across the board.",
+      "a": "put the bowls on the other side",
+      "no": {
+       "let the helper learn to use the right hand": "all-people-alike",
+       "let the helper do something else": "all-people-alike"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Grandfather cannot lift the iron pot from the bottom shelf.",
+      "a": "store it at hip height",
+      "no": {
+       "he should not cook any more": "all-people-alike",
+       "he should ask each time": "all-people-alike"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A picture shows a kitchen with bare counters: salt, oil and spoons are hidden.",
+      "a": "the photo",
+      "no": {
+       "a cook who is in a hurry": "looks-before-use",
+       "a cook who cannot reach high": "looks-before-use"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A kitchen of 6 by 6 feet. One counter.",
+      "a": "one job after the other",
+      "no": {
+       "all jobs at once, side by side": "mixes-raw-and-ready",
+       "only with new cupboards": "looks-before-use"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Spices stand right above the stove.",
+      "a": "heat, steam and reaching over flames",
+      "no": {
+       "nothing, they are close to the pot": "danger-not-seen",
+       "the color of the jars": "looks-before-use"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The fire extinguisher hangs behind the stove.",
+      "a": "fire would be between it and you",
+      "no": {
+       "it might get dusty there": "looks-before-use",
+       "it is too close to the salt": "looks-before-use"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Glasses are on the top shelf, reached by climbing on the counter.",
+      "a": "ask, and suggest a lower shelf",
+      "no": {
+       "climb slowly, in socks": "danger-not-seen",
+       "leave them there, that is their place": "far-from-its-job"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The dishwasher holds knives, points up.",
+      "a": "“A grown-up should turn those around.”",
+      "no": {
+       "“I will quickly turn them.”": "danger-not-seen",
+       "“That is how they dry best.”": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A family cooks on one hot plate in a shared kitchen.",
+      "a": "one box with all their things",
+      "no": {
+       "a separate room for each pot": "looks-before-use",
+       "cooking only at night": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“We need a bigger kitchen.” The counter holds a printer, mail and two toasters.",
+      "a": "clear one arm’s length",
+      "no": {
+       "buy a third toaster": "looks-before-use",
+       "cook on top of the mail": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The recipe is on a phone. Fingers are full of dough.",
+      "a": "on paper, at eye height",
+      "no": {
+       "in the bowl’s way on the board": "looks-before-use",
+       "in a pocket, taken out each time": "mixes-raw-and-ready"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cook takes out all things for all three dishes at once. The table is full.",
+      "a": "only what the next dish needs",
+      "no": {
+       "nothing until it is needed": "far-from-its-job",
+       "everything, but in a pile": "looks-before-use"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Raw fish is cut at 4:00, vegetables at 4:10, same board, a wipe between.",
+      "a": "vegetables, fish, then soap",
+      "no": {
+       "fish, vegetables, then soap": "mixes-raw-and-ready",
+       "both at once to save time": "mixes-raw-and-ready"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A map of the kitchen shows: sink – board – stove – plates in one line.",
+      "a": "food moves one way",
+      "no": {
+       "it looks good in pictures": "looks-before-use",
+       "it needs the fewest pots": "sees-a-problem-too-soon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A small child wants to help while soup is boiling.",
+      "a": "at a table away from the stove",
+      "no": {
+       "on a stool next to the pot": "danger-not-seen",
+       "on the floor in front of the stove": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A cook walks 6 times to a cupboard that is 5 steps away, there and back.",
+      "a": "60",
+      "no": {
+       "30": "counts-wrong",
+       "11": "counts-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You find a puddle in front of the sink. A grown-up carries a hot pan toward it.",
+      "a": "call out: “Stop, wet floor!”",
+      "no": {
+       "get a cloth and wipe between their feet": "danger-not-seen",
+       "wait and tell them at dinner": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The pot lids are always in the way. The cook uses two of them every day.",
+      "a": "hang those two near the stove",
+      "no": {
+       "buy a set of new pots with lids": "looks-before-use",
+       "hide all lids in the cellar": "looks-before-use"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cook sees badly. All jars look the same.",
+      "a": "big, clear labels, and each jar always in its place",
+      "no": {
+       "a shelf with a fine pattern": "looks-before-use",
+       "nothing, cooking needs good eyes": "all-people-alike"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The counter has one free place. Fish must be cut, and bread must be sliced.",
+      "a": "bread first, put it away, then the fish, then soap",
+      "no": {
+       "fish first, and the bread right after it": "mixes-raw-and-ready",
+       "both together": "mixes-raw-and-ready"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An oven mitt is damp. A grown-up reaches for a hot tray.",
+      "a": "“That one is wet. Take the dry one.”",
+      "no": {
+       "“Good, wet cloth keeps hands cool.”": "danger-not-seen",
+       "“Just be quick with it.”": "danger-not-seen"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shelf holds plates of five colors in no order. Everyone finds what they need.",
+      "a": "no, it works for the people who use it",
+      "no": {
+       "yes, all plates must match": "looks-before-use",
+       "yes, it is a danger": "sees-a-problem-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "kitchen-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a father who uses a wheelchair and his son",
+      "dish": "bean soup with bread",
+      "key": "things between lap and shoulder height; free floor to turn; a tray for the lap; hot pots are slid, not carried"
+     },
+     {
+      "who": "three friends sharing one small kitchen",
+      "dish": "fried rice from cold rice",
+      "key": "one place each: wash, cut, stove; call out when passing; one box per person in the refrigerator"
+     },
+     {
+      "who": "a grandmother with weak hands and her granddaughter",
+      "dish": "stuffed peppers",
+      "key": "light pans at hip height; the grown-up with strong hands lifts; a bowl for peel at the board"
+     },
+     {
+      "who": "a family with a toddler",
+      "dish": "noodle soup",
+      "key": "3 feet around the stove free; handles turned in; cords out of reach; the toddler plays at a far table"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a red and a blue pen",
+   "setup": "who cooks: {who} | the dish: {dish}",
+   "ask": "draw the kitchen from above: door, sink, board, stove, refrigerator, table | draw the way of the food in blue | mark in red where it could burn, cut or make someone fall | move two things and draw again | compare: {key} | which line got shorter?",
+   "watch": [
+    {
+     "see": "If the blue line crosses itself many times",
+     "means": "Hands and feet do extra work.",
+     "next": "Move the thing it returns to."
+    },
+    {
+     "see": "If you moved things to please a picture",
+     "means": "The cook matters more.",
+     "next": "Ask what this person can reach."
+    },
+    {
+     "see": "If red marks stand near the stove",
+     "means": "That is where most of them belong.",
+     "next": "Write what a grown-up changes there."
+    },
+    {
+     "see": "If you drew your own kitchen next to it",
+     "means": "Good: you see it with new eyes.",
+     "next": "Offer one change, and ask before you move anything."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "pauses",
+   "can": "pause",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "soup: cut vegetables 15 min; fry onions 5 min; simmer with a lid 30 min, somebody stays in the kitchen; serve",
+      "key": "board and bowls during the simmering; nothing during the frying"
+     },
+     {
+      "plan": "stir-fry: cut 20 min; high heat 6 min; serve at once",
+      "key": "clear and wipe before the heat; nothing during the 6 minutes; pan when it is cold"
+     },
+     {
+      "plan": "cookies: mix 10 min; cold dough 30 min; oven 12 min; cool 10 min",
+      "key": "bowls during the cold rest; table while they cool; a grown-up takes out the tray"
+     },
+     {
+      "plan": "fried eggs and toast: 5 min in all",
+      "key": "nothing during it; one pan, one plate afterward"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {plan}",
+   "ask": "draw a bar for the minutes | red: somebody must look at the heat all the time | green: a pause for clearing up | which three things are cleared in the first green part? | who does what? hot pans and sharp knives are a grown-up’s | compare: {key}",
+   "watch": [
+    {
+     "see": "If you put cleaning into a red part",
+     "means": "Nobody would look at the pan.",
+     "next": "Move it into a green one."
+    },
+    {
+     "see": "If the dish has no green part",
+     "means": "Then clear up before the heat goes on.",
+     "next": "Write what is cleared."
+    },
+    {
+     "see": "If you gave yourself the bowls, the table and the counter",
+     "means": "These are real jobs.",
+     "next": "Say them aloud at the next meal."
+    },
+    {
+     "see": "If the hot pan goes under water",
+     "means": "It spits and can warp.",
+     "next": "It cools down first."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "setting out food before cooking": "mise-en-place",
+  "the work triangle": "one rule of builders, not needed",
+  "timing oneself against the clock": "hurry with knives and heat hurts"
+ },
+ "lines": {
+  "loo": "you look around a kitchen; what do you see?",
+  "loo.d": "it can burn, cut, poison, start a fire or make someone fall",
+  "loo.s": "nobody gets hurt, but hands and feet do extra work",
+  "loo.f": "things stand where they are used, and nobody is at risk",
+  "loo.w1": "cleaners are kept apart from food, in their own bottles, out of children’s reach",
+  "flo.i1": "what is the simplest change?",
+  "flo.i1.why": "one bowl saves ten walks",
+  "flo.i2": "how many steps in all?",
+  "flo.i2.why": "12 × 4 × 2 = 96; one tray for all things makes it 8",
+  "flo.i3": "how many steps are saved?",
+  "flo.i3.why": "96 − 8 = 88",
+  "flo.i4": "what do you change first?",
+  "flo.i4.why": "ready food moves out of the way of drops; then the raw meat is worked on",
+  "flo.i5": "what helps?",
+  "flo.i5.why": "one washes and cuts, one is at the stove; they call: “Behind you!”",
+  "flo.i6": "what do they call?",
+  "flo.i6.why": "a short, loud word keeps people from turning into each other",
+  "flo.i7": "what is the mistake?",
+  "flo.i7.why": "cleaning as you go fits the pauses when nothing is on the heat that needs eyes",
+  "flo.i8": "what would have helped?",
+  "flo.i8.why": "a hot pan needs a free, dry, heat-proof place, planned beforehand",
+  "flo.i9": "what is easy to change?",
+  "flo.i9.why": "a place should fit the person",
+  "flo.i10": "what is a kind solution?",
+  "flo.i10.why": "heavy things belong between knee and shoulder",
+  "flo.i11": "who is it good for?",
+  "flo.i11.why": "what is used daily may stand out, if it is clean and away from the flame",
+  "flo.i12": "how does the work fit in?",
+  "flo.i12.why": "fetch, prepare, clear, cook, clear: order replaces space",
+  "flo.i13": "what speaks against it?",
+  "flo.i13.why": "steam makes them clump, and sleeves catch fire",
+  "flo.i14": "why is that a poor place?",
+  "flo.i14.why": "it hangs near the way out; a grown-up uses it only if trained, on a small fire, with the exit behind",
+  "flo.i15": "what do you do?",
+  "flo.i15.why": "climbing on counters and chairs leads to falls",
+  "flo.i16": "what do you say?",
+  "flo.i16.why": "the points can stab a hand that reaches in",
+  "flo.i17": "what makes it easier?",
+  "flo.i17.why": "one trip with the box, and nothing gets lost",
+  "flo.i18": "what would you try first?",
+  "flo.i18.why": "a free place as wide as a board changes everything",
+  "flo.i19": "what is a good place for the recipe?",
+  "flo.i19.why": "no dirty screen, no lost place",
+  "flo.i20": "what is better?",
+  "flo.i20.why": "setting out helps as long as there is room to work",
+  "flo.i21": "what order is better?",
+  "flo.i21.why": "what is eaten raw or first goes first",
+  "flo.i22": "why do cooks like that?",
+  "flo.i22.why": "washed, cut, cooked, served: nobody crosses back",
+  "flo.i23": "where does the child work?",
+  "flo.i23.why": "3 feet (1 meter) around stove and hot food stay free of children",
+  "flo.i24": "How many steps are that?",
+  "flo.i24.why": "6 × 5 × 2 = 60. The way back counts too.",
+  "flo.i25": "What do you do first?",
+  "flo.i25.why": "A short, loud word stops the walk. Then the floor is wiped.",
+  "flo.i26": "Which change comes first?",
+  "flo.i26.why": "What is used every day gets the best place. The others may stand farther away.",
+  "flo.i27": "What helps this cook most?",
+  "flo.i27.why": "A kitchen should fit the person. Fixed places can be found by hand.",
+  "flo.i28": "Which plan is safe?",
+  "flo.i28.why": "Bread is eaten as it is. So it goes first and is out of the way.",
+  "flo.i29": "What do you say?",
+  "flo.i29.why": "Water in the cloth turns to steam at once and burns.",
+  "flo.i30": "Is there a problem?",
+  "flo.i30.why": "Order is there to help. If nobody loses time and nobody can get hurt, it is fine."
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "practice/SAFETY-FACTS.md: rows on kitchen children’s zone, cleaners, falls",
+  "heavy things between knee and shoulder, tray and steps: general knowledge, from memory; steps computed"
+ ]
+}

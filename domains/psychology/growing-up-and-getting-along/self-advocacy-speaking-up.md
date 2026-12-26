@@ -22,63 +22,90 @@ status: draft
 # Self-Advocacy: Speaking Up for Yourself
 
 ## Core Idea
-Self-advocacy means knowing your needs, communicating them clearly, and standing up for yourself in a respectful way. It includes asking for help when you need it, speaking up when something is unfair, and making decisions about your own life. Self-advocacy is especially important in school (talking to teachers about challenges), in friendships (setting boundaries), and in your community (expressing your opinions). The more you practice, the more natural it becomes.
+Self-advocacy means finding out what you need and saying it to somebody who can do something about it. A good request has three pieces: what is the matter, what you ask for, and by when. You may write, sign or bring somebody along. If the answer is no, you can ask somebody else. If a grown-up hurts you, you need not negotiate: tell another grown-up.
 
 ## How It's Best Learned
-Practice specific self-advocacy scripts for common situations: asking a teacher for help, telling a friend something bothered you, requesting an accommodation you need. Discuss the difference between self-advocacy and complaining. Role-play situations where self-advocacy is needed and debrief: what felt hard, what worked, what would you do differently?
+Work alone or with any partner.
+
+1. Take an invented case.
+2. Ask who can decide this.
+3. Write what is the matter in one sentence.
+4. Write what is asked for, so that yes or no is possible.
+5. Add a day.
+6. Choose the way: speak, write, sign, or take somebody along.
+7. Plan what comes after a no and after “I will see.”
+
+If you are stuck, begin with “I need help with ...” You need not tell why if it is private: “for health reasons” is enough.
+
+If somebody hurts you, tell a grown-up you trust. If the first does not help, tell the next.
 
 ## Common Misconceptions
-- Thinking self-advocacy is selfish; standing up for your own needs is a responsibility, not a character flaw.
-- Believing that adults should automatically know what you need without you saying it; people are not mind-readers, and clear communication is your best tool.
-- Assuming self-advocacy means you always get what you want; sometimes the answer is no, but you still benefit from having made your needs known.
+- "Asking for something is selfish." Others can still say no.
+- "A kind answer is a yes." Ask what will happen and when.
+- "Whoever stays silent has no needs." Some cannot speak at that moment, and their needs count just as much.
+- A common idea is "it has to be spoken aloud and alone." A note or a companion counts too.
+- "One no is the end." Another person may be able to decide.
+- "I told somebody and nothing happened, so I must have said it wrong." The answer was wrong. Tell the next one.
 
 ## Questions
 
 ```yaml
-- question: "What does self-advocacy mean?"
+- question: "Which sentence can be answered with yes or no?"
   type: multiple-choice
   options:
-    - "Being selfish"
-    - "Speaking up for your needs and rights respectfully"
-    - "Arguing with people"
-    - "Always getting your way"
-  answer: 1
-  explanation: "Self-advocacy is respectfully expressing your needs, asking for what you need, and standing up for yourself."
-
-- question: "Speaking up for yourself is disrespectful or rude."
-  type: true-false
-  answer: false
-  explanation: "False. You can advocate for yourself respectfully. In fact, clear, honest communication is more respectful than staying silent and building resentment."
-
-- question: "You should only speak up if you're absolutely certain you're right."
-  type: true-false
-  answer: false
-  explanation: "False. You can speak up about your needs, feelings, or perspective even if you're not 100% sure. Self-advocacy is about your experience, which you know better than anyone."
-
-- question: "A teacher assigns something unclear, but everyone else seems to get it. A good self-advocacy move would be:"
-  type: multiple-choice
-  options:
-    - "Just turn in whatever you think"
-    - "Assume you're not smart enough to understand"
-    - "Raise your hand and ask for clarification"
-    - "Never tell anyone you were confused"
+    - "“It is always so loud in here.”"
+    - "“You cannot explain anything.”"
+    - "“May I sit in front from Monday?”"
+    - "“Nobody ever tells me anything.”"
   answer: 2
-  explanation: "Asking for clarification is smart self-advocacy. You're speaking up for your need to understand the assignment."
+  explanation: "It says what is wanted and from when. “Always” and “nobody ever” begin complaints, and “You cannot explain anything” is an attack."
 
-- question: "Describe a situation where speaking up for yourself would be important."
+- question: "“I will see what I can do” means that the request has been granted."
+  type: true-false
+  answer: false
+  explanation: "Nothing is decided yet. A good next question is: “When will I know?”"
+
+- question: "You can ask for something at school without telling your whole story."
+  type: true-false
+  answer: true
+  explanation: "“For health reasons” is often enough. A nurse or counselor may need to know more, and you can speak with them alone."
+
+- question: "Oskar has asked for a better seat. The teacher was kind, and for two weeks nothing has happened. What helps most now?"
+  type: multiple-choice
+  options:
+    - "Never asking her again"
+    - "Asking once more and naming a day"
+    - "Saying that she is a bad teacher"
+    - "Changing seats without a word"
+  answer: 1
+  explanation: "A day turns kind words into a plan. If that fails too, he can go to somebody else."
+
+- question: "Karim told a teacher that his cousin hits him. She said: “You two will work it out.” What should happen next, and who made the mistake?"
   type: short-answer
-  answer: "Examples: A teacher is unfair, you need accommodations, a friend is hurting you, your boundaries are being crossed, you disagree with something, you need help, you're being blamed unfairly."
-  explanation: "Good answers show recognizing when your voice matters and speaking up is necessary, not selfish."
+  answer: "He tells another grown-up the same day, such as a counselor or a nurse, or calls Childhelp at 1-800-422-4453. The mistake was the teacher’s: a report like this must be taken seriously."
+  explanation: "A good answer puts nothing on Karim and names a next person."
 ```
 
 ## Explainer
 
-**Self-advocacy is speaking up for yourself**. It's telling someone what you need, asking a question, asking for help, disagreeing respectfully, setting a boundary, or standing up for yourself. And it's hard for a lot of teens, especially if you've been taught to be quiet, be polite, or not make trouble. But self-advocacy is actually a crucial skill for your well-being.
+**Self-advocacy** means finding out what you need and saying it to somebody who can do something about it. It does not mean being loud.
 
-**Not speaking up comes with a cost**. If you never tell anyone what you need, people don't know. You get frustrated because nobody helps. You do things you don't want to do. Your needs don't matter to anyone, including yourself. You build resentment. Over time, you might not even know what you need anymore because you've spent so much time ignoring yourself.
+A request that can be answered has three pieces: what is the matter, what you ask for, and by when. For example: “I cannot see the board. May I sit in front from Monday?”
 
-**Self-advocacy isn't selfish**. It's not demanding that everyone do what you want. It's respectfully communicating your needs and boundaries so other people can understand you. Most people actually *want* to know what you need. They just can't read minds. When you tell them clearly, they can usually help or respect your boundary.
+Then find the person who can decide.
 
-**How to advocate for yourself**: Be clear about what you need ('I need help with this' instead of 'I'm confused'). Be calm and respectful. Give people a chance to respond. Listen to their perspective too. If they say no, you can negotiate, accept it, or escalate to someone who can help. The goal isn't always to get exactly what you want — it's to be heard and to communicate your needs.
+**An example.** Imani is dyslexic. She hints, “I am always so slow.” The teacher says, “You will be fine.”
 
-**It gets easier with practice**. The first time you speak up might feel scary. Your voice might shake. You might regret it. But the second time is easier. The third time, easier still. And when you finally ask for something and someone says 'yes' or takes you seriously, you realize: 'I matter. My needs are valid. I can take care of myself by speaking up.' That's powerful.
+So she writes: “I know the answers, but reading takes me longer. May I have fifteen more minutes on Friday?” The answer is “I will see.” She asks, “When will I know?” The answer is “Tomorrow.” The next day it is a yes for Friday. For the rest of the year, she goes to the counselor.
+
+A hint cannot be answered, but a request can. An open answer needs a day.
+
+At school in the US there can be a written plan, called a 504 plan or an IEP. A parent or caregiver has to agree before the school tests for it. Ask a counselor.
+
+**Other ways** are a note, signs, a device or a companion. What is private may stay private.
+
+**If you could not speak up:** that happens to most people, and sometimes silence was the safest way. It does not mean that you agreed.
+
+If a grown-up hurts you, you need not find the right words. One sentence is enough: “Somebody is hurting me.” If the first does not help, tell the next.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

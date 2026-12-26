@@ -72,6 +72,11 @@
    "looks": "gives a dangerous job to somebody who is not trained for it",
    "suggests": "may not see yet what can go wrong",
    "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "takes-a-sign-for-normal": {
+   "looks": "takes a sign of trouble for normal",
+   "suggests": "nothing dramatic happens, so you may think that this is normal",
+   "next": "ask: was it like this last month?"
   }
  },
  "tasks": [
@@ -179,7 +184,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       },
       "w": "w2"
      },
@@ -188,7 +193,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -196,7 +201,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -204,7 +209,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -212,7 +217,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -220,7 +225,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -228,7 +233,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       },
       "w": "w3"
      },
@@ -237,7 +242,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -245,7 +250,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {
@@ -253,7 +258,7 @@
       "g": "p",
       "e": {
        "o": "too-careful",
-       "n": "goes-by-the-look"
+       "n": "takes-a-sign-for-normal"
       }
      },
      {

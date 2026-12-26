@@ -1,0 +1,177 @@
+{
+ "title": "Controlling hard and soft edges",
+ "intro": "You are learning to make sudden and slow changes of gray on purpose. You also learn to use them to guide a viewer.",
+ "errors": {
+  "hardens-a-turning-form": {
+   "means": "You may be calling a slowly turning form hard, because you think of the outline of the thing.",
+   "next": "Ask whether the surface bends slowly there, or stops."
+  },
+  "softens-a-real-border": {
+   "means": "You may be calling a real border soft, perhaps thinking that all shadows and far things are soft.",
+   "next": "Ask whether one thing stops there and another begins."
+  },
+  "mixes-width-and-contrast": {
+   "means": "You may be mixing up width with darkness, since both make an edge show.",
+   "next": "Ask two questions: how far is it from one gray to the other, and how different are they?"
+  },
+  "wrong-tool": {
+   "means": "You may be choosing a step that does the opposite of what you want.",
+   "next": "Try the step on scrap paper and measure."
+  },
+  "makes-a-rule-too-strong": {
+   "means": "You may be turning a tip into a law, because the tip is right in many pictures.",
+   "next": "Look for one case in which it fails."
+  }
+ },
+ "tasks": {
+  "hard-or-soft-by-cause": {
+   "title": "Hard or soft?",
+   "about": "This checks that you can tell from its cause how an edge looks."
+  },
+  "how-wide-is-the-change": {
+   "title": "How wide is the change?",
+   "about": "This checks that you can judge edges by their width and break a rule that is too strong."
+  },
+  "two-edges-one-ruler": {
+   "title": "Two edges, one ruler",
+   "materials": "pencil, paper, eraser, scrap paper with one straight side, ruler with millimeters",
+   "setup": "Draw {a}, with light from one side. Your plan: {b}.",
+   "say": "1. For the hard edge, lay scrap along the border, shade over its rim and lift it.\n2. For the soft edge, make strokes lighter and shorter, layer by layer.\n3. Measure the width from darkest to lightest gray. Hard is 1 mm or less, soft 10 mm or more.\n4. Write both numbers beside the drawing.\n5. Cover the outlines with paper strips. Can you still tell which is round?\n6. Draw it again with the soft edge twice as wide. What does the form do?",
+   "watch": [
+    {
+     "see": "If the soft edge measures 3 millimeters:",
+     "means": "The strokes stop too close together.",
+     "next": "Add two light layers that reach farther."
+    },
+    {
+     "see": "If the hard edge is gray on both sides:",
+     "means": "The scrap slipped or your hand smudged.",
+     "next": "Clean the light side with the corner of the eraser."
+    },
+    {
+     "see": "If the ball has a dark ring all round:",
+     "means": "The outline is still there.",
+     "next": "Let it go where light turns to shade."
+    },
+    {
+     "see": "If both numbers are as planned:",
+     "means": "The edges now say round and flat.",
+     "next": "Try an egg that leans against a box."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "where-does-the-eye-land": {
+   "title": "Where does the eye land?",
+   "materials": "pencil, paper, eraser, two sheets of thin paper to trace on",
+   "setup": "Draw {p} simply, all about equally large.",
+   "say": "1. Trace it twice, as sheet A and sheet B.\n2. On A, make one thing hard-edged and all others soft.\n3. On B, give every thing the same hard edges.\n4. Decide which thing a viewer should find first on A.\n5. Show A, then B, for two seconds. Ask only, “What did you see first?” Alone, wait an hour, then look.\n6. Ask several people and tally.\n7. Say what your numbers show, and what they cannot.",
+   "watch": [
+    {
+     "see": "If viewers find another thing first:",
+     "means": "Size, place or darkness may be stronger than the edge.",
+     "next": "Change only one of these and test again."
+    },
+    {
+     "see": "If sheet B gives many different answers:",
+     "means": "Nothing stands out there.",
+     "next": "Compare how often people agree on A and on B."
+    },
+    {
+     "see": "If you explained the drawing before the test:",
+     "means": "Then viewers follow your words.",
+     "next": "Show it first and talk later."
+    },
+    {
+     "see": "If only two people were asked:",
+     "means": "That is too few to be sure.",
+     "next": "Write “two of two”, not “everybody”."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "cause": "Look at the cause. Is this edge hard (a sudden change) or soft (a slow change)? Tap one. Then tap the check mark.",
+  "cause.h": "Something stops there, so the gray changes at once.",
+  "cause.s": "The change is spread over some space.",
+  "cause.w1": "The two sides face different ways and meet in one line.",
+  "cause.w2": "Close to the thing a cast shadow has a crisp rim.",
+  "cause.w3": "The white stops at the cut.",
+  "cause.w4": "The roof stops and the sky begins.",
+  "cause.w5": "Metal ends there, cloth begins.",
+  "cause.w6": "The strip kept one side clean, so the gray stops in a line.",
+  "cause.w7": "On dry paper the paint stays where the brush stopped.",
+  "cause.w8": "The paper changes its direction in one sharp line.",
+  "cause.w9": "The book hides the apple, and that border is sudden.",
+  "cause.w10": "A corner takes gray away along a narrow track.",
+  "cause.w11": "The wall is close to the sill, so the shadow keeps a crisp rim.",
+  "cause.w12": "The tape covered the wall up to a straight line.",
+  "cause.w13": "One color stops where the other begins.",
+  "cause.w14": "A pen line changes from white to black at once.",
+  "cause.w15": "The thread changes color from one row to the next.",
+  "cause.w16": "The surface bends slowly, so the light fades slowly.",
+  "cause.w17": "Far from the thing a cast shadow gets a blurred rim.",
+  "cause.w18": "On wet paper the color spreads.",
+  "cause.w19": "The jug bends slowly, with no corner.",
+  "cause.w20": "Strokes that thin out spread the change over a long way.",
+  "cause.w21": "Blur spreads every border.",
+  "cause.w22": "Fog gets thicker bit by bit.",
+  "cause.w23": "Rubbing mixes the two grays between them.",
+  "cause.w24": "The cloth sinks slowly and rises slowly.",
+  "cause.w25": "One color goes over into the other bit by bit.",
+  "cause.w26": "The light gets weaker step by step.",
+  "cause.w27": "The farther the hand is from the table, the more its shadow blurs.",
+  "cause.w28": "The sleeve is round, so it turns into shade slowly.",
+  "cause.w29": "Wet paints mix where they meet.",
+  "cause.w30": "The movement spreads each spoke over some space.",
+  "width.i1": "What differs? Tap one. Then tap the check mark.",
+  "width.i1.why": "Both go from 2 to 8. Only the width of the change differs.",
+  "width.i2": "Which one is the harder edge? Tap one. Then tap the check mark.",
+  "width.i2.why": "Hard means sudden. How different the two grays are is another question.",
+  "width.i3": "What would help most? Tap one. Then tap the check mark.",
+  "width.i3.why": "A round form shows by its slow change.",
+  "width.i4": "Which step spoils the corner? Tap one. Then tap the check mark.",
+  "width.i4.why": "Blending spreads the change. A corner needs a sudden one.",
+  "width.i5": "What do you do? Tap one. Then tap the check mark.",
+  "width.i5.why": "The scrap keeps one side clean, so the gray stops at once.",
+  "width.i6": "What is the trouble? Tap one. Then tap the check mark.",
+  "width.i6.why": "A soft edge in paint is made while both sides are wet, or in thin layers.",
+  "width.i7": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "width.i7.why": "Close to the thing a cast shadow is crisp.",
+  "width.i8": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "width.i8.why": "In clear air a far ridge can be cut out sharply.",
+  "width.i9": "How does the rim of the shadow change? Tap one. Then tap the check mark.",
+  "width.i9.why": "The tip is farther from the table, so its shadow is more blurred.",
+  "width.i10": "What may catch the eye, just because it differs? Tap one. Then tap the check mark.",
+  "width.i10.why": "The odd one out can draw attention, also when it is soft.",
+  "width.i11": "Which single change helps? Tap one. Then tap the check mark.",
+  "width.i11.why": "One hard edge among soft ones stands out.",
+  "width.i12": "Which edge do you get? Tap one. Then tap the check mark.",
+  "width.i12.why": "Strokes that stop together make a border, even without an outline.",
+  "width.i13": "Which edge do you get? Tap one. Then tap the check mark.",
+  "width.i13.why": "The strokes thin out little by little, so the change takes space.",
+  "width.i14": "Where does its shading change slowly? Tap one. Then tap the check mark.",
+  "width.i14.why": "The side of a cone bends around. Rim and outline are borders.",
+  "width.i15": "What does the trial show? Tap one. Then tap the check mark.",
+  "width.i15.why": "Four of five is most, not all, and the care was not tested.",
+  "width.i16": "What do you do next? Tap one. Then tap the check mark.",
+  "width.i16.why": "Blending carries gray over to the light side. Add it again where it is missing.",
+  "width.i17": "What do you try? Tap one. Then tap the check mark.",
+  "width.i17.why": "Hard beside soft draws the eye. Swap the two.",
+  "width.i18": "What do you have now? Tap one. Then tap the check mark.",
+  "width.i18.why": "Only the side you rubbed changes slowly.",
+  "width.i19": "Which one is soft? Tap one. Then tap the check mark.",
+  "width.i19.why": "The egg bends slowly. The other two are borders or close shadows.",
+  "width.i20": "What does the edge do? Tap one. Then tap the check mark.",
+  "width.i20.why": "The numbers tell how wide the change is, not how dark.",
+  "width.i21": "Which case shows that this is too narrow? Tap one. Then tap the check mark.",
+  "width.i21.why": "You can make a soft edge without any rubbing.",
+  "width.i22": "What did the blur of the trees do? Tap one. Then tap the check mark.",
+  "width.i22.why": "Hard beside soft draws the eye to the hard part.",
+  "width.i23": "On which sheet will viewers agree more on the first square they notice? Tap one. Then tap the check mark.",
+  "width.i23.why": "On sheet 1 nothing stands out. On sheet 2 one square differs.",
+  "width.i24": "Which order is easier? Tap one. Then tap the check mark.",
+  "width.i24.why": "Rubbing the cloud later would smear the bird."
+ }
+}

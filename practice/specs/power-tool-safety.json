@@ -50,6 +50,11 @@
    "looks": "chooses an answer that does not fit",
    "suggests": "may be new to this, or a guess",
    "next": "look at a picture together and ask what it does"
+  },
+  "danger-means-nobody": {
+   "looks": "says nobody may do a job for a trained grown-up",
+   "suggests": "your child sees the danger, which is good. A trained grown-up can do this job safely",
+   "next": "ask: who has learned how to do this?"
   }
  },
  "lines": {
@@ -155,7 +160,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -163,7 +168,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -171,7 +176,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -179,7 +184,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -187,7 +192,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -195,7 +200,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {
@@ -203,7 +208,7 @@
       "g": "grown",
       "e": {
        "you": "does-too-much",
-       "nobody": "too-careful"
+       "nobody": "danger-means-nobody"
       }
      },
      {

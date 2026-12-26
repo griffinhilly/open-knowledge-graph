@@ -83,6 +83,16 @@
    "looks": "puts raw meat above other food",
    "suggests": "it is wrapped, after all",
    "next": "ask: where does it go if the pack leaks?"
+  },
+  "every-cold-place-is-alike": {
+   "looks": "puts other food into the vegetable drawer",
+   "suggests": "may think that every cold place is the same",
+   "next": "say: the drawer is for whole vegetables. It keeps them damp"
+  },
+  "other-guess": {
+   "looks": "picks something that does not fit the question",
+   "suggests": "may be a guess",
+   "next": "read the question again; ask: what does the cold air do here?"
   }
  },
  "lines": {
@@ -199,7 +209,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -207,7 +217,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -215,7 +225,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -223,7 +233,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -231,7 +241,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -239,7 +249,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -343,7 +353,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -351,7 +361,7 @@
       "g": "s",
       "e": {
        "d": "door-is-handy",
-       "v": "drawer-for-all"
+       "v": "every-cold-place-is-alike"
       }
      },
      {
@@ -533,7 +543,7 @@
       "show": "A pack of raw chicken lies above an open bowl of salad.",
       "a": "Its juice can drip on the salad",
       "no": {
-       "The salad gets too cold": "fuller-is-better",
+       "The salad gets too cold": "other-guess",
        "Nothing, it is wrapped": "meat-anywhere"
       }
      },
@@ -552,7 +562,7 @@
       "a": "It slowed them down",
       "no": {
        "It killed every one of them": "cold-kills-germs",
-       "Nothing at all": "cold-kills-germs"
+       "Nothing at all": "other-guess"
       }
      },
      {
@@ -570,7 +580,7 @@
       "a": "Taking things out, so that air can move",
       "no": {
        "Filling the last gaps as well, for more cold in there": "fuller-is-better",
-       "Opening the door": "fuller-is-better"
+       "Opening the door": "other-guess"
       }
      },
      {
@@ -596,8 +606,8 @@
       "show": "The refrigerator feels cold to the hand.",
       "a": "A thermometer inside shows it",
       "no": {
-       "The light goes on": "cold-kills-germs",
-       "It hums all day long": "cold-kills-germs"
+       "The light goes on": "other-guess",
+       "It hums all day long": "other-guess"
       }
      },
      {
@@ -605,8 +615,8 @@
       "show": "Somebody stands in front of the open door for five minutes and thinks.",
       "a": "It gets warmer bit by bit",
       "no": {
-       "It gets colder": "cold-kills-germs",
-       "Nothing at all": "fuller-is-better"
+       "It gets colder": "other-guess",
+       "Nothing at all": "other-guess"
       }
      },
      {

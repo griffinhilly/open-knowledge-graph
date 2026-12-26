@@ -1,0 +1,1043 @@
+{
+ "topic": "folklore-preservation-collection-methods",
+ "learner": "self",
+ "jobs": {
+  "what-went-wrong": "find the error in a collector’s work",
+  "what-is-the-least-you-need": "choose a method; a new use on any event",
+  "ask-then-collect": "produce; collect one piece with consent, or from yourself",
+  "the-hard-case": "argue; keep a record or keep a promise"
+ },
+ "understand": {
+  "what": "folklore collectors write down, record or film what people tell, sing, make and do",
+  "ask": "before anything is recorded the teller must agree, and must know what it is for, who will hear it and that he or she may stop",
+  "with": "a good record has the words, the teller’s wish about the name, place, date, occasion and listeners",
+  "loss": "each way of recording keeps something and loses something; a film also has an edge",
+  "own": "the story belongs to those who tell it; some stories are not for everybody, and then the answer is no",
+  "minors": "whoever is under 18 and is recorded or records others needs a parent or guardian who agrees"
+ },
+ "can": {
+  "judge": {
+   "claim": "explain",
+   "does": "finds the fault in a collector’s work"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "picks the simplest record that keeps what matters"
+  },
+  "collect": {
+   "claim": "produce",
+   "does": "collects one small piece with permission and a full record"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "weighs keeping a record against a teller’s wish"
+  }
+ },
+ "errors": {
+  "picks-fault-a": {
+   "looks": "thinks that permission is missing",
+   "suggests": "look for the teller’s yes, and what it was for",
+   "next": "ask: did the teller know, and was it this use?"
+  },
+  "picks-fault-n": {
+   "looks": "thinks that notes are missing",
+   "suggests": "look for place, date, occasion and listeners",
+   "next": "ask: could a stranger use this in 50 years?"
+  },
+  "picks-fault-t": {
+   "looks": "thinks that the words were secretly changed",
+   "suggests": "look for a change, and whether it is marked",
+   "next": "compare what was said with what is printed"
+  },
+  "picks-fault-r": {
+   "looks": "thinks that the work is careful",
+   "suggests": "go through the three questions: asked? noted? honest?",
+   "next": "look for the one that has no answer"
+  },
+  "picks-least-w": {
+   "looks": "thinks that paper is enough",
+   "suggests": "ask whether sound or movement carries it",
+   "next": "try to read it aloud from paper: is it all there?"
+  },
+  "picks-least-s": {
+   "looks": "thinks that sound is needed",
+   "suggests": "perhaps letters are enough, or you must see it",
+   "next": "close your eyes: is anything missing?"
+  },
+  "picks-least-f": {
+   "looks": "thinks that a film is needed",
+   "suggests": "ask whether you could follow it with your eyes shut",
+   "next": "say what the picture adds"
+  },
+  "picks-least-x": {
+   "looks": "thinks that no record can keep it",
+   "suggests": "ask whether it is a word, a sound or a movement after all",
+   "next": "name what a visitor would have that a viewer has not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-went-wrong",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "a": "nobody was asked, or the no was not respected",
+     "n": "the notes are missing something needed",
+     "t": "the words were changed and nobody is told",
+     "r": "nothing: this is careful work"
+    },
+    "items": [
+     {
+      "t": "He lets the phone run in his pocket while the women sing.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Only for you,” said the old sailor. Now the story is online.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She agreed to notes. He films as well.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The singer wants the file deleted. “It is so good,” says the collector and keeps it.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "He asked the teacher whether he may record the children. Their parents hear of it from the radio.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The song is sung only at burials, and strangers are asked not to write it down. He writes it down at home from memory.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“They were happy to sing, so they surely do not mind the CD.”",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The healer said that this part is not for outsiders. It is printed with a star: “secret”.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Her name was to stay out of it. It is in the caption of the photo.",
+      "g": "a",
+      "e": {
+       "n": "picks-fault-n",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A perfect recording. On the label it says “song, woman, summer”.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "In the notebook there are 30 riddles. From whom? “From all sorts of people.”",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The dance is done like this.” He does not say that it was shown to him in a studio and not at a feast.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The jokes are all there. That they were told at a wake, to comfort people, he remembers only years later.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The box holds forty tapes. The list that belonged to them was thrown away.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The game is described, but not how old the players were or where they stood.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "She writes: “They all laughed.” Who was there? She did not write it down.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The date on the page is the day on which he typed it, six years after the visit.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The archive gets the recipe without a word about the language in which it was told.",
+      "g": "n",
+      "e": {
+       "a": "picks-fault-a",
+       "t": "picks-fault-t",
+       "r": "picks-fault-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The teller said “the devil”. The book has “a bad man”. There is no note.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "He joins two versions into one and writes: “told by Mrs. Lindqvist”.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The dialect has become neat schoolbook English. The foreword says: “word for word”.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The tale had no ending. She makes one up and sees no need to mention it.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In the interview he coughs, stops and corrects himself. In print he speaks like a judge, “exactly as recorded”.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“I made the grandmother a bit poorer. It sounds more real.” Readers do not learn of it.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The third verse is by the editor. It stands there like the others.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The film is cut so that the answer comes after another question.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He translates a rude joke as “a merry remark” and moves on.",
+      "g": "t",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "r": "picks-fault-r"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“May I record this? It is for a school archive. You can stop at any time.” “Yes.” Then she presses the button.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Under the text it says: “I left out two names; the teller asked me to.”",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "He reads her the page. “I did not say it like that.” He corrects it with her.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“No,” says the old man. She thanks him, drinks her tea and writes nothing.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "On each sheet: place, day, occasion, who was listening, how the teller wants to be named.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Two versions of the song stand side by side, each with its singer.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The museum sends a copy of the film to the village before it shows it to anybody else.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "“This word I could not hear,” stands in the margin, with the minute.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Sofia is thirteen. Her father has agreed, her aunt wants to tell, and both know that it is for class.",
+      "g": "r",
+      "e": {
+       "a": "picks-fault-a",
+       "n": "picks-fault-n",
+       "t": "picks-fault-t"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-least-you-need",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "least",
+    "groups": {
+     "w": "words on paper",
+     "s": "a sound recording",
+     "f": "a film",
+     "x": "none of the three keeps it"
+    },
+    "items": [
+     {
+      "t": "the names of the seven winds in the fishermen’s talk",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "in which order the guests are served",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the plot of the tale about the clever tailor",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "how much flour, water and salt belong in the flat bread",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the riddle “What has teeth and cannot bite?” and its answer",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "who taught the song to whom, back to 1910",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the rule that nobody whistles on board",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "what a word for “lazybones” means in the valley",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "on which days of the year the bells were rung",
+      "g": "w",
+      "e": {
+       "s": "picks-least-s",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the tune to which the skipping rhyme is sung",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "how the vowels sound in the oldest dialect of the island",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the way she makes her voice shake when the ghost speaks",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the call with which a shepherd brings the goats home",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "how his voice slides from a whisper to a shout in one breath",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the second voice that hums under the melody",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "how the auctioneer’s words run into one another",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "how the old bell hums on after the last stroke",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "how the singing of the crowd swells and dies away",
+      "g": "s",
+      "e": {
+       "w": "picks-least-w",
+       "f": "picks-least-f",
+       "x": "picks-least-x"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "how the fingers cross in the string figure called the ladder",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "how the dancers’ feet cross and turn in the fast part",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the hand sign with which market women show a price in silence",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "how the potter thins the edge without a wheel",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "how the wrestlers circle each other before the match",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the face that he pulls while his voice stays quite serious",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "how the bow is tied so that it opens with one pull",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "how two people fold the big cloth toward each other",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "how the masks are turned while the drum is silent",
+      "g": "f",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "x": "picks-least-x"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the smell of the hay in the barn where they told it",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "what it is like to be the one she looks at when she says “you”",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "that tomorrow she will tell it differently because you ask",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "the warmth of the oven at your back while the wolf howls",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "the hour of walking there together before the first song",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "the taste of the bread that belongs to the blessing",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "that you may ask in the middle: “And what was the dog’s name?”",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "what the others think of quietly when the old name is spoken",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "being handed the drum: “Now you.”",
+      "g": "x",
+      "e": {
+       "w": "picks-least-w",
+       "s": "picks-least-s",
+       "f": "picks-least-f"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-then-collect",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a rhyme or a counting-out game",
+      "a": "for what is it used, and who begins?"
+     },
+     {
+      "w": "a saying and when it is said",
+      "a": "what does it mean to somebody who hears it for the first time?"
+     },
+     {
+      "w": "the rules of a game that was never printed",
+      "a": "what happens in a quarrel about the rules?"
+     },
+     {
+      "w": "how somebody makes a thing: a knot, a paper boat, a flat bread told in words",
+      "a": "which step goes wrong most often?"
+     }
+    ]
+   },
+   "materials": "paper and pencil; no recording device is needed",
+   "setup": "what you collect: {w}",
+   "ask": "choose the teller: yourself, or somebody you know well and see anyway; no strangers, nobody online | tell what it is for and who will read it, and ask whether you may write it down; a no is fine, then take a piece of your own | ask how the person wants to be named; “a neighbor” is a name too | write exactly what is said or done | ask: {a} | add place, day, occasion and who was there | read it aloud to the teller and correct it together | finish with one line: what does my page not hold?",
+   "watch": [
+    {
+     "see": "the teller says no or stops in the middle",
+     "means": "that is a right, not a failure",
+     "next": "thank them, write nothing down and take a piece of your own"
+    },
+    {
+     "see": "your page sounds smoother than what you heard",
+     "means": "you have started to edit",
+     "next": "put one real phrase back in"
+    },
+    {
+     "see": "the story turns to something painful or private",
+     "means": "this is not what you asked for",
+     "next": "put the pencil down and listen; if you are worried about somebody, tell a grown-up whom you trust"
+    }
+   ],
+   "safety": "Collect only from people whom you know and see anyway. Say what it is for, ask first and accept a no. No recording of sound, picture or film unless the teller agrees and, for everybody under 18, a parent or guardian agrees too. Put no names, addresses or voices online."
+  },
+  {
+   "id": "the-hard-case",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The last singer of a song is ill. She says: “When I am gone, burn the tape.” The archive says that the song would be lost to the world.",
+      "s": "the singer decides about her voice and her song; a promise counts",
+      "o": "her grandchildren may one day look for this song",
+      "q": "who else could be asked, while she can still be asked?"
+     },
+     {
+      "c": "In 1905 a collector wrote down a tale and noted only “an old man”. Today a village says that the tale is theirs and wants it back.",
+      "s": "it was taken without asking, and the village knows what it is for",
+      "o": "many people have learned from the book, and copies are everywhere",
+      "q": "what can be given back when copies exist?"
+     },
+     {
+      "c": "A band makes a hit from a lullaby that a grandmother once sang into a microphone for a museum.",
+      "s": "she agreed to the museum, not to a hit; the family should be asked and share in it",
+      "o": "songs have always wandered and been changed",
+      "q": "does it matter that money is made with it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c}",
+   "ask": "one side: {s} | the other side: {o} | write the best reason for each in two sentences, as its own people would say it | answer: {q} | write a solution in three sentences | write who loses something by your solution, and what you would say to that person",
+   "watch": [
+    {
+     "see": "one side sounds silly in your words",
+     "means": "then it is not yet its best reason",
+     "next": "write it so that its people would nod"
+    },
+    {
+     "see": "your solution pleases everybody",
+     "means": "that is rare",
+     "next": "look again for the one who pays for it"
+    },
+    {
+     "see": "you cannot decide",
+     "means": "people who do this work often cannot either",
+     "next": "write what you would have to know"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what counts as folklore": "folklore-definition-traditions",
+  "how oral poets work": "oral-tradition-transmission-variation",
+  "the Grimms’ changes in detail": "grimm-brothers-collection-preservation",
+  "copyright law": "differs by country and is not settled for folklore"
+ },
+ "sources": [
+  "https://www.folklore-society.com/resources/ethics-guidelines-for-collecting-folklore",
+  "https://americanfolkloresociety.org/our-work/position-statement-human-subjects/ (summary only)",
+  "https://en.wikipedia.org/wiki/Brothers_Grimm"
+ ],
+ "lines": {
+  "fault": "what is wrong with this collector’s work, if anything?",
+  "fault.a": "the teller did not agree to this",
+  "fault.n": "later nobody can say who, where, when or on what occasion",
+  "fault.t": "the reader is made to think that this is what was said",
+  "fault.r": "asked, noted and honest",
+  "fault.w1": "they do not know that they are being recorded",
+  "fault.w2": "the yes was for one listener",
+  "fault.w3": "film was never spoken of",
+  "fault.w4": "a no afterward is a no too",
+  "fault.w5": "the families had to be asked",
+  "fault.w6": "he goes around the wish of the group",
+  "fault.w7": "singing is not the same as agreeing to a sale",
+  "fault.w8": "the star does not make it right",
+  "fault.w9": "the promise about the name is broken",
+  "fault.w10": "who, where and what year are missing",
+  "fault.w11": "no riddle can be traced to a teller",
+  "fault.w12": "the occasion is missing",
+  "fault.w13": "the occasion changes what the jokes mean",
+  "fault.w14": "without the list the tapes are mute",
+  "fault.w15": "nobody could play it from this",
+  "fault.w16": "the listeners are missing",
+  "fault.w17": "when it was told remains open",
+  "fault.w18": "a translation needs its source noted",
+  "fault.w19": "a changed word without a sign",
+  "fault.w20": "Mrs. Lindqvist never told it so",
+  "fault.w21": "the foreword says something untrue",
+  "fault.w22": "the ending is her own",
+  "fault.w23": "the print hides the real speech",
+  "fault.w24": "an invented fact about a real person",
+  "fault.w25": "the reader cannot tell it apart",
+  "fault.w26": "the cut changes what was said",
+  "fault.w27": "the reader gets something else and does not know it",
+  "fault.w28": "she says what it is for and waits for the yes",
+  "fault.w29": "the change is marked, with a reason",
+  "fault.w30": "the teller has the last word on her words",
+  "fault.w31": "a no is accepted, also without a reason",
+  "fault.w32": "a stranger could use this sheet",
+  "fault.w33": "nothing is joined in secret",
+  "fault.w34": "the people in it see it first",
+  "fault.w35": "the gap is shown",
+  "fault.w36": "the family and the teller know and agree",
+  "least": "what is the simplest record that keeps this?",
+  "least.w": "letters are enough for it",
+  "least.s": "you must hear it, but need not see it",
+  "least.f": "you must see how it is done",
+  "least.x": "it is in being there",
+  "least.w1": "seven words fit on a card",
+  "least.w2": "a list is enough",
+  "least.w3": "the events can be told in a page",
+  "least.w4": "amounts are numbers and words",
+  "least.w5": "question and answer need no sound",
+  "least.w6": "a line of names and years",
+  "least.w7": "a rule can be written in one line",
+  "least.w8": "a meaning is explained in words",
+  "least.w9": "a calendar will do",
+  "least.w10": "the tune is in the ear, not in the text",
+  "least.w11": "letters cannot carry the exact sound",
+  "least.w12": "the ghost is in the voice",
+  "least.w13": "it is a sound and nothing else",
+  "least.w14": "the slide is in the voice, not in the words",
+  "least.w15": "two voices at once",
+  "least.w16": "you have to hear them run",
+  "least.w17": "Words can only say that it hums.",
+  "least.w18": "a swell of sound must be heard",
+  "least.w19": "you must see where each finger goes",
+  "least.w20": "feet are seen, not heard",
+  "least.w21": "a sign without a sound",
+  "least.w22": "the hands do what words cannot say",
+  "least.w23": "the way they move has to be seen",
+  "least.w24": "the joke is in the face",
+  "least.w25": "a movement of the hands",
+  "least.w26": "the steps fit together",
+  "least.w27": "nothing can be heard here",
+  "least.w28": "no record has a smell",
+  "least.w29": "you would have to sit there",
+  "least.w30": "a record cannot answer you",
+  "least.w31": "your back is not in the picture",
+  "least.w32": "nobody walked it with the viewer",
+  "least.w33": "taste cannot be recorded",
+  "least.w34": "a film goes on without listening",
+  "least.w35": "thoughts are not in the record",
+  "least.w36": "the record never hands it to you"
+ }
+}

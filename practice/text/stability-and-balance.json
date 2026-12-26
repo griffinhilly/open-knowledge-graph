@@ -25,6 +25,10 @@
   "strong-is-stable": {
    "means": "Breaking and tipping both end on the floor, so your child may mix them up.",
    "next": "Ask, \"Is it in pieces, or only lying down?\""
+  },
+  "lower-or-wider-missed": {
+   "means": "Your child may look at the change itself, not at how low or how wide the thing is now.",
+   "next": "Ask, \"Is it lower now? Is its foot wider?\""
   }
  },
  "tasks": {

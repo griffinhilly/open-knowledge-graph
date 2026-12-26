@@ -1,0 +1,771 @@
+{
+ "topic": "affordance-signifiers-usability",
+ "learner": "self",
+ "understand": {
+  "aff": "affordance: what a certain person can do with a thing, whether they know it or not",
+  "sig": "signifier: any sign that can be perceived and tells what can be done, or where",
+  "person": "the same thing allows different people different actions: a step is a way up for one person and a barrier for a wheelchair user",
+  "four": "four cases: possible and shown; possible and not shown (hidden); shown and not possible (false sign); neither",
+  "chance": "signs need not be planned: a worn path over the grass, a queue, an empty platform",
+  "senses": "a sign should reach more than one sense: a word, a shape one can feel, a sound; color alone is not enough",
+  "size": "targets on a screen: at least 24 by 24 pixels or enough room around them"
+ },
+ "can": {
+  "can": {
+   "claim": "recognize",
+   "does": "tells what is possible from what is shown"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "separates action, sign and person in single cases"
+  },
+  "thing": {
+   "claim": "transfer",
+   "does": "finds a misleading thing and gives it a better sign"
+  },
+  "feel": {
+   "claim": "produce",
+   "does": "designs a sign that can be felt"
+  }
+ },
+ "errors": {
+  "possible-for-shown": {
+   "looks": "mixes what can be done with what is shown",
+   "suggests": "the two mostly go together",
+   "next": "cover the sign: can it still be done?"
+  },
+  "shown-for-possible": {
+   "looks": "believes the sign",
+   "suggests": "signs are right most of the time",
+   "next": "what happens if one really tries?"
+  },
+  "same-for-everyone": {
+   "looks": "thinks that a thing allows the same to all",
+   "suggests": "we start from our own body",
+   "next": "and with full hands? from a wheelchair? with eyes closed?"
+  },
+  "signs-only-by-makers": {
+   "looks": "counts only signs that somebody planned",
+   "suggests": "the word design suggests it",
+   "next": "what do the traces of others tell?"
+  },
+  "blames-the-user": {
+   "looks": "puts the fault on the user",
+   "suggests": "afterward the right way seems plain",
+   "next": "how many people make the same mistake?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-it-and-does-it-show",
+   "can": "can",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "can",
+    "groups": {
+     "b": "it can, and it shows",
+     "h": "it can, but nothing shows it",
+     "f": "it shows, but it cannot"
+    },
+    "items": [
+     {
+      "t": "A bar across the door says “Push”, and the door opens when pushed.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A zipper with a tab that moves when you pull it.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "Underlined blue words lead to another page.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A slot has the shape of a coin and takes coins.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A worn path across the grass leads to the lake.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "The lid has an arrow; turned that way, it comes off.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A knob with grooves, and it can be turned.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A box with the word “Name” and a blinking line; letters appear when you type.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A bench at the bus stop, and one can sit on it.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "Raised dots on the button say “2”, and it goes to floor 2.",
+      "g": "b",
+      "e": {
+       "h": "possible-for-shown",
+       "f": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A photo gets larger if you tap it twice; nothing says so.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The smooth cupboard front springs open if you press it; it looks like a wall.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The gray label is really a button.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "Under the rug there is a trap door.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The lamp gets brighter if you hold the switch down; nobody told us.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "Shaking the phone takes back the last word; the screen is silent about it.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The table has a drawer without knob or gap.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "A blank strip of the wall in the bathroom turns on the water when touched.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The map can be moved with a finger; it looks like a picture.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "The bench has storage in it, but the seat looks fixed.",
+      "g": "h",
+      "e": {
+       "b": "possible-for-shown",
+       "f": "possible-for-shown"
+      }
+     },
+     {
+      "t": "A handle on a door that must be pushed.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "The words are blue and underlined, but nothing happens on a tap.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A door is painted on the wall.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "The button “Send” is there, but it is dead.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A drawer front with a knob; behind it is solid wood.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "An arrow says “Exit”, and the passage is bricked up.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A bell button that is not joined to any bell.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A keyhole that is only a drawing.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "A sign says “Take one”, and the box is empty and screwed shut.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     },
+     {
+      "t": "The dial has numbers up to 9, but it stops turning at 3.",
+      "g": "f",
+      "e": {
+       "b": "shown-for-possible",
+       "h": "shown-for-possible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-this-person-do",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A button is on the page, but it looks like plain text. If you tap it, the form is sent.",
+      "a": "the signifier",
+      "no": {
+       "the affordance": "possible-for-shown",
+       "both of them": "possible-for-shown"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A step, eight inches high, in front of a shop.",
+      "a": "to get in only if there is a ramp",
+      "no": {
+       "the same as everybody else": "same-for-everyone",
+       "to go up if it is well marked": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In fresh snow one track leads around the frozen pond, none across it.",
+      "a": "that others chose the way around",
+      "no": {
+       "nothing: nobody put up a sign": "signs-only-by-makers",
+       "that the ice is thick enough": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "27 of 30 visitors push a door that must be pulled. It has a flat plate.",
+      "a": "in the plate",
+      "no": {
+       "in the visitors": "blames-the-user",
+       "in the weather": "blames-the-user"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A door has a flat plate, but it must be pulled. The owner may change one thing.",
+      "a": "a handle one can grip",
+      "no": {
+       "a sign “Please pay attention”": "blames-the-user",
+       "a fresh coat of white paint": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A platform is empty, and the clock says 10:02.",
+      "a": "a sign that it may have left",
+      "no": {
+       "a proof that no trains run today": "shown-for-possible",
+       "no sign, as nobody planned it": "signs-only-by-makers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A screen shows a red dot and a green dot: off and on. Nothing else.",
+      "a": "for people who cannot tell red from green",
+      "no": {
+       "for people who have a new phone or tablet": "same-for-everyone",
+       "for people who like other colors better": "same-for-everyone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A button on a screen is 12 by 12 pixels, right beside three others.",
+      "a": "24 by 24, or room around it",
+      "no": {
+       "a brighter color for each one": "possible-for-shown",
+       "12 by 12, if it has a sign": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cup without a handle holds hot tea.",
+      "a": "a way to hold it without heat",
+      "no": {
+       "a decoration at the side": "signs-only-by-makers",
+       "nothing: one can hold a cup": "same-for-everyone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lin finds out by chance that two fingers turn the map around. She has used the app for a year.",
+      "a": "yes, only hidden",
+      "no": {
+       "no, since she did not know it": "possible-for-shown",
+       "no, since nobody used it": "possible-for-shown"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A painted zebra crossing ends at a wall.",
+      "a": "It says “cross here”, but one cannot.",
+      "no": {
+       "It says nothing, and one can cross.": "signs-only-by-makers",
+       "It allows crossing, as it is painted.": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An elevator button has a number, raised dots and a light.",
+      "a": "They reach different people and moments.",
+      "no": {
+       "One of the three would do for everybody.": "same-for-everyone",
+       "The more signs, the more can be done.": "possible-for-shown"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A chair stands in front of a door in a café, on its own.",
+      "a": "a sign not to go in",
+      "no": {
+       "a place to sit and wait for the cook": "shown-for-possible",
+       "nothing, because it is only a chair": "signs-only-by-makers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“An affordance is a sign that tells you what to do.”",
+      "a": "It is what one can do; the sign is separate.",
+      "no": {
+       "Nothing; the two words mean exactly the same.": "possible-for-shown",
+       "It is what the maker wanted one to do with it.": "signs-only-by-makers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A shelf is 6 feet high. The label says “Help yourself”.",
+      "a": "whoever cannot reach the shelf",
+      "no": {
+       "whoever can read the label": "same-for-everyone",
+       "nobody: the label is clear": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An app adds a tour of nine pages that explains its buttons.",
+      "a": "buttons that carry their own words",
+      "no": {
+       "a second tour that explains the first": "blames-the-user",
+       "a test that users have to pass first": "blames-the-user"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A light switch works a lamp in another room. People press it, nothing happens, they press again.",
+      "a": "a sign of what it does",
+      "no": {
+       "the strength to press it": "blames-the-user",
+       "a second switch beside it": "possible-for-shown"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A flag on a pole stands straight out to the east.",
+      "a": "where the wind blows",
+      "no": {
+       "where the harbor is": "shown-for-possible",
+       "nothing: it is a decoration": "signs-only-by-makers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A page has twenty things that look like buttons. Five of them do nothing.",
+      "a": "not to trust the look",
+      "no": {
+       "to press each of them twice": "blames-the-user",
+       "to find the five beautiful": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A door has equal handles on both sides. From one side it must be pushed.",
+      "a": "a flat plate on the push side",
+      "no": {
+       "a red handle on the push side": "same-for-everyone",
+       "a larger handle on both sides": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cook works with gloves. The new stove has a smooth glass panel that needs a bare finger.",
+      "a": "what can be done with the stove",
+      "no": {
+       "only how the stove looks now": "possible-for-shown",
+       "nothing: others can use it": "same-for-everyone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An organizer wants people to leave coats in room 4. No one does.",
+      "a": "see what people meet at the entrance",
+      "no": {
+       "write that people are thoughtless": "blames-the-user",
+       "print the same sign in a nicer frame": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A plastic plant stands in a pot; many people water it.",
+      "a": "a false sign",
+      "no": {
+       "a hidden action": "possible-for-shown",
+       "a broken pot": "blames-the-user"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two jars have the same lid. One opens by turning, one by pulling.",
+      "a": "a lid that is easy to open and shows how",
+      "no": {
+       "the same lids, with a kinder color on them": "same-for-everyone",
+       "a word on the lid: “Easy to open!”": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A web page says “Swipe for more”, but swiping does nothing.",
+      "a": "The sign promises an action that is not there.",
+      "no": {
+       "The action is there, but no sign tells of it.": "possible-for-shown",
+       "Nothing: the words are easy to read.": "shown-for-possible"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A gray bar at the edge of a screen can be pulled out like a drawer. Now a small tab is drawn on the bar.",
+      "a": "only the sign",
+      "no": {
+       "only what can be done": "possible-for-shown",
+       "both of them": "possible-for-shown"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A lid turns only if you press it down hard first. Some people with sore hands cannot open it.",
+      "a": "The jar opens for some people and not for others.",
+      "no": {
+       "The jar opens for all, for the lid can be turned.": "same-for-everyone",
+       "Those who cannot open it should try harder.": "blames-the-user"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In a library one shelf has a smooth, worn edge. The others look new.",
+      "a": "Many people have reached for this shelf.",
+      "no": {
+       "Nothing, for nobody planned it as a sign.": "signs-only-by-makers",
+       "The builder wanted people to rub the edge.": "signs-only-by-makers"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A box of paper towels has a drawing on it: a hand under the slot. There is no word and nothing to feel.",
+      "a": "people who cannot see it",
+      "no": {
+       "people who cannot read": "same-for-everyone",
+       "nobody: a picture reaches everyone": "same-for-everyone"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Eleven of twelve new users tap the picture of a house to get to the start page, and it works.",
+      "a": "The sign fits the action.",
+      "no": {
+       "The twelfth user was careless.": "blames-the-user",
+       "A picture can never be a sign.": "signs-only-by-makers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "door-that-explains-itself",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "doors in a building where you are allowed to be"
+     },
+     {
+      "x": "packages and lids in a kitchen: cereal box, milk carton, jar"
+     },
+     {
+      "x": "light switches, or the buttons of a remote control"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "look at: {x}",
+   "ask": "choose five; for each write: what can be done? what shows it? | which one fools people? how do you know: did you see it, or did it happen to you? | draw it as it is and beside it with one better sign; no long text | think of three people: one with full hands, one who cannot see, one who is smaller than you: what can each do, and what tells them? | show both drawings to someone and ask: What would you do here? Do not explain",
+   "watch": [
+    {
+     "see": "the new sign is a sentence",
+     "means": "words are the quick way",
+     "next": "could the shape say it, so that a hand understands?"
+    },
+    {
+     "see": "all five are fine",
+     "means": "good things are easy to overlook",
+     "next": "ask others which thing they always get wrong"
+    },
+    {
+     "see": "explains the drawing before the other has answered",
+     "means": "then you test your talk, not the sign",
+     "next": "say only: What would you do here?"
+    }
+   ],
+   "safety": "only look at and use things you use every day; leave locks, alarms, emergency doors, stoves, sockets and medicine alone"
+  },
+  {
+   "id": "eyes-closed-hands-only",
+   "can": "feel",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "three equal jars: rice, beans, buttons"
+     },
+     {
+      "x": "three equal notebooks: math, reading, private"
+     },
+     {
+      "x": "three equal drawers: socks, shirts, papers"
+     }
+    ]
+   },
+   "materials": "paper, pencil, string; things that cannot break",
+   "setup": "things: {x}",
+   "ask": "invent a mark for each that a finger can tell apart: number of folds, a tied string, a torn corner | make the marks from paper | sit down, close your eyes, mix the things on the table and sort them by touch | then a partner tries who does not know the marks; what do they think each one means? | which mark says by itself what is inside, and which has to be learned?",
+   "watch": [
+    {
+     "see": "the marks differ only a little",
+     "means": "eyes helped when they were made",
+     "next": "one fold, three folds: a large difference"
+    },
+    {
+     "see": "a mark must be explained",
+     "means": "most signs are learned at some time",
+     "next": "could a bean on the lid say it at once?"
+    },
+    {
+     "see": "it works only with both hands free",
+     "means": "news about the person and the thing",
+     "next": "how would it work with one hand?"
+    }
+   ],
+   "safety": "sit down before you close your eyes; no glass, no kitchen chemicals or medicine"
+  }
+ ],
+ "left_out": {
+  "answers after a press": "feedback-and-interaction-design",
+  "same sign everywhere": "consistency-and-coherence",
+  "how strong a sign is": "visual-hierarchy-in-design"
+ },
+ "sources": [
+  "https://jnd.org/signifiers-not-affordances/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+ ],
+ "lines": {
+  "can": "can it be done, and does it show?",
+  "can.b": "The action works, and something one can perceive tells of it.",
+  "can.h": "The action works, but a newcomer finds no sign of it.",
+  "can.f": "A sign promises an action that does not work here.",
+  "who.i1": "What is missing?",
+  "who.i1.why": "Sending works, so the action is there; only a sign of it is missing.",
+  "who.i2": "What does it allow a person in a wheelchair to do?",
+  "who.i2.why": "What a thing allows depends on who meets it; a mark does not make the step lower.",
+  "who.i3": "What can this tell you?",
+  "who.i3.why": "Traces are signs too, though nobody planned them. They do not prove that the ice is unsafe or safe: stay off it.",
+  "who.i4": "Where would you look for the fault?",
+  "who.i4.why": "If almost all make the same mistake, the sign asks for it: a flat plate says push.",
+  "who.i5": "What helps most?",
+  "who.i5.why": "A handle asks to be pulled, without a word.",
+  "who.i6": "What is this for somebody who wants the train at 10:00?",
+  "who.i6.why": "An empty platform tells something by accident; it is a hint and no proof.",
+  "who.i7": "For whom is this not a sign?",
+  "who.i7.why": "About 1 in 12 men has some trouble with colors, most often red and green. Words would help.",
+  "who.i8": "What does the web standard ask for?",
+  "who.i8.why": "Fingers are wide and hands may shake; a small target is easy to miss.",
+  "who.i9": "What does a handle add?",
+  "who.i9.why": "It allows a new action, holding without a burn, and it shows where the hand goes.",
+  "who.i10": "Was the action possible during that year?",
+  "who.i10.why": "What can be done does not depend on whether somebody knows it.",
+  "who.i11": "What does it signify, and what does it allow?",
+  "who.i11.why": "The sign and the possibility fall apart: a false sign.",
+  "who.i12": "Why three signs for one thing?",
+  "who.i12.why": "Eyes, fingertips, and the light that says: it has heard you.",
+  "who.i13": "What do many guests take it for?",
+  "who.i13.why": "An object in the way of a door is often read like that, whether meant or not.",
+  "who.i14": "What would you correct?",
+  "who.i14.why": "A hidden drawer can be opened though no sign tells of it.",
+  "who.i15": "Whom does the label promise too much?",
+  "who.i15.why": "A child or a person who is sitting can read the invitation and cannot take part.",
+  "who.i16": "What may be a better way?",
+  "who.i16.why": "A word on the button is there at the moment it is needed.",
+  "who.i17": "What do they lack?",
+  "who.i17.why": "The action works, but no one here can perceive that; a label or a small light would tell.",
+  "who.i18": "What can a sailor read from it?",
+  "who.i18.why": "It was put up for another reason and still tells of the wind.",
+  "who.i19": "What will users learn?",
+  "who.i19.why": "False signs spoil the true ones as well.",
+  "who.i20": "What would show the difference by touch?",
+  "who.i20.why": "A plate cannot be gripped; one can feel that, also in the dark.",
+  "who.i21": "What has changed for the cook?",
+  "who.i21.why": "With gloves the old knobs worked, the panel does not: the possible actions are others for this person.",
+  "who.i22": "What should come first?",
+  "who.i22.why": "Maybe the sign is behind the open door; look before you change anything.",
+  "who.i23": "What is the plant here?",
+  "who.i23.why": "It looks as if water would help it, and it does not.",
+  "who.i24": "What helps a person with weak hands most?",
+  "who.i24.why": "Both must be right: it must be possible for this person, and it must show.",
+  "who.i25": "What is wrong?",
+  "who.i25.why": "The words are a signifier. The action is missing, so this is a false sign.",
+  "who.i26": "What did the tab change?",
+  "who.i26.why": "The bar could be pulled out before; the tab only shows it.",
+  "who.i27": "Which sentence is right?",
+  "who.i27.why": "What a thing allows depends on the person who uses it.",
+  "who.i28": "What does the worn edge suggest?",
+  "who.i28.why": "Use leaves traces. They are a hint that nobody planned, and no proof.",
+  "who.i29": "Whom does this sign miss?",
+  "who.i29.why": "A picture needs no reading, but it does need sight. An edge to feel would help.",
+  "who.i30": "What does this show?",
+  "who.i30.why": "Most newcomers read the sign as meant, and the action is there. For the twelfth, a word beside it may help."
+ }
+}

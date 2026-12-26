@@ -22,62 +22,95 @@ status: validated
 # Stocks and Broths
 
 ## Core Idea
-Stocks and broths are foundational liquids that provide depth of flavor to soups, sauces, risottos, and braises. Stock is made primarily from bones and connective tissue simmered for hours, extracting gelatin that gives body and richness — a well-made stock sets to a jelly when chilled. Broth is made from meat and is lighter in body but more immediately flavorful. Both begin with mirepoix (onions, carrots, celery in a 2:1:1 ratio) and aromatics. The key technical discipline is maintaining a gentle simmer rather than a boil: boiling emulsifies fat and proteins into the liquid, producing a cloudy, greasy result, while simmering allows impurities to rise as scum that can be skimmed for clarity.
+Put bones, meat, vegetables or herbs in water and warm it gently, and their taste moves into the water. That is stock or broth, two words used differently, so read the list on the box. Skin and joints give gelatin, which makes it feel full and sets to jelly in the cold. Salt comes last, because water boils away and salt stays. A grown-up pours it into flat boxes within 2 hours, 1 hour if it is hotter than 90°F.
 
 ## How It's Best Learned
-Save chicken carcasses and roast them before simmering to make a roasted chicken stock, comparing the depth of flavor to a stock made from raw bones. Learn to skim scum during the first 30 minutes of simmering. Chill the finished stock and observe whether it gels — if it does, it has good body; if not, more bones or longer simmering is needed next time.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Write two lists: gives taste and gives body. Body means how full it feels in the mouth.
+2. Put ten things from your kitchen on the lists.
+3. Read two boxes in a shop. What is in the stock, and what is in the broth?
+4. Plan a stock for one dish: three things for taste, one for body or none.
+5. Plan the cooling: how many flat boxes, and by what time?
+6. When a grown-up cooks it, taste a cooled spoonful before and after the salt.
+
+If you are stuck, ask: does this give taste, or does it change how it feels?
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- Store-bought broth is equivalent to homemade stock — commercial products rarely contain enough gelatin to provide body and often rely on salt and flavorings to compensate for short cooking times.
-- Stock needs to simmer for 24+ hours — chicken stock reaches peak extraction in 4-6 hours and beef stock in 8-12 hours; beyond that, flavors can become dull and bitter from over-extraction.
-- Bone broth is nutritionally different from regular stock — "bone broth" is a marketing term for traditional stock; the product and process are essentially the same.
+- “Stock is always bones and broth is always meat.” Many say so, many do not. Read the list.
+- “If it does not set to jelly, it failed.” Vegetable stock never sets, and light broths need not.
+- “Salt goes in first.” Water boils off and salt stays.
+- “It cools by itself on the stove.” A big pot stays warm for hours. Flat boxes go into the cold within 2 hours, 1 hour if it is hotter than 90°F.
+- “A hard boil is faster and better.” It makes the liquid cloudy. That is only good if you want it.
 
 ## Questions
 
 ```yaml
-- question: "You bring your chicken stock to a vigorous boil for the first hour to speed up the process. When finished, the stock is cloudy and has a greasy mouthfeel. What caused this?"
+- question: "A cold stock has set to jelly. What does that tell you?"
   type: multiple-choice
   options:
-    - "The stock was cooked for too long, extracting bitter compounds from the bones"
-    - "Boiling agitated the liquid, emulsifying fat and proteins into tiny droplets suspended throughout the stock"
-    - "The mirepoix was added too early and released starch into the liquid"
-    - "The stock was not seasoned with enough salt, making it taste flat and greasy"
-  answer: 1
-  explanation: "Boiling creates violent agitation that breaks fat droplets into microscopic particles that become permanently emulsified throughout the liquid — they cannot be skimmed because they are suspended, not floating. The same agitation prevents proteins from coagulating into skimmable scum. The result is a cloudy, greasy stock. Simmering keeps the liquid calm: fat rises to the surface where it can be skimmed, and proteins coagulate into removable scum. Temperature control — not timing or seasoning — is the single variable most responsible for stock clarity."
+    - "it has much gelatin"
+    - "it has much salt"
+    - "it has gone bad"
+    - "it has a strong taste"
+  answer: 0
+  explanation: "Gelatin comes from skin, joints and bones. It gives body. How much taste the stock has is another matter."
 
-- question: "You refrigerate your finished chicken stock overnight and find it has set to a firm, jiggly gel. This indicates:"
+- question: "Why is salt added at the end?"
   type: multiple-choice
   options:
-    - "The stock is overcooked and should be discarded"
-    - "The stock has gone bad — properly made stock stays liquid when cold"
-    - "The stock is well-made and rich in gelatin extracted from the collagen in bones and connective tissue"
-    - "The stock has too much starch from the vegetables and should be diluted before use"
+    - "salt stops the water boiling"
+    - "salt needs cold water"
+    - "the pot loses water, not salt"
+    - "salt makes the bones hard"
   answer: 2
-  explanation: "Gelling is the mark of a well-made stock, not a flaw. Collagen in bones, cartilage, and connective tissue hydrolyzes into soluble gelatin during sustained gentle simmering. A stock rich enough in gelatin will set when chilled — the gelatin molecules form a loose gel network. This gelatin is exactly what gives stock its body, richness, and the ability to build silky sauces. A stock that stays liquid when cold lacks gelatin and is closer to flavored water. The misconception that gelled stock is overcooked is common but backwards."
+  explanation: "Water leaves as steam. The salt stays behind in less water, so the soup gets saltier by itself."
 
-- question: "A well-made stock that gels when refrigerated has been overcooked — the gelatin is a sign that the collagen has been broken down past the ideal point."
+- question: "Every box named stock is made from bones, and every box named broth from meat."
   type: true-false
   answer: false
-  explanation: "Gelling is a sign of SUCCESS, not overcooking. Gelatin is the goal of stock-making: collagen (insoluble, found in bones and connective tissue) slowly hydrolyzes into soluble gelatin molecules during sustained simmering. The more gelatin in the stock, the more body and richness it has, and the firmer it will gel when chilled. Overcooking stock (simmering for far longer than needed — beyond 4–6 hours for chicken, 8–12 for beef) can make flavors dull and bitter, but gelling itself is not the cause. A gelled stock can be diluted with water if it is too concentrated; the gel structure does not indicate any damage."
+  explanation: "Shops and cooks use the names in different ways. The list of ingredients tells you what is inside."
 
-- question: "Boiling stock, rather than simmering, emulsifies fat throughout the liquid in a way that is difficult to reverse — making temperature control the single most important variable in achieving a clear, clean-tasting stock."
+- question: "A big pot of hot stock cools fast enough if the whole pot goes into the refrigerator."
   type: true-false
-  answer: true
-  explanation: "Once fat has been mechanically emulsified by boiling, the droplets are too small to rise and cannot be skimmed. The only repair is the clarification technique (an egg white raft that traps fine particles) — a time-consuming and imperfect correction. Prevention is always preferable: a stock maintained at a gentle simmer from the start keeps fat floating and proteins coagulating into skimmable scum. Temperature control is more important than timing, ingredient quality, or seasoning in determining visual clarity and mouthfeel."
+  answer: false
+  explanation: "The middle can stay warm for hours. A grown-up pours it into flat boxes, about 2 inches deep, and they go into the cold within 2 hours. It is 1 hour if it is hotter than 90°F."
 
-- question: "Why must stock be simmered rather than boiled, and what specifically goes wrong when stock is allowed to boil vigorously?"
+- question: "Six cups of stock with 2 teaspoons of salt boil down to three cups. How much salt is in it, and how does it taste?"
   type: short-answer
-  answer: "Simmering (a gentle, barely-bubbling heat around 80–95°C) keeps the liquid calm. Fat rises to the surface because it is less dense than water, and proteins coagulate into visible clumps (scum) that also rise and can be skimmed. Vigorous boiling creates turbulence that mechanically breaks fat into microscopic droplets — emulsification — which then become permanently suspended throughout the liquid, producing cloudiness and greasiness. The same turbulence prevents scum from coagulating and rising, so proteins stay dispersed. The result is a stock that is greasy, cloudy, and muddied in flavor. This cannot be fully corrected after the fact; only prevention (maintaining a simmer throughout) produces a clean, clear stock."
-  explanation: "The same principle applies to other clarified liquids in cooking — consommé, clear soups, braising liquids. Agitation is always the enemy of clarity. Understanding why (emulsification, not just 'turbulence') helps cooks make the right temperature judgments even in unfamiliar situations."
+  answer: "Still 2 teaspoons. It tastes about twice as salty, because the same salt is in half the water."
+  explanation: "Only water leaves the pot as steam."
 ```
 
 ## Explainer
 
-From your soup and stock foundations, you know that simmering extracts flavor from ingredients into liquid. Stock-making takes that principle further and introduces a second extraction target: **gelatin**. Gelatin comes from collagen — the structural protein found in connective tissue, cartilage, and bones. Collagen is insoluble in cold water, but sustained gentle heat (around 70–80°C, maintained for hours) gradually hydrolyzes it into soluble gelatin molecules. The more collagen you simmer, the more gelatin dissolves into the liquid, and the more body the finished stock has. A stock that gels when chilled isn't overcooked — it is well-made. Broth, made from meat rather than bones and connective tissue, extracts flavor quickly but has little gelatin, giving it a thinner, lighter mouthfeel.
+A jar comes out of the refrigerator, and the stock inside wobbles. Why?
 
-The **mirepoix** — onions, carrots, and celery in a 2:1:1 ratio by weight — is the flavor base of most Western stocks. Each vegetable contributes different compounds: onions contribute sulfur-containing aromatics and sugars, carrots add sweetness and beta-carotene, and celery provides savory depth from phthalides and other volatile compounds. The standard ratio is not an arbitrary rule; it reflects the relative flavor intensity of each vegetable. Aromatics such as bay leaves, black peppercorns, parsley stems, and thyme are often added in a **bouquet garni** (tied together for easy removal), providing background complexity without dominating. Importantly, you do not sauté mirepoix for most stocks — the goal is clean, neutral liquid, and browning would add roasted flavors and darken the color.
+Three things move while stock cooks. Taste goes out of the food into the water. Collagen, a tough part of skin and joints, turns into gelatin. Water leaves as steam. The gelatin makes the wobble.
 
-The most important technical discipline in stock-making is temperature control: a **simmer, never a boil**. Boiling agitates the liquid violently, breaking fat droplets into microscopic particles that stay permanently emulsified throughout the stock, producing a cloudy, greasy result. Simmering keeps the liquid calm, allowing fat to rise to the surface where it can be skimmed, and proteins to coagulate into clumps (**scum**) during the first 30 minutes that also rise and can be removed. This is the same principle you encountered in producing clear vs. cloudy soups — temperature is the single variable that most determines the visual clarity and cleanliness of the finished product. The technique of **clarification** (using an egg white raft to trap fine particles) that you may encounter later is a repair operation for stock that has already been boiled cloudy; prevention — simmering gently from the start — is always preferable.
+**One example.** A grown-up makes stock.
 
-Finishing and storing stock correctly matters as much as making it well. Once strained, stock should be chilled quickly (using the same food safety principle of minimizing time in the temperature danger zone) and the solidified fat cap on the surface can be lifted cleanly after overnight refrigeration — a step impossible if you try to degrease while hot. Properly made and stored stock keeps refrigerated for 3–5 days and frozen for up to 6 months. A seasoned cook's freezer is often stocked with ice-cube-tray portions of concentrated stock for quick flavoring of pan sauces and risottos. The investment of a few hours making stock from saved bones and vegetable trimmings pays forward as a flavor multiplier across dozens of future dishes.
+- Start: 8 cups of water, one chicken frame (the bones left from a chicken), an onion and a carrot.
+- After two gentle hours: 6 cups are left.
+- 7:00 p.m.: the heat goes off.
+- The stock goes into three flat boxes of 2 cups each.
+- By 9:00 p.m.: all three are in the cold.
+
+The stock is good for 3 to 4 days, or it can be frozen. Salt goes in only when it becomes a soup.
+
+Kitchens make it in many ways. In Japan, dashi takes minutes, with seaweed and bonito, a dried fish. Vietnamese pho uses charred onion and star anise. French cooks use onion, carrot and celery. Chinese cooks often use ginger and spring onion.
+
+Bones, feet, stems and vegetable tops cost little. People with little money have always cooked well with them.
+
+Gentle heat gives a clear stock, and a hard boil gives a cloudy one. Ramen cooks boil hard on purpose.
+
+Why wait with the salt? Picture 6 cups of stock with 2 teaspoons of salt. Boil them down to 3 cups, and all 2 teaspoons are still there. The soup now tastes about twice as salty.
+
+Why flat boxes? A big pot stays warm in the middle for hours, also in the refrigerator. A grown-up pours the stock about 2 inches deep, so that the cold can reach it.
+
+Set to jelly or not, a stock can taste good. Vegetable stock never sets.
+
+The names stock and broth differ from shop to shop, so read the box. Some boxed stock is salty. Choose one without salt when it will boil down.
 

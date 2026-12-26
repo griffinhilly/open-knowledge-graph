@@ -1,0 +1,857 @@
+{
+ "topic": "color-temperature-spatial-effects",
+ "learner": "self",
+ "understand": {
+  "claim": "the claim: warm colors seem to come forward, cool ones to go back",
+  "found": "in one study with equally light flat patches, red was called nearer more often than others; it was clearest on dark grounds and got lost on light ones; with shaded teapots it was weaker",
+  "people": "with strong red and blue on black, most people see red in front, some blue, some neither",
+  "test": "a fair test changes one thing only: hue; size, lightness, strength, ground, place and question stay the same",
+  "why": "far hills are bluish because of the air between; that explains hills, not every blue thing",
+  "words": "write tendency, not law; standing out is not the same as looking near",
+  "twin": "this page: is the claim true, and how do we find out; how all clues to depth work together is on color-temperature-spatial-perception-depth; the words warm and cool are on color-temperature-in-painting-and-design"
+ },
+ "can": {
+  "fair": {
+   "claim": "explain",
+   "does": "finds what makes a test unfair and what a result allows you to say"
+  },
+  "verdict": {
+   "claim": "recognize",
+   "does": "says whether a result speaks for the claim, against it, or cannot decide"
+  },
+  "run": {
+   "claim": "transfer",
+   "does": "runs a small fair test and counts"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "rewrites a loud claim so that it says what is known"
+  }
+ },
+ "errors": {
+  "misses-the-second-difference": {
+   "looks": "overlooks the second difference",
+   "suggests": "the two colors draw all the attention",
+   "next": "list everything that is not the same in both"
+  },
+  "trusts-the-rule": {
+   "looks": "answers from the rule, not from the case",
+   "suggests": "the rule is repeated in many books",
+   "next": "ask what was really shown"
+  },
+  "too-few-cases": {
+   "looks": "builds a law on a few answers",
+   "suggests": "may not think of chance",
+   "next": "ask: could coin tosses give this?"
+  },
+  "says-more-than-was-seen": {
+   "looks": "says more than the result shows",
+   "suggests": "a short loud sentence is tempting",
+   "next": "add: who, which colors, on what ground"
+  },
+  "sees-a-fault-where-there-is-none": {
+   "looks": "finds a fault that is not there, or throws a good result away",
+   "suggests": "may have learned to doubt everything",
+   "next": "name the thing that differs; if you find none, accept the test"
+  },
+  "for": {
+   "looks": "says that it speaks for the claim",
+   "suggests": "may have read only which color won",
+   "next": "check the size, the ground and the count"
+  },
+  "against": {
+   "looks": "says that it speaks against the claim",
+   "suggests": "may take one exception for the end of it",
+   "next": "ask: was the test fair, and how many saw it?"
+  },
+  "open": {
+   "looks": "says that it cannot decide",
+   "suggests": "may be careful beyond need",
+   "next": "if only the hue differs and the count is clear, it does decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-spoils-the-test",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A red square, 9 cm wide, and a blue square, 5 cm wide, lie on black. Most viewers say that red is nearer.",
+      "a": "the size",
+      "no": {
+       "the shape": "misses-the-second-difference",
+       "the ground": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A pale orange disk and a very dark blue disk of one size lie on black.",
+      "a": "light and dark",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "the shape of the disks": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A red strip lies across a green strip and covers part of it. Red is said to be in front.",
+      "a": "one covers the other",
+      "no": {
+       "the length of the strips": "misses-the-second-difference",
+       "the name of the colors": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A sharp orange circle and a blurred blue circle of one size and lightness.",
+      "a": "sharp or blurred edges",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "the lightness of the circles": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A vivid red patch and a grayish blue patch of one size and one lightness.",
+      "a": "vivid and dull",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "light and dark": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A yellow tree stands low in the picture, a violet tree of the same size high up.",
+      "a": "the place",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "the kind of thing": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The tester asks: “You do see that the red one is in front, don’t you?”",
+      "a": "the wording of the question",
+      "no": {
+       "the two colors are too far apart": "misses-the-second-difference",
+       "the distance between viewer and page": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Red is always shown on the left and first, blue on the right and second.",
+      "a": "side and order",
+      "no": {
+       "size and shape": "misses-the-second-difference",
+       "ground and lamp": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The red patch is shown on black, the blue patch on white.",
+      "a": "the ground",
+      "no": {
+       "the size of the patch": "misses-the-second-difference",
+       "the shape": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The red patch is a face, the blue patch is a plain square.",
+      "a": "what is shown",
+      "no": {
+       "the ground": "misses-the-second-difference",
+       "the lamp above the table": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A warm brown stone in the front of a photo, a blue hill far behind it.",
+      "a": "the real distance",
+      "no": {
+       "the make of the camera": "misses-the-second-difference",
+       "the paper": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The red card is held up by a hand 1 m away, the blue card hangs on the wall 3 m away.",
+      "a": "the real distance",
+      "no": {
+       "the hue names": "misses-the-second-difference",
+       "the time of day it was shown": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An orange patch has a dark outline, a blue one has none. Both have one size.",
+      "a": "the outline",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "the hue names": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A red patch moves slightly on the screen, the blue patch stands still.",
+      "a": "the motion",
+      "no": {
+       "the size": "misses-the-second-difference",
+       "the ground": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A blue patch casts a drawn shadow, a red patch does not. Blue is said to be in front.",
+      "a": "the shadow",
+      "no": {
+       "the lightness": "misses-the-second-difference",
+       "the size": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The tester uses one red and one blue patch: same size, lightness, strength and ground. Order and side change by chance.",
+      "a": "nothing here",
+      "no": {
+       "the size": "sees-a-fault-where-there-is-none",
+       "the order of the two patches": "sees-a-fault-where-there-is-none"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You ask one friend. The friend says that red is nearer.",
+      "a": "One person saw red as nearer.",
+      "no": {
+       "Red is nearer to the human eye.": "says-more-than-was-seen",
+       "Everybody sees red as nearer.": "too-few-cases"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A study used flat patches on black, all equally light. Red was called nearer more often than most others.",
+      "a": "On black, flat red patches often seemed nearer.",
+      "no": {
+       "Warm things always come forward.": "says-more-than-was-seen",
+       "Color decides depth in pictures.": "says-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A study tested flat patches on dark grounds and on light ones. On light grounds the warm-to-cool order was lost.",
+      "a": "The ground matters.",
+      "no": {
+       "The viewers were tired.": "trusts-the-rule",
+       "Warm comes forward on every ground.": "trusts-the-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A study showed flat patches, and also teapots with shading. With the teapots the color order was weaker.",
+      "a": "Other clues counted more there.",
+      "no": {
+       "Teapots are warm things.": "trusts-the-rule",
+       "Shading makes all colors equal.": "says-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Red and blue patches on black: most people see red in front, some see blue in front, some see no depth.",
+      "a": "Most, but not all, see red in front.",
+      "no": {
+       "Those who see blue are wrong.": "trusts-the-rule",
+       "Red is in front, as the rule says.": "trusts-the-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A book says, “Haze makes far hills blue. So every blue thing looks far.”",
+      "a": "Haze explains hills, not every blue thing.",
+      "no": {
+       "There is none: blue always looks far.": "trusts-the-rule",
+       "Far hills never look blue.": "trusts-the-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A blue cup stands in front of a red wall and hides part of it.",
+      "a": "the cup",
+      "no": {
+       "the wall, since red comes forward": "trusts-the-rule",
+       "nobody can tell": "sees-a-fault-where-there-is-none"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A painter puts a light yellow sky behind dark violet trees.",
+      "a": "No, the trees cover it.",
+      "no": {
+       "Yes, yellow is always nearer.": "trusts-the-rule",
+       "Yes, light colors always win.": "trusts-the-rule"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ten viewers: 6 say red is nearer, 4 say blue.",
+      "a": "Ten people are too few.",
+      "no": {
+       "Red wins, so the rule is proved.": "too-few-cases",
+       "Blue wins, so the rule is false.": "too-few-cases"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A hundred viewers in a fair test: 74 say orange is nearer, 26 say blue.",
+      "a": "a clear tendency in this setting",
+      "no": {
+       "a law for each viewer": "says-more-than-was-seen",
+       "nothing at all: 26 disagree": "sees-a-fault-where-there-is-none"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A shop sign in red among gray signs is noticed first.",
+      "a": "It stands out.",
+      "no": {
+       "It is nearer than the others.": "says-more-than-was-seen",
+       "It has been proved to calm people.": "says-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A test finds an effect. The label on the wall says, “Warm colors always come nearer.”",
+      "a": "always",
+      "no": {
+       "warm": "sees-a-fault-where-there-is-none",
+       "colors": "sees-a-fault-where-there-is-none"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to know whether the hue alone does it.",
+      "a": "size, lightness, strength, ground, place",
+      "no": {
+       "only the size of the two patches": "misses-the-second-difference",
+       "only the names of the two colors on the label": "misses-the-second-difference"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You test only people who have just read that warm comes forward.",
+      "a": "They may say what they have read.",
+      "no": {
+       "They see worse than people who never read.": "sees-a-fault-where-there-is-none",
+       "They need glasses for red.": "sees-a-fault-where-there-is-none"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "for-against-or-open",
+   "can": "verdict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "verdict",
+    "groups": {
+     "f": "It speaks for the claim.",
+     "a": "It speaks against it.",
+     "o": "It cannot decide."
+    },
+    "items": [
+     {
+      "t": "Same size, lightness and ground. 82 of 100 viewers call orange nearer than blue.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Red and green patches, equal but for hue. Red is picked 45 times out of 60.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Six pairs of equal patches on black. In all six the warmer one is picked by most of 50 people.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Yellow-green beside blue, all else equal: 70 of 90 say yellow-green is nearer.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Sides are swapped by chance, all else is equal. Red wins on the left and on the right, 40 to 12.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The same people come back a week later. Orange beats blue again, 38 to 11, in the same fair test.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Gray copies of the two patches look exactly alike. In color, 66 of 80 call the red one nearer.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Viewers set a blue patch until it seems as near as red. Most move it closer, 31 of 36. All else is equal.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Children and grown-ups, two groups of 60, equal patches: in both groups about 45 pick the warm one.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "On a dark ground, 58 of 70 pick orange over an equally light green. Nothing else differs.",
+      "g": "f",
+      "e": {
+       "a": "against",
+       "o": "open"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Same size, lightness and strength, on white. 71 of 90 viewers call blue nearer than red.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A fair test on a light ground with 400 viewers: 203 pick warm, 197 pick cool.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Six pairs of equal patches on pale gray. The cool one is picked more often in all six, by about 40 of 55.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "All else equal, 500 viewers judge ten pairs. Warm and cool come out even in each pair.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Blue beats orange 64 to 20. The patches differ only in hue, and sides change by chance.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A fair test is done three times with 100 people each. Warm gets 49, 51 and 50.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Equal violet and yellow patches: 60 of 75 say violet is nearer.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Viewers set a red patch until it seems as near as blue. Most move the red one closer, 33 of 40. All else is equal.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Two labs run one fair test on white. Both find green nearer than red, 48 to 15 and 52 to 13.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "In a fair test 300 viewers may also say “equally near”. 270 of them do.",
+      "g": "a",
+      "e": {
+       "f": "for",
+       "o": "open"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The red patch is twice as large as the blue one. 90 of 100 call red nearer.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Three friends look. Two say warm, one says cool.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Orange on black beats blue on white, 50 to 10.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A painter says that in all her years red came forward.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The orange patch is pale, the blue one nearly black, both on black. Orange wins 44 to 6.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The tester asks, “How far in front is the red one?” Everybody gives a number.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A red apple lies in front of a blue plate and hides part of it. All say that the apple is nearer.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Twelve viewers in a fair test: 7 warm, 5 cool.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A website says that studies prove it, but names none.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The warm patch was shown first each time. It wins 30 to 14.",
+      "g": "o",
+      "e": {
+       "f": "for",
+       "a": "against"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-looks-at-two-patches",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "black, then white",
+      "h": "a study from 2006 found the warm order on dark grounds and lost it on light ones"
+     },
+     {
+      "g": "dark gray, then pale gray",
+      "h": "try whether a little less contrast changes anything"
+     },
+     {
+      "g": "black, then a busy page of a magazine",
+      "h": "a busy page has clues of its own"
+     }
+    ]
+   },
+   "materials": "one orange and one blue paper that look equally dark with your eyes nearly shut; paper for the grounds; blunt scissors; a coin",
+   "setup": "a small test of your own; grounds: {g}",
+   "ask": "cut two squares of one size | write down everything that must stay the same | toss a coin before each look: heads, orange goes on the left | ask each viewer only: “Which one looks nearer, or neither?” | five viewers or more are good; alone, look ten times on ten occasions and be honest | count for each ground | write one sentence with who, what and on which ground; {h}",
+   "watch": [
+    {
+     "see": "the count is nearly even",
+     "means": "with few looks that says little",
+     "next": "write “cannot tell yet”"
+    },
+    {
+     "see": "one square is clearly lighter",
+     "means": "then you test lightness",
+     "next": "make a pencil patch of each value beside them and swap the paper"
+    },
+    {
+     "see": "a viewer sees no hue difference or no depth",
+     "means": "that is a result too",
+     "next": "count it as “neither”"
+    },
+    {
+     "see": "your result differs from the book",
+     "means": "grounds, papers and people differ",
+     "next": "describe yours exactly; do not bend it"
+    }
+   ],
+   "safety": "cut on the table, away from your other hand"
+  },
+  {
+   "id": "quieter-and-truer",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Warm colors advance, cool colors recede. Always.”"
+     },
+     {
+      "c": "“Paint the wall blue and the room grows.”"
+     },
+     {
+      "c": "“Our orange button jumps off the page, science says.”"
+     },
+     {
+      "c": "“Red is the nearest color there is.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a loud sentence: {c}",
+   "ask": "underline each word that claims too much | write what you would have to measure to check it | write what must stay equal | now write the sentence again so that you could defend it: who, what, where, how often | keep it short enough for a wall label | read both to a partner, or aloud to yourself: what did it lose, what did it gain?",
+   "watch": [
+    {
+     "see": "the new sentence says nothing any more",
+     "means": "careful is not empty",
+     "next": "keep one clear finding in it"
+    },
+    {
+     "see": "“maybe” stands in each line",
+     "means": "one honest “often” does more",
+     "next": "cross out all but one"
+    },
+    {
+     "see": "jump, grow and near are used as if they were one thing",
+     "means": "each needs its own test",
+     "next": "choose one and define it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "covering, size and height as clues": "color-temperature-spatial-perception-depth",
+  "haze": "atmospheric-perspective-and-depth-illusion",
+  "calming, exciting": "color-psychology-and-association"
+ },
+ "sources": [
+  "https://cindygr.github.io/files/tech200617.pdf",
+  "https://en.wikipedia.org/wiki/Chromostereopsis",
+  "https://learninglink.oup.com/public/files/cdn/wolfe4e/wa06.01.html"
+ ],
+ "lines": {
+  "fair.i1": "Which second difference spoils this test?",
+  "fair.i1.why": "Big things look nearer whatever their color.",
+  "fair.i2": "Which second difference spoils this test?",
+  "fair.i2.why": "On black the pale disk stands out far more strongly.",
+  "fair.i3": "Which second difference spoils this test?",
+  "fair.i3.why": "Whatever covers something is seen in front, in any color.",
+  "fair.i4": "Which second difference spoils this test?",
+  "fair.i4.why": "Blur alone can push something back.",
+  "fair.i5": "Which second difference spoils this test?",
+  "fair.i5.why": "Nobody can tell whether the hue did it or the strength of the color.",
+  "fair.i6": "Which second difference spoils this test?",
+  "fair.i6.why": "On open ground, things lower down are read as nearer.",
+  "fair.i7": "What makes this test unfair?",
+  "fair.i7.why": "A question like that pushes people toward yes.",
+  "fair.i8": "Which second difference spoils this test?",
+  "fair.i8.why": "People may just favor the left or the first one.",
+  "fair.i9": "Which second difference spoils this test?",
+  "fair.i9.why": "Two grounds make two different contrasts.",
+  "fair.i10": "Which second difference spoils this test?",
+  "fair.i10.why": "A face pulls the eye in any color.",
+  "fair.i11": "Which second difference spoils this test?",
+  "fair.i11.why": "The photo shows a scene full of other clues to depth.",
+  "fair.i12": "Which second difference spoils this test?",
+  "fair.i12.why": "The two cards really are at different distances.",
+  "fair.i13": "Which second difference spoils this test?",
+  "fair.i13.why": "An outline adds contrast at the edge.",
+  "fair.i14": "Which second difference spoils this test?",
+  "fair.i14.why": "Movement draws the eye at once.",
+  "fair.i15": "Which second difference spoils this test?",
+  "fair.i15.why": "A shadow makes a thing seem to float in front of the page.",
+  "fair.i16": "Does anything here spoil the test?",
+  "fair.i16.why": "Everything named was kept equal or left to chance.",
+  "fair.i17": "What may you write?",
+  "fair.i17.why": "One answer tells about one person.",
+  "fair.i18": "What may you write?",
+  "fair.i18.why": "The sentence keeps to what was shown: flat patches on black.",
+  "fair.i19": "What does that show?",
+  "fair.i19.why": "Only the ground had changed, and the effect went away.",
+  "fair.i20": "What fits best?",
+  "fair.i20.why": "A shaded teapot has shape, light and shadow to judge by.",
+  "fair.i21": "What is a fair summary?",
+  "fair.i21.why": "It is about how things look to people, and people differ here.",
+  "fair.i22": "What is the trouble?",
+  "fair.i22.why": "Haze explains blue hills. It does not explain a blue cup on a table.",
+  "fair.i23": "What is in front?",
+  "fair.i23.why": "Covering beats color.",
+  "fair.i24": "Does the warm sky jump in front of the trees?",
+  "fair.i24.why": "The trees cut into the sky, so they are read as nearer.",
+  "fair.i25": "What may you conclude?",
+  "fair.i25.why": "If nobody saw any difference and all guessed, 6 to 4 or closer would still happen very often.",
+  "fair.i26": "What may you conclude?",
+  "fair.i26.why": "Pure guessing would hardly ever give 74 to 26, and yet a quarter saw it otherwise.",
+  "fair.i27": "Which words fit?",
+  "fair.i27.why": "To be noticed and to look near are two things.",
+  "fair.i28": "Which one word should go?",
+  "fair.i28.why": "The test covered some patches, some grounds and some people.",
+  "fair.i29": "What do you keep equal?",
+  "fair.i29.why": "Each of these can bring something forward without any help from the hue.",
+  "fair.i30": "What is the risk?",
+  "fair.i30.why": "Expecting an answer makes it more likely.",
+  "verdict": "claim: “warm patches look nearer.” what does this made-up result do to it?",
+  "verdict.f": "It speaks for the claim.",
+  "verdict.a": "It speaks against it.",
+  "verdict.o": "It cannot decide.",
+  "verdict.w1": "Only the hue differs, and the count is clear.",
+  "verdict.w2": "Three quarters is far more than guessing gives.",
+  "verdict.w3": "Six pairs agree, and nothing else differs.",
+  "verdict.w4": "Yellow-green is the warmer one of this pair.",
+  "verdict.w5": "The side cannot be the reason.",
+  "verdict.w6": "A fair result that repeats is stronger.",
+  "verdict.w7": "The gray copies show that lightness is equal.",
+  "verdict.w8": "They had to help the blue one forward.",
+  "verdict.w9": "Two groups agree in a fair test.",
+  "verdict.w10": "It holds here; it need not hold on other grounds.",
+  "verdict.w11": "In this fair test the cool one wins clearly.",
+  "verdict.w12": "With so many people, an even split means no effect here.",
+  "verdict.w13": "The order is turned round in every pair.",
+  "verdict.w14": "Many people, many pairs, no difference.",
+  "verdict.w15": "A clear count for the cool side.",
+  "verdict.w16": "Three even results in a row speak against an effect here.",
+  "verdict.w17": "Violet is the cooler one and wins clearly.",
+  "verdict.w18": "The warm one needed help.",
+  "verdict.w19": "Two clear results point the other way.",
+  "verdict.w20": "Nine out of ten see no difference.",
+  "verdict.w21": "Size may have done it.",
+  "verdict.w22": "Three answers are too few.",
+  "verdict.w23": "The grounds differ too.",
+  "verdict.w24": "No comparison, no count, one person.",
+  "verdict.w25": "Light against dark may have done it.",
+  "verdict.w26": "The question already says that red is in front.",
+  "verdict.w27": "Covering decides, whatever the colors.",
+  "verdict.w28": "Guessing often gives such a count.",
+  "verdict.w29": "You cannot check what was done.",
+  "verdict.w30": "Perhaps the first one is favored."
+ }
+}

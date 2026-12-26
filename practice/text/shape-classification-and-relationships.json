@@ -1,0 +1,159 @@
+{
+ "title": "Kinds of shapes and how they meet",
+ "intro": "You are learning to sort shapes by rules, to say how two shapes lie, and to make new shapes from two.",
+ "errors": {
+  "mixes-touch-and-overlap": {
+   "means": "You may not be asking whether the two share an area.",
+   "next": "Ask: is there a spot that belongs to both? Is it a whole area, or only a point or an edge?"
+  },
+  "judges-by-the-maker": {
+   "means": "You may think that nature is organic and people are geometric.",
+   "next": "Look at the outline only. Can you state a rule for it?"
+  },
+  "classes-shut-each-other-out": {
+   "means": "You may be treating each name as a drawer of its own.",
+   "next": "Check each part of the rule. Does the square pass?"
+  },
+  "gives-a-shape-one-meaning": {
+   "means": "You may have learned a list of symbols.",
+   "next": "Look for the same shape on another sign."
+  },
+  "mixes-the-new-shapes": {
+   "means": "You may not be saying which area stays.",
+   "next": "Shade the part that stays, then name it."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  }
+ },
+ "tasks": {
+  "how-do-the-two-meet": {
+   "title": "How do they meet?",
+   "about": "This checks that you can say how two shapes lie, from words or measures."
+  },
+  "rules-and-new-shapes": {
+   "title": "Rules and new shapes",
+   "about": "This checks that you can use a rule for a class, build new shapes and test claims about meaning."
+  },
+  "two-disks-seven-ways": {
+   "title": "One pair, seven ways",
+   "materials": "paper, pencil, a ruler and a mug to trace",
+   "setup": "Today’s pair: {s}.",
+   "say": "Draw the pair seven times:\n1. apart\n2. touching\n3. overlapping, one in front\n4. one inside the other, smaller\n5. joined into one\n6. one cut out of the other\n7. only the shared part\nShade what stays, and write the name under each. Cover the names and say them again from the pictures.\nLast, which two could be mixed up, and what is the one difference?",
+   "watch": [
+    {
+     "see": "If your joined one still has a line inside:",
+     "means": "It then reads as two shapes that overlap.",
+     "next": "Rub out the inner line."
+    },
+    {
+     "see": "If your touching pair looks like an overlap:",
+     "means": "The two shapes share an area.",
+     "next": "Move one until they share only a point or an edge."
+    },
+    {
+     "see": "If your cut-out one and your shared part are swapped:",
+     "means": "Both come from the same drawing.",
+     "next": "Say aloud which area you keep."
+    },
+    {
+     "see": "When you find an eighth way:",
+     "means": "There may be more, such as both exactly on top of each other, or see-through ones.",
+     "next": "Draw it and give it a name."
+    }
+   ]
+  },
+  "one-shape-three-jobs": {
+   "title": "One shape, three jobs",
+   "materials": "paper and pencil",
+   "setup": "Your shape: {s}.",
+   "say": "Find or remember three places where it is used: signs, buttons, flags, maps or clothes. Sketch each and write what it means there.\nNow write one sentence with “always” about the shape, and break it with one of your sketches. Rewrite the sentence so that it is true.\nArgue the other side: is there any reason why people chose this shape for this job?",
+   "watch": [
+    {
+     "see": "If all three of your places give the same meaning:",
+     "means": "The places may be too alike.",
+     "next": "Look in the kitchen, on a map and on a phone."
+    },
+    {
+     "see": "If your sentence with “always” survives:",
+     "means": "A counterexample is still missing.",
+     "next": "Ask a partner, or look at ten things around you."
+    },
+    {
+     "see": "If you say that shapes mean nothing at all:",
+     "means": "They do mean something within a use.",
+     "next": "Name the use, such as road signs in your country."
+    },
+    {
+     "see": "If you give a reason such as “an arrow points”:",
+     "means": "That is a good one, because some uses follow from the form.",
+     "next": "Look for a use that does not."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "meet": "How do the two shapes lie? Tap one. Then tap the check mark.",
+  "meet.a": "There is space between them everywhere.",
+  "meet.t": "They share a point or an edge, but no area.",
+  "meet.o": "They share some area, and each has a part of its own.",
+  "meet.i": "All of the smaller one lies within the bigger one.",
+  "meet.w1": "Each reaches 2 inches from its center, together 4; 5 is more, so a gap of 1 inch stays.",
+  "meet.w2": "The first square ends after 2 inches, the next begins at 3.",
+  "meet.w3": "They reach 3 and 1 inches, together 4; 5 is more.",
+  "meet.w4": "Each reaches 2 inches, together exactly 4: they meet in one point.",
+  "meet.w5": "They reach 3 and 1 inches, together exactly 4.",
+  "meet.w6": "Together they reach 4 inches, and 3 is less: they share a slim lens in the middle.",
+  "meet.w7": "The small one reaches from 2 to 4 inches; the big one ends at 3, so about half of it is in and about half is out.",
+  "meet.w8": "The small one reaches at most 2 inches from the big center, and the big one reaches 3.",
+  "rule.i1": "Which rule makes this shape geometric? Tap one. Then tap the check mark.",
+  "rule.i1.why": "Equally far from one point means a circle. An oval is longer one way than the other. Curved shapes can have strict rules.",
+  "rule.i2": "A cell of a honeycomb has six sides, very nearly equal. Bees made it. What kind of outline is it? Tap one. Then tap the check mark.",
+  "rule.i2.why": "The outline decides, not the maker.",
+  "rule.i3": "An architect draws a pool with a wavy edge that follows no rule. What kind of outline is it? Tap one. Then tap the check mark.",
+  "rule.i3.why": "The outline decides, not the maker; closed outlines can be either.",
+  "rule.i4": "Is a square a rectangle? Tap one. Then tap the check mark.",
+  "rule.i4.why": "The rule says nothing about the length of the sides, and turning changes no corner.",
+  "rule.i5": "Which shape breaks the claim? Tap one. Then tap the check mark.",
+  "rule.i5.why": "The circle is geometric and has no corner; a hexagon has six; a puddle is not geometric, so it says nothing about the claim.",
+  "rule.i6": "Which shape breaks the claim? Tap one. Then tap the check mark.",
+  "rule.i6.why": "Torn paper follows no rule and has corners; the pebble fits the claim, and the triangle is not organic.",
+  "rule.i7": "A disk covers part of a square. You keep only the part that both share. What is this called? Tap one. Then tap the check mark.",
+  "rule.i7.why": "Intersection keeps only the shared area.",
+  "rule.i8": "Two disks overlap, and you paint both in one black without a line between them. What is this called? Tap one. Then tap the check mark.",
+  "rule.i8.why": "Union joins both areas into one shape.",
+  "rule.i9": "A crescent moon is made from two disks of the same size. How? Tap one. Then tap the check mark.",
+  "rule.i9.why": "Subtraction leaves the crescent; joining makes a peanut form, the shared part is a lens.",
+  "rule.i10": "Two disks of the same size overlap. You keep only the shared part. What does it look like? Tap one. Then tap the check mark.",
+  "rule.i10.why": "Two equal arcs meet in two points; the crescent is what is left when the lens is taken away.",
+  "rule.i11": "A keyhole is drawn from a disk and a tall triangle that reaches into it. Which step makes one shape of them? Tap one. Then tap the check mark.",
+  "rule.i11.why": "The two areas are joined and the line between them is dropped.",
+  "rule.i12": "A drawn key ring is a disk with a smaller disk taken away. Which area stays? Tap one. Then tap the check mark.",
+  "rule.i12.why": "Subtraction removes the small disk and leaves the band.",
+  "rule.i13": "What does this pair show? Tap one. Then tap the check mark.",
+  "rule.i13.why": "The same shape has two meanings in two places.",
+  "rule.i14": "A student writes: “Circles stand for eternity.” Which change makes this fair? Tap one. Then tap the check mark.",
+  "rule.i14.why": "A wheel, a coin and a stop button are circles too; the meaning belongs to a use or a tradition.",
+  "rule.i15": "Two disks are each 10 inches wide. How far apart are their centers when they just touch? Tap one. Then tap the check mark.",
+  "rule.i15.why": "Each reaches 5 inches from its center, and 5 and 5 make 10.",
+  "rule.i16": "Two disks are 8 and 4 inches wide. Their centers are 5 inches apart. How do they lie? Tap one. Then tap the check mark.",
+  "rule.i16.why": "They reach 4 and 2 inches, together 6; 5 is less than 6, and the small one sticks out.",
+  "rule.i17": "One card covers the corner of another. What do you know about the hidden corner? Tap one. Then tap the check mark.",
+  "rule.i17.why": "The eye completes the card, and it is probably right; the picture itself does not show the corner.",
+  "rule.i18": "A black disk has a white square on it, touching nothing. Which description also fits the same picture? Tap one. Then tap the check mark.",
+  "rule.i18.why": "A white square on top and a hole that shows white paper look the same.",
+  "rule.i19": "An outline is made of three straight sides and one wavy side. What is the best description? Tap one. Then tap the check mark.",
+  "rule.i19.why": "The two kinds are the ends of a scale; one outline can hold both.",
+  "rule.i20": "Which one is always true of two shapes that touch and do not overlap? Tap one. Then tap the check mark.",
+  "rule.i20.why": "They may share a point or a whole edge, like two tiles, but no area.",
+  "rule.i21": "Which pair can coincide, so that only one is seen? Tap one. Then tap the check mark.",
+  "rule.i21.why": "Only the same shape in the same size, turned the same way, can cover the other exactly.",
+  "rule.i22": "Which instruction leads to exactly one shape? Tap one. Then tap the check mark.",
+  "rule.i22.why": "The rule and one measure fix the circle; leaves and clouds can be drawn in many ways.",
+  "rule.i23": "What do all these have in common? Tap one. Then tap the check mark.",
+  "rule.i23.why": "Only the square has square corners, and the triangle has three sides.",
+  "rule.i24": "Which one is not made of touching shapes alone? Tap one. Then tap the check mark.",
+  "rule.i24.why": "A hidden part means overlap; the squares of the board and the tiles share edges only."
+ }
+}

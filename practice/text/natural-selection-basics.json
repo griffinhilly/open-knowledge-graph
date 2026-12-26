@@ -3,7 +3,7 @@
  "intro": "Your child is learning that a group changes over generations when its members differ, the difference is passed on, and it changes how many young they leave. Nobody chooses or plans it.",
  "errors": {
   "forgets-to-count-the-young": {
-   "means": "Your child may think any difference is enough.",
+   "means": "Your child may see that something is missing, but not that all leave as many young.",
    "next": "Ask, \"Who has more young: these or those?\""
   },
   "mixes-up-who-chooses": {

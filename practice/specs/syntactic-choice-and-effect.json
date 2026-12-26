@@ -57,6 +57,16 @@
    "looks": "finds a doer where none is named",
    "suggests": "“by” can also tell a time, a place or a way",
    "next": "is there a person, an animal or a force that acts?"
+  },
+  "takes-the-front-for-the-doer": {
+   "looks": "thinks the doer comes first because other words do",
+   "suggests": "other words stand in front here. You may have taken them for the doer",
+   "next": "find the verb and ask who or what does it"
+  },
+  "overlooks-the-doer-in-front": {
+   "looks": "looks for the doer at the end",
+   "suggests": "the doer stands right in front here. You may have looked for it at the end",
+   "next": "find the verb and ask who or what does it"
   }
  },
  "tasks": [
@@ -318,7 +328,7 @@
       "g": "f",
       "w": "f1",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -327,7 +337,7 @@
       "g": "f",
       "w": "f2",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -336,7 +346,7 @@
       "g": "f",
       "w": "f3",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -345,7 +355,7 @@
       "g": "f",
       "w": "f4",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -354,7 +364,7 @@
       "g": "f",
       "w": "f5",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -363,7 +373,7 @@
       "g": "f",
       "w": "f6",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -372,7 +382,7 @@
       "g": "f",
       "w": "f7",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -381,7 +391,7 @@
       "g": "f",
       "w": "f8",
       "e": {
-       "l": "takes-the-receiver-for-the-doer",
+       "l": "overlooks-the-doer-in-front",
        "n": "misses-the-doer"
       }
      },
@@ -399,7 +409,7 @@
       "g": "l",
       "w": "l2",
       "e": {
-       "f": "takes-the-receiver-for-the-doer",
+       "f": "takes-the-front-for-the-doer",
        "n": "misses-the-doer"
       }
      },
@@ -417,7 +427,7 @@
       "g": "l",
       "w": "l4",
       "e": {
-       "f": "takes-the-receiver-for-the-doer",
+       "f": "takes-the-front-for-the-doer",
        "n": "misses-the-doer"
       }
      },
@@ -426,7 +436,7 @@
       "g": "l",
       "w": "l5",
       "e": {
-       "f": "takes-the-receiver-for-the-doer",
+       "f": "takes-the-front-for-the-doer",
        "n": "misses-the-doer"
       }
      },
@@ -435,7 +445,7 @@
       "g": "l",
       "w": "l6",
       "e": {
-       "f": "takes-the-receiver-for-the-doer",
+       "f": "takes-the-front-for-the-doer",
        "n": "misses-the-doer"
       }
      },
@@ -444,7 +454,7 @@
       "g": "l",
       "w": "l7",
       "e": {
-       "f": "takes-the-receiver-for-the-doer",
+       "f": "takes-the-front-for-the-doer",
        "n": "misses-the-doer"
       }
      },

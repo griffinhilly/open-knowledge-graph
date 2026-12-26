@@ -1,0 +1,867 @@
+{
+ "topic": "mixing-colors-additive-and-subtractive",
+ "learner": "self",
+ "understand": {
+  "light": "light on light adds (additive): red and green make yellow, green and blue make cyan, red and blue make magenta, all three make white",
+  "ink": "ink on ink, or paint with paint, takes away (subtractive): each layer soaks up part of the light; cyan and yellow leave green, cyan and magenta leave blue, magenta and yellow leave red, all three leave nearly black",
+  "eye": "tiny bits side by side blend in the eye; the result lies between them in lightness",
+  "use": "screens and stage lamps use red, green, blue; printers use cyan, magenta, yellow and black",
+  "thumb": "red, yellow, blue is a painter’s rule of thumb from long before screens and color printing; good enough for orange, weak for violet and bright green; not physics",
+  "paint": "real paints are not ideal inks, so a test on scrap paper beats every rule",
+  "twin": "this page: what comes out when colors meet; why one thing has a color is on color-light-and-pigment; the painter’s practice is on color-mixing-and-palette-management"
+ },
+ "can": {
+  "predict": {
+   "claim": "transfer",
+   "does": "works out the result of mixing lights, inks, filters or screen numbers"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "says which of three ways of mixing is at work"
+  },
+  "layers": {
+   "claim": "explain",
+   "does": "predicts and tests layers of colored pencil and explains the misses"
+  },
+  "recipe": {
+   "claim": "produce",
+   "does": "writes number recipes for screen colors and has them read back"
+  }
+ },
+ "errors": {
+  "mixes-like-paint": {
+   "looks": "gives the color that paints would make",
+   "suggests": "may use the paint rule for light",
+   "next": "ask: does each new lamp add light or take it away?"
+  },
+  "mixes-like-light": {
+   "looks": "gives the color that lamps would make",
+   "suggests": "may use the light rule for ink",
+   "next": "ask what each ink soaks up"
+  },
+  "gets-darker": {
+   "looks": "says that more lamps make it darker",
+   "suggests": "may think of stirring paint",
+   "next": "a second lamp never takes light away"
+  },
+  "gets-lighter": {
+   "looks": "says that more ink makes it lighter",
+   "suggests": "may think of light",
+   "next": "each layer keeps back some more light"
+  },
+  "leaves-one-out": {
+   "looks": "names one of the two alone",
+   "suggests": "one part was overlooked",
+   "next": "write down both parts first"
+  },
+  "misreads-the-numbers": {
+   "looks": "reads the numbers wrongly",
+   "suggests": "may not know that 0 means none and 255 means full",
+   "next": "say each number as none, half or full"
+  },
+  "thumb-rule-as-law": {
+   "looks": "takes red, yellow and blue for the start of all colors",
+   "suggests": "a painters’ rule that works roughly",
+   "next": "ask what the screen or the printer uses"
+  },
+  "light-rule": {
+   "looks": "chooses the rule for light",
+   "suggests": "may go by bright colors",
+   "next": "ask: does each part shine by itself onto the same spot?"
+  },
+  "ink-rule": {
+   "looks": "chooses the rule for paint and ink",
+   "suggests": "may go by the word color",
+   "next": "ask: does light have to get past both colors?"
+  },
+  "eye-rule": {
+   "looks": "chooses the blend in the eye",
+   "suggests": "may have overlooked that the colors really lie on one spot",
+   "next": "ask: could you still find the single bits from close up?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "light-or-ink",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mix",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A red lamp and a green lamp shine on one spot of a white wall.",
+      "a": "yellow",
+      "no": {
+       "brown": "mixes-like-paint",
+       "green": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A green lamp and a blue lamp shine on one spot of a white wall.",
+      "a": "cyan, a green-blue",
+      "no": {
+       "yellow": "mixes-like-paint",
+       "dark blue": "gets-darker"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A red lamp and a blue lamp shine on one spot of a white wall.",
+      "a": "magenta, a pink-violet",
+      "no": {
+       "dark brown": "mixes-like-paint",
+       "blue": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A red, a green and a blue lamp, equally strong, shine on one spot of a white wall.",
+      "a": "white",
+      "no": {
+       "black": "gets-darker",
+       "muddy brown": "mixes-like-paint"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Red and green lamps already make a yellow spot. You add a blue lamp.",
+      "a": "It turns white.",
+      "no": {
+       "It turns green.": "mixes-like-paint",
+       "It turns black.": "gets-darker"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Red, green and blue lamps make a white spot. You switch the blue one off.",
+      "a": "yellow",
+      "no": {
+       "orange": "mixes-like-paint",
+       "gray": "gets-darker"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Red, green and blue lamps make a white spot. You switch the red one off.",
+      "a": "cyan, a green-blue",
+      "no": {
+       "green": "leaves-one-out",
+       "white, a bit weaker": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cyan lamp sends green and blue light. A red lamp shines on the same spot.",
+      "a": "white",
+      "no": {
+       "violet": "mixes-like-paint",
+       "dark gray": "gets-darker"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A second red lamp, just like the first, shines on the same red spot.",
+      "a": "It is brighter and still red.",
+      "no": {
+       "It is darker and still red.": "gets-darker",
+       "It turns pink-violet.": "mixes-like-paint"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Cyan ink soaks up red light. Yellow ink soaks up blue light. Both lie on white paper.",
+      "a": "green",
+      "no": {
+       "white": "mixes-like-light",
+       "cyan": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Cyan ink soaks up red light. Magenta ink soaks up green light. Both lie on white paper.",
+      "a": "blue",
+      "no": {
+       "white": "mixes-like-light",
+       "pale pink": "gets-lighter"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Magenta ink soaks up green light. Yellow ink soaks up blue light. Both lie on white paper.",
+      "a": "red",
+      "no": {
+       "pale yellow": "gets-lighter",
+       "white": "mixes-like-light"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Cyan, magenta and yellow ink all lie on one spot of white paper.",
+      "a": "a very dark brown or black",
+      "no": {
+       "white": "mixes-like-light",
+       "bright gray": "gets-lighter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A printer has cyan, magenta and yellow ink, yet it carries a fourth ink.",
+      "a": "black",
+      "no": {
+       "red": "thumb-rule-as-law",
+       "white": "mixes-like-light"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want clean white in a print on white paper.",
+      "a": "none",
+      "no": {
+       "all three together": "mixes-like-light",
+       "a thin layer of yellow": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A yellow sheet of glass lets red and green light through. A cyan one lets green and blue through. You look through both at a white wall.",
+      "a": "green",
+      "no": {
+       "white": "mixes-like-light",
+       "yellow": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A red filter lets only red through. A green filter lets only green through. You lay one on the other.",
+      "a": "almost nothing, it is dark",
+      "no": {
+       "yellow": "mixes-like-light",
+       "red": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On a screen: red 255, green 255, blue 0. The scale goes from 0 to 255.",
+      "a": "yellow",
+      "no": {
+       "green-brown": "mixes-like-paint",
+       "white": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On a screen: red 0, green 0, blue 0.",
+      "a": "black",
+      "no": {
+       "white": "misreads-the-numbers",
+       "gray": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a screen: red 255, green 255, blue 255.",
+      "a": "white",
+      "no": {
+       "black": "mixes-like-paint",
+       "gray": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a screen: red 128, green 128, blue 128.",
+      "a": "gray",
+      "no": {
+       "brown": "mixes-like-paint",
+       "white": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On a screen: red 255, green 0, blue 255.",
+      "a": "magenta, a pink-violet",
+      "no": {
+       "green": "misreads-the-numbers",
+       "dark brown": "mixes-like-paint"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On a screen: red 255, green 128, blue 0.",
+      "a": "orange",
+      "no": {
+       "olive green": "mixes-like-paint",
+       "yellow": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A screen color has the code #0000FF. The pairs stand for red, green, blue; FF is full, 00 is none.",
+      "a": "blue",
+      "no": {
+       "red": "misreads-the-numbers",
+       "yellow": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A screen shows yellow. You want it paler, nearer to white.",
+      "a": "blue",
+      "no": {
+       "red": "leaves-one-out",
+       "green": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Blue-violet watercolor and orange watercolor are stirred together.",
+      "a": "a dull, darker color",
+      "no": {
+       "a bright yellow": "mixes-like-light",
+       "white": "mixes-like-light"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A painter adds a fourth and a fifth color to a mixture on the plate.",
+      "a": "It gets duller and darker.",
+      "no": {
+       "It gets brighter.": "mixes-like-light",
+       "It turns into white.": "mixes-like-light"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Red, yellow and blue are the start of all colors, everywhere.”",
+      "a": "Screens start from red, green and blue light.",
+      "no": {
+       "Nothing: these three make each color there is.": "thumb-rule-as-law",
+       "Painters never use red, yellow and blue.": "thumb-rule-as-law"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A mixture of warm red and dark blue paint comes out brownish. A printer makes a clean violet.",
+      "a": "magenta ink",
+      "no": {
+       "the same warm red ink": "thumb-rule-as-law",
+       "red light": "mixes-like-light"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Pure magenta ink covers only a fifth of the white paper, in tiny dots.",
+      "a": "pink",
+      "no": {
+       "full magenta": "leaves-one-out",
+       "dark violet": "mixes-like-paint"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-rule-is-at-work",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "a": "Light is added to light.",
+     "s": "Each color takes light away.",
+     "e": "Tiny bits blend in the eye."
+    },
+    "items": [
+     {
+      "t": "Two colored stage lamps overlap on the floor.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A red and a blue bicycle lamp shine on one white door.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Three projectors throw their pictures on top of one another.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A yellow street lamp and white shop light fall on one wall.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Two flashlights with colored caps are pointed at one spot.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Colored spotlights turn a white dancer nearly white where all of them meet.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Blue light from a TV and orange light from a lamp fall on one ceiling.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A green and a red signal lamp shine into the same patch of fog.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A theater adds a blue lamp to a yellow one, and the floor turns white.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Light from two stained windows falls on the same stone.",
+      "g": "a",
+      "e": {
+       "s": "ink-rule",
+       "e": "eye-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Yellow and blue watercolor are stirred on a plate.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A blue crayon layer goes over a yellow one.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Two dyes are poured into one bath for wool.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A printer lays cyan ink over yellow ink.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You look through a red and a blue candy wrap held together.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Cherry juice is mixed with blue-violet juice in a glass.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A painter glazes thin red over dry yellow.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A second coat of brown stain makes a board darker.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Two colored inks run into each other on wet paper.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Sunglasses are held in front of a green window.",
+      "g": "s",
+      "e": {
+       "a": "light-rule",
+       "e": "eye-rule"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A picture of small paint dots looks smooth from across the room.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A cloth of thin red and white threads looks pink from afar.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A rug knotted from yellow and blue specks looks grayish from the stairs.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A mosaic of blue and green stones looks blue-green from the gallery.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A crowd in red and white shirts looks pink from a plane.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Black and white sand, well stirred, looks gray.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A lawn full of small yellow flowers looks yellow-green from a hill.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Fine black lines, close together, look like a gray patch.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A knitted cap of orange and blue stitches looks dull and grayish from far away.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A bowl of tiny red and yellow beads looks orange from the door.",
+      "g": "e",
+      "e": {
+       "a": "light-rule",
+       "s": "ink-rule"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bet-on-the-layers",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "yellow, blue and red"
+     },
+     {
+      "p": "yellow, light blue and pink"
+     },
+     {
+      "p": "orange, green and violet"
+     }
+    ]
+   },
+   "materials": "white paper; colored pencils or crayons, for example {p}; if you have other ones, take them; each pencil with its name on it",
+   "setup": "draw a table with three rows and three columns; the same three pencils stand at the top and at the side: {p}",
+   "ask": "color each square lightly with the pencil of its row, but before you add the pencil of its column, write your bet: which color, and lighter or darker than both? | add the second layer | compare bet and result | which square surprised you most? what does each pencil soak up there? | now go over one square with the third color as well | write one rule for layers that all your squares obey | if you cannot tell the hues apart, judge only lighter or darker and read the names",
+   "watch": [
+    {
+     "see": "the upper pencil covers the lower one",
+     "means": "wax and thick pencil hide what is below",
+     "next": "press less, or change the order"
+    },
+    {
+     "see": "the squares red on blue and blue on red differ",
+     "means": "the top layer counts more with pencils",
+     "next": "say so in your rule"
+    },
+    {
+     "see": "a mixture comes out brown",
+     "means": "the two soak up nearly everything between them",
+     "next": "that is no mistake; name the light that is left"
+    },
+    {
+     "see": "every square is darker than its lighter partner",
+     "means": "that is the rule for layers",
+     "next": "try to break it with any pair"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "numbers-for-a-color",
+   "can": "recipe",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a ripe lemon, a night sky, a rose"
+     },
+     {
+      "c": "dry sand, a frog, a storm cloud"
+     },
+     {
+      "c": "an old brick, sea water, a violet"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you are the screen: every color is three numbers from 0 (off) to 255 (full), in the order red, green, blue; choose: {c}",
+   "ask": "for each thing write the three numbers: first decide none, half or full for each light, then fine-tune | give only the numbers to a partner, or read them again tomorrow yourself: which color comes to mind? | then change one recipe so that it gets paler, and one so that it gets darker, without changing the hue much | write down which numbers you moved",
+   "watch": [
+    {
+     "see": "brown is hard to find",
+     "means": "on a screen brown is a dark orange",
+     "next": "take orange and halve all three numbers"
+    },
+    {
+     "see": "paler was made with less light",
+     "means": "paler means nearer to white",
+     "next": "raise the small numbers, not the big one"
+    },
+    {
+     "see": "yellow is written as red and blue",
+     "means": "the paint rule slipped in",
+     "next": "red and green light make yellow"
+    },
+    {
+     "see": "somebody reads another color",
+     "means": "names of colors are wide",
+     "next": "compare the largest and the smallest number first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why a tomato looks black in green light": "color-light-and-pigment",
+  "clean brushes and mud": "color-mixing-and-palette-management",
+  "hex codes for legible text": "color-theory-in-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Color_mixing",
+  "https://en.wikipedia.org/wiki/RGB_color_model",
+  "https://en.wikipedia.org/wiki/CMYK_color_model",
+  "https://www.exploratorium.edu/snacks/colored-shadows"
+ ],
+ "lines": {
+  "mix.i1": "What color is the spot?",
+  "mix.i1.why": "Red and green light together look yellow.",
+  "mix.i2": "What color is the spot?",
+  "mix.i2.why": "Green and blue light together look cyan, and lighter than either.",
+  "mix.i3": "What color is the spot?",
+  "mix.i3.why": "Red and blue light add up to magenta.",
+  "mix.i4": "What color is the spot?",
+  "mix.i4.why": "All three together give the eye what white light gives it.",
+  "mix.i5": "What happens to the spot?",
+  "mix.i5.why": "Yellow light is red and green; blue was the only one missing.",
+  "mix.i6": "What is left?",
+  "mix.i6.why": "Red and green are still on, and together they look yellow.",
+  "mix.i7": "What is left?",
+  "mix.i7.why": "Green and blue remain.",
+  "mix.i8": "What color is the spot?",
+  "mix.i8.why": "Now red, green and blue are all there.",
+  "mix.i9": "What changes?",
+  "mix.i9.why": "More of the same light is only more light.",
+  "mix.i10": "What color do you see?",
+  "mix.i10.why": "Red and blue are gone; green is what neither ink takes.",
+  "mix.i11": "What color do you see?",
+  "mix.i11.why": "Only blue light gets past both inks.",
+  "mix.i12": "What color do you see?",
+  "mix.i12.why": "Red is the one kind of light that neither ink takes.",
+  "mix.i13": "What color do you see?",
+  "mix.i13.why": "One takes red, one green, one blue; hardly any light is left.",
+  "mix.i14": "Which one?",
+  "mix.i14.why": "The three together give a poor black, use much ink and dry slowly.",
+  "mix.i15": "Which inks does the printer put down?",
+  "mix.i15.why": "The paper itself sends back all the light.",
+  "mix.i16": "What do you see?",
+  "mix.i16.why": "Only green can pass both sheets.",
+  "mix.i17": "What do you see through both?",
+  "mix.i17.why": "What passes the first is stopped by the second.",
+  "mix.i18": "What color is it?",
+  "mix.i18.why": "Red and green are full, blue is off.",
+  "mix.i19": "What color is it?",
+  "mix.i19.why": "All three lights are off.",
+  "mix.i20": "What color is it?",
+  "mix.i20.why": "All three lights are full on.",
+  "mix.i21": "What color is it?",
+  "mix.i21.why": "Three equal parts have no hue; here none of them is full.",
+  "mix.i22": "What color is it?",
+  "mix.i22.why": "Red and blue are full, green is off.",
+  "mix.i23": "What color is it?",
+  "mix.i23.why": "Full red and half green lie between red and yellow.",
+  "mix.i24": "What color is it?",
+  "mix.i24.why": "Only the last pair, blue, is full.",
+  "mix.i25": "Which light do you turn up?",
+  "mix.i25.why": "Yellow already has red and green; the missing one leads to white.",
+  "mix.i26": "What do you expect?",
+  "mix.i26.why": "Each soaks up much of what the other sends back.",
+  "mix.i27": "What usually happens?",
+  "mix.i27.why": "Every pigment keeps back some more light.",
+  "mix.i28": "What is wrong with this?",
+  "mix.i28.why": "Red, yellow, blue is a painters’ rule of thumb. It says nothing about screens.",
+  "mix.i29": "What does the printer use for the red part?",
+  "mix.i29.why": "Magenta soaks up mostly green, so more blue is left for a violet.",
+  "mix.i30": "What do you see from a normal distance?",
+  "mix.i30.why": "The eye blends the dots with the white paper between them.",
+  "rule": "which kind of mixing is this?",
+  "rule.a": "Light is added to light.",
+  "rule.s": "Each color takes light away.",
+  "rule.e": "Tiny bits blend in the eye.",
+  "rule.w1": "Both beams reach the same spot of the floor.",
+  "rule.w2": "The door sends back the light of both lamps.",
+  "rule.w3": "Every projector adds its own light.",
+  "rule.w4": "The wall gets both lights at once.",
+  "rule.w5": "A second beam adds light.",
+  "rule.w6": "Red, green and blue light add up to white.",
+  "rule.w7": "The ceiling gets some of each.",
+  "rule.w8": "The fog sends the light of both to you.",
+  "rule.w9": "More light and lighter: that is adding.",
+  "rule.w10": "Each window throws its own colored light on it.",
+  "rule.w11": "Both pigments soak up light in the same drop.",
+  "rule.w12": "Light has to pass both layers.",
+  "rule.w13": "In each thread both dyes soak up light.",
+  "rule.w14": "Each ink keeps back one part of the light.",
+  "rule.w15": "Little light gets past both.",
+  "rule.w16": "Both juices hold light back.",
+  "rule.w17": "Light passes the red twice and meets the yellow.",
+  "rule.w18": "More pigment soaks up more light.",
+  "rule.w19": "Both inks lie on the same spot now.",
+  "rule.w20": "Each glass takes away part of the light.",
+  "rule.w21": "From close up the single dots are still there.",
+  "rule.w22": "The threads lie side by side.",
+  "rule.w23": "Each knot has one color; the knots lie side by side.",
+  "rule.w24": "Each stone keeps its color.",
+  "rule.w25": "Nobody’s shirt has changed.",
+  "rule.w26": "With a sharp eye you can still find each grain.",
+  "rule.w27": "Flowers and grass stand next to each other.",
+  "rule.w28": "The white gaps between the lines count too.",
+  "rule.w29": "Stitch lies beside stitch, not on top.",
+  "rule.w30": "No bead is orange."
+ }
+}

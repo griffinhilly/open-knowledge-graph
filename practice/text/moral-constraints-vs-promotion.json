@@ -1,0 +1,153 @@
+{
+ "title": "Fences and scales",
+ "intro": "You are learning how two things differ. One is a limit on your deeds, and the other is a goal to do much good.",
+ "errors": {
+  "limit-for-goal": {
+   "means": "Both views are against the same thing, so they can sound alike.",
+   "next": "Ask: may the speaker do it once to stop it five times?"
+  },
+  "overlooks-the-threshold": {
+   "means": "“Never” and “never, unless very much is at stake” begin alike.",
+   "next": "Ask two things: is there a limit at all? Does a great danger open it?"
+  },
+  "misses-what-is-missing": {
+   "means": "It is easy to miss a number, or to miss that a number is not there.",
+   "next": "Write down what the text gives: how many are prevented, and where the limit is. Does this view need both?"
+  },
+  "overlooks-the-number": {
+   "means": "The answer hangs on how much the deed prevents.",
+   "next": "Ask: how many other wrongs does it stop, and is that enough for this person?"
+  }
+ },
+ "tasks": {
+  "fence-goal-or-threshold": {
+   "title": "Limit or goal?",
+   "about": "This checks whether you can tell a limit, a goal and a limit with a threshold apart."
+  },
+  "what-does-this-view-ask": {
+   "title": "What follows?",
+   "about": "This checks whether you can work out what a view asks for in a case with numbers."
+  },
+  "the-riddle-of-the-fence": {
+   "title": "The riddle of the fence",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A small riddle:\n{r}",
+   "say": "Draw a scale and a fence.\nSpeak for the scale: if the thing is bad, why not choose what makes it rarer?\nThen speak for the fence: what is different about doing it yourself?\nSome thoughts:\n{x}\nWhat would each side ask the other? Answer as well as you can.\nWhich picture fits better here? What does the other one still get right?",
+   "watch": [
+    {
+     "see": "If you say that it will not work anyway:",
+     "means": "That may be so, but then the riddle is avoided.",
+     "next": "Suppose that it works for sure, and answer again."
+    },
+    {
+     "see": "If the fence says only “because it is forbidden”:",
+     "means": "Then it has no reason yet.",
+     "next": "Look at the person on the other side of the fence."
+    },
+    {
+     "see": "If the scale seems cold to you:",
+     "means": "It thinks of the four, who are easy to forget.",
+     "next": "Let one of the four speak."
+    },
+    {
+     "see": "If you want a fence with a gate:",
+     "means": "Many thinkers do.",
+     "next": "Say what would have to happen before it opens."
+    }
+   ],
+   "values": {
+    "Nele hates lies. With one lie to the class she could get four others to stop lying about the broken lamp.": "Nele hates lies. With one lie to the class she could get four others to stop lying about the broken lamp.",
+    "Ali defends secrets. If he reads one private message, he can find out who has read ten others.": "Ali defends secrets. If he reads one private message, he can find out who has read ten others.",
+    "A coach wants fair play. If she bends one rule in a small match, her team will reach the final and can stand up for fair play there.": "A coach wants fair play. If she bends one rule in a small match, her team will reach the final. There it can stand up for fair play.",
+    "Rana wants people to choose for themselves. If she pushes one friend into the debate club, he will win over many others for free choice.": "Rana wants people to choose for themselves. If she pushes one friend into the debate club, that friend will win over many others for free choice.",
+    "scale: one is fewer than four; fence: she would deceive people who trust her; the four are answerable for their own words": "Scale: one is fewer than four. Fence: she would deceive people who trust her. The four answer for their own words.",
+    "scale: ten people are protected; fence: the one whose message he reads has done nothing": "Scale: ten people are protected. Fence: the one whose message he reads has done nothing.",
+    "scale: more fair play in the end; fence: the other team is cheated today; and will it really come true?": "Scale: more fair play in the end. Fence: the other team is cheated today. And will it really come true?",
+    "scale: more freedom in all; fence: it is his choice that she takes away": "Scale: more freedom in all. Fence: it is the friend’s own choice that she takes away."
+   }
+  },
+  "good-inside-the-fence": {
+   "title": "Good inside limits",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody wants to do much good:\n{g}",
+   "say": "Write the goal: what should there be more of?\nList six ways to get there, clever ones and doubtful ones.\nDraw the fence: which ways are out, however well they work? Who would be wronged?\nSome that are out:\n{x}\nFrom the rest, choose the way that does most good.\nDid the fence cost something? Was it worth it?",
+   "watch": [
+    {
+     "see": "If nothing is outside your fence:",
+     "means": "Somebody may be tricked or shamed without your seeing it.",
+     "next": "Read the six ways as that person."
+    },
+    {
+     "see": "If nearly everything is outside:",
+     "means": "The fence may stand too close.",
+     "next": "Ask of each way who exactly is wronged."
+    },
+    {
+     "see": "If the best way of all is outside:",
+     "means": "That is what a limit costs.",
+     "next": "Say what you would answer to those who lose by it."
+    },
+    {
+     "see": "If a way is fine once people are asked:",
+     "means": "Agreement often moves it inside.",
+     "next": "Write the question that you would ask them."
+    }
+   ],
+   "values": {
+    "a club wants to collect two hundred warm coats before winter": "A club wants to collect two hundred warm coats before winter.",
+    "a class wants everybody to come to the vote on the new schedule": "A class wants everybody to come to the vote on the new schedule.",
+    "a town wants less trash in its river": "A town wants less trash in its river.",
+    "a team wants the new players to stay": "A team wants the new players to stay.",
+    "inventing a sad story, taking coats from the lost and found, printing the names of those who gave nothing": "Inventing a sad story, taking coats from the lost and found, printing the names of those who gave nothing.",
+    "telling people a false time limit, voting for others, making fun of those who stay at home": "Telling people a false time limit, voting for others, making fun of those who stay at home.",
+    "filming people in secret and putting them online, blaming one family without proof": "Filming people in secret and putting them online, blaming one family without proof.",
+    "promising them places that do not exist, telling lies about the other club": "Promising them places that do not exist, telling lies about the other club."
+   }
+  }
+ },
+ "lines": {
+  "shape": "What shape does this view have? Tap one. Then tap the check mark.",
+  "shape.c": "It limits what the speaker does, and no gain changes that.",
+  "shape.p": "It looks at the total, and the speaker’s own deed is one part of it.",
+  "shape.t": "It limits what one does, until very much is at stake.",
+  "decide": "What does this person’s view say about the deed? Tap one. Then tap the check mark.",
+  "decide.d": "By this view, the number is large enough to do it.",
+  "decide.l": "By this view, nothing in the text opens the way.",
+  "decide.o": "A number is missing: the limit, or how much is prevented.",
+  "decide.w1": "One wrong of her own against 5 others makes the total smaller, and only that counts for her.",
+  "decide.w2": "One wrong of her own against 3 others makes the total smaller, and only that counts for her.",
+  "decide.w3": "One wrong of her own against 12 others makes the total smaller, and only that counts for her.",
+  "decide.w4": "One wrong of her own against 2 others makes the total smaller, and only that counts for her.",
+  "decide.w5": "One wrong of her own against 8 others makes the total smaller, and only that counts for her.",
+  "decide.w6": "20 is not below 10, so her limit gives way here.",
+  "decide.w7": "9 is not below 8, so her limit gives way here.",
+  "decide.w8": "50 is not below 40, so her limit gives way here.",
+  "decide.w9": "15 is not below 15, so her limit gives way here.",
+  "decide.w10": "30 is not below 6, so her limit gives way here.",
+  "decide.w11": "His limit is about what he does himself, whatever number of others there is.",
+  "decide.w12": "His limit is about what he does himself, whatever number of others there is.",
+  "decide.w13": "His limit is about what he does himself, whatever number of others there is.",
+  "decide.w14": "His limit is about what he does himself, whatever number of others there is.",
+  "decide.w15": "His limit is about what he does himself, whatever number of others there is.",
+  "decide.w16": "7 is fewer than 20, so her limit still holds.",
+  "decide.w17": "11 is fewer than 12, so her limit still holds.",
+  "decide.w18": "30 is fewer than 50, so her limit still holds.",
+  "decide.w19": "4 is fewer than 10, so her limit still holds.",
+  "decide.w20": "18 is fewer than 100, so her limit still holds.",
+  "decide.w21": "Nothing is prevented, so the deed would only add one wrong to the total.",
+  "decide.w22": "Nothing is prevented, so the deed would only add one wrong to the total.",
+  "decide.w23": "Nothing is prevented, so the deed would only add one wrong to the total.",
+  "decide.w24": "Nothing is prevented, so there is no reason to go past the limit.",
+  "decide.w25": "Nothing is prevented, so there is no reason to go past the limit.",
+  "decide.w26": "Without her limit, nobody can tell whether 9 is enough.",
+  "decide.w27": "Without her limit, nobody can tell whether 14 is enough.",
+  "decide.w28": "Without her limit, nobody can tell whether 6 is enough.",
+  "decide.w29": "Without her limit, nobody can tell whether 22 is enough.",
+  "decide.w30": "Without her limit, nobody can tell whether 60 is enough.",
+  "decide.w31": "The limit is known, but the number of wrongs prevented is not.",
+  "decide.w32": "The limit is known, but the number of wrongs prevented is not.",
+  "decide.w33": "The limit is known, but the number of wrongs prevented is not.",
+  "decide.w34": "The limit is known, but the number of wrongs prevented is not.",
+  "decide.w35": "The limit is known, but the number of wrongs prevented is not."
+ }
+}

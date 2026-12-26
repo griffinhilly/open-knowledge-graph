@@ -1,0 +1,958 @@
+{
+ "topic": "visual-weight-distribution-and-balance",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: the seesaw rule as a model you can calculate with, and levelling a picture without adding anything",
+  "model": "each part has a weight; its pull to one side is weight times distance from the middle; compare the sums",
+  "count": "the side with more parts is not always the heavier one",
+  "levers": "rules of thumb: larger, stronger contrast with the ground, stronger color, more detail, more room around it, farther from the middle: heavier",
+  "limit": "the model is a sketch and no law: when researchers tested whether pictures balance like objects, the exact predictions failed; so look, and ask"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "works out by the seesaw rule which side is heavier"
+  },
+  "lever": {
+   "claim": "explain",
+   "does": "chooses a change that lightens or loads the right side without adding parts"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "compares the rule with a real seesaw and with a picture"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "levels a drawing in two different ways"
+  }
+ },
+ "errors": {
+  "counts-the-squares": {
+   "looks": "goes by the number of squares",
+   "suggests": "may forget that distance counts",
+   "next": "write the distance under each square, then add"
+  },
+  "mixes-up-the-sides": {
+   "looks": "has the right idea, but the other side",
+   "suggests": "may count from the edge instead of from the pin",
+   "next": "distance 1 is next to the pin"
+  },
+  "misses-the-tie": {
+   "looks": "does not see that both sums are equal",
+   "suggests": "may expect equal numbers of squares in a tie",
+   "next": "add both sides; compare only the sums"
+  },
+  "moves-the-wrong-way": {
+   "looks": "the change makes the tilt stronger",
+   "suggests": "may load the side that is already heavy",
+   "next": "say first which side must become lighter"
+  },
+  "changes-nothing": {
+   "looks": "the change leaves both sides as they were",
+   "suggests": "may act on both sides equally",
+   "next": "ask: does only one side change?"
+  },
+  "adds-a-part": {
+   "looks": "adds something although the task forbids it",
+   "suggests": "adding is the first idea of most people",
+   "next": "use what is there: move, shrink, pale, crowd"
+  },
+  "calls-it-level": {
+   "looks": "calls an uneven row level",
+   "suggests": "the two sums differ here. You may have judged by eye.",
+   "next": "Write the distance under each square, then add."
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-out-the-seesaw",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "groups": {
+     "l": "to the left",
+     "r": "to the right",
+     "e": "it stays level"
+    },
+    "items": [
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬜ ⬛ ⬛ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 3, 6, 7, 9.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 4, 7, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 4, 9.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 6, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 2, 3, 8.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 3, 4, 7, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 3, 6, 8, 9.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 3, 4, 9.",
+      "g": "r",
+      "e": {
+       "l": "counts-the-squares",
+       "e": "calls-it-level"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬛ ⬜ ⬛ ⬛ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 3, 4, 6, 7.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 3, 7, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 3, 7.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 4, 7, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 3, 4, 7, 9.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 6.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬛ ⬜ ⬛ ⬛ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 3, 4, 6, 7, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 6, 8.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 7.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 3, 4, 8, 9.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬜ ⬛ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 3, 6, 8.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜ ⬛ ⬜ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 4, 6, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 6, 7, 9.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 3, 9.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬛ ⬜ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 3, 4, 6, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 3, 6, 9.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "⬛ ⬛ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 2, 3, 6, 7, 8.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 3, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 3, 6, 7, 8.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 2, 6, 7.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬛ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 3, 4, 6, 8.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 3, 4, 8.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 3, 8.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "⬜ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 3, 8.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬛ ⬜ ⬜\nNine squares, the pin is under the fifth. Dark: 2, 6, 7.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 2, 4, 8.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "⬛ ⬛ ⬜ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 2, 4, 7, 8, 9.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "counts-the-squares"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "⬜ ⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 2, 4, 9.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "⬛ ⬜ ⬛ ⬜ ⬜ ⬜ ⬜ ⬜ ⬛\nNine squares, the pin is under the fifth. Dark: 1, 3, 9.",
+      "g": "l",
+      "e": {
+       "r": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "⬜ ⬛ ⬛ ⬜ ⬜ ⬛ ⬛ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 2, 3, 6, 7, 8.",
+      "g": "r",
+      "e": {
+       "l": "mixes-up-the-sides",
+       "e": "calls-it-level"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "⬛ ⬜ ⬜ ⬛ ⬜ ⬜ ⬛ ⬛ ⬜\nNine squares, the pin is under the fifth. Dark: 1, 4, 7, 8.",
+      "g": "e",
+      "e": {
+       "l": "misses-the-tie",
+       "r": "misses-the-tie"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "level-it-without-adding",
+   "can": "lever",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lever",
+    "items": [
+     {
+      "id": "i1",
+      "show": "White page. The black square on the right pulls too much.",
+      "a": "Make the square light gray",
+      "no": {
+       "Move it out to the right edge": "moves-the-wrong-way",
+       "Add a black square on the left": "adds-a-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The left side hangs down. A large vase stands at its outer edge.",
+      "a": "Move the vase toward the middle",
+      "no": {
+       "Draw a finer pattern on the vase": "moves-the-wrong-way",
+       "Put a second vase on the right": "adds-a-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Black page. A white moon on the left seems too heavy.",
+      "a": "Dim the moon to dark gray",
+      "no": {
+       "Make the moon a purer white": "moves-the-wrong-way",
+       "Turn the whole page over": "changes-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The right side is too light. A pale boat floats there.",
+      "a": "Paint the boat in a strong red",
+      "no": {
+       "Make the boat still paler": "moves-the-wrong-way",
+       "Paint every boat a bit redder": "changes-nothing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A tiny bird on the left should hold a hill on the right, but it is lost among leaves.",
+      "a": "Clear the leaves around the bird",
+      "no": {
+       "Draw more leaves around the bird": "moves-the-wrong-way",
+       "Give the hill a second top": "adds-a-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two equal circles, one near the middle on the left, one at the right edge. It tips right.",
+      "a": "Shift the left circle outward",
+      "no": {
+       "Shift the right circle farther out": "moves-the-wrong-way",
+       "Shrink both circles by half": "changes-nothing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The dark curtain on the left is too much.",
+      "a": "Let more light fall on the curtain",
+      "no": {
+       "Make the curtain a little wider and longer": "moves-the-wrong-way",
+       "Darken the whole picture evenly": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A title in heavy letters stands at the lower right and drags the page down there.",
+      "a": "Set the title in thin letters",
+      "no": {
+       "Underline the title twice": "moves-the-wrong-way",
+       "Put a drawing at the upper left": "adds-a-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three small boxes on the right are too weak against one big box on the left.",
+      "a": "Move the three boxes farther out",
+      "no": {
+       "Move the three to the middle": "moves-the-wrong-way",
+       "Give all four boxes a thin frame": "changes-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "White paper: the bright yellow sun on the left is hardly seen, and the page tips right.",
+      "a": "Color the paper behind the sun dark blue",
+      "no": {
+       "Make the sun a paler yellow": "moves-the-wrong-way",
+       "Frame the whole page in blue": "changes-nothing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The crowd on the left is drawn face by face and outweighs the king on the right.",
+      "a": "Turn the crowd into a few soft shapes",
+      "no": {
+       "Give each of the faces a hat with feathers": "moves-the-wrong-way",
+       "Draw both sides in more detail": "changes-nothing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A long wall fills the right half. The door on the left looks lost.",
+      "a": "Cut the wall down to half its width",
+      "no": {
+       "Give the wall a pattern of bricks": "moves-the-wrong-way",
+       "Add two more doors on the left": "adds-a-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The picture tips left. On the right stands a gray stone in gray grass.",
+      "a": "Make the grass lighter around the stone",
+      "no": {
+       "Make the stone the gray of the grass": "moves-the-wrong-way",
+       "Move the stone to the middle line": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Seen from the front, a shelf has books on the left and an empty right half. It looks tilted.",
+      "a": "Slide some books to the right end",
+      "no": {
+       "Push the books up against the left edge": "moves-the-wrong-way",
+       "Stand the books in order of height": "changes-nothing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two photos on a wall: the left one is big and dark, the right one small and dark.",
+      "a": "Hang the left one nearer the middle",
+      "no": {
+       "Hang the left one farther out": "moves-the-wrong-way",
+       "Raise both photos by one hand": "changes-nothing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A red scarf on the far right is too loud.",
+      "a": "Change the scarf to a dull brown",
+      "no": {
+       "Let the scarf wave farther out": "moves-the-wrong-way",
+       "Hang the picture on another wall": "changes-nothing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A page tips toward its lower left, where five black dots sit in a tight group.",
+      "a": "Turn three of the five dots gray",
+      "no": {
+       "Turn all of the dots blacker": "moves-the-wrong-way",
+       "Move the five dots into the corner": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On the left an old man in a plain coat; on the right a woman in a robe full of gold flowers. It tips right.",
+      "a": "Paint fewer flowers on the robe",
+      "no": {
+       "Paint the coat in fewer strokes": "moves-the-wrong-way",
+       "Paint both faces a bit darker": "changes-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The empty left half feels like a hole; the tree on the right stands at the edge.",
+      "a": "Move the tree in from the edge",
+      "no": {
+       "Make the tree reach the frame": "moves-the-wrong-way",
+       "Make the sky a shade lighter": "changes-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Paper shapes: a big pale oval left near the middle, a small dark triangle right near the middle. It tips left.",
+      "a": "Slide the triangle to the right edge",
+      "no": {
+       "Slide the oval to the left edge": "moves-the-wrong-way",
+       "Turn both shapes upside down": "changes-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A screen: a flashing square at the upper right pulls all looks.",
+      "a": "Stop the square from flashing",
+      "no": {
+       "Let it flash twice as fast": "moves-the-wrong-way",
+       "Make the whole screen brighter": "changes-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An ink drawing: thick reeds left, one thin reed right. It tips left.",
+      "a": "Draw the left reeds with thin lines",
+      "no": {
+       "Fill the gaps between the left reeds": "moves-the-wrong-way",
+       "Press harder on every single line": "changes-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Snow scene: a black dog at the left, white hills at the right. The dog drags the picture left.",
+      "a": "Let falling snow half cover the dog",
+      "no": {
+       "Give the dog a bright collar": "moves-the-wrong-way",
+       "Make all the hills a little whiter": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The large map on the left is needed at full size, but the page tips left.",
+      "a": "Print the map in paler tones",
+      "no": {
+       "Print the map with a black border": "moves-the-wrong-way",
+       "Print the map in stronger colors": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A blue vase on a blue cloth should count for more, so that the right side holds its own.",
+      "a": "Change the cloth to pale yellow",
+      "no": {
+       "Change the vase to the cloth’s blue": "moves-the-wrong-way",
+       "Shift the vase toward the middle": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your collage tips to the right, where a rough piece of sack sticks up.",
+      "a": "Swap the sack for smooth gray paper",
+      "no": {
+       "Fray the edges of the sack more": "moves-the-wrong-way",
+       "Trim the whole collage all around": "changes-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A big pale cloud on the left is near the middle line. The small dark boat at the far right is too heavy.",
+      "a": "Move the boat inward",
+      "no": {
+       "Make the boat a little darker": "moves-the-wrong-way",
+       "Move the cloud to the middle line": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Dark paper. A white feather on the right pulls too much.",
+      "a": "Make the feather dark gray",
+      "no": {
+       "Make the feather a purer white": "moves-the-wrong-way",
+       "Make the feather a bit longer": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Three striped cups on the left outweigh one plain cup on the right.",
+      "a": "Paint the striped cups plain",
+      "no": {
+       "Paint the stripes a bit wider and darker": "moves-the-wrong-way",
+       "Paint all four cups a shade darker": "changes-nothing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A kite at the upper left is too weak against the dark trees on the right.",
+      "a": "Paint the trees in a paler green",
+      "no": {
+       "Paint the kite as pale as the sky": "moves-the-wrong-way",
+       "Move the kite to the middle": "moves-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "real-seesaw-and-drawn-seesaw",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "two coins at distance 2 on the left",
+      "q": "one coin on the right",
+      "n": "at distance 4"
+     },
+     {
+      "c": "three coins at distance 1 on the left",
+      "q": "one coin on the right",
+      "n": "at distance 3"
+     },
+     {
+      "c": "one coin at distance 3 on the left and one at distance 1 on the left",
+      "q": "two coins stacked on the right",
+      "n": "at distance 2"
+     },
+     {
+      "c": "two coins at distance 3 on the left",
+      "q": "three coins stacked on the right",
+      "n": "at distance 2"
+     }
+    ]
+   },
+   "materials": "a ruler, a round pencil, four equal coins, paper; mark distances 1 to 4 on both sides of the middle, equally far apart",
+   "setup": "the left side: {c}. For the right: {q}.",
+   "ask": "lay the ruler across the pencil so that it nearly balances; tape helps to keep the pencil still | work it out first: where must the right side go? weight times distance on both sides | try it; answer: {n}; a wobble is fine | now draw the same thing: dark circles on a line instead of coins | does the drawing look level too? cover the numbers and judge | make one circle on the left pale, everything else the same; the ruler would not care; does your eye? | write one sentence: where does the seesaw rule help with pictures, and where does it stop?",
+   "watch": [
+    {
+     "see": "the ruler tips although the sum is right",
+     "means": "the ruler may not lie on its middle, or the coins are not centered on the marks",
+     "next": "balance the empty ruler first"
+    },
+    {
+     "see": "you add the distances and forget the stack",
+     "means": "two coins on one mark count twice",
+     "next": "write each coin on its own line"
+    },
+    {
+     "see": "the drawing does not look level to you",
+     "means": "that can be right: the rule is only a model",
+     "next": "write down what pulls you to one side: size, darkness, place?"
+    }
+   ],
+   "safety": "keep the coins away from small children: they could swallow one"
+  },
+  {
+   "id": "two-ways-to-level",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a tall dark tower at the left edge, a low pale hut on the right",
+      "x": "the tower must keep its size"
+     },
+     {
+      "p": "one big fish on the right, four small ones on the left near the middle",
+      "x": "no fish may change its size"
+     },
+     {
+      "p": "a black sun at the upper right, thin grass at the lower left",
+      "x": "the sun must stay black"
+     },
+     {
+      "p": "a crowd on the left, one child with a balloon on the right",
+      "x": "no person may be moved"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, pencil",
+   "setup": "your picture: {p}. Condition: {x}. Nothing may be added.",
+   "ask": "draw it so that it tips clearly | write which side is too heavy and why: size, contrast, detail, room, distance | level it in one way on sheet two | level it in a quite different way on sheet three | under each sheet write the lever you used | show both, or look again tomorrow: do they seem level? which cost the picture less? | in words only: describe start, change one and change two, one sentence each",
+   "watch": [
+    {
+     "see": "you make the light side louder until all is loud",
+     "means": "then the picture has lost its quiet places",
+     "next": "try the other way: calm the heavy side"
+    },
+    {
+     "see": "both ways are really the same",
+     "means": "moving two parts the same way is one lever",
+     "next": "list the levers and cross out the one you used"
+    },
+    {
+     "see": "you break the condition",
+     "means": "a condition makes you find a new way",
+     "next": "read it once more, then choose from place, tone, detail, room"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to test weight with people": "visual-weight-and-balance-perception",
+  "first list of what pulls more": "balance-in-composition (younger)",
+  "whether low things feel heavier than high ones": "books disagree (this course says both); not scored",
+  "merge": "visual-weight-and-balance-perception has the same Explainer; the two could be one page: model, then test"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3485801/fullTextXML",
+  "https://eprints.lancs.ac.uk/id/eprint/49952/ (abstract opened)"
+ ],
+ "lines": {
+  "sum": "Each dark square weighs the same. Its pull is its distance from the pin. Which way does the row tip by this rule?",
+  "sum.l": "The distances on the left add up to more.",
+  "sum.r": "The distances on the right add up to more.",
+  "sum.e": "Both sides add up to the same.",
+  "sum.w1": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 2 + 4 = 7. 9 is more than 7.",
+  "sum.w2": "Distances from the pin on the left: 1. On the right: 2 + 3 + 4 = 9. 9 is more than 1.",
+  "sum.w3": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 4. 8 is more than 4.",
+  "sum.w4": "Distances from the pin on the left: 3. On the right: 1 + 4 = 5. 5 is more than 3.",
+  "sum.w5": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 3. 9 is more than 3.",
+  "sum.w6": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 2 + 3 + 4 = 9. 9 is more than 6.",
+  "sum.w7": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 3 + 4 = 8. 9 is more than 8.",
+  "sum.w8": "Distances from the pin on the left: 2 + 1 = 3. On the right: 4. 4 is more than 3.",
+  "sum.w9": "Distances from the pin on the left: 4 + 2 + 1 = 7. On the right: 1 + 2 = 3. 7 is more than 3.",
+  "sum.w10": "Distances from the pin on the left: 2. On the right: 2 + 3 + 4 = 9. 9 is more than 2.",
+  "sum.w11": "Distances from the pin on the left: 4 + 2 = 6. On the right: 2. 6 is more than 2.",
+  "sum.w12": "Distances from the pin on the left: 4 + 1 = 5. On the right: 2 + 4 = 6. 6 is more than 5.",
+  "sum.w13": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 2 + 4 = 6. The sums are equal.",
+  "sum.w14": "Distances from the pin on the left: 4. On the right: 1. 4 is more than 1.",
+  "sum.w15": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 1 + 2 + 4 = 7. 7 is more than 6.",
+  "sum.w16": "Distances from the pin on the left: 4. On the right: 1 + 3 = 4. The sums are equal.",
+  "sum.w17": "Distances from the pin on the left: 4. On the right: 2. 4 is more than 2.",
+  "sum.w18": "Distances from the pin on the left: 3. On the right: 3 + 4 = 7. 7 is more than 3.",
+  "sum.w19": "Distances from the pin on the left: 4 + 2 + 1 = 7. On the right: 3 + 4 = 7. The sums are equal.",
+  "sum.w20": "Distances from the pin on the left: 4 + 2 = 6. On the right: 1 + 3 = 4. 6 is more than 4.",
+  "sum.w21": "Distances from the pin on the left: 3 + 1 = 4. On the right: 1 + 3 + 4 = 8. 8 is more than 4.",
+  "sum.w22": "Distances from the pin on the left: 4 + 3 = 7. On the right: 1 + 2 + 4 = 7. The sums are equal.",
+  "sum.w23": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 4. 9 is more than 4.",
+  "sum.w24": "Distances from the pin on the left: 2 + 1 = 3. On the right: 1 + 3 + 4 = 8. 8 is more than 3.",
+  "sum.w25": "Distances from the pin on the left: 3 + 2 = 5. On the right: 1 + 4 = 5. The sums are equal.",
+  "sum.w26": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 2 + 3 = 6. 9 is more than 6.",
+  "sum.w27": "Distances from the pin on the left: 2. On the right: 4. 4 is more than 2.",
+  "sum.w28": "Distances from the pin on the left: 4 + 2 = 6. On the right: 1 + 2 + 3 = 6. The sums are equal.",
+  "sum.w29": "Distances from the pin on the left: 4 + 3 = 7. On the right: 1 + 2 = 3. 7 is more than 3.",
+  "sum.w30": "Distances from the pin on the left: 2 + 1 = 3. On the right: 1 + 3 = 4. 4 is more than 3.",
+  "sum.w31": "Distances from the pin on the left: 2 + 1 = 3. On the right: 3. The sums are equal.",
+  "sum.w32": "Distances from the pin on the left: 4 + 2 = 6. On the right: 3. 6 is more than 3.",
+  "sum.w33": "Distances from the pin on the left: 2. On the right: 3. 3 is more than 2.",
+  "sum.w34": "Distances from the pin on the left: 3. On the right: 1 + 2 = 3. The sums are equal.",
+  "sum.w35": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 3. 8 is more than 3.",
+  "sum.w36": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 2 + 3 + 4 = 9. 9 is more than 8.",
+  "sum.w37": "Distances from the pin on the left: 3 + 1 = 4. On the right: 4. The sums are equal.",
+  "sum.w38": "Distances from the pin on the left: 4 + 2 = 6. On the right: 4. 6 is more than 4.",
+  "sum.w39": "Distances from the pin on the left: 3 + 2 = 5. On the right: 1 + 2 + 3 = 6. 6 is more than 5.",
+  "sum.w40": "Distances from the pin on the left: 4 + 1 = 5. On the right: 2 + 3 = 5. The sums are equal.",
+  "lever.i1": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i1.why": "Light gray is closer to the white ground, so the square pulls less. At the edge it would pull more.",
+  "lever.i2": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i2.why": "Nearer to the middle means less pull. A pattern would give the vase more.",
+  "lever.i3": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i3.why": "On a black ground white is the strong contrast. Dark gray sinks back.",
+  "lever.i4": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i4.why": "Strong color loads the light side. If every boat changes, the difference stays.",
+  "lever.i5": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i5.why": "Room around a small thing makes it count more.",
+  "lever.i6": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i6.why": "More distance on the left gives it more pull. Shrinking both changes both sides alike.",
+  "lever.i7": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i7.why": "A lighter curtain weighs less. Width and darkness would load it further.",
+  "lever.i8": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i8.why": "Thin letters hold less dark. The drawing might help too, but nothing may be added.",
+  "lever.i9": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i9.why": "Farther from the middle, the small boxes pull more.",
+  "lever.i10": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i10.why": "Pale yellow on white has little contrast. A dark ground right behind it gives the sun weight.",
+  "lever.i11": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i11.why": "Less detail makes the crowd quieter, so the king counts for more.",
+  "lever.i12": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i12.why": "A smaller wall pulls less. Bricks would make it busier.",
+  "lever.i13": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i13.why": "More contrast with the ground gives the stone weight. On the middle line it would pull to no side.",
+  "lever.i14": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i14.why": "Moving books takes from the heavy side and gives to the light one.",
+  "lever.i15": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i15.why": "The big one needs less distance, like the heavier person on a seesaw.",
+  "lever.i16": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i16.why": "Dull color calls less.",
+  "lever.i17": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i17.why": "Less dark on that side, less pull. In the corner the dots would be farther out.",
+  "lever.i18": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i18.why": "Detail counts as weight. Fewer flowers make the right side lighter.",
+  "lever.i19": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i19.why": "Nearer to the middle, the tree pulls less and fills some of the emptiness.",
+  "lever.i20": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i20.why": "Distance makes up for size.",
+  "lever.i21": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i21.why": "Standing still, it is one square among others.",
+  "lever.i22": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i22.why": "Thin lines hold less ink.",
+  "lever.i23": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i23.why": "Half covered, the dog has less contrast. Whiter hills would make the dog stand out more.",
+  "lever.i24": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i24.why": "The size may stay. Paler tones take weight away from the map alone.",
+  "lever.i25": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i25.why": "What counts is the difference from the ground right around it.",
+  "lever.i26": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i26.why": "A smooth, quiet surface calls less than a rough one.",
+  "lever.i27": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i27.why": "Nearer to the middle, the boat pulls less. On the middle line the cloud would pull to no side.",
+  "lever.i28": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i28.why": "Dark gray is closer to the dark ground, so the contrast shrinks.",
+  "lever.i29": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i29.why": "Plain cups carry less detail, so the left side gets lighter.",
+  "lever.i30": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i30.why": "Paler trees pull less. A pale kite, or one on the middle line, would weaken the light side further."
+ }
+}

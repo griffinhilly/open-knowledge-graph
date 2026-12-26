@@ -33,6 +33,10 @@
   "skips-a-step": {
    "means": "Your child may be in a hurry to see the result.",
    "next": "Ask, \"What should be checked before the next step?\""
+  },
+  "runs-when-nothing-sounds": {
+   "means": "Your child is being careful, which is good. But no alarm is sounding, and there is time to tell someone.",
+   "next": "Ask, \"Is it beeping now, or is there something to put right?\""
   }
  },
  "tasks": {

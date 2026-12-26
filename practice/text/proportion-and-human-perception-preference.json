@@ -1,0 +1,157 @@
+{
+ "title": "Which shapes people like",
+ "intro": "You are learning how to find out what shapes people like, and how much a test can show.",
+ "errors": {
+  "more-than-it-says": {
+   "means": "You may have read “people” where the test asked certain people.",
+   "next": "Finish this: of the ... people asked, ... chose ..."
+  },
+  "most-chosen-is-most": {
+   "means": "The largest group and more than half are easy to mix up.",
+   "next": "Add up all the others."
+  },
+  "misses-the-unfair-part": {
+   "means": "The numbers can look solid.",
+   "next": "Ask what was different besides the shape."
+  },
+  "taste-as-fact": {
+   "means": "We say “it is beautiful” more often than “I like it”.",
+   "next": "Ask who says it, and whether a stranger would have to agree."
+  },
+  "nothing-can-be-known": {
+   "means": "Likings differ, but counts of them are facts.",
+   "next": "Ask what you could count."
+  },
+  "one-place-for-all": {
+   "means": "What we grew up with looks natural.",
+   "next": "Name one place or time where it was done another way."
+  }
+ },
+ "tasks": {
+  "what-does-the-test-show": {
+   "title": "What does the test show?",
+   "about": "This checks that you can say what a test of likings shows and what it does not."
+  },
+  "measure-count-or-taste": {
+   "title": "Measure, count or taste?",
+   "about": "This checks that you can tell a measure, a count and a liking apart."
+  },
+  "run-a-fair-test": {
+   "title": "Run a fair test",
+   "materials": "pencil and paper",
+   "setup": "Draw five {x}, each on its own slip.\nUse: {r}.",
+   "say": "Make them fair: same color, same line and about the same size. Number them on the back. Ask at least five people, one at a time, “Which do you like best?” Say nothing else. Shuffle before each person. Write down the number and the order.\nThen test again with a row that starts where the first one ended. Does the favorite move? Report in three sentences: who was asked, what you counted and what you cannot say.",
+   "watch": [
+    {
+     "see": "If the favorite sits in the middle of both rows:",
+     "means": "People often avoid the ends.",
+     "next": "Write that in your report; it is the most interesting part."
+    },
+    {
+     "see": "If there is no favorite:",
+     "means": "That is a result and not a failure.",
+     "next": "Write that there was no clear favorite among the people you asked."
+    },
+    {
+     "see": "If your report says “people like”:",
+     "means": "It goes further than your test.",
+     "next": "Write “of the ... people I asked”."
+    },
+    {
+     "see": "If you have nobody to ask:",
+     "means": "You can test yourself on five different days, shuffling each time.",
+     "next": "See whether you chose the same one every day."
+    }
+   ]
+  },
+  "two-rulers": {
+   "title": "Two rulers",
+   "materials": "pencil and paper",
+   "setup": "One side: {a}.\nOther side: {b}.\nA fact that helps: {why}.",
+   "say": "Draw both shapes at the same height. Write what each is good for, two lines each.\nSomebody who grew up with the first says that the second is wrong. Write your answer in three sentences, without saying that yours is better. Then change sides and answer again.",
+   "watch": [
+    {
+     "see": "If one side gets only bad points:",
+     "means": "Your own habit is showing.",
+     "next": "Find two good points for the other before you go on."
+    },
+    {
+     "see": "If your answer says “it is all taste”:",
+     "means": "That skips the reasons.",
+     "next": "Use the fact that helps and ask what the shape does."
+    },
+    {
+     "see": "If your drawings have the same width and not the same height:",
+     "means": "That is fair too, if you say so.",
+     "next": "Compare the areas and see which is larger."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "read.i1": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i1.why": "34 of 100 is 34 percent; 66 people chose something else.",
+  "read.i2": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i2.why": "16 of 40 is 40 percent; 24 people chose something else.",
+  "read.i3": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i3.why": "21 of 60 is 35 percent; 39 people chose something else.",
+  "read.i4": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i4.why": "22 of 60 is about 37 percent; 38 people chose something else.",
+  "read.i5": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i5.why": "24 of 80 is 30 percent; 56 people chose something else.",
+  "read.i6": "What do the two tests suggest? Tap one. Then tap the check mark.",
+  "read.i6.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i7": "What do the two tests suggest? Tap one. Then tap the check mark.",
+  "read.i7.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i8": "What do the two tests suggest? Tap one. Then tap the check mark.",
+  "read.i8.why": "The favorite moved when the row moved, and both times it stood in the middle.",
+  "read.i9": "Why is that no proof that people like long shapes? Tap one. Then tap the check mark.",
+  "read.i9.why": "Size and shape changed together; make all areas equal, and only the shape differs.",
+  "read.i10": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "read.i10.why": "A question that leans one way gets answers that lean with it. Ask: Which one do you like best?",
+  "read.i11": "What should he change? Tap one. Then tap the check mark.",
+  "read.i11.why": "The first place may help; when each shape comes first equally often, that help is shared.",
+  "read.i12": "What does this study show? Tap one. Then tap the check mark.",
+  "read.i12.why": "It is about eight paintings and the people asked; an average hides those who chose otherwise.",
+  "read.i13": "What is the best answer? Tap one. Then tap the check mark.",
+  "read.i13.why": "A mat about twice as long as wide is the unit there; the rooms can be measured, and they follow a plan.",
+  "read.i14": "Which one looks “normal” to you? Tap one. Then tap the check mark.",
+  "read.i14.why": "Both are standards that people set; the one we meet daily looks normal.",
+  "read.i15": "What does the change suggest? Tap one. Then tap the check mark.",
+  "read.i15.why": "The old shape was normal in its time; habit moved with the devices.",
+  "read.i16": "Which question can a count of votes settle? Tap one. Then tap the check mark.",
+  "read.i16.why": "Votes tell what people choose, not what they ought to like.",
+  "read.i17": "Which test tells her more? Tap one. Then tap the check mark.",
+  "read.i17.why": "Friends may guess what she hopes for; strangers who fit her readers are better.",
+  "read.i18": "What went wrong on the way? Tap one. Then tap the check mark.",
+  "read.i18.why": "The result belongs to the people asked until others have been asked too.",
+  "read.i19": "What is the honest report? Tap one. Then tap the check mark.",
+  "read.i19.why": "If all shapes were liked equally, small differences like these would turn up by chance; “no winner” is a result.",
+  "read.i20": "What would you ask for? Tap one. Then tap the check mark.",
+  "read.i20.why": "Easy to read can be tested: who can read it, from how far?",
+  "read.i21": "What may have helped the poster? Tap one. Then tap the check mark.",
+  "read.i21.why": "Both groups saw the same ratio; only the words differed.",
+  "read.i22": "Which result would speak against “everybody likes 2 by 3 best”? Tap one. Then tap the check mark.",
+  "read.i22.why": "A sentence about everybody falls with a single counterexample.",
+  "read.i23": "What is wrong with that? Tap one. Then tap the check mark.",
+  "read.i23.why": "Ask a hundred people and you have facts about likings, even when they disagree.",
+  "read.i24": "What sets this proportion? Tap one. Then tap the check mark.",
+  "read.i24.why": "Many proportions come from hands, steps and bodies in use, before anybody asks about beauty.",
+  "kind": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "kind.m": "You need a ruler, not people.",
+  "kind.c": "It reports how many people chose or did something.",
+  "kind.t": "It says what the speaker likes; another person may answer otherwise.",
+  "read.i25": "Which sentence is true? Tap one. Then tap the check mark.",
+  "read.i25.why": "28 of 50 is 56 percent of the people asked. About others it says nothing.",
+  "read.i26": "How large is this share? Tap one. Then tap the check mark.",
+  "read.i26.why": "20 ÷ 80 = 0.25. And 60 is the number of those who chose something else.",
+  "read.i27": "What is unfair in this test? Tap one. Then tap the check mark.",
+  "read.i27.why": "Shape and color changed together, so nobody knows which of the two was liked.",
+  "read.i28": "Which one can be checked with a ruler? Tap one. Then tap the check mark.",
+  "read.i28.why": "A proportion is measured on the thing. “The finest” tells what the speaker likes.",
+  "read.i29": "What else could be the reason? Tap one. Then tap the check mark.",
+  "read.i29.why": "People can only buy what is there. A fair test offers all shapes equally.",
+  "read.i30": "What is the honest report? Tap one. Then tap the check mark.",
+  "read.i30.why": "Both counts are facts about two days. Together they show that the favorite can change."
+ }
+}

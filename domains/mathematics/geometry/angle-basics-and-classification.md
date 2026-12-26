@@ -18,15 +18,28 @@ status: validated
 # Angle Basics and Classification
 
 ## Core Idea
-An angle is formed by two rays sharing a common endpoint (the vertex). Angles are measured in degrees, from 0 to 360. They are classified by measure: acute (0-90), right (exactly 90), obtuse (90-180), and straight (exactly 180). The Angle Addition Postulate states that if ray BD is in the interior of angle ABC, then the measures add. Understanding angle classification is prerequisite to virtually every theorem in geometry.
+Two rays with the same starting point, the vertex, make an angle.
+Its size says how far one ray is turned from the other, in degrees, 360 for a full turn.
+Acute is less than 90, right exactly 90, obtuse between 90 and 180, straight exactly 180.
+The length of the rays does not matter.
+A ray inside cuts the angle into two parts that add up to the whole.
 
 ## How It's Best Learned
-Use a protractor to measure physical angles first. Classify angles by sight, then verify with measurement. Introduce notation (angle symbol, three-letter naming with vertex in the middle). Practice the Angle Addition Postulate with diagrams where angles are subdivided.
+1. Take the corner of a sheet of paper. It is a right angle, 90 degrees.
+2. Look at three corners in the room. Is each one narrower or wider? Say acute or obtuse first, then hold the paper in.
+3. With a protractor, put its middle on the vertex and its zero line on one ray. Read the row that starts with 0 at that ray.
+4. Draw the same angle with short sides and with long sides. Measure both.
+5. Name it with three letters, the vertex in the middle: ∠ABC.
+6. Draw a ray inside, measure both parts and add them.
+
+If the two rows of numbers confuse you, decide first whether the angle is acute or obtuse.
 
 ## Common Misconceptions
-- Thinking the size of an angle depends on the length of its rays; it does not.
-- Naming an angle with the vertex letter not in the middle position.
-- Confusing reflex angles (greater than 180) with the standard angle measure.
+- “Longer sides, larger angle.” Only the turn counts.
+- “∠ABC has its vertex at A.” The middle letter is the vertex, so it is B.
+- “91 degrees is a right angle.” A right angle is exactly 90 degrees.
+- “The protractor says 120, so this narrow angle has 120 degrees.” You read the wrong row: it has 60.
+- “Both parts of an angle are equal.” Only if the ray cuts it in the middle.
 
 ## Questions
 
@@ -35,25 +48,40 @@ Use a protractor to measure physical angles first. Classify angles by sight, the
   type: multiple-choice
   options: ["Acute", "Right", "Obtuse", "Straight"]
   answer: 2
-  explanation: "Obtuse angles measure strictly between 90° and 180°. Since 90° < 127° < 180°, this angle is obtuse. Acute angles fall between 0° and 90°, a right angle is exactly 90°, and a straight angle is exactly 180°. Knowing the boundary values (90° and 180°) precisely is key — an angle of exactly 90° is right, not obtuse."
+  explanation: "The angle 127° is more than 90° and less than 180°, so it is obtuse. An angle of exactly 90° is a right angle. One of exactly 180° is a straight angle."
 
 - question: "If you extend the rays of an angle to make them longer, the angle's measure increases."
   type: true-false
   answer: false
-  explanation: "An angle's measure depends only on the rotation between the two rays, not on their length. Making the rays longer changes the visual size of the figure but not the angle itself. This is one of the most persistent misconceptions in geometry — students sometimes equate 'bigger-looking' with 'larger angle', but a protractor placed at the vertex reads the same measure regardless of ray length."
+  explanation: "The measure tells how far one ray is turned from the other. Longer rays make a larger drawing, but the turn stays the same. A protractor shows the same number."
 
-- question: "Ray BD lies in the interior of angle ABC. If m∠ABD = 35° and m∠DBC = 55°, what is m∠ABC and what postulate justifies this?"
+- question: "Ray BD lies inside ∠ABC. ∠ABD has 35 degrees and ∠DBC has 48 degrees. How large is ∠ABC, and why?"
   type: short-answer
-  answer: "m∠ABC = 90°, justified by the Angle Addition Postulate: when a ray lies in the interior of an angle, the two smaller angles it creates sum to the whole angle. So m∠ABC = m∠ABD + m∠DBC = 35° + 55° = 90°."
-  explanation: "The Angle Addition Postulate is the angle analogue of the Segment Addition Postulate. It formalizes the intuitive idea that a whole angle equals the sum of its parts. It is the workhorse behind most geometric proofs involving angle relationships and is applied constantly when working with parallel lines, triangles, and polygons."
+  answer: "∠ABC has 83 degrees, because the two parts together make the whole."
+  explanation: "The parts add up to the whole: 35 + 48 = 83. This rule is called the Angle Addition Postulate. It holds only when the ray lies inside the angle."
 ```
 
 ## Explainer
 
-You have been working with points, lines, and planes as the primitives of geometry. An angle arises naturally the moment two rays share a common endpoint: that shared point is the vertex, and the opening between the rays is the angle. Angles appear everywhere in geometry — in triangles, parallel-line diagrams, circles, and polygons — so developing precise vocabulary for them now pays off immediately in every subsequent topic.
+Open a book a little, and then open it wide. Both times the covers turn around the spine. The second time they have turned farther.
 
-Angles are measured in degrees, where a full rotation is 360°. The classifications — acute (0°–90°), right (exactly 90°), obtuse (90°–180°), and straight (exactly 180°) — are not arbitrary labels but reflect geometric distinctions with real consequences. A right angle signals perpendicularity, which is the foundation of the Pythagorean theorem and coordinate geometry. A straight angle is just a straight line looked at from one end. Memorizing the classification thresholds is less important than understanding what they represent.
+An **angle** is made by two rays that start at the same point. A ray is a line that starts at a point and runs on one way. The shared point is the **vertex**. The size of the angle says how far one ray is turned from the other. It is measured in degrees, and a full turn is 360 degrees.
 
-One of the most important misconceptions to correct early: the measure of an angle has nothing to do with the length of its rays. An angle of 45° between two short rays is identical in measure to a 45° angle between two very long rays. Angles measure rotation, not length. If you always think "how much would I have to rotate one ray to land on the other?", the measure follows directly from that rotation — ray length is irrelevant.
+The kinds of angles have clear borders. An **acute** angle is less than 90 degrees. A **right** angle is exactly 90. An **obtuse** angle is between 90 and 180. A **straight** angle is exactly 180, so its rays make one line. A **reflex** angle is more than 180 and less than 360.
 
-The Angle Addition Postulate provides the key tool for working with angles in diagrams: if a ray lies inside an angle, the two sub-angles it creates add to give the whole. Written symbolically: if BD is in the interior of ∠ABC, then m∠ABC = m∠ABD + m∠DBC. This looks simple, but it is the foundation for every geometric argument that involves breaking apart or combining angles — from proving triangle angle sums to analyzing parallel-line relationships. Practice identifying when a ray subdivides an angle in a figure and applying the postulate fluently, because it appears constantly in proofs.
+The length of the rays does not matter. Cut a small pizza into eight equal slices, then a large one. The tip of each slice has 45 degrees in both, although the large slice is longer.
+
+You can name an angle with three points, such as ∠ABC. The middle letter is always the vertex.
+
+Here is a worked example. Ray BD lies inside ∠ABC. The whole angle ∠ABC has 110 degrees. The part ∠ABD has 42 degrees. How large is the other part, ∠DBC?
+
+The two parts make the whole, so:
+42 + ? = 110
+Take the known part away from the whole:
+110 − 42 = 68
+So ∠DBC has 68 degrees. Check it:
+42 + 68 = 110
+
+Notice the kinds here. Both parts are acute, but the whole angle is obtuse.
+
+This rule is called the **Angle Addition Postulate**. A postulate is a rule that is accepted without proof. It works only when the ray lies inside the angle.

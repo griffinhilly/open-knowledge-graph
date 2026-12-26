@@ -1,0 +1,163 @@
+{
+ "title": "The Grimm brothers",
+ "intro": "You are learning how two brothers collected tales and printed them. You will see what a book can save and what an editor changes.",
+ "errors": {
+  "picks-change-h": {
+   "means": "Nothing may be missing from the later version.",
+   "next": "Ask: what can I no longer learn from it?"
+  },
+  "picks-change-g": {
+   "means": "There may be no prayer, rule or advice in the new words.",
+   "next": "Underline what only the later version has."
+  },
+  "picks-change-b": {
+   "means": "The same person may still do the bad deed.",
+   "next": "Write the two doers side by side."
+  },
+  "picks-change-s": {
+   "means": "The later version may change who acts or what it teaches.",
+   "next": "Cross out the ornaments and compare what is left."
+  },
+  "picks-print-s": {
+   "means": "This may be something that no printed page holds.",
+   "next": "Try to find it on the page itself."
+  },
+  "picks-print-l": {
+   "means": "Words alone may be enough for this.",
+   "next": "Write it down and see what is missing."
+  },
+  "picks-print-c": {
+   "means": "Nobody may have made a choice here.",
+   "next": "Ask whether a person decided this, and name the choice."
+  }
+ },
+ "tasks": {
+  "what-did-the-editor-do": {
+   "title": "What did the editor do?",
+   "about": "This checks that you can say what kind of change an editor made."
+  },
+  "saved-lost-or-changed": {
+   "title": "Saved, lost or changed?",
+   "about": "This checks that you can tell what a printed book saves, what it loses and what its editor adds."
+  },
+  "edit-it-twice": {
+   "title": "Edit it twice",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Notes from a teller, made up for this card:\n{n}",
+   "say": "Write version one as an editor who wants a beautiful book for families, 60 to 80 words. Write version two as a researcher who keeps what was said. Put your additions in square brackets. List your changes: taken out, added, joined or reworded. Then answer: “{q}” Write one honest sentence for the foreword of version one.",
+   "watch": [
+    {
+     "see": "If version two is smoother than the notes:",
+     "means": "You may have edited without noticing.",
+     "next": "Put the broken sentences back."
+    },
+    {
+     "see": "If version one has nothing left of the teller’s way of speaking:",
+     "means": "This is what often happened in print.",
+     "next": "Save one phrase and see whether the book can bear it."
+    },
+    {
+     "see": "If your foreword says “exactly as told”:",
+     "means": "Your own list says the opposite.",
+     "next": "Write what you did: chose, joined, rewrote."
+    }
+   ]
+  },
+  "defend-the-brothers": {
+   "title": "Defend the brothers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says:\n{c}",
+   "say": "Write the strongest reason for this sentence, as if you believed it. Then write the strongest reason against it. Underline the word that goes too far. Compare your reasons with this:\n“{k}.”\nWrite a better sentence of 30 words at most.",
+   "watch": [
+    {
+     "see": "If your two reasons are “good” and “bad”:",
+     "means": "A verdict is not a reason yet.",
+     "next": "Add a fact after “because”."
+    },
+    {
+     "see": "If you judge the brothers by the rules of today:",
+     "means": "That is allowed if you say so.",
+     "next": "Write one sentence about what they could know in 1812."
+    },
+    {
+     "see": "If you kept the word “pure”, “only” or “all”:",
+     "means": "This is often the word that goes too far.",
+     "next": "Put “some” or “many” in its place and read again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "change": "What has the editor mainly done between the first and the later version? Lines from real tales are shortened here, not word for word.",
+  "change.h": "A matter that readers might object to is gone or covered up.",
+  "change.g": "God, prayer or good advice is new.",
+  "change.b": "Another person is now the guilty one.",
+  "change.s": "The event stays; pictures, feelings and speech are added.",
+  "change.w1": "The bad deed goes from a mother to a stepmother.",
+  "change.w2": "A mother who hates her child was too much; a stepmother takes the role.",
+  "change.w3": "The father is excused, and the uncle is guilty.",
+  "change.w4": "Only the later version has the words about God.",
+  "change.w5": "The wish is now in God’s hands.",
+  "change.w6": "The same jump, now with a comparison.",
+  "change.w7": "The same scolding, now spoken aloud.",
+  "change.w8": "The song was there before; now it has more color.",
+  "change.w9": "A drunken king was not wanted in a book for families.",
+  "change.w10": "The swearing itself is gone.",
+  "change.w11": "The matter has left the page.",
+  "change.w12": "The cruel details have disappeared.",
+  "change.w13": "The rude joke has been cut.",
+  "change.w14": "A cheating priest might offend, so the scene is out.",
+  "change.w15": "The bugs were not thought fit to print.",
+  "change.w16": "The blood is covered by a short sentence.",
+  "change.w17": "The prayer is the new part.",
+  "change.w18": "A rule for life has been put at the end.",
+  "change.w19": "The storyteller now tells you how to behave.",
+  "change.w20": "Heaven is now the cause.",
+  "change.w21": "The tale now names its own lesson.",
+  "change.w22": "The thanks to God is new.",
+  "change.w23": "The king is excused; the adviser is guilty.",
+  "change.w24": "The family stays clean, and a stranger is guilty.",
+  "change.w25": "Now it is the cat’s fault.",
+  "change.w26": "One man carries what the whole village did.",
+  "change.w27": "The prince can no longer help it.",
+  "change.w28": "Still winter, now with a picture.",
+  "change.w29": "The sadness is shown instead of named.",
+  "change.w30": "Sounds and speech, but the same event.",
+  "change.w31": "The same three days, told more slowly.",
+  "change.w32": "The size is now something you can see.",
+  "print": "An evening of tales becomes a printed book: what is this an example of?",
+  "print.s": "People far away or much later still have it.",
+  "print.l": "It lived in the voice, the room or the moment.",
+  "print.c": "The editor chose, joined or rewrote.",
+  "print.w1": "Print carries the plot around the world.",
+  "print.w2": "The ending would have died too.",
+  "print.w3": "The page keeps the old word.",
+  "print.w4": "Without the prints there would be nothing to compare.",
+  "print.w5": "The plot goes from the page back into the mouth.",
+  "print.w6": "The note keeps the place.",
+  "print.w7": "A verse in print stays the same for all.",
+  "print.w8": "He can compare because both were printed.",
+  "print.w9": "Order can be written down.",
+  "print.w10": "The book stays when the place is gone.",
+  "print.w11": "No page can point out of your window.",
+  "print.w12": "The crowd’s part was in the room.",
+  "print.w13": "A silence like this is not in the words.",
+  "print.w14": "The reason was in that one evening.",
+  "print.w15": "You would have to hear it.",
+  "print.w16": "The joke needs those listeners.",
+  "print.w17": "The beat of the work is gone from the page.",
+  "print.w18": "The tale could answer; a page cannot.",
+  "print.w19": "Ink has one loudness.",
+  "print.w20": "The book holds one winter only.",
+  "print.w21": "Choosing one ending is a decision.",
+  "print.w22": "Nobody ever told it exactly like that.",
+  "print.w23": "He has put it into another kind of language.",
+  "print.w24": "The new saying comes from the desk.",
+  "print.w25": "This is a new person in the plot.",
+  "print.w26": "Leaving out shapes the collection as well.",
+  "print.w27": "The frame is the editor’s.",
+  "print.w28": "His taste decides what we read.",
+  "print.w29": "A title tells you what to look at.",
+  "print.w30": "The style is now the editor’s."
+ }
+}

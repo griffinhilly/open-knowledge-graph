@@ -1,0 +1,179 @@
+{
+ "title": "Collecting folklore",
+ "intro": "You are learning how collectors keep what people tell, sing, make and do. You will ask first, note carefully and be honest about changes.",
+ "errors": {
+  "picks-fault-a": {
+   "means": "Permission may not be the problem here.",
+   "next": "Ask: did the teller know, and was it this use?"
+  },
+  "picks-fault-n": {
+   "means": "The notes may not be the problem here.",
+   "next": "Ask: could a stranger use this in 50 years?"
+  },
+  "picks-fault-t": {
+   "means": "The words may be unchanged, or the change may be marked.",
+   "next": "Compare what was said with what is written."
+  },
+  "picks-fault-r": {
+   "means": "Something in this work may be wrong.",
+   "next": "Check: was the teller asked, is it noted, is it honest?"
+  },
+  "picks-least-w": {
+   "means": "Paper may miss a sound or a movement here.",
+   "next": "Try to read it aloud from paper. Is it all there?"
+  },
+  "picks-least-s": {
+   "means": "Words may be enough here, or you may need to see it.",
+   "next": "Close your eyes. Is anything missing?"
+  },
+  "picks-least-f": {
+   "means": "You may be able to follow this with your eyes shut, or no film holds it.",
+   "next": "Say what the picture adds."
+  },
+  "picks-least-x": {
+   "means": "One of the three records may keep this after all.",
+   "next": "Ask: is it a word, a sound or a movement?"
+  }
+ },
+ "tasks": {
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks that you can find the fault in a collector’s work."
+  },
+  "what-is-the-least-you-need": {
+   "title": "The least you need",
+   "about": "This checks that you can pick the simplest record that keeps what matters."
+  },
+  "ask-then-collect": {
+   "title": "Ask, then collect",
+   "materials": "paper and pencil; no recording device is needed",
+   "setup": "What you collect:\n{w}.",
+   "say": "Take yourself, or somebody you know well, as your teller. Say what it is for and who will read it. Ask: “May I write it down?” A no is fine; then use a piece of your own. Ask how the person wants to be named. Write exactly what is said or done. Ask: “{a}” Add place, day, occasion and listeners. Read it aloud and correct it together. What does your page not hold?",
+   "watch": [
+    {
+     "see": "If the teller says no or stops in the middle:",
+     "means": "That is a right, not a failure.",
+     "next": "Thank them, write nothing down and use a piece of your own."
+    },
+    {
+     "see": "If your page sounds smoother than what you heard:",
+     "means": "You have started to edit.",
+     "next": "Put one real phrase back in."
+    },
+    {
+     "see": "If the story turns to something painful or private:",
+     "means": "This is not what you asked for.",
+     "next": "Put the pencil down and listen. If you are worried about somebody, tell a grown-up whom you trust."
+    }
+   ],
+   "safety": "Collect only from people whom you know and see anyway. Say what it is for, ask first and accept a no. No recording of sound, picture or film unless the teller agrees and, for everybody under 18, a parent or guardian agrees too. Put no names, addresses or voices online."
+  },
+  "the-hard-case": {
+   "title": "The hard case",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case:\n{c}",
+   "say": "One side says: {s}.\nThe other side says: {o}.\nWrite the best reason for each in two sentences, as its own people would say it. Then answer: “{q}” Write a solution in three sentences. Who loses something by it, and what would you say to that person?",
+   "watch": [
+    {
+     "see": "If one side sounds silly in your words:",
+     "means": "It is not yet that side’s best reason.",
+     "next": "Write it so that its people would nod."
+    },
+    {
+     "see": "If your solution pleases everybody:",
+     "means": "That is rare.",
+     "next": "Look again for the one who pays for it."
+    },
+    {
+     "see": "If you cannot decide:",
+     "means": "People who do this work often cannot either.",
+     "next": "Write what you would have to know."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fault": "What is wrong with this collector’s work, if anything?",
+  "fault.a": "The teller did not agree to this.",
+  "fault.n": "Later nobody can say who, where, when or on what occasion.",
+  "fault.t": "The reader is made to think that this is what was said.",
+  "fault.r": "Asked, noted and honest.",
+  "fault.w1": "They do not know that they are being recorded.",
+  "fault.w2": "The yes was for one listener.",
+  "fault.w3": "Film was never spoken of.",
+  "fault.w4": "A no afterward is a no too.",
+  "fault.w5": "The families had to be asked.",
+  "fault.w6": "He goes around the wish of the group.",
+  "fault.w7": "Singing is not the same as agreeing to a sale.",
+  "fault.w8": "The star does not make it right.",
+  "fault.w9": "The promise about the name is broken.",
+  "fault.w10": "Who, where and what year are missing.",
+  "fault.w11": "No riddle can be traced to a teller.",
+  "fault.w12": "The occasion is missing.",
+  "fault.w13": "The occasion changes what the jokes mean.",
+  "fault.w14": "Without the list the tapes are mute.",
+  "fault.w15": "Nobody could play it from this.",
+  "fault.w16": "The listeners are missing.",
+  "fault.w17": "When it was told remains open.",
+  "fault.w18": "A translation needs its source noted.",
+  "fault.w19": "A changed word without a sign.",
+  "fault.w20": "Mrs. Lindqvist never told it so.",
+  "fault.w21": "The foreword says something untrue.",
+  "fault.w22": "The ending is her own.",
+  "fault.w23": "The print hides the real speech.",
+  "fault.w24": "An invented fact about a real person.",
+  "fault.w25": "The reader cannot tell it apart.",
+  "fault.w26": "The cut changes what was said.",
+  "fault.w27": "The reader gets something else and does not know it.",
+  "fault.w28": "She says what it is for and waits for the yes.",
+  "fault.w29": "The change is marked, with a reason.",
+  "fault.w30": "The teller has the last word on her words.",
+  "fault.w31": "A no is accepted, also without a reason.",
+  "fault.w32": "A stranger could use this sheet.",
+  "fault.w33": "Nothing is joined in secret.",
+  "fault.w34": "The people in it see it first.",
+  "fault.w35": "The gap is shown.",
+  "fault.w36": "The family and the teller know and agree.",
+  "least": "What is the simplest record that keeps this?",
+  "least.w": "Words on paper are enough for it.",
+  "least.s": "You must hear it, but need not see it.",
+  "least.f": "You must see how it is done.",
+  "least.x": "It is in being there.",
+  "least.w1": "Seven words fit on a card.",
+  "least.w2": "A list is enough.",
+  "least.w3": "The events can be told in a page.",
+  "least.w4": "Amounts are numbers and words.",
+  "least.w5": "Question and answer need no sound.",
+  "least.w6": "A line of names and years.",
+  "least.w7": "A rule can be written in one line.",
+  "least.w8": "A meaning is explained in words.",
+  "least.w9": "A calendar will do.",
+  "least.w10": "The tune is in the ear, not in the text.",
+  "least.w11": "Letters cannot carry the exact sound.",
+  "least.w12": "The ghost is in the voice.",
+  "least.w13": "It is a sound and nothing else.",
+  "least.w14": "The slide is in the voice, not in the words.",
+  "least.w15": "Two voices at once.",
+  "least.w16": "You have to hear them run.",
+  "least.w17": "Words can only say that it hums.",
+  "least.w18": "A swell of sound must be heard.",
+  "least.w19": "You must see where each finger goes.",
+  "least.w20": "Feet are seen, not heard.",
+  "least.w21": "A sign without a sound.",
+  "least.w22": "The hands do what words cannot say.",
+  "least.w23": "The way they move has to be seen.",
+  "least.w24": "The joke is in the face.",
+  "least.w25": "A movement of the hands.",
+  "least.w26": "The steps fit together.",
+  "least.w27": "Nothing can be heard here.",
+  "least.w28": "No record has a smell.",
+  "least.w29": "You would have to sit there.",
+  "least.w30": "A record cannot answer you.",
+  "least.w31": "Your back is not in the picture.",
+  "least.w32": "Nobody walked it with the viewer.",
+  "least.w33": "Taste cannot be recorded.",
+  "least.w34": "A film goes on without listening.",
+  "least.w35": "Thoughts are not in the record.",
+  "least.w36": "The record never hands it to you."
+ }
+}

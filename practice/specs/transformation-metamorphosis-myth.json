@@ -1,0 +1,905 @@
+{
+ "topic": "transformation-metamorphosis-myth",
+ "learner": "self",
+ "jobs": {
+  "why-the-change": "recognize by the cause",
+  "what-stays": "reading evidence in the text",
+  "one-day-as": "produce; body and mind",
+  "fair-or-not": "argue about a punishment; the counterexample to “always”"
+ },
+ "understand": {
+  "what": "a metamorphosis is a change of shape: a person becomes an animal, a tree, a star or a stone, or the other way round",
+  "why": "in the stories it happens for different reasons: as a punishment, as help or reward, by a harmful spell, or because a being can do it by itself",
+  "mind": "some keep a human mind inside, others change completely; only the text tells which",
+  "source": "Ovid, a Roman poet, collected about 250 such stories in his “Metamorphoses”, finished about the year 8; folktales have others",
+  "meaning": "what a change means is a reading; it has to be shown in the story"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "says why a change of shape happens in a story"
+  },
+  "mind": {
+   "claim": "explain",
+   "does": "finds in a passage whether the mind has changed with the body"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "writes a change of shape from inside and decides what stays"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs a punishment and finds a second reading in the story"
+  }
+ },
+ "errors": {
+  "picks-cause-p": {
+   "looks": "thinks it is a punishment",
+   "suggests": "look for a deed that came before",
+   "next": "ask: what is this person being punished for?"
+  },
+  "picks-cause-h": {
+   "looks": "thinks it is help or a reward",
+   "suggests": "ask who is better off after it",
+   "next": "look for thanks, rescue or a wish that comes true"
+  },
+  "picks-cause-s": {
+   "looks": "thinks it is a harmful spell",
+   "suggests": "ask whether the person has done wrong",
+   "next": "look at who gains by the spell"
+  },
+  "picks-cause-o": {
+   "looks": "thinks the being does it by itself",
+   "suggests": "ask who causes the change",
+   "next": "look for another person behind it"
+  },
+  "picks-mind-k": {
+   "looks": "thinks the human mind is still there",
+   "suggests": "look for a thought or a memory that an animal would not have",
+   "next": "underline it"
+  },
+  "picks-mind-c": {
+   "looks": "thinks the mind has changed",
+   "suggests": "look for signs that the person has forgotten",
+   "next": "ask: what does it want now?"
+  },
+  "picks-mind-u": {
+   "looks": "thinks the passage says nothing about it",
+   "suggests": "look again for one word about thinking, wanting or remembering",
+   "next": "if you find none, it stays open"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-the-change",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "p": "as a punishment",
+     "h": "as help or reward",
+     "s": "by a harmful spell",
+     "o": "by the being’s own power"
+    },
+    "items": [
+     {
+      "t": "Lycaon plans to kill his guest, the god Jupiter, in his sleep. He becomes a wolf.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "King Midas says that Pan plays better than Apollo. Apollo gives him donkey’s ears.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Farmers stir up the mud so that a thirsty goddess cannot drink. They become frogs.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Arachne weaves pictures that mock the gods. Minerva makes a spider of her.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In an English legend a baker’s daughter grudges a beggar his bit of dough. She becomes an owl.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Nine sisters lose a singing contest and insult the Muses. Now they chatter as magpies.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Not one coin for you,” says the miser to the saint. Next morning a stone sits on the chest of gold.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In the tale the boy throws bread into the mud and stands there as a post by the road.",
+      "g": "p",
+      "e": {
+       "h": "picks-cause-h",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Baucis and Philemon, old and poor, take in two gods. At the end of their lives they become two trees side by side.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A boy named Perdix falls from a tower. Minerva gives him wings, and he becomes a partridge.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A king loses his people in a plague and prays. The ants on an oak become men and women.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ceyx drowns. The gods make him and his grieving wife two kingfishers, and they are together again.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "For one evening six mice are allowed to be horses, so that Cinderella can go to the ball.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The sculptor loves the statue that he has made. Venus hears his prayer, and the ivory grows warm.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The little fir that gave shelter to the birds stands in the sky every night, as a star.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“They will not catch you,” says the wind, and lifts the girl over the wall as a swallow.",
+      "g": "h",
+      "e": {
+       "p": "picks-cause-p",
+       "s": "picks-cause-s",
+       "o": "picks-cause-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A king’s son sits in a well as a frog. A wicked witch did it to him.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A queen sews six little shirts and throws them over her stepsons. Six swans fly away.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Whoever drinks from this spring becomes a tiger, says the stepmother’s spell. At the third spring the brother becomes a deer.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An old witch in the forest turns girls into nightingales and carries them home in cages.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Odysseus’ men are given cheese and honey as guests. Then Circe’s wand touches them, and they are pigs.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A rival gives the bride a comb. As soon as it touches her hair, a dove sits on the chair.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The beast in the castle was once a prince. In this telling a bad fairy did it because he would not marry her.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Every morning the sorcerer changes the miller’s boy into a horse, for he needs one at the market.",
+      "g": "s",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "o": "picks-cause-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The sea god Proteus becomes a lion, a snake, water, a tree. Whoever holds on gets an answer.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Loki hides in the river as a salmon.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Gwion runs as a hare. She follows as a hound. He is a fish, she is an otter.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“Can you become something small, too?” asks the cat. The ogre turns into a mouse.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "In the stories of Orkney the seal folk lay down their skins and dance on the beach.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "In a Japanese tale a tanuki turns into a tea kettle. On the fire it grows legs again.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Odin creeps through a hole in the mountain as a snake and flies out as an eagle.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "At the crossroads the old woman shakes herself once and is a crow. “Quicker,” she says.",
+      "g": "o",
+      "e": {
+       "p": "picks-cause-p",
+       "h": "picks-cause-h",
+       "s": "picks-cause-s"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stays",
+   "can": "mind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mind",
+    "groups": {
+     "k": "it is still the human mind",
+     "c": "the mind has changed too",
+     "u": "the passage does not say"
+    },
+    "items": [
+     {
+      "t": "The deer stopped at the door and scratched as its brother had always knocked: long, short, short.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He wanted to call her name. What came out was a bark, and he was ashamed.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The swan put its head on the book, at the page where they had stopped.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“I am still me,” wrote the bear with its claw in the snow.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The frog knew ten languages and could not say “Help” in any of them.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "At noon the horse turned toward the school. It wanted to know whether they had begun without him.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Whenever they sang, the tree tried to remember the second verse.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The cat understood every word at the table and wished that it did not.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The gray goose counted the children on the bank. One was missing. She counted again.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "She felt the wind under her wings and thought: Mother must never hear about this.",
+      "g": "k",
+      "e": {
+       "c": "picks-mind-c",
+       "u": "picks-mind-u"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "After a week he no longer turned his head when they called him by his name.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "At first the crow missed the kitchen. Then it did not know any more what a kitchen was.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She had come to warn her brother. Now she saw only that the grass was fresh.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The wolf stood before the house that he had built. It smelled of sheep. He was hungry.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“It is I, your sister!” she called. The deer looked at her as deer look at people, and fled.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "What was the word for this wide blue thing? It did not need one. It swam.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "On the third day the men in the sty stopped crying and quarreled about the acorns.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He had been afraid of heights. The hawk had never heard of that.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "For a while there was a tune in the tree. Then there was only sap, light, and rain.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "She knew that she had wanted something. The nest was not ready. That must have been it.",
+      "g": "c",
+      "e": {
+       "k": "picks-mind-k",
+       "u": "picks-mind-u"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Where the thief had stood, a black dog ran across the yard and out of the gate.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The god touched her shoulder. Leaves came out of her fingers, and the wind moved them.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In the morning there were two birds on the roof, and the beds were empty.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "He became a stone. People sit on it when they wait for the bus.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The seventh brother has kept one wing. He holds the cup with his other hand.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "There was a flash. On the chair lay a green lizard.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "They tell that the hill was once a giant. Sheep graze on it.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The fish that had been a king swam three times round the pond.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“What a fine donkey,” said the merchant, and paid. The donkey went with him.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "On that night a new star stood over the harbor. The boat was never found.",
+      "g": "u",
+      "e": {
+       "k": "picks-mind-k",
+       "c": "picks-mind-c"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-day-as",
+   "can": "tell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a heron",
+      "d": "nobody recognizes you at the bus stop",
+      "r": "the mind stays human",
+      "q": "what can you still not do, although you know how?"
+     },
+     {
+      "f": "an old apple tree",
+      "d": "your friends are looking for you all afternoon, and you hear them",
+      "r": "the mind slowly becomes a tree’s",
+      "q": "which word gets lost first?"
+     },
+     {
+      "f": "a street dog",
+      "d": "it rains, and there is a warm light in your own kitchen",
+      "r": "the mind stays human",
+      "q": "who understands you without words?"
+     },
+     {
+      "f": "a school of small fish",
+      "d": "the bell rings for the last lesson",
+      "r": "the mind changes with the body",
+      "q": "who says “I” in a school of fish?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the shape: {f} | the moment: {d} | the rule: {r}",
+   "ask": "write 120 to 150 words from inside | use a sense that you do not have, or do not use much | answer without explaining: {q} | then give the text to somebody, or read it again tomorrow: which sentence shows the rule? | write one line about the reason for the change: punishment, help, spell or own power",
+   "watch": [
+    {
+     "see": "it is still you in a costume",
+     "means": "the body does nothing yet",
+     "next": "write what the ears, the skin or the roots notice"
+    },
+    {
+     "see": "you explain the rule",
+     "means": "the reader believes a sign sooner than a rule",
+     "next": "cut the explanation and keep the sign"
+    },
+    {
+     "see": "you do not want to write as yourself",
+     "means": "you never have to",
+     "next": "take a made-up person"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fair-or-not",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Arachne weaves better than anybody, and she says so. She competes with the goddess Minerva and weaves pictures of the gods’ bad deeds. The cloth has no fault. Minerva tears it up and makes her a spider.",
+      "a": "she is punished because she is proud",
+      "b": "she is punished because she is right",
+      "q": "which sentence in the story supports each reading?"
+     },
+     {
+      "s": "King Midas is asked who plays better, Apollo or Pan. He says Pan, and gets donkey’s ears. He hides them under a cap. His barber whispers it into a hole in the ground, and the reeds tell everybody.",
+      "a": "whoever judges badly deserves it",
+      "b": "whoever tells a god the truth about his taste is in danger",
+      "q": "was there a right answer?"
+     },
+     {
+      "s": "Farmers will not let the thirsty goddess Latona and her two babies drink. She asks kindly. They jump into the pond and stir up the mud. She says: “Then live in it for ever.” They become frogs.",
+      "a": "water belongs to all, and they are punished justly",
+      "b": "the punishment is far too big",
+      "q": "what would a fair answer to the mud be?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the story, after Ovid: {s}",
+   "ask": "one reading: {a} | another reading: {b} | find for each something in the story, not in your opinion | answer: {q} | somebody says: “In myths people are always changed because they were bad.” name one story that breaks this sentence | write three sentences: how does the new shape fit the deed?",
+   "watch": [
+    {
+     "see": "you decide at once who is bad",
+     "means": "the story may be cleverer than that",
+     "next": "look for the detail that disturbs your answer"
+    },
+    {
+     "see": "you say “that is how it was then”",
+     "means": "Ovid himself lets us feel sorry for some of them",
+     "next": "find a word that shows it"
+    },
+    {
+     "see": "you find no story that breaks the sentence",
+     "means": "think of the old couple with the two trees",
+     "next": "ask what they had done wrong"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "gods who attack women (Daphne, Io, Medusa and others)": "many of Ovid’s stories tell of this; left out, and the lesson says so in one line",
+  "Actaeon torn by his own dogs and Narcissus": "left out for this age",
+  "selkie wives whose skin is stolen": "a forced marriage; only the seal folk’s own power is used",
+  "stories of change that belong to living Native or other religious traditions": "not used"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/21765 (Ovid, books 1 to 7, Riley)",
+  "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+  "https://en.wikipedia.org/wiki/Selkie",
+  "https://www.gutenberg.org/ebooks/5160 (Mabinogion with the tale of Taliesin)",
+  "https://sites.pitt.edu/~dash/grimm001.html"
+ ],
+ "lines": {
+  "cause": "why does this change of shape happen?",
+  "cause.p": "somebody did something, and this is the answer to it",
+  "cause.h": "the change saves or honors somebody",
+  "cause.s": "somebody does it to a person who has not earned it",
+  "cause.o": "nobody else does it; this being can change by itself",
+  "cause.w1": "the wolf’s shape answers the crime",
+  "cause.w2": "the ears answer the bad judgment",
+  "cause.w3": "whoever fouls the water shall stay in it",
+  "cause.w4": "the goddess is angry about the weaving",
+  "cause.w5": "the meanness is answered",
+  "cause.w6": "the insult costs them their voices",
+  "cause.w7": "his greed is answered",
+  "cause.w8": "the waste of bread is punished",
+  "cause.w9": "they had wished never to be parted",
+  "cause.w10": "the change catches him in the fall",
+  "cause.w11": "the prayer is heard",
+  "cause.w12": "the gods take pity on the two",
+  "cause.w13": "the change is a godmother’s present",
+  "cause.w14": "a wish comes true",
+  "cause.w15": "the change honors a good deed",
+  "cause.w16": "the shape of a bird saves her",
+  "cause.w17": "he has done nothing to deserve it",
+  "cause.w18": "the stepmother wants to be rid of them",
+  "cause.w19": "he was only thirsty",
+  "cause.w20": "the girls only came too near to her castle",
+  "cause.w21": "they came as guests and did her no harm",
+  "cause.w22": "the rival wants her place",
+  "cause.w23": "he only said no",
+  "cause.w24": "the boy is used for profit",
+  "cause.w25": "changing is his own art",
+  "cause.w26": "he takes the shape himself",
+  "cause.w27": "both change by their own magic",
+  "cause.w28": "the ogre shows off his skill",
+  "cause.w29": "they do it when they like",
+  "cause.w30": "the animal has this gift by itself",
+  "cause.w31": "he chooses the shape for the job",
+  "cause.w32": "nobody has made her do it",
+  "mind": "what does this passage show about the mind in the new shape?",
+  "mind.k": "thoughts, memories or wishes of the person are there",
+  "mind.c": "the being feels and wants like its new shape",
+  "mind.u": "it tells only what can be seen from outside",
+  "mind.w1": "he remembers the sign",
+  "mind.w2": "wish and shame are human",
+  "mind.w3": "the swan knows the page",
+  "mind.w4": "the mind can still write",
+  "mind.w5": "he has kept what he knew",
+  "mind.w6": "that is a pupil’s thought",
+  "mind.w7": "it looks for something from before",
+  "mind.w8": "it follows people’s speech",
+  "mind.w9": "she counts and worries like a mother",
+  "mind.w10": "the thought of her mother is there",
+  "mind.w11": "the name means nothing to him now",
+  "mind.w12": "the memory has gone",
+  "mind.w13": "the grass has pushed out the reason",
+  "mind.w14": "the house is only a smell now",
+  "mind.w15": "he does not know her",
+  "mind.w16": "words are no longer there",
+  "mind.w17": "they care about acorns now",
+  "mind.w18": "the old fear is gone",
+  "mind.w19": "the last human thing has faded",
+  "mind.w20": "the wish of a bird takes the place of her own",
+  "mind.w21": "we see only a dog running",
+  "mind.w22": "only the outside is told",
+  "mind.w23": "nothing is said about their thoughts",
+  "mind.w24": "a word about the stone, none about him",
+  "mind.w25": "the wing and the hand tell nothing about his mind",
+  "mind.w26": "flash, chair, lizard, and no more",
+  "mind.w27": "a hill with sheep, seen from outside",
+  "mind.w28": "a fish might do that with or without a king’s mind",
+  "mind.w29": "the donkey goes along; why, we do not learn",
+  "mind.w30": "a star is seen; no thought is told"
+ }
+}

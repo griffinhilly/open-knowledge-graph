@@ -1,0 +1,784 @@
+{
+ "topic": "mindfulness-and-present-moment",
+ "learner": "self",
+ "understand": {
+  "what": "mindfulness: noticing what is there right now, without judging it at once",
+  "wander": "the mind wanders; noticing that is the exercise, not a failure",
+  "many": "it can be done with open eyes, walking, listening, washing dishes; it need not be the breath",
+  "worse": "it does not suit everybody: some people feel worse, with anxiety, bad memories or feeling unreal; one review found about 8 in 100 people in meditation studies with an unpleasant effect",
+  "stop": "you may stop at any moment; open your eyes, move, look around, do something else, go to somebody",
+  "size": "grown-ups in studies often felt somewhat less stress and slept better; it worked about as well as other proven ways, no wonder cure",
+  "school": "a big British study: 84 schools, over 8,000 pupils of 11 to 14; classes in mindfulness did not make them feel better than usual lessons; most did not practice at home; pupils already at risk did slightly worse with the lessons, a small difference",
+  "roots": "it has roots in Buddhism and other traditions; for some it is religious, for others not",
+  "limit": "it does not end a danger: if somebody hurts you, you need help and not calm"
+ },
+ "can": {
+  "aware": {
+   "claim": "recognize",
+   "does": "tells noticing from judging and from being elsewhere"
+  },
+  "care": {
+   "claim": "transfer",
+   "does": "decides whether an exercise goes on, is changed or ends"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "tries out noticing with a freely chosen anchor and may stop at any time"
+  },
+  "study": {
+   "claim": "explain",
+   "does": "reads what a big study can show and what it cannot"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-noticing-and-judging": {
+   "looks": "mixes up noticing and judging",
+   "suggests": "judging is quick and feels like seeing",
+   "next": "ask: could somebody else have a different opinion about it?"
+  },
+  "does-not-see-the-drift": {
+   "looks": "does not notice that the thought has gone elsewhere",
+   "suggests": "that happens all the time",
+   "next": "ask: is it about here and now?"
+  },
+  "pushes-on": {
+   "looks": "misses that the exercise does not suit or does harm",
+   "suggests": "may think one has to get through it",
+   "next": "let it be changed or ended; nothing is lost"
+  },
+  "stops-for-wandering": {
+   "looks": "takes something ordinary for a sign to change or stop",
+   "suggests": "may think that the mind should be empty and calm",
+   "next": "wandering, itching and boredom belong to it; one may stop at any time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "notice-judge-or-away",
+   "can": "aware",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "aware",
+    "groups": {
+     "n": "notices what is there",
+     "j": "judges it",
+     "a": "is somewhere else"
+    },
+    "items": [
+     {
+      "t": "“The air at my nose is cool.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“A car goes past.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“My left foot is warmer than the right.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“There is a pressure in my belly.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“The apple cracks when I bite.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“I hear three birds, one far away.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“My shoulders are pulled up.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“There is a thought about the test.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The light on the wall is moving.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“My hands are holding the cup.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“I notice that I am restless.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“The bench is hard under me.”",
+      "g": "n",
+      "e": {
+       "j": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“I am too stupid for this exercise.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“That bird is awful.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“My breathing is wrong.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“I ought to be calmer by now.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“This feeling is silly.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“Now I am doing it really well!”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“What an ugly carpet.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“Only strange people do this.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“This minute was a waste.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“Others can do this better.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“Being sad now is embarrassing.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“That was the best breath so far.”",
+      "g": "j",
+      "e": {
+       "n": "mixes-noticing-and-judging"
+      }
+     },
+     {
+      "t": "“What is for dinner tonight?”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“Why did he say that yesterday?”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“If I fail on Friday, then ...”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“I still have to write to Paula.”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“Last summer at the lake we ...”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“When I am eighteen, I will move out.”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“She must be telling the others right now.”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“Did I lock my bike this morning?”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“Next time I will say it to his face.”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“How did that song go on?”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“Three more weeks until the holidays.”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     },
+     {
+      "t": "“What if the plane is late tomorrow?”",
+      "g": "a",
+      "e": {
+       "n": "does-not-see-the-drift",
+       "j": "does-not-see-the-drift"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "go-on-change-or-stop",
+   "can": "care",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "care",
+    "groups": {
+     "g": "ordinary: go on if you like",
+     "c": "change the exercise",
+     "s": "stop, and do something else"
+    },
+    "items": [
+     {
+      "t": "Thoughts of lunch keep coming back.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "The dog barks, and the mind goes to the dog.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "After a minute it gets a little boring.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "The nose itches.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A song goes round in the head.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "He notices that he has been planning his weekend.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "She yawns twice.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "The first time nothing special happens.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "He feels a little sad, and it is all right for him.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "She has to laugh for a moment.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "A fly buzzes past, and she listens to it for a while.",
+      "g": "g",
+      "e": {
+       "c": "stops-for-wandering",
+       "s": "stops-for-wandering"
+      }
+     },
+     {
+      "t": "Watching the breath makes her breathe in an odd way.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "With closed eyes he feels uneasy; with open eyes it is fine.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "Sitting still is torture for him; he likes walking.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "The recorded voice annoys her.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "Ten minutes are too long; two are pleasant.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "Lying down, he falls asleep every time, and he wants to stay awake.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "In the group she feels watched; alone it works.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "His back hurts on the floor.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "Noticing the belly bothers her; hands or sounds are easier.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He finds silence odd. With rain sounds it goes well.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "The smell task does not work: she has a cold.",
+      "g": "c",
+      "e": {
+       "g": "pushes-on"
+      }
+     },
+     {
+      "t": "A bad memory comes back, with pictures.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "He feels as if he were not real, or far away.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Her heart races, and the fear grows with each breath.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      }
+     },
+     {
+      "t": "He gets dizzy and his fingers tingle from deep breathing.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "She cries and cannot stop, and does not want to go on.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      }
+     },
+     {
+      "t": "He hears voices that nobody else hears.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "She feels worse after each time, for a week now.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The thought comes that it would be better not to be alive.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "He does it so as not to feel the fear of his stepfather.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The leader says: “You have to get through this.” She wants out.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A sharp pain in the chest comes and stays.",
+      "g": "s",
+      "e": {
+       "g": "pushes-on",
+       "c": "pushes-on"
+      },
+      "w": "w12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-minute-your-anchor",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "sounds: count how many different ones there are, near and far"
+     },
+     {
+      "a": "colors: look for everything green in the room or outside the window"
+     },
+     {
+      "a": "hands: hold a cool cup or a stone, and notice edge, weight, temperature"
+     },
+     {
+      "a": "steps: walk slowly across the room and notice heel and toe; or roll, or move your fingers"
+     }
+    ]
+   },
+   "materials": "a timer, if you like",
+   "setup": "one minute, eyes open | your anchor, the thing that you come back to: {a}",
+   "ask": "you may stop at any moment, and you need no reason | begin; when you notice that you are elsewhere, come back, without scolding | afterward write three words for what you noticed, not whether it was good | was there a judgment in it? turn it into something noticed: “boring” becomes “I looked at the clock” | last: choose another anchor, or leave it; both are fine",
+   "watch": [
+    {
+     "see": "you were elsewhere seven times",
+     "means": "then you noticed it seven times",
+     "next": "nothing more is needed"
+    },
+    {
+     "see": "nothing happened",
+     "means": "that is often so",
+     "next": "try it while washing up or on the way to school, or leave it"
+    },
+    {
+     "see": "it became uncomfortable",
+     "means": "that happens to some people; it is no fault and no failure",
+     "next": "open your eyes wide, stand up, name five things in the room, drink some water, go to somebody"
+    },
+    {
+     "see": "bad memories, great fear or feeling unreal come up",
+     "means": "then this exercise is not right for you now",
+     "next": "stop and do not repeat it; tell a grown-up you trust or a doctor"
+    },
+    {
+     "see": "somebody frightens or hurts you, and you want to feel it less",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "sit or stand where nothing can happen; never while cycling or crossing a street | breathe as usual, do not hold your breath | whoever would rather not does the card about the study"
+  },
+  {
+   "id": "did-the-lessons-help",
+   "can": "study",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“Then mindfulness never works.”",
+      "a": "goes too far: it was about lessons for whole classes of 11 to 14; grown-ups who chose it themselves had some benefit in other studies"
+     },
+     {
+      "q": "“They did it wrong. With practice it would have worked.”",
+      "a": "possible, not shown: about 80 in 100 did not practice at home; those who practice may differ in other ways as well"
+     },
+     {
+      "q": "“Some felt better afterward, so it helped them.”",
+      "a": "in both groups some feel better after a time; that is why one needs the other group"
+     },
+     {
+      "q": "“Teach it to every class anyway; it can do no harm.”",
+      "a": "not certain: pupils who already felt low did a little worse with these lessons, and the time is missing elsewhere; one could offer it to those who want it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a British study: 84 schools, over 8,000 pupils of 11 to 14. By lot, half of the schools gave lessons in mindfulness, the others went on as usual. Later the lessons had not made the pupils feel better on average. | somebody says: {q}",
+   "ask": "why did they draw lots? | what does the study show? say it in one sentence | does the remark follow from it, contradict it, or go further? | one answer: {a} | plan the next study: who takes part, what does the other group do, what do you ask, and when? | last: how would you make sure that somebody who feels worse is noticed?",
+   "watch": [
+    {
+     "see": "you say: “For whole classes it did not help more than usual lessons”",
+     "means": "that is exactly as much as was found",
+     "next": "add what the study did not look at"
+    },
+    {
+     "see": "you believe it because it helped you, or not because it bored you",
+     "means": "one person can feel something quite different from the average",
+     "next": "both can be true; write it that way"
+    },
+    {
+     "see": "you thought of those who feel worse",
+     "means": "many studies forget to ask about it",
+     "next": "put the question into your plan"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "empty mind, long meditation": "no aim here",
+  "breathing for calm": "speech-anxiety-physical-techniques and calming-down-strategies have it"
+ },
+ "sources": [
+  "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+  "https://www.nhs.uk/mental-health/self-help/tips-and-support/mindfulness/",
+  "https://www.cam.ac.uk/research/news/school-based-mindfulness-training-programme-fails-to-improve-young-peoples-mental-health",
+  "https://pubmed.ncbi.nlm.nih.gov/35820993/ (summary only)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/",
+  "feeling unreal as a reason to stop: from memory",
+  "https://www.ebi.ac.uk/europepmc/ record 35820993 (abstract read: pupils at risk did slightly worse)"
+ ],
+ "lines": {
+  "aware": "a thought during an exercise of an invented person. what is it?",
+  "aware.n": "it says what can be perceived now, and leaves it at that",
+  "aware.j": "it gives a mark: good, bad, stupid, wrong",
+  "aware.a": "it is in the past, in the future or with other people; that happens to everybody, and one can come back",
+  "aware.w1": "it says what can be perceived now, and leaves it at that | the thought is noticed, not followed",
+  "aware.w2": "it gives a mark: good, bad, stupid, wrong | praise is a mark as well",
+  "care": "an invented person does a mindfulness exercise, and this happens. what is best?",
+  "care.g": "this happens to nearly everybody; nothing is wrong",
+  "care.c": "one thing does not suit; another anchor, open eyes or moving can be better",
+  "care.s": "it does harm now; end it, look around, move, go to somebody; nobody has to push through",
+  "care.w1": "this happens to nearly everybody; nothing is wrong | she can move it, of course",
+  "care.w2": "one thing does not suit; another anchor, open eyes or moving can be better | sounds or the feet on the floor can be the anchor",
+  "care.w3": "one thing does not suit; another anchor, open eyes or moving can be better | nobody has to pay attention to a part of the body that they would rather leave alone",
+  "care.w4": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | then somebody nearby or a grown-up you trust is worth more than an exercise",
+  "care.w5": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | name things in the room, move, talk to somebody; tell a grown-up or a doctor",
+  "care.w6": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | breathe as usual again, sit down",
+  "care.w7": "It does harm now, so end it. A doctor should know soon, and it can be treated. If a voice says to hurt somebody, call 911 now.",
+  "care.w8": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | tell a grown-up or a doctor; it is no failure",
+  "care.w9": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | stop, go to somebody, call or text 988, day or night",
+  "care.w10": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | the danger has to end; tell a grown-up; Childhelp 1-800-422-4453, call or text GO",
+  "care.w11": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | she may leave; no exercise is a duty",
+  "care.w12": "it does harm now; end it, look around, move, go to somebody; nobody has to push through | tell a grown-up at once; 911 if it is strong or breathing is hard"
+ }
+}

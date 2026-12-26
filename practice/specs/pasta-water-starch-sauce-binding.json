@@ -1,0 +1,805 @@
+{
+ "topic": "pasta-water-starch-sauce-binding",
+ "learner": "self",
+ "understand": {
+  "starch": "noodles give starch to the water; that makes it cloudy",
+  "bind": "starchy water loosens a thick sauce and helps fat and water stay together",
+  "splash": "a splash at a time, off high heat; cheese clumps when too hot",
+  "not": "no help for thin, cold or crisp dishes; careful when the water is very salty; it carries wheat",
+  "oil": "oil in the pot floats and makes noodles slippery",
+  "who": "a grown-up drains and dips out the water"
+ },
+ "can": {
+  "when": {
+   "claim": "transfer",
+   "does": "decides whether a sauce needs pasta water"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains cloudy water and calculates amounts"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests with cold water how starch holds oil"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "writes the plan of a pasta dinner with a name for each step"
+  }
+ },
+ "errors": {
+  "thinks-oil-helps": {
+   "looks": "expects help from oil",
+   "suggests": "oil is said to stop sticking",
+   "next": "ask: does a slippery noodle hold sauce?"
+  },
+  "sees-only-water": {
+   "looks": "takes pasta water for plain water",
+   "suggests": "it looks like dirty water",
+   "next": "ask: what makes it cloudy?"
+  },
+  "does-not-fit-the-sauce": {
+   "looks": "uses it where it does no good",
+   "suggests": "a good trick wants to be used everywhere",
+   "next": "ask: is this sauce too thick, split, or already thin?"
+  },
+  "hands-in-the-steam": {
+   "looks": "gives draining or scooping to a young cook",
+   "suggests": "it takes only seconds",
+   "next": "write a grown-up’s name beside every step with hot water"
+  },
+  "counts-wrong": {
+   "looks": "slips in the amounts",
+   "suggests": "three quantities change at once",
+   "next": "write one line for each quantity"
+  },
+  "salt-forgotten": {
+   "looks": "sees that starch helps, overlooks the salt",
+   "suggests": "the starch is the well-known part",
+   "next": "ask: how salty are water and sauce already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-some-or-not",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "add",
+    "groups": {
+     "y": "yes, a splash helps",
+     "n": "no, leave it out",
+     "c": "it would help, but this water is too salty"
+    },
+    "items": [
+     {
+      "t": "Pesto sits on the noodles in clumps.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Garlic and oil lie in a puddle under the spaghetti.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Cheese and pepper have turned to a stiff paste.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The tomato sauce is thick as jam.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Butter has melted and slides off the noodles.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Cream sauce went stiff while everybody sat down.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Ground lentil sauce is dry and crumbly.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Peanut sauce for noodles is too thick to stir.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Mushrooms and oil, but nothing clings to the pasta.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "The tomato sauce is runny as soup.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "A baked pasta should get a crisp top, and its sauce is loose.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "Noodles in chicken broth, with plenty of broth.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "A cold noodle salad with a thin dressing.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "The cook makes a sauce for a guest who may not eat wheat.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Canned tomatoes have only just started to simmer.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "Crispy fried noodles, made by a grown-up, should stay crisp.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "Cream sauce already runs off the spoon like milk.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "Sauce with olives, capers and anchovies is too thick; the water was salted strongly.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Bacon and salty cheese clump; the water tastes like the sea.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Soy sauce noodles are dry; a big handful of salt went into the pot.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Feta sauce is stiff, and somebody salted the water twice.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "The doctor told Grandfather to eat little salt; his sauce is dry, the water very salty.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Salted fish sauce sticks to the pan; the pasta water is saltier than soup.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Miso butter will not loosen; three spoons of salt are in the small pot.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "A thick sauce from salty stock; the water got salt as well.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     },
+     {
+      "t": "Sesame sauce for noodles has turned thick and dry.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Lemon and butter run off the spaghetti.",
+      "g": "y",
+      "e": {
+       "n": "sees-only-water",
+       "c": "sees-only-water"
+      }
+     },
+     {
+      "t": "Cooked noodles should get brown and crisp in the pan.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "The curry sauce is already watery.",
+      "g": "n",
+      "e": {
+       "y": "does-not-fit-the-sauce",
+       "c": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "t": "The sauce is sticky and full of soy sauce; the pot water was salted strongly.",
+      "g": "c",
+      "e": {
+       "y": "salt-forgotten",
+       "n": "sees-only-water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "noodle-lab",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "noo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Pasta water is cloudy.",
+      "a": "starch from the noodles",
+      "no": {
+       "salt that did not melt yet": "sees-only-water",
+       "air from all the boiling": "sees-only-water"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pot A: 4 quarts for a pound. Pot B: 2 quarts for a pound.",
+      "a": "B",
+      "no": {
+       "A": "counts-wrong",
+       "both alike": "sees-only-water"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cook pours a spoon of oil into the pot.",
+      "a": "it floats on top",
+      "no": {
+       "between the noodles": "thinks-oil-helps",
+       "into the noodles": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Noodles stick together in the pot.",
+      "a": "a stir in the first minutes",
+      "no": {
+       "a spoon of oil in the boiling water": "thinks-oil-helps",
+       "less water in the pot next time": "sees-only-water"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Drained noodles are rinsed under cold water. The sauce slides off.",
+      "a": "the starch is washed away",
+      "no": {
+       "the noodles are too wet now": "sees-only-water",
+       "the cold closed up the noodles": "sees-only-water"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Soba and rice noodles for a cold dish are rinsed.",
+      "a": "no, it is wanted there",
+      "no": {
+       "yes, noodles are never rinsed": "does-not-fit-the-sauce",
+       "yes, unless oil goes in": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cook keeps some water before draining.",
+      "a": "a grown-up dips a mug with a handle",
+      "no": {
+       "you dip a glass while they pour": "hands-in-the-steam",
+       "you hold the colander steady": "hands-in-the-steam"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Everybody has drained the pasta, and nobody kept water.",
+      "a": "hot water, a spoon at a time",
+      "no": {
+       "olive oil, a spoon at a time": "thinks-oil-helps",
+       "dry flour, a spoon at a time": "sees-only-water"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The sauce for 4 took half a cup of pasta water.",
+      "a": "1¼ cups",
+      "no": {
+       "1 cup": "counts-wrong",
+       "5 cups": "counts-wrong"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A recipe says one cup of water. The cook adds all of it at once. The sauce is soup.",
+      "a": "let it simmer for a minute",
+      "no": {
+       "add oil until it gets thick": "thinks-oil-helps",
+       "add the rest of the water": "sees-only-water"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Pasta water is the secret of every sauce.”",
+      "a": "a thin broth with noodles",
+      "no": {
+       "pesto that sits in a clump": "does-not-fit-the-sauce",
+       "a cheese sauce that is dry": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The box says 11 minutes. The cook drains at 10 and mixes with the sauce for a minute.",
+      "a": "the noodle ends its cooking in the sauce",
+      "no": {
+       "the noodle needs a rest from all the salt": "sees-only-water",
+       "the oil from the pot has to sink in first": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hot cheese sauce turns to strings and lumps.",
+      "a": "less heat, then a splash",
+      "no": {
+       "more heat, then more cheese": "does-not-fit-the-sauce",
+       "a spoon of oil on top": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rice noodles give cloudy water too.",
+      "a": "starch is not only in wheat",
+      "no": {
+       "rice noodles are dirtier": "sees-only-water",
+       "all noodles contain wheat": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One pound of pasta feeds about 5 at a table. There are 20 guests.",
+      "a": "4",
+      "no": {
+       "5": "counts-wrong",
+       "15": "counts-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cook salts the water: 1 tablespoon for 4 quarts.",
+      "a": "1½ tablespoons",
+      "no": {
+       "2 tablespoons": "counts-wrong",
+       "3 tablespoons": "counts-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Oil in the water stops it boiling over.”",
+      "a": "take off the lid and turn it down",
+      "no": {
+       "put more salt into the pot at once": "sees-only-water",
+       "fill the pot with water to the rim": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cook keeps the cloudy water in a jar on the counter for tomorrow.",
+      "a": "no, it goes into the cold or away",
+      "no": {
+       "yes, it has been boiled for ten minutes": "sees-only-water",
+       "yes, the salt keeps it fresh for days": "sees-only-water"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two bowls: in one the sauce sits on top, in the other it clings.",
+      "a": "mixed both in the pan with a splash",
+      "no": {
+       "put oil on the noodles before the sauce": "thinks-oil-helps",
+       "rinsed the noodles well in cold water": "sees-only-water"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Noodles are left over without sauce.",
+      "a": "a few drops of oil after draining",
+      "no": {
+       "oil in the boiling water": "thinks-oil-helps",
+       "leaving them out uncovered": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Water for gluten-free guests: the cook takes the same pot after wheat pasta.",
+      "a": "wheat starch is in that water",
+      "no": {
+       "rice pasta needs oil first": "thinks-oil-helps",
+       "nothing, it was boiling": "sees-only-water"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A pan of sauce is ready. The pasta needs 8 minutes more.",
+      "a": "keep the sauce on low, splash later",
+      "no": {
+       "pour off the pasta four minutes early": "does-not-fit-the-sauce",
+       "let the sauce boil until it is dry": "does-not-fit-the-sauce"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Spoon one: cloudy water. Spoon two: tap water. Both dry on a plate.",
+      "a": "a white film from the cloudy one",
+      "no": {
+       "a white film from the plain tap water": "sees-only-water",
+       "no film from either": "sees-only-water"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pasta was cooked in very little water, just covered.",
+      "a": "binding; it is rich in starch",
+      "no": {
+       "nothing; it is too dirty to use": "sees-only-water",
+       "frying; it will be oily by now": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sauce for 6 took ¾ cup of pasta water. Now 8 people come.",
+      "a": "1 cup",
+      "no": {
+       "2¾ cups": "counts-wrong",
+       "⅞ cup": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Oil and plain water are stirred in a bowl. A minute later the oil is on top again.",
+      "a": "something that keeps the drops of oil apart, such as starch",
+      "no": {
+       "more oil, so that it can win": "thinks-oil-helps",
+       "a bigger bowl": "sees-only-water"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The pasta water tastes far too salty. The sauce is thick and has salt enough.",
+      "a": "plain hot water, or stock without salt",
+      "no": {
+       "the pasta water, a whole cup": "salt-forgotten",
+       "cold oil": "thinks-oil-helps"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A grown-up drains pasta over the sink. A helper leans over to look.",
+      "a": "at the table, for the steam burns",
+      "no": {
+       "beside the sink, holding the colander": "hands-in-the-steam",
+       "behind the cook, very close": "hands-in-the-steam"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A recipe for lentil noodles says the water gets foamy and cloudy.",
+      "a": "lentils give starch as well, not only wheat",
+      "no": {
+       "lentil noodles are spoiled": "sees-only-water",
+       "there was soap in the pot": "sees-only-water"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Pasta goes into cold sauce straight from the refrigerator. It sits in a stiff lump.",
+      "a": "gentle heat in a pan and a splash of pasta water",
+      "no": {
+       "a rinse of the pasta in cold water": "does-not-fit-the-sauce",
+       "a spoon of dry flour": "does-not-fit-the-sauce"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cold-starch-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "cornstarch, a quarter teaspoon",
+      "why": "starch thickens hot water, but in cold water it sinks; the oil rises: cold starch hardly helps, so the heat of cooking matters"
+     },
+     {
+      "mix": "cooled water from a pasta pot, kept in the cold since yesterday",
+      "why": "cooked starch is spread in it: the oil stays cloudy for longer than in plain water"
+     },
+     {
+      "mix": "cooled water in which potatoes were boiled",
+      "why": "potatoes give starch too: compare it with plain water"
+     },
+     {
+      "mix": "a little mashed potato, cooked and cooled",
+      "why": "cooked starch and bits hold the oil in place best"
+     }
+    ]
+   },
+   "materials": "two small plastic jars with tight lids, tap water, oil, a teaspoon, a clock, one extra from the card",
+   "setup": "the extra: {mix} | jar one: 6 teaspoons of cold tap water and 1 of oil | jar two: the same, with the extra; pasta or potato water takes the place of the tap water",
+   "ask": "say what you expect | shake both for 20 seconds | draw them after 1 and after 5 minutes | write one sentence with starch and drops in it | compare: {why} | pour it all away afterward, nobody drinks it",
+   "watch": [
+    {
+     "see": "If both jars look the same",
+     "means": "That is a result too.",
+     "next": "Write it down and ask what was different in a hot pan."
+    },
+    {
+     "see": "If you wrote what you expected before you shook",
+     "means": "You can be surprised honestly.",
+     "next": "Say what surprised you."
+    },
+    {
+     "see": "If the oil in jar two stays in small drops",
+     "means": "Something holds them apart.",
+     "next": "Name it and find it in a real sauce."
+    },
+    {
+     "see": "If you want hot water for the test",
+     "means": "Hot water is a grown-up’s job.",
+     "next": "Stay with the cooled one."
+    }
+   ],
+   "safety": "cold water only: no stove, no kettle, no blade | wipe oil from the floor at once"
+  },
+  {
+   "id": "who-does-what",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "spaghetti with garlic, oil and chili for 4; the box says 10 minutes",
+      "key": "keep a mug of water at minute 9; drain; mix with the oil and a splash for a minute"
+     },
+     {
+      "dish": "linguine with pesto for 6; the box says 9 minutes",
+      "key": "keep a mug at minute 8; pesto needs no heat: mix it off the burner with a splash"
+     },
+     {
+      "dish": "macaroni with cheese for 5; the box says 8 minutes",
+      "key": "keep a mug at minute 7; pan off the heat, cheese in, splash by splash"
+     },
+     {
+      "dish": "penne with lentil sauce for 8; the box says 12 minutes",
+      "key": "keep a mug at minute 11; loosen the sauce with a splash, then mix"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, colors",
+   "setup": "dinner: {dish}",
+   "ask": "write the plan with minutes | one color for the grown-up’s steps: hot water, draining, pan | one color for yours: timing, calling out, table, cheese that is grated already | where does the splash come in? | compare: {key} | read it aloud as if it were happening",
+   "watch": [
+    {
+     "see": "If your color stands beside the pot",
+     "means": "Boiling water and steam burn at once.",
+     "next": "Move that step to the grown-up."
+    },
+    {
+     "see": "If nobody keeps the water",
+     "means": "Most cooks remember it too late.",
+     "next": "Give yourself the job of calling it out."
+    },
+    {
+     "see": "If your plan has a call one minute before the end",
+     "means": "The cook can rely on you.",
+     "next": "Try it at the next pasta dinner, from the table."
+    },
+    {
+     "see": "If all the water goes in at once",
+     "means": "The sauce may turn to soup.",
+     "next": "Write splash by splash."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "draining, mixing in the pan": "boiling water: a grown-up does it",
+  "amylose, amphiphiles, retrogradation": "chemistry of a college course; partly claimed too firmly on the page"
+ },
+ "lines": {
+  "add": "would a splash of the cloudy pasta water help here?",
+  "add.y": "the sauce is too thick, too dry or its fat runs apart; starchy water loosens and binds",
+  "add.n": "the sauce is thin already, or it has to stay cold, crisp or without wheat",
+  "add.c": "the starch would be welcome; the salt would not, so plain hot water or stock is better",
+  "add.w1": "starch helps the oil to hang on in small drops",
+  "add.w2": "a splash, off the heat, makes it creamy",
+  "add.w3": "water from wheat pasta carries wheat; the guest’s food gets its own pot",
+  "noo.i1": "what makes it so?",
+  "noo.i1.why": "grains of starch come off the noodles into the water",
+  "noo.i2": "whose water is cloudier?",
+  "noo.i2.why": "the same starch sits in half the water",
+  "noo.i3": "where does the oil go?",
+  "noo.i3.why": "and when the pasta is drained it coats the noodles, so sauce slips off",
+  "noo.i4": "what helps?",
+  "noo.i4.why": "starch is sticky at the start; the cook stirs with a long spoon",
+  "noo.i5": "why?",
+  "noo.i5.why": "rinsing is right for cold noodle dishes, not for sauce",
+  "noo.i6": "is that wrong?",
+  "noo.i6.why": "without the starch they stay loose and do not clump",
+  "noo.i7": "how is it done safely?",
+  "noo.i7.why": "water at 212°F (100°C) and its steam burn at once; you keep away and remind them",
+  "noo.i8": "what is second best?",
+  "noo.i8.why": "it loosens, though it does not bind as well; a pinch of cornstarch can help",
+  "noo.i9": "how much is kept for 10?",
+  "noo.i9.why": "10 ÷ 4 = 2½, and 2½ × ½ = 1¼",
+  "noo.i10": "what now?",
+  "noo.i10.why": "water leaves as steam; next time it goes in by the spoon",
+  "noo.i11": "what is a counterexample?",
+  "noo.i11.why": "there is water enough",
+  "noo.i12": "why?",
+  "noo.i12.why": "it takes up sauce while it finishes",
+  "noo.i13": "which change helps most?",
+  "noo.i13.why": "too much heat makes cheese clump; starch helps to keep it smooth",
+  "noo.i14": "what does that show?",
+  "noo.i14.why": "rice, potato, corn and bean noodles carry starch as well",
+  "noo.i15": "how many pounds?",
+  "noo.i15.why": "20 ÷ 5 = 4; people who want more or less can say so",
+  "noo.i16": "and for 6 quarts?",
+  "noo.i16.why": "6 is one and a half times 4",
+  "noo.i17": "what works better?",
+  "noo.i17.why": "foam comes from starch; space and less heat help",
+  "noo.i18": "is that a good idea?",
+  "noo.i18.why": "starchy water is food for germs: at most 2 hours in the warm, 1 hour if it is hotter than 90°F",
+  "noo.i19": "what did the second cook do?",
+  "noo.i19.why": "starch, heat and stirring bring water and fat together",
+  "noo.i20": "what keeps them from becoming one block?",
+  "noo.i20.why": "here a slippery noodle is wanted; they go into the cold within 2 hours, 1 hour if it is hotter than 90°F",
+  "noo.i21": "what is wrong?",
+  "noo.i21.why": "for someone with celiac disease a new pot and a clean colander are needed",
+  "noo.i22": "what is the easiest fix?",
+  "noo.i22.why": "a splash loosens it again when the pasta is done",
+  "noo.i23": "what do you expect?",
+  "noo.i23.why": "the starch stays when the water is gone; let the water get cold first",
+  "noo.i24": "what is that water good for?",
+  "noo.i24.why": "some cooks do it on purpose, and then they salt less",
+  "noo.i25": "How much is kept?",
+  "noo.i25.why": "¾ ÷ 6 = ⅛ for each person, and 8 × ⅛ = 1.",
+  "noo.i26": "What was missing?",
+  "noo.i26.why": "Starch thickens hot water and slows the drops down. So they do not join so soon.",
+  "noo.i27": "What loosens it?",
+  "noo.i27.why": "Starch would help, but the salt would spoil the sauce.",
+  "noo.i28": "Where is the right place for the helper?",
+  "noo.i28.why": "Boiling water and a cloud of steam come out at once. 3 feet (1 meter) is the least.",
+  "noo.i29": "What can be learned from that?",
+  "noo.i29.why": "Beans and lentils hold starch. Some of it goes into the water.",
+  "noo.i30": "What brings both together?",
+  "noo.i30.why": "Warmth makes the sauce soft, and the splash lets it spread over the noodles."
+ },
+ "sources": [
+  "https://pubs.aip.org (study of cheese, pepper and starch; summary only)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "oil, rinsing, salt per quart: the page and cooking books, from memory"
+ ]
+}

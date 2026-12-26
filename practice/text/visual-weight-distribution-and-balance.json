@@ -1,0 +1,197 @@
+{
+ "title": "The seesaw model",
+ "intro": "You are learning the seesaw rule as a model that you can work out. You also level a picture without adding anything.",
+ "errors": {
+  "counts-the-squares": {
+   "means": "You may be counting squares. Distance counts too.",
+   "next": "Write the distance under each square, then add."
+  },
+  "mixes-up-the-sides": {
+   "means": "The idea is right, but the side is the other one. You may have counted from the edge.",
+   "next": "Start counting at the pin. Distance 1 is next to it."
+  },
+  "misses-the-tie": {
+   "means": "Both sums are equal here. A tie does not need equal numbers of squares.",
+   "next": "Add both sides and compare only the sums."
+  },
+  "moves-the-wrong-way": {
+   "means": "This makes the tilt stronger. It may load the heavy side.",
+   "next": "Say first which side must become lighter."
+  },
+  "changes-nothing": {
+   "means": "This leaves both sides as they were.",
+   "next": "Ask: does only one side change?"
+  },
+  "adds-a-part": {
+   "means": "The task says to add nothing. Adding is often the first idea.",
+   "next": "Use what is there: move, shrink, pale or crowd it."
+  },
+  "calls-it-level": {
+   "means": "The two sums differ here. You may have judged by eye.",
+   "next": "Write the distance under each square, then add."
+  }
+ },
+ "tasks": {
+  "work-out-the-seesaw": {
+   "title": "Work out the seesaw",
+   "about": "This checks that you can work out which side is heavier by the seesaw rule."
+  },
+  "level-it-without-adding": {
+   "title": "Level it without adding",
+   "about": "This checks that you can choose a change that lightens or loads the right side."
+  },
+  "real-seesaw-and-drawn-seesaw": {
+   "title": "Coins and paper",
+   "materials": "a ruler, a pencil to balance it on, equal coins, a sheet and a dark pencil",
+   "setup": "Mark distances 1 to 5 on both sides of the pencil.",
+   "say": "Lay the ruler on the pencil. Set {c}. Put {q} {n}. Work out both sums first, then let go. Now draw the same thing: dark circles on a long line with a mark in the middle. Does the drawing seem level to you, or to a partner? Turn it upside down and judge again. Write where the real seesaw and the picture agree and where they do not.",
+   "watch": [
+    {
+     "see": "If the empty ruler does not rest level:",
+     "means": "Its own middle is not on the pencil.",
+     "next": "Shift it until it rests, then start."
+    },
+    {
+     "see": "If the sums are equal but the ruler tips:",
+     "means": "A coin may be a little off its mark.",
+     "next": "Set each coin with its middle on the mark."
+    },
+    {
+     "see": "If the drawing seems uneven although the coins rest:",
+     "means": "A picture is judged, not weighed.",
+     "next": "Say what pulls at you."
+    }
+   ],
+   "safety": "Keep the coins away from small children: they could swallow one."
+  },
+  "two-ways-to-level": {
+   "title": "Two ways to level",
+   "materials": "paper, pencil",
+   "setup": "Sketch {p}. One rule: {x}.",
+   "say": "Draw it with simple shapes so that it tips in your judgment. Say which side. Now level it in two different ways without adding anything: by place, size, tone, detail or room. Ask a partner which of the three seems steadiest. Alone, judge again after a break. Then say when you might keep the tipping one.",
+   "watch": [
+    {
+     "see": "If both ways are the same move:",
+     "means": "One tool was used twice.",
+     "next": "Change another property."
+    },
+    {
+     "see": "If the fixed part was changed:",
+     "means": "The easy way is closed here.",
+     "next": "Undo it and move something else."
+    },
+    {
+     "see": "If your partner sees a tilt where you see none:",
+     "means": "Both are honest judgments.",
+     "next": "Ask what pulls for them."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sum": "Each dark square weighs the same. Its pull is its distance from the pin. Which way does the row tip by this rule?",
+  "sum.l": "The distances on the left add up to more.",
+  "sum.r": "The distances on the right add up to more.",
+  "sum.e": "Both sides add up to the same.",
+  "sum.w1": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 2 + 4 = 7. 9 is more than 7.",
+  "sum.w2": "Distances from the pin on the left: 1. On the right: 2 + 3 + 4 = 9. 9 is more than 1.",
+  "sum.w3": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 4. 8 is more than 4.",
+  "sum.w4": "Distances from the pin on the left: 3. On the right: 1 + 4 = 5. 5 is more than 3.",
+  "sum.w5": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 3. 9 is more than 3.",
+  "sum.w6": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 2 + 3 + 4 = 9. 9 is more than 6.",
+  "sum.w7": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 3 + 4 = 8. 9 is more than 8.",
+  "sum.w8": "Distances from the pin on the left: 2 + 1 = 3. On the right: 4. 4 is more than 3.",
+  "sum.w9": "Distances from the pin on the left: 4 + 2 + 1 = 7. On the right: 1 + 2 = 3. 7 is more than 3.",
+  "sum.w10": "Distances from the pin on the left: 2. On the right: 2 + 3 + 4 = 9. 9 is more than 2.",
+  "sum.w11": "Distances from the pin on the left: 4 + 2 = 6. On the right: 2. 6 is more than 2.",
+  "sum.w12": "Distances from the pin on the left: 4 + 1 = 5. On the right: 2 + 4 = 6. 6 is more than 5.",
+  "sum.w13": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 2 + 4 = 6. The sums are equal.",
+  "sum.w14": "Distances from the pin on the left: 4. On the right: 1. 4 is more than 1.",
+  "sum.w15": "Distances from the pin on the left: 3 + 2 + 1 = 6. On the right: 1 + 2 + 4 = 7. 7 is more than 6.",
+  "sum.w16": "Distances from the pin on the left: 4. On the right: 1 + 3 = 4. The sums are equal.",
+  "sum.w17": "Distances from the pin on the left: 4. On the right: 2. 4 is more than 2.",
+  "sum.w18": "Distances from the pin on the left: 3. On the right: 3 + 4 = 7. 7 is more than 3.",
+  "sum.w19": "Distances from the pin on the left: 4 + 2 + 1 = 7. On the right: 3 + 4 = 7. The sums are equal.",
+  "sum.w20": "Distances from the pin on the left: 4 + 2 = 6. On the right: 1 + 3 = 4. 6 is more than 4.",
+  "sum.w21": "Distances from the pin on the left: 3 + 1 = 4. On the right: 1 + 3 + 4 = 8. 8 is more than 4.",
+  "sum.w22": "Distances from the pin on the left: 4 + 3 = 7. On the right: 1 + 2 + 4 = 7. The sums are equal.",
+  "sum.w23": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 4. 9 is more than 4.",
+  "sum.w24": "Distances from the pin on the left: 2 + 1 = 3. On the right: 1 + 3 + 4 = 8. 8 is more than 3.",
+  "sum.w25": "Distances from the pin on the left: 3 + 2 = 5. On the right: 1 + 4 = 5. The sums are equal.",
+  "sum.w26": "Distances from the pin on the left: 4 + 3 + 2 = 9. On the right: 1 + 2 + 3 = 6. 9 is more than 6.",
+  "sum.w27": "Distances from the pin on the left: 2. On the right: 4. 4 is more than 2.",
+  "sum.w28": "Distances from the pin on the left: 4 + 2 = 6. On the right: 1 + 2 + 3 = 6. The sums are equal.",
+  "sum.w29": "Distances from the pin on the left: 4 + 3 = 7. On the right: 1 + 2 = 3. 7 is more than 3.",
+  "sum.w30": "Distances from the pin on the left: 2 + 1 = 3. On the right: 1 + 3 = 4. 4 is more than 3.",
+  "sum.w31": "Distances from the pin on the left: 2 + 1 = 3. On the right: 3. The sums are equal.",
+  "sum.w32": "Distances from the pin on the left: 4 + 2 = 6. On the right: 3. 6 is more than 3.",
+  "sum.w33": "Distances from the pin on the left: 2. On the right: 3. 3 is more than 2.",
+  "sum.w34": "Distances from the pin on the left: 3. On the right: 1 + 2 = 3. The sums are equal.",
+  "sum.w35": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 3. 8 is more than 3.",
+  "sum.w36": "Distances from the pin on the left: 4 + 3 + 1 = 8. On the right: 2 + 3 + 4 = 9. 9 is more than 8.",
+  "sum.w37": "Distances from the pin on the left: 3 + 1 = 4. On the right: 4. The sums are equal.",
+  "sum.w38": "Distances from the pin on the left: 4 + 2 = 6. On the right: 4. 6 is more than 4.",
+  "sum.w39": "Distances from the pin on the left: 3 + 2 = 5. On the right: 1 + 2 + 3 = 6. 6 is more than 5.",
+  "sum.w40": "Distances from the pin on the left: 4 + 1 = 5. On the right: 2 + 3 = 5. The sums are equal.",
+  "lever.i1": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i1.why": "Light gray is closer to the white ground, so the square pulls less. At the edge it would pull more.",
+  "lever.i2": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i2.why": "Nearer to the middle means less pull. A pattern would give the vase more.",
+  "lever.i3": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i3.why": "On a black ground white is the strong contrast. Dark gray sinks back.",
+  "lever.i4": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i4.why": "Strong color loads the light side. If every boat changes, the difference stays.",
+  "lever.i5": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i5.why": "Room around a small thing makes it count more.",
+  "lever.i6": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i6.why": "More distance on the left gives it more pull. Shrinking both changes both sides alike.",
+  "lever.i7": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i7.why": "A lighter curtain weighs less. Width and darkness would load it further.",
+  "lever.i8": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i8.why": "Thin letters hold less dark. The drawing might help too, but nothing may be added.",
+  "lever.i9": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i9.why": "Farther from the middle, the small boxes pull more.",
+  "lever.i10": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i10.why": "Pale yellow on white has little contrast. A dark ground right behind it gives the sun weight.",
+  "lever.i11": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i11.why": "Less detail makes the crowd quieter, so the king counts for more.",
+  "lever.i12": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i12.why": "A smaller wall pulls less. Bricks would make it busier.",
+  "lever.i13": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i13.why": "More contrast with the ground gives the stone weight. On the middle line it would pull to no side.",
+  "lever.i14": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i14.why": "Moving books takes from the heavy side and gives to the light one.",
+  "lever.i15": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i15.why": "The big one needs less distance, like the heavier person on a seesaw.",
+  "lever.i16": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i16.why": "Dull color calls less.",
+  "lever.i17": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i17.why": "Less dark on that side, less pull. In the corner the dots would be farther out.",
+  "lever.i18": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i18.why": "Detail counts as weight. Fewer flowers make the right side lighter.",
+  "lever.i19": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i19.why": "Nearer to the middle, the tree pulls less and fills some of the emptiness.",
+  "lever.i20": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i20.why": "Distance makes up for size.",
+  "lever.i21": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i21.why": "Standing still, it is one square among others.",
+  "lever.i22": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i22.why": "Thin lines hold less ink.",
+  "lever.i23": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i23.why": "Half covered, the dog has less contrast. Whiter hills would make the dog stand out more.",
+  "lever.i24": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i24.why": "The size may stay. Paler tones take weight away from the map alone.",
+  "lever.i25": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i25.why": "What counts is the difference from the ground right around it.",
+  "lever.i26": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i26.why": "A smooth, quiet surface calls less than a rough one.",
+  "lever.i27": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i27.why": "Nearer to the middle, the boat pulls less. On the middle line the cloud would pull to no side.",
+  "lever.i28": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i28.why": "Dark gray is closer to the dark ground, so the contrast shrinks.",
+  "lever.i29": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i29.why": "Plain cups carry less detail, so the left side gets lighter.",
+  "lever.i30": "By the usual rules of thumb, which change helps? Nothing may be added.",
+  "lever.i30.why": "Paler trees pull less. A pale kite, or one on the middle line, would weaken the light side further."
+ }
+}

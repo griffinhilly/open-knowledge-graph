@@ -60,6 +60,16 @@
    "looks": "takes one person’s story as proof",
    "suggests": "stories stick",
    "next": "ask: how many people, compared with whom?"
+  },
+  "distrusts-every-food-claim": {
+   "looks": "takes a fact for an ad",
+   "suggests": "may have learned to distrust claims about food",
+   "next": "ask how somebody could check it"
+  },
+  "hears-an-ad-in-strong-words": {
+   "looks": "takes a judgment for an ad",
+   "suggests": "strong words can sound like an ad",
+   "next": "ask whether it sells something, or judges a food or a person"
   }
  },
  "tasks": [
@@ -377,7 +387,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r1"
      },
@@ -386,7 +396,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r2"
      },
@@ -395,7 +405,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r3"
      },
@@ -404,7 +414,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r4"
      },
@@ -413,7 +423,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r5"
      },
@@ -422,7 +432,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r6"
      },
@@ -431,7 +441,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r7"
      },
@@ -440,7 +450,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r8"
      },
@@ -449,7 +459,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r9"
      },
@@ -458,7 +468,7 @@
       "g": "f",
       "e": {
        "j": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "distrusts-every-food-claim"
       },
       "w": "r10"
      },
@@ -467,7 +477,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r11"
      },
@@ -476,7 +486,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r12"
      },
@@ -485,7 +495,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r13"
      },
@@ -494,7 +504,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r14"
      },
@@ -503,7 +513,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r15"
      },
@@ -512,7 +522,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r16"
      },
@@ -521,7 +531,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r17"
      },
@@ -530,7 +540,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r18"
      },
@@ -539,7 +549,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r19"
      },
@@ -548,7 +558,7 @@
       "g": "j",
       "e": {
        "f": "good-food-bad-food",
-       "a": "believes-the-label"
+       "a": "hears-an-ad-in-strong-words"
       },
       "w": "r20"
      },

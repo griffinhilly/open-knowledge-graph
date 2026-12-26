@@ -59,6 +59,11 @@
    "looks": "decides by the curl alone",
    "suggests": "may think that bending changes the length",
    "next": "lay a string straight, curl it, straighten it again: did it get longer or shorter?"
+  },
+  "thick-seems-short": {
+   "looks": "chooses the thinner one",
+   "suggests": "may think that a thin thing is longer than a thick one",
+   "next": "compare a fat short crayon with a long thin straw"
   }
  },
  "lines": {
@@ -234,7 +239,7 @@
       "t": "The blue one is thicker.",
       "g": "open",
       "e": {
-       "red": "mixes-longer-and-shorter",
+       "red": "thick-seems-short",
        "blue": "goes-by-thickness"
       }
      },

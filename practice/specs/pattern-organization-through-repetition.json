@@ -59,6 +59,11 @@
    "looks": "says something changes though it comes back exactly",
    "suggests": "may take two different things in the piece for a change, or may have guessed",
    "next": "find the whole piece, then compare it with the next one: what is different?"
+  },
+  "sees-one-big-thing": {
+   "looks": "sees no pattern where a piece comes back",
+   "suggests": "may see one big thing and not the piece that comes again",
+   "next": "ask: which piece do you see more than once?"
   }
  },
  "lines": {
@@ -109,7 +114,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -117,7 +122,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -125,7 +130,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -133,7 +138,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -141,7 +146,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -149,7 +154,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {
@@ -157,7 +162,7 @@
       "g": "exact",
       "e": {
        "loose": "looks-for-a-change",
-       "none": "misses-what-comes-back"
+       "none": "sees-one-big-thing"
       }
      },
      {

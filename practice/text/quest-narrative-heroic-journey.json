@@ -1,0 +1,170 @@
+{
+ "title": "Quest stories",
+ "intro": "You are learning what holds a quest story together: a search. You will tell how searches end and what each scene does.",
+ "errors": {
+  "picks-end-k": {
+   "means": "The seeker may not have it at the very end.",
+   "next": "Read the last sentence again. Who has it then?"
+  },
+  "picks-end-l": {
+   "means": "The seeker may never have had it, or may keep it.",
+   "next": "Look for the moment of holding it."
+  },
+  "picks-end-n": {
+   "means": "It may have been found for a short time, or something better may have come.",
+   "next": "Look for a word that shows success."
+  },
+  "picks-end-o": {
+   "means": "The seeker may still want the first thing.",
+   "next": "Find the sentence in which the wish changes."
+  },
+  "picks-part-g": {
+   "means": "We may not learn here what is wanted.",
+   "next": "Look for “until you bring” or “I must find”."
+  },
+  "picks-part-b": {
+   "means": "The seeker may not be slower or in danger after this.",
+   "next": "Say what would happen without this scene."
+  },
+  "picks-part-a": {
+   "means": "The seeker may gain nothing here.",
+   "next": "Look for a gift, a word or a helping hand."
+  },
+  "picks-part-c": {
+   "means": "Nothing may show a change here.",
+   "next": "Find two scenes with the same choice and different answers."
+  }
+ },
+ "tasks": {
+  "how-does-the-search-end": {
+   "title": "How does it end?",
+   "about": "This checks that you can tell four endings of a search apart."
+  },
+  "what-does-this-part-do": {
+   "title": "What does this part do?",
+   "about": "This checks that you can name what a scene does in a quest."
+  },
+  "change-the-goal": {
+   "title": "Change the goal",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The world:\n{w}.",
+   "say": "Goal one is {a}.\nGoal two is {b}.\nFor each, write six lines: goal, reason, first step, what stands in the way, who helps, end. For one of them, choose an ending in which the goal is not reached. Which scenes did you need in both plans? Write one sentence: what does the goal do to the story?",
+   "watch": [
+    {
+     "see": "If both plans have the same obstacles:",
+     "means": "The goal is not working yet.",
+     "next": "Ask what would only be hard for this one goal."
+    },
+    {
+     "see": "If the end comes by luck:",
+     "means": "Then the search was for nothing.",
+     "next": "Let something learned on the way decide it."
+    },
+    {
+     "see": "If without the goal the story ends sad or empty:",
+     "means": "The seeker may have found something else.",
+     "next": "Write what the seeker has in the last line."
+    }
+   ]
+  },
+  "is-it-a-quest": {
+   "title": "Is it a quest?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case:\n{x}.",
+   "say": "Before you judge, write a definition of a quest story in one sentence. Does the case fit it? Which part is missing or doubtful? Change either the case or your definition, and say why. Then compare:\n“{k}.”\nTest your last definition on one book or film that you know.",
+   "watch": [
+    {
+     "see": "If your definition fits every story:",
+     "means": "Then it says little.",
+     "next": "Find one story that it must shut out."
+    },
+    {
+     "see": "If your definition fits only knights:",
+     "means": "Then it is too narrow.",
+     "next": "Take out the horse and the sword and look at what is left."
+    },
+    {
+     "see": "If you are not sure about the case:",
+     "means": "It is a border case, and that is what it is for.",
+     "next": "Write what the decision depends on."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "end": "How does this search end?",
+  "end.k": "The seeker has what was sought at the end.",
+  "end.l": "It was in the seeker’s hands and does not stay there.",
+  "end.n": "The search stops or goes on without it.",
+  "end.o": "The seeker ends with another thing, or no longer wants the first.",
+  "end.w1": "The fleece comes home with him.",
+  "end.w2": "Home is his goal, and he has it.",
+  "end.w3": "The cure is found and used.",
+  "end.w4": "He finds more than news, but it is what he sought.",
+  "end.w5": "The brothers were her goal.",
+  "end.w6": "The person he looked for is there.",
+  "end.w7": "The color was sought, and it stays.",
+  "end.w8": "The well goes on giving.",
+  "end.w9": "He held it for a short time.",
+  "end.w10": "She was already behind him.",
+  "end.w11": "They had it and let it go.",
+  "end.w12": "He gives up what he had caught.",
+  "end.w13": "She could keep it and will not.",
+  "end.w14": "The find lasted one evening.",
+  "end.w15": "It was in his hand.",
+  "end.w16": "It was theirs for a year only.",
+  "end.w17": "They had it on paper only.",
+  "end.w18": "For them the search fails.",
+  "end.w19": "Nobody has such a medicine.",
+  "end.w20": "The name was never found.",
+  "end.w21": "The letter stays away.",
+  "end.w22": "The search only stops.",
+  "end.w23": "All tapes are heard, and there is nothing.",
+  "end.w24": "There are traces, but no dog.",
+  "end.w25": "He came for a shirt and takes home a thought.",
+  "end.w26": "The harvest is worth more than the gold they wanted.",
+  "end.w27": "The thief is no longer the point.",
+  "end.w28": "He does not want his first wish any more.",
+  "end.w29": "He stays with another work.",
+  "end.w30": "The picture shows what matters to them now.",
+  "end.w31": "The year is what they keep.",
+  "end.w32": "She sought a place and found people.",
+  "part": "What does this scene mainly do in the search?",
+  "part.g": "From here on we know what is sought, and why.",
+  "part.b": "Somebody or something stops, delays or tempts the seeker.",
+  "part.a": "The seeker gets or learns something useful.",
+  "part.c": "The seeker acts differently than before.",
+  "part.w1": "The feather is now the target.",
+  "part.w2": "The need gives the task.",
+  "part.w3": "Now there is somebody to look for.",
+  "part.w4": "The missing bell is what the story will seek.",
+  "part.w5": "The herb is the goal, the illness is the reason.",
+  "part.w6": "An answer is sought this time.",
+  "part.w7": "The gap shows what must be found.",
+  "part.w8": "She says what she is going to look for.",
+  "part.w9": "He costs them time.",
+  "part.w10": "A sweet delay is a delay too.",
+  "part.w11": "He does not let them pass.",
+  "part.w12": "They do not know where to go.",
+  "part.w13": "A traitor sets them back.",
+  "part.w14": "The trail is lost.",
+  "part.w15": "A good offer can hold you too.",
+  "part.w16": "They cannot go on until this is solved.",
+  "part.w17": "The warning will save her later.",
+  "part.w18": "He can call them now.",
+  "part.w19": "Now they know the road.",
+  "part.w20": "She gets a skill.",
+  "part.w21": "A sign at the right time.",
+  "part.w22": "His memory is their map.",
+  "part.w23": "They have the right companion.",
+  "part.w24": "An old gift is found when it is needed.",
+  "part.w25": "The same meeting, another deed.",
+  "part.w26": "His fear has not the last word any more.",
+  "part.w27": "What she wants has become different.",
+  "part.w28": "He no longer needs his title.",
+  "part.w29": "They have learned to share.",
+  "part.w30": "Once it was her greatest care.",
+  "part.w31": "He leaves alone what he used to open.",
+  "part.w32": "He has learned not to know."
+ }
+}

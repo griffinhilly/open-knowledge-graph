@@ -1,0 +1,937 @@
+{
+ "topic": "comparative-mythology-patterns",
+ "learner": "self",
+ "jobs": {
+  "fair-comparison": "find the error in a comparison",
+  "contact-or-not": "evidence for and against contact",
+  "two-cinderellas": "produce a fair comparison of two real tellings",
+  "break-the-all": "counterexample and a better claim"
+ },
+ "understand": {
+  "what": "comparative mythology sets stories of different peoples side by side and asks what is alike, what differs, and why",
+  "fair": "a fair comparison names each telling (who, where, when), names the likeness and names at least one difference that matters",
+  "cause": "a likeness has possible causes: contact, similar lives, chance, or a question that is too wide; which it is takes evidence, such as dates, roads, books and rare details",
+  "no-all": "“every culture has” is a claim; one people without it breaks it, and nobody has checked all",
+  "whose": "each story means something to its own people; many are part of a living faith"
+ },
+ "can": {
+  "check": {
+   "claim": "explain",
+   "does": "finds what is missing or wrong in a comparison"
+  },
+  "evidence": {
+   "claim": "transfer",
+   "does": "weighs what a finding says about contact between two tales"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a fair comparison of two real tellings"
+  },
+  "repair": {
+   "claim": "explain",
+   "does": "breaks a claim about all peoples and writes a better one"
+  }
+ },
+ "errors": {
+  "picks-compare-g": {
+   "looks": "thinks the comparison is fair",
+   "suggests": "look for the difference: is it there?",
+   "next": "underline likeness and difference in two colors"
+  },
+  "picks-compare-d": {
+   "looks": "thinks that a difference is left out",
+   "suggests": "perhaps it is named after all",
+   "next": "look at the end of the sentence"
+  },
+  "picks-compare-w": {
+   "looks": "thinks the word is too wide",
+   "suggests": "ask what the word would shut out",
+   "next": "find one thing that is not covered by it"
+  },
+  "picks-compare-c": {
+   "looks": "thinks that a cause is only claimed",
+   "suggests": "look for “so”, “must”, “proves”",
+   "next": "ask for a date, a road or a book"
+  },
+  "picks-contact-y": {
+   "looks": "thinks it speaks for contact",
+   "suggests": "ask whether the likeness is rare or common",
+   "next": "look for a carrier: a book, a trader, a family"
+  },
+  "picks-contact-n": {
+   "looks": "thinks it speaks against contact",
+   "suggests": "look at dates and distances",
+   "next": "ask: could anybody have carried it before it was written down?"
+  },
+  "picks-contact-o": {
+   "looks": "thinks that it does not help",
+   "suggests": "perhaps a road or a date is hidden in it",
+   "next": "ask: would I expect this in both cases?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fair-comparison",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "compare",
+    "groups": {
+     "g": "fair: likeness and difference are both named",
+     "d": "a difference that matters is waved away",
+     "w": "the word is stretched too far",
+     "c": "the cause is only claimed"
+    },
+    "items": [
+     {
+      "t": "Both girls lose a slipper. One gets help from a godmother, the other from the bones of a fish.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two peoples tell of a stolen fire. Here a bird is the thief, there a god, and only the god is punished.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In both tales the youngest wins. In the first he is clever, in the second he is kind.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The sun rides in a wagon in both songs; in one it is a woman, in the other a man.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Both heroes must not look back. One does it out of love, the other out of curiosity, and it ends differently.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A dragon guards water here and there. In this one it is killed; in that one people bring it gifts.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Three wishes in both. The fisherman’s wife wants more and more; the woodcutter wastes his by mistake.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The two trickster tales have the same trick with the tar. They differ in who laughs at the end.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Twins found a city in one story and a dance in the other. I look only at what they quarrel about.",
+      "g": "g",
+      "e": {
+       "d": "picks-compare-d",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Both tales have a wolf and a girl. That one is eaten and the other cooks him is a detail.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "They are the same story: a boy climbs up to the sky. True, one steals there and the other is invited.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Same goddess, other name. Only that this one makes the harvest grow and that one makes war.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "It is one myth. The first is sung at a wedding, the second to scare enemies, but never mind.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two creation accounts, no difference. In one the world is meant, in the other it is an accident.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Both stories punish the thief, so they agree. The second one then honors him with a feast; I leave that out.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The heroine is freed in both. By whom? By herself or by a prince, it comes to the same.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It is the same giant. One is stupid, one is wise; giants are giants.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The plots match. That one is told as true and the other as a joke we need not mention.",
+      "g": "d",
+      "e": {
+       "g": "picks-compare-g",
+       "w": "picks-compare-w",
+       "c": "picks-compare-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A journey is any change. So “The Three Bears” and the “Odyssey” are both great journeys.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Whoever helps is a “wise old man”: the dog, the wind, the ticket machine.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A hero is anybody to whom something happens. In this sense all peoples have the same hero.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Fire” can also be love, anger, the sun or a red coat. There is fire in every story.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "By “death” I also mean sleep, winter, silence and moving to a new house.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The monster can be a dragon, a storm, an exam or a bad mood. How alike all stories are!",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Every tale has a treasure if you count friendship, bread and the end of the tale.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "I call it “rebirth” whenever somebody wakes up.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Water means any liquid, any mirror and any mother. That is why it is found everywhere.",
+      "g": "w",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "c": "picks-compare-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Both have a tower that is too tall. So one people must have copied from the other.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The two tales are alike, which proves that the tellers once lived in one land.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Snake here, snake there. It can only be that all people are born with this picture.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The names both begin with A. The rest is clear: it is the same god who traveled.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A pyramid here, a pyramid there: sailors must have brought the myth.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Both peoples tell of giants, so there really were giants.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "It is so similar that chance is impossible, says the film.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The older one is the source of the younger one; it is older, after all.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "In both the hero is born in a storm. This shows that storms make heroes.",
+      "g": "c",
+      "e": {
+       "g": "picks-compare-g",
+       "d": "picks-compare-d",
+       "w": "picks-compare-w"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "contact-or-not",
+   "can": "evidence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "contact",
+    "groups": {
+     "y": "it speaks for contact",
+     "n": "it speaks against contact",
+     "o": "it does not help either way"
+    },
+    "items": [
+     {
+      "t": "The same rare name for the horse, with the same mistake in spelling, is in both books.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A letter of 1540 tells how the monks acted out the story in the village square.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The second book says on its first page from which language it was translated.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The two harbors traded salt for two hundred years.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Both tales have twelve scenes in the same order, down to the broken comb.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Families moved from the first valley to the second in 1720 and took their songs along.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The word for the ghost in the second language comes from the first.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The oldest copies follow the caravan road, town after town, year after year.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The teller says: “I heard it from a sailor from over there.”",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "In both, the hero crosses a river that exists only in the first land.",
+      "g": "y",
+      "e": {
+       "n": "picks-contact-n",
+       "o": "picks-contact-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Both tales were written down four hundred years before the first ship crossed that ocean.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The second people lived alone on its island when the tale was already carved in stone there.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A traveler of 1600 told his tale there. The local one had been painted on a wall long before.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The part that is alike is a slip by a modern typist. The old copies of the first tale do not have it.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "What looks alike in English is quite different in the two original languages.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The collector had made up the second tale himself, as he admitted later.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The two peoples first met in 1800. Both tales had already been printed a hundred years before.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Ice had cut the two peoples off from each other for thousands of years before either tale was first told.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Before the visitors came, an old song already told the local tale from beginning to end.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The matching verse is missing in all old copies and was added by a printer who liked both books.",
+      "g": "n",
+      "e": {
+       "y": "picks-contact-y",
+       "o": "picks-contact-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "In both tales somebody is hungry at the beginning and has eaten by the end.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Both stories are told in the evening, when the work in the fields is done.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "There is a mother in each of them, and she worries about her youngest son.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Both peoples have beautiful singing voices, says the guidebook.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Night comes after day in both, and people are afraid of what they cannot see.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Both tales are about the same length when a practiced teller tells them.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The second tale is better liked by visitors than the first.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "In both, a strong man is proud, and in the end he is sorry for it.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Both have a beginning, a middle and an end, as the schoolbook wants it.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Both books have blue covers today and stand on the same shelf in the library.",
+      "g": "o",
+      "e": {
+       "y": "picks-contact-y",
+       "n": "picks-contact-n"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-cinderellas",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "France, printed 1697 by Perrault: a stepmother; a godmother with a wand; a glass slipper; a king’s ball; the sisters are forgiven",
+      "b": "China, written down about 850 by Duan Chengshi: Ye Xian has a cruel stepmother; the bones of a fish that she loved give her clothes; a golden shoe; a festival; a king who finds the shoe",
+      "q": "which is older in writing, and what does this not prove?"
+     },
+     {
+      "a": "Germany, printed 1812 by the Grimms: a tree on the mother’s grave gives dresses; pigeons help; a golden slipper; a prince’s feast",
+      "b": "China, written down about 850 by Duan Chengshi: the bones of a fish give Ye Xian clothes; a golden shoe; a festival; a king",
+      "q": "in both the dead help the girl: how, and what differs?"
+     },
+     {
+      "a": "France, 1697: the girl tries the slipper with a smile and has the other one in her pocket",
+      "b": "Greece, noted by Strabo about 2,000 years ago: an eagle drops a woman’s sandal into the king’s lap, and he looks for her; there is no stepmother",
+      "q": "is the second one still a “Cinderella”? where do you draw the line?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "telling one: {a} | telling two: {b}",
+   "ask": "write what is alike, in two lines | write what differs, in three lines | choose the one difference that changes the meaning most, and say why | answer: {q} | write a comparison of 60 to 80 words with who, where and when for each telling | read it again: is there a “must” or an “all” in it?",
+   "watch": [
+    {
+     "see": "you list ten likenesses and one difference",
+     "means": "likeness is easier to see",
+     "next": "ask what the first tellers would miss in the other version"
+    },
+    {
+     "see": "you wrote “the original”",
+     "means": "the oldest page is not always the first telling",
+     "next": "write “the oldest written version that I know”"
+    },
+    {
+     "see": "you want to know which is better",
+     "means": "a comparison does not have to choose",
+     "next": "say what each one is good at"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "break-the-all",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Every culture has a trickster.”",
+      "t": "who has checked every culture? and what counts as a trickster?"
+     },
+     {
+      "c": "“All myths tell of a hero who sets out and returns.”",
+      "t": "think of a creation account or of a story about how the zebra got its stripes"
+     },
+     {
+      "c": "“In all myths the sun is a man and the moon is a woman.”",
+      "t": "in German and in Norse the sun is female; Sól drives the wagon"
+     },
+     {
+      "c": "“People everywhere tell the same stories, so we are all the same.”",
+      "t": "does the second half follow from the first? can we be equal and tell different stories?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}",
+   "ask": "underline the word that claims the most | a hint: {t} | write what one would have to do to prove the claim | write one case that breaks it, or say why you cannot know | write a better claim that you can support | write what the better claim is still good for",
+   "watch": [
+    {
+     "see": "you know no case that breaks it",
+     "means": "then the claim is not proven, only unbroken",
+     "next": "write how many peoples you have really looked at"
+    },
+    {
+     "see": "your new claim is “some myths are alike”",
+     "means": "it is true and says little",
+     "next": "put in where, which and how many"
+    },
+    {
+     "see": "you fear that nothing is left of the likeness",
+     "means": "a counted likeness is worth more than a claimed one",
+     "next": "write one likeness that you would sign"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "born with it, traveled, same life as three theories": "archetype-universal-pattern",
+  "what one symbol means in its story": "myth-symbol-interpretation (twin; symbols are left to that page)",
+  "flood stories": "flood-narrative-universal-pattern",
+  "Dumézil, Frazer and the Indo-European language family": "one line at most"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Comparative_mythology",
+  "https://en.wikipedia.org/wiki/Ye_Xian",
+  "https://sites.pitt.edu/~dash/type0510a.html",
+  "https://sites.pitt.edu/~dash/type2034d.html (search summary in the batch before)"
+ ],
+ "lines": {
+  "compare": "what would you say to this comparison?",
+  "compare.g": "both tales keep their own face",
+  "compare.d": "the speaker knows of it or shows it, and jumps over it",
+  "compare.w": "with such a wide word everything is alike",
+  "compare.c": "a likeness is taken as proof of where it came from",
+  "compare.w1": "the slipper is alike, the help is not",
+  "compare.w2": "thief and punishment differ",
+  "compare.w3": "same winner, different reason",
+  "compare.w4": "the ride is alike, the rider is not",
+  "compare.w5": "one rule, two reasons",
+  "compare.w6": "the treatment of the dragon differs",
+  "compare.w7": "greed in one, clumsiness in the other",
+  "compare.w8": "the laugh is counted as well",
+  "compare.w9": "the speaker says what is compared",
+  "compare.w10": "the ending is no detail",
+  "compare.w11": "thief and guest are not the same",
+  "compare.w12": "harvest and war are not the same task",
+  "compare.w13": "what the song is for matters",
+  "compare.w14": "plan or accident changes everything",
+  "compare.w15": "the feast turns the meaning around",
+  "compare.w16": "who acts is the heart of it",
+  "compare.w17": "the speaker jumps over his character",
+  "compare.w18": "how it is meant to be taken matters",
+  "compare.w19": "if every change is a journey, nothing is left out",
+  "compare.w20": "the word no longer means anything",
+  "compare.w21": "who would not be a hero then?",
+  "compare.w22": "such a fire burns everywhere",
+  "compare.w23": "the word has swallowed too much",
+  "compare.w24": "the likeness comes from the wide word",
+  "compare.w25": "everything good is called treasure",
+  "compare.w26": "then every morning is a myth",
+  "compare.w27": "a list like this can never fail",
+  "compare.w28": "no date and no road are named",
+  "compare.w29": "a likeness alone proves no common home",
+  "compare.w30": "“only” shuts out all other causes",
+  "compare.w31": "one letter is a weak road",
+  "compare.w32": "whoever builds high often builds wide at the bottom",
+  "compare.w33": "the story is taken as proof of the thing",
+  "compare.w34": "how likely chance is was never tested",
+  "compare.w35": "older does not mean that anybody knew it",
+  "compare.w36": "the cause is made up",
+  "contact": "two tales are alike. What does this finding say about contact?",
+  "contact.y": "it shows a road, or a rare detail that hardly comes up twice",
+  "contact.n": "at this time, or in this way, the tale could hardly have been carried",
+  "contact.o": "it is true with or without contact",
+  "contact.w1": "nobody makes the same mistake twice by chance",
+  "contact.w2": "the letter shows the carrier",
+  "contact.w3": "the road is printed there",
+  "contact.w4": "people who trade also talk",
+  "contact.w5": "so many small things in a row hardly come up twice",
+  "contact.w6": "the songs moved with the families",
+  "contact.w7": "a borrowed word came with speakers",
+  "contact.w8": "the dates walk along the road",
+  "contact.w9": "she names the carrier herself",
+  "contact.w10": "the river gives away where it came from",
+  "contact.w11": "no one could have carried it by that way",
+  "contact.w12": "nobody came to bring it",
+  "contact.w13": "the local tale is older than the visit",
+  "contact.w14": "the likeness is a modern slip",
+  "contact.w15": "the translator made the likeness",
+  "contact.w16": "there is no second tale at all",
+  "contact.w17": "both tales were there before anybody met",
+  "contact.w18": "there was no road between them",
+  "contact.w19": "the tale was there before the visit",
+  "contact.w20": "the printer made the match",
+  "contact.w21": "hunger is known everywhere",
+  "contact.w22": "evening is a good time for tales in many places",
+  "contact.w23": "mothers need no road",
+  "contact.w24": "an opinion about voices, not about tales",
+  "contact.w25": "that is so wherever people live",
+  "contact.w26": "length says nothing about where a tale is from",
+  "contact.w27": "liking is no evidence",
+  "contact.w28": "strong, proud men are in many stories",
+  "contact.w29": "most stories do",
+  "contact.w30": "the publisher chose the color"
+ }
+}

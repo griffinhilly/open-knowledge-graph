@@ -101,6 +101,11 @@
    "looks": "takes the fraction with the fewest parts missing",
    "suggests": "may forget that the parts differ in size",
    "next": "compare both with a half"
+  },
+  "fills-what-can-wait": {
+   "looks": "fills a crack that only needs watching",
+   "suggests": "every crack may look like a job",
+   "next": "ask whether it has grown, lets water in or trips anybody"
   }
  },
  "tasks": [
@@ -126,7 +131,7 @@
       "t": "Hairline in a patio, thin as a pencil line, same as last year.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w1"
@@ -135,7 +140,7 @@
       "t": "A web of fine lines on a garage floor, level and dry.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w2"
@@ -144,7 +149,7 @@
       "t": "Thin line that starts at the corner of a post hole in a new slab, level.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w3"
@@ -153,7 +158,7 @@
       "t": "Straight, planned groove in a sidewalk with a thin crack at its bottom.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w4"
@@ -162,7 +167,7 @@
       "t": "Hairline in a basement floor. A coin rides over it with no bump. Dry all year.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w5"
@@ -171,7 +176,7 @@
       "t": "Thin upright line in a basement wall, dry, the same in three yearly photos.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w6"
@@ -180,7 +185,7 @@
       "t": "One short hairline in a front step, found today for the first time. Level, dry.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w7"
@@ -189,7 +194,7 @@
       "t": "Crack in a shed floor, too thin for a sheet of paper.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w8"
@@ -198,7 +203,7 @@
       "t": "Fine lines in the rim of a concrete planter, both sides flush.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w9"
@@ -207,7 +212,7 @@
       "t": "Hairline between two marks from 2023. In 2026 it still ends at both marks.",
       "g": "w",
       "e": {
-       "f": "too-careful",
+       "f": "fills-what-can-wait",
        "e": "too-careful"
       },
       "w": "w10"

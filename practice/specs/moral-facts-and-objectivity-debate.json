@@ -1,0 +1,830 @@
+{
+ "topic": "moral-facts-and-objectivity-debate",
+ "learner": "self",
+ "understand": {
+  "q": "are there moral truths that hold whatever anybody thinks?",
+  "realist": "yes: some moral claims are true, and thinking so does not make them true",
+  "error": "error theory (J. L. Mackie): moral claims try to state such facts, and there are none; so they are all mistaken",
+  "expressive": "expressivism: they do not try to state facts; they express attitudes or plans that we can argue for",
+  "construct": "constructivism: there are right answers, and they come out of what clear and fair thinking would agree on",
+  "arguments": "for: we speak and argue as if somebody could be wrong, and we speak of progress; against: deep disagreement, and the riddle how we could know such facts",
+  "careful": "agreement does not prove a fact, disagreement does not disprove one; and to deny such facts is not to say that anything goes",
+  "twin": "moral-universalism-ethics asks for whom a principle holds; this page asks what, if anything, makes it true"
+ },
+ "can": {
+  "position": {
+   "claim": "recognize",
+   "does": "tells four positions apart"
+  },
+  "basis": {
+   "claim": "explain",
+   "does": "finds what an argument is built on"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "finds the gap in a quick proof"
+  },
+  "hats": {
+   "claim": "produce",
+   "does": "explains one sentence in four ways"
+  }
+ },
+ "errors": {
+  "takes-another-position": {
+   "looks": "names another position",
+   "suggests": "may stop at yes or no",
+   "next": "ask two things: does the sentence try to state a fact? and is there such a fact?"
+  },
+  "mixes-up-the-grounds": {
+   "looks": "names another ground",
+   "suggests": "may go by the side that the argument takes",
+   "next": "cover the end of the argument and look only at the reason"
+  },
+  "made-for-found": {
+   "looks": "mixes up found and worked out",
+   "suggests": "both views say that there are right answers, so they can sound alike",
+   "next": "ask: is it there before anybody thinks, or does fair thinking bring it out?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-position-is-it",
+   "can": "position",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "position",
+    "groups": {
+     "r": "realism: some moral claims are true whatever we think",
+     "c": "constructivism: fair, clear thinking brings the answers out",
+     "x": "expressivism: moral talk expresses attitudes",
+     "e": "error theory: moral talk tries to state facts, and there are none"
+    },
+    "items": [
+     {
+      "t": "Even if every person on earth came to think that cruelty is fine, it would still be wrong.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "We found out that slavery is wrong. We did not decide it.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Some acts are unjust as some mountains are high: before anybody looks.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "The whole town can be mistaken about what is fair, as it can be mistaken about the weather.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Our opinions about right change. What is right does not wait for them.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "There is a truth of the matter about promises. It is hard to see, but it is there.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "I may be wrong about what I owe him. That only makes sense if there is something to be wrong about.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Nobody voted that kindness should be good. It was good already.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Moral knowledge grows, like knowledge of the stars, because it is knowledge of something.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Whether the deed was wrong does not depend on us, on our feelings or on our agreements.",
+      "g": "r",
+      "e": {
+       "c": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Right is what people would settle on if they thought clearly and nobody could push the others.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Morality is made, but not just anyhow: as a good building is made, by rules that hold.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "The answers are not written in the stars. They come out when we reason fairly together.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "No facts are lying about to be discovered. There are correct results of a fair procedure.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Take the standpoint of anyone at all and ask what you could will for all. What passes is right, and it is right because it passes.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "As a game has true answers about legal moves, so there are true answers about duties. Both rest on rules that thinking beings give themselves.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "“Unjust” means: people who had to choose the rules without knowing their place would not choose it.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "A principle becomes valid by standing up to everybody's objections. Before that there is nothing that it copies.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Whoever thinks and acts at all has already accepted some demands. Out of these we build the rest.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "What makes the answer correct is the way to it, if that way is fair and well thought out.",
+      "g": "c",
+      "e": {
+       "r": "made-for-found",
+       "x": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "When I say “cruel,” I take a stand against it. I do not measure anything.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Calling an act wrong is more like planting a flag than like reading a map.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "“Be fair” and “fairness is good” do the same work: they show what I am for.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "I have good reasons for what I condemn. But my “no” is a no, not a report about the world.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Moral sentences are not in the business of describing. They put our deepest concerns into words.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Behind “that is unjust” there is a plan for how to live, spoken out loud.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "We argue about right and wrong in order to bring our attitudes into line, not to find a hidden thing.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Do not look for what the word “good” points to. Look at what a person does when she says it: she sides with something.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "“Lying is bad” tells you nothing about lies that you did not know. It shows you where the speaker stands.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "It is commitment put into words, and commitments are not true or false. They are shared or not.",
+      "g": "x",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "e": "takes-another-position"
+      }
+     },
+     {
+      "t": "Everybody talks as if there were duties out there. It is like the talk of the old mapmakers about the great southern land: meant in earnest, and mistaken.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "Moral claims aim at facts. There are no such facts. So the claims miss, all of them.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "“It is really wrong” says too much. Nothing in the world has this “really wrong” about it.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "Our moral words are sincere, clear and false.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "I do not say that people only vent feelings. They do assert something, and what they assert is never so.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "Just as talk of witches was meant as fact and had nothing behind it, so is talk of duties.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "We may go on saying “you must not,” because it is useful. Strictly speaking it is untrue.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "John Mackie thought: people believe in values that stand fixed outside of us, and there are none.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "A demand that hangs on nothing and yet binds all would be a very queer thing. I hold that there are none, though our words say so.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     },
+     {
+      "t": "Look closely at a theft: you find a hand, a purse, a loss. The wrongness that everybody speaks of is a mistake that all of us make.",
+      "g": "e",
+      "e": {
+       "r": "takes-another-position",
+       "c": "takes-another-position",
+       "x": "takes-another-position"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-argument-built-on",
+   "can": "basis",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "basis",
+    "groups": {
+     "a": "on how far people agree or disagree",
+     "k": "on how we could know such facts",
+     "t": "on how we speak and argue"
+    },
+    "items": [
+     {
+      "t": "One people buries its dead, another burns them, each with horror at the other. So there is no moral truth.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "In every land known to us parents are expected to care for their children. That looks like a truth, not like a custom.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "For three thousand years the wisest have argued about justice, with no end in sight. In mathematics it is different.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "“Our grandparents saw nothing wrong in it, and we do.” Hence morals are a matter of the time.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Nearly all peoples have some form of the golden rule. This must be more than chance.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "The quarrel over what is fair will never end, not even among people who know all the facts. What would there be to find?",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Over the centuries views from many lands have moved closer together. That is what one expects if there is something to find.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Two villages, ten miles apart, honor opposite things. That speaks against one truth for both.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "No matter whom you ask, nobody praises betraying a friend. I take that as a sign.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Even in one family they cannot settle it. So it is only a matter of outlook.",
+      "g": "a",
+      "e": {
+       "k": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "With what sense do we notice wrongness? Not with eyes, not with ears. So I doubt that it is there.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "“Nobody has ever weighed a duty.” So why believe that there is one?",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "We cannot see numbers either, and we know a lot about them. So that is no reason against moral facts.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "A telescope shows new stars. What instrument shows a new duty?",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "“Look, he is being cruel to the cat!” I saw it at a glance. So one can see such a thing after all.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "To settle a question about metals one makes a test. No test settles a question about duties, and so there may be nothing to settle.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "If there were such facts, some people would have to be experts in them. I have never met one with a certificate.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Careful thought about many cases brings us closer to the answer, as with any hard question. Then it can be known.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Our moral feelings were formed by a long past. Why should they show us a truth, if they were made for getting along?",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Without a way to check it, a claim about facts is worth little.",
+      "g": "k",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "t": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "We say “I was wrong about that,” also about right and wrong. We would not say so if there were nothing to be wrong about.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "“Stealing is bad, but I am all for it” sounds odd. That fits if the sentence shows where one stands.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "When we argue about justice, we give reasons. Nobody gives reasons in a dispute about spinach.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "People speak of moral progress. The word makes no sense without a goal.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "We put moral sentences into proofs: “if this is wrong, then that is too.” With cheers one cannot do that.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "“That is unfair!” makes our hearts beat. “That is square” does not. So the two sentences do different work.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Someone calls a thing bad, and we ask back whether that is true. The question sounds quite natural.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Listen to people in a quarrel: each talks as if the other were mistaken, and not just different.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "We use the word “wrong” to stop people. No one stops a thief with a description.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     },
+     {
+      "t": "Children do not say “I dislike that.” They say “you are not allowed to.” So they mean more than a taste.",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-the-grounds",
+       "k": "mixes-up-the-grounds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-quick-a-proof",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Nearly everybody thinks that it is wrong. So it is a fact that it is wrong.",
+      "x": "nearly everybody once thought that the sun moves around the earth"
+     },
+     {
+      "q": "People in different lands disagree about it. So there is no fact.",
+      "x": "people disagree about how old the earth is, and it has an age"
+     },
+     {
+      "q": "There are no moral facts. So everything is allowed.",
+      "x": "there are no facts about chess in nature, and still you may not move the king five squares; and many who deny such facts fight hard for what they think right"
+     },
+     {
+      "q": "I cannot prove it like a sum. So it is only my opinion.",
+      "x": "a doctor cannot prove it like a sum either, and her judgment is better than a guess"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a quick proof: “{q}”",
+   "ask": "write the reason and the conclusion on two lines | find a case from another field in which the same step goes wrong | one possible case: {x} | what would have to be added to make the step better? | write a careful version with “this speaks for ...” | does the careful version still say something interesting?",
+   "watch": [
+    {
+     "see": "you attack the conclusion",
+     "means": "it may still be true",
+     "next": "stay with the word “so”"
+    },
+    {
+     "see": "your case from another field fits only in part",
+     "means": "cases always limp a little",
+     "next": "say where it fits and where it does not"
+    },
+    {
+     "see": "the careful version says almost nothing",
+     "means": "that shows how much the quick one had promised",
+     "next": "add what kind of agreement or test would count for more"
+    },
+    {
+     "see": "you find that both sides use quick proofs",
+     "means": "they do",
+     "next": "mend one from each side"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-sentence-four-hats",
+   "can": "hats",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "It is wrong to blame Tom for what he did not do.",
+      "x": "all four may well speak up for Tom"
+     },
+     {
+      "s": "A promise ought to be kept.",
+      "x": "the error theorist may keep promises too, because life goes better so"
+     },
+     {
+      "s": "Nobody should be laughed at for an accent.",
+      "x": "the expressivist can say this with full force and give reasons"
+     },
+     {
+      "s": "It was good of her to share the prize.",
+      "x": "the constructivist asks which rule about prizes all could accept"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one sentence: “{s}”",
+   "ask": "explain it four times, two sentences each: as a realist, a constructivist, an expressivist and an error theorist | each time answer: what does the speaker do, and can the sentence be true? | say for each what the person would do about the case tomorrow | hint: {x} | what do all four have in common in daily life? where would you notice a difference?",
+   "watch": [
+    {
+     "see": "your expressivist sounds as if nothing mattered",
+     "means": "the attitude can be the strongest one a person has",
+     "next": "add a reason that the expressivist would give"
+    },
+    {
+     "see": "your realist only says “because it is so”",
+     "means": "realists give reasons too",
+     "next": "let the realist name what in the act makes it wrong"
+    },
+    {
+     "see": "constructivist and realist sound the same",
+     "means": "both say that there is a right answer",
+     "next": "ask each: would it be true if nobody had ever thought?"
+    },
+    {
+     "see": "your error theorist becomes a villain",
+     "means": "the view is about what sentences claim, and not about how to behave",
+     "next": "let that person do something kind and explain it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which position is true": "never scored",
+  "torture, genocide": "the old page's cases; replaced by blame, promises and accents",
+  "God's will as the ground": "moral-authority-and-justification and normative-vs-metaethical-questions; a believer may be a realist",
+  "slavery": "one plain sentence of a realist, no pictures"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-realism/",
+  "https://plato.stanford.edu/entries/moral-anti-realism/",
+  "https://plato.stanford.edu/entries/constructivism-metaethics/",
+  "https://plato.stanford.edu/entries/moral-cognitivism/",
+  "https://plato.stanford.edu/entries/metaethics/"
+ ],
+ "lines": {
+  "position": "which position is this?",
+  "position.r": "it says that there are moral facts and that nobody's opinion makes them",
+  "position.c": "it says that there are right answers, made by how people would agree when they think well",
+  "position.x": "it says that moral sentences do not try to report facts",
+  "position.e": "it says that moral claims aim at facts and miss, because nothing is there",
+  "basis": "cover the conclusion. What is the argument built on?",
+  "basis.a": "it starts from what people think in different places or times",
+  "basis.k": "it starts from eyes, tests and ways of finding out",
+  "basis.t": "it starts from what we do with moral words"
+ }
+}

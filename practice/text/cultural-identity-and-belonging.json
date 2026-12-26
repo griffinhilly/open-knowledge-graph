@@ -1,0 +1,121 @@
+{
+ "title": "Culture and belonging",
+ "intro": "You are learning what makes up a cultural identity. Nearly everybody has several, and you decide what you show.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "mixes-sources": {
+   "means": "You mixed up where a part of an identity comes from. The parts often touch.",
+   "next": "Ask if it is about words, a place, something people do together, or faith."
+  },
+  "makes-one-stand-for-all": {
+   "means": "You may have missed that one person has become a whole group. The word “all” is often not said.",
+   "next": "Ask about how many people the sentence speaks."
+  },
+  "takes-a-guess-for-a-question": {
+   "means": "You took a question that already knows the answer for an open one. It does end with a question mark.",
+   "next": "Ask if the answer could be a surprise."
+  }
+ },
+ "tasks": {
+  "where-does-it-come-from": {
+   "title": "Where does it come from?",
+   "about": "This checks that you can tell language, custom, place and faith apart."
+  },
+  "one-all-or-asking": {
+   "title": "One, all, or asking?",
+   "about": "This checks that you can tell a sentence about one person from one about a whole group."
+  },
+  "three-doors": {
+   "title": "Three doors",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{w}",
+   "say": "Draw three doors: home, school, and street or bus.\nWrite behind each door what this person shows there.\nMark each: chosen freely, a habit, or forced by others.\nOne reading:\n{c}\nWhat could the people behind a door change, so that the person has more choice?\nLast, find or invent a case that breaks the sentence “Whoever hides something is not real.”",
+   "watch": [
+    {
+     "see": "If you say who would have to change something.",
+     "means": "You do not leave the work to the one who is shut out.",
+     "next": "Write one thing that a class could do on Monday."
+    },
+    {
+     "see": "If you say “They should simply be themselves.”",
+     "means": "That is meant kindly, but in some places it costs a lot.",
+     "next": "Ask what it would cost here, and who pays."
+    },
+    {
+     "see": "If you thought of your own doors.",
+     "means": "Most people have several.",
+     "next": "Keep that private if you like. You need not show anybody."
+    },
+    {
+     "see": "If there is a part of you that nobody may know about.",
+     "means": "You decide whom you tell, and when.",
+     "next": "If somebody threatens to tell it, that is wrong. Go to a grown-up you trust or a school counselor."
+    },
+    {
+     "see": "If somebody attacks or threatens you because of your language, faith, skin or whom you love.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "These people are invented. Nobody tells about their own family, faith or papers.",
+   "values": {
+    "mostly her own choice: each fits the people there": "It is mostly her own choice, since each fits the people there.",
+    "not free: others make it unsafe; he is not to blame for hiding it, and the shouting can be reported": "It is not free, because others make it unsafe. He is not to blame for hiding it, and the shouting can be reported.",
+    "unclear: some like a second name, some give up; one could ask her, and learn the right name": "It is unclear. Some like a second name, and some give up. One could ask her, and learn the right name.",
+    "he need not choose; two homes can both be true": "He need not choose. Two homes can both be true."
+   }
+  },
+  "what-makes-a-place-open": {
+   "title": "An open place",
+   "materials": "paper and pencil",
+   "setup": "An invented plan:\n{p}",
+   "say": "Who could take part only by giving something up?\nNobody meant harm. Write what the planners had probably thought.\nChange the plan with one sentence. One way:\n{i}\nDoes your new plan put somebody on the spot?\nBefore you plan, what would you ask, and whom?\nLast, argue the other side: when may a group ask everybody to do the same?",
+   "watch": [
+    {
+     "see": "If your change helps some and costs the others nothing.",
+     "means": "Many good changes are like that.",
+     "next": "Look for one that does cost something, and weigh it."
+    },
+    {
+     "see": "If you leave the feast out altogether.",
+     "means": "Then nobody is shut out, and something is lost for all.",
+     "next": "Find a way that keeps the feast."
+    },
+    {
+     "see": "If you ask the one person whom it concerns, in front of all.",
+     "means": "That is kindly meant, but now everybody is looking.",
+     "next": "Ask all of them, on paper."
+    }
+   ],
+   "values": {
+    "ask beforehand what people eat; another week; or a meeting without food": "Ask beforehand what people eat. Pick another week. Or meet without food.",
+    "some were born here, some do not know, some cannot cook; better: “Bring something that you like, or just yourself”": "Some were born here, some do not know, and some cannot cook. Better: “Bring something that you like, or just yourself.”",
+    "some live with foster or adoptive families or have lost somebody; let them choose: a tree of people who matter, or an invented family": "Some live with foster or adoptive families or have lost somebody. Let them choose: a tree of people who matter, or an invented family.",
+    "let each wear what belongs to them; the same shirt is enough": "Let each wear what belongs to them. The same shirt is enough."
+   }
+  }
+ },
+ "lines": {
+  "source": "An invented person tells about themselves. What is it mostly about? Tap one. Then tap the check mark.",
+  "source.l": "It is about words, sounds or writing.",
+  "source.c": "It is about something that people do together in a certain way.",
+  "source.p": "It is about where somebody lives or comes from.",
+  "source.f": "It is about what somebody believes, or how they do without a belief.",
+  "speak": "Somebody says this. What does the sentence do? Tap one. Then tap the check mark.",
+  "speak.o": "It stays with one person and what is known about them.",
+  "speak.a": "One feature is put on everybody, or one person has to stand for all. That is how a stereotype works, also when it sounds friendly.",
+  "speak.q": "The answer is open, and the other one may also say no.",
+  "speak.w1": "One feature is put on everybody, or one person has to stand for all. That is how a stereotype works, also when it sounds friendly. This compliment hides the person’s own work.",
+  "speak.w2": "One feature is put on everybody, or one person has to stand for all. That is how a stereotype works, also when it sounds friendly. There are far more than a thousand languages in Africa.",
+  "speak.w3": "One feature is put on everybody, or one person has to stand for all. That is how a stereotype works, also when it sounds friendly. One person cannot answer for millions.",
+  "speak.w4": "One feature is put on everybody, or one person has to stand for all. That is how a stereotype works, also when it sounds friendly. The sentence decides from a name where somebody belongs."
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "title": "Rice and water",
+ "intro": "You are learning how much water each kind of rice takes, and how to keep cooked rice safe.",
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "means": "Adding works by chance for one cup.",
+   "next": "Make a table for 1, 2 and 3 cups."
+  },
+  "one-rule-for-all": {
+   "means": "Two to one is the best-known rule.",
+   "next": "Say the kind first, then the number."
+  },
+  "dry-and-cooked-mixed-up": {
+   "means": "Dry rice and cooked rice are both counted in cups.",
+   "next": "Draw a small dry cup and a big cooked heap beside it."
+  },
+  "guesses-the-cause": {
+   "means": "The pot was shut, so nobody saw what happened.",
+   "next": "Ask yourself: too much water, too little, or did steam get out?"
+  },
+  "leaves-rice-warm": {
+   "means": "Rice looks dry and harmless.",
+   "next": "Count the hours since the heat went off."
+  },
+  "warm-and-cold-mixed-up": {
+   "means": "Rice from another hour or day may sound risky by itself.",
+   "next": "Ask yourself: how long was it warm, and how long was it cold?"
+  }
+ },
+ "tasks": {
+  "water-for-this-rice": {
+   "title": "Water for this rice",
+   "about": "This checks that you can work out water or rice for any amount."
+  },
+  "why-did-it-turn-out-so": {
+   "title": "Why did it turn out so?",
+   "about": "This checks that you can find the cause of rice that went wrong and of rice that is unsafe."
+  },
+  "rice-table": {
+   "title": "Rice table",
+   "materials": "Paper and a pencil",
+   "setup": "The rice:\n{kind}\nThe rule:\n{rule}",
+   "say": "Make a table for 1, 1½, 2, 2½ and 3 cups of rice.\nAdd a line for cooked cups, about 3 for each dry cup.\nAdd a line for how many people, at ¾ cup each.\nWrite under it: the packet decides.\nCompare with this answer:\n{key}\nWhich amount would you cook for your table?",
+   "watch": [
+    {
+     "see": "If each line grows by one cup:",
+     "means": "You added in place of multiplying.",
+     "next": "Start again with 2 cups of rice: what is twice the water?"
+    },
+    {
+     "see": "If you got odd parts such as eighths:",
+     "means": "They are right, and nobody can measure them well.",
+     "next": "Write a little under or over beside them."
+    },
+    {
+     "see": "If the time grows with the rice:",
+     "means": "Grains cook side by side.",
+     "next": "Set the same minutes in every line."
+    },
+    {
+     "see": "If a cook could use your table without asking:",
+     "means": "It is done.",
+     "next": "Offer it to whoever cooks rice."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "white long grain": "White long grain.",
+    "1 cup of rice, 2 cups of water, 15 to 18 minutes": "1 cup of rice, 2 cups of water, 15 to 18 minutes.",
+    "1½ and 3; 2 and 4; 2½ and 5; 3 and 6": "1½ and 3.\n2 and 4.\n2½ and 5.\n3 and 6.",
+    "white medium grain": "White medium grain.",
+    "1 cup of rice, 1½ cups of water, 15 to 18 minutes": "1 cup of rice, 1½ cups of water, 15 to 18 minutes.",
+    "1½ and 2¼; 2 and 3; 2½ and 3¾; 3 and 4½": "1½ and 2¼.\n2 and 3.\n2½ and 3¾.\n3 and 4½.",
+    "white short grain": "White short grain.",
+    "1 cup of rice, 1¼ cups of water, 15 to 18 minutes": "1 cup of rice, 1¼ cups of water, 15 to 18 minutes.",
+    "1½ and 1⅞; 2 and 2½; 2½ and 3⅛; 3 and 3¾": "1½ and 1⅞.\n2 and 2½.\n2½ and 3⅛.\n3 and 3¾.",
+    "brown rice": "Brown rice.",
+    "1 cup of rice, 2¼ cups of water, 40 to 45 minutes": "1 cup of rice, 2¼ cups of water, 40 to 45 minutes.",
+    "1½ and 3⅜; 2 and 4½; 2½ and 5⅝; 3 and 6¾": "1½ and 3⅜.\n2 and 4½.\n2½ and 5⅝.\n3 and 6¾."
+   }
+  },
+  "rice-after-dinner": {
+   "title": "Rice after dinner",
+   "materials": "Paper and a pencil",
+   "setup": "The case:\n{case}",
+   "say": "Draw a time line from the end of cooking.\nMark one hour and two hours. If it is hotter than 90°F, the limit is 1 hour.\nWrite who does what. Hot rice is moved by a grown-up.\nWrite the label.\nCompare with this answer:\n{key}\nWhat do you say to someone who wants to heat rice that stood all night?",
+   "watch": [
+    {
+     "see": "If your line has no clock times:",
+     "means": "Later is not a plan.",
+     "next": "Put an hour at each mark."
+    },
+    {
+     "see": "If you wrote heat it well for rice that stood all night:",
+     "means": "Heating does not destroy that poison.",
+     "next": "Write throw it out, and give the reason."
+    },
+    {
+     "see": "If you marked one hour as the goal and two as the limit:",
+     "means": "That is the rule for rice.",
+     "next": "Say the hot-day rule as well."
+    },
+    {
+     "see": "If throwing food away feels wrong to you:",
+     "means": "That is a good feeling, and it belongs earlier.",
+     "next": "Plan the cold for next time."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "heat off at 6:30 p.m., 4 cups are left": "Heat off at 6:30 p.m., 4 cups are left.",
+    "in flat boxes in the cold by 7:30 if you can, 8:30 at the latest; eat tomorrow": "In flat boxes in the cold by 7:30 if you can, 8:30 at the latest, or 7:30 if it is hotter than 90°F.\nEat it tomorrow.",
+    "heat off at 12:15 p.m., picnic at 92°F": "Heat off at 12:15 p.m., picnic at 92°F.",
+    "in the ice box at once, or eaten by 1:15 p.m.; what stood longer is thrown out": "In the ice box at once, or eaten by 1:15 p.m.\nWhat stood longer is thrown out.",
+    "heat off at 7:00 p.m., somebody comes home at 10:00 p.m.": "Heat off at 7:00 p.m., somebody comes home at 10:00 p.m.",
+    "a plate goes into the cold soon; it is heated once, steaming all through": "A plate goes into the cold soon.\nIt is heated once, steaming all through.",
+    "heat off at 5:45 p.m., 10 cups for a neighborhood meal tomorrow": "Heat off at 5:45 p.m., 10 cups for a neighborhood meal tomorrow.",
+    "flat boxes in the cold by 6:45 if you can, 7:45 at the latest; kept cold on the way; steaming hot before serving": "Flat boxes in the cold by 6:45 if you can, 7:45 at the latest, or 6:45 if it is hotter than 90°F.\nKept cold on the way.\nSteaming hot before serving."
+   }
+  }
+ },
+ "lines": {
+  "wat.i1": "How much for 1½ cups of rice? Tap one. Then tap the check mark.",
+  "wat.i1.why": "1½ × 2 = 3.",
+  "wat.i2": "How much water does the cook pour? Tap one. Then tap the check mark.",
+  "wat.i2.why": "2½ × 2 = 5.",
+  "wat.i3": "What goes in with it? Tap one. Then tap the check mark.",
+  "wat.i3.why": "3 × 1½ = 4½.",
+  "wat.i4": "How much for 2 cups of rice? Tap one. Then tap the check mark.",
+  "wat.i4.why": "2 × 1¼ = 2½.",
+  "wat.i5": "How much water is that? Tap one. Then tap the check mark.",
+  "wat.i5.why": "4 × 1¼ = 5.",
+  "wat.i6": "How much for 2 cups of rice? Tap one. Then tap the check mark.",
+  "wat.i6.why": "2 × 2¼ = 4½.",
+  "wat.i7": "How much water is needed? Tap one. Then tap the check mark.",
+  "wat.i7.why": "4 × 2¼ = 9.",
+  "wat.i8": "How much water fits? Tap one. Then tap the check mark.",
+  "wat.i8.why": "½ × 3 = 1½.",
+  "wat.i9": "How much stock is warmed? Tap one. Then tap the check mark.",
+  "wat.i9.why": "¾ × 4 = 3.",
+  "wat.i10": "For how much rice is that? Tap one. Then tap the check mark.",
+  "wat.i10.why": "5 ÷ 1½ = 3⅓.",
+  "wat.i11": "How much rice fits? Tap one. Then tap the check mark.",
+  "wat.i11.why": "6 ÷ 2 = 3.",
+  "wat.i12": "How much dry rice makes 12 cooked cups? Tap one. Then tap the check mark.",
+  "wat.i12.why": "12 ÷ 3 = 4.",
+  "wat.i13": "How much dry rice goes in? Tap one. Then tap the check mark.",
+  "wat.i13.why": "8 × ¾ = 6 cooked, and 6 ÷ 3 = 2 dry.",
+  "wat.i14": "What will the second pot be like? Tap one. Then tap the check mark.",
+  "wat.i14.why": "2 cups of rice need 4 cups of water; the rule multiplies.",
+  "wat.i15": "How much is measured out? Tap one. Then tap the check mark.",
+  "wat.i15.why": "2 ÷ 3 = ⅔.",
+  "wat.i16": "How much water? Tap one. Then tap the check mark.",
+  "wat.i16.why": "10 × 2¼ = 22½.",
+  "wat.i17": "What does the cook use? Tap one. Then tap the check mark.",
+  "wat.i17.why": "The lines are made for that cup; mixing two systems spoils the count.",
+  "wat.i18": "Which one is right? Tap one. Then tap the check mark.",
+  "wat.i18.why": "Age and treatment of the grain differ; the packet has tested its own rice.",
+  "wat.i19": "What changes? Tap one. Then tap the check mark.",
+  "wat.i19.why": "Part of the water is already in the grain.",
+  "wat.i20": "What happens to the time? Tap one. Then tap the check mark.",
+  "wat.i20.why": "The grains cook side by side; only heating the water takes longer.",
+  "wat.i21": "Which ratio is needed? Tap one. Then tap the check mark.",
+  "wat.i21.why": "A grown-up drains it when it is tender.",
+  "wat.i22": "How much water? Tap one. Then tap the check mark.",
+  "wat.i22.why": "2 × 2¼ = 4½.",
+  "why": "The notes of a rice cook: what is the matter? Tap one. Then tap the check mark.",
+  "why.m": "Grains take up more than they need, burst and turn soft.",
+  "why.l": "Too little went in, or steam got out, so the middle stays hard.",
+  "why.h": "Germ spores survive cooking and make a poison that heating does not destroy.",
+  "why.f": "Water, lid and time fit.",
+  "why.w1": "Short grain takes about 1¼ cups.",
+  "why.w2": "2 × 1½ = 3 cups.",
+  "why.w3": "Porridge is a fine dish, called congee, when it is wanted.",
+  "why.w4": "Brown rice takes about 2¼ cups.",
+  "why.w5": "Each look lets steam out.",
+  "why.w6": "Wild rice takes about 3 cups.",
+  "why.w7": "4 × 2 = 8 cups.",
+  "why.w8": "Above 90°F (32°C) the limit is 1 hour.",
+  "why.w9": "Deep heaps cool too slowly; flat boxes are needed.",
+  "why.w10": "Short grain is meant to cling.",
+  "why.w11": "Brown rice stays chewy: it has its bran.",
+  "why.w12": "Risotto is meant to flow.",
+  "why.w13": "Congee is meant to be soft.",
+  "wat.i23": "How much water? Tap one. Then tap the check mark.",
+  "wat.i23.why": "¾ × 2 = 1½.",
+  "wat.i24": "How much dry rice and water? Tap one. Then tap the check mark.",
+  "wat.i24.why": "9 ÷ 3 = 3 dry, and 3 × 2 = 6.",
+  "wat.i25": "How much rice goes in? Tap one. Then tap the check mark.",
+  "wat.i25.why": "9 ÷ 2¼ = 4.",
+  "wat.i26": "What will happen? Tap one. Then tap the check mark.",
+  "wat.i26.why": "Brown rice takes more water and more than twice the time. They are cooked apart.",
+  "wat.i27": "How much more water does the second pot take? Tap one. Then tap the check mark.",
+  "wat.i27.why": "3 × 1¼ = 3¾, and 3¾ − 1¼ = 2½.",
+  "wat.i28": "How much dry rice is that? Tap one. Then tap the check mark.",
+  "wat.i28.why": "6 × ½ = 3 cooked, and 3 ÷ 3 = 1 dry.",
+  "wat.i29": "How much water? Tap one. Then tap the check mark.",
+  "wat.i29.why": "400 ÷ 200 = 2, and 350 × 2 = 700. The rule works with any unit.",
+  "wat.i30": "How much wild rice fits? Tap one. Then tap the check mark.",
+  "wat.i30.why": "7½ ÷ 3 = 2½.",
+  "why.wx1": "2 × 2¼ = 4½ cups.",
+  "why.wx2": "One day in the cold and one heating are within the rule."
+ }
+}

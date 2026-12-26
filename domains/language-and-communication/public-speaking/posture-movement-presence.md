@@ -19,61 +19,88 @@ status: validated
 # Posture, Movement, and Stage Presence
 
 ## Core Idea
-A speaker's physical presence communicates authority, energy, and confidence before a single word is spoken. Grounded posture — feet shoulder-width apart, weight evenly distributed, shoulders open — signals stability and competence, while slouching, swaying, or weight-shifting signals discomfort. Purposeful movement (stepping toward the audience to emphasize a point, moving laterally to mark a transition between main points) uses space as a structural and emotional tool. Aimless pacing, in contrast, drains energy from the message and distracts the audience. The best speakers treat the speaking space as a stage, making deliberate spatial choices that reinforce their verbal content.
+Choose a position in which you breathe freely and can be seen and heard. It may be standing, sitting or in a wheelchair. Move when there is a reason: a new part, a closer word, something to show. Standing still is fine too. Walking up and down without a reason draws eyes away from your words, so think of your listeners, not of looking powerful.
 
 ## How It's Best Learned
-Deliver a speech on video from the waist down and analyze your stance, movement patterns, and fidgeting habits. Practice planting your feet during key arguments to feel the difference between grounded delivery and restless motion. Watch speakers who command large stages (keynotes, theater) and notice how they use spatial position to signal transitions, intimacy, or intensity.
+Work alone or with any partner. Look out for cables, bags and the edge of a stage.
+
+1. Write a talk of three sentences, one for each part.
+2. Choose your position, standing or sitting, so that you breathe freely.
+3. Draw the room from above.
+4. Give each part a place, or a gesture if you stay where you are.
+5. Say the talk, and move only between the parts.
+6. Put a thing on the last chair. Could one see and hear you from there?
+7. Leave one movement out.
+
+If you are stuck, stay in one place and use a pause as the border.
 
 ## Common Misconceptions
-- Standing completely still is not the goal — rigidity reads as tension, not control; the aim is purposeful movement contrasted with grounded stillness.
-- Podiums do not excuse poor posture; gripping the podium, leaning on it, or hiding behind it are some of the most common presence-killers in formal speaking.
-- Stage presence is not an innate trait — it is a set of physical behaviors that can be practiced and developed like any other skill.
+- "One has to stand." Sitting is a full way of speaking.
+- "Good speakers are always moving." A movement needs a reason.
+- A common idea is "standing still is stiff." For many listeners it is restful.
+- "At a desk posture does not matter." They see your shoulders, and hear if you speak into the paper.
+- "Posture shows if somebody tells the truth." No, it shows neither truth nor knowledge.
+- "Some are born with it." Places and pauses can be planned.
 
 ## Questions
 
 ```yaml
-- question: "A speaker is presenting a three-part argument. After delivering the first section, she steps deliberately to her left, pauses, and begins the second section. Then, during the most emotionally charged appeal, she steps toward the audience and plants. What is the best description of what she is doing?"
+- question: "After “That was the problem” Imke walks to the other side and says: “Now the solution.” What is the walk for?"
   type: multiple-choice
   options:
-    - "Filling silence with movement to appear confident"
-    - "Using spatial position to mark structure and amplify emotional weight"
-    - "Keeping the audience alert by preventing them from getting too comfortable"
-    - "Demonstrating mastery by showing she doesn't need a fixed position"
+    - "It helps her to calm down"
+    - "It shows that a new part begins"
+    - "It keeps the tired listeners awake"
+    - "It shows how sure she is"
   answer: 1
-  explanation: "Lateral movement to mark a transition and stepping toward the audience to increase intimacy are both examples of purposeful spatial choices that reinforce verbal content. This is the core skill: treating the speaking space as a structural tool, not filling it arbitrarily."
+  explanation: "Place and part change together. The other things may happen as well, but nothing in the scene speaks of them."
 
-- question: "A speaker is told her delivery lacks stage presence. She decides to stand rigidly still at the podium for the entire speech. This will most likely:"
+- question: "Lotte gives her talk sitting down. What matters most for her listeners?"
   type: multiple-choice
   options:
-    - "Solve the problem, because stillness signals control and authority"
-    - "Help somewhat, because aimless movement was the original issue"
-    - "Make things worse, because rigidity reads as tension, not control"
-    - "Be neutral — stage presence is about voice, not physical behavior"
+    - "That she says why she is sitting"
+    - "That she gets up at the end"
+    - "That they can see and hear her"
+    - "That she moves her arms a lot"
   answer: 2
-  explanation: "Rigidity and aimless pacing are two different failure modes — both signal discomfort rather than authority. The goal is purposeful movement contrasted with deliberate stillness, not immobility. A common misconception is that 'standing still = confidence'; the truth is that unvarying stillness often reads as stiffness or anxiety."
+  explanation: "Sitting is a full way of speaking. She need not explain it, and one must be able to see and hear her."
 
-- question: "A speaker who plants their feet and stops completely after moving to a new position is using stillness as an expressive tool."
+- question: "A pause without any movement can mark a new part as well."
   type: true-false
   answer: true
-  explanation: "Deliberate stillness following purposeful movement signals 'I am here, I am settled, pay attention to this.' It is as expressive as the movement that preceded it, because it creates contrast — the moment of stillness draws the audience's focus rather than letting their eyes track meaningless motion."
+  explanation: "Listeners need a sign that something new begins. A step, a turn, a picture or a pause can be that sign."
 
-- question: "Standing behind a podium eliminates most concerns about posture and stage presence because the audience cannot see your lower body."
+- question: "If somebody leans on the desk during a talk, one can tell that they are not interested."
   type: true-false
   answer: false
-  explanation: "Podiums are one of the most common presence-killers in formal speaking. Gripping the podium, leaning on it, or hiding behind it are all visible problems that undermine presence even if the lower body is hidden. Posture at the podium — shoulder position, how weight is held, how the arms are used — still communicates clearly to the audience."
+  explanation: "They may be tired, in pain or too tall for the microphone. One sees the leaning, not the reason."
 
-- question: "What is the difference between aimless pacing and purposeful movement, and why does the distinction matter for a speaker's authority?"
+- question: "How does a movement with a reason differ from walking up and down? Give an example of each."
   type: short-answer
-  answer: "Aimless pacing is restless, unconscious side-to-side movement driven by nervous energy with no spatial intent. Purposeful movement is deliberate — stepping to a new position to signal a transition, stepping toward the audience to create intimacy, stepping back to create a reflective pause. The distinction matters because audiences track all movement with their eyes; aimless movement makes them track meaningless information and drains attention from the speech. Purposeful movement followed by deliberate stillness creates contrast that commands attention and signals control."
-  explanation: "The key is conscious intent. Both movement patterns might look similar from a distance, but purposeful movement is preceded by a reason: the speaker chose to move in response to the structure or emotional arc of the speech. This makes aimless movement correctible — not by stopping movement, but by replacing unconscious pacing with deliberate spatial choices."
+  answer: "One changes something for the listeners: she goes to the map as she begins to talk about the route. The other changes nothing: he goes to the window and back during every sentence."
+  explanation: "A good answer names what is new for the listeners."
 ```
 
 ## Explainer
 
-From your study of **nonverbal communication**, you know that the body transmits constant information independently of words. Posture and movement are among the most powerful channels in that transmission — and unlike facial expressions, which register subtly, physical stance and spatial choices are immediately legible to everyone in the room from any distance. A speaker's physical presence communicates before they say a word: how they walk to the front, how they plant their feet, how they hold their shoulders. This initial impression shapes how the audience weights everything that follows.
+Think of the people who listen. They need three things: to see you, to hear you and to know where to look. Good posture and movement help with these three, and are not there to make you look powerful.
 
-**Grounded posture** is the baseline to develop first. Feet shoulder-width apart, weight evenly distributed, knees soft but not bent, shoulders open rather than rounded forward — this configuration signals stability and ease. Contrast it with the most common anxiety postures: feet together (narrow and unstable-looking), weight shifting from foot to foot (visible restlessness), arms crossed or hands clasped in front (closed and self-protective). These postures are honest — they reflect genuine discomfort — which is exactly why audiences read them accurately and lose confidence in the speaker. Correcting them is not about deception; it is about not allowing physical anxiety habits to undermine ideas worth hearing.
+Start in a position in which you breathe freely and are comfortable. If you stand, put both feet on the floor. If you sit, sit well back on the seat. In a wheelchair, set the brakes if you like. There is no single right position.
 
-**Purposeful movement** is grounded posture taken further. The speaking space is three-dimensional, and skilled speakers use all of it. Stepping toward the audience during a direct appeal creates intimacy and increases the emotional weight of the statement. Stepping back creates a reflective beat — the spatial equivalent of a pause. Moving laterally to a new position can mark a transition between sections, giving the audience a visual confirmation that the structure has changed. None of this requires a choreographed script; it requires awareness that every spatial choice communicates, so unconscious choices should be replaced with deliberate ones.
+A movement helps when it has a reason. You may start a new part, come closer for an important word, or show something. Walking back and forth without a reason draws the eyes away from your words. Standing or sitting still all the time is not wrong.
 
-The specific failure mode to diagnose and eliminate is **aimless pacing** — the restless side-to-side movement that nervous energy produces without any spatial intent. Audiences track movement with their eyes; aimless movement makes them track meaningless information and distracts from the speech's content. The cure is not immobility but contrast: deliberate movement followed by deliberate stillness. A speaker who moves purposefully to a new position and then plants — stopping completely — draws more attention and authority than one in constant motion. The stillness is as expressive as the movement, because it signals: *I am here, I am settled, pay attention to this*.
+**An example.** Joao talks about three birds. He uses a wheelchair, and the aisle is narrow.
+
+His plan is to stay by the table on the right. Each bird gets a picture on a stand: left, middle and right. For each bird he turns to its picture, then to the class. At the closing word he rolls one yard forward.
+
+Then he tests from the last seat. The middle picture hangs too low, so he puts it on a box.
+
+There are three parts, three directions and one way to go. Joao planned it from the last seat.
+
+**Restless movement** comes to most people when they are nervous. It is no fault. Give your hands something to do, or plan two places.
+
+**What posture does not tell:** whether somebody is honest, clever or interested. A person who leans may be tired or in pain.
+
+**Customs differ.** In some places one stands still and upright for a speech. Elsewhere one walks.
+
+**How to begin:** choose one place, make one pause, and say your first sentence. Add a movement later, only where it helps your listeners.

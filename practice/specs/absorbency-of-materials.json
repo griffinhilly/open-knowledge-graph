@@ -66,6 +66,11 @@
    "looks": "mixes up soaking in, going through and repelling",
    "suggests": "the words are close",
    "next": "ask: does it go in, does it go through, or does it run off?"
+  },
+  "misses-the-gaps": {
+   "looks": "says the drop stays on top of something soft or loose",
+   "suggests": "may not see the tiny gaps between the threads or grains",
+   "next": "ask: where could the water go in?"
   }
  },
  "lines": {
@@ -156,21 +161,21 @@
       "t": "A paper towel",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A clean cotton T-shirt",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A page of newspaper",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
@@ -185,14 +190,14 @@
       "t": "A slice of bread",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A bath towel made of cotton",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
@@ -215,21 +220,21 @@
       "t": "A coffee filter",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A paper napkin",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A pile of dry sand",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       },
       "w": "r4"
      },
@@ -237,14 +242,14 @@
       "t": "A cotton sock",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
       "t": "A sheet of toilet paper",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
@@ -259,7 +264,7 @@
       "t": "A pair of cotton jeans",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {
@@ -273,7 +278,7 @@
       "t": "A cotton bandage",
       "g": "s",
       "e": {
-       "k": "hard-means-dry"
+       "k": "misses-the-gaps"
       }
      },
      {

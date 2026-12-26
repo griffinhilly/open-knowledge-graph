@@ -1,0 +1,455 @@
+{
+ "topic": "relative-size-and-spatial-perception-depth",
+ "learner": "self",
+ "understand": {
+  "rule": "the size on the picture goes with real size divided by distance: twice as far, half as large; three times as far, a third",
+  "numbers": "real size 6 feet at 12 feet covers as much as 3 feet at 6 feet or 1 foot at 2 feet",
+  "two": "a small patch may be a small thing nearby or a big thing far away; size alone never settles it",
+  "familiar": "you settle it with what you know (people, doors, cars) or by assuming that things of one kind are equal",
+  "abstract": "with plain shapes many viewers read large as near, but large next to small can also simply be large and small",
+  "law": "this rule gives the row of lamps in every perspective drawing"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "works with the fixed product of distance and picture size"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses the rule, tells picture size from real size, and sees what size leaves open"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "measures picture sizes at doubled distances and tests the rule"
+  },
+  "trick": {
+   "claim": "transfer",
+   "does": "draws one pair of sizes so that it is read in two ways"
+  }
+ },
+ "errors": {
+  "halves-by-steps": {
+   "looks": "takes away the same amount for each step",
+   "suggests": "may think that size falls evenly with distance",
+   "next": "work out size times distance: does the product stay the same?"
+  },
+  "adds-instead-of-scaling": {
+   "looks": "adds or subtracts where a factor is needed",
+   "suggests": "may compare by difference",
+   "next": "ask: how many times as far?"
+  },
+  "mixes-up-direct-and-inverse": {
+   "looks": "makes the far thing larger",
+   "suggests": "may multiply where the rule divides",
+   "next": "check with your hand: hold it near, then far"
+  },
+  "size-settles-distance": {
+   "looks": "reads small as far without asking for the real size",
+   "suggests": "may forget the small thing nearby",
+   "next": "think of a toy car and a real one in one photo"
+  },
+  "divides-twice": {
+   "looks": "divides by the factor two times",
+   "suggests": "may use it once for the distance and once for the size",
+   "next": "multiply the new size by the new distance: is it the old product?"
+  },
+  "thinks-the-thing-shrinks": {
+   "looks": "mixes the size in the picture with the real size",
+   "suggests": "may leave out the word looks",
+   "next": "say both numbers: how large it is, how large it looks"
+  }
+ },
+ "tasks": [
+  {
+   "id": "farther-and-smaller",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "large-near-or-small-far",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "items": [
+     {
+      "id": "i1",
+      "a": "Its picture is half as tall.",
+      "no": {
+       "It is twice as far away.": "size-settles-distance",
+       "It is a toy car that stands nearby.": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A second car in a photo is half as tall as the first. Is it far away, or small?",
+      "a": "a person who leans on its door",
+      "no": {
+       "a brighter color on both cars": "size-settles-distance",
+       "a larger print of the photo": "thinks-the-thing-shrinks"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "only its picture in your eye",
+      "no": {
+       "the tower": "thinks-the-thing-shrinks",
+       "your thumb": "thinks-the-thing-shrinks"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "12, 6, 4, 3",
+      "no": {
+       "12, 9, 6, 3": "halves-by-steps",
+       "12, 11, 10, 9": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "between the first two",
+      "no": {
+       "between the last two": "halves-by-steps",
+       "All jumps are equal.": "halves-by-steps"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "The size falls by the same step each time.",
+      "no": {
+       "The last post is too short to be seen from there.": "adds-instead-of-scaling",
+       "The first post is too tall.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "A small near thing can look as large as a big far one.",
+      "no": {
+       "The coin is nearly as large as the Moon.": "thinks-the-thing-shrinks",
+       "The Moon is much closer to us than most people think it is.": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a door of 8 feet, 16 feet away",
+      "no": {
+       "a door of 8 feet, 8 feet away": "mixes-up-direct-and-inverse",
+       "a door of 8 feet, 4 feet away": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "a 1-foot jug, 2 feet away",
+      "no": {
+       "a 6-foot man, 18 feet away": "size-settles-distance",
+       "a 30-foot tree, 90 feet away": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "Many viewers see the large one as nearer, but it need not be.",
+      "no": {
+       "The small one is farther away.": "size-settles-distance",
+       "A flat picture with circles cannot suggest near and far.": "thinks-the-thing-shrinks"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: In a photo the largest person is the nearest one.",
+      "a": "a basketball player behind a small child",
+      "no": {
+       "two equal twins, one farther back": "size-settles-distance",
+       "one person alone in a field, far from the viewer": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "a man beside him who reaches only to his knee",
+      "no": {
+       "the giant alone, drawn very large": "size-settles-distance",
+       "the giant alone, close to the horizon": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "It doubles again.",
+      "no": {
+       "It grows by a quarter.": "halves-by-steps",
+       "It grows by as much as before.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "Near, it can look as large as the real thing.",
+      "no": {
+       "Near, it really becomes larger.": "thinks-the-thing-shrinks",
+       "Near, its colors get stronger.": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "The person is taller than the door.",
+      "no": {
+       "The person is nearer than the door.": "size-settles-distance",
+       "The door is farther away.": "size-settles-distance"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "its distance times its picture size",
+      "no": {
+       "its distance and its picture size added up": "adds-instead-of-scaling",
+       "its picture size alone": "thinks-the-thing-shrinks"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "It means a tenth of the height.",
+      "no": {
+       "It means ten times the height.": "mixes-up-direct-and-inverse",
+       "It means one centimeter shorter.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "6 cm and 4 cm",
+      "no": {
+       "8 cm and 4 cm": "halves-by-steps",
+       "6 cm and 3 cm": "halves-by-steps"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two equal lamps. One is 10 feet away and 12 cm tall in the picture. The other is 20 feet away.",
+      "a": "6 cm",
+      "no": {
+       "10 cm": "adds-instead-of-scaling",
+       "24 cm": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two equal tents. One is 5 feet away and 9 cm tall in the picture. The other is 15 feet away.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "adds-instead-of-scaling",
+       "1 cm": "divides-twice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two equal posts. One is 4 feet away and 8 cm tall in the picture. The other is 16 feet away.",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "adds-instead-of-scaling",
+       "0.5 cm": "divides-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two equal doors. One is 6 feet away and 10 cm tall in the picture. The other is 15 feet away.",
+      "a": "4 cm",
+      "no": {
+       "7.5 cm": "adds-instead-of-scaling",
+       "25 cm": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two equal flagpoles. One is 20 feet away and 15 cm tall in the picture. The other is 50 feet away.",
+      "a": "6 cm",
+      "no": {
+       "12.5 cm": "adds-instead-of-scaling",
+       "2.4 cm": "divides-twice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two equal statues. One is 30 feet away and 6 cm tall in the picture. The other is 10 feet away.",
+      "a": "18 cm",
+      "no": {
+       "9 cm": "adds-instead-of-scaling",
+       "2 cm": "mixes-up-direct-and-inverse"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "thumb-measure",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a cereal box or a book",
+      "a": "3, 6 and 9"
+     },
+     {
+      "t": "a chair",
+      "a": "4, 8 and 12"
+     },
+     {
+      "t": "a bucket or a bag",
+      "a": "3, 6 and 12"
+     }
+    ]
+   },
+   "materials": "{t} | a ruler | paper | pencil | room to walk",
+   "setup": "mark places {a} big steps away from it",
+   "ask": "stand at each place. arm straight, one eye shut: how many centimeters of the ruler does it cover? | bet first: how much will it be at double the distance? | write a table: steps, centimeters, and the two multiplied | do the products agree roughly? | draw the thing three times in the measured sizes, all standing on one floor | say in one sentence what the table shows, without the word smaller",
+   "watch": [
+    {
+     "see": "the products differ a little",
+     "means": "steps and arm are not exact",
+     "next": "measure the distance with the ruler or shoe lengths"
+    },
+    {
+     "see": "the arm bends between two places",
+     "means": "then the scale changes",
+     "next": "lock the elbow each time"
+    },
+    {
+     "see": "the sizes go down by equal steps",
+     "means": "perhaps they were guessed, not read",
+     "next": "measure the farthest place again"
+    },
+    {
+     "see": "measures from the eye down",
+     "means": "the start does not matter, only top and bottom",
+     "next": "line up zero with the top and slide the thumb"
+    }
+   ],
+   "safety": "walk only where the floor is free; hold the ruler away from the eye, never point it at your face"
+  },
+  {
+   "id": "big-or-near",
+   "can": "trick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "two trees, one three times as tall in the picture"
+     },
+     {
+      "p": "two fish, one twice as long in the picture"
+     },
+     {
+      "p": "two houses, one four times as tall in the picture"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "the pair: {p}",
+   "ask": "draw the same pair twice, exactly the same sizes | in the first picture add one thing that says: equal, but far away | in the second add one thing that says: really larger, side by side | no words, no lines that run together | test: which is it, big or near? | then the hard one: a third picture in which nobody can know",
+   "watch": [
+    {
+     "see": "both pictures say far",
+     "means": "the added thing may be a haze or a horizon in both",
+     "next": "put a person next to each: how tall is a person there?"
+    },
+    {
+     "see": "the sizes changed",
+     "means": "then the test is not fair",
+     "next": "trace the pair"
+    },
+    {
+     "see": "the third picture is read as near and far at once",
+     "means": "good: it stays open",
+     "next": "ask two viewers and count"
+    },
+    {
+     "see": "uses a road that gets narrow",
+     "means": "that is another clue, and it is banned today",
+     "next": "use overlap, a person or a fence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "lines that run together": "perspective pages",
+  "other cues": "depth pages",
+  "size as a sign of rank": "depth-and-spatial-illusion"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception",
+  "https://en.wikipedia.org/wiki/Perspective_(graphical)"
+ ],
+ "lines": {
+  "reason.i1": "a photo shows a car and, beside it, a second car half as tall. what is sure?",
+  "reason.i1.why": "twice as far is right if the cars are equal; a smaller car nearby gives the same picture",
+  "reason.i2": "what would settle it?",
+  "reason.i2.why": "you know about how tall people are; a larger print makes both cars larger alike",
+  "reason.i3": "a tower looks as tall as your thumb. what has shrunk?",
+  "reason.i3.why": "the tower keeps its real height; the distance makes it look small",
+  "reason.i4": "which row of heights fits equal posts at 10, 20, 30 and 40 feet?",
+  "reason.i4.why": "the product stays 120: 10 times 12, 20 times 6, 30 times 4, 40 times 3",
+  "reason.i5": "Equal posts at 10, 20, 30 and 40 feet are drawn 12, 6, 4 and 3 cm tall. Where is the biggest jump?",
+  "reason.i5.why": "the drops are 6, 2 and 1: near things change most",
+  "reason.i6": "equal posts at 10, 20, 30, 40 feet were drawn 12, 9, 6 and 3 cm tall. what is wrong?",
+  "reason.i6.why": "with 12 at 10 feet, the others must be 6, 4 and 3; the last one happens to be right",
+  "reason.i7": "a coin held near your eye covers the Moon. what does this show?",
+  "reason.i7.why": "size and distance trade off: what counts is one divided by the other",
+  "reason.i8": "which of these looks as tall as a child of 4 feet who stands 8 feet away?",
+  "reason.i8.why": "4 divided by 8 is one half, and so is 8 divided by 16",
+  "reason.i9": "which one looks tallest?",
+  "reason.i9.why": "one half against one third and one third: real height divided by distance decides",
+  "reason.i10": "a painting has a large and a small plain circle and nothing else. which sentence is right?",
+  "reason.i10.why": "a circle has no known size, so large and small, or near and far, both fit",
+  "reason.i11": "what breaks the rule?",
+  "reason.i11.why": "if real sizes differ, the largest in the photo may stand behind",
+  "reason.i12": "An artist wants a giant in the picture. People are 6 feet tall. What works best?",
+  "reason.i12.why": "alone, a large figure may just be near; beside a man of known size he must be a giant",
+  "reason.i13": "you walk toward a wall. from 20 feet to 10 feet it doubles in your view. from 10 to 5 feet?",
+  "reason.i13.why": "half the distance means twice the size, wherever you begin",
+  "reason.i14": "why do film makers put a small model close to the camera?",
+  "reason.i14.why": "a model at a tenth of the size and a tenth of the distance fills the same part of the picture",
+  "reason.i15": "a person looks 2 cm tall in a drawing, and a door beside this person looks 1.5 cm tall. both stand at one place. what follows?",
+  "reason.i15.why": "at one place the sizes in the picture compare as the real sizes do",
+  "reason.i16": "which measure stays the same when a lamp is carried from 5 to 10 feet away?",
+  "reason.i16.why": "distance doubles and picture size halves, so the product stays",
+  "reason.i17": "A friend says: “Ten times as far means ten centimeters shorter.” What is the best reply?",
+  "reason.i17.why": "the rule works with factors, not with differences",
+  "reason.i18": "three equal trees should stand at equal steps of 20 feet: at 20, 40 and 60 feet. the first is drawn 12 cm tall. how tall are the others?",
+  "reason.i18.why": "twice as far gives a half of 12, three times as far a third of 12",
+  "reason.i19": "how tall is the far lamp in the picture?",
+  "reason.i19.why": "2 times as far, so 12 divided by 2",
+  "reason.i20": "how tall is the far tent in the picture?",
+  "reason.i20.why": "3 times as far, so 9 divided by 3",
+  "reason.i21": "how tall is the far post in the picture?",
+  "reason.i21.why": "4 times as far, so 8 divided by 4",
+  "reason.i22": "how tall is the far door in the picture?",
+  "reason.i22.why": "2.5 times as far, so 10 divided by 2.5",
+  "reason.i23": "how tall is the far flagpole in the picture?",
+  "reason.i23.why": "2.5 times as far, so 15 divided by 2.5",
+  "reason.i24": "how tall is the near statue in the picture?",
+  "reason.i24.why": "the distance is a third, so the picture is three times as tall"
+ }
+}

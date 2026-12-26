@@ -1,0 +1,686 @@
+{
+ "topic": "posture-movement-presence",
+ "learner": "self",
+ "understand": {
+  "base": "a comfortable position from which you can breathe, be heard and be seen; standing, sitting, in a wheelchair, on crutches",
+  "reason": "a movement helps if it has a reason: a new part, a closer word, showing something",
+  "rest": "walking up and down without a reason draws the eyes away from the words; standing still all the time is not wrong",
+  "place": "listeners need three things: to see you, to hear you, to know where to look",
+  "guess": "posture does not show what somebody is worth or whether they tell the truth; somebody who leans may be tired or in pain",
+  "custom": "what counts as good posture differs between people and places",
+  "train": "it can be practiced, and it is not there to look powerful, but to help the listeners"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "finds the reason for a movement in a talk"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "finds what the listeners lack"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "plans places and movements for a short talk"
+  },
+  "doubt": {
+   "claim": "explain",
+   "does": "finds other reasons for a posture than the first guess"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "sees-no-reason": {
+   "looks": "overlooks the reason for a movement",
+   "suggests": "may think that good speakers stand still",
+   "next": "ask: what is new or different after this movement?"
+  },
+  "gives-every-step-a-reason": {
+   "looks": "finds a reason where none was named",
+   "suggests": "one can invent one for everything",
+   "next": "ask: does the sentence say why?"
+  },
+  "mixes-the-senses": {
+   "looks": "mixes up what one cannot see and what one cannot hear",
+   "suggests": "both have to do with where somebody stands",
+   "next": "ask: would it help to speak louder?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-this-movement",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "move",
+    "groups": {
+     "t": "it marks a new part",
+     "n": "it brings something closer",
+     "r": "it has no reason in the talk"
+    },
+    "items": [
+     {
+      "t": "After “That was the problem” Imke goes to the other side: “Now the solution.”",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Each of the three reasons gets its own place on the floor.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Joao rolls his chair to the left as he moves on to the year 1950.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She tells the past on the left and the future on the right.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "At “But then everything changed” he walks to the other end.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She steps back to the middle for the closing words.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He stands by the map for part one and by the model for part two.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Lotte turns her chair to the screen when the second story begins.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "For the counter-argument he changes sides, like a second speaker.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "After the last point she returns to where she began.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He sits down as the serious part begins.",
+      "g": "t",
+      "e": {
+       "n": "sees-no-reason",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She steps toward the listeners and asks: “And you?”",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He bends down to the little ones in the first row.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She goes to the table and lifts up the stone.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Joao rolls closer as he tells the quietest part.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He goes to the man at the back who has a question.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She leaves the desk to say thank you to the class.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He walks along the row, so that all can see the shell.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Imke goes to the board and points at the number.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "She comes nearer, since the people at the back look puzzled.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He leans toward the microphone for the most important word.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "Lotte moves her chair next to the boy who is helping her.",
+      "g": "n",
+      "e": {
+       "t": "wrong-group",
+       "r": "sees-no-reason"
+      }
+     },
+     {
+      "t": "He goes to the window and back, the whole time.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "She shifts from one foot to the other during every sentence.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "He turns on his swivel chair, left, right, left, right.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "She walks in small circles while she looks for a word.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "He rocks on his toes the whole talk long.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "She takes a step forward and one back, on and on.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "He goes behind the desk, comes out, goes behind it again.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "Her knee bounces without a break.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "He keeps plucking at his sleeve as he walks.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "She walks faster and faster and does not notice.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     },
+     {
+      "t": "He taps his crutch against the table leg again and again.",
+      "g": "r",
+      "e": {
+       "t": "gives-every-step-a-reason",
+       "n": "gives-every-step-a-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "see-hear-or-where-to-look",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "need",
+    "groups": {
+     "v": "they cannot see well",
+     "h": "they cannot hear well",
+     "d": "they do not know where to look"
+    },
+    "items": [
+     {
+      "t": "Imke stands exactly in front of her poster.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The lamp is behind him, and his face is dark.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She holds the shell so low that only the first row knows it.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The writing on the slide is as small as in a book.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A pillar stands between him and half of the class.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He holds the model behind the desk.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She turns the picture toward herself.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He signs with his back to half of the room.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The sun shines on the screen.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The tall plant hides her on the right side.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He walks out of the light of the lamp.",
+      "g": "v",
+      "e": {
+       "h": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She speaks toward the board as she writes.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He holds the paper in front of his mouth.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The fan hums louder than he speaks.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She gets quieter at the end of each sentence.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He speaks into his collar.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She walks away from the microphone.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "Outside, a mower goes past, and he talks on.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He talks so fast that the words run together.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "She mumbles during the main point.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The last row has to guess every second word.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "He speaks while the class is still moving chairs.",
+      "g": "h",
+      "e": {
+       "v": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A video is running behind her while she explains something else.",
+      "g": "d"
+     },
+     {
+      "t": "He passes a photo round during the most important sentence.",
+      "g": "d"
+     },
+     {
+      "t": "She points to the left and talks about the thing on the right.",
+      "g": "d"
+     },
+     {
+      "t": "On the slide are nine pictures, and he says: “This one here.”",
+      "g": "d"
+     },
+     {
+      "t": "He plays with a bright key ring.",
+      "g": "d"
+     },
+     {
+      "t": "Two people speak, and both keep pointing at different things.",
+      "g": "d"
+     },
+     {
+      "t": "She shows the next slide while she is still on the last one.",
+      "g": "d"
+     },
+     {
+      "t": "A dog runs across the stage.",
+      "g": "d"
+     },
+     {
+      "t": "Behind him a screen flashes in changing colors.",
+      "g": "d"
+     },
+     {
+      "t": "She takes the hat on and off as she talks.",
+      "g": "d"
+     },
+     {
+      "t": "He holds up the chart and at the same time a flag.",
+      "g": "d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-map-for-a-talk",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Imke, who likes to walk",
+      "m": "the story of a bridge: how it was built, how it fell, what was learned"
+     },
+     {
+      "w": "Joao, who uses a wheelchair, in a room with a narrow aisle",
+      "m": "three birds from the park"
+     },
+     {
+      "w": "Lotte, who sits during her talk, since standing hurts",
+      "m": "how bread is made"
+     },
+     {
+      "w": "Yaw, who walks on crutches and needs both hands for them",
+      "m": "a game from his childhood"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a coin or a small stone",
+   "setup": "speaker: {w} | talk: {m}",
+   "ask": "draw the room from above: listeners, screen, table, door, light | divide the talk into three parts and give each one a place, or the same place with another gesture | move the coin along while you say one sentence for each part | check from the last seat: can one see, hear, and know where to look? | cross out one movement that is not needed | last: what stays the same if the speaker moves nothing at all?",
+   "watch": [
+    {
+     "see": "each place in your plan has a reason",
+     "means": "listeners notice the parts without being told",
+     "next": "leave one movement out and see if anything is missing"
+    },
+    {
+     "see": "your plan works only for somebody who can walk",
+     "means": "many plans are like that",
+     "next": "plan it once more with looks, hands, pauses or a picture"
+    },
+    {
+     "see": "you planned nine places",
+     "means": "then you think of your feet and not of the talk",
+     "next": "keep two"
+    },
+    {
+     "see": "you are to speak yourself, and standing is hard for you",
+     "means": "sitting is a full way of giving a talk",
+     "next": "tell the teacher beforehand: “I speak sitting down”; you need not say why"
+    }
+   ],
+   "safety": "walk only where nothing lies in the way: cables, bags, the edge of a stage"
+  },
+  {
+   "id": "what-could-be-behind-it",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "He leans on the desk the whole time.",
+      "g": "“He is not interested.”",
+      "o": "back pain; tired; tall man, low microphone; feels safer that way"
+     },
+     {
+      "p": "She stands quite still, arms at her sides.",
+      "g": "“She is stiff with fear.”",
+      "o": "it is how she learned it; she is concentrating; she wants the words to work alone"
+     },
+     {
+      "p": "He does not get up when he speaks.",
+      "g": "“How rude.”",
+      "o": "he cannot stand, or not for long; it is usual where he comes from; the camera is set that way"
+     },
+     {
+      "p": "She walks a lot.",
+      "g": "“So full of energy, she must know her subject!”",
+      "o": "nervous; habit; a planned path; walking tells nothing about knowing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what one sees: {p} | what somebody makes of it: {g}",
+   "ask": "find three other reasons; one of them has to do with the body, one with the room | some: {o} | which one could you check, and how, without hurting anybody? | rewrite the guess as a remark that helps: what did you see, what did it do for you as a listener? | last: “Whoever stands upright tells the truth.” Break the sentence with a case",
+   "watch": [
+    {
+     "see": "your remark names something seen and what it did for you",
+     "means": "the speaker can use that",
+     "next": "add one thing that worked"
+    },
+    {
+     "see": "the first guess still seems right to you",
+     "means": "it may be; it is still a guess",
+     "next": "ask the person, or leave it"
+    },
+    {
+     "see": "you think of your own posture now",
+     "means": "nobody has to stand like somebody else",
+     "next": "choose what lets you breathe and be heard"
+    }
+   ],
+   "safety": "invented speakers; nobody corrects the body of anybody present"
+  }
+ ],
+ "left_out": {
+  "nerves": "speech-anxiety-physical-techniques has them",
+  "hands and face": "facial-expressions-gestures has them"
+ },
+ "sources": [
+  "plain reasoning; common advice from books on speaking, from memory",
+  "https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf (summary only: posture and feeling)"
+ ],
+ "lines": {
+  "move": "an invented speaker moves. what is the movement for?",
+  "move.t": "place and part change together, so listeners notice: something new begins",
+  "move.n": "the speaker goes toward people or things that matter at this moment",
+  "move.r": "it comes from nerves or habit; most people have some of that, and it is no fault",
+  "need": "a scene from an invented talk. what do the listeners lack?",
+  "need.v": "something is in the way, too small or in bad light",
+  "need.h": "the voice does not reach them, or noise covers it",
+  "need.d": "something else draws the eyes, or two things at once"
+ }
+}

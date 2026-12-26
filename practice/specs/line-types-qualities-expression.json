@@ -1,0 +1,739 @@
+{
+ "topic": "line-types-qualities-expression",
+ "learner": "self",
+ "understand": {
+  "four": "a line can be described by four things: its path (direction, straight or bent), its weight (thickness), its edge (clean, rough, soft) and its continuity (whole or broken)",
+  "exact": "a good description lets somebody else draw the line without having seen it",
+  "effect": "what a line makes people feel is another kind of statement: people often agree, but not always; first say what is there, then what it does to you",
+  "habit": "art books often link level lines with rest and slanting lines with movement: a habit of reading pictures, not a law",
+  "implied": "an implied line is not drawn: a glance, a pointing arm, things in a row or edges that line up make the eye go that way"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "says which property of a line a sentence describes"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "tells a description from an effect, finds implied lines and faulty reasons"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a line so exactly that it can be drawn from words"
+  },
+  "lead": {
+   "claim": "transfer",
+   "does": "builds an implied line and tests it on a viewer"
+  }
+ },
+ "errors": {
+  "takes-effect-for-fact": {
+   "looks": "chooses a mood word where something visible is asked for",
+   "suggests": "may mix what is on the paper with what it does to the viewer",
+   "next": "ask: could a ruler or a copy check it?"
+  },
+  "one-property-for-another": {
+   "looks": "names another property of the line",
+   "suggests": "may use thick, rough and broken as one idea",
+   "next": "change only one thing in the line and say what stayed the same"
+  },
+  "only-drawn-lines-count": {
+   "looks": "finds no line where nothing is drawn",
+   "suggests": "may think a line needs a mark",
+   "next": "lay a pencil along the glance or the row of things"
+  },
+  "makes-a-law-of-a-habit": {
+   "looks": "chooses always or never",
+   "suggests": "may have learned the usual reading as a rule",
+   "next": "look for one picture where it is not so"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sentence-describe",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prop",
+    "groups": {
+     "p": "its path",
+     "w": "its weight",
+     "e": "its edge",
+     "c": "its continuity"
+    },
+    "items": [
+     {
+      "t": "It runs level from one side of the sheet to the other.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It climbs steeply to the upper right corner.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It turns back on itself seven times, like a mountain road.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It makes one slow bend and never straightens.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It drops straight down from the top of the sheet.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It coils inward like the shell of a snail.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It goes up and down in sharp points, like the teeth of a saw.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It leans a little to the left, like a tired fence post.",
+      "g": "p",
+      "e": {
+       "w": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It is as thin as a hair from start to end.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It swells in the middle and tapers at both ends.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "The marker made it half an inch wide.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It starts fat and ends as a hairline.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It is three times as broad as the line beside it.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It gets broader wherever the pen was pressed.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "From top to bottom it measures 1 millimeter across.",
+      "g": "w",
+      "e": {
+       "p": "one-property-for-another",
+       "e": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Its border is as clean as a cut made with a knife.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Its sides are crumbly, as charcoal leaves them on rough paper.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Its sides melt into the damp paper.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Tiny hairs of ink stick out along both sides.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Its border is fuzzy, like a thread of wool.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Its sides look nibbled, as if by mice.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "The wet brush gave it soft, cloudy sides.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Seen through a magnifier, its border is smooth like glass.",
+      "g": "e",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "c": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It stops and starts again, with gaps as long as a grain of rice.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "The pencil never left the paper between start and end.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It is made of dots that stand in a row.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It breaks off where the light falls and goes on behind it.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "Five short dashes lie one behind the other.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It has a single gap, close to its end.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "The ink never fails between its two ends.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     },
+     {
+      "t": "It vanishes for an inch and then comes back.",
+      "g": "c",
+      "e": {
+       "p": "one-property-for-another",
+       "w": "one-property-for-another",
+       "e": "one-property-for-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-glance-or-feeling",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "a": "It is thin and bends twice.",
+      "no": {
+       "It is shy and full of doubt.": "takes-effect-for-fact",
+       "It makes the page feel calm.": "takes-effect-for-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "It makes me nervous.",
+      "no": {
+       "It is as thick as my thumb.": "one-property-for-another",
+       "It breaks off three times.": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Three people stand in a field. No line joins them. All three look at a kite.",
+      "a": "from their eyes to the kite",
+      "no": {
+       "around each person’s coat": "one-property-for-another",
+       "nowhere, since nothing is drawn": "only-drawn-lines-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Nine stones lie on the sand, a foot apart, one behind the other. Nothing else is there.",
+      "a": "the row in which they lie",
+      "no": {
+       "the outline of the biggest stone": "one-property-for-another",
+       "the color that they share": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "First: level, thin, whole.\nSecond: level, thin, in dashes.",
+      "a": "only the continuity",
+      "no": {
+       "only the weight": "one-property-for-another",
+       "the direction and the weight": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "First: steep, thick, with a clean edge.\nSecond: steep, thick, with a crumbly edge.",
+      "a": "only the edge",
+      "no": {
+       "only the thickness": "one-property-for-another",
+       "the edge and the path": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "First: level, thin, whole.\nSecond: slanting, thick, whole.",
+      "a": "path and weight",
+      "no": {
+       "weight and continuity": "one-property-for-another",
+       "path and edge": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "slanting up to the right, thick, in four dashes",
+      "no": {
+       "lively and strong, like a drum in a parade": "takes-effect-for-fact",
+       "the kind of line that an angry person makes": "takes-effect-for-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "A slanting line always means movement.",
+      "no": {
+       "Many viewers link a slanting line with movement.": "makes-a-law-of-a-habit",
+       "This slanting line looks to me as if it moved.": "makes-a-law-of-a-habit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rule: Slanting lines show something that falls or runs.",
+      "a": "the slanting sides of a tent",
+      "no": {
+       "a sled halfway down a hill": "makes-a-law-of-a-habit",
+       "a tree that is being cut down": "makes-a-law-of-a-habit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: Level lines belong to quiet pictures.",
+      "a": "the speed lines behind a racing car",
+      "no": {
+       "the edge of a still lake": "makes-a-law-of-a-habit",
+       "a cat asleep on a long shelf": "makes-a-law-of-a-habit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ana says: “This line is rough. It must be thick.”",
+      "a": "A thin line can be rough too.",
+      "no": {
+       "Rough lines are always thin.": "makes-a-law-of-a-habit",
+       "Rough tells how it feels to the viewer.": "takes-effect-for-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Leo says: “The picture has no drawn line to the door, so nothing leads the eye there.”",
+      "a": "An arm that points there can lead the eye.",
+      "no": {
+       "The door should have a thicker frame.": "one-property-for-another",
+       "A picture without lines is not finished.": "only-drawn-lines-count"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "The table edge, a book and a shelf end at one height.",
+      "no": {
+       "A red ball lies alone on a wide blue floor.": "only-drawn-lines-count",
+       "One thick line runs down the middle of the page.": "only-drawn-lines-count"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "the direction at every place",
+      "no": {
+       "the amount of ink that is used": "one-property-for-another",
+       "the number of ends": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "going over the same line again with a marker",
+      "no": {
+       "turning the sheet by a quarter": "one-property-for-another",
+       "rubbing out a short piece in the middle": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "turning the sheet by a quarter",
+      "no": {
+       "pressing harder with the same pencil": "one-property-for-another",
+       "wetting the line with a brush": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "Does the line have gaps?",
+      "no": {
+       "Is the line sad?": "takes-effect-for-fact",
+       "Is the line too quiet for this poem?": "takes-effect-for-fact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One says: “This curve is graceful.” The other says: “I find it weak.”",
+      "a": "Both tell what the curve does to them.",
+      "no": {
+       "One of them has not seen the curve.": "takes-effect-for-fact",
+       "Curves are graceful, so the first is right.": "makes-a-law-of-a-habit"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "moving the dots closer together",
+      "no": {
+       "making every dot a different color": "one-property-for-another",
+       "giving every dot more room": "only-drawn-lines-count"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "a finger that points, a row of lamps, five heads turned the same way",
+      "a": "They lead the eye without a drawn line.",
+      "no": {
+       "They are all broken lines of the same weight.": "one-property-for-another",
+       "They show that something is about to fall.": "takes-effect-for-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The line is upright, a finger wide, whole, with frayed sides.",
+      "a": "It has several gaps.",
+      "no": {
+       "It is thick.": "one-property-for-another",
+       "Its edge is not clean.": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The line slants down to the left. It is hair-thin, clean and made of dashes.",
+      "a": "Its border is crumbly.",
+      "no": {
+       "It is not level.": "one-property-for-another",
+       "It is broken.": "one-property-for-another"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "It could mean thick or daring.",
+      "no": {
+       "It is used only for letters.": "one-property-for-another",
+       "It says too much about the path.": "one-property-for-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-it-from-my-words",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "one that is level, then climbs, thick at the start and thin at the end"
+     },
+     {
+      "l": "one that is whole, bends twice and has a rough edge"
+     },
+     {
+      "l": "one in dashes that slants down and gets thicker"
+     }
+    ]
+   },
+   "materials": "two sheets | a pencil with a soft, blunt point",
+   "setup": "draw one line in secret, for example {l}",
+   "ask": "write a note of at most twenty words: path, weight, edge, continuity; no mood words, no names of things | give the note to a partner, who draws from it | alone: put both away, and draw from your note the next day | lay the two lines side by side: which property got lost? | mend the note, not the drawing",
+   "watch": [
+    {
+     "see": "path and weight match, the edge does not",
+     "means": "edge is the property that is most often forgotten",
+     "next": "add one word: clean, crumbly or soft"
+    },
+    {
+     "see": "the copy is much longer or shorter",
+     "means": "size was missing in the note",
+     "next": "add a measure: as long as my thumb"
+    },
+    {
+     "see": "the note says wild or calm",
+     "means": "that is an effect, and it can be drawn in many ways",
+     "next": "cross it out and say what the pencil does"
+    },
+    {
+     "see": "the note is right and the copy differs",
+     "means": "a word may have two meanings",
+     "next": "ask which word it was, and find a sharper one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "lead-the-eye-without-a-line",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "glances",
+      "x": "four simple heads that all look at one spot"
+     },
+     {
+      "w": "a row",
+      "x": "eight small things on one bent path"
+     },
+     {
+      "w": "edges that line up",
+      "x": "a table, a box and a window that end at one height"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "your means today: {w}, for example {x}",
+   "ask": "choose a spot on the sheet where the eye should end | draw the picture, but no line that leads there | show it to somebody for a moment and turn it over; ask: where did your eyes go? | nobody there? look away for an hour, look again and note your first stop | change one thing and test once more | write one sentence: what is there; and one: what it did to the viewer",
+   "watch": [
+    {
+     "see": "the viewer ends at the spot",
+     "means": "the implied line works for this person",
+     "next": "try a second viewer: do both end there?"
+    },
+    {
+     "see": "the viewer stops at the biggest or darkest thing",
+     "means": "size and contrast also pull the eye",
+     "next": "make that thing smaller, or move it onto the path"
+    },
+    {
+     "see": "the things in the row are read one by one",
+     "means": "the gaps may be too wide",
+     "next": "move them closer together"
+    },
+    {
+     "see": "both sentences tell a feeling",
+     "means": "the first one should be something that can be checked",
+     "next": "ask: could somebody measure it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "weight and continuity as games of tracing": "line-weight-direction-and-continuity",
+  "lines that close and make a shape": "line-shape-relationship-definition-containment",
+  "which mood a line really has": "not scored: people differ"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elements_of_art"
+ ],
+ "lines": {
+  "prop": "which property of the line does this sentence describe?",
+  "prop.p": "it tells where the line goes: level, steep, bent or straight",
+  "prop.w": "it tells how thick or thin the line is",
+  "prop.e": "it tells what the border of the mark is like: clean, rough or soft",
+  "prop.c": "it tells whether the line is whole or has gaps",
+  "line.i1": "which sentence only describes the line and says nothing about its effect?",
+  "line.i1.why": "anybody can check thin and two bends on the paper; the others tell what a viewer feels",
+  "line.i2": "which sentence tells what the line does to a viewer?",
+  "line.i2.why": "nervous is in the viewer; thickness and gaps are on the paper",
+  "line.i3": "where is an implied line in this picture?",
+  "line.i3.why": "the glances point the same way, and the viewer’s eye goes along; an outline of a coat is drawn, not implied",
+  "line.i4": "what makes a line here?",
+  "line.i4.why": "things in a row are read as a line, though nothing joins them",
+  "line.i5": "what has changed from the first line to the second?",
+  "line.i5.why": "level and thin are in both rows; whole has become dashes",
+  "line.i6": "what has changed from the first line to the second?",
+  "line.i6.why": "steep and thick stay; clean has become crumbly",
+  "line.i7": "two things have changed. which ones?",
+  "line.i7.why": "level became slanting, thin became thick; both are whole, and no edge is named",
+  "line.i8": "Omar wants a friend to draw his line without seeing it. which note helps most?",
+  "line.i8.why": "A copyist needs path, weight and gaps. “Lively” can be drawn in a hundred ways.",
+  "line.i9": "which sentence is too strong?",
+  "line.i9.why": "a roof slants and stands still; many and to me leave room for that, always does not",
+  "line.i10": "which example breaks the rule?",
+  "line.i10.why": "a tent slants and rests; the sled and the tree do move, so they fit the rule",
+  "line.i11": "which example breaks the rule?",
+  "line.i11.why": "speed lines are level and anything but quiet; one such case is enough to break the rule",
+  "line.i12": "what is wrong with Ana’s reason?",
+  "line.i12.why": "edge and weight are two properties: each can change alone",
+  "line.i13": "what is wrong with Leo’s reason?",
+  "line.i13.why": "glances, arms and rows make implied lines",
+  "line.i14": "in which picture do edges line up to make an implied line?",
+  "line.i14.why": "three edges at one height are read as one level line; the thick line is drawn, so it is not implied",
+  "line.i15": "a broken line and a whole line follow the same path. what do they share?",
+  "line.i15.why": "the path is the same; the gaps save ink and add ends",
+  "line.i16": "which change keeps the path and changes the weight?",
+  "line.i16.why": "the marker broadens the line where it was; turning changes the direction, rubbing out the continuity",
+  "line.i17": "which change keeps weight and edge, but not the direction?",
+  "line.i17.why": "a level line becomes upright, and its thickness and border stay as they are",
+  "line.i18": "which question can be settled by looking closely?",
+  "line.i18.why": "gaps can be seen and counted; sad and too quiet are judgments, and people may differ",
+  "line.i19": "two viewers disagree. which reply is fair?",
+  "line.i19.why": "graceful and weak are effects; both can agree that it is one thin curve",
+  "line.i20": "An artist wants a row of dots to be read as one line. What helps?",
+  "line.i20.why": "the smaller the gaps, the easier the eye joins the dots",
+  "line.i21": "what do these three have in common?",
+  "line.i21.why": "each of them makes an implied line",
+  "line.i22": "which note is wrong for this line?",
+  "line.i22.why": "whole means without gaps; a finger wide is thick, and frayed is not clean",
+  "line.i23": "which note is wrong for this line?",
+  "line.i23.why": "clean is the opposite of crumbly; it slants, and dashes have gaps",
+  "line.i24": "Mei writes “bold” beside a line. why is the word a poor note for a copyist?",
+  "line.i24.why": "one word with two meanings, one visible and one a feeling; thick would be clear"
+ }
+}

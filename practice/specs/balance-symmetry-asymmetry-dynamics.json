@@ -1,0 +1,937 @@
+{
+ "topic": "balance-symmetry-asymmetry-dynamics",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: what happens to a plan when you change it, and how far claims about its message reach",
+  "change": "a change on one side breaks a mirror; the same change on both twins keeps it",
+  "custom": "mirror fronts on courts and banks are a custom; a custom shows what people are used to, not what the plan does by itself",
+  "claims": "always needs only one counterexample to fall; often needs many cases or a survey",
+  "choose": "you choose a plan for a purpose and then ask viewers whether it works"
+ },
+ "can": {
+  "effect": {
+   "claim": "recognize",
+   "does": "says whether a change keeps, breaks or makes a mirror"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells how far a claim about a plan reaches"
+  },
+  "recast": {
+   "claim": "transfer",
+   "does": "lays out one message by three plans"
+  },
+  "jury": {
+   "claim": "produce",
+   "does": "asks viewers fairly what a plan says to them"
+  }
+ },
+ "errors": {
+  "looks-at-the-after-picture-only": {
+   "looks": "does not compare with the picture before",
+   "suggests": "may judge only one of the two",
+   "next": "test both pictures: was it a mirror before? is it one now?"
+  },
+  "thinks-every-change-breaks": {
+   "looks": "thinks that any change breaks a mirror",
+   "suggests": "may overlook that both twins changed",
+   "next": "find the second square that changed"
+  },
+  "misses-the-broken-pair": {
+   "looks": "does not see the pair that no longer matches",
+   "suggests": "may have checked only the changed side",
+   "next": "read each row from both ends"
+  },
+  "takes-custom-for-cause": {
+   "looks": "takes a custom for proof of an effect",
+   "suggests": "many examples feel like a reason",
+   "next": "ask: what else is common to these cases?"
+  },
+  "stretches-one-case": {
+   "looks": "makes a rule for all from one case",
+   "suggests": "one strong example is easy to remember",
+   "next": "put “always” in front and look for one case that breaks it"
+  },
+  "throws-everything-out": {
+   "looks": "says that nothing at all follows",
+   "suggests": "may think that no proof means no information",
+   "next": "say what the case does show, in small words"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-change-do",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "effect",
+    "groups": {
+     "k": "It was a mirror and still is",
+     "l": "It was a mirror and is broken now",
+     "g": "It was broken and is a mirror now"
+    },
+    "items": [
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nAfter:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\nBefore, D dark, L light: LLDLL, DDDDD, LDDDL. After: LDDDL, DDDDD, LDDDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nBefore, D dark, L light: DDDDD, LDLDL, DLDLD. After: DLDDD, LDLDL, DLDLD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\nAfter:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\nBefore, D dark, L light: LLDLD, DDDDD, DLDLD. After: LLDLL, DDDDD, DLDLD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nAfter:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: DLLLD, DLLLD, LLLLL. After: DLLLD, DLLLD, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: LDLDL, DLDLD, LDLDL. After: LDLDL, DLDLL, LDLDL",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nBefore, D dark, L light: LLDLL, LDDDL, LDDDD. After: LLDLL, LDDDL, DDDDD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: DLDLD, DDLDD, DDLDD. After: DLDLD, DDLDD, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nAfter:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nBefore, D dark, L light: DDLDD, LLDLL, DLDLD. After: DDLDD, DLDLL, DLDLD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛\nAfter:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nBefore, D dark, L light: LDLDL, LDLDL, DDLLD. After: LDLDL, LDLDL, DDLDD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: LDLDL, LDLDL, LDLDL. After: LDLDL, DDLDD, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\nBefore, D dark, L light: LLDLL, DLLLD, LDLDL. After: LLDLL, DLLLD, LDLDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nAfter:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nBefore, D dark, L light: LDLDL, LLDLD, LLDLL. After: LDLDL, DLDLD, LLDLL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: DDLDD, LDLDL, DDDDD. After: DDLDD, LDLDL, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\nBefore, D dark, L light: DLDLD, DLDLD, DLLLD. After: DLDLD, DLDLL, DLLLD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nAfter:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nBefore, D dark, L light: DLLLD, LDDDD, LLLLL. After: DLLLD, DDDDD, LLLLL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nAfter:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nBefore, D dark, L light: DDDDD, LDLDL, LLDLL. After: DDDDD, DDDDD, LLDLL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nBefore, D dark, L light: DLDLD, DDLDD, LLLLL. After: DLDLL, DDLDD, LLLLL",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nBefore, D dark, L light: DDDLD, LDLDL, DDDDD. After: DLDLD, LDLDL, DDDDD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nBefore, D dark, L light: LLLLL, LDLDL, DDDDD. After: LLLLL, LDLDL, LDDDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛\nBefore, D dark, L light: DLDLD, LDLDL, DDDDD. After: DLDLD, LDLDL, LDDDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nAfter:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nBefore, D dark, L light: LDDDL, LDLLL, DLDLD. After: LDDDL, LDLDL, DLDLD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nAfter:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\nBefore, D dark, L light: LDDDL, DLLLD, DLLLD. After: LDDDL, DLLLD, DDDDD",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\nAfter:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\nBefore, D dark, L light: LDDDL, DLDLD, DDDDD. After: LDDDL, DLDLD, DDDDL",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬜\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nBefore, D dark, L light: DLDLD, LDDDL, DLDLL. After: DLDLD, LDDDL, LLDLL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: DLLLD, DLDLD, LDLDL. After: DLLLD, LLDLL, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\nBefore, D dark, L light: DLLLD, DLLLD, LDLDL. After: DLLLD, DLLLD, LDLDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nAfter:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nBefore, D dark, L light: DDLDD, LDDLL, LDDDL. After: DDLDD, LLDLL, LDDDL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nAfter:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\nBefore, D dark, L light: DDDDD, LLDLL, LDDDL. After: DDDDD, LDDDL, LDDDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nAfter:\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\nBefore, D dark, L light: LDLDL, LDLDL, DLDLD. After: LDLDL, LDLDL, DLDDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Before:\n⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nAfter:\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nBefore, D dark, L light: DLLLL, DLDLD, LLLLL. After: DLLLD, DLDLD, LLLLL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\nAfter:\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\nBefore, D dark, L light: LLDLL, LDLDL, DLLLD. After: DLDLD, LDLDL, DLLLD",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nAfter:\n⬛ ⬛ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nBefore, D dark, L light: DDDDD, DDLDD, DLLLD. After: DDDLD, DDLDD, DLLLD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\nAfter:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: LLLLL, DLDLD, LDLDD. After: LLLLL, DLDLD, LDLDL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nAfter:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: DDLDD, DDDDD, LLLLL. After: DDLDD, DDDDD, LDLDL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Before:\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nAfter:\n⬜ ⬜ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nBefore, D dark, L light: LDDDL, LDDDL, DDLDD. After: LLDDL, LDDDL, DDLDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nAfter:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\nBefore, D dark, L light: LLLLL, DDDDL, LDLDL. After: LLLLL, LDDDL, LDLDL",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nAfter:\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nBefore, D dark, L light: LLDLL, LDDDL, LLDLL. After: LLDLL, LLDLL, LLDLL",
+      "g": "k",
+      "e": {
+       "l": "thinks-every-change-breaks",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Before:\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nAfter:\n⬜ ⬜ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nBefore, D dark, L light: LLLLL, LDLDL, DDLDD. After: LLLDL, LDLDL, DDLDD",
+      "g": "l",
+      "e": {
+       "k": "misses-the-broken-pair",
+       "g": "looks-at-the-after-picture-only"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Before:\n⬛ ⬛ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nAfter:\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nBefore, D dark, L light: DDLLD, DDLDD, DLLLD. After: DDLDD, DDLDD, DLLLD",
+      "g": "g",
+      "e": {
+       "k": "looks-at-the-after-picture-only",
+       "l": "looks-at-the-after-picture-only"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-does-it-reach",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Most courthouses in a city have a mirror front.",
+      "a": "Builders there have often chosen this plan",
+      "no": {
+       "A mirror front makes judges fair": "takes-custom-for-cause",
+       "Every court on earth has a mirror front": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "One visitor calls a round window “hypnotic”.",
+      "a": "It struck at least one person this way",
+      "no": {
+       "Round windows put people to sleep": "stretches-one-case",
+       "The word tells us nothing whatever": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A book says: “Asymmetrical posters always look modern.” You find an uneven poster from 1890 that all your friends call old.",
+      "a": "The word “always” is too strong",
+      "no": {
+       "Uneven posters always look old": "stretches-one-case",
+       "The book must be wrong in every line": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Forty people compared a mirror card and an uneven card; 31 called the mirror card more formal.",
+      "a": "Most of these 40 people saw it that way",
+      "no": {
+       "All people on earth see it so": "stretches-one-case",
+       "The other nine did not look carefully": "takes-custom-for-cause"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wedding cards in a shop: nearly all have the text in the middle.",
+      "a": "That is the custom in this shop",
+      "no": {
+       "Text in the middle makes a marriage last": "takes-custom-for-cause",
+       "Uneven cards are forbidden there": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The Taj Mahal is built as a mirror, but one of the two tomb blocks inside stands off the middle.",
+      "a": "A mirror plan can hold an exception",
+      "no": {
+       "The building has no mirror plan at all": "stretches-one-case",
+       "Its builders disliked mirrors": "takes-custom-for-cause"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A class made ten uneven pictures. All ten were called lively. All ten were also bright yellow.",
+      "a": "The color may be the reason",
+      "no": {
+       "Uneven pictures are always lively": "takes-custom-for-cause",
+       "Yellow can never look lively": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An old temple, a new bank and a toy shop all have mirror fronts.",
+      "a": "The plan does not tell the use",
+      "no": {
+       "All three must be sacred places": "stretches-one-case",
+       "All three were built by one person": "takes-custom-for-cause"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lena says: “I like uneven pictures more.”",
+      "a": "This is her taste",
+      "no": {
+       "Uneven pictures are better made": "stretches-one-case",
+       "She cannot judge pictures": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In a survey, students with much art training liked uneven patterns more than other students did, yet both groups rated mirror patterns higher.",
+      "a": "More training went with a smaller gap",
+      "no": {
+       "Training made them dislike mirrors": "stretches-one-case",
+       "Students cannot see mirrors": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A radial menu was slower to use than a list in one test with one program.",
+      "a": "In that program the list did better",
+      "no": {
+       "Circles are always slow": "stretches-one-case",
+       "Speed has nothing to do with layout": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two flags are mirrors, one is uneven. The uneven one is remembered best by your cousin.",
+      "a": "Your cousin remembered that one",
+      "no": {
+       "Uneven flags are remembered best": "stretches-one-case",
+       "Memory tests are useless": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The same photo was shown twice, once with the boat in the middle and once at the edge. Of 60 people, 44 called the second livelier.",
+      "a": "The place probably mattered",
+      "no": {
+       "Boats are lively by nature": "takes-custom-for-cause",
+       "The edge is lively for every photo": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A museum guide says a mask looks strict because it is a mirror.",
+      "a": "That is one possible reason",
+      "no": {
+       "It is proven, since the guide said it": "takes-custom-for-cause",
+       "Every mirror mask looks strict": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Every page of a magazine is uneven, and its sales are falling.",
+      "a": "Both are true at the same time",
+      "no": {
+       "Uneven pages drive buyers away": "takes-custom-for-cause",
+       "The pages should all be round": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Nine out of ten fire signs in a building have a mirror shape.",
+      "a": "One of them has another shape",
+      "no": {
+       "Mirror shapes stop fires": "takes-custom-for-cause",
+       "The tenth sign is useless": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A ceremony is held in a circle. Another ceremony of the same people is held in two facing rows.",
+      "a": "They use more than one plan",
+      "no": {
+       "They must prefer the circle": "stretches-one-case",
+       "The rows must be a mistake": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A poster was changed from a mirror to an uneven plan, and the title was made twice as big. More people came.",
+      "a": "Two changes were made at once",
+      "no": {
+       "The uneven plan brought the people": "takes-custom-for-cause",
+       "Posters never bring people": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ali turned a mirror picture upside down. Its left and right halves still matched.",
+      "a": "This holds for each such mirror",
+      "no": {
+       "It holds for his picture only": "throws-everything-out",
+       "So top and bottom match too": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Someone claims: “No round thing is ever uneven.” A round plate has a fish on one side.",
+      "a": "The plate breaks the claim",
+      "no": {
+       "The plate is not really round": "takes-custom-for-cause",
+       "So round things are always uneven": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A teacher picks out five calm mirror pictures and asks: “Are mirrors calm?”",
+      "a": "These five cannot settle it",
+      "no": {
+       "Five pictures settle the matter": "stretches-one-case",
+       "Mirrors are never calm": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A drawing of a storm is an exact mirror, and most viewers call it wild.",
+      "a": "A mirror picture can look wild",
+      "no": {
+       "Mirrors always look wild": "stretches-one-case",
+       "The viewers mixed up the words": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Gardens of one palace: beds in mirror plan near the house, winding paths farther off.",
+      "a": "Both plans were used there",
+      "no": {
+       "The gardener changed jobs": "takes-custom-for-cause",
+       "Winding paths are for the poor": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two studies disagree about whether people prefer uneven pages.",
+      "a": "The question is still open",
+      "no": {
+       "Both studies must be fakes": "throws-everything-out",
+       "The newer one is right": "takes-custom-for-cause"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sports club has a round badge with equal parts around a ball.",
+      "a": "The badge has a radial plan",
+      "no": {
+       "The club plays in a circle": "takes-custom-for-cause",
+       "Every club badge is radial": "stretches-one-case"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Of 20 masks in one case, 19 are mirrors. The case is labeled “Mirror masks and one odd one”.",
+      "a": "The case was put together so",
+      "no": {
+       "Nineteen in twenty masks are mirrors": "stretches-one-case",
+       "The odd one is a fake": "takes-custom-for-cause"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A shop sold more jars with a round label than with a square one. The round ones were also cheaper.",
+      "a": "The price may be the reason",
+      "no": {
+       "Round labels always sell better": "takes-custom-for-cause",
+       "The shape cannot matter at all": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three of four old gates in a village are mirrors. The fourth fell down, and nobody drew it.",
+      "a": "Nobody knows the plan of the fourth",
+      "no": {
+       "The fourth must have been a mirror as well": "stretches-one-case",
+       "The other three tell us nothing": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You liked a radial poster when you were tired, and disliked it the next morning.",
+      "a": "Your liking can change",
+      "no": {
+       "Radial posters suit the evening": "takes-custom-for-cause",
+       "Your opinion is worth nothing": "throws-everything-out"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A speaker says: “Some mirror pictures look restless.” You find one that looks restless to you.",
+      "a": "One case supports this claim",
+      "no": {
+       "All mirror pictures are restless": "stretches-one-case",
+       "One case can never support a claim": "throws-everything-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-message-three-plans",
+   "can": "recast",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“Lost: gray cat, white paws. Ring at number 12.”",
+      "u": "people who hurry past"
+     },
+     {
+      "m": "“Spring concert, Friday at six, the old mill.”",
+      "u": "neighbors of every age"
+     },
+     {
+      "m": "“Quiet, please. Somebody is asleep.”",
+      "u": "visitors at a door"
+     },
+     {
+      "m": "“Swap your books here every Monday.”",
+      "u": "people who wait for a bus"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, pencil",
+   "setup": "the message: {m} Who reads it: {u}.",
+   "ask": "write no picture words, only the text and one simple shape | sheet one: mirror plan, everything on the middle line or in pairs | sheet two: uneven plan, sides different, but steady in your judgment | sheet three: around a middle; what goes into the center? | which plan makes the text hard to read? say where | choose one for {u} and give a reason that has to do with them and not with your taste | without sight: say the three layouts aloud to a partner, or write them as three lists: top, middle, left, right",
+   "watch": [
+    {
+     "see": "the round plan cannot be read",
+     "means": "long text in a ring has to be turned",
+     "next": "put the text in the middle and the shapes around it"
+    },
+    {
+     "see": "the uneven sheet is just the mirror sheet moved over",
+     "means": "then nothing answers the text on the other side",
+     "next": "make one part larger and set a smaller one far from it"
+    },
+    {
+     "see": "the reason is “it looks better”",
+     "means": "that is your taste, and it may be a good one",
+     "next": "add: “For somebody who hurries, this helps because ...”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-without-pushing",
+   "can": "jury",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "calm",
+      "x": "lively"
+     },
+     {
+      "w": "official",
+      "x": "homemade"
+     },
+     {
+      "w": "old",
+      "x": "new"
+     }
+    ]
+   },
+   "materials": "two small layouts of the same message, one mirror, one uneven; paper, pencil",
+   "setup": "the word pair: {w} or {x}",
+   "ask": "write down your bet: which layout will more people call {w}? | ask at least five people you know, one at a time; alone: ask yourself today and again in two days | show both side by side; for every second person swap left and right | ask: “Which of the two is more {w}?” and not: “This one is more {w}, isn’t it?” | count, and write the result in one sentence that says how many people and which two layouts | then finish: this does not show that ...",
+   "watch": [
+    {
+     "see": "all agree with you at once",
+     "means": "they may have seen your bet in your face or your question",
+     "next": "hide the bet, and ask with the same words each time"
+    },
+    {
+     "see": "three say one and two say the other",
+     "means": "with five people that is close to a tie",
+     "next": "write “no clear result”, that is a result too"
+    },
+    {
+     "see": "your sentence says “people think”",
+     "means": "you asked five",
+     "next": "write “four of the five people I asked”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming the plans": "balance-symmetrical-asymmetrical-radial",
+  "checking against judging": "symmetry-asymmetry-and-radial-balance",
+  "weight of single parts": "visual-weight-distribution-and-balance",
+  "which layout is better": "taste and purpose; card only",
+  "merge": "its Explainer repeats balance-symmetrical-asymmetrical-radial; with the claims part moved there, this page could go"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5937629/fullTextXML",
+  "https://en.wikipedia.org/wiki/Taj_Mahal"
+ ],
+ "lines": {
+  "effect": "Compare before and after. What happened to the left-right mirror?",
+  "effect.k": "Both twins changed in the same way.",
+  "effect.l": "Only one twin changed.",
+  "effect.g": "The change made the pair equal.",
+  "effect.w1": "In the first row squares 2 and 4 changed together. They are twins, so they still match.",
+  "effect.w2": "In the first row only one of the twins, squares 2 and 4, changed. Now they differ.",
+  "effect.w3": "Before, squares 1 and 5 of the first row differed. The change made them equal.",
+  "effect.w4": "In the third row squares 2 and 4 changed together. They are twins, so they still match.",
+  "effect.w5": "In the second row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w6": "Before, squares 1 and 5 of the third row differed. The change made them equal.",
+  "effect.w7": "In the third row squares 1 and 5 changed together. They are twins, so they still match.",
+  "effect.w8": "In the second row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w9": "Before, squares 2 and 4 of the third row differed. The change made them equal.",
+  "effect.w10": "In the second row squares 1 and 5 changed together. They are twins, so they still match.",
+  "effect.w11": "In the third row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w12": "Before, squares 1 and 5 of the second row differed. The change made them equal.",
+  "effect.w13": "In the third row squares 1 and 5 changed together. The middle square changed as well. The pair are twins, so they still match.",
+  "effect.w14": "In the second row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w15": "Before, squares 1 and 5 of the second row differed. The change made them equal.",
+  "effect.w16": "In the second row squares 1 and 5 changed together. The middle square changed as well. The pair are twins, so they still match.",
+  "effect.w17": "In the first row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w18": "Before, squares 2 and 4 of the first row differed. The change made them equal.",
+  "effect.w19": "In the third row squares 1 and 5 changed together. They are twins, so they still match.",
+  "effect.w20": "In the third row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w21": "Before, squares 2 and 4 of the second row differed. The change made them equal.",
+  "effect.w22": "In the third row squares 2 and 4 changed together. The middle square changed as well. The pair are twins, so they still match.",
+  "effect.w23": "In the third row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w24": "Before, squares 1 and 5 of the third row differed. The change made them equal.",
+  "effect.w25": "In the second row squares 1 and 5 changed together. They are twins, so they still match.",
+  "effect.w26": "In the third row only one of the twins, squares 1 and 5, changed. Now they differ.",
+  "effect.w27": "Before, squares 2 and 4 of the second row differed. The change made them equal.",
+  "effect.w28": "In the second row squares 2 and 4 changed together. They are twins, so they still match.",
+  "effect.w29": "In the third row only one of the twins, squares 2 and 4, changed. Now they differ.",
+  "effect.w30": "Before, squares 1 and 5 of the first row differed. The change made them equal.",
+  "effect.w31": "In the first row squares 1 and 5 changed together. They are twins, so they still match.",
+  "effect.w32": "In the first row only one of the twins, squares 2 and 4, changed. Now they differ.",
+  "effect.w33": "Before, squares 1 and 5 of the third row differed. The change made them equal.",
+  "effect.w34": "In the third row squares 2 and 4 changed together. They are twins, so they still match.",
+  "effect.w35": "In the first row only one of the twins, squares 2 and 4, changed. Now they differ.",
+  "effect.w36": "Before, squares 1 and 5 of the second row differed. The change made them equal.",
+  "effect.w37": "In the second row squares 2 and 4 changed together. They are twins, so they still match.",
+  "effect.w38": "In the first row only one of the twins, squares 2 and 4, changed. Now they differ.",
+  "effect.w39": "Before, squares 2 and 4 of the first row differed. The change made them equal.",
+  "claim.i1": "What can you safely say after this?",
+  "claim.i1.why": "You learn about a habit of builders. Nothing was found out about the judges or about other cities.",
+  "claim.i2": "What can you safely say after this?",
+  "claim.i2.why": "One voice is one case: real, but small.",
+  "claim.i3": "What can you safely say after this?",
+  "claim.i3.why": "One counterexample breaks “always”. It does not prove the opposite.",
+  "claim.i4": "What can you safely say after this?",
+  "claim.i4.why": "The survey speaks for these forty and these two cards.",
+  "claim.i5": "What can you safely say after this?",
+  "claim.i5.why": "Common in a shop means customary. It says nothing about marriages or bans.",
+  "claim.i6": "What can you safely say after this?",
+  "claim.i6.why": "The block of Shah Jahan was set beside the one in the middle. The rest of the plan still mirrors.",
+  "claim.i7": "What can you safely say after this?",
+  "claim.i7.why": "Two things were the same in all ten. You cannot tell which one did it.",
+  "claim.i8": "What can you safely say after this?",
+  "claim.i8.why": "Three very different uses share the plan, so it cannot point to one of them.",
+  "claim.i9": "What can you safely say after this?",
+  "claim.i9.why": "A liking can be true for her without being a rule.",
+  "claim.i10": "What can you safely say after this?",
+  "claim.i10.why": "The gap was smaller, but it still pointed the same way in both groups.",
+  "claim.i11": "What can you safely say after this?",
+  "claim.i11.why": "One test speaks for that program and those users.",
+  "claim.i12": "What can you safely say after this?",
+  "claim.i12.why": "One person and three flags are too few for a rule.",
+  "claim.i13": "What can you safely say after this?",
+  "claim.i13.why": "Only the place differed, so it is a likely reason, for this photo.",
+  "claim.i14": "What can you safely say after this?",
+  "claim.i14.why": "It may be so. The eyes or the mouth of the mask could be the reason too.",
+  "claim.i15": "What can you safely say after this?",
+  "claim.i15.why": "Two things happen together. Price, topics or phones may be the cause.",
+  "claim.i16": "What can you safely say after this?",
+  "claim.i16.why": "The numbers speak about shapes, not about what the signs do.",
+  "claim.i17": "What can you safely say after this?",
+  "claim.i17.why": "Both plans have their place. Which one matters more, only the people can tell.",
+  "claim.i18": "What can you safely say after this?",
+  "claim.i18.why": "The bigger title could be the reason just as well.",
+  "claim.i19": "What can you safely say after this?",
+  "claim.i19.why": "Turning moves twins together: they stay at the same height and distance. Top and bottom need not match.",
+  "claim.i20": "What can you safely say after this?",
+  "claim.i20.why": "“No ... ever” falls with one case. The opposite does not follow.",
+  "claim.i21": "What can you safely say after this?",
+  "claim.i21.why": "Examples that were chosen to fit cannot test a rule. Look for a wild mirror picture.",
+  "claim.i22": "What can you safely say after this?",
+  "claim.i22.why": "It is a counterexample to “mirrors look calm”, and no more.",
+  "claim.i23": "What can you safely say after this?",
+  "claim.i23.why": "You see where each plan was used. The reason needs another source, such as a letter.",
+  "claim.i24": "What can you safely say after this?",
+  "claim.i24.why": "They may have asked other people or shown other pages. Look at how each was done.",
+  "claim.i25": "What can you safely say after this?",
+  "claim.i25.why": "The plan can be seen. The rest is guessed.",
+  "claim.i26": "What can you safely say after this?",
+  "claim.i26.why": "Somebody chose these twenty. They do not show how common mirrors are elsewhere.",
+  "claim.i27": "What can you safely say after this?",
+  "claim.i27.why": "Shape and price differed together. The count cannot tell them apart.",
+  "claim.i28": "What can you safely say after this?",
+  "claim.i28.why": "The others make a guess possible, but a guess is not a finding.",
+  "claim.i29": "What can you safely say after this?",
+  "claim.i29.why": "Same poster, same person, two answers. What made the change is open.",
+  "claim.i30": "What can you safely say after this?",
+  "claim.i30.why": "“Some” asks only for cases, and you have one. “All” would ask for far more."
+ }
+}

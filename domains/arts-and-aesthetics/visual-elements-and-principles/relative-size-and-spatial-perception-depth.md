@@ -29,59 +29,80 @@ status: validated
 # Relative Size and Spatial Depth: Scale as Spatial Indicator
 
 ## Core Idea
-Objects appear smaller as they recede into space—this principle of relative size is fundamental to creating spatial depth in two-dimensional media. Linear perspective is built on this principle. In composition, managing relative sizes of elements creates convincing spatial recession without relying on perspective lines. This is especially important in abstract and non-representational work.
+Things look smaller when they are farther away. The rule is simple: twice as far looks half as tall, and three times as far a third. But a small picture alone does not tell you the distance. A small thing nearby gives the same picture. You need to know the real size, or see something beside it that you know.
 
 ## How It's Best Learned
-Create a composition where spatial depth is suggested primarily through relative size differences, with minimal or no perspective lines.
+1. Stretch out your arm with a ruler. Keep the ruler away from your eye and never point it at your face. Shut one eye and measure how tall a door looks.
+2. Walk only where the floor is free. Go twice as far away and measure again. You should get about half.
+3. Write a table with the distance, the size and both multiplied. The product stays about the same.
+4. Draw equal posts at 10, 20, 30 and 40 feet. Make them 12, 6, 4 and 3 centimeters tall.
+5. Add a person beside one post. Now anybody can judge how tall the posts are.
+
+If you are stuck, say how many times as far the thing is. Then divide the size by that number.
 
 ## Common Misconceptions
-Assuming perspective lines are necessary for spatial depth; believing size alone can't convey deep space.
+- “Each step takes away the same amount.” For equal steps, 12, 9, 6, 3 is wrong, and 12, 6, 4, 3 is right.
+- “Small in the picture means far away.” It may be a toy nearby.
+- “The far thing gets smaller.” It only looks smaller.
+- “You need converging lines to show distance.” Two equal things in two sizes can do it too.
 
 ## Questions
 
 ```yaml
-- question: "An abstract painter creates a composition with no recognizable objects, no horizon line, and no perspective lines. She places a large red circle and a small red circle on the canvas. Viewers consistently report that the small circle feels 'farther away.' What explains this perception?"
+- question: "A photo shows two cars, one half as tall as the other. What do you know for sure?"
   type: multiple-choice
   options:
-    - "The small circle is physically farther from the nearest edge of the canvas, so it reads as more distant"
-    - "The brain automatically interprets size differences as spatial distance — this inference is triggered even without any representational content or perspective structure"
-    - "Red objects always appear to recede into space because of their warm color temperature"
-    - "Without a horizon line or recognizable objects, viewers must guess randomly, so their reports of depth are not reliable"
-  answer: 1
-  explanation: "Relative size triggers spatial inference automatically and pre-consciously — it doesn't require recognizable objects or a perspective framework. The brain uses size differences as a depth cue by default, because in the physical world, farther-away objects project smaller images on the retina. This is why relative size works in abstract art: the viewer can't help perceiving depth even when they know the composition is non-representational. This is the key insight — spatial depth perception doesn't require pictorial realism."
+    - "The far one is twice as far away."
+    - "One of the two is a toy."
+    - "The larger one stands in front."
+    - "The sizes of their pictures."
+  answer: 3
+  explanation: "Equal cars at two distances and a big and a small car side by side can give the same photo."
 
-- question: "An artist wants to show two identical houses at different distances, using the most fundamental depth cue available, without drawing perspective lines or adding atmospheric effects. What is the most direct approach?"
+- question: "A lamp is 10 feet away and 12 cm tall in a drawing. How tall is an equal lamp 30 feet away?"
   type: multiple-choice
   options:
-    - "Drawing the far house with cooler, bluer colors to suggest atmospheric perspective"
-    - "Making the far house smaller than the near house — relative size alone creates immediate, convincing spatial recession"
-    - "Placing the far house at the top of the picture plane and the near house at the bottom"
-    - "Drawing the near house with more detailed textures and sharper edges"
-  answer: 1
-  explanation: "Relative size is described as 'the most fundamental' depth cue because it is the principle underlying linear perspective itself. Perspective lines converge because objects get smaller with distance — perspective is just a systematic application of the relative-size principle. Making the far house smaller is sufficient on its own; the viewer's brain automatically perceives size difference as spatial distance. The other options are also valid depth cues (atmospheric perspective, vertical placement, detail gradient), but relative size is the most fundamental and requires no additional tools."
+    - "4 cm"
+    - "6 cm"
+    - "9 cm"
+    - "36 cm"
+  answer: 0
+  explanation: "Three times as far, so a third of 12; it is not a step down of the same size each time."
 
-- question: "Linear perspective is the only reliable method for creating convincing spatial depth in two-dimensional artwork."
+- question: "Equal posts at 10, 20 and 30 feet are drawn 12, 8 and 4 cm tall."
   type: true-false
   answer: false
-  explanation: "Relative size alone creates spatial depth without perspective lines, as does overlapping, atmospheric perspective (value and color shifts with distance), vertical placement (higher on the picture plane often reads as farther away), and detail gradient (more detail appears closer). In abstract and non-representational work, where there is no horizon and no recognizable subject, artists regularly use relative size and overlapping to create spatial hierarchy without any perspective structure. Linear perspective is one powerful tool among many, not the only path to spatial depth."
+  explanation: "The right sizes are 12, 6 and 4: half at twice the distance, a third at three times."
 
-- question: "Relative size affects both how deep a composition feels (spatial recession) and how important each element feels (visual hierarchy) — larger elements read as both closer and more dominant."
+- question: "A small thing nearby can look as tall as a big thing far away."
   type: true-false
   answer: true
-  explanation: "This dual function — spatial and hierarchical — is what makes relative size such a powerful compositional tool. A large figure in the foreground reads as close (spatial) and as the focal point (hierarchical). A small figure in the background reads as distant (spatial) and as secondary or subordinate (hierarchical). These two effects reinforce each other: what is visually dominant also appears to occupy near space, while secondary elements appear to recede. This is why managing size relationships is fundamental to controlling both the space of a composition and its communicative intent."
+  explanation: "A 1-foot jug at 2 feet and a 15-foot tree at 30 feet both give one half."
 
-- question: "Explain why relative size can communicate spatial depth even in a fully abstract painting with no recognizable objects and no perspective lines. What does this tell us about how the brain processes spatial cues?"
+- question: "A photo shows a very small elephant beside a tree. Give two explanations, and say what you would look for to decide."
   type: short-answer
-  answer: "Relative size triggers spatial inference automatically because our brains are trained by years of visual experience in the physical world: objects farther away project smaller images on the retina, so the brain learned to reverse this — interpreting 'smaller image' as 'farther away.' This inference is not a learned artistic convention; it is a built-in perceptual shortcut. It operates pre-consciously and does not require any recognizable subject matter to activate. An abstract painter needs only to place one shape larger than another, and the perceptual system will interpret them as occupying different depths — regardless of any intellectual knowledge that the canvas is flat."
-  explanation: "The broader lesson is that many spatial depth cues bypass conscious reasoning and tap directly into perceptual processing. Artists exploit these automatic inferences to shape viewer experience. The power of relative size in abstraction proves that spatial depth is a perceptual phenomenon, not just a pictorial convention. It exists in the brain's processing, not in the canvas — which is why it works with circles just as well as with houses or trees."
+  answer: "It stands far behind the tree, or it is a small elephant or a toy; look at its feet: where on the ground do they stand? does the tree cover a part of it? is there something of known size beside it?"
+  explanation: "Size alone has two readings; a second clue decides."
 ```
 
 ## Explainer
 
-From your study of depth and spatial illusion, you know that artists use multiple cues to create the perception of three-dimensional space on a flat surface. From atmospheric perspective, you know that distant objects appear lighter, bluer, and less detailed. **Relative size** is another of these depth cues — and it may be the most fundamental one, because it is the principle that underlies linear perspective itself.
+Hold your hand before your eye, and it can cover a whole house. Your hand is not large. It is near.
 
-The rule is deceptively simple: **objects that are farther away appear smaller**. Your brain uses this relationship constantly and automatically. When you see two people and one appears half the height of the other, you don't conclude that one person is actually half-sized — you perceive them as being at different distances. Artists exploit this automatic inference. By drawing two identical trees at different sizes and placing the smaller one higher on the picture plane, you create an immediate, convincing sense of spatial recession without drawing a single perspective line. The viewer's brain does the spatial math involuntarily.
+The rule is simple. Twice as far looks half as tall, and three times as far looks a third as tall. Picture lines from your eye to the top and the bottom of a thing. They make a triangle. Near and far things make triangles of the same shape, and that is why the rule works.
 
-This principle becomes especially powerful when combined with other depth cues you already know. A smaller object that is also lighter in value, cooler in color temperature, and less detailed (atmospheric perspective) reads as convincingly distant. But the key insight is that **relative size can work entirely on its own**. In abstract and non-representational work, where there are no recognizable objects and no horizon line, a large shape next to a small shape still creates a spatial relationship. The large shape feels closer; the small shape feels farther away. This is why relative size is indispensable for artists working outside of strict representational perspective.
+**A worked example.** Equal posts stand at 10, 20, 30 and 40 feet. You draw the first one 12 cm tall.
 
-The compositional implications extend beyond just depth. Relative size also controls **visual weight and hierarchy**. A large element dominates the composition and commands attention; a small element feels subordinate and secondary. By manipulating size relationships, you simultaneously control spatial depth and visual importance. A single large figure in the foreground with small figures receding into the background establishes both a clear sense of space and an unambiguous focal point. Understanding relative size as a deliberate compositional tool — not just a byproduct of perspective drawing — gives you control over spatial illusion in any visual context, from realistic landscapes to pure geometric abstraction.
+1. The second is 2 times as far, so it is 6 cm.
+2. The third is 3 times as far, so it is 4 cm.
+3. The fourth is 4 times as far, so it is 3 cm.
+
+Check the work: 10 times 12, 20 times 6, 30 times 4 and 40 times 3 all give 120. The drops are 6, 2 and 1, so they get smaller. A common error is 12, 9, 6, 3, which takes away the same amount each time.
+
+The thing itself does not shrink. A far post is as tall as ever. It only looks shorter from where you stand.
+
+**Two readings.** A small car in a photo may be a real car far away, or a toy nearby. A person or a door beside it can decide. So can overlap, or the place where its wheels meet the ground.
+
+Two plain circles, one large and one small, are harder. Many viewers see the large one as nearer. Others see a large circle and a small one. Both readings fit.
+
+Film makers can use this. A model at a tenth of the size, placed at a tenth of the distance, fills the same part of the picture. So a small model near the camera can stand for a large thing.

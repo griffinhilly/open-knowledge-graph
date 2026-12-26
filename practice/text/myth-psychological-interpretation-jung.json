@@ -1,0 +1,163 @@
+{
+ "title": "Jung and myths",
+ "intro": "You are learning a theory about myths, Carl Gustav Jung’s, and what speaks against it. You will use it on stories, never on people.",
+ "errors": {
+  "picks-idea-s": {
+   "means": "The figure may not show anything that the hero denies.",
+   "next": "Look for somebody who says “not me”."
+  },
+  "picks-idea-p": {
+   "means": "The reading may not be about what others get to see.",
+   "next": "Look for a mask, a role or a uniform."
+  },
+  "picks-idea-c": {
+   "means": "The reader may not be speaking of all people.",
+   "next": "Look for “everywhere” or “born with”."
+  },
+  "picks-idea-g": {
+   "means": "Nothing may be joined or accepted here.",
+   "next": "Look at the end of the road."
+  },
+  "picks-layer-j": {
+   "means": "You may be able to read this on the page, or it may doubt the theory.",
+   "next": "Look for “unconscious”, “inborn” or “in all of us”."
+  },
+  "picks-layer-o": {
+   "means": "The sentence may not doubt anything.",
+   "next": "Look for another explanation or a missing test."
+  },
+  "picks-layer-t": {
+   "means": "You may need a theory to see this.",
+   "next": "Ask whether you could underline it on the page."
+  }
+ },
+ "tasks": {
+  "which-idea": {
+   "title": "Which idea?",
+   "about": "This checks that you can tell which of Jung’s ideas a reading uses."
+  },
+  "claim-objection-or-text": {
+   "title": "Claim, objection or text?",
+   "about": "This checks that you can keep Jung’s claims, objections and the story apart."
+  },
+  "two-readings": {
+   "title": "Two readings",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up tale:\n{s}",
+   "say": "Read it with this idea of Jung’s: {i}. Write 60 words that begin with “A Jungian reader might say”. Then write 60 words about what is told, without any theory. Answer this: “{q}” Underline in both texts what stands in the tale. Which reading shows you more, and what does it overlook?",
+   "watch": [
+    {
+     "see": "If your first text says “the wolf is”:",
+     "means": "That sounds like a fact.",
+     "next": "Write “could be read as”."
+    },
+    {
+     "see": "If your second text is only the plot again:",
+     "means": "A reading says why something matters.",
+     "next": "Ask why the coat, the dog or the table is there."
+    },
+    {
+     "see": "If you are thinking about a real person:",
+     "means": "A reading of a tale says nothing about people you know.",
+     "next": "Stay with the figure in the tale."
+    }
+   ]
+  },
+  "could-it-be-wrong": {
+   "title": "Could it be wrong?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A reading:\n{r}",
+   "say": "What does it claim? Write it in your own words. Think about these cases: {t} What would have to be found for the claim to be wrong? If nothing could show it wrong, write what that means. Then write a smaller claim that could be tested. For what is Jung’s way of asking still useful?",
+   "watch": [
+    {
+     "see": "If you write “it is nonsense”:",
+     "means": "That is a verdict and not yet a test.",
+     "next": "Write what you would look for."
+    },
+    {
+     "see": "If your smaller claim is still about everybody:",
+     "means": "Then nobody can check it.",
+     "next": "Name one tale and one group of readers."
+    },
+    {
+     "see": "If you find Jung’s idea beautiful:",
+     "means": "It may be both beautiful and untested.",
+     "next": "Write down both."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "idea": "A reader explains a story in Jung’s way. Which idea is used?",
+  "idea.s": "A side of oneself that one does not want to see.",
+  "idea.p": "The face shown to others.",
+  "idea.c": "Pictures that all people are said to share.",
+  "idea.g": "The parts of a person come together.",
+  "idea.w1": "The wolf carries what the boy denies.",
+  "idea.w2": "She fights her own wish in him.",
+  "idea.w3": "The twin is the hidden side.",
+  "idea.w4": "The enemy is a part of himself.",
+  "idea.w5": "The roar is what he does not admit.",
+  "idea.w6": "The witch shows what is denied.",
+  "idea.w7": "What he mocks is his own fear.",
+  "idea.w8": "An unseen side becomes a monster.",
+  "idea.w9": "He mistakes the robe for himself.",
+  "idea.w10": "The smile is a role.",
+  "idea.w11": "The role no longer comes off.",
+  "idea.w12": "The role covers the person.",
+  "idea.w13": "The dress is a face for others.",
+  "idea.w14": "One role has swallowed the rest.",
+  "idea.w15": "He cannot put his office down.",
+  "idea.w16": "The polite words are her outer face.",
+  "idea.w17": "A picture without a teacher.",
+  "idea.w18": "One shared layer explains it.",
+  "idea.w19": "Not personal but shared.",
+  "idea.w20": "The pattern comes before the story.",
+  "idea.w21": "The source is said to be inside all.",
+  "idea.w22": "Pictures compared with something inborn.",
+  "idea.w23": "The shared layer is the author.",
+  "idea.w24": "Claimed for all people.",
+  "idea.w25": "The parts sit together.",
+  "idea.w26": "What was split off is accepted.",
+  "idea.w27": "Two sides are joined.",
+  "idea.w28": "Both sides are his now.",
+  "idea.w29": "The aim is the whole self.",
+  "idea.w30": "Opposites come together.",
+  "idea.w31": "The sides must work together.",
+  "idea.w32": "Nothing of her is left out.",
+  "layer": "What kind of sentence is this?",
+  "layer.j": "It goes from the story to a hidden layer in people.",
+  "layer.o": "It says why the theory may not hold.",
+  "layer.t": "It can be read there without any theory.",
+  "layer.w1": "Nobody can read this in a myth.",
+  "layer.w2": "This is the heart of the theory.",
+  "layer.w3": "The story shows a monster; the rest is theory.",
+  "layer.w4": "A claim about the mind.",
+  "layer.w5": "“Is” sets a theory on a forest.",
+  "layer.w6": "Said of people, not of a tale.",
+  "layer.w7": "The way is read as growth of the self.",
+  "layer.w8": "A common source is assumed.",
+  "layer.w9": "The figure is explained by the soul.",
+  "layer.w10": "A rule about people.",
+  "layer.w11": "What cannot fail cannot be tested.",
+  "layer.w12": "Contact would explain the likeness, too.",
+  "layer.w13": "A shared life is enough.",
+  "layer.w14": "The match comes from the word.",
+  "layer.w15": "The cases may have been picked.",
+  "layer.w16": "Their own reading is passed over.",
+  "layer.w17": "Then nothing was inborn.",
+  "layer.w18": "There is no way to decide.",
+  "layer.w19": "The pattern is less fixed than claimed.",
+  "layer.w20": "A feeling is no evidence.",
+  "layer.w21": "It stands there word for word.",
+  "layer.w22": "You can count it.",
+  "layer.w23": "You can check the names.",
+  "layer.w24": "The coat is described.",
+  "layer.w25": "Look through the pages that follow.",
+  "layer.w26": "Each time he speaks it is dark.",
+  "layer.w27": "Both are told.",
+  "layer.w28": "The order can be seen.",
+  "layer.w29": "The word can be underlined.",
+  "layer.w30": "The first and last page show it."
+ }
+}

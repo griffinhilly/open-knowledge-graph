@@ -23,8 +23,8 @@
    "next": "Ask yourself: what does the thermometer say?"
   },
   "misreads-the-spot": {
-   "means": "You may trust any number.",
-   "next": "Ask yourself: where did the tip sit?"
+   "means": "You may trust any sign or number, also one taken in the wrong way.",
+   "next": "Ask yourself: where did the tip sit, or was nothing measured?"
   },
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",

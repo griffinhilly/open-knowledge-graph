@@ -1,0 +1,149 @@
+{
+ "title": "How lines make shapes",
+ "intro": "You are learning what gives a shape its boundary, and how to tell inside from outside.",
+ "errors": {
+  "takes-the-gap-for-a-wall": {
+   "means": "You may see the finished shape and overlook the gap.",
+   "next": "Put a fingertip inside. Can it walk out without crossing the line?"
+  },
+  "thinks-only-lines-make-shapes": {
+   "means": "You may think that each shape needs an outline.",
+   "next": "Look at a shadow. Where does it end, and who drew that?"
+  },
+  "guesses-the-inside": {
+   "means": "You may be going by the look of the figure.",
+   "next": "Go straight out and count each crossing."
+  },
+  "mixes-look-and-kind": {
+   "means": "You may be mixing the look of the border with the shape.",
+   "next": "Trace both on thin paper and lay one over the other."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  }
+ },
+ "tasks": {
+  "is-there-an-inside": {
+   "title": "Is there an inside?",
+   "about": "This checks that you can tell a closed line, an open line and an edge without a line apart."
+  },
+  "what-the-boundary-does": {
+   "title": "What the boundary does",
+   "about": "This checks that you can reason about gaps, crossings, shared edges and shapes without lines."
+  },
+  "five-ways-to-an-edge": {
+   "title": "Five kinds of edge",
+   "materials": "paper, a soft pencil, a ruler, and a mug to trace if you like",
+   "setup": "Your shape: {s}. Draw it very lightly five times, or trace it.",
+   "say": "Make each copy different:\n1. a whole thin line\n2. a whole thick line\n3. dashes\n4. no outline, shade only the inside, right up to the edge\n5. no outline, shade only the outside\nRub out the light lines. Test with a fingertip: from which of the five could an ant walk out without crossing a mark?\nAsk somebody, or yourself tomorrow, which looks heaviest. That is an effect, and people may differ.",
+   "watch": [
+    {
+     "see": "If a dark outline is still there in number four or five:",
+     "means": "The habit of drawing lines is strong.",
+     "next": "Let your strokes end at the edge, and rub out the line."
+    },
+    {
+     "see": "If number five seems to have no shape:",
+     "means": "The shape is the part that stayed white.",
+     "next": "Half shut your eyes and see what is left inside the gray."
+    },
+    {
+     "see": "If your ant leaves the dashed one:",
+     "means": "You are right: strictly it is open, though the eye closes it.",
+     "next": "Make the gaps smaller until the ant is stuck."
+    },
+    {
+     "see": "If your five shapes differ in size:",
+     "means": "The border is then not the only change.",
+     "next": "Trace all five from one cutout or mug."
+    }
+   ]
+  },
+  "inside-or-outside": {
+   "title": "Inside or outside?",
+   "materials": "paper, pencil and ruler",
+   "setup": "Draw one closed line that winds a lot, with {n}, and never crosses itself. Put a dot P deep in the tangle.",
+   "say": "First bet: inside or outside?\nLay the ruler from P straight out to the edge of the sheet and count the crossings. Odd means inside, even means outside.\nDo it again in two other directions. Do all three agree on odd or even?\nShade the whole inside to check.\nExplain in two sentences why every direction must agree.\nLast, open a small gap in the line. What does the question mean now?",
+   "watch": [
+    {
+     "see": "If one direction gives odd and another gives even:",
+     "means": "A crossing was missed, or the ruler only touches a bend.",
+     "next": "Turn the ruler a little and count again."
+    },
+    {
+     "see": "If you bet by how deep P seemed to lie:",
+     "means": "The look of a tangle fools most people.",
+     "next": "Trust the count, then shade to see it."
+    },
+    {
+     "see": "If you cannot say why the count works:",
+     "means": "Far out near the edge of the sheet, you are surely outside.",
+     "next": "Start there, walk back and say that each crossing changes sides."
+    },
+    {
+     "see": "If you say that P is still inside after you open a gap:",
+     "means": "Your eye is closing the gap.",
+     "next": "Let a pencil walk from P through the gap to the edge."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "close": "What makes the border of the shape here? Tap one. Then tap the check mark.",
+  "close.c": "The line comes back to its start, so nothing gets out without crossing it.",
+  "close.o": "The line does not close: there is a way out.",
+  "close.n": "No line is drawn; the edge is where one color, light or thing ends.",
+  "close.w1": "The three lines leave no gap around the triangle, so nothing gets out of it without crossing one.",
+  "close.w2": "Between the dashes there is bare paper, so there are ways out; the eye closes the ring, the line does not.",
+  "close.w3": "Nobody drew a line: the stain ends where the wood was dry.",
+  "edge.i1": "One circle is drawn with a thin pen line, one with thick crumbly charcoal. Both are 3 inches across. What is the same? Tap one. Then tap the check mark.",
+  "edge.i1.why": "The border differs in weight and edge; both are circles 3 inches across.",
+  "edge.i2": "What does the slanting line cut the square into? Tap one. Then tap the check mark.",
+  "edge.i2.why": "The slanting line cuts the square once; it is an edge of both parts.",
+  "edge.i3": "One line is the border between two countries on a map. To which country does the line belong? Tap one. Then tap the check mark.",
+  "edge.i3.why": "A shared edge bounds the shape on its left and the shape on its right.",
+  "edge.i4": "Water is poured into flat trays with walls like these outlines. Which tray keeps it? Tap one. Then tap the check mark.",
+  "edge.i4.why": "Only a closed wall holds water; C and S have a way out.",
+  "edge.i5": "Which of these letters has a closed part, whatever the plain style of print? Tap one. Then tap the check mark.",
+  "edge.i5.why": "The bow and the post of D meet at both ends; L and V are open.",
+  "edge.i6": "Kofi says: “This cutout leaf has no outline, so it is not a shape.” What is the best reply? Tap one. Then tap the check mark.",
+  "edge.i6.why": "A boundary is enough, and a change of color is a boundary.",
+  "edge.i7": "An artist rubs out a small piece of a circle. What has changed for certain? Tap one. Then tap the check mark.",
+  "edge.i7.why": "The gap opens the line; most people still see a circle, because the eye fills in small gaps.",
+  "edge.i8": "In a paint program you pour red into an outline and the whole page turns red. What is the likely cause? Tap one. Then tap the check mark.",
+  "edge.i8.why": "The color runs out through a gap; a thin closed line would hold it.",
+  "edge.i9": "What is needed so that the paint stays in? Tap one. Then tap the check mark.",
+  "edge.i9.why": "Closed is what counts; thickness and form do not matter.",
+  "edge.i10": "Which case breaks the rule? Tap one. Then tap the check mark.",
+  "edge.i10.why": "The shadow has a form and an edge, and no line; the triangle has a line, and the thread closes nothing.",
+  "edge.i11": "Which case breaks the rule? Tap one. Then tap the check mark.",
+  "edge.i11.why": "A line that stops midway has no inside; the other two close.",
+  "edge.i12": "Three dots stand far apart, as corners. Many people see a triangle. What is on the paper? Tap one. Then tap the check mark.",
+  "edge.i12.why": "The sides are added by the eye; the paper has only the dots.",
+  "edge.i13": "A rectangle is drawn. A second, smaller one is drawn inside it, and they do not touch. How many areas has the sheet now? Tap one. Then tap the check mark.",
+  "edge.i13.why": "Outside, between the two, and inside the small one.",
+  "edge.i14": "Two closed outlines, one square and one round, share no point, and neither lies in the other. How many areas has the sheet? Tap one. Then tap the check mark.",
+  "edge.i14.why": "The inside of the square, the inside of the circle, and all the rest.",
+  "edge.i15": "A figure eight is drawn as one closed line. How many separate insides does it have? Tap one. Then tap the check mark.",
+  "edge.i15.why": "The line crosses itself in the middle and closes one loop above and one below.",
+  "edge.i16": "What does a dashed outline on a cutting sheet tell you? Tap one. Then tap the check mark.",
+  "edge.i16.why": "Dashes are a code in plans and patterns; the key tells which one.",
+  "edge.i17": "Rosa traces a mug, first in a thin line, then in a line that is thick on the left. Which statement can be checked? Tap one. Then tap the check mark.",
+  "edge.i17.why": "Lay one over the other and the outlines match; heavier and more modern are effects or guesses.",
+  "edge.i18": "An artist leaves the outline of a ball open where the light hits. What do viewers usually still see? Tap one. Then tap the check mark.",
+  "edge.i18.why": "The eye fills a small gap in a simple form.",
+  "edge.i19": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i19.why": "Once is odd. The way ends outside, and each crossing changes sides, so P is inside.",
+  "edge.i20": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i20.why": "Two is even. The way ends outside, and an even number of changes leads back to the same side, so P is outside.",
+  "edge.i21": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i21.why": "Three is odd. The way ends outside, and each crossing changes sides, so P is inside.",
+  "edge.i22": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i22.why": "Four is even. The way ends outside, and an even number of changes leads back to the same side, so P is outside.",
+  "edge.i23": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i23.why": "Five is odd. The way ends outside, and each crossing changes sides, so P is inside.",
+  "edge.i24": "Is point P inside or outside the closed outline? Tap one. Then tap the check mark.",
+  "edge.i24.why": "Six is even. The way ends outside, and an even number of changes leads back to the same side, so P is outside."
+ }
+}

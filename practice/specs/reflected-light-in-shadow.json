@@ -1,0 +1,863 @@
+{
+ "topic": "reflected-light-in-shadow",
+ "learner": "self",
+ "understand": {
+  "what": "reflected light: light that has first hit something near and then gets into the shadow",
+  "where": "on the dark side, toward the lit surface that sends it; under a ball on a table it is low, near the edge",
+  "strength": "stronger from light, large, near and well-lit surfaces; hardly any from black ones",
+  "color": "it brings the color of the thing it comes from",
+  "rule": "for a dull thing under one lamp the glow stays darker than the light side; the darkest band lies between them; shiny things, water and two lamps can break this",
+  "look": "beside the dark band the glow looks lighter than it is, so compare it with the light side",
+  "twin": "this page: the light inside a shadow; where the shadow falls is on directional-light-and-shadow-casting; names of all parts are on light-and-shadow"
+ },
+ "can": {
+  "trace": {
+   "claim": "explain",
+   "does": "tells where a glow in the shadow comes from and what changes it"
+  },
+  "plan": {
+   "claim": "recognize",
+   "does": "checks the values of a shaded thing drawn from life"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "changes the ground under a white thing and notes what the dark side does"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws one egg on two grounds"
+  }
+ },
+ "errors": {
+  "forgets-the-bounce": {
+   "looks": "forgets that near things send light",
+   "suggests": "shadow sounds like no light at all",
+   "next": "ask: what lit thing does the dark side face?"
+  },
+  "makes-it-as-light-as-the-light-side": {
+   "looks": "makes the glow as light as the light side",
+   "suggests": "it looks lighter beside the dark band",
+   "next": "compare it directly with the light side"
+  },
+  "takes-the-things-own-color": {
+   "looks": "goes by the color of the thing itself",
+   "suggests": "a white cup seems white all round",
+   "next": "ask which light gets to this side"
+  },
+  "looks-on-the-wrong-side": {
+   "looks": "looks on the wrong side",
+   "suggests": "bright spot and glow are both light",
+   "next": "the glow lies away from the lamp"
+  },
+  "takes-it-for-a-lamp": {
+   "looks": "takes the glow for light of its own",
+   "suggests": "it does look as if it shines from inside",
+   "next": "cover the thing beside it: is the glow gone?"
+  },
+  "takes-the-studio-rule-for-a-law": {
+   "looks": "uses the rule where it does not hold",
+   "suggests": "it is repeated in many drawing books",
+   "next": "ask: dull thing? one lamp? something near that is lit?"
+  },
+  "says-fits": {
+   "looks": "says that the plan fits",
+   "suggests": "may have checked one pair only",
+   "next": "check both: light side and band"
+  },
+  "says-too-light": {
+   "looks": "says that the lower edge is too light",
+   "suggests": "may have turned the scale round",
+   "next": "1 is white, 9 is black"
+  },
+  "says-no-glow": {
+   "looks": "says that the glow is missing",
+   "suggests": "may have compared with the light side",
+   "next": "compare the lower edge with the darkest band"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-lights-the-shadow",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bounce",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A white ball on a red cloth. The lamp stands at the upper left.",
+      "a": "low, on the dark side",
+      "no": {
+       "high, beside the bright spot": "looks-on-the-wrong-side",
+       "nowhere: the ball is white": "takes-the-things-own-color"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A white ball on a white sheet, then on a black cloth. The lamp stays.",
+      "a": "on the white sheet",
+      "no": {
+       "on the black cloth": "forgets-the-bounce",
+       "the same on both": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A white cup stands between a yellow wall on its shaded side and a window.",
+      "a": "yellowish",
+      "no": {
+       "bluish, as in every shadow": "takes-the-things-own-color",
+       "none: shadows are gray": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You hold a green sheet near the shaded cheek of a plaster head, then take it away.",
+      "a": "A greenish hint goes away.",
+      "no": {
+       "The cheek gets a cast shadow.": "forgets-the-bounce",
+       "The bright side turns green.": "looks-on-the-wrong-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A gray stone lies on snow in the sunlight.",
+      "a": "lighter",
+      "no": {
+       "darker": "forgets-the-bounce",
+       "white and as bright as the snow": "makes-it-as-light-as-the-light-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A ball hangs in a big black room with one lamp.",
+      "a": "almost all dark, without a glow",
+      "no": {
+       "light at the lower edge, as always": "takes-the-studio-rule-for-a-law",
+       "as light as the lit side": "makes-it-as-light-as-the-light-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You draw the glow on the dark side as light as the lit side.",
+      "a": "lit by two lamps",
+      "no": {
+       "rounder than before": "makes-it-as-light-as-the-light-side",
+       "closer than before": "takes-it-for-a-lamp"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Someone says, “Reflected light is light that the shadow makes by itself.”",
+      "a": "It comes from lit things nearby.",
+      "no": {
+       "Shadows glow a little.": "takes-it-for-a-lamp",
+       "It comes from the back of the paper.": "takes-it-for-a-lamp"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A chin above a white shirt on a sunny day.",
+      "a": "The shirt sends light up.",
+      "no": {
+       "Skin shines by itself.": "takes-it-for-a-lamp",
+       "The Sun goes round the chin.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The bounce comes from a wall 10 cm away, then from the same wall 3 m away.",
+      "a": "at 10 cm",
+      "no": {
+       "at 3 m": "forgets-the-bounce",
+       "equal: it is the same wall": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The red cloth under a white ball lies in deep shadow itself.",
+      "a": "very weak",
+      "no": {
+       "as strong as in the light": "takes-the-things-own-color",
+       "stronger, since shadow is darker": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A ball in lamp light on a table. The glow lies low on the dark side.",
+      "a": "between the light side and the glow",
+      "no": {
+       "at the outermost edge": "takes-the-studio-rule-for-a-law",
+       "in the middle of the light side": "looks-on-the-wrong-side"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A shiny metal ball stands on a white sheet, with a dark room around it.",
+      "a": "Yes, metal mirrors the sheet.",
+      "no": {
+       "No, bounce is always dark.": "takes-the-studio-rule-for-a-law",
+       "No, metal has no shadows.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A dull white ball, one lamp, a white table.",
+      "a": "Compare it with the light side through two holes.",
+      "no": {
+       "Stare at the glow alone.": "makes-it-as-light-as-the-light-side",
+       "Use what the rule says and do not look.": "takes-the-studio-rule-for-a-law"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You look at the glow through a hole in a gray sheet, away from the dark band.",
+      "a": "Its dark neighbor no longer lifts it.",
+      "no": {
+       "The hole takes light away from the ball.": "takes-it-for-a-lamp",
+       "The table has moved.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A blue cloth on the left, an orange book on the right, a white cup between them, light from above.",
+      "a": "a bluish left side and an orange-tinted right side",
+      "no": {
+       "a gray cup, since blue and orange cancel": "takes-the-things-own-color",
+       "an orange left side and a bluish right side": "looks-on-the-wrong-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You draw with one pencil only. The cloth is red.",
+      "a": "Leave a lighter band in the dark side.",
+      "no": {
+       "It cannot be shown without red.": "takes-the-things-own-color",
+       "Leave the whole dark side white.": "makes-it-as-light-as-the-light-side"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A gray cat lies in the shade of a tree. Around it is sunny lawn.",
+      "a": "a little green",
+      "no": {
+       "a little red, the opposite": "takes-the-things-own-color",
+       "none, since the cat is gray": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The dark side of an egg looks flat and dead in your drawing.",
+      "a": "the lighter band near the plate",
+      "no": {
+       "a second bright spot at the top": "looks-on-the-wrong-side",
+       "a black outline all round": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The glow in your drawing is too strong. You want to keep the paper clean.",
+      "a": "Shade the glow lightly until it is darker than the light side.",
+      "no": {
+       "Make the light side darker than the glow.": "makes-it-as-light-as-the-light-side",
+       "Draw a line between glow and table.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A photographer holds a white board on the shaded side of a face.",
+      "a": "to lighten the shadows",
+      "no": {
+       "to make the shadows darker": "forgets-the-bounce",
+       "to color the hair white": "takes-the-things-own-color"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A photographer holds a white board on the shaded side of a face, then swaps it for a black one.",
+      "a": "It gets darker.",
+      "no": {
+       "It gets lighter.": "forgets-the-bounce",
+       "Nothing, black is no color.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Under a boat’s white hull you see moving patches of light.",
+      "a": "from sunlight thrown up by the water",
+      "no": {
+       "from lamps under the boat": "takes-it-for-a-lamp",
+       "from the white paint itself": "takes-it-for-a-lamp"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An orange lies on a white plate. Beside the orange the plate has a faint orange tint.",
+      "a": "The orange sends light to the plate.",
+      "no": {
+       "Juice has run out.": "takes-it-for-a-lamp",
+       "The plate is orange.": "takes-the-things-own-color"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You look at a dark side for a long time in a dim room and see no glow.",
+      "a": "Lay a white sheet close to it.",
+      "no": {
+       "Draw the glow anyway, books say so.": "takes-the-studio-rule-for-a-law",
+       "Take a harder pencil.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A teacher says, “In our setup the glow must stay darker than the light side.”",
+      "a": "a dull thing, one lamp",
+      "no": {
+       "any thing in any light": "takes-the-studio-rule-for-a-law",
+       "only things that shine": "takes-the-studio-rule-for-a-law"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A white ball lies on a red cloth. You put a black sheet between ball and cloth.",
+      "a": "It goes away.",
+      "no": {
+       "It gets stronger.": "forgets-the-bounce",
+       "It turns black and stays.": "takes-it-for-a-lamp"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Under a table by the window it is dim but not black. No lamp shines in there.",
+      "a": "Floor and walls send it there.",
+      "no": {
+       "The table lets light through.": "forgets-the-bounce",
+       "Dim places make their own light.": "takes-it-for-a-lamp"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cloud covers the Sun. Until then a white wall lit the shaded side of a statue.",
+      "a": "It fades with the light on the wall.",
+      "no": {
+       "It stays, since the wall is still white.": "takes-the-things-own-color",
+       "It gets stronger in the dull light.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Yellow flowers stand close to a white wall in the sunlight.",
+      "a": "next to the flowers",
+      "no": {
+       "on its far side": "looks-on-the-wrong-side",
+       "nowhere: walls do not change": "takes-the-things-own-color"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-glow-fit",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "glow",
+    "groups": {
+     "f": "It fits.",
+     "l": "It is too light.",
+     "n": "It is missing."
+    },
+    "items": [
+     {
+      "t": "A dull ball on a white sheet: light side 1, turning to 3; darkest band 6; lower edge 4",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Dull stone, a pale cloth below. Light side 1 to 2, darkest band 5, lower edge 3",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The lower edge of a dull pear is 8. Light side 2 to 3, darkest band 9; it lies on a light table",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On a white sheet lies a dull knob of wood. Band 8, lower edge 6, light side 2 to 4",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A dull egg, from light to dark: 1 to 2, then the band at 5. Lower edge, over a pale cloth: 4",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Someone draws a dull head of plaster on a light table with 3 to 5 in the light, 9 in the band and 7 at the lower edge",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A dull clay cup on a white sheet: light side 1, turning to 2; darkest band 9; lower edge 4",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dull apple, a pale cloth below. Light side 1 to 3, darkest band 7, lower edge 6",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The lower edge of a dull jug is 4. Light side 2 to 3, darkest band 8; it lies on a light table",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "On a white sheet lies a dull bun. Band 9, lower edge 8, light side 3 to 5",
+      "g": "f",
+      "e": {
+       "l": "says-too-light",
+       "n": "says-no-glow"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Someone draws a dull jug on a pale cloth with 2 to 4 in the light, 9 in the band and 3 at the lower edge",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A dull bun on a light table: light side 2, turning to 3; darkest band 8; lower edge 3",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Dull ball, a white sheet below. Light side 3 to 4, darkest band 8, lower edge 3",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The lower edge of a dull stone is 2. Light side 2 to 3, darkest band 9; it lies on a pale cloth",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "On a light table lies a dull pear. Band 8, lower edge 3, light side 3 to 5",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A dull knob of wood, from light to dark: 1 to 3, then the band at 6. Lower edge, over a white sheet: 1",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Someone draws a dull egg on a pale cloth with 3 to 5 in the light, 9 in the band and 3 at the lower edge",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A dull head of plaster on a light table: light side 3, turning to 5; darkest band 9; lower edge 4",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Dull clay cup, a white sheet below. Light side 1 to 2, darkest band 9, lower edge 1",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The lower edge of a dull apple is 1. Light side 1 to 2, darkest band 7; it lies on a pale cloth",
+      "g": "l",
+      "e": {
+       "f": "says-fits",
+       "n": "says-no-glow"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A dull clay cup, from light to dark: 1 to 2, then the band at 8. Lower edge, over a light table: 8",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Someone draws a dull apple on a white sheet with 3 to 5 in the light, 9 in the band and 9 at the lower edge",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A dull jug on a pale cloth: light side 1, turning to 2; darkest band 9; lower edge 9",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Dull bun, a light table below. Light side 2 to 4, darkest band 7, lower edge 7",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The lower edge of a dull ball is 9. Light side 2 to 3, darkest band 9; it lies on a white sheet",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "On a pale cloth lies a dull stone. Band 7, lower edge 7, light side 3 to 4",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A dull pear, from light to dark: 1 to 2, then the band at 6. Lower edge, over a light table: 6",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Someone draws a dull knob of wood on a white sheet with 1 to 3 in the light, 9 in the band and 9 at the lower edge",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A dull egg on a pale cloth: light side 1, turning to 2; darkest band 7; lower edge 7",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Dull head of plaster, a light table below. Light side 2 to 4, darkest band 8, lower edge 8",
+      "g": "n",
+      "e": {
+       "f": "says-fits",
+       "l": "says-too-light"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap-the-ground",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "white, black, red"
+     },
+     {
+      "g": "white, dark blue, yellow"
+     },
+     {
+      "g": "shiny foil, dull gray, green"
+     }
+    ]
+   },
+   "materials": "a dull white thing, such as an egg-shaped ball of paper or a table tennis ball; three sheets or covers: {g}; a window or one lamp at the side; a sheet with a small hole",
+   "setup": "put the white thing on the first ground, near the window or lamp; turn all other lamps off",
+   "ask": "find the darkest band; what lies below it, near the ground? | give it a number from 1 to 9 through the small hole | swap the ground, keep all else | which ground makes the lower edge lightest, which one darkest? which one tints it? | hold a sheet upright close to the dark side, then move it away slowly | write the rule: light, large, near, lit ... | the light and dark part of this works without telling hues apart",
+   "watch": [
+    {
+     "see": "no glow at all",
+     "means": "the light is too flat, or another lamp is on",
+     "next": "lay a white sheet close by, on the dark side"
+    },
+    {
+     "see": "the tint is very faint",
+     "means": "that is normal",
+     "next": "bring the colored sheet closer and compare with it away"
+    },
+    {
+     "see": "the glow seems as light as the lit side",
+     "means": "its dark neighbor lifts it",
+     "next": "compare both through two holes"
+    },
+    {
+     "see": "the foil makes a sharp bright spot",
+     "means": "it mirrors the lamp",
+     "next": "note this: shiny things follow other rules"
+    }
+   ],
+   "safety": "never look into a lamp or at the Sun; no flashlight into eyes; a lamp that gets hot stays untouched"
+  },
+  {
+   "id": "one-egg-two-tables",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a white table",
+      "b": "a black table"
+     },
+     {
+      "a": "snow",
+      "b": "dark soil"
+     },
+     {
+      "a": "a light tray, very close",
+      "b": "a light floor, far below"
+     }
+    ]
+   },
+   "materials": "paper, pencil, eraser",
+   "setup": "draw the same egg twice, with the light from the upper left: once on or above {a}, once on or above {b}",
+   "ask": "write the plan first, four numbers for each egg: light side, turning, darkest band, lower edge | put the whole dark side in as one even tone | darken the band a little; do not rub out the lower edge, leave it | compare the lower edge with the light side: is it darker? | now the second egg | cover the grounds with your hand: can a partner tell from the eggs alone which is which?",
+   "watch": [
+    {
+     "see": "both eggs look the same",
+     "means": "the plan had the same last number",
+     "next": "ask what each ground sends up"
+    },
+    {
+     "see": "the egg looks like glass",
+     "means": "the glow is too light or has a hard edge",
+     "next": "shade over it softly"
+    },
+    {
+     "see": "a black outline runs round the dark side",
+     "means": "habit",
+     "next": "let the lower edge meet the ground by tone"
+    },
+    {
+     "see": "the partner cannot tell",
+     "means": "the difference is small in real life too",
+     "next": "make it one step stronger"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "direction and length of shadows": "directional-light-and-shadow-casting",
+  "neighbors that change a look": "color-and-value-interaction-perception"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Diffuse_reflection",
+  "https://www.proko.com/lesson/part-1-light-on-a-basic-sphere-and-intro-to-compression",
+  "https://marksbymallory.substack.com/p/shading-the-sphere (summary only)"
+ ],
+ "lines": {
+  "bounce.i1": "Where on the ball will you look for a reddish glow?",
+  "bounce.i1.why": "The lit cloth sends red light up, and it shows best where the lamp does not reach.",
+  "bounce.i2": "On which one is the dark side of the ball lighter?",
+  "bounce.i2.why": "White sends back much of the light, black sends back little.",
+  "bounce.i3": "What color will creep into its shaded side?",
+  "bounce.i3.why": "The wall catches light from the window and returns yellowish light.",
+  "bounce.i4": "What changes on the cheek?",
+  "bounce.i4.why": "The hint came from the sheet. Without it there is no green light.",
+  "bounce.i5": "How does the underside look, compared with a stone on dark soil?",
+  "bounce.i5.why": "Snow returns nearly all the light that falls on it.",
+  "bounce.i6": "What does its dark side look like?",
+  "bounce.i6.why": "Without a surface that sends light back there is no bounce.",
+  "bounce.i7": "What does the ball look like?",
+  "bounce.i7.why": "The difference between light side and dark side is gone.",
+  "bounce.i8": "What is true?",
+  "bounce.i8.why": "Cover the lit cloth, and the glow is gone.",
+  "bounce.i9": "Why is the underside of the chin not black?",
+  "bounce.i9.why": "The shirt is a large light surface close by.",
+  "bounce.i10": "When is the glow stronger?",
+  "bounce.i10.why": "Close by, the wall fills more of the view from the dark side.",
+  "bounce.i11": "How strong is the red glow on the ball?",
+  "bounce.i11.why": "The cloth can only send on the light that reaches it.",
+  "bounce.i12": "Where is the darkest band of the ball itself?",
+  "bounce.i12.why": "There neither the lamp nor the table sends much light. It is called the core shadow.",
+  "bounce.i13": "Can its dark side hold a spot as bright as the sheet?",
+  "bounce.i13.why": "“Darker than the light side” is a rule for dull things with one lamp.",
+  "bounce.i14": "You want to be sure how light the glow is. What helps?",
+  "bounce.i14.why": "Beside the dark band the glow looks lighter than it is.",
+  "bounce.i15": "It suddenly looks darker. Why?",
+  "bounce.i15.why": "Beside dark, a gray looks lighter.",
+  "bounce.i16": "What do you expect?",
+  "bounce.i16.why": "Each side gets light from what lies next to it.",
+  "bounce.i17": "How can you show the bounce?",
+  "bounce.i17.why": "A pencil shows how light it is, not which hue it has.",
+  "bounce.i18": "Which hint of color can get into the gray?",
+  "bounce.i18.why": "The lawn sends green light in from the side.",
+  "bounce.i19": "You check the real egg on its white plate. What did you probably leave out?",
+  "bounce.i19.why": "The plate sends light back to the lower edge.",
+  "bounce.i20": "What is the gentlest way to mend it?",
+  "bounce.i20.why": "Then the light side stays the lightest part.",
+  "bounce.i21": "What for?",
+  "bounce.i21.why": "The board catches light and sends it back.",
+  "bounce.i22": "What happens to the shaded side?",
+  "bounce.i22.why": "Black soaks up the light that a white wall behind it would have sent.",
+  "bounce.i23": "Where do they come from?",
+  "bounce.i23.why": "Water mirrors part of the light, and the waves move it about.",
+  "bounce.i24": "What is going on?",
+  "bounce.i24.why": "Bounce works both ways: each lit thing is a small lamp for its neighbors.",
+  "bounce.i25": "What is a good first check?",
+  "bounce.i25.why": "The sheet makes the bounce stronger. If it shows now, you know what to look for.",
+  "bounce.i26": "For which setup is this a good rule?",
+  "bounce.i26.why": "With mirrors, water or two lamps it can fail.",
+  "bounce.i27": "What happens to the red glow?",
+  "bounce.i27.why": "The black sheet catches the red light before it gets to the ball.",
+  "bounce.i28": "How does light get under it?",
+  "bounce.i28.why": "Daylight falls on floor and walls first, and a part of it goes on under the table.",
+  "bounce.i29": "What happens to the glow on the statue?",
+  "bounce.i29.why": "The wall can only pass on what it receives.",
+  "bounce.i30": "Where may the wall look slightly yellow?",
+  "bounce.i30.why": "The lit petals send yellowish light to the wall beside them.",
+  "glow": "a drawing of a dull thing under one lamp, 1 white to 9 black. what about the light from below at its lower edge?",
+  "glow.f": "It fits.",
+  "glow.l": "It is too light.",
+  "glow.n": "It is missing.",
+  "glow.w1": "4 lies between 3 and 6: lighter than the band, darker than the light side.",
+  "glow.w2": "3 lies between 2 and 5: lighter than the band, darker than the light side.",
+  "glow.w3": "8 lies between 3 and 9: lighter than the band, darker than the light side.",
+  "glow.w4": "6 lies between 4 and 8: lighter than the band, darker than the light side.",
+  "glow.w5": "4 lies between 2 and 5: lighter than the band, darker than the light side.",
+  "glow.w6": "7 lies between 5 and 9: lighter than the band, darker than the light side.",
+  "glow.w7": "4 lies between 2 and 9: lighter than the band, darker than the light side.",
+  "glow.w8": "6 lies between 3 and 7: lighter than the band, darker than the light side.",
+  "glow.w9": "4 lies between 3 and 8: lighter than the band, darker than the light side.",
+  "glow.w10": "8 lies between 5 and 9: lighter than the band, darker than the light side.",
+  "glow.w11": "3 is as light as a part of the light side, which goes from 2 to 4.",
+  "glow.w12": "3 is as light as a part of the light side, which goes from 2 to 3.",
+  "glow.w13": "3 is as light as a part of the light side, which goes from 3 to 4.",
+  "glow.w14": "2 is as light as a part of the light side, which goes from 2 to 3.",
+  "glow.w15": "3 is as light as a part of the light side, which goes from 3 to 5.",
+  "glow.w16": "1 is as light as a part of the light side, which goes from 1 to 3.",
+  "glow.w17": "3 is as light as a part of the light side, which goes from 3 to 5.",
+  "glow.w18": "4 is as light as a part of the light side, which goes from 3 to 5.",
+  "glow.w19": "1 is as light as a part of the light side, which goes from 1 to 2.",
+  "glow.w20": "1 is as light as a part of the light side, which goes from 1 to 2.",
+  "glow.w21": "The lower edge is 8, just like the band, so nothing shows the light from below.",
+  "glow.w22": "The lower edge is 9, just like the band, so nothing shows the light from below.",
+  "glow.w23": "The lower edge is 9, just like the band, so nothing shows the light from below.",
+  "glow.w24": "The lower edge is 7, just like the band, so nothing shows the light from below.",
+  "glow.w25": "The lower edge is 9, just like the band, so nothing shows the light from below.",
+  "glow.w26": "The lower edge is 7, just like the band, so nothing shows the light from below.",
+  "glow.w27": "The lower edge is 6, just like the band, so nothing shows the light from below.",
+  "glow.w28": "The lower edge is 9, just like the band, so nothing shows the light from below.",
+  "glow.w29": "The lower edge is 7, just like the band, so nothing shows the light from below.",
+  "glow.w30": "The lower edge is 8, just like the band, so nothing shows the light from below."
+ }
+}

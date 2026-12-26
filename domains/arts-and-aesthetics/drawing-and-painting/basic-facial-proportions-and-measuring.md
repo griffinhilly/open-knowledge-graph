@@ -24,44 +24,70 @@ status: validated
 # Basic Facial Proportions and Measuring
 
 ## Core Idea
-Adult human faces follow consistent proportional relationships that guide accurate portraiture. The head is roughly one face-width wide at the temples, with the face dividing into thirds: forehead, nose, and chin. Eyes sit at the horizontal midpoint of the head, and the ears align from eyebrow to nose bottom. These proportions provide a structural framework for drawing varied faces.
+A simple guide helps you to place eyes, nose and mouth on a drawn head. In the guide, an adult’s eyes lie about halfway between the top of the head and the chin. The face from hairline to chin has three about equal parts. They end at the brows, the bottom of the nose and the chin. The guide is an average, and real faces differ from it. Measure, and then draw what you find.
 
 ## How It's Best Learned
-Measure these proportions on multiple face photographs and live models. Draw simplified head ovals divided into quarters and thirds, placing features accordingly.
+1. Draw a light egg, 20 centimeters high. Fold the sheet so that the top of the egg meets the chin. The fold is the eye line.
+2. Divide the eye line into five equal parts. Parts two and four are the eyes.
+3. Choose a hairline. Divide the rest, down to the chin, into three equal parts.
+4. Set the brows, the bottom of the nose and the ears on these lines.
+5. Turn the sheet upside down and measure left and right.
+6. Take a picture of a statue or a painting. Measure where its eyes lie. Write down how it differs from the guide.
+
+Made-up heads, statues and paintings are enough. Nobody measures or comments on another person’s face. Work alone or with any partner.
+
+If you are stuck, ask where you measured from: the top of the head or the hairline?
 
 ## Common Misconceptions
-Treating proportions as rigid rules rather than average relationships that vary among individuals. Different ethnicities and ages have characteristic proportion variations.
+- “The eyes lie high up, near the hair.” In the adult guide they lie at half the height of the whole head.
+- “Half of the face is half of the head.” The head begins at the top of the skull, not at the hairline.
+- “The guide shows how a face should be.” It is an average. Most measured faces differ from it, and none is wrong.
+- “A child’s head is a small adult head.” In small children the eyes lie below the middle.
+- “The guide fits every view.” It is for a head seen straight on.
 
 ## Questions
 
 ```yaml
-- question: "Where do the eyes sit on the head in the standard adult facial proportion framework?"
+- question: "A drawn adult head is 18 cm high. Where does the guide put the eyes?"
   type: multiple-choice
   options:
-    - "In the upper third of the head, close to the forehead hairline"
-    - "Approximately at the horizontal midpoint of the entire head"
-    - "At the boundary between the upper and middle facial thirds"
-    - "Slightly below the midpoint, closer to the nose"
+    - "6 cm below the top"
+    - "9 cm below the top"
+    - "9 cm below the hairline"
+    - "12 cm below the top"
   answer: 1
-  explanation: "The eyes sit at approximately the horizontal midpoint of the whole head — not the face, but the entire skull from crown to chin. Most beginners place the eyes too high, in the upper third, because the face (the part with features) occupies only the lower half of the head. Measuring from the crown down to find the true midpoint corrects this persistent error."
+  explanation: "Half of 18 is 9, measured from the top of the head and not from the hairline."
 
-- question: "Standard facial proportions, such as the rule that eyes sit at the head's midpoint, apply equally and accurately to all human faces regardless of age or ancestry."
+- question: "In a small child the eyes lie above the middle of the head."
   type: true-false
   answer: false
-  explanation: "Standard proportions describe statistical averages for adult faces, not universal laws. Children have proportionally larger craniums and smaller lower faces — a child's eyes sit noticeably above the midpoint. Different ancestral backgrounds produce characteristic variations in nose width, brow prominence, jaw shape, and eye spacing. Treating the standard framework as universal leads to portraits that look generically 'correct' but fail to capture individual or ethnic specificity."
+  explanation: "They lie below it, because the skull is large and the lower face still small."
 
-- question: "If facial proportions vary between individuals, why is it worth learning the standard proportion framework at all?"
+- question: "If faces differ, what is the guide good for?"
   type: short-answer
-  answer: "The standard framework provides a structural baseline — a default to measure deviations from. Without it, a beginner has no reference for what is 'expected,' making it hard to identify and accurately reproduce what makes each face distinctive."
-  explanation: "Learning standard proportions trains the eye to see proportion relationships rather than symbolic assumptions. Once you know that eyes typically sit at the midpoint, you can notice when a particular subject's eyes are set slightly higher or lower and render that specific difference. The framework is a scaffold for observation, not a template to impose. Expert portrait artists use it as a measuring system, not a formula."
+  answer: "It gives you a place to start and something to compare with. When you measure a head and it differs from the guide, you have found what is special about it."
+  explanation: "Then draw the measurement, not the guide."
 ```
 
 ## Explainer
 
-One of the most common errors beginners make when drawing faces is placing the eyes too high on the head — typically in the upper third, close to the forehead. This happens because when we think about a face, we think about the features: eyes, nose, mouth. We mentally compress the forehead and skull above the eyes. But measure any adult head from crown to chin, and you will find the eyes sitting right at or very near the horizontal midpoint. The skull above the eyes takes up roughly as much vertical space as the entire face below the hairline. Knowing this single proportion corrects the most pervasive beginner mistake in portrait drawing.
+Draw a face quickly from memory, and you will probably put the eyes high up. Many people do. They think of the face, with its eyes, nose and mouth, and forget the skull above it.
 
-The broader framework divides the face into three roughly equal horizontal zones: from the hairline to the brow, from the brow to the base of the nose, and from the base of the nose to the chin. These are the classical "thirds" of the face. Within these zones, other landmarks fall into consistent relationships: the ears align roughly between brow and nose bottom; the corners of the mouth align roughly with the pupils when looking straight ahead; the width of the nose aligns roughly with the inner corners of the eyes; the eyes are spaced approximately one eye-width apart. Together, these relationships form a structural grid you can use to place features before committing to their final shapes.
+A guide helps. It is made for a drawn adult head seen from the front.
 
-The critical thing to understand is that these proportions are averages, not universal laws. Children have proportionally much larger craniums relative to their faces — an infant's eyes sit well below the head's midpoint, and the lower face is small and rounded. As a person ages, the face lengthens relative to the skull. Different ancestral backgrounds produce real and meaningful differences in facial geometry: wider or narrower nose bridges, different ratios of face width to height, varying brow and jaw prominence. A portrait that applies the "standard" framework rigidly to every face will look generic and fail to capture the specific person. The framework is a starting scaffold; observation of the actual subject overrides it.
+1. The eyes lie about halfway between the top of the head and the chin.
+2. The face has three about equal parts. They run from hairline to brows, brows to bottom of the nose, bottom of the nose to chin.
+3. At eye level the head is five eye widths across, so one more eye would fit between the two.
+4. The ears reach from about the brows to the bottom of the nose.
 
-The practical workflow is to begin every portrait with a proportional structure before drawing any specific features. Draw an oval or egg shape for the head, find and mark the halfway line, divide the lower half into thirds, and place feature landmarks according to the framework. Then observe your subject or reference and note the deviations: are the eyes set slightly wider than one eye-width apart? Is the nose longer than one-third of the face? Are the lips fuller and positioned higher in the lower third? These specific deviations from the average are what make the face individual. Your job is not to draw "a face" but to draw this particular face — the framework tells you where to look for difference.
+Here is one head from start to end. Make it 20 centimeters high and 15 wide.
+
+First, draw the eye line at 10 centimeters from the top. Next, find one eye width: 15 divided by 5 is 3. Then choose a hairline, 3.5 below the top. From hairline to chin is now 16.5, and a third of that is 5.5.
+
+So the brows go at 9, the bottom of the nose at 14.5 and the chin at 20. All are measured from the top. The eyes at 10 lie just under the brows, so everything fits.
+
+Now check your work. Turn the sheet upside down, and compare left and right with a ruler.
+
+The guide has limits. It does not fit a tilted head, and in a small child the eyes lie below the middle. Many real faces differ from it too. For example, the eyes are often not exactly one eye width apart.
+
+So use the guide to see the difference. Perhaps this nose is longer than a third, or these eyes are farther apart. Such differences are what make a face this person’s own. No face is wrong. Practice with made-up heads, statues and paintings.

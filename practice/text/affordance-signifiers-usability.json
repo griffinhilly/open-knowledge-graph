@@ -1,0 +1,150 @@
+{
+ "title": "Affordances and signifiers",
+ "intro": "You are learning to tell what a person can do with a thing from what shows that it can be done.",
+ "errors": {
+  "possible-for-shown": {
+   "means": "The two mostly go together, so they are easy to mix up.",
+   "next": "Cover the sign and ask whether it can still be done."
+  },
+  "shown-for-possible": {
+   "means": "Signs are right most of the time, so you may have trusted this one.",
+   "next": "Ask what happens if one really tries."
+  },
+  "same-for-everyone": {
+   "means": "We all start from our own body.",
+   "next": "Ask: and with full hands, from a wheelchair, or with eyes closed?"
+  },
+  "signs-only-by-makers": {
+   "means": "The word “design” can suggest that only planned signs count.",
+   "next": "Ask what the traces of other people tell."
+  },
+  "blames-the-user": {
+   "means": "Afterward, the right way can seem plain.",
+   "next": "Ask how many people make the same mistake."
+  }
+ },
+ "tasks": {
+  "can-it-and-does-it-show": {
+   "title": "Can it, and does it show?",
+   "about": "This checks that you can tell a possible action from a sign of it."
+  },
+  "what-can-this-person-do": {
+   "title": "What can this person do?",
+   "about": "This checks that you can judge what a thing allows and shows to different people."
+  },
+  "door-that-explains-itself": {
+   "title": "A thing that explains itself",
+   "materials": "pencil and paper",
+   "setup": "Look at: {x}.",
+   "say": "Choose five. For each, write what can be done and what shows it. Which one fools people? How do you know: did you see it, or did it happen to you? Draw it as it is, and beside it with one better sign, without long text.\nThink of somebody with full hands, somebody who cannot see and somebody smaller than you. What can each do, and what tells them? Show both drawings and ask, “What would you do here?” Do not explain.",
+   "watch": [
+    {
+     "see": "If your new sign is a sentence:",
+     "means": "Words are the quick way.",
+     "next": "Try a shape that a hand understands."
+    },
+    {
+     "see": "If all five things seem fine:",
+     "means": "Good things are easy to overlook.",
+     "next": "Ask others which thing they always get wrong."
+    },
+    {
+     "see": "If you explain before the other person answers:",
+     "means": "You are testing your talk and not the sign.",
+     "next": "Say only, “What would you do here?”"
+    }
+   ],
+   "safety": "Only look at and use things you use every day; leave locks, alarms, emergency doors, stoves, sockets and medicine alone."
+  },
+  "eyes-closed-hands-only": {
+   "title": "Eyes closed, hands only",
+   "materials": "paper, pencil and string; things that cannot break",
+   "setup": "Things: {x}.",
+   "say": "Invent for each a mark that a finger can tell apart: a number of folds, a tied string or a torn corner. Make the marks from paper. Sit down, close your eyes, mix the things on the table and sort them by touch.\nThen let a partner try who does not know the marks. What does your partner think each one means? Which mark says by itself what is inside, and which has to be learned?",
+   "watch": [
+    {
+     "see": "If the marks differ only a little:",
+     "means": "Your eyes helped when you made them.",
+     "next": "Use one fold and three folds, a large difference."
+    },
+    {
+     "see": "If you have to explain a mark:",
+     "means": "Most signs are learned at some time.",
+     "next": "Ask whether a bean on the lid could say it at once."
+    },
+    {
+     "see": "If it works only with both hands free:",
+     "means": "That tells you about the person and the thing.",
+     "next": "Ask how it would work with one hand."
+    }
+   ],
+   "safety": "Sit down before you close your eyes; no glass, no kitchen chemicals or medicine."
+  }
+ },
+ "lines": {
+  "can": "Can it be done, and does it show? Tap one. Then tap the check mark.",
+  "can.b": "The action works, and something one can perceive tells of it.",
+  "can.h": "The action works, but a newcomer finds no sign of it.",
+  "can.f": "A sign promises an action that does not work here.",
+  "who.i1": "What is missing? Tap one. Then tap the check mark.",
+  "who.i1.why": "Sending works, so the action is there; only a sign of it is missing.",
+  "who.i2": "What does it allow a person in a wheelchair to do? Tap one. Then tap the check mark.",
+  "who.i2.why": "What a thing allows depends on who meets it; a mark does not make the step lower.",
+  "who.i3": "What can this tell you? Tap one. Then tap the check mark.",
+  "who.i3.why": "Traces are signs too, though nobody planned them. They do not prove that the ice is unsafe or safe: stay off it.",
+  "who.i4": "Where would you look for the fault? Tap one. Then tap the check mark.",
+  "who.i4.why": "If almost all make the same mistake, the sign asks for it: a flat plate says push.",
+  "who.i5": "What helps most? Tap one. Then tap the check mark.",
+  "who.i5.why": "A handle asks to be pulled, without a word.",
+  "who.i6": "What is this for somebody who wants the train at 10:00? Tap one. Then tap the check mark.",
+  "who.i6.why": "An empty platform tells something by accident; it is a hint and no proof.",
+  "who.i7": "For whom is this not a sign? Tap one. Then tap the check mark.",
+  "who.i7.why": "About 1 in 12 men has some trouble with colors, most often red and green. Words would help.",
+  "who.i8": "What does the web standard ask for? Tap one. Then tap the check mark.",
+  "who.i8.why": "Fingers are wide and hands may shake; a small target is easy to miss.",
+  "who.i9": "What does a handle add? Tap one. Then tap the check mark.",
+  "who.i9.why": "It allows a new action, holding without a burn, and it shows where the hand goes.",
+  "who.i10": "Was the action possible during that year? Tap one. Then tap the check mark.",
+  "who.i10.why": "What can be done does not depend on whether somebody knows it.",
+  "who.i11": "What does it signify, and what does it allow? Tap one. Then tap the check mark.",
+  "who.i11.why": "The sign and the possibility fall apart: a false sign.",
+  "who.i12": "Why three signs for one thing? Tap one. Then tap the check mark.",
+  "who.i12.why": "Eyes, fingertips, and the light that says: it has heard you.",
+  "who.i13": "What do many guests take it for? Tap one. Then tap the check mark.",
+  "who.i13.why": "An object in the way of a door is often read like that, whether meant or not.",
+  "who.i14": "What would you correct? Tap one. Then tap the check mark.",
+  "who.i14.why": "A hidden drawer can be opened though no sign tells of it.",
+  "who.i15": "Whom does the label promise too much? Tap one. Then tap the check mark.",
+  "who.i15.why": "A child or a person who is sitting can read the invitation and cannot take part.",
+  "who.i16": "What may be a better way? Tap one. Then tap the check mark.",
+  "who.i16.why": "A word on the button is there at the moment it is needed.",
+  "who.i17": "What do they lack? Tap one. Then tap the check mark.",
+  "who.i17.why": "The action works, but no one here can perceive that; a label or a small light would tell.",
+  "who.i18": "What can a sailor read from it? Tap one. Then tap the check mark.",
+  "who.i18.why": "It was put up for another reason and still tells of the wind.",
+  "who.i19": "What will users learn? Tap one. Then tap the check mark.",
+  "who.i19.why": "False signs spoil the true ones as well.",
+  "who.i20": "What would show the difference by touch? Tap one. Then tap the check mark.",
+  "who.i20.why": "A plate cannot be gripped; one can feel that, also in the dark.",
+  "who.i21": "What has changed for the cook? Tap one. Then tap the check mark.",
+  "who.i21.why": "With gloves the old knobs worked, the panel does not: the possible actions are others for this person.",
+  "who.i22": "What should come first? Tap one. Then tap the check mark.",
+  "who.i22.why": "Maybe the sign is behind the open door; look before you change anything.",
+  "who.i23": "What is the plant here? Tap one. Then tap the check mark.",
+  "who.i23.why": "It looks as if water would help it, and it does not.",
+  "who.i24": "What helps a person with weak hands most? Tap one. Then tap the check mark.",
+  "who.i24.why": "Both must be right: it must be possible for this person, and it must show.",
+  "who.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "who.i25.why": "The words are a signifier. The action is missing, so this is a false sign.",
+  "who.i26": "What did the tab change? Tap one. Then tap the check mark.",
+  "who.i26.why": "The bar could be pulled out before; the tab only shows it.",
+  "who.i27": "Which sentence is right? Tap one. Then tap the check mark.",
+  "who.i27.why": "What a thing allows depends on the person who uses it.",
+  "who.i28": "What does the worn edge suggest? Tap one. Then tap the check mark.",
+  "who.i28.why": "Use leaves traces. They are a hint that nobody planned, and no proof.",
+  "who.i29": "Whom does this sign miss? Tap one. Then tap the check mark.",
+  "who.i29.why": "A picture needs no reading, but it does need sight. An edge to feel would help.",
+  "who.i30": "What does this show? Tap one. Then tap the check mark.",
+  "who.i30.why": "Most newcomers read the sign as meant, and the action is there. For the twelfth, a word beside it may help."
+ }
+}

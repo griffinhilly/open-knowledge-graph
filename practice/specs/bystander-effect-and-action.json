@@ -1,0 +1,819 @@
+{
+ "topic": "bystander-effect-and-action",
+ "learner": "self",
+ "understand": {
+  "effect": "bystander effect: in many experiments one single person was, on average, less likely to help when others stood by as well; an average, not a law",
+  "why": "three reasons: each one feels less responsible (diffusion of responsibility); the others look calm, so it seems harmless; nobody wants to look foolish",
+  "real": "cameras in three cities filmed 219 real conflicts: in about nine of ten somebody stepped in, and more people made it likelier that at least one did",
+  "both": "both can be true: each single person helps less often, and the group as a whole still helps more often",
+  "story": "Kitty Genovese, killed in New York in 1964: a newspaper wrote of 38 people who watched and did nothing; later research found no evidence for that; few could see anything, and one shouted at the attacker",
+  "help": "help can be: ask one person by name or coat, fetch a grown-up, call 911, stay with somebody afterward",
+  "safe": "never step into a fight, never into deep water; from a safe place you can still get help",
+  "fault": "whoever froze or was afraid is not to blame; you can still tell somebody today"
+ },
+ "can": {
+  "brake": {
+   "claim": "recognize",
+   "does": "tells which reason holds somebody back"
+  },
+  "first": {
+   "claim": "transfer",
+   "does": "chooses a first help that keeps the helper safe"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "turns a crowd into one helper with a clear request"
+  },
+  "chance": {
+   "claim": "explain",
+   "does": "shows how each one can help less often and the group more often"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-the-brakes": {
+   "looks": "mixes up the reasons that hold people back",
+   "suggests": "they often come together",
+   "next": "ask: does the thought speak of other helpers, of calm faces, or of shame?"
+  },
+  "waits-with-an-emergency": {
+   "looks": "chooses a grown-up or company first where 911 is needed now",
+   "suggests": "may think that children may not call",
+   "next": "anybody may call 911, at any age, and no phone credit is needed for it"
+  },
+  "steps-too-close": {
+   "looks": "chooses a word or a seat while somebody is being hurt",
+   "suggests": "wants to help at once, which is kind",
+   "next": "ask: could I get hurt there? then distance and a grown-up come first"
+  },
+  "makes-it-too-big": {
+   "looks": "calls out the big help for a lonely moment",
+   "suggests": "asking is never wrong, but a small kind act is what is missing here",
+   "next": "ask: is anybody in danger right now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-them-back",
+   "can": "brake",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "brake",
+    "groups": {
+     "r": "somebody else will do it",
+     "c": "the others look calm",
+     "e": "afraid of doing it wrong"
+    },
+    "items": [
+     {
+      "t": "So many people are here, one of them must have called.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The driver will take care of it, surely.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "There are teachers in this building for that.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "I am the tenth person to walk past, so it is handled.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Forty people are in this chat. One will tell somebody.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "His friends are closer to him than I am.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Why me? The man over there is much nearer.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Someone older is bound to step up.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The neighbors downstairs hear it too, let them ring.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "By now an ambulance must be on its way.",
+      "g": "r",
+      "w": "w1",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "She has a sister in this school. It is her job.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The people in front saw it first, so it is up to them.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Nobody is running, so it cannot be a real fire.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The woman beside me just reads on. It must be a game.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "If it were bad, they would not be standing there so quietly.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "All go on eating. Then the smell is probably normal.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "No one looks worried, so perhaps he is only asleep.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The others laugh, so it must be fun for her too.",
+      "g": "c",
+      "w": "w2",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The alarm rings and not one person stands up. A test, I guess.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Everybody in the pool looks relaxed. He must be diving.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "My friends shrug. Maybe I am seeing something that is not there.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "The whole row stays seated. It cannot be serious.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "People step round him as if that were usual here.",
+      "g": "c",
+      "e": {
+       "r": "mixes-the-brakes",
+       "e": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "What if I ask and he says that he is fine? How embarrassing.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "I would say the wrong thing.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "They will stare at me if I shout.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "I have never called 911. What do I even say?",
+      "g": "e",
+      "w": "w3",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "If I am wrong, I look silly in front of the class.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "My voice will crack, and then they laugh.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "I do not know first aid. I could make it worse.",
+      "g": "e",
+      "w": "w4",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "What if I ruin the party for nothing?",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "My English is not good enough for that call.",
+      "g": "e",
+      "w": "w5",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "I would go red if I stood up now.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     },
+     {
+      "t": "Suppose I report it and it was a misunderstanding.",
+      "g": "e",
+      "e": {
+       "r": "mixes-the-brakes",
+       "c": "mixes-the-brakes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-help-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "first",
+    "groups": {
+     "n": "get to a safe place and call 911",
+     "g": "fetch a grown-up at once",
+     "w": "be there: a word, a seat, a walk"
+    },
+    "items": [
+     {
+      "t": "A man lies on the sidewalk and does not answer.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Smoke comes out of a kitchen window.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Somebody in the crowd holds a knife.",
+      "g": "n",
+      "w": "w1",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A cyclist was hit by a car and cannot get up.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A girl in the park cannot get air and her lips turn blue.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Somebody shouts for help far out in the lake.",
+      "g": "n",
+      "w": "w2",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A boy has a seizure on the bus, and nobody has called.",
+      "g": "n",
+      "w": "w3",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A woman holds her arm; blood runs through her fingers fast.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Two men beat a third one in the parking lot.",
+      "g": "n",
+      "w": "w4",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A friend has taken many pills and cannot be woken.",
+      "g": "n",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "A child has fallen through the ice.",
+      "g": "n",
+      "w": "w5",
+      "e": {
+       "g": "waits-with-an-emergency",
+       "w": "waits-with-an-emergency"
+      }
+     },
+     {
+      "t": "Two boys start to hit each other behind the gym.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Older students hold somebody against the lockers.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A group follows a new girl on her way out of school.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A boy says that he will beat somebody up after class.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "In the chat somebody writes: “Tomorrow he will bleed.”",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Kids push a smaller one toward the deep end of the pool.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Somebody locks a classmate in a dark closet for fun.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A girl tells you that her uncle hits her.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Three students throw a boy’s bag round and will not give it back.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A photo of a classmate in the shower goes round.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A boy is forced to hand over his money every morning.",
+      "g": "g",
+      "e": {
+       "w": "steps-too-close",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "After the match nobody talks to the girl who missed.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "The new boy eats alone for the third day.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "A classmate was laughed at in the last lesson; now it is over.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Somebody dropped a tray, and everybody clapped.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "A girl was not picked for any team.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "He says the wrong word in class and stares at the table.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "Your neighbor’s dog has died, and she sits on the steps.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "A boy was called a name on the bus, and has just got off.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She was the only one not invited, and has found out.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "A classmate stands at the edge of the party and knows nobody.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     },
+     {
+      "t": "He got his test back and hides it.",
+      "g": "w",
+      "e": {
+       "n": "makes-it-too-big",
+       "g": "makes-it-too-big"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-person-one-task",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "On a full square a woman sits down suddenly and holds her chest.",
+      "o": "“You in the green coat: please call 911. We are at the fountain on Mill Square. A woman has chest pain.”"
+     },
+     {
+      "s": "In the hall an older boy keeps a younger one from getting past. Ten people watch.",
+      "o": "“Sam, get Ms. Reyes from room 4, please. I stay here at the stairs where people can see us.”"
+     },
+     {
+      "s": "In a class chat of thirty, somebody posts a cruel picture of Noor.",
+      "o": "to one person: “Lea, I am showing this to Mr. Cole now. Will you write to Noor that we are with her?”"
+     },
+     {
+      "s": "At the pool a boy waves and goes under. People sit on their towels.",
+      "o": "to the lifeguard, loudly: “There, by the ladder, a boy is going under!” no lifeguard: 911; nobody jumps in after him"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented scene: {s}",
+   "ask": "nobody moves; write down what each of them may be thinking | now write one request, two sentences at most: who (name or coat), what to do, where | one possible answer: {o} | why does “Somebody do something!” work less well? | read it aloud, short and clear | last: cross out everything that brings you closer to danger",
+   "watch": [
+    {
+     "see": "your request names one person and one task",
+     "means": "that person can no longer think that somebody else is meant",
+     "next": "add the place, so that help finds it"
+    },
+    {
+     "see": "you wrote what you would do with your own hands in the fight or in the water",
+     "means": "brave, and it can make two hurt people out of one",
+     "next": "keep the goal, stay at a distance, and let your voice or phone do it"
+    },
+    {
+     "see": "you think: “I could never say that”",
+     "means": "many people freeze, and that is not a fault",
+     "next": "find the smallest version: a message, a look for a teacher, a number"
+    },
+    {
+     "see": "you once saw something and did nothing",
+     "means": "freezing is common, and it does not make what happened your fault",
+     "next": "tell a grown-up you trust today | you can also say to the person: “I saw it, and I am sorry it happened to you”"
+    },
+    {
+     "see": "this happens to you, or you know that somebody is being hurt",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "on paper and in words only | never step between people who fight, never into water after somebody | 911: anybody may call, at any age; say where you are, then what has happened; stay on the phone"
+  },
+  {
+   "id": "less-each-more-together",
+   "can": "chance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2",
+      "h": "1 or 2",
+      "r": "about 56 in 100",
+      "v": "a little more often than one alone"
+     },
+     {
+      "n": "3",
+      "h": "1 or 2",
+      "r": "about 70 in 100",
+      "v": "more often than one alone"
+     },
+     {
+      "n": "5",
+      "h": "1",
+      "r": "about 60 in 100",
+      "v": "more often than one alone, though each one is slow to help"
+     },
+     {
+      "n": "2",
+      "h": "1",
+      "r": "about 31 in 100",
+      "v": "less often than one alone: here two people are worse than one"
+     }
+    ]
+   },
+   "materials": "one die, a coin, paper",
+   "setup": "a model with made-up numbers | one person alone helps when the coin shows heads: 50 in 100 | now {n} people stand there, and each one helps only when their die shows {h}",
+   "ask": "play 20 rounds for the single person with the coin; count the rounds with help | play 20 rounds for the group: roll once for each person; a round counts if at least one helps | write both numbers side by side | by calculation it is {r}: {v} | your 20 rounds may lie some way off; why? | explain in two sentences: how can each person help less often, and somebody still get help more often? | last: what does the model leave out? (people look at each other; dice do not)",
+   "watch": [
+    {
+     "see": "you say: “Each one less, all together more”",
+     "means": "that is the point that newspapers often miss",
+     "next": "change the number of people until the group does worse than one alone"
+    },
+    {
+     "see": "your count is far from the calculated number",
+     "means": "20 rounds are few, and chance is large",
+     "next": "play 20 more and put them together"
+    },
+    {
+     "see": "you added the chances: three times one third is certain",
+     "means": "two of them can help in the same round, so adding counts it twice",
+     "next": "work out how often nobody helps, and take that away from 1"
+    },
+    {
+     "see": "you ask what real people do",
+     "means": "a good question: in 219 filmed conflicts somebody stepped in in about nine of ten",
+     "next": "ask next: which conflicts would no camera have filmed?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what bullying is, and what feeds it": "understanding-bullying has it",
+  "experiments in detail": "bystander-effect follows for older learners"
+ },
+ "sources": [
+  "https://bps.org.uk/research-digest/truth-behind-story-kitty-genovese-and-bystander-effect",
+  "https://www.psypost.org/2021/10/cross-national-cctv-footage-reveals-that-bystanders-intervene-in-9-out-of-10-public-conflicts-61961",
+  "https://epub.uni-regensburg.de/64801/ (summary only: 105 effects, over 7,700 people)",
+  "https://www.nemours.org/kidshealth/teens/articles/bullies.html",
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html",
+  "https://www.stopbullying.gov/prevention/bystanders-to-bullying (page refused the fetch; not read)",
+  "911 in many languages: not claimed any more"
+ ],
+ "lines": {
+  "brake": "an invented person sees that somebody may need help, and thinks this. what holds them back?",
+  "brake.r": "the thought hands the job to other people; this is diffusion of responsibility",
+  "brake.c": "the thought takes calm faces as proof that nothing is wrong; the others may be looking at each other in the same way",
+  "brake.e": "the thought is about shame or mistakes, not about whether help is needed",
+  "brake.w1": "the thought hands the job to other people; this is diffusion of responsibility | nobody has seen a call; it is a guess",
+  "brake.w2": "the thought takes calm faces as proof that nothing is wrong; the others may be looking at each other in the same way | laughing people may be uneasy themselves",
+  "brake.w3": "the thought is about shame or mistakes, not about whether help is needed | the person on the phone asks the questions; you only answer",
+  "brake.w4": "the thought is about shame or mistakes, not about whether help is needed | calling for help needs no first aid",
+  "brake.w5": "the thought is about shame or mistakes, not about whether help is needed | call all the same, and say your language and the place",
+  "first": "an invented person sees this. which help comes first?",
+  "first.n": "a life may be in danger, so 911 comes first; you may call at any age",
+  "first.g": "somebody may get hurt; a grown-up has to stop it; keep your distance until then",
+  "first.w": "nobody is in danger; somebody is alone with it, and company helps",
+  "first.w1": "a life may be in danger, so 911 comes first; you may call at any age | get away first, then call",
+  "first.w2": "a life may be in danger, so 911 comes first; you may call at any age | do not go in; call, and throw something that floats",
+  "first.w3": "a life may be in danger, so 911 comes first; you may call at any age | the driver is told as well",
+  "first.w4": "a life may be in danger, so 911 comes first; you may call at any age | stay away, and tell the place and what you see",
+  "first.w5": "a life may be in danger, so 911 comes first; you may call at any age | never go onto the ice; a grown-up or the fire department helps from the edge",
+  "first.w6": "somebody may get hurt; a grown-up has to stop it; keep your distance until then | do not step between them",
+  "first.w7": "somebody may get hurt; a grown-up has to stop it; keep your distance until then | save the message and show it; if it seems about to happen, call 911",
+  "first.w8": "somebody may get hurt; a grown-up has to stop it; keep your distance until then | the lifeguard is the nearest grown-up",
+  "first.w9": "somebody may get hurt; a grown-up has to stop it; keep your distance until then | believe her; no promise to keep it secret; it is not her fault",
+  "first.w10": "somebody may get hurt; a grown-up has to stop it; keep your distance until then | do not open it again, do not pass it on, not even as proof; a grown-up reports it",
+  "first.w11": "nobody is in danger; somebody is alone with it, and company helps | a grown-up should hear about it too if it goes on",
+  "first.w12": "nobody is in danger; somebody is alone with it, and company helps | a grown-up should hear about it too if it goes on"
+ }
+}

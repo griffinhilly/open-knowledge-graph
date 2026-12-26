@@ -1,0 +1,160 @@
+{
+ "title": "Color with a job",
+ "intro": "You are learning to give each color in a design a job. Then you can check that people can read it, even without seeing the colors.",
+ "errors": {
+  "too-strict": {
+   "means": "You may want black on white every time.",
+   "next": "Compare the ratio with the limit."
+  },
+  "forgets-that-large-needs-less": {
+   "means": "You may know one limit only.",
+   "next": "Use 3 for large text and signs, and 4.5 for small text."
+  },
+  "uses-the-rule-for-large": {
+   "means": "The two limits may have got mixed up.",
+   "next": "Remember that small letters have thin lines, so they need more."
+  },
+  "trusts-the-hue": {
+   "means": "Two different hues may feel like enough.",
+   "next": "Look at the ratio, not at the color names."
+  },
+  "color-only-is-enough": {
+   "means": "You may see the colors so well that nothing seems missing.",
+   "next": "Imagine a black-and-white print: what is left?"
+  },
+  "misses-the-second-sign": {
+   "means": "You may have overlooked a word, shape or place.",
+   "next": "Look for a second way to tell."
+  }
+ },
+ "tasks": {
+  "strong-enough-to-read": {
+   "title": "Strong enough to read?",
+   "about": "This checks that you can decide with the ratio and the use whether a pair is strong enough."
+  },
+  "take-the-color-away": {
+   "title": "Take the color away",
+   "about": "This checks that you can find messages that hang on color alone."
+  },
+  "mend-the-sign": {
+   "title": "Mend the sign",
+   "materials": "paper and pencil; no colors are needed",
+   "setup": "Here is a sign that hangs on color alone: {s}.",
+   "say": "Sketch it as it is, in gray only. What gets lost? Add a second sign: a word, a letter, a shape, a pattern or a place. Sketch it again. Ask a partner to use it with no hint, or use it yourself after an hour. Count how many things you added. Can one do the job alone? Then you may give the color back as an extra.",
+   "watch": [
+    {
+     "see": "If your new sign needs a long key:",
+     "means": "A key costs time.",
+     "next": "Write the word right where it is needed."
+    },
+    {
+     "see": "If two patterns look alike:",
+     "means": "Small patterns blur.",
+     "next": "Use plain shapes: circle, triangle, square."
+    },
+    {
+     "see": "If you took the color away for good:",
+     "means": "Color still helps those who see it.",
+     "next": "Keep both."
+    }
+   ]
+  },
+  "five-jobs-four-colors": {
+   "title": "Five jobs, four colors",
+   "materials": "paper and pencil; colored pencils or just color names",
+   "setup": "Make a small color plan for {w}.",
+   "say": "Write the jobs first: ground, text, headings, one thing to press or find, and warnings. Give each job a color, at most four colors with black and white. Write beside each if it is light or dark. Text and ground must be far apart. Test it in gray pencil: does the thing to find still stand out? Write one rule others must keep, such as “red is only for warnings”. Let a partner color one page by your rules.",
+   "watch": [
+    {
+     "see": "If you have five colors and no jobs:",
+     "means": "That is a list of favorites.",
+     "next": "Cross out each color without a job."
+    },
+    {
+     "see": "If text and ground are both middle gray:",
+     "means": "Two hues felt like enough.",
+     "next": "Make one of them much darker."
+    },
+    {
+     "see": "If the warning color is used for decoration too:",
+     "means": "Then it no longer warns.",
+     "next": "Keep it for one job."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ratio": "The web standard asks for 4.5 to 1 for small text, and 3 to 1 for large text (24 px, or bold from 18.5 px) and for signs you need. Does this pass? Tap one. Then tap the check mark.",
+  "ratio.y": "It passes.",
+  "ratio.n": "It is too weak.",
+  "ratio.w1": "For small text you need 4.5, and 6.3 reaches it.",
+  "ratio.w2": "The limit for small text is 4.5. A ratio of 7.0 meets it.",
+  "ratio.w3": "Small text asks for 4.5 to 1. This pair has 4.5.",
+  "ratio.w4": "With 12.2, the pair clears the 3 for large text.",
+  "ratio.w5": "It passes: 8.3 against a limit of 4.5 for small text.",
+  "ratio.w6": "5.9 is at least 3, the least for large text.",
+  "ratio.w7": "For small text you need 4.5, and 11.5 reaches it.",
+  "ratio.w8": "The limit for large text is 3. A ratio of 4.2 meets it.",
+  "ratio.w9": "Large text asks for 3 to 1. This pair has 3.2.",
+  "ratio.w10": "With 15.0, the pair clears the 3 for large text.",
+  "ratio.w11": "It passes: 5.7 against a limit of 3 for a sign that you must understand.",
+  "ratio.w12": "3.3 is at least 3, the least for large text.",
+  "ratio.w13": "For small text you need 4.5, and 6.3 reaches it.",
+  "ratio.w14": "The limit for small text is 4.5. A ratio of 7.0 meets it.",
+  "ratio.w15": "Large text asks for 3 to 1. This pair has 4.5.",
+  "ratio.w16": "With 12.2, the pair clears the 4.5 for small text.",
+  "ratio.w17": "It passes: 8.3 against a limit of 4.5 for small text.",
+  "ratio.w18": "5.9 is at least 3, the least for a sign that you must understand.",
+  "ratio.w19": "For small text you need 4.5, and 4.2 falls short.",
+  "ratio.w20": "The limit for a sign that you must understand is 3. A ratio of 2.6 misses it.",
+  "ratio.w21": "Small text asks for 4.5 to 1. This pair has only 1.4.",
+  "ratio.w22": "With 1.6, the pair stays under the 4.5 for small text.",
+  "ratio.w23": "Too weak: 1.1 against a limit of 3 for large text.",
+  "ratio.w24": "3.2 is less than 4.5, the least for small text.",
+  "ratio.w25": "For small text you need 4.5, and 3.3 falls short.",
+  "ratio.w26": "The limit for a sign that you must understand is 3. A ratio of 2.3 misses it.",
+  "ratio.w27": "Small text asks for 4.5 to 1. This pair has only 3.9.",
+  "ratio.w28": "With 2.6, the pair stays under the 4.5 for small text.",
+  "ratio.w29": "Too weak: 1.4 against a limit of 3 for a sign that you must understand.",
+  "ratio.w30": "1.6 is less than 3, the least for large text.",
+  "ratio.w31": "For small text you need 4.5, and 1.1 falls short.",
+  "ratio.w32": "The limit for large text is 3. A ratio of 2.3 misses it.",
+  "ratio.w33": "Small text asks for 4.5 to 1. This pair has only 3.9.",
+  "ratio.w34": "With 2.6, the pair stays under the 3 for large text.",
+  "ratio.w35": "Too weak: 1.4 against a limit of 3 for large text.",
+  "ratio.w36": "1.6 is less than 4.5, the least for small text.",
+  "alone": "Imagine this in black and white. Can everybody still get the message? Tap one. Then tap the check mark.",
+  "alone.y": "Yes, something else tells it too.",
+  "alone.n": "No, only the color tells it.",
+  "alone.w1": "Word and shape stay.",
+  "alone.w2": "The words stay.",
+  "alone.w3": "The number stays.",
+  "alone.w4": "The place tells it too.",
+  "alone.w5": "The names stay.",
+  "alone.w6": "The line under the words stays.",
+  "alone.w7": "The letters stay.",
+  "alone.w8": "The stripes stay.",
+  "alone.w9": "Pattern and label stay.",
+  "alone.w10": "The length stays.",
+  "alone.w11": "The check mark stays.",
+  "alone.w12": "The pictures stay.",
+  "alone.w13": "Line style and names stay.",
+  "alone.w14": "The name stays.",
+  "alone.w15": "The shapes differ.",
+  "alone.w16": "Without color all fields look alike.",
+  "alone.w17": "One lamp, one place, only the color changes.",
+  "alone.w18": "Without color the key is of no use.",
+  "alone.w19": "All paths would look alike.",
+  "alone.w20": "The dots lose their link to the pieces.",
+  "alone.w21": "They would look like plain words.",
+  "alone.w22": "Nobody could tell which one is green.",
+  "alone.w23": "Taken and free would look the same.",
+  "alone.w24": "Right and wrong would look the same.",
+  "alone.w25": "In gray the shirts are nearly equal.",
+  "alone.w26": "Equal grays hide the differences.",
+  "alone.w27": "The red cap is the only clue.",
+  "alone.w28": "In gray both look like plain print.",
+  "alone.w29": "Shape and size do not help.",
+  "alone.w30": "Both labels would be gray."
+ }
+}

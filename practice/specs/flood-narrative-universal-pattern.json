@@ -1,0 +1,896 @@
+{
+ "topic": "flood-narrative-universal-pattern",
+ "learner": "self",
+ "jobs": {
+  "which-telling": "recognize four texts by their details",
+  "how-far-may-we-go": "find the claim that goes too far; the count behind “every”",
+  "same-water-other-meaning": "produce a fair comparison",
+  "what-would-we-save": "a new use: a flood story for a place of today"
+ },
+ "understand": {
+  "what": "many peoples tell of a great flood that a few live through; the stories are alike in parts and differ in what the flood means",
+  "four": "four tellings in writing: from Mesopotamia (Atrahasis, about 1700 BCE, and tablet XI of the Epic of Gilgamesh), from the Bible (Noah, Genesis 6 to 9), from India (Manu and the fish, Shatapatha Brahmana, later the Mahabharata), from Greece (Deucalion and Pyrrha, in Ovid and Apollodorus)",
+  "faith": "for Jews and Christians Noah is part of the Bible; Muslims know him as the prophet Nuh from the Qur’an; Hindus honor Manu’s story, and many see the god Vishnu in the fish",
+  "link": "the texts from Mesopotamia and Genesis share so many details that scholars see a connection; how it came about is studied; for far-off stories nobody can say so without evidence",
+  "count": "flood stories are told in very many places, but “every culture” is not true or not known; about Africa scholars disagree, some lists have very few, others say that they were overlooked",
+  "ground": "geology knows many local floods and no flood that covered the whole earth at one time in human history; what a flood story means to believers is another question"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells by its details which text a line comes from"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "tells apart what is known, what goes too far and what is wrong"
+  },
+  "compare": {
+   "claim": "produce",
+   "does": "compares two tellings by the question what the flood means"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a flood story for a place of today, with a reason, a warning and something that is carried over"
+  }
+ },
+ "errors": {
+  "picks-text-m": {
+   "looks": "thinks it is Mesopotamia",
+   "suggests": "there the gods disagree, and one gives a secret warning",
+   "next": "look for a wall of reeds, noise, or gods who quarrel"
+  },
+  "picks-text-n": {
+   "looks": "thinks it is the Bible",
+   "suggests": "look for forty days, pairs of animals, an olive leaf or a rainbow",
+   "next": "read Genesis 8 and 9"
+  },
+  "picks-text-i": {
+   "looks": "thinks it is India",
+   "suggests": "look for the fish or for Manu",
+   "next": "ask who pulls the ship"
+  },
+  "picks-text-g": {
+   "looks": "thinks it is Greece",
+   "suggests": "look for the chest, Mount Parnassus or the stones",
+   "next": "ask how new people come"
+  },
+  "picks-far-h": {
+   "looks": "thinks that it holds",
+   "suggests": "look for “all”, “every”, “proves”",
+   "next": "ask how one would know it"
+  },
+  "picks-far-t": {
+   "looks": "thinks it goes too far",
+   "suggests": "perhaps the sentence is careful enough, or plainly wrong",
+   "next": "ask: could the lesson show the opposite?"
+  },
+  "picks-far-x": {
+   "looks": "thinks it is wrong",
+   "suggests": "ask which text says the opposite",
+   "next": "if there is none, it only goes too far"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-telling",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "text",
+    "groups": {
+     "m": "Mesopotamia: Atrahasis, Gilgamesh",
+     "n": "the Bible: Noah in Genesis",
+     "i": "India: Manu and the fish",
+     "g": "Greece: Deucalion and Pyrrha"
+    },
+    "items": [
+     {
+      "t": "People have become too many and too noisy, and a god cannot sleep.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One god may not betray the plan, so he tells it to a wall of reeds.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "He sends out a dove, a swallow and a raven.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "When it is over, the gods crowd round the offering, for they are hungry.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The goddess weeps over what the gods have decided.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The man who came through it gets life without end.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Tear down your house, build a boat,” whispers a god through the reeds.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The gods themselves are afraid of the storm and climb up into the highest heaven.",
+      "g": "m",
+      "e": {
+       "n": "picks-text-n",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It rains for forty days and forty nights.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A dove comes back with a fresh olive leaf.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A bow in the clouds is the sign of a promise to every living being.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "God sees that the earth is full of violence.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Pairs of all animals go in, and of some kinds seven.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He walks with God and is called just in his time.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "His three sons and their wives are on board: eight people.",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Seedtime and harvest, cold and heat shall not cease.”",
+      "g": "n",
+      "e": {
+       "m": "picks-text-m",
+       "i": "picks-text-i",
+       "g": "picks-text-g"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "In the water for washing his hands there is a tiny fish. “Look after me,” it says, “and I will save you.”",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He keeps it in a jar, then in a pit, then he carries it to the sea.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The ship is tied to a horn.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A fish pulls the ship to the northern mountain.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The one who was small and in danger is now the strongest helper.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "He ties the ship to a tree and goes down slowly as the water goes down.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In a later telling seven wise men are in the ship, and seeds of all kinds.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "He is alone afterward. Out of his offering in the water a woman, Ida, comes to be.",
+      "g": "i",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "g": "picks-text-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "His father Prometheus has warned him.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "They sit in a chest for nine days and nine nights.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Throw the bones of your mother behind you,” says the oracle.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Stones become soft, and people grow from them.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Whatever she throws becomes a woman, whatever he throws becomes a man.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The chest comes to rest on Mount Parnassus.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“The earth is our mother, and stones are her bones.”",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Two people look at the empty land and weep, because they are the last.",
+      "g": "g",
+      "e": {
+       "m": "picks-text-m",
+       "n": "picks-text-n",
+       "i": "picks-text-i"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-may-we-go",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "far",
+    "groups": {
+     "h": "it holds",
+     "t": "it goes too far",
+     "x": "it is wrong"
+    },
+    "items": [
+     {
+      "t": "Many peoples tell of a great flood.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The tablets from Mesopotamia are older than the Hebrew text of Genesis as we have it.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Some flood stories have a moral reason, and others have none that is told.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In the four tellings somebody gets a warning.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Scholars disagree about how common such stories are in Africa.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The birds in Gilgamesh and in Genesis are so alike that a link is likely.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A river that floods can be one reason why people tell such a story.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Muslims know Noah as the prophet Nuh.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In Greece new people come from stones, in Genesis from Noah’s family.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Some flood stories were first written down after missionaries had come.",
+      "g": "h",
+      "e": {
+       "t": "picks-far-t",
+       "x": "picks-far-x"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Every culture on earth has a flood story.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "All flood stories come from one single flood.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The Black Sea filled up, and that is where the story of Noah comes from.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "People tell flood stories because all human beings are born with them.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two flood stories are alike, so one people must have learned it from the other.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The first person who told the Greek flood story had lived through a flood.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The noise in Atrahasis certainly stands for too many people in the cities.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The fish in Manu’s story shows that the first tellers were fishermen.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Traders from Mesopotamia brought the flood story to Greece.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Mud layers near one old city prove the whole story on the tablets.",
+      "g": "t",
+      "e": {
+       "h": "picks-far-h",
+       "x": "picks-far-x"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "In all tellings a man builds an ark and takes animals along.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "In all tellings the flood is sent to punish wicked people.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The Greek story is told in the Bible.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In the Epic of Gilgamesh it rains for forty days.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In Genesis the gods quarrel about the flood.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The Indian text says that Manu found the fish in a net.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The oldest flood text we have was written by Ovid.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "All flood stories end with a rainbow.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Nobody has ever found old tablets with a flood story.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "In every flood story eight people are left.",
+      "g": "x",
+      "e": {
+       "h": "picks-far-h",
+       "t": "picks-far-t"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-water-other-meaning",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Mesopotamia, Atrahasis: people are too noisy; the god Enlil sends the flood; the god Enki warns one man in secret; afterward the gods are hungry and sorry",
+      "b": "Genesis: the earth is full of violence; one God sends the flood and warns Noah, who is just; afterward God promises never to do it again, and the bow is the sign",
+      "q": "what does each telling say about who is in charge of the world?"
+     },
+     {
+      "a": "India, Shatapatha Brahmana: Manu protects a tiny fish; it grows, warns him and pulls his ship; no reason for the flood is given",
+      "b": "Greece, Apollodorus and Ovid: Zeus is angry with people; Prometheus warns his son; Deucalion and Pyrrha make people from stones",
+      "q": "what does each telling say about help and thanks?"
+     },
+     {
+      "a": "Genesis: Noah’s family and pairs of animals; an olive leaf; a promise to every living being",
+      "b": "India, Mahabharata: Manu, seven wise men and seeds of all kinds; a fish that many Hindus honor as Vishnu",
+      "q": "what is it that must be carried over into the new world?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "telling one: {a} | telling two: {b}",
+   "ask": "make a table: reason, who warns, who is saved, what comes after | mark what is alike | choose the one difference that matters most to you | answer: {q} | write 60 to 80 words; name both texts | check: would somebody for whom this story is holy accept your sentence?",
+   "watch": [
+    {
+     "see": "you call one of them “the real one”",
+     "means": "some people believe this of theirs, and they may; here you compare",
+     "next": "write “in this telling”"
+    },
+    {
+     "see": "you call them “only myths”",
+     "means": "for many people at least one of them is part of their faith",
+     "next": "write what the text says and leave the judgment out"
+    },
+    {
+     "see": "you see only likenesses",
+     "means": "the water is alike, the reasons are not",
+     "next": "look at the first line of your table"
+    }
+   ],
+   "safety": "Two of these tellings belong to living faiths. You do not have to say what you or your family believe."
+  },
+  {
+   "id": "what-would-we-save",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a town by a river, whose oldest bridge has a mark for every high water",
+      "w": "an old woman reads the marks",
+      "s": "what does everybody want to save, and what does nobody think of?"
+     },
+     {
+      "p": "a city of the year 2150 behind a sea wall",
+      "w": "a girl who measures the water every day",
+      "s": "what must not be forgotten: a language, a recipe, a law?"
+     },
+     {
+      "p": "a space station with a leaking water tank",
+      "w": "a repair robot that nobody listens to",
+      "s": "who may decide what goes along?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p}",
+   "ask": "the one who warns: {w} | decide why the water comes: by chance, by a mistake, or by somebody’s will | think about: {s} | write 150 words; let everybody get to safety in time | end with the first morning after | under it write two sentences: what does your flood mean, and which of the four old tellings is nearest to it?",
+   "watch": [
+    {
+     "see": "your flood is only bad luck",
+     "means": "that is allowed; then the story asks something else",
+     "next": "write what people make of it afterward"
+    },
+    {
+     "see": "a wise man saves all, and the others only follow",
+     "means": "look who is standing in the second row",
+     "next": "give one of them an idea"
+    },
+    {
+     "see": "the water frightens you",
+     "means": "stay with the plan and the first morning",
+     "next": "leave out the storm itself"
+    }
+   ],
+   "safety": "In a real flood nobody walks or drives through the water. Go up to higher ground at once, do what the officials say, and call 911 if somebody is in danger."
+  }
+ ],
+ "left_out": {
+  "flood stories of Native nations": "they belong to living nations and were often written down by missionaries; named as existing, not told",
+  "whether the story of Noah happened": "a question of faith and of reading the Bible; not scored",
+  "born, traveled, same life": "archetype-universal-pattern",
+  "the violent end of the giants and drowning people": "not described"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flood_myth",
+  "https://en.wikipedia.org/wiki/Atra-Hasis",
+  "https://en.wikipedia.org/wiki/Deucalion",
+  "https://en.wikipedia.org/wiki/Matsya",
+  "https://dash.harvard.edu/handle/1/8460265 (Witzel on flood stories, Africa and Australia; summary only)",
+  "https://www.helsinki.fi/assets/drupal/s3fs-public/from_d7/rmn15_7_dhuy-flood.pdf (survey, “very rare in Africa”; summary only)",
+  "https://ncse.ngo/flood-mesopotamian-archaeological-evidence (summary only: local floods of different dates)"
+ ],
+ "lines": {
+  "text": "in which telling does this stand?",
+  "text.m": "the clay tablets have it",
+  "text.n": "it is told in Genesis 6 to 9",
+  "text.i": "the fish is the sign of this telling",
+  "text.g": "the two people in the chest and the stones are the sign",
+  "text.w1": "the noise is the reason in Atrahasis",
+  "text.w2": "the man behind the wall hears it",
+  "text.w3": "three birds, in this order, stand in Gilgamesh",
+  "text.w4": "they had missed the people who fed them",
+  "text.w5": "the gods are not of one mind",
+  "text.w6": "so he can tell Gilgamesh about it",
+  "text.w7": "the secret warning",
+  "text.w8": "here even gods are frightened",
+  "text.w9": "the forty days are from Genesis",
+  "text.w10": "the leaf shows that the trees are free",
+  "text.w11": "the covenant with the rainbow",
+  "text.w12": "this is the reason that Genesis gives",
+  "text.w13": "the animals are counted in Genesis",
+  "text.w14": "so Noah is described",
+  "text.w15": "Shem, Ham and Japheth with their wives",
+  "text.w16": "the promise after the flood",
+  "text.w17": "the fish asks for help first",
+  "text.w18": "the fish outgrows each place",
+  "text.w19": "the great fish has the horn",
+  "text.w20": "no other telling has this helper",
+  "text.w21": "kindness to the fish comes back",
+  "text.w22": "so the fish has advised him",
+  "text.w23": "the Mahabharata adds them",
+  "text.w24": "from the two come the people",
+  "text.w25": "the Titan knows what Zeus is planning",
+  "text.w26": "not a ship but a chest, in Apollodorus",
+  "text.w27": "they must first understand the riddle",
+  "text.w28": "the new people come from stones",
+  "text.w29": "she is Pyrrha, he is Deucalion",
+  "text.w30": "the mountain lies in Greece",
+  "text.w31": "so they solve the riddle",
+  "text.w32": "Ovid tells of this quiet moment",
+  "far": "how does this sentence stand to what the lesson says?",
+  "far.h": "it says no more than the evidence",
+  "far.t": "something in it may be right, but nobody can know so much",
+  "far.x": "a text or a fact speaks against it",
+  "far.w1": "“many” is well supported",
+  "far.w2": "the dates of the tablets are known",
+  "far.w3": "in the oldest text about Manu no reason is given",
+  "far.w4": "God, a god behind the reeds, a fish and Prometheus",
+  "far.w5": "some lists have few, others say they were overlooked",
+  "far.w6": "a rare detail in neighboring lands",
+  "far.w7": "“can be one reason” claims little",
+  "far.w8": "he is in the Qur’an",
+  "far.w9": "both texts say so clearly",
+  "far.w10": "so an influence must be checked",
+  "far.w11": "nobody has checked every culture",
+  "far.w12": "for many of them no event is known at all",
+  "far.w13": "the idea is argued about, and the link is a guess",
+  "far.w14": "that is a theory, not a finding",
+  "far.w15": "“must” needs a road and a date",
+  "far.w16": "Nobody knows who told it first.",
+  "far.w17": "a possible reading, not certain",
+  "far.w18": "a fish in a story proves no job",
+  "far.w19": "a road is possible, but nobody has shown it",
+  "far.w20": "they show a flood there, not the boat and the birds",
+  "far.w21": "in Apollodorus there is only a chest and no animals",
+  "far.w22": "in Atrahasis the noise is the reason",
+  "far.w23": "Deucalion stands in Greek and Roman books",
+  "far.w24": "there the storm lasts six days and seven nights",
+  "far.w25": "Genesis has one God",
+  "far.w26": "it was in the water for his hands",
+  "far.w27": "Atrahasis is about 1,700 years older",
+  "far.w28": "the bow in the clouds is in Genesis",
+  "far.w29": "they lie in museums today",
+  "far.w30": "Manu is alone, and in Greece there are two"
+ }
+}

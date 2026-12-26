@@ -1,0 +1,758 @@
+{
+ "topic": "charcoal-blending-and-dust-technique",
+ "learner": "self",
+ "understand": {
+  "loose": "charcoal lies loosely on the paper, so you can add it, move it and take it away",
+  "tools": "finger, paper stump, soft cloth and brush move it; kneaded eraser and cloth also lift it; each leaves another trace",
+  "order": "large gray first, then blend, then the darkest darks and clean lights last; blending after them pulls black and white together",
+  "contrast": "blending makes neighbors more alike; it does not make the darkest place darker",
+  "gray": "gray can be laid on without a stick: rub a cloth over a patch of charcoal and wipe it on",
+  "dust": "fine dust must not be blown or breathed in; tap the sheet over newspaper, wipe up with a damp cloth; making charcoal powder with a blade or sandpaper is not part of this page",
+  "fixative": "spray fixative holds solvents: only a grown-up or teacher uses it, outdoors or where the air is drawn off; learners lay a clean sheet over the drawing",
+  "pencil": "a soft pencil does all these trials too, more weakly"
+ },
+ "can": {
+  "does": {
+   "claim": "recognize",
+   "does": "says whether a step adds, moves or lifts charcoal"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "explains order and contrast with gray numbers, and says who does what with dust and spray"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests what early and late blending do to black and white"
+  },
+  "lift": {
+   "claim": "transfer",
+   "does": "makes light by lifting out of a gray ground"
+  }
+ },
+ "errors": {
+  "adds-by-rubbing": {
+   "looks": "thinks that blending brings new charcoal",
+   "suggests": "the patch may look fuller",
+   "next": "ask: did anything new come onto the paper?"
+  },
+  "lifts-by-rubbing": {
+   "looks": "thinks that every rubbing takes charcoal away",
+   "suggests": "cloth and finger do both a little",
+   "next": "look at the tool: is it there to take away or to spread?"
+  },
+  "blends-last": {
+   "looks": "blends after the darkest marks",
+   "suggests": "smooth looks finished",
+   "next": "write the gray numbers before and after"
+  },
+  "dust-is-harmless": {
+   "looks": "treats dust or spray as harmless",
+   "suggests": "you can hardly see it in the air",
+   "next": "who does it, where, and what does a damp cloth do?"
+  },
+  "adding-is-moving": {
+   "looks": "overlooks that new charcoal comes on",
+   "suggests": "the tool may be the same",
+   "next": "ask where the black came from"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-move-or-lift",
+   "can": "does",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "does",
+    "groups": {
+     "a": "adds charcoal",
+     "m": "moves charcoal",
+     "l": "takes charcoal away"
+    },
+    "items": [
+     {
+      "t": "You lay the stick on its side and pull it across clean paper.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You press the tip into the pupil of a drawn eye.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You rub a cloth over a black scrap, then wipe it on the empty sky.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A used paper stump, black at its tip, draws a gray twig on white.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "After blending you go over the shadow with the stick once more.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You darken a door with the soft end of a new stick.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You sign your name in the corner with a charcoal pencil.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You draw a second set of lines across the first.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Your sooty thumb leaves a print on the clean margin.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You shade the dark side of a jug, one layer over the other.",
+      "g": "a",
+      "e": {
+       "m": "adding-is-moving",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A clean finger rubs across the border of dark and light.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You draw small circles with a clean stump inside a gray patch.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A soft dry brush strokes back and forth over fresh lines until they blur.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Your sleeve drags across the drawing and smears the roof into the sky.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You fold a paper towel and even out a streaky background.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "With the side of your hand you soften all folds of a coat.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A stump pulls a dark line out into a shadow.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "You push gray into the corner of a drawn window with a cotton swab.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Two gray fields are rubbed into one another where they meet.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You rub a patch, and it gets smoother but not darker.",
+      "g": "m",
+      "e": {
+       "a": "adds-by-rubbing",
+       "l": "lifts-by-rubbing"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You press a kneaded eraser on a cheek and lift it straight up.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The corner of an eraser cuts a bright line for a wet twig.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You tap the back of the sheet over newspaper.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A clean soft cloth wipes lightly over a sky that is too dark, and the cloth turns black.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A ball of fresh bread crumb is rolled over a gray patch.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You erase a circle and get a moon.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A strip of low-tack tape is pressed on lightly and pulled off, gray below.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You dab, turn the eraser to a clean side, and dab again.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The highlight on an apple is lifted out at the very end.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You wipe a mistake out with a clean paper towel and see the paper again.",
+      "g": "l",
+      "e": {
+       "a": "adds-by-rubbing",
+       "m": "adding-is-moving"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-and-after",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ord",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Gray 0 is white, 10 is black. A patch of 10 lies beside a patch of 2. You blend them into one.",
+      "a": "about 6",
+      "no": {
+       "about 10": "adds-by-rubbing",
+       "about 2": "lifts-by-rubbing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Before blending the darkest place is 9, the lightest 1. After it 7 and 3.",
+      "a": "It went from 8 down to 4.",
+      "no": {
+       "It went from 8 up to 10.": "adds-by-rubbing",
+       "It stayed the same.": "blends-last"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plan: 1 broad gray. 2 darkest darks. 3 blend everything.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 2": "blends-last",
+       "none": "blends-last"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You blended at the end, and your portrait of a clown looks foggy.",
+      "a": "new darks and a few lifted lights",
+      "no": {
+       "one more round of blending all over": "blends-last",
+       "a clean stump over the eyes": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A drawing is full of loose dust.",
+      "a": "tap it off over newspaper",
+      "no": {
+       "blow it off the sheet and the table": "dust-is-harmless",
+       "fan it off with a book": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "There is black dust on the table after drawing.",
+      "a": "a damp cloth",
+      "no": {
+       "a dry broom": "dust-is-harmless",
+       "a hair dryer": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A label says “spray fixative”. You are alone at home and want your drawing to stop smearing.",
+      "a": "lay a clean sheet over it",
+      "no": {
+       "spray it by the open window": "dust-is-harmless",
+       "use hairspray on it": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A page tells you to scrape a charcoal stick with a blade to get powder.",
+      "a": "wipe with a cloth that holds charcoal",
+      "no": {
+       "scrape the stick over a wastebasket": "dust-is-harmless",
+       "sand it over the open sheet": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Your friend has asthma and wants to try the same picture.",
+      "a": "a soft pencil",
+      "no": {
+       "powdered charcoal": "dust-is-harmless",
+       "soft pastel": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A clean stump rubs a gray patch of 5. No new charcoal comes on.",
+      "a": "No, blending adds nothing.",
+      "no": {
+       "Yes, if you rub long enough.": "adds-by-rubbing",
+       "Yes, if you press hard enough.": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A dirty stump rubs over clean white paper and leaves gray.",
+      "a": "No, the stump brought it.",
+      "no": {
+       "Yes, rubbing makes charcoal.": "adds-by-rubbing",
+       "Yes, paper turns gray by itself.": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want a bright moon in a gray sky.",
+      "a": "gray sky first, then lift out the moon",
+      "no": {
+       "blend the sky round a drawn moon": "blends-last",
+       "rub white paper until it shines": "lifts-by-rubbing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The bare paper is 0. You lift gray out with an eraser and reach 1.",
+      "a": "Some grains stay in the hollows.",
+      "no": {
+       "The eraser adds a little gray of its own.": "adds-by-rubbing",
+       "Paper gets darker with time.": "lifts-by-rubbing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You rubbed the gray in hard with your finger. Later you want a pure white there.",
+      "a": "The grains sit deep in the paper.",
+      "no": {
+       "The finger took all grains away.": "lifts-by-rubbing",
+       "The paper has no hollows left to fill.": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two halves of a drawing: A blended first, darks set after. B darks first, blended last. Darkest place: A 9, B 6.",
+      "a": "Order matters here.",
+      "no": {
+       "B had better charcoal.": "adds-by-rubbing",
+       "Order has no effect.": "blends-last"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You blend with a finger and with a stump. The finger patch looks a bit darker.",
+      "a": "the charcoal below both",
+      "no": {
+       "the length of finger and stump": "lifts-by-rubbing",
+       "the time of day": "lifts-by-rubbing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want fog in the distance and a crisp fence in front.",
+      "a": "fog, blend, fence",
+      "no": {
+       "fence, fog, blend": "blends-last",
+       "fog, fence, blend": "blends-last"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Charcoal is on your hands, and you want an apple.",
+      "a": "washing hands with soap",
+      "no": {
+       "wiping hands on your face": "dust-is-harmless",
+       "blowing on your fingers": "dust-is-harmless"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two grays, 8 and 4, are blended where they meet. Farther away nothing is rubbed.",
+      "a": "the unrubbed part",
+      "no": {
+       "the border between them": "blends-last",
+       "the whole left patch": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A pupil says: “I blend everything, so it looks real.”",
+      "a": "a sharp key",
+      "no": {
+       "a cloud at noon": "blends-last",
+       "smoke over a roof": "blends-last"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want a shadow that is black and still soft at its rim.",
+      "a": "set the black, blend only the rim",
+      "no": {
+       "blend it all together for a very long time": "blends-last",
+       "draw a black line round it": "adds-by-rubbing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You did all trials with a soft pencil. The darkest gray is 7, with charcoal it was 10.",
+      "a": "what order and blending do",
+      "no": {
+       "nothing about blending": "lifts-by-rubbing",
+       "how black charcoal is": "adds-by-rubbing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "blend-early-blend-late",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a mug beside a window"
+     },
+     {
+      "p": "a hill, a dark hut, a pale moon"
+     },
+     {
+      "p": "a black shoe on a white box"
+     }
+    ]
+   },
+   "materials": "charcoal or a soft pencil, a paper stump or a folded paper towel, eraser, paper, old newspaper, a damp cloth; a gray strip in five steps that you make first",
+   "setup": "you draw it twice, small: {p}",
+   "ask": "make a gray strip: five squares, 0 white, 4 black | drawing A: broad grays, blend them, then set the darkest places, then lift out the lightest | drawing B: broad grays, the darkest places, the lightest, and blend everything at the end | give both the same amount of charcoal and the same time | compare with the strip: write the darkest and the lightest number of A and of B; subtract | turn both upside down: which one can you still read from across the room? | save B: you may set five strokes with the stick and five with the eraser; which of them does most? | write a rule with the word before",
+   "watch": [
+    {
+     "see": "both have the same numbers",
+     "means": "B was hardly blended, or A was blended again",
+     "next": "blend B once more, all over"
+    },
+    {
+     "see": "A looks dirty",
+     "means": "the dirty stump was used in the light",
+     "next": "keep one stump for dark and one for light"
+    },
+    {
+     "see": "you like B, because it is foggy",
+     "means": "fog can be what you want",
+     "next": "write down what B would be good for"
+    },
+    {
+     "see": "the paper is shiny and takes no more",
+     "means": "it was rubbed too hard",
+     "next": "use a lighter hand, or rougher paper"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after; with asthma or a cough take a soft pencil, no charcoal | no fixative spray and no hairspray: lay a clean sheet over the drawing instead"
+  },
+  {
+   "id": "draw-with-light",
+   "can": "lift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a candle flame drawn from your head, no real candle",
+      "l": "the flame, then its light on the table"
+     },
+     {
+      "p": "a street in rain",
+      "l": "the lamp, then its streaks on the ground"
+     },
+     {
+      "p": "a stone wall in the evening",
+      "l": "the top edges of the stones"
+     }
+    ]
+   },
+   "materials": "charcoal or a soft pencil, a soft cloth or paper towel, eraser, scrap paper, paper, old newspaper, a damp cloth",
+   "setup": "light out of gray: {p}",
+   "ask": "rub a dark patch on scrap paper; wipe a cloth over it and then over your sheet, until all of it is an even middle gray | no powder needed, no scraping | take away first: {l} | only then add: five dark places with the stick | step back: is the lightest place where you want the viewer to look? | count: how many places are lifted, how many added? | check with a hole in a paper strip: is your lightest light really lighter than all others? | lay a clean sheet over it and store it flat",
+   "watch": [
+    {
+     "see": "the light does not come out",
+     "means": "the gray was rubbed in too hard",
+     "next": "next time wipe the ground on gently"
+    },
+    {
+     "see": "there are lights everywhere",
+     "means": "then none of them leads",
+     "next": "close all but three with a clean finger"
+    },
+    {
+     "see": "the ground is streaky",
+     "means": "the cloth had too much on it",
+     "next": "go over it with a clean side"
+    },
+    {
+     "see": "dust lies on the sheet",
+     "means": "that is loose charcoal",
+     "next": "tap it onto newspaper, do not blow"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after; with asthma or a cough take a soft pencil, no charcoal | no fixative spray and no hairspray: lay a clean sheet over the drawing instead"
+  }
+ ],
+ "left_out": {
+  "first steps with charcoal": "charcoal-drawing (younger twin: eraser light, found and lost edges, soft and compressed)",
+  "making powder from sticks": "dust; not offered",
+  "which look is more beautiful": "a matter of taste"
+ },
+ "sources": [
+  "https://www.kent.edu/facilitiesplanning/art-safety-painting-and-drawing",
+  "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/art-class-teachers.html",
+  "https://doh.wa.gov/ro/node/17085",
+  "https://www.acmiart.org/materials-safety"
+ ],
+ "lines": {
+  "does": "What does this step mainly do with the charcoal?",
+  "does.a": "New black comes onto the paper.",
+  "does.m": "What lies there is spread or pushed about.",
+  "does.l": "Some of it leaves the paper.",
+  "does.w1": "The stick leaves a new broad track.",
+  "does.w2": "The tip leaves new black.",
+  "does.w3": "The cloth carries new gray to an empty place.",
+  "does.w4": "On white paper the stump leaves what it carried.",
+  "does.w5": "The stick brings back dark that was spread out.",
+  "does.w6": "The new stick leaves its charcoal on the door.",
+  "does.w7": "The letters are new marks.",
+  "does.w8": "More lines mean more charcoal.",
+  "does.w9": "The print was not there before. It came from the thumb.",
+  "does.w10": "Every layer brings some more.",
+  "does.w11": "The finger pulls the dark over the border.",
+  "does.w12": "It pushes the grains into the white gaps.",
+  "does.w13": "The lines spread. Hardly anything leaves the sheet.",
+  "does.w14": "The roof is spread out by accident.",
+  "does.w15": "Streaks are spread into one gray.",
+  "does.w16": "The hand spreads the dark of the folds.",
+  "does.w17": "The line gets paler as its black is spread.",
+  "does.w18": "The gray from beside it is moved.",
+  "does.w19": "Both fields share what they have.",
+  "does.w20": "Nothing new came on. The grains are only spread more evenly.",
+  "does.w21": "The grains stick to the eraser and leave with it.",
+  "does.w22": "The eraser takes the gray off along the line.",
+  "does.w23": "Loose grains fall off onto the newspaper.",
+  "does.w24": "What is on the cloth is no longer on the paper.",
+  "does.w25": "The crumb picks up grains, as artists did before rubber erasers.",
+  "does.w26": "The moon is paper that is bare again.",
+  "does.w27": "The gray underside shows what the tape took.",
+  "does.w28": "A clean side can take up more.",
+  "does.w29": "Lifting out means taking charcoal away.",
+  "does.w30": "Bare paper shows that the charcoal has gone.",
+  "ord.i1": "Which gray is likely?",
+  "ord.i1.why": "Blending shares out what is there. 6 lies between 2 and 10.",
+  "ord.i2": "What happened to the contrast?",
+  "ord.i2.why": "9 minus 1 is 8, 7 minus 3 is 4.",
+  "ord.i3": "Which two steps should change places?",
+  "ord.i3.why": "Blend first, then set the darkest places on top. So they stay black.",
+  "ord.i4": "What brings it back?",
+  "ord.i4.why": "Black and white have to be put back. Blending cannot make them.",
+  "ord.i5": "What do you do with it?",
+  "ord.i5.why": "Blown dust gets into the air you breathe. A damp cloth takes the rest.",
+  "ord.i6": "What do you use?",
+  "ord.i6.why": "A damp cloth holds the dust. Broom and hair dryer whirl it up.",
+  "ord.i7": "What do you do?",
+  "ord.i7.why": "Fixative holds solvents and is not for you. A grown-up or teacher uses it outdoors or where air is drawn off.",
+  "ord.i8": "What is the better way to a gray ground?",
+  "ord.i8.why": "The cloth takes gray from a scrap patch. There is no blade and little dust.",
+  "ord.i9": "Which material do you hand over?",
+  "ord.i9.why": "A pencil makes far less dust and can be blended too.",
+  "ord.i10": "Can the patch turn to an even 8?",
+  "ord.i10.why": "It may look fuller, since white gaps close. For a real dark you need more charcoal.",
+  "ord.i11": "Does this break the rule “blending adds nothing”?",
+  "ord.i11.why": "The stump had carried grains from the last patch.",
+  "ord.i12": "Which way is quickest?",
+  "ord.i12.why": "An eraser can draw light into gray.",
+  "ord.i13": "Why not 0?",
+  "ord.i13.why": "Grains that were pushed deep hold on.",
+  "ord.i14": "What is the difficulty?",
+  "ord.i14.why": "Where you want light later, rub gently or leave the paper free.",
+  "ord.i15": "What does the trial show?",
+  "ord.i15.why": "Materials were alike, the order was not.",
+  "ord.i16": "What else must be equal before you say why?",
+  "ord.i16.why": "If one patch had more charcoal from the start, the test says nothing about tools.",
+  "ord.i17": "Which order works?",
+  "ord.i17.why": "Blend the fog before the fence is there. It then stays crisp.",
+  "ord.i18": "What comes first?",
+  "ord.i18.why": "Dust and dirt do not belong in the mouth. Wash with soap and water.",
+  "ord.i19": "Which gray is still 8?",
+  "ord.i19.why": "Only what is rubbed changes. Blend small places and keep the rest.",
+  "ord.i20": "Which thing shows that this goes too far?",
+  "ord.i20.why": "A key has sharp borders. Blended all over, it looks like a stain.",
+  "ord.i21": "What do you do?",
+  "ord.i21.why": "The middle stays untouched and dark, and the rim goes over softly.",
+  "ord.i22": "What can you still learn with the pencil?",
+  "ord.i22.why": "The rules are the same, only the range is smaller."
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "title": "Cues that lead the eye",
+ "intro": "You are learning which cues point somewhere, which only stand out, and what tests found about them.",
+ "errors": {
+  "misses-the-pointer": {
+   "means": "You may have looked only for drawn lines.",
+   "next": "Ask which thing here has a front and a back."
+  },
+  "follows-the-wrong-end": {
+   "means": "Lines have no front, but glances and arrows do.",
+   "next": "Find the tip, the hand or the eye."
+  },
+  "place-for-direction": {
+   "means": "Standing out and pointing both catch attention.",
+   "next": "Cover the thing and ask whether anything still tells you which way."
+  },
+  "cue-as-command": {
+   "means": "Books often say that the eye follows.",
+   "next": "Say how many of ten, not everybody."
+  },
+  "more-than-the-test": {
+   "means": "Looked at and liked are easy to mix up.",
+   "next": "Ask what exactly was counted."
+  }
+ },
+ "tasks": {
+  "pointing-or-standing-out": {
+   "title": "Pointing or standing out?",
+   "about": "This checks that you can tell a cue that points from one that only stands out."
+  },
+  "where-does-the-cue-lead": {
+   "title": "Where does the cue lead?",
+   "about": "This checks that you can judge where cues send a viewer and what tests show."
+  },
+  "three-cues-one-target": {
+   "title": "Three cues, one target",
+   "materials": "pencil and paper",
+   "setup": "Target: {g}.",
+   "say": "Draw the scene three times, small and without words. One: use a pointer, such as a hand, arrow or glance. Two: use a row or line that ends at the target. Three: make the target differ from its neighbors, without color.\nShow each to a partner for three seconds and ask, “Which one was meant?” Alone, look again after a day. Count the hits. Then put the message in words, as for a phone call.",
+   "watch": [
+    {
+     "see": "If your partner names the pointing hand and not the target:",
+     "means": "The hand itself stood out most.",
+     "next": "Make it smaller or paler, and the target clearer."
+    },
+    {
+     "see": "If your row is read the other way:",
+     "means": "A row has no front.",
+     "next": "Let the things grow, or put a figure at the start."
+    },
+    {
+     "see": "When all three work:",
+     "means": "You may have more in each than you need.",
+     "next": "Remove what you can and test again."
+    }
+   ]
+  },
+  "turn-the-face": {
+   "title": "Turn it around",
+   "materials": "pencil and paper",
+   "setup": "Version A: {p}.\nVersion B: {q}.",
+   "say": "Draw version A in the middle of a small sheet, with a small star on two opposite sides of it. In version B, turn the thing and keep the stars in place. Ask people to put a finger on the star they see first. Each person sees only one version.\nTally A and B. Did turning change the numbers? How many did not follow? Write one sentence with numbers in it.",
+   "watch": [
+    {
+     "see": "If almost all follow:",
+     "means": "That is a strong cue in a very empty picture.",
+     "next": "Add ten other things to the sheet and test again."
+    },
+    {
+     "see": "If half follow and half do not:",
+     "means": "With two stars, chance would give the same.",
+     "next": "Ask more people before you decide."
+    },
+    {
+     "see": "If you asked the same person twice:",
+     "means": "The second time, the person knows what it is about.",
+     "next": "Count only the first answer."
+    }
+   ],
+   "safety": "Ask people you know; no names on the tally sheet."
+  }
+ },
+ "lines": {
+  "cue": "What does the thing do in the picture? Tap one. Then tap the check mark.",
+  "cue.p": "It has a front, or it leads along a way, so it gives a direction.",
+  "cue.o": "It differs from what is around it; that marks its own place and gives no direction.",
+  "cue.n": "It is like all its neighbors and has no front.",
+  "lead.i1": "Which change makes her glance point to the text? Tap one. Then tap the check mark.",
+  "lead.i1.why": "A glance points where the eyes look; only turning it or changing sides brings the text there.",
+  "lead.i2": "Where does it send people? Tap one. Then tap the check mark.",
+  "lead.i2.why": "The tip is the front.",
+  "lead.i3": "Which of the two does the line point at? Tap one. Then tap the check mark.",
+  "lead.i3.why": "It links the two; to point, it needs a tip, or something that makes one end the start.",
+  "lead.i4": "What does this show? Tap one. Then tap the check mark.",
+  "lead.i4.why": "Odds are not certainty, and this number is about looking, not about buying.",
+  "lead.i5": "Which sentence fits? Tap one. Then tap the check mark.",
+  "lead.i5.why": "Whether somebody looked and for how long are two different counts.",
+  "lead.i6": "You want readers to get to the text. Which face helps more? Tap one. Then tap the check mark.",
+  "lead.i6.why": "The face that looked away sent more looks to the text than the one that looked out.",
+  "lead.i7": "What must be added? Tap one. Then tap the check mark.",
+  "lead.i7.why": "A word works without color; brighter green is still a color.",
+  "lead.i8": "What is the problem? Tap one. Then tap the check mark.",
+  "lead.i8.why": "A viewer has to choose between them; turn or remove one.",
+  "lead.i9": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "lead.i9.why": "The order was often not the planned one; the other two sentences fit the result.",
+  "lead.i10": "What makes that one boat noticeable? Tap one. Then tap the check mark.",
+  "lead.i10.why": "It is the only one of its kind; one boat to the right among ten to the left would do the same.",
+  "lead.i11": "Where does the row build up to? Tap one. Then tap the check mark.",
+  "lead.i11.why": "The steps grow to the right, so the row builds up there. Whether viewers look there first has to be tested.",
+  "lead.i12": "Which cue marks its place without pointing? Tap one. Then tap the check mark.",
+  "lead.i12.why": "The frame makes the number stand out; the hand has a direction.",
+  "lead.i13": "What do you do with the sentence? Tap one. Then tap the check mark.",
+  "lead.i13.why": "Seven people did otherwise, so it is no must.",
+  "lead.i14": "Which way does the arrow point for the person outside? Tap one. Then tap the check mark.",
+  "lead.i14.why": "Seen from behind, left and right change places.",
+  "lead.i15": "What is the better wording? Tap one. Then tap the check mark.",
+  "lead.i15.why": "A name works on any screen, and also for someone who listens to the page.",
+  "lead.i16": "What does the direction of the runner point to? Tap one. Then tap the check mark.",
+  "lead.i16.why": "The runner faces the near edge. It can be wanted: somebody leaves.",
+  "lead.i17": "Which common direction do the glances give? Tap one. Then tap the check mark.",
+  "lead.i17.why": "They cancel out; no direction occurs more than once.",
+  "lead.i18": "What is the best reply? Tap one. Then tap the check mark.",
+  "lead.i18.why": "Where a language runs from right to left, scanning of web pages was found mirrored as well.",
+  "lead.i19": "What stands out more, and what follows? Tap one. Then tap the check mark.",
+  "lead.i19.why": "Standing out depends on the neighbors; a pale sign next to something large and blinking loses.",
+  "lead.i20": "What is the mistake? Tap one. Then tap the check mark.",
+  "lead.i20.why": "The count is about eyes; liking has to be asked for.",
+  "lead.i21": "What happens to the lead along the curve? Tap one. Then tap the check mark.",
+  "lead.i21.why": "Close, even gaps let us join the dots; a wide gap breaks the chain.",
+  "lead.i22": "Which sentence replaces the painted arrow best? Tap one. Then tap the check mark.",
+  "lead.i22.why": "It gives direction and distance without needing eyes.",
+  "lead.i23": "What should she try first? Tap one. Then tap the check mark.",
+  "lead.i23.why": "Many pointers stand in one another’s way; with less around it, the date stands out.",
+  "lead.i24": "Which sentence do the tests support? Tap one. Then tap the check mark.",
+  "lead.i24.why": "Viewers found the main places more than chance would have it, but the order differed.",
+  "lead.i25": "Where does his glance point? Tap one. Then tap the check mark.",
+  "lead.i25.why": "A glance points where the eyes look, not where the hand is.",
+  "lead.i26": "What does the ring do? Tap one. Then tap the check mark.",
+  "lead.i26.why": "A ring has no front. It marks its place and gives no direction.",
+  "lead.i27": "Which sentence keeps to the test? Tap one. Then tap the check mark.",
+  "lead.i27.why": "The first touch was counted, and six people did otherwise. Nobody was asked about liking.",
+  "lead.i28": "Which way does it point? Tap one. Then tap the check mark.",
+  "lead.i28.why": "The fingertip is the front, and it lies on the side away from the wrist.",
+  "lead.i29": "Which one stands out more? Tap one. Then tap the check mark.",
+  "lead.i29.why": "Black differs much more from the white around it than pale gray does.",
+  "lead.i30": "What is the smallest repair? Tap one. Then tap the check mark.",
+  "lead.i30.why": "The fifth disagrees with the others. More or larger arrows leave that as it is."
+ }
+}

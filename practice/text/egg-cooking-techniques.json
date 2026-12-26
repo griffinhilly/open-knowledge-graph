@@ -25,6 +25,14 @@
   "wrong-group": {
    "means": "You may be guessing, or the groups are not clear yet.",
    "next": "Take two items together and say the reason aloud for each."
+  },
+  "expects-a-danger": {
+   "means": "You may expect a danger in every egg dish.",
+   "next": "Ask yourself: are white and yolk firm, or were the eggs pasteurized?"
+  },
+  "takes-it-for-overdone": {
+   "means": "You may have missed that this egg is not done yet.",
+   "next": "Ask yourself: is the middle firm already?"
   }
  },
  "tasks": {

@@ -15,8 +15,8 @@
    "next": "Say who would be an exception."
   },
   "sees-a-rule-that-is-not-there": {
-   "means": "This speaks of one person, though the tone is sure.",
-   "next": "Ask whether it is about one person or about people in general."
+   "means": "This speaks of one person or one talk, though the tone is sure.",
+   "next": "Ask whether it is about this one talk or about people in general."
   },
   "movement-without-meaning": {
    "means": "This movement looks lively, but it shows nothing of the content.",

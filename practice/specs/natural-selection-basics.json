@@ -33,7 +33,7 @@
  "errors": {
   "forgets-to-count-the-young": {
    "looks": "does not see that all leave the same number of young",
-   "suggests": "may think any difference is enough",
+   "suggests": "may see that something is missing, but not that all leave as many young",
    "next": "ask: who has more young: these or those?"
   },
   "mixes-up-who-chooses": {

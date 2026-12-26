@@ -27,8 +27,12 @@
    "next": "Compare only the first two words."
   },
   "sees-a-changed-fact": {
-   "means": "All the facts are there. The new order may feel like a change.",
+   "means": "All the facts are there. A new order or new words may feel like a change.",
    "next": "Tick off who, what, when and why."
+  },
+  "misses-the-subject-in-front": {
+   "means": "These first words are the subject itself, though they may look like a part put in front.",
+   "next": "Find the verb and ask who or what does it."
   }
  },
  "tasks": {

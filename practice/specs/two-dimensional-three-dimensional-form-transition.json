@@ -1,0 +1,755 @@
+{
+ "topic": "two-dimensional-three-dimensional-form-transition",
+ "learner": "self",
+ "understand": {
+  "one-many": "a flat outline fits many solids: a circle can be a ball, a disk, a can from above",
+  "marks": "each added mark tells one thing: an inner edge shows where faces meet, an oval shows a round end seen at a slant, tone that changes slowly shows a curve, a cast shadow shows where the thing stands or floats",
+  "form-cast": "form shadow lies on the thing itself and tells about its surface; cast shadow lies on something else and tells about place",
+  "light": "with one lamp all shadows fall away from it; when they do not, a careful viewer can prove the mistake, though many viewers do not notice it",
+  "flat": "a picture may stay flat on purpose: signs, many posters, many old traditions; flat is a decision, not a lower step"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "says what a mark in a drawing tells about the solid thing"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "reasons about outlines with several solids, light direction and flatness as a choice"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "turns one flat shape into three solids by adding marks"
+  },
+  "lamp": {
+   "claim": "transfer",
+   "does": "proves where the light is in a picture, or that it cannot be one light"
+  }
+ },
+ "errors": {
+  "mixes-the-two-shadows": {
+   "looks": "takes the cast shadow for the shading of the thing, or the other way round",
+   "suggests": "may use shadow as one word",
+   "next": "ask: is the dark place on the thing or on something else?"
+  },
+  "one-outline-one-solid": {
+   "looks": "says that an outline can only be one solid",
+   "suggests": "may think of the most usual thing",
+   "next": "look at a cup from three sides and draw only the outline"
+  },
+  "shadow-toward-the-lamp": {
+   "looks": "puts the shadow on the side of the lamp",
+   "suggests": "may remember dark and light as a pair without their order",
+   "next": "draw a straight line from the lamp through the thing: the shadow lies beyond it"
+  },
+  "takes-flat-for-wrong": {
+   "looks": "calls a flat picture unfinished",
+   "suggests": "may think all pictures want to look deep",
+   "next": "name a sign that works because it is flat"
+  },
+  "any-mark-makes-depth": {
+   "looks": "thinks pattern, color or a thick outline makes a solid",
+   "suggests": "may not ask what the mark says",
+   "next": "ask: which fact about the thing does this mark add?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-mark-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "f": "the form of the thing itself",
+     "p": "where it stands or floats",
+     "o": "which thing is in front",
+     "n": "nothing about depth"
+    },
+    "items": [
+     {
+      "t": "The tone of a circle goes slowly from light to dark.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Three lines meet at a corner inside a six-sided outline, so that three faces show.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The top line of a rectangle is replaced by an oval.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One face of a box gets a darker tone than the face beside it.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Bent stripes run across a sausage shape, all bowed the same way.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark band appears inside a ball, just short of its rim.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A line inside a square turns it into the front and the side of a box.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The folds of a cloth get a light and a dark side.",
+      "g": "f",
+      "e": {
+       "p": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dark patch lies on the ground and touches the foot of a cup.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Under a ball there is a dark patch with a gap between the two.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A long dark streak runs from a post across the grass.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A bird in the air gets a small dark patch on the field below it.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The dark patch of a lamp climbs up the wall behind it.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A thin dark line is drawn just where a box meets the table.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The dark patch beside a stone bends down over a step.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Two dark patches of equal size lie side by side below two kites.",
+      "g": "p",
+      "e": {
+       "f": "mixes-the-two-shadows",
+       "o": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The outline of a tree stops where a house begins.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "One apple hides a third of another.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A fence runs across the legs of a horse.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A fold of a cape covers a hand.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The rim of a cup cuts off the lower part of a spoon.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A cloud interrupts the line of a mountain.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A dog’s tail disappears behind a chair.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The sleeve ends the line of a book that the arm holds.",
+      "g": "o",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A circle is filled with one even blue.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "The outline of a square is drawn twice as thick all around.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "A triangle gets evenly spaced dots, all alike.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "A flat star is turned by a quarter.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "The name of the thing is written under a flat shape.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "A flat leaf shape gets a red outline in place of a black one.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "The background changes from white to one even yellow.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     },
+     {
+      "t": "A rectangle gets a checked pattern with equal, square checks.",
+      "g": "n",
+      "e": {
+       "f": "any-mark-makes-depth",
+       "p": "any-mark-makes-depth",
+       "o": "any-mark-makes-depth"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-solid-which-light",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "light",
+    "items": [
+     {
+      "id": "i1",
+      "a": "It fits a ball, a disk and a can from above.",
+      "no": {
+       "It is a ball, for it is round and so is a ball.": "one-outline-one-solid",
+       "It is nothing, since it has no shading.": "takes-flat-for-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "a second face",
+      "no": {
+       "a lamp": "mixes-the-two-shadows",
+       "a heavier outline": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "to the right",
+      "no": {
+       "to the left": "shadow-toward-the-lamp",
+       "on both sides alike": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "to the right, above the ball",
+      "no": {
+       "to the left, below the ball": "shadow-toward-the-lamp",
+       "straight behind the ball": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "The picture has a mistake or a second light.",
+      "no": {
+       "The posts must have quite different heights.": "mixes-the-two-shadows",
+       "One post is farther away.": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "The shadow tells about place, not about surface.",
+      "no": {
+       "The shadow is too light.": "mixes-the-two-shadows",
+       "A flat disk can never have a shadow, but a ball can.": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "tone on the disk that changes slowly",
+      "no": {
+       "a second shadow on the table": "mixes-the-two-shadows",
+       "a thicker outline": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "The ball floats in the air.",
+      "no": {
+       "The ball has become heavier.": "mixes-the-two-shadows",
+       "The ball has turned around.": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: If a drawing has shadows, it looks solid.",
+      "a": "A shadow on the ground tells only the place.",
+      "no": {
+       "Shadows have no place in good drawings.": "takes-flat-for-wrong",
+       "Only colored drawings look solid.": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "A picture can work and still be wrong.",
+      "no": {
+       "Nobody can ever check where the light comes from.": "shadow-toward-the-lamp",
+       "All pictures need two lamps.": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "The outline alone tells what to expect.",
+      "no": {
+       "Signs are made by people who cannot shade.": "takes-flat-for-wrong",
+       "Black things have no form.": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Leo: “It is flat, so the artist cannot shade.”\nMei: “It is flat, and the other posters by this artist are shaded.”",
+      "a": "Mei, since she shows it was a choice.",
+      "no": {
+       "Leo, since flat always means unable.": "takes-flat-for-wrong",
+       "Neither, since posters are never flat.": "takes-flat-for-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "an oval on top and a bent bottom line",
+      "no": {
+       "a dark, wide shadow on the wall behind it": "mixes-the-two-shadows",
+       "a row of even dots across it": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "three lines that meet in one inner point",
+      "no": {
+       "a second outline around it": "any-mark-makes-depth",
+       "one level line through the middle": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "The lines fit both solids.",
+      "no": {
+       "One of the lines is too long.": "any-mark-makes-depth",
+       "Viewers do not look closely.": "one-outline-one-solid"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cube drawing can be read as a block or as the corner of a room.",
+      "a": "its cast shadow on the table beside it",
+      "no": {
+       "a thicker outer edge": "any-mark-makes-depth",
+       "a red filling": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "They get longer.",
+      "no": {
+       "They get shorter.": "shadow-toward-the-lamp",
+       "They turn toward the sun.": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "tone inside, dark on the side near the lamp",
+      "no": {
+       "the word bowl beside it": "any-mark-makes-depth",
+       "a shadow on the table": "mixes-the-two-shadows"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "the bump",
+      "no": {
+       "the dent": "shadow-toward-the-lamp",
+       "neither": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "We tend to expect light from above.",
+      "no": {
+       "The paper has been bent.": "any-mark-makes-depth",
+       "The camera made two pictures.": "one-outline-one-solid"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "outline, inner edges, inner edges with tone",
+      "no": {
+       "tone, outline, nothing": "any-mark-makes-depth",
+       "outline, outline with a name, outline with a pattern": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "both point away from the lamp",
+      "no": {
+       "both point at each other": "shadow-toward-the-lamp",
+       "both point to the lamp": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "the fence covers the legs",
+      "no": {
+       "the horse is brown": "any-mark-makes-depth",
+       "the fence has a thick outline": "any-mark-makes-depth"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "its depth",
+      "no": {
+       "the height of its front": "wrong-group",
+       "the width of its front": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-mark-at-a-time",
+   "can": "add",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a circle",
+      "r": "a ball, a can from a little above, a ring"
+     },
+     {
+      "s": "a square",
+      "r": "a box, a can from the side, a tunnel"
+     },
+     {
+      "s": "a triangle",
+      "r": "a cone, a pyramid with two faces showing, a tent"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler | something round to trace",
+   "setup": "draw {s} four times, all alike. leave the first one plain",
+   "ask": "turn the other three into {r} | add as few marks as you can, and number them in the order in which you draw them | beside each number write what the mark tells: a face, a round end, a curve, a place | cover all but the first two marks: what could it still be? | last: give one of them a cast shadow and write what it adds",
+   "watch": [
+    {
+     "see": "all three get a shadow first",
+     "means": "a shadow tells about place, not about the form",
+     "next": "begin with an inner edge, an oval or a slow tone"
+    },
+    {
+     "see": "an oval has corners at its ends",
+     "means": "round ends never have corners",
+     "next": "go round twice in the air, then draw"
+    },
+    {
+     "see": "each solid needs ten marks",
+     "means": "some say the same thing twice",
+     "next": "rub out one after another until the solid is lost, and put the last one back"
+    },
+    {
+     "see": "the plain one seems poor",
+     "means": "it is a sign, and signs are often better so",
+     "next": "write where you would use it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-lamp",
+   "can": "lamp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a drawing of your own with three things on a table"
+     },
+     {
+      "k": "a photo from a newspaper or a book"
+     },
+     {
+      "k": "a scene from a comic"
+     }
+    ]
+   },
+   "materials": "the picture | thin paper to lay over it, or a sketch of it | pencil | ruler",
+   "setup": "your picture: {k}",
+   "ask": "mark on each thing its light side | draw an arrow for each cast shadow, from the foot of the thing outward | where does the light come from? do all arrows agree? | with a lamp close by, the arrows spread out like a fan from one point below it; with the sun far to one side they run nearly side by side | write a verdict in three sentences: what you see, what follows, how sure you are | no shadows at all? then write why the picture may not need any",
+   "watch": [
+    {
+     "see": "the arrows spread like a fan or run together",
+     "means": "a lamp close by does that; in a photo or a deep picture a low sun before or behind you does it too",
+     "next": "draw them longer at both ends: do they meet at one place?"
+    },
+    {
+     "see": "two arrows point straight at each other",
+     "means": "a second light or a mistake",
+     "next": "look for a window or a lamp in the picture"
+    },
+    {
+     "see": "says it must be wrong because it looks odd",
+     "means": "a verdict needs a line, not a feeling",
+     "next": "draw the arrow that breaks the rule"
+    },
+    {
+     "see": "finds no shadow and calls it bad",
+     "means": "many pictures are flat on purpose",
+     "next": "name what the picture gains by it"
+    }
+   ],
+   "safety": "never look into the sun or a bright lamp to check a shadow"
+  }
+ ],
+ "left_out": {
+  "names and views of the solids": "introducing-form-and-three-dimensions",
+  "depth between things": "depth pages",
+  "how good a shading looks": "not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception",
+  "https://libmast.utm.my/Record/mit-1721.1%2F7243/Description (summary only)"
+ ],
+ "lines": {
+  "tell": "somebody adds this to a flat drawing. what does it tell the viewer?",
+  "tell.f": "it shows how the surface bends or where its faces meet",
+  "tell.p": "it shows whether the thing touches the ground or the wall, or floats above it",
+  "tell.o": "what covers is in front of what is covered",
+  "tell.n": "it changes the look of the flat shape only",
+  "tell.w1": "the oval shows a round end seen from a little above: now it can be a can",
+  "tell.w2": "the gap says that the ball floats above the ground",
+  "tell.w3": "the patch shows where the stone lies and that there is a step beside it",
+  "light.i1": "a drawing shows only a circle. what can you say for sure?",
+  "light.i1.why": "one outline fits many solids; more marks would narrow it down",
+  "light.i2": "A square gets two slanting lines and a back edge that joins them. It becomes the picture of a box. What did the lines add?",
+  "light.i2.why": "the second face says that the thing goes back in space",
+  "light.i3": "the lamp stands on the left. where does the cast shadow of a cup fall?",
+  "light.i3.why": "light goes straight from the lamp past the cup, and the dark place lies beyond it",
+  "light.i4": "a ball has its light side at the upper right. where is the lamp?",
+  "light.i4.why": "the side turned to the lamp is the light one",
+  "light.i5": "The sun stands far to the left of the picture, on one side. Two posts stand on level ground. One shadow falls to the right, the other to the left. What follows?",
+  "light.i5.why": "With the sun at the left, every shadow falls to the right; height changes only the length.",
+  "light.i6": "Ana draws a flat disk and puts a shadow on the table under it. it still looks like a disk. why?",
+  "light.i6.why": "only tone on the thing itself would show that it is round like a ball",
+  "light.i7": "what must Ana add to turn her disk into a ball?",
+  "light.i7.why": "slow change of tone on the surface shows the curve",
+  "light.i8": "a shadow lies under a ball. in the second picture the shadow is lower on the page, with a gap below the ball. what has happened?",
+  "light.i8.why": "a gap between a thing and its shadow says that it floats",
+  "light.i9": "what is wrong with the claim?",
+  "light.i9.why": "The shadow of a flat disk is a shadow too. The look of a solid comes from tone and edges on the thing itself.",
+  "light.i10": "researchers showed pictures in which one thing was lit from another side. many viewers did not notice. what follows?",
+  "light.i10.why": "the eye is generous; whoever looks for it can still prove the mistake",
+  "light.i11": "a road sign shows a flat black deer. why does it need no shading?",
+  "light.i11.why": "a driver has a second; a clear outline is quicker to read",
+  "light.i12": "who has made the stronger argument about a flat poster?",
+  "light.i12.why": "only other works or words of the artist can tell what they were able to do",
+  "light.i13": "an upright rectangle should become a can. which change does it?",
+  "light.i13.why": "round ends look like ovals when you see them at a slant",
+  "light.i14": "a six-sided outline is drawn. which added lines turn it into a cube?",
+  "light.i14.why": "three edges that meet show the near corner and three faces",
+  "light.i15": "A six-sided outline has three lines that meet in its middle. It can be seen as a corner that sticks out or as the corner of a room. Why?",
+  "light.i15.why": "lines alone do not say what is near; tone or a shadow can settle it",
+  "light.i16": "what could settle it?",
+  "light.i16.why": "A block throws a shadow on what stands around it, so now it is a block. A filling or a thick outer edge fits both readings.",
+  "light.i17": "the afternoon sun is low. what does this do to the shadows on level ground?",
+  "light.i17.why": "light that comes in flat passes the top of a post and reaches the ground far behind it",
+  "light.i18": "An artist wants to say “this is a deep bowl, not a disk” with one mark. Which mark helps most?",
+  "light.i18.why": "in a hollow, the wall near the lamp is turned away from it, so it is the darker one",
+  "light.i19": "a bump and a dent are both lit from the left. which one is light on its left side?",
+  "light.i19.why": "the left side of a bump faces the lamp; in a dent it is the right side that does",
+  "light.i20": "turn a photo of footprints in the sand upside down, and they may look like bumps. what is the best reason?",
+  "light.i20.why": "light on the lower side of a mark means a dent if the light comes from above; upside down the light side is at the top, so it looks like a bump",
+  "light.i21": "which order goes from the least to the most told about the solid?",
+  "light.i21.why": "each step rules out some solids; a name or a pattern tells nothing about the surface",
+  "light.i22": "two cups stand side by side under one lamp. which pair of shadows can be true?",
+  "light.i22.why": "each shadow lies on the line from the lamp through its cup",
+  "light.i23": "a picture has no tone and no shadow, yet nobody doubts that the horse stands behind the fence. which mark tells it?",
+  "light.i23.why": "overlap gives the order without any light",
+  "light.i24": "a drawn box shows its front as a square, and no edge runs back. which fact is missing?",
+  "light.i24.why": "the square gives width and height; only an edge that runs back can show how deep the box is"
+ }
+}

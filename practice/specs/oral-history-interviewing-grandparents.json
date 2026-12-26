@@ -38,7 +38,7 @@
  "errors": {
   "wants-a-story-gets-a-word": {
    "looks": "takes a short question for an open one",
-   "suggests": "it starts with what or who",
+   "suggests": "may be taking a short question for an open one, since one could say much more about it",
    "next": "try it out: could one word answer it?"
   },
   "open-looks-short": {

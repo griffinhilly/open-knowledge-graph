@@ -1,0 +1,770 @@
+{
+ "topic": "drapery-and-fabric-drawing",
+ "learner": "self",
+ "understand": {
+  "hold": "folds begin where cloth is held, pulled, pressed or laid over something; look for these places first",
+  "one": "hung from one point, folds fan out from it",
+  "two": "held at two points with slack, cloth sags in curves between them",
+  "press": "pushed together, as at a bent elbow or over a shoe, cloth buckles in zigzags",
+  "lie": "cloth that lies loosely in a heap has no clear direction",
+  "big": "draw the few large folds first, small wrinkles last or never",
+  "form": "a fold is a small hill: light on the side toward the lamp, dark on the other; rounded folds change slowly, sharp creases at once",
+  "cloth": "thick, stiff cloth makes few, wide folds; thin, soft cloth many small ones; shiny cloth has sharp bright spots, dull cloth soft ones"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "says what makes a fold"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "finds holding points, light and the wrong step"
+  },
+  "hang": {
+   "claim": "produce",
+   "does": "draws a cloth from three main folds and foretells a change"
+  },
+  "wear": {
+   "claim": "transfer",
+   "does": "shows a hidden form by its folds"
+  }
+ },
+ "errors": {
+  "overlooks-the-hold": {
+   "looks": "does not look for the place that holds the cloth",
+   "suggests": "the eye goes to the wrinkles",
+   "next": "follow a fold up to its beginning"
+  },
+  "mixes-pull-and-press": {
+   "looks": "mixes up pulling and pressing",
+   "suggests": "both make many lines",
+   "next": "pull makes long straight lines, pressing makes short zigzags"
+  },
+  "draws-every-wrinkle": {
+   "looks": "gives every wrinkle the same weight",
+   "suggests": "more lines seem more real",
+   "next": "half close your eyes: which three folds are left?"
+  },
+  "flat-dark-lines": {
+   "looks": "draws folds as dark lines without light and shade",
+   "suggests": "a line is quick",
+   "next": "a fold is a hill: where is the lamp?"
+  },
+  "one-cloth-for-all": {
+   "looks": "draws all cloth alike",
+   "suggests": "folds are learned from one cloth",
+   "next": "how thick is it, how stiff, does it shine?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-makes-the-fold",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fold",
+    "groups": {
+     "o": "it hangs from one place",
+     "t": "it sags between two places",
+     "p": "it is pushed together",
+     "n": "it lies loose, nothing pulls"
+    },
+    "items": [
+     {
+      "t": "A towel on a single hook: long folds spread out below it like a fan.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A handkerchief pinched in the middle and lifted up.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A coat hung up by its loop, its sides falling away.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A flag on a windless day, held at the top corner of the pole only.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A sheet pulled up in the middle by a string, like a ghost.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A scarf nailed to a wall by its corner in a painting.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A wash cloth over the end of a broomstick.",
+      "g": "o",
+      "e": {
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A sheet on a clothesline with two pegs far apart, drooping between them.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A strip of party cloth pinned to the wall at both ends, too long for the gap.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A hammock with nobody in it.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A shawl lies over two chair backs, and its middle sinks.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A banner over the street sags because its ropes are too loose.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The hood of a jacket hangs in curved folds from one shoulder seam to the other.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A tablecloth carried by two people, with its middle nearly on the floor.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-hold",
+       "p": "mixes-pull-and-press",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Trouser legs that are too long rest on the shoes in zigzags.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The inner side of a sleeve when the arm is bent.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A sock that has slid down to the ankle.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A curtain pushed to the side of its rail.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A rug that was shoved against the wall.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Sleeves pushed up above the elbow.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The paper sleeve of a drinking straw, squeezed to one end.",
+      "g": "p",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "n": "overlooks-the-hold"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A blouse dropped on the floor.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A blanket that was dropped at the end of a bed.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The end of a long robe spread out on the steps in a painting.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A towel thrown into a laundry basket.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A silk scarf that has slipped to the ground and lies in soft curls.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A tent that has just been taken down and lies on the grass.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A soft napkin dropped beside a plate.",
+      "g": "n",
+      "e": {
+       "o": "overlooks-the-hold",
+       "t": "overlooks-the-hold",
+       "p": "mixes-pull-and-press"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-cloth",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cloth",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A towel hangs on one hook. You take it to two hooks, a foot apart, and leave it slack.",
+      "a": "curved, sagging folds",
+      "no": {
+       "a fan from one point": "overlooks-the-hold",
+       "short zigzags": "mixes-pull-and-press"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A towel hangs slack between two hooks. The hooks are moved apart until the cloth is tight.",
+      "a": "They turn into nearly straight lines.",
+      "no": {
+       "They sag still deeper.": "mixes-pull-and-press",
+       "They become zigzags.": "mixes-pull-and-press"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A drawn sleeve has 40 wrinkles, all equally dark. It looks like bark.",
+      "a": "keep the three largest, fade the rest",
+      "no": {
+       "add more wrinkles until the sleeve is full": "draws-every-wrinkle",
+       "make all lines thinner": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You follow four folds of a shirt upward. They meet at the shoulder.",
+      "a": "The cloth is held there.",
+      "no": {
+       "The shoulder is in the light.": "flat-dark-lines",
+       "The shirt has a pattern there.": "overlooks-the-hold"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lamp on the left. A round fold runs from top to bottom.",
+      "a": "the right one",
+      "no": {
+       "the left one": "flat-dark-lines",
+       "both alike": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Between two folds lies a deep, narrow valley.",
+      "a": "a dark one",
+      "no": {
+       "white": "flat-dark-lines",
+       "the same as on the hills": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The shadow side of a fold in a white sheet is a bit lighter than the valley next to it.",
+      "a": "from the next fold",
+      "no": {
+       "from a second pattern": "one-cloth-for-all",
+       "from a drawing mistake": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Cloth A: 3 wide, round folds. Cloth B: 14 narrow ones. Both hang from the same hook, both are equally large.",
+      "a": "A is thicker or stiffer.",
+      "no": {
+       "A is held at two points.": "overlooks-the-hold",
+       "A has been drawn too fast.": "draws-every-wrinkle"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want satin. Your folds have the same soft gray as wool.",
+      "a": "sharp, bright spots beside dark",
+      "no": {
+       "more folds of the same kind and gray": "draws-every-wrinkle",
+       "a thicker outline": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Silk always makes sharp folds.”",
+      "a": "Some silk is soft.",
+      "no": {
+       "Silk makes no folds at all.": "one-cloth-for-all",
+       "Only wool makes sharp folds.": "one-cloth-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A figure in a long robe sits. Two places push up from below, and the cloth hangs down in front of them.",
+      "a": "the knees",
+      "no": {
+       "the feet": "overlooks-the-hold",
+       "the elbows": "overlooks-the-hold"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Plan: 1 outline. 2 small wrinkles. 3 big folds. 4 light and dark.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 2": "draws-every-wrinkle",
+       "3 and 4": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bent arm in a sleeve.",
+      "a": "inside the bend",
+      "no": {
+       "outside at the elbow tip": "mixes-pull-and-press",
+       "at the cuff only": "overlooks-the-hold"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An arm in a sleeve is bent as far as it goes.",
+      "a": "over the elbow tip",
+      "no": {
+       "inside the bend": "mixes-pull-and-press",
+       "nowhere": "overlooks-the-hold"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A skirt hangs from a waistband. A pupil lets the folds begin in the middle of the skirt.",
+      "a": "Nothing holds the cloth there.",
+      "no": {
+       "Skirts do not have folds like that.": "one-cloth-for-all",
+       "Folds must be equally long.": "draws-every-wrinkle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cloth lies over a box. Another lies over a ball.",
+      "a": "the one over the box",
+      "no": {
+       "the one over the ball": "one-cloth-for-all",
+       "both": "one-cloth-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You draw folds of a curtain. All are equally wide and equally far apart, like a fence.",
+      "a": "different widths and gaps",
+      "no": {
+       "still more even widths and gaps": "draws-every-wrinkle",
+       "a line under each fold": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "From the same towel you make two drawings. One begins at the hook, one at the lower hem. The second does not fit on the sheet.",
+      "a": "Begin where the cloth is held.",
+      "no": {
+       "Begin where the cloth is darkest.": "flat-dark-lines",
+       "Begin with the smallest fold.": "draws-every-wrinkle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cape flies out behind a running figure, folds nearly level.",
+      "a": "wind, and the hold at the neck of the cape",
+      "no": {
+       "the ground below the figure": "overlooks-the-hold",
+       "its own weight alone": "overlooks-the-hold"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You drew a wool blanket with hard black lines in the valleys. It looks like metal.",
+      "a": "softer changes from light to dark",
+      "no": {
+       "sharper white spots on the hills of the wool": "one-cloth-for-all",
+       "more black lines": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A towel is wet. It hung in five wide folds, and now it clings to the rail in thin ones.",
+      "a": "The cloth got heavier and softer.",
+      "no": {
+       "The rail got thinner than it was before.": "overlooks-the-hold",
+       "The lamp was moved.": "flat-dark-lines"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You have only ten seconds before the wind changes the flag.",
+      "a": "pole, holding points, two big folds",
+      "no": {
+       "the pattern on the flag": "draws-every-wrinkle",
+       "one corner, very exactly": "draws-every-wrinkle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-hook",
+   "can": "hang",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "over one chair knob",
+      "b": "over two knobs, slack"
+     },
+     {
+      "a": "over the seat edge, falling to the floor",
+      "b": "pushed together on the seat"
+     },
+     {
+      "a": "over a box",
+      "b": "over a bowl turned upside down"
+     }
+    ]
+   },
+   "materials": "a dish towel, a chair, a lamp or a window at one side, pencil, paper",
+   "setup": "first: the towel {a}; later: {b}",
+   "ask": "look for half a minute; where is the cloth held? put an X for each hold on your paper | draw only three big folds, from the X downward; no small wrinkles | shade: light side, dark side, darkest valley | measure: how long is the longest fold, compared with the width of the towel at the hold? | now, before you move the towel: draw with thin lines what you expect for {b} | move it and compare: which fold did you foretell, which one not? | correct in another color and count the corrections | last: add three small wrinkles, only where they help",
+   "watch": [
+    {
+     "see": "the folds hang in the air",
+     "means": "the hold is missing",
+     "next": "draw the X, then begin at the X"
+    },
+    {
+     "see": "there are ten equally dark lines",
+     "means": "every wrinkle got a place",
+     "next": "go over three of them and lift the rest a little"
+    },
+    {
+     "see": "the cloth looks flat",
+     "means": "lines without light",
+     "next": "put gray on the side away from the lamp"
+    },
+    {
+     "see": "the forecast was quite wrong",
+     "means": "that is what it is for",
+     "next": "name what you overlooked: hold, pull or push"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | no cloth round a neck or over a face; towel off the chair and floor after, so that nobody trips"
+  },
+  {
+   "id": "what-is-under-there",
+   "can": "wear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "a box and a ball side by side",
+      "q": "where does the cloth show an edge, where a round?"
+     },
+     {
+      "u": "a pile of three books",
+      "q": "which steps can be seen?"
+     },
+     {
+      "u": "the back of a chair",
+      "q": "how many holding points do you count?"
+     }
+    ]
+   },
+   "materials": "a towel or a pillowcase, the things to hide, pencil, paper; or a picture of a clothed figure in a robe from a book",
+   "setup": "under the cloth: {u}",
+   "ask": "lay the cloth over it and press it on lightly here and there | answer first by looking: {q} | draw the cloth only: big folds, light and dark; do not draw the hidden things | mark the holding points with small numbers | show the drawing to somebody who has not seen it, or look at it tomorrow: what is under there? how many numbers point to it? | take the cloth away and draw the things with thin lines into the drawing: do they fit under the folds? | change one fold so that something else could be under there",
+   "watch": [
+    {
+     "see": "nobody can guess it",
+     "means": "the cloth is too thick, or the holds are not clear",
+     "next": "make the cloth tight over one edge and draw this place more clearly"
+    },
+    {
+     "see": "the outline of the hidden thing was drawn",
+     "means": "you drew what you know",
+     "next": "take it out and let the folds tell it"
+    },
+    {
+     "see": "the things do not fit under the drawn cloth",
+     "means": "a hold was put in the wrong place",
+     "next": "compare with your numbers"
+    },
+    {
+     "see": "somebody guesses something else",
+     "means": "folds leave room",
+     "next": "ask which fold led there"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | no person hides under the cloth; nothing over a face; light things that cannot break"
+  }
+ ],
+ "left_out": {
+  "Latin or old names of the seven folds": "teachers count and name them differently; the page describes them",
+  "bodies under clothes": "clothed figures and objects only",
+  "patterns on cloth": "pattern pages"
+ },
+ "sources": [
+  "https://papillary.blogspot.com/2016/06/drawing-clothing-and-folds.html",
+  "https://www.proko.com/lesson/a-review-of-the-7-folds (summary only: lists of folds differ)",
+  "own trials with a dish towel"
+ ],
+ "lines": {
+  "fold": "What mainly makes these folds?",
+  "fold.o": "All folds start at the one place that holds the cloth.",
+  "fold.t": "The cloth is held at both ends and droops in between.",
+  "fold.p": "There is too much cloth in too little room, so it buckles.",
+  "fold.n": "The cloth has dropped and rests without a direction.",
+  "fold.w1": "The hook is the only hold.",
+  "fold.w2": "Two fingers hold it in one spot.",
+  "fold.w3": "The loop carries everything.",
+  "fold.w4": "With one corner fixed, all folds run from there.",
+  "fold.w5": "The string holds one point, and the cloth falls all round.",
+  "fold.w6": "One nail, one start for all folds.",
+  "fold.w7": "The end of the stick is the one support.",
+  "fold.w8": "Two pegs, and slack in between.",
+  "fold.w9": "Two pins, and slack in between.",
+  "fold.w10": "Both ends are tied and the middle droops.",
+  "fold.w11": "The two backs hold it, the middle hangs.",
+  "fold.w12": "It is fixed on both sides of the street.",
+  "fold.w13": "The two shoulders hold its ends.",
+  "fold.w14": "Four hands at two ends, slack in the middle.",
+  "fold.w15": "The shoe stops the cloth, and the rest piles up on it.",
+  "fold.w16": "On the inside of the bend there is too little room.",
+  "fold.w17": "The whole length is squeezed into a few inches.",
+  "fold.w18": "A wide curtain in a narrow place buckles.",
+  "fold.w19": "The wall stops it, and it rises in waves.",
+  "fold.w20": "Long sleeves in a short space make tight rings.",
+  "fold.w21": "Squeezing shortens it and gives zigzags.",
+  "fold.w22": "Nobody holds it, and it rests where it fell.",
+  "fold.w23": "It fell and lies there without any pull.",
+  "fold.w24": "Its end rests on the steps, and nothing pulls it.",
+  "fold.w25": "It fell and lies as it fell.",
+  "fold.w26": "It is no longer held by anything.",
+  "fold.w27": "Without poles it has no holding points.",
+  "fold.w28": "It lies free after the meal.",
+  "cloth.i1": "What appears between the hooks?",
+  "cloth.i1.why": "Two holds and slack cloth make curves.",
+  "cloth.i2": "What happens to the curves?",
+  "cloth.i2.why": "Pull takes the slack away.",
+  "cloth.i3": "What do you do first?",
+  "cloth.i3.why": "A few big folds tell the form. Equal lines hide it.",
+  "cloth.i4": "What does this tell you?",
+  "cloth.i4.why": "Where folds meet, something holds or pulls.",
+  "cloth.i5": "Which side is darker?",
+  "cloth.i5.why": "The right side turns away from the lamp.",
+  "cloth.i6": "Which gray do you expect at its bottom?",
+  "cloth.i6.why": "Little light gets down there.",
+  "cloth.i7": "Where may this light come from?",
+  "cloth.i7.why": "White cloth throws light over to its neighbor.",
+  "cloth.i8": "What can be true?",
+  "cloth.i8.why": "The hook is the same, so the cloth makes the difference.",
+  "cloth.i9": "What is missing?",
+  "cloth.i9.why": "Shiny cloth mirrors the lamp in small, sharp spots.",
+  "cloth.i10": "What makes this rule weak?",
+  "cloth.i10.why": "Weave and thickness count as well as the thread.",
+  "cloth.i11": "What are they most likely?",
+  "cloth.i11.why": "When somebody sits, the knees hold the cloth up and it falls from there.",
+  "cloth.i12": "Which two steps should change places?",
+  "cloth.i12.why": "Big folds carry the small ones, so they come first.",
+  "cloth.i13": "Where do you find the short zigzags?",
+  "cloth.i13.why": "Inside, the cloth is pushed together. Outside it is pulled tight.",
+  "cloth.i14": "Where is the cloth smooth and tight?",
+  "cloth.i14.why": "The elbow pushes from inside and stretches the cloth.",
+  "cloth.i15": "What is odd?",
+  "cloth.i15.why": "The folds have to begin at the band, their hold.",
+  "cloth.i16": "Which one shows sharp edges?",
+  "cloth.i16.why": "Cloth shows the form below: edges of the box, round of the ball.",
+  "cloth.i17": "What would look more like cloth?",
+  "cloth.i17.why": "Real cloth seldom repeats itself exactly.",
+  "cloth.i18": "What do you learn?",
+  "cloth.i18.why": "From the hook you see where each fold goes and how long it gets.",
+  "cloth.i19": "What pulls the cloth?",
+  "cloth.i19.why": "Without wind it would hang straight down.",
+  "cloth.i20": "What helps?",
+  "cloth.i20.why": "Thick wool bends in wide, round hills.",
+  "cloth.i21": "What changed?",
+  "cloth.i21.why": "Same rail, same light. Water changes how cloth falls.",
+  "cloth.i22": "What do you draw?",
+  "cloth.i22.why": "The big folds carry the movement. The pattern can be added later."
+ }
+}

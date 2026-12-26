@@ -25,56 +25,86 @@ status: validated
 # Atmospheric Perspective and Depth Illusion
 
 ## Core Idea
-Atmospheric perspective mimics how air and distance affect appearance: distant objects become lighter, less detailed, and more blue-gray; nearby objects are darker, sharper, and more saturated. By layering these cues with linear perspective, you create convincing landscape and interior depth, especially in painting.
+On a hazy day, far hills look paler than near ones. The reason is the air: it takes away some light on the way and adds light of its own. Each stretch of air takes the same share of what is left. This veil has the color of the air: bluish on a clear day, whitish in fog, orange in the evening.
 
 ## How It's Best Learned
-Observe actual distance in landscapes. Practice painting distant mountains lighter and bluer, near trees darker and warmer.
+1. Look from a window at dark things near, farther and far.
+2. Through a small hole, compare each with a strip of gray patches.
+3. Write the numbers. Do they fall?
+4. Draw four ridges by halving: 80, 40, 20, 10.
+5. Compare with taking away 20 each time.
+6. Look again when the weather is different.
+
+Gray is enough, so you do not need color vision. A photo will do if you have no view. Never look at the Sun. If you are stuck, compare only the nearest and the farthest dark thing. A partner can check your numbers.
+
+## Common Misconceptions
+- “Far things are blue.” In fog they are whitish, and in the evening they can be orange.
+- “The hills themselves are paler.” Go there, and they are as dark as here.
+- “Pale means blurred.” Haze takes contrast first. An edge can be pale and still crisp.
+- “Each kilometer takes away the same amount.” It takes the same share of what is left.
+- “It works on a table as well.” Over half a meter, the air does nothing you can see.
 
 ## Questions
 
 ```yaml
-- question: "An artist paints a mountain range in the distance. Compared to foreground trees, the distant mountains should appear:"
+- question: "In a fog, each 100 m of air halves the contrast. A dark post has contrast 80 close up. What is left at 300 m?"
   type: multiple-choice
   options:
-    - "Darker in value, warmer in color, and with sharper edges"
-    - "Lighter in value, cooler/bluer in color, and with softer edges"
-    - "Lighter in value, warmer in color, and with softer edges"
-    - "Lighter in value, cooler in color, and with sharper edges"
+    - "0"
+    - "10"
+    - "20"
+    - "40"
   answer: 1
-  explanation: "Atmospheric perspective produces three simultaneous changes with distance: values lighten (scattered light fills in shadows), colors shift toward cool blue-gray (short blue wavelengths scatter more through the atmosphere), and edges soften (the atmosphere acts as a diffusion filter). All three must shift together — applying only one or two while leaving others unchanged creates an inconsistent illusion that undermines depth."
+  explanation: "Three halvings give 40, 20, 10. If you took 40 away each time, you would get to 0 too soon."
 
-- question: "An artist is painting a still life of fruit arranged on a table. How strongly should atmospheric perspective be applied to create depth in this scene?"
+- question: "Behind far hills the evening sky is orange. What tint may the hills take on?"
   type: multiple-choice
   options:
-    - "Strongly — atmospheric perspective is the primary depth cue for all scenes regardless of scale"
-    - "Moderately — reduce it by half compared to a landscape"
-    - "Very subtly or not at all — atmospheric effects are only dramatic over hundreds of meters"
-    - "The same as any landscape — depth cues do not depend on the scale of the scene"
+    - "Blue, as always"
+    - "A deep black"
+    - "A bit of orange"
+    - "A strong green"
   answer: 2
-  explanation: "Atmospheric perspective is caused by light scattering through particles in the air between viewer and object. Over a tabletop distance, this effect is imperceptible. Overapplying it to small-scale scenes creates an unconvincing foggy effect. Depth in a still life is primarily achieved through linear perspective, overlapping, and value contrast — not atmospheric haze. Match the effect to the actual distance being depicted."
+  explanation: "The air between carries the light of that sky. Blue belongs to clear air by day."
 
-- question: "Distant objects in a landscape appear warmer and more saturated in color than nearby objects because they receive more direct sunlight."
-  type: true-false
-  answer: false
-  explanation: "The opposite is true: distant objects appear cooler and less saturated. The atmosphere scatters shorter (blue) wavelengths more than longer (warm) ones — the same phenomenon that makes the sky blue. As distance increases, this progressive scattering shifts distant objects toward blue-gray while reducing their color saturation. Keeping warm, saturated colors in the distance destroys the atmospheric depth illusion."
-
-- question: "Applying lighter values, cooler colors, and softer edges together creates a more convincing sense of atmospheric depth than applying only one of these cues."
+- question: "A far ridge can be pale and still have a crisp edge."
   type: true-false
   answer: true
-  explanation: "The three atmospheric cues — value, color temperature, and edge softness — reinforce each other. When all three shift consistently from foreground to background, the brain receives multiple coherent signals pointing to the same depth interpretation. When they contradict (e.g., cool colors but sharp edges, or soft edges but warm saturated hues), the visual cues conflict and the illusion weakens or breaks."
+  explanation: "Haze lowers the contrast, and that is not the same as blur."
 
-- question: "Why do distant objects take on a blue-gray cast? Explain the optical reason, not just the artistic rule."
+- question: "After rain, in very clean air, far mountains can seem closer than they are."
+  type: true-false
+  answer: true
+  explanation: "The usual veil is missing, and we take clear for near."
+
+- question: "A friend says, “Far hills are pale because our eyes get weaker with distance.” How could you test this?"
   type: short-answer
-  answer: "The atmosphere contains particles (dust, moisture, aerosols) that scatter light. Short wavelengths (blue) scatter much more than long wavelengths (warm/red). As light travels from a distant object to the viewer, the intervening atmosphere scatters blue light into the line of sight while filtering out warm wavelengths. The result is that distant objects appear progressively more blue-gray — the same physics that makes the sky blue."
-  explanation: "This is Rayleigh scattering: smaller particles disproportionately scatter shorter wavelengths. The same effect gives the sky its blue color and makes sunsets red (when light travels through more atmosphere, nearly all blue has scattered away). Understanding the optical basis helps artists apply the effect correctly: hazy days (more particles) produce stronger atmospheric perspective than crisp clear days, and knowing why lets you modulate the effect intentionally."
+  answer: "Look at the same hills on a hazy and on a clear day. The distance and the eyes are the same, but the paleness changes. So it must be the air."
+  explanation: "Change one thing only: the air."
 ```
 
 ## Explainer
 
-From your work with atmospheric perspective and spatial recession, you know that objects change appearance as they recede into the distance. **Atmospheric perspective** is the specific set of visual effects caused by particles in the air — dust, moisture, pollution — scattering light between you and distant objects. The further away something is, the more air sits between you and it, and the more its appearance is altered. This is not an artistic invention; it is an optical phenomenon you can observe any time you look at a mountain range or down a long street.
+Look at the same hill on two mornings. Today it is pale, and tomorrow it is dark. The hill has not moved. The air has changed.
 
-Three predictable changes happen as distance increases. First, **values lighten** — distant objects appear closer to the value of the sky because scattered light fills in the shadows. A dark green forest on the horizon looks pale and washed out compared to the same trees up close. Second, **colors shift toward blue-gray** — shorter blue wavelengths scatter more than warm ones (the same reason the sky is blue), so distant objects lose their warm hues and take on a cool, bluish cast. Third, **edges soften and detail disappears** — the intervening atmosphere acts like a diffusion filter, blurring contours and eliminating fine texture. A building a mile away has no visible bricks; you see only its silhouette and major shapes.
+The air between you and a far thing does two jobs. It takes away some of the thing’s light, and it adds light of its own. So contrast, the difference between light and dark, gets smaller.
 
-In practice, you create atmospheric depth by establishing a clear **foreground-to-background gradient** across all three of these properties simultaneously. Your foreground objects should have the darkest darks, the most saturated and warm colors, the sharpest edges, and the most visible detail. Your middle ground moderates all of these. Your background approaches the value and temperature of the sky with minimal detail. This layered approach works in concert with linear perspective — objects get smaller and converge toward vanishing points while simultaneously getting lighter, cooler, and softer.
+Dark things that are far away get lighter. They send little light, so you see the light of the air in front of them. This veil has the color of the air and its light: bluish in clean air, whitish in fog. It is orange in the evening and brown in dust.
 
-A common mistake is applying atmospheric effects inconsistently — making distant objects lighter but keeping their colors warm and saturated, or softening edges in the background while leaving the foreground equally blurry. The illusion breaks when the cues contradict each other. Another pitfall is overdoing the effect in small-scale scenes; atmospheric perspective is most dramatic over hundreds of meters or more. In a still life or interior, the depth cues are primarily linear perspective and overlap, with only the subtlest atmospheric shift. Match the strength of the effect to the actual distance you are depicting, and the depth in your paintings will feel natural rather than forced.
+Each stretch of the same air takes the same share of what is left, not the same amount. So the steps are large close by and small far away.
+
+Say slightly hazy air halves the contrast every 4 km. A dark ridge starts with a contrast of 80.
+
+1. At 4 km, 40 is left.
+2. At 8 km, 20 is left.
+3. At 12 km, 10 is left.
+4. The drops are 40, 20 and 10: large at first, then small.
+5. So in a drawing, near ridges differ a lot and far ones only a little.
+
+You can see a thing until only about 2 percent of its contrast is left. In fog that is less than 1 km, and in haze 2 to 5 km. In the cleanest air it is nearly 300 km.
+
+The air does not make things smaller. That comes from the angle at which you see them. Blur is another matter too: it comes from a lens or your eye.
+
+The clue can fool you. Clean mountain air makes far things seem close. Fog can make a near car seem far.
+
+Painters may use the veil even where real air would do nothing. Then it is a choice that helps to show depth.

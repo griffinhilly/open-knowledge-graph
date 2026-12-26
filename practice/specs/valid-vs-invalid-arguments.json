@@ -1,0 +1,814 @@
+{
+ "topic": "valid-vs-invalid-arguments",
+ "learner": "self",
+ "understand": {
+  "follow": "valid means: if all premises are true, the conclusion must be true too",
+  "form": "validity is about the connection, not about whether the premises are true",
+  "sound": "sound means valid, and all premises are true",
+  "counter": "one imagined case with true premises and a false conclusion shows that an argument is not valid"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells valid arguments from invalid ones"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "keeps valid, true and sound apart, finds the case that breaks an argument, mends arguments"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "builds a case that breaks an argument, and explains it"
+  }
+ },
+ "errors": {
+  "turns-the-if-around": {
+   "looks": "reads “if A, then B” as “if B, then A”",
+   "suggests": "in daily talk both are often meant",
+   "next": "could B come about in another way?"
+  },
+  "denies-the-first-part": {
+   "looks": "takes “not A” for “not B”",
+   "suggests": "the rule says nothing about what happens without A",
+   "next": "could B happen all the same?"
+  },
+  "goes-from-some-to-all": {
+   "looks": "uses “some” or “most” as if it were “all”",
+   "suggests": "often true, not always",
+   "next": "could this one be one of the others?"
+  },
+  "goes-by-the-true-conclusion": {
+   "looks": "goes by the true conclusion",
+   "suggests": "a true sentence can stand after premises that do not lead to it",
+   "next": "leave out what you know: do the premises alone force it?"
+  },
+  "goes-by-the-false-premise": {
+   "looks": "rejects it because a premise or the conclusion is false",
+   "suggests": "validity asks only what would follow",
+   "next": "pretend that the premises are true: what then?"
+  },
+  "takes-a-shared-trait-for-the-same-kind": {
+   "looks": "takes two things for the same kind because they share something",
+   "suggests": "others can share it too",
+   "next": "who else has this trait?"
+  },
+  "does-not-trust-a-valid-form": {
+   "looks": "doubts an argument that does hold",
+   "suggests": "may be looking for exceptions to the premises",
+   "next": "the premises count as given: is there a way out?"
+  },
+  "mixes-valid-and-sound": {
+   "looks": "mixes up valid and sound",
+   "suggests": "sound asks for true premises as well",
+   "next": "two questions: does it follow? are the premises true?"
+  },
+  "goes-too-far": {
+   "looks": "says more than follows",
+   "suggests": "one false premise is enough",
+   "next": "could the other premises be true?"
+  },
+  "throws-out-the-conclusion": {
+   "looks": "takes the conclusion for false",
+   "suggests": "a bad reason can stand beside a true sentence",
+   "next": "could it be true for another reason?"
+  },
+  "shows-a-case-that-fits": {
+   "looks": "gives a case in which all is true",
+   "suggests": "that breaks nothing",
+   "next": "the conclusion must be false in it"
+  },
+  "breaks-a-premise-instead": {
+   "looks": "gives a case in which a premise is false",
+   "suggests": "then the argument was not tested",
+   "next": "keep all premises true"
+  },
+  "brings-in-outside-knowledge": {
+   "looks": "uses something that is not in the premises",
+   "suggests": "only what is given counts here",
+   "next": "cover all but the premises: what do they say?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every case",
+   "next": "try a case that looks quite different"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-follow",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "ask": "arg",
+    "groups": {
+     "v": "yes, valid",
+     "i": "no, not valid"
+    },
+    "items": [
+     {
+      "t": "All dogs are mammals. Rex is a dog. So Rex is a mammal.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "All fish can sing. A trout is a fish. So a trout can sing.",
+      "g": "v",
+      "e": {
+       "i": "goes-by-the-false-premise"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "If it rains, the game is called off. It rains. So the game is called off.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "If it rains, the game is called off. The game is not called off. So it does not rain.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "No reptile has fur. A snake is a reptile. So a snake has no fur.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The key is in the box or in the drawer. It is not in the box. So it is in the drawer.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Ana is taller than Ben. Ben is taller than Cleo. So Ana is taller than Cleo.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "All squares are circles. All circles are red. So all squares are red.",
+      "g": "v",
+      "e": {
+       "i": "goes-by-the-false-premise"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Every member paid. Lou did not pay. So Lou is not a member.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "If a number ends in 0, it is divisible by 5. 70 ends in 0. So 70 is divisible by 5.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "All planets are made of cheese. Mars is a planet. So Mars is made of cheese.",
+      "g": "v",
+      "e": {
+       "i": "goes-by-the-false-premise"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Some birds in the park are ducks. All ducks can swim. So some birds in the park can swim.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nobody in the choir is under 10. Mia is 8. So Mia is not in the choir.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "If the lamp is on, there is power. There is no power. So the lamp is not on.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Today is Friday. The day after Friday is Saturday. So tomorrow is Saturday.",
+      "g": "v",
+      "e": {
+       "i": "does-not-trust-a-valid-form"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "All dogs are mammals. Rex is a mammal. So Rex is a dog.",
+      "g": "i",
+      "e": {
+       "v": "takes-a-shared-trait-for-the-same-kind"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "If it rains, the ground is wet. The ground is wet. So it rained.",
+      "g": "i",
+      "e": {
+       "v": "turns-the-if-around"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "If it rains, the ground gets wet. It does not rain. So the ground is not wet.",
+      "g": "i",
+      "e": {
+       "v": "denies-the-first-part"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Some birds cannot fly. A robin is a bird. So a robin cannot fly.",
+      "g": "i",
+      "e": {
+       "v": "goes-from-some-to-all"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Most students like pizza. Kim is a student. So Kim likes pizza.",
+      "g": "i",
+      "e": {
+       "v": "goes-from-some-to-all"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "All roses are plants. Some plants are red. So some roses are red.",
+      "g": "i",
+      "e": {
+       "v": "goes-by-the-true-conclusion"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Ana is taller than Ben. Cleo is taller than Ben. So Ana is taller than Cleo.",
+      "g": "i",
+      "e": {
+       "v": "does-not-test-the-claim"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "If you practice, you get better. Tim got better. So Tim practiced.",
+      "g": "i",
+      "e": {
+       "v": "turns-the-if-around"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "All cats sleep a lot. My uncle sleeps a lot. So my uncle is a cat.",
+      "g": "i",
+      "e": {
+       "v": "takes-a-shared-trait-for-the-same-kind"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "No fish has fur. My pet has no fur. So my pet is a fish.",
+      "g": "i",
+      "e": {
+       "v": "takes-a-shared-trait-for-the-same-kind"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Paris is in France. France is in Europe. So Rome is in Italy.",
+      "g": "i",
+      "e": {
+       "v": "goes-by-the-true-conclusion"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Every number that ends in 0 is divisible by 5. 35 is divisible by 5. So 35 ends in 0.",
+      "g": "i",
+      "e": {
+       "v": "turns-the-if-around"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Birds have feathers. Eagles are birds. So eagles eat fish.",
+      "g": "i",
+      "e": {
+       "v": "goes-by-the-true-conclusion"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The last three buses were late. So the next bus will be late.",
+      "g": "i",
+      "e": {
+       "v": "goes-from-some-to-all"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "If the shop is open, the light is on. The shop is closed. So the light is off.",
+      "g": "i",
+      "e": {
+       "v": "denies-the-first-part"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "valid-true-sound",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "logic",
+    "items": [
+     {
+      "id": "i1",
+      "a": "If the premises are true, the conclusion must be.",
+      "no": {
+       "The premises and the conclusion are all true.": "mixes-valid-and-sound",
+       "Most people agree with the conclusion.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "valid, with true premises",
+      "no": {
+       "valid, with any premises": "mixes-valid-and-sound",
+       "with a true conclusion, valid or not": "goes-by-the-true-conclusion"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All fish can sing. A trout is a fish. So a trout can sing.",
+      "a": "valid, but not sound",
+      "no": {
+       "sound, but not valid": "mixes-valid-and-sound",
+       "neither valid nor sound": "goes-by-the-false-premise"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "All squares have four sides. This figure is a square. So it has four sides. The figure is in fact a square.",
+      "a": "valid and sound",
+      "no": {
+       "valid, but not sound": "mixes-valid-and-sound",
+       "not valid": "does-not-trust-a-valid-form"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An argument is sound.",
+      "a": "It is true.",
+      "no": {
+       "It can be true or false.": "mixes-valid-and-sound",
+       "It is false.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An argument is valid, and its conclusion is false.",
+      "a": "At least one premise is false.",
+      "no": {
+       "All premises are false.": "goes-too-far",
+       "The argument is not valid after all.": "goes-by-the-false-premise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An argument is not valid.",
+      "a": "It can be true or false.",
+      "no": {
+       "It is false.": "throws-out-the-conclusion",
+       "It is true.": "goes-by-the-true-conclusion"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "All cats have tails. Momo has a tail. So Momo is a cat.",
+      "a": "Momo is a dog with a tail.",
+      "no": {
+       "Momo is a cat with a tail.": "shows-a-case-that-fits",
+       "Momo is a cat without a tail.": "breaks-a-premise-instead"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "If the bell rings, the dog barks. The dog barks. So the bell rang.",
+      "a": "The dog barks at a cat, and no bell rings.",
+      "no": {
+       "The bell rings and the dog barks.": "shows-a-case-that-fits",
+       "The bell rings and the dog sleeps on.": "breaks-a-premise-instead"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Most of the apples are red. This is one of the apples. So it is red.",
+      "a": "This one is one of the few green ones.",
+      "no": {
+       "This one is red, like most of them.": "shows-a-case-that-fits",
+       "All of the apples are green.": "breaks-a-premise-instead"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "All poets are dreamers. Some dreamers are rich. So some poets are rich.",
+      "a": "Only dreamers who write no poems are rich.",
+      "no": {
+       "One of the poets is rich.": "shows-a-case-that-fits",
+       "One of the poets is no dreamer.": "breaks-a-premise-instead"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "All oaks are trees. This plant is ... So this plant is a tree.",
+      "a": "an oak",
+      "no": {
+       "a tall one": "may-be-guessing",
+       "not an oak": "denies-the-first-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "If it snows, school is closed. ... So school is closed.",
+      "a": "It snows.",
+      "no": {
+       "It is cold.": "may-be-guessing",
+       "It does not snow.": "denies-the-first-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "If it snows, school is closed. ... So it does not snow.",
+      "a": "School is open.",
+      "no": {
+       "School is closed.": "turns-the-if-around",
+       "It is warm.": "brings-in-outside-knowledge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "All swimmers were tired. Jo was a swimmer.",
+      "a": "Jo was tired.",
+      "no": {
+       "Everyone who was tired was a swimmer.": "turns-the-if-around",
+       "Jo swam the farthest.": "brings-in-outside-knowledge"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Some of the books are old. All old books are in the cellar.",
+      "a": "Some of the books are in the cellar.",
+      "no": {
+       "All of the books are in the cellar.": "goes-from-some-to-all",
+       "All books in the cellar are old.": "turns-the-if-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Eva or Finn has the ball. Eva does not have it.",
+      "a": "Finn has the ball.",
+      "no": {
+       "Nobody has the ball.": "does-not-trust-a-valid-form",
+       "Finn took it from Eva.": "brings-in-outside-knowledge"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "If a figure is a square, it has four right angles. This one has four right angles.",
+      "a": "It may be a square or a longer rectangle.",
+      "no": {
+       "It is a square.": "turns-the-if-around",
+       "It is not a square.": "denies-the-first-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two arguments have the same form. The first is valid.",
+      "a": "It is valid too.",
+      "no": {
+       "It is valid only if its premises are true.": "mixes-valid-and-sound",
+       "You must know its topic first.": "brings-in-outside-knowledge"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "All A are B. No C is B. So no A is C.",
+      "a": "yes",
+      "no": {
+       "no, some A could be C": "does-not-trust-a-valid-form",
+       "it depends on what A, B and C are": "brings-in-outside-knowledge"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "All A are B. All C are B. So all A are C.",
+      "a": "A cats, B animals, C dogs",
+      "no": {
+       "A cats, B animals, C mammals": "shows-a-case-that-fits",
+       "A cats, B dogs, C animals": "breaks-a-premise-instead"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“You are 12, so you cannot know anything about music.”",
+      "a": "a premise that links age and music",
+      "no": {
+       "a true sentence about the age": "may-be-guessing",
+       "a louder voice": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ada: the conclusion is true, so the argument is valid.",
+      "a": "Cats purr. So the moon is round.",
+      "no": {
+       "Fish sing. A trout is a fish. So a trout sings.": "does-not-test-the-claim",
+       "All cats purr. Tom is a cat. So Tom purrs.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ira: a premise is false, so the argument is not valid.",
+      "a": "All birds bark. A robin is a bird. So a robin barks.",
+      "no": {
+       "Some birds bark. A robin is a bird. So a robin barks.": "goes-from-some-to-all",
+       "Cats purr. So the moon is round.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: If I am ill, I stay at home.\nLine 2: I stay at home.\nLine 3: So I am ill.",
+      "a": "in the step to line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A friend finds one case with true premises and a false conclusion.",
+      "a": "The argument is not valid.",
+      "no": {
+       "The argument is valid most of the time.": "goes-from-some-to-all",
+       "One of the premises is false.": "goes-by-the-false-premise"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You find no case that breaks an argument, after trying twice.",
+      "a": "It may be valid; look for a reason.",
+      "no": {
+       "It is valid: two tries are enough.": "takes-one-example-for-all",
+       "It is not valid: no case was found.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "No spider is an insect. This animal is an insect.",
+      "a": "This animal is not a spider.",
+      "no": {
+       "This animal has six legs.": "brings-in-outside-knowledge",
+       "This animal is a spider.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An argument has true premises and a true conclusion.",
+      "a": "It may be valid or not.",
+      "no": {
+       "It must be valid, since all is true.": "goes-by-the-true-conclusion",
+       "It must be sound, since all is true.": "mixes-valid-and-sound"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An argument is valid. You add one more premise and keep the old ones.",
+      "a": "It is still valid.",
+      "no": {
+       "It is no longer valid.": "does-not-trust-a-valid-form",
+       "It is valid only if the new one is true.": "mixes-valid-and-sound"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-it-if-you-can",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "If the cake is burned, it smells. The cake is burned. So it smells.",
+      "b": "If the cake is burned, it smells. It smells. So it is burned.",
+      "s": "the second: it smells of cinnamon and is not burned",
+      "w": "the rule says what happens when it is burned, and it is burned"
+     },
+     {
+      "a": "All drummers have good ears. Ben has good ears. So Ben is a drummer.",
+      "b": "All drummers have good ears. Ben is a drummer. So Ben has good ears.",
+      "s": "the first: Ben plays the violin and has good ears",
+      "w": "Ben is one of all drummers"
+     },
+     {
+      "a": "If the door is locked, Mo is out. Mo is not out. So the door is not locked.",
+      "b": "If the door is locked, Mo is out. The door is not locked. So Mo is not out.",
+      "s": "the second: Mo is out and forgot to lock the door",
+      "w": "with a locked door Mo would be out"
+     },
+     {
+      "a": "Some of the cups are blue. This is one of the cups. So it is blue.",
+      "b": "All of the cups are blue. This is one of the cups. So it is blue.",
+      "s": "the first: this cup is one of the white ones",
+      "w": "no cup is left that is not blue"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "two arguments. First: {a} Second: {b}",
+   "ask": "guess: which one is valid, which one is not? | try to break both: tell a little story in which all premises are true and the conclusion is false | for which one does it work? tell the story ({s}) | say why there can be no such story for the other one ({w}) | are the premises true in the real world? is one of them sound? | make a new pair of your own with the same two forms, about something else",
+   "watch": [
+    {
+     "see": "the story makes a premise false",
+     "means": "then it does not break the argument",
+     "next": "say each premise aloud: is it true in your story?"
+    },
+    {
+     "see": "the valid one is rejected because its premise is silly or false",
+     "means": "that is about sound, not about valid",
+     "next": "“suppose it were true: what then?”"
+    },
+    {
+     "see": "the new pair has the same words, not the same form",
+     "means": "the form is what stays when the words change",
+     "next": "write both with A and B in place of the words"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "arguments with fresh words": "no form for logic; two fixed lists",
+  "truth tables and names of forms": "later topics"
+ },
+ "sources": [
+  "https://iep.utm.edu/val-snd/"
+ ],
+ "lines": {
+  "arg": "Must the conclusion be true, if the premises are true?",
+  "arg.r1": "Rex is one of the dogs, and all of them are mammals.",
+  "arg.r2": "If all fish sang, a trout would sing too. The first premise is false, but the argument holds.",
+  "arg.r3": "The rule and its first part are both given.",
+  "arg.r4": "With rain it would be called off. It is not, so there is no rain.",
+  "arg.r5": "What holds for no reptile holds for no snake.",
+  "arg.r6": "Two places are given, and one falls out.",
+  "arg.r7": "Taller than somebody who is taller than Cleo.",
+  "arg.r8": "Both premises are false, but if they were true, the conclusion would be too.",
+  "arg.r9": "A member would have paid.",
+  "arg.r10": "The first part is true of 70.",
+  "arg.r11": "The connection is right. Only the first premise is false.",
+  "arg.r12": "The ducks in the park are birds that can swim.",
+  "arg.r13": "In the choir Mia would have to be 10 or older.",
+  "arg.r14": "A lamp that is on would mean that there is power.",
+  "arg.r15": "Tomorrow is the day after today.",
+  "arg.r16": "Rex could be a cat.",
+  "arg.r17": "Somebody may have used a hose.",
+  "arg.r18": "Snow may have melted there.",
+  "arg.r19": "“Some” does not say which ones.",
+  "arg.r20": "Kim can be one of the others.",
+  "arg.r21": "The conclusion is true, but the red plants could all be tulips.",
+  "arg.r22": "Both are taller than Ben. Between the two of them nothing is said.",
+  "arg.r23": "Perhaps he got a better instrument or a good teacher.",
+  "arg.r24": "Many others sleep a lot too.",
+  "arg.r25": "A parrot has no fur either.",
+  "arg.r26": "All three are true, but nothing in the premises speaks of Rome.",
+  "arg.r27": "35 itself shows it: divisible by 5, and it ends in 5.",
+  "arg.r28": "Feathers tell nothing about food.",
+  "arg.r29": "That may be likely, but it need not happen.",
+  "arg.r30": "Someone may be cleaning in there.",
+  "logic.i1": "What does “valid” mean?",
+  "logic.i1.why": "Valid speaks only of the connection.",
+  "logic.i2": "What does “sound” mean?",
+  "logic.i2.why": "Both must hold: it follows, and the premises are true.",
+  "logic.i3": "What kind of argument is it?",
+  "logic.i3.why": "It follows, but the first premise is false.",
+  "logic.i4": "What kind of argument is it?",
+  "logic.i4.why": "It follows, and both premises are true.",
+  "logic.i5": "What do you know about its conclusion?",
+  "logic.i5.why": "True premises and a valid step lead to a true conclusion.",
+  "logic.i6": "What follows?",
+  "logic.i6.why": "With all premises true, the conclusion would be true.",
+  "logic.i7": "What do you know about its conclusion?",
+  "logic.i7.why": "Only the reason given is not enough. The sentence may still be true.",
+  "logic.i8": "Which case breaks the argument?",
+  "logic.i8.why": "Both premises are true there, and the conclusion is false.",
+  "logic.i9": "Which case breaks the argument?",
+  "logic.i9.why": "The rule still holds, the dog barks, and the bell is silent.",
+  "logic.i10": "Which case breaks the argument?",
+  "logic.i10.why": "Both premises stay true, and the conclusion is false.",
+  "logic.i11": "Which case breaks the argument?",
+  "logic.i11.why": "The rich dreamers need not be poets.",
+  "logic.i12": "Which words make it valid?",
+  "logic.i12.why": "What is true of all oaks is true of this one.",
+  "logic.i13": "Which premise makes it valid?",
+  "logic.i13.why": "The first part of the rule must be given.",
+  "logic.i14": "Which premise makes it valid?",
+  "logic.i14.why": "If it snowed, school would be closed.",
+  "logic.i15": "Which conclusion must be true?",
+  "logic.i15.why": "Jo is one of all swimmers.",
+  "logic.i16": "Which conclusion must be true?",
+  "logic.i16.why": "The old ones are down there. The others can be anywhere.",
+  "logic.i17": "Which conclusion must be true?",
+  "logic.i17.why": "One of two is left. How Finn got it is not said.",
+  "logic.i18": "What follows?",
+  "logic.i18.why": "Every rectangle has four right angles.",
+  "logic.i19": "What about the second?",
+  "logic.i19.why": "If the form alone makes the first one valid, it does so for every topic.",
+  "logic.i20": "Is this form valid?",
+  "logic.i20.why": "An A is a B, and a B is never a C. Try dogs, mammals and fish.",
+  "logic.i21": "Which words show that this form is not valid?",
+  "logic.i21.why": "All cats are animals, all dogs are animals, but no cat is a dog.",
+  "logic.i22": "What is missing?",
+  "logic.i22.why": "It would need “Nobody of 12 knows anything about music”, and that is false.",
+  "logic.i23": "Which argument shows that she is wrong?",
+  "logic.i23.why": "The conclusion is true, but it does not follow from cats.",
+  "logic.i24": "Which argument shows that Ira is wrong?",
+  "logic.i24.why": "The first premise is false, and it follows all the same.",
+  "logic.i25": "Where is the slip?",
+  "logic.i25.why": "I may stay at home for another reason, such as a holiday.",
+  "logic.i26": "What does it show?",
+  "logic.i26.why": "Valid leaves no such case at all.",
+  "logic.i27": "What do you know?",
+  "logic.i27.why": "Two tries are not all cases. A reason must cover all of them.",
+  "logic.i28": "Which conclusion must be true?",
+  "logic.i28.why": "If it were a spider, it could not be an insect.",
+  "logic.i29": "What do you know about it?",
+  "logic.i29.why": "True sentences can stand side by side without one following from the others.",
+  "logic.i30": "What is true now?",
+  "logic.i30.why": "The old premises already force the conclusion. One more cannot undo that."
+ }
+}

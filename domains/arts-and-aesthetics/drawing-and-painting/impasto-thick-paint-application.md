@@ -21,59 +21,90 @@ status: validated
 # Impasto: Thick Paint Application
 
 ## Core Idea
-Impasto is the application of paint thick enough to hold brush or palette knife marks, creating actual physical texture on the canvas surface. This technique adds tactile dimensionality and expressive mark-making to painting. Light hitting impasto creates shadows that enhance the dimensional effect. Impasto works best for emphasis and focal areas rather than entire paintings.
+Impasto is paint laid on so thickly that the strokes stand up. The ridges are real, so the lamp in the room makes bright and dark sides on them. Move the lamp and they change, while painted light stays as it is. A thick place stands out most beside thin paint. Thick paint feels dry long before it is dry inside.
 
 ## How It's Best Learned
-Practice with a palette knife for controlled shapes. Use for highlights and focal points first; gradually expand to larger areas.
+1. Fold paper strips into small roofs and glue them on a card.
+2. Hold a flashlight low at the side, never into anybody’s eyes. Look at the bright and dark sides, then change the side.
+3. Draw one ridge with pencil beside them. Move the lamp again, and it stays the same.
+4. With paint, use acrylic and a stiff brush or a strip of cardboard. Paint the ground thinly and let it dry.
+5. Set one thick accent with one move, and leave it.
+6. Look after an hour, a day and three days.
+
+Work alone or with any partner. Use paint only with the AP seal and no warning on the label. Use no thinner. You need no knife.
+
+If you are stuck and nothing stands up, the paint is too runny or you went over it.
 
 ## Common Misconceptions
-Over-applying impasto until paint becomes thick mud. Structured, intentional marks are more effective than random textural buildup.
+- “Thick paint is better paint.” It stands out only beside something thinner.
+- “The skin is dry, so the paint is dry.” Inside, it can stay soft for days or much longer.
+- “A highlight in white is impasto.” Only if it stands up. Painted light stays when the lamp moves.
+- “If a stroke looks wrong, go over it.” That flattens the ridges. Lift it off while it is wet, or leave it.
+- “You need a palette knife.” A stiff brush or a strip of cardboard works.
 
 ## Questions
 
 ```yaml
-- question: "A painter covers their entire canvas uniformly in thick impasto paint to maximize texture throughout the composition. Why is this approach likely to undermine the technique's effect?"
+- question: "A canvas is covered with equal ridges, and nothing stands out. The painter wants the moon to stand out. What helps?"
   type: multiple-choice
   options:
-    - "Thick paint applied uniformly will crack as it dries across the whole surface"
-    - "Without smooth passages for contrast, the texture becomes visually uniform and the eye has no focal point to follow — the impasto effect flattens"
-    - "Impasto should only be used in small accent marks, never across more than 10% of the canvas"
-    - "The fat-over-lean rule makes it structurally impossible to apply impasto uniformly"
+    - "thicker paint on everything"
+    - "smoother paint round the moon"
+    - "a second coat over the moon"
+    - "a darker room for the picture"
   answer: 1
-  explanation: "Impasto's power comes from contrast — thick, raised passages standing out against smoother surroundings. When the entire canvas is equally textured, the eye has no reason to linger anywhere in particular, and the micro-landscape of peaks and valleys becomes visual noise rather than emphasis. Selectivity is the key principle: use impasto in focal areas (highlights, expressive focal points) surrounded by thinner passages that recede. The contrast between the two is what makes impasto areas appear to advance and commands attention."
+  explanation: "Thick beside thin draws the eye. If all is thick, something else has to lead."
 
-- question: "Impasto creates visual emphasis differently than painted value contrast (dark vs. light tones) because:"
+- question: "What can real ridges do that painted ridges cannot?"
   type: multiple-choice
   options:
-    - "Impasto uses only light colors while value contrast uses a full range of tones"
-    - "Impasto creates actual physical surface texture that catches real ambient light and casts real micro-shadows, rather than simulating dimension through painted tone"
-    - "Impasto works only in shadow areas, complementing highlight areas rendered through value contrast"
-    - "Value contrast creates the illusion of dimension while impasto destroys it by making the surface too obviously physical"
+    - "show light and dark"
+    - "change when the lamp moves"
+    - "look rough from far away"
+    - "have more than one color"
   answer: 1
-  explanation: "This is the fundamental distinction: standard painting depicts dimension through value (the illusion of light and shadow painted flat on the surface). Impasto creates actual physical three-dimensionality — the paint rises off the surface, and real ambient light strikes the peaks and falls into the valleys, generating real highlights and real shadows. This is why impasto paintings look different under different lighting conditions and in person versus in photographs. The dimensionality is not depicted; it is physically present."
+  explanation: "Painted light and shade stay the same. On real ridges they follow the lamp."
 
-- question: "The physical texture of impasto catches actual light from the environment, creating real highlights and shadows that change depending on where the viewer stands and how the painting is lit."
-  type: true-false
-  answer: true
-  explanation: "Unlike the simulated light and shadow in flat painting (which looks the same regardless of the room's lighting), impasto creates genuine surface relief that interacts with real ambient light. The raised ridges catch light from above while the valleys fall into shadow, and as the viewer moves or the light source shifts, the visual texture shifts with it. This is one reason impasto paintings photograph poorly — the camera captures only one lighting angle and flattens the physical relief into a 2D representation."
-
-- question: "For oil painting, the correct approach is to apply impasto (thick, fatty) passages first as the base layer, then cover them with thinner, leaner layers on top."
+- question: "A photo of a thick painting shows moving shadows when you move your lamp."
   type: true-false
   answer: false
-  explanation: "This reverses the 'fat over lean' rule. In oil painting, leaner (less oil-rich) layers must go down first, with progressively fatter (more oil-rich) layers on top. Applying thick, oily impasto underneath thin layers causes the thin upper layers to dry faster than the fat underlayers. As the underlayer continues to expand and contract while drying, it cracks the dried upper layers. The correct approach is to build impasto passages over thinner underlayers, not beneath them."
+  explanation: "The photo is flat. It keeps the light of the moment when it was taken."
 
-- question: "Why does effective impasto depend on selectivity — using it in focal areas rather than across the entire painting surface?"
+- question: "Thick paint that feels dry outside is also dry inside."
+  type: true-false
+  answer: false
+  explanation: "The skin dries first. The inside can stay soft for days, and in oil paint much longer."
+
+- question: "How can you find out, without touching, whether a ridge in a picture is real?"
   type: short-answer
-  answer: "Because impasto's visual power comes from contrast. Raised, textured passages direct the viewer's eye and appear to advance from the surface only when surrounded by smoother, flatter areas. Without contrast, uniform texture reads as visual noise rather than emphasis, and the technique loses its ability to create focal hierarchy."
-  explanation: "Contrast is the principle underlying most visual emphasis. Just as a bright patch of light only reads as 'bright' against a darker surround, a textured area only reads as 'active' against smoother passages. Impasto used selectively — on a sunlit highlight, the crest of a wave, the most expressive gesture — commands attention precisely because it stands apart. Used everywhere, it competes with itself and the compositional hierarchy collapses. The restraint of selective use is what gives the technique its expressive force."
+  answer: "Shine a light from the side and move it. If the bright side and the shadow wander, the ridge is real."
+  explanation: "You can also look along the surface from the edge of the picture."
 ```
 
 ## Explainer
 
-From your work on form, dimensionality, and volume, you understand how light and shadow create the illusion of three-dimensional form on a flat surface. Impasto adds a twist: instead of merely *depicting* dimension through value and color, you create **actual physical dimension** on the canvas. A thick stroke of paint catches real light and casts real shadows, adding a tactile layer of depth that no flat application can achieve.
+Spread butter on bread and look at it in light from the side. You see furrows, the little ditches between raised lines. Thick paint does the same.
 
-**Impasto** — from the Italian word for "dough" or "paste" — is paint applied thickly enough that the marks of the brush or palette knife remain visible and raised above the surrounding surface. The technique works with oil paint, acrylics, and heavy-body mediums. A loaded brush dragged across canvas leaves ridges; a palette knife can lay down slabs of color with sharp edges and flat planes. When light strikes these raised surfaces at an angle, it creates highlights on the peaks and tiny shadows in the valleys — a micro-landscape of texture that makes the painted surface physically dynamic.
+Impasto is paint so thick that the strokes stand up. The word is Italian and has to do with kneading and paste.
 
-The key to effective impasto is **selectivity**. Covering an entire canvas in thick paint flattens the effect because there is no contrast between textured and smooth areas. Instead, use impasto strategically: thick, bold strokes in focal areas — a sunlit highlight on water, the crest of a wave, the brightest point on a cheek — surrounded by thinner, smoother passages. This contrast directs the viewer's eye to the impasto areas, which appear to advance physically from the surface. Think of impasto as an accent, not a baseline.
+There is real light and painted light. On a real ridge, the side toward the lamp is bright and the other side is dark. Move the lamp, and they change. In a drawing you make both sides with gray, and they stay where you put them.
 
-Practical technique matters. Load the brush or knife with more paint than feels comfortable — beginners almost always apply too little for true impasto. Use paint straight from the tube or mixed with a small amount of medium for body, not thinned with solvent. Apply the stroke decisively and resist the urge to rework it; overworking thick paint muddies color and destroys the crisp mark quality that gives impasto its energy. For oils, remember that thick layers dry slowly from the outside in, so follow the **fat over lean** rule — build impasto passages over thinner underlayers, not the reverse. With acrylics, heavy-body or extra-heavy-body formulations hold texture best, and adding a gel medium can increase body without diluting color.
+Here is a star in a night sky, from start to end.
+
+1. Cover a card with thin dark blue and let it dry.
+2. Take plenty of stiff yellow paint on a strip of cardboard.
+3. Set it down, pull a little and lift off.
+4. Leave it.
+5. Hold a lamp at the left. The star has a bright left edge and a shadow to the right, 2 millimeters long.
+6. Move the lamp to the right. The shadow changes over.
+7. Cover the star with your thumb. The sky looks empty.
+
+A little thick paint is often enough, because thick stands out beside thin. Some painters cover everything thickly and let color lead the eye.
+
+The outside dries first and makes a skin. A thin coat of acrylic may be dry in minutes, but a thick one needs days or longer. Oil paint may take months. So do not stack fresh pictures or press on them.
+
+Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”.
+
+Thick paint also shrinks more as it dries, so two thinner layers are safer than one very thick one. Brushing over a stroke flattens its marks.
+
+Use paint only with the AP seal and no warning on the label. Clean up with soap and water, never thinner. You need no knife. In a museum, nobody touches the ridges.

@@ -429,7 +429,7 @@
       "show": "Somebody Kim knows only from a game asks for a private picture, and says: it is our secret.",
       "a": "send nothing, tell a grown-up now",
       "no": {
-       "send one, or they will be sad": "another-guess",
+       "send one, or they will be sad": "pays-to-end-it",
        "keep the secret, a promise is a promise": "keeps-it-secret"
       }
      }

@@ -14,9 +14,9 @@
    "means": "You may know the tool by its name only.",
    "next": "Say the job in verbs: scoop, drain, turn, measure."
   },
-  "thinks-a-tool-is-always-needed": {
-   "means": "You may think each recipe word needs its own tool.",
-   "next": "Ask yourself: what is this tool doing, and what else in the kitchen does that?"
+  "makes-do-too-long": {
+   "means": "You may want to save money, and that is often right. Here the need comes often, or somebody could get hurt.",
+   "next": "Ask yourself: how often is it missing, and what can go wrong without it?"
   }
  },
  "tasks": {

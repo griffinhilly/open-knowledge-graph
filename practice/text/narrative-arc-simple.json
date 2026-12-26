@@ -1,0 +1,173 @@
+{
+ "title": "The shape of a story",
+ "intro": "You are learning to see what job each part of a story has, from the first question to the answer.",
+ "errors": {
+  "early-for-setup": {
+   "means": "A quiet moment may have seemed like the set-up, or its job was missed.",
+   "next": "Ask whether we already know what the person wants."
+  },
+  "trouble-for-turn": {
+   "means": "A new trouble is exciting too, so it may have looked like the turn.",
+   "next": "Ask whether the question is answered now."
+  },
+  "turn-for-trouble": {
+   "means": "You may be waiting for something louder.",
+   "next": "Ask whether it can still go either way after this moment."
+  },
+  "after-for-turn": {
+   "means": "The turn and what follows both stand near the end.",
+   "next": "Ask whether it is being decided or has been decided."
+  },
+  "sees-only-the-end": {
+   "means": "A sad or quiet end may not have felt like an end.",
+   "next": "Ask whether you learn how it came out."
+  },
+  "misses-the-gap": {
+   "means": "You may have counted lines rather than parts.",
+   "next": "Look for the wish, the obstacle and the outcome, one by one."
+  }
+ },
+ "tasks": {
+  "what-job-has-this-moment": {
+   "title": "What job has this moment?",
+   "about": "This checks that you can name the job of a moment in a story."
+  },
+  "what-does-the-outline-lack": {
+   "title": "What does the outline lack?",
+   "about": "This checks that you can find the missing part of a story outline."
+  },
+  "draw-the-line": {
+   "title": "Draw the line",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}",
+   "say": "Draw a line from left to right. It climbs when things get harder or less sure, and falls when it is decided.\nWrite the numbers on it.\nWrite the story’s question over the start and the answer over the end.\nWhere is the highest point? One view: number {t}. You may pick the one before, if you can say why.\nBegin with number 4. What must you explain later, and what does the reader wonder?\nDraw a story you know. Is it a circle, a zigzag or open-ended?",
+   "watch": [
+    {
+     "see": "If your highest point is the first trouble:",
+     "means": "The troubles that follow are not weighed yet.",
+     "next": "Find the number after which it cannot go either way."
+    },
+    {
+     "see": "If your line goes up to the last number:",
+     "means": "Then nothing shows what is different.",
+     "next": "Say what job number 6 has."
+    },
+    {
+     "see": "If you move the parts and the reader is lost:",
+     "means": "Something is told too late.",
+     "next": "Give the one fact the reader needs at once."
+    },
+    {
+     "see": "If the story you know does not fit the arc:",
+     "means": "Not all stories do.",
+     "next": "Describe its shape in your own words."
+    }
+   ]
+  },
+  "a-turn-in-a-hundred-words": {
+   "title": "A turn in a hundred words",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Who, and what is wanted:\n{w}\nWhat stands in the way:\n{o}\nSomething for the turn:\n{k}",
+   "say": "Write one sentence each for the set-up, one more trouble, the turn and what is different after.\nMake a story of about a hundred words.\nThe turn must come from something the person does or notices.\nThe end may be sad, funny or quiet. It only has to answer the question.\nWhich sentence can go without any loss?\nA partner says what was wanted and how it came out. Alone, write that sentence yourself.",
+   "watch": [
+    {
+     "see": "If your story is only the set-up:",
+     "means": "A hundred words are few.",
+     "next": "Begin where the trouble is already there."
+    },
+    {
+     "see": "If the turn comes by chance:",
+     "means": "That is possible, but weaker.",
+     "next": "Let the person do something that brings it about."
+    },
+    {
+     "see": "If your last sentence explains the lesson:",
+     "means": "The end has already shown it.",
+     "next": "Stop one sentence earlier."
+    },
+    {
+     "see": "If it turns out to be 150 words:",
+     "means": "First drafts often do.",
+     "next": "Cut the describing words first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "What job does this moment have in the story? Tap one. Then tap the check mark.",
+  "part.w1": "The kite is gone, and we learn what Noor wants.",
+  "part.b": "Set-up: who, where, what is wanted.",
+  "part.w2": "Now it is harder: the one way up is shut.",
+  "part.m": "Middle: it gets harder.",
+  "part.w3": "She has it: the question is answered.",
+  "part.t": "Turn: here it is decided.",
+  "part.w4": "It is all decided; we see what has remained.",
+  "part.e": "After the turn: what is different now.",
+  "part.w5": "We learn who they are, where they are, and what is at stake.",
+  "part.w6": "Two new troubles make a good end less likely.",
+  "part.w7": "With the hammer it is decided who gets the house.",
+  "part.w8": "The sale lies behind them; this is life after it.",
+  "part.w9": "We learn what he knows and why it is hard.",
+  "part.w10": "Now silence hurts somebody, and the gift ties him even more.",
+  "part.w11": "He says the name: the question has its answer.",
+  "part.w12": "This is what came of it, the bad and the good.",
+  "part.w13": "Who, when, where and what they do: the ground is laid.",
+  "part.w14": "Two troubles at once: it is less sure than before.",
+  "part.w15": "They give it up: that is an answer too, and the answer is no.",
+  "part.w16": "The trip was given up long before; this shows what became of it.",
+  "part.w17": "We learn who he is and what he has lost.",
+  "part.w18": "He tries, and it goes wrong: the goal moves away.",
+  "part.w19": "With the name on the list he is in.",
+  "part.w20": "He has long been in the choir; this shows how it is now.",
+  "part.w21": "The riddle is set: here begins what we want to know.",
+  "part.w22": "The best trail fails, so the answer is farther off.",
+  "part.w23": "We see who it is.",
+  "part.w24": "The riddle is solved; something new has grown out of it.",
+  "part.w25": "The rule and the dog: from these two the trouble will come.",
+  "part.w26": "The secret can hardly be kept now.",
+  "part.w27": "It is settled where the dog will live: not with her.",
+  "part.w28": "We see how it goes on after the parting.",
+  "part.w29": "We learn who wants what, and by when.",
+  "part.w30": "A great mistake, and little time left.",
+  "part.w31": "The cart is over: it is done in time.",
+  "part.w32": "The building is long over; this is what is told of it.",
+  "part.w33": "We get to know Tam and what lies ahead.",
+  "part.w34": "No notes, and one more listener: harder on both counts.",
+  "part.w35": "He speaks. Until this moment it could have gone either way.",
+  "part.w36": "The speech has become a class joke: the time after.",
+  "lack": "What is the first thing that this story outline lacks: a wish, an obstacle or an outcome? Tap one. Then tap the check mark.",
+  "lack.w1": "Things happen, but Pelle wants nothing and lacks nothing.",
+  "lack.w": "A wish or a problem: nobody wants anything.",
+  "lack.w2": "It is a morning at a market; nobody in it is after anything.",
+  "lack.w3": "They go and come back; we never learn what for.",
+  "lack.w4": "We learn much about her, but not a wish or a trouble.",
+  "lack.w5": "The king does what kings do; he lacks nothing.",
+  "lack.w6": "There is a row of dances, but nobody has a goal.",
+  "lack.w7": "It is a journey without anybody who wants to get anywhere.",
+  "lack.w8": "Time passes, and nothing is wanted or missing.",
+  "lack.w9": "The wish is there and the outcome too, but it goes all by itself.",
+  "lack.o": "An obstacle: nothing stands in the way.",
+  "lack.w10": "The first look finds it: nothing stands in his way.",
+  "lack.w11": "All goes well from the first step to the last.",
+  "lack.w12": "She asks and gets a yes; there was nothing to get over.",
+  "lack.w13": "A need and an end, and no trouble in between.",
+  "lack.w14": "The brother wants it as well, so nothing keeps them apart.",
+  "lack.w15": "It sounds like danger, but none comes.",
+  "lack.w16": "Each step works at once.",
+  "lack.w17": "We leave him halfway: does he get there or not?",
+  "lack.e": "An outcome: we do not learn how it comes out.",
+  "lack.w18": "The three suspects are there, but not the answer.",
+  "lack.w19": "The sun is going down, and we do not learn whether she makes it.",
+  "lack.w20": "Does he sing? Does it work? The outline stops before that.",
+  "lack.w21": "She looks at him, and we do not learn whether he says it.",
+  "lack.w22": "The paper could settle it, but nobody opens it before the outline ends.",
+  "lack.w23": "What does she see? That would be the outcome.",
+  "lack.w24": "The race has only just begun.",
+  "lack.w25": "We learn the colors of the cats, and nobody needs or wants anything.",
+  "lack.w26": "They look and go home. No wish and no trouble holds the day together.",
+  "lack.w27": "The first person she asks has just what she needs.",
+  "lack.w28": "There is a wish and an end. Nothing on the way slows them down.",
+  "lack.w29": "Is the ring in the nest? The outline ends before she looks.",
+  "lack.w30": "We see the trouble and the rolled-up sleeves, but no loaf."
+ }
+}

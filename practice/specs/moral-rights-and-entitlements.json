@@ -1,0 +1,782 @@
+{
+ "topic": "moral-rights-and-entitlements",
+ "learner": "self",
+ "understand": {
+  "right": "a justified claim: something that others owe me, not something that would merely be nice",
+  "three kinds": "a claim (others must do something or leave it), a freedom (I do no wrong if I do it), a power (I can change who owes what: lend, give away, allow, take back)",
+  "other side": "to each claim belongs a duty of somebody; some ask others only to keep off, some ask somebody to provide",
+  "moral and legal": "a law can protect a moral right, forget it or break it; the Universal Declaration of Human Rights of 1948 says that all are born free and equal in dignity and rights",
+  "weight": "rights are strong: a small gain for others does not cancel them; whether a right can ever give way is argued",
+  "ground": "thinkers trace rights to the worth of each person, to important needs, or to an agreement; many people of faith trace them to God",
+  "limits": "rights can collide; and a right is no order: I may leave it unused"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a claim, a freedom and a power"
+  },
+  "duty": {
+   "claim": "explain",
+   "does": "finds the duty that belongs to a right, or sees that there is none"
+  },
+  "collide": {
+   "claim": "transfer",
+   "does": "looks for a fair way when two rights meet"
+  },
+  "waive": {
+   "claim": "produce",
+   "does": "writes a clear permission with limits"
+  }
+ },
+ "errors": {
+  "claim-for-freedom": {
+   "looks": "mixes up “others owe it to me” and “I may do it”",
+   "suggests": "may hear “a right” and look no further",
+   "next": "ask: who would do wrong if I did not get it?"
+  },
+  "power-overlooked": {
+   "looks": "misses that somebody changes a right",
+   "suggests": "a power can stand right beside a claim or a freedom",
+   "next": "ask: does somebody here change what others may or must do, or was that settled before?"
+  },
+  "keep-off-for-provide": {
+   "looks": "mixes up a duty to leave alone and a duty to give",
+   "suggests": "may think that every right asks for the same",
+   "next": "ask: would it be enough if everybody sat still?"
+  },
+  "wish-for-right": {
+   "looks": "takes a wish for a right, or a right for a wish",
+   "suggests": "a wish and a right can both be strong and sound alike",
+   "next": "ask: who would wrong this person by saying no?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "claim-freedom-or-power",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "c": "a claim: somebody else must do it or leave it",
+     "f": "a freedom: one does no wrong by doing it",
+     "p": "a power: one changes what others may do or must do"
+    },
+    "items": [
+     {
+      "t": "You lent Sam your ladder until Friday. On Friday he has to bring it back.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Nobody may open the letter that is addressed to Ola.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The guide was paid for two hours, so the group can expect two hours.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Whoever trips Nia on purpose wrongs her.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The museum promised Ravi an answer by May. It owes him one.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "No neighbor may pick the pears in Eva's garden without asking.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Mr. Cho must keep to himself what a patient tells him.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "“I did the work, and you must pay me what we agreed on.”",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The twins were told that both would get a turn. So Lou cannot simply be left out.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The landlord may not walk into Gita's rooms as he likes.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "“You broke my window, and now you have to mend it.”",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Everybody in the choir has to let the soloist finish.",
+      "g": "c",
+      "e": {
+       "f": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "On the beach lies a pretty shell. Anyone may pick it up.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "“Why not a green hat?” says Jo, and wears it to the party.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Nothing forbids whistling in the park at noon, so Paul whistles his song.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Tonight Mia can stay up and read, or go to bed. Either is fine.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The race is open: Tom may try to win, and so may the others. Nobody has to let him.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "You need not explain why you do not like the song.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Any of the hikers may drink from the spring.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Kai is allowed to sit on whichever bench is empty.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "If Lena wants to paint her own chair purple, she does no wrong.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "The square belongs to all, and Max crosses it on one foot.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Whoever feels like it can join the dance or stay at the wall.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Ada changes her mind about the menu, and that is up to her.",
+      "g": "f",
+      "e": {
+       "c": "claim-for-freedom",
+       "p": "power-overlooked"
+      }
+     },
+     {
+      "t": "Ben says to his friend: “Take my bike today.” Now the friend may ride it.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "With one signature the farmer sells the field, and from then on he has to ask before he walks on it.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "“You may come in,” says Rosa at the door.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "Uncle Leo gives Tess his watch for good. It is hers now.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "The author allows the school to print her poem. Last week that would have been wrong.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "Yusuf had let the boys use his ball. “Now I need it back,” he says, and the permission ends.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "Finn lets his neighbor off: “Forget the five dollars.” The debt is gone.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "By raising her hand and saying “I promise,” Ines puts herself under a duty.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "The captain may name a deputy, and whoever is named has to take over.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "The patient nods, and so the doctor may look at the knee.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "Two people sign a contract. Each of them now owes something.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     },
+     {
+      "t": "In her will the old lady leaves the piano to the club.",
+      "g": "p",
+      "e": {
+       "c": "power-overlooked",
+       "f": "power-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-right-ask",
+   "can": "duty",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "duty",
+    "groups": {
+     "k": "to keep off: it is enough to leave the person alone",
+     "g": "to provide: somebody must do or give something",
+     "w": "nothing: it is only a wish"
+    },
+    "items": [
+     {
+      "t": "Everybody has a right to be safe from blows.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "The diary is Emma's. She has a claim that it stays unread.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "All may hold their own beliefs, and nobody may force others out on them.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Keep your hands off what belongs to someone else.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "A sleeping passenger has a right that no one goes through his bag.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Each person may walk home without being followed.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "“My name is not yours to make fun of.”",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "People have a right not to be locked up without a reason.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Whoever wants to be silent may not be pushed to talk about his faith.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "The painter can ask that nobody scribbles over her picture.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Those who meet peacefully in the square have a claim not to be driven off.",
+      "g": "k",
+      "e": {
+       "g": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Children have a right to schooling. So there must be a school and a teacher.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "The accused has a claim to a lawyer, also if he cannot pay.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Ms. Roth has paid for a heated room. The heating is not on.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "You sold me a lamp that works. I have a right to one that does.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Those who worked all week may demand their wages.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "The town promised a ramp at the library door. People in wheelchairs can insist on it.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Parents owe their small children food and warmth.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "“I booked a guide,” says the visitor. “Where is she?”",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Passengers on a canceled flight were told that the airline would find them another. They can hold it to that.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "The lost child at the station has a claim to help from the staff.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "A witness who speaks no English can ask the court for an interpreter.",
+      "g": "g",
+      "e": {
+       "k": "keep-off-for-provide",
+       "w": "wish-for-right"
+      }
+     },
+     {
+      "t": "Tim dreams of an invitation to Zoe's party. They hardly know each other.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "If only the famous singer would answer my letter!",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Hugo hopes that his neighbor paints her house in a color that he likes.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Vera hopes that the best player on the other team is not at her best today.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Karl tells his joke and waits for everybody to laugh.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Pam thinks that strangers on the train should admire her hat.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "“You have two boats! Give me one.” He owes the man nothing.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Lars longs for a friend who likes exactly the same music.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "Uma is happier when her cousin calls more often than they agreed.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "How good it would be if the baker gave away a free cake every day!",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     },
+     {
+      "t": "“May he lose, just once!” thinks Nick when he sees his rival.",
+      "g": "w",
+      "e": {
+       "k": "wish-for-right",
+       "g": "wish-for-right"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-rights-one-place",
+   "can": "collide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Noor practices the drum in her own room. Next door Mr. Weiss works nights and sleeps by day.",
+      "x": "her room and her music, his rest; fixed hours, a carpet, a message before a long practice"
+     },
+     {
+      "r": "A paper wants to print what the mayor earns. The mayor wants her private life left alone.",
+      "x": "the public pays her wage, so that number is not only hers; her letters and her health are another matter"
+     },
+     {
+      "r": "Two groups have both been given the square at noon on Saturday, one for a concert, one for a silent prayer.",
+      "x": "both may meet; turns, distance or another hour; whoever was told first may have the stronger claim"
+     },
+     {
+      "r": "Leo photographs the feast for his album. Ana does not want to be in any picture.",
+      "x": "he may take photos, she may say no for her own face; ask first, or choose another angle"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two rights meet: {r}",
+   "ask": "name both rights in the form “... has a right that ...” | ask of each: what is it there to protect? | what is the least that each would have to give up? | write a rule for the place that both could accept | some thoughts: {x} | last: whose right gives way a little, and what is owed for that?",
+   "watch": [
+    {
+     "see": "you say that one right does not count",
+     "means": "then the case would be too easy",
+     "next": "write what that right protects, for a person you like"
+    },
+    {
+     "see": "your rule helps only the louder side",
+     "means": "try the rule from the other side of the wall",
+     "next": "change places and read it again"
+    },
+    {
+     "see": "you found a way that costs both a little",
+     "means": "often the best there is",
+     "next": "check that nobody gives up the thing that the right is there for"
+    },
+    {
+     "see": "it depends on who was first",
+     "means": "that can be a good reason, but not always",
+     "next": "say why being first should count here"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-permission-with-edges",
+   "can": "waive",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mara lets a friend read one story in her notebook, but not the rest.",
+      "x": "“You may read the story on page 12, today, here. Please do not turn the page or tell it on.”"
+     },
+     {
+      "p": "A farmer lets a class cross his field.",
+      "x": "“The class may cross on Tuesday by the path along the hedge. If it rains, please ask again.”"
+     },
+     {
+      "p": "A singer lets a school use her song at a feast.",
+      "x": "“The school may play the song at the summer feast this year. It may not put it online.”"
+     },
+     {
+      "p": "Mr. Oduya lends his neighbor a boat.",
+      "x": "“You may use the boat until Sunday evening, on the lake only. I may ask for it back sooner if I need it.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody has a right and wants to let another person do something: {p}",
+   "ask": "write the permission in one or two sentences | it should answer: who? what exactly? until when? can it be taken back? | then read it as somebody who looks for a gap, and close the gap | one version: {x} | which part of the right did the person keep?",
+   "watch": [
+    {
+     "see": "the permission has no end",
+     "means": "then it is hard to say when it stops",
+     "next": "add a day or “until I say so”"
+    },
+    {
+     "see": "it says what is forbidden and not what is allowed",
+     "means": "the reader wants to know both",
+     "next": "begin with “You may ...”"
+    },
+    {
+     "see": "you think that the right is gone now",
+     "means": "whoever allows something uses the right and keeps it",
+     "next": "write what others still may not do"
+    },
+    {
+     "see": "your partner finds a gap",
+     "means": "that is what the test is for",
+     "next": "close it with five words or fewer"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "torture, terror": "the old page's case; replaced by diaries, wages and boats",
+  "which ground of rights is true": "named, not scored",
+  "which rights beat which": "only in the card, without a score",
+  "immunities and the names of Hohfeld's table": "left out; three kinds are enough here"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/rights/",
+  "https://plato.stanford.edu/entries/rights-human/",
+  "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+ ],
+ "lines": {
+  "kind": "which kind of right is at work?",
+  "kind.c": "the text says what another person owes",
+  "kind.f": "nobody owes anything here; the person simply may",
+  "kind.p": "after this step somebody has a permission or a duty that was not there before",
+  "duty": "what does this ask of others?",
+  "duty.k": "the duty is kept if nobody interferes",
+  "duty.g": "the duty is kept only if somebody acts",
+  "duty.w": "it would be nice, but nobody would wrong the person by saying no"
+ }
+}

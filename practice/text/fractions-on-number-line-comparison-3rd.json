@@ -19,8 +19,8 @@
    "next": "Give both the same steps. Ask, \"How many of twelve is 1/2?\""
   },
   "smaller-numbers-are-bigger": {
-   "means": "The answer takes 1/2 for more than 5/8. Your child may think that small numbers always win with fractions.",
-   "next": "Give both the same steps. Ask, \"How many of eight is 1/2?\""
+   "means": "The answer takes the fraction with the smaller numbers for the larger one. Your child may think that small numbers always win with fractions.",
+   "next": "Give both the same steps. Ask, \"How many steps does each one have?\""
   },
   "compares-the-wrong-way": {
    "means": "The one that lies farther left is picked. Your child may mix up left and right, or less and more.",

@@ -10,10 +10,6 @@
    "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
    "next": "Work out both and write them side by side."
   },
-  "compares-the-two-parts": {
-   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
-   "next": "Count all the parts. That is the bottom number."
-  },
   "wrong-group": {
    "means": "The sheet is put in another group. Your child may be guessing, or worked too fast.",
    "next": "Say the reason for each group aloud, then try again."
@@ -41,6 +37,14 @@
   "counts-the-white-parts": {
    "means": "The sheet is called 3/4 colored when 3/4 of it is white. Your child may look at the white part.",
    "next": "Ask, \"Which part is colored?\""
+  },
+  "overlooks-the-sizes": {
+   "means": "Your child may have missed that the parts differ in size.",
+   "next": "Ask, \"Are all the parts the same size? Can we know how much is colored?\""
+  },
+  "sets-colored-against-white": {
+   "means": "Your child may have set the colored parts against the white parts.",
+   "next": "Count all the parts. That is the bottom number."
   }
  },
  "tasks": {

@@ -58,6 +58,21 @@
    "looks": "compares things that differ in more than one way",
    "suggests": "the second difference is easy to miss",
    "next": "list what is the same and what is not"
+  },
+  "misses-the-sign-of-taste": {
+   "looks": "misses a sign of taste or bite",
+   "suggests": "may have missed that this tells you about taste or bite",
+   "next": "ask what your tongue would notice"
+  },
+  "takes-the-word-for-show": {
+   "looks": "takes a fact about growing or making for mere selling",
+   "suggests": "may think that each word on a pack is only there to sell",
+   "next": "ask what exactly it says about the farm, the catch or the plant"
+  },
+  "takes-the-show-for-the-origin": {
+   "looks": "takes looks or display for how it was made",
+   "suggests": "may think that the way it is shown tells how it was grown or made",
+   "next": "ask what exactly you learn about the farm or the maker"
   }
  },
  "tasks": [
@@ -83,8 +98,8 @@
       "t": "The strawberries smell sweet from an arm away.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r1"
      },
@@ -92,8 +107,8 @@
       "t": "The cucumber is firm from end to end.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r2"
      },
@@ -101,8 +116,8 @@
       "t": "The melon is heavy for its size.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r3"
      },
@@ -110,8 +125,8 @@
       "t": "The cheese was aged for a year; it is crumbly and strong.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r4"
      },
@@ -119,8 +134,8 @@
       "t": "The bread crust cracks when you press it.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r5"
      },
@@ -128,8 +143,8 @@
       "t": "The banana has brown dots on yellow skin.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r6"
      },
@@ -137,8 +152,8 @@
       "t": "The nuts smell of old oil.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r7"
      },
@@ -146,8 +161,8 @@
       "t": "The celery is limp.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r8"
      },
@@ -155,8 +170,8 @@
       "t": "The pears are hard as stones.",
       "g": "t",
       "e": {
-       "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "m": "misses-the-sign-of-taste",
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r9"
      },
@@ -165,7 +180,7 @@
       "g": "t",
       "e": {
        "m": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "misses-the-sign-of-taste"
       },
       "w": "r10"
      },
@@ -174,7 +189,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r11"
      },
@@ -183,7 +198,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r12"
      },
@@ -192,7 +207,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r13"
      },
@@ -201,7 +216,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r14"
      },
@@ -210,7 +225,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r15"
      },
@@ -219,7 +234,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r16"
      },
@@ -228,7 +243,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r17"
      },
@@ -237,7 +252,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r18"
      },
@@ -246,7 +261,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r19"
      },
@@ -255,7 +270,7 @@
       "g": "m",
       "e": {
        "t": "reads-too-much-into-a-word",
-       "l": "looks-first"
+       "l": "takes-the-word-for-show"
       },
       "w": "r20"
      },
@@ -264,7 +279,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r21"
      },
@@ -273,7 +288,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r22"
      },
@@ -291,7 +306,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r24"
      },
@@ -300,7 +315,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r25"
      },
@@ -309,7 +324,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r26"
      },
@@ -327,7 +342,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r28"
      },
@@ -345,7 +360,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r30"
      },
@@ -354,7 +369,7 @@
       "g": "l",
       "e": {
        "t": "looks-first",
-       "m": "reads-too-much-into-a-word"
+       "m": "takes-the-show-for-the-origin"
       },
       "w": "r31"
      }

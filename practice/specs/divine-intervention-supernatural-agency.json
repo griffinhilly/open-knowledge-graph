@@ -1,0 +1,888 @@
+{
+ "topic": "divine-intervention-supernatural-agency",
+ "learner": "self",
+ "jobs": {
+  "who-does-it": "recognize the degree of the god’s part",
+  "why-step-in": "explain the god’s motive",
+  "take-the-god-out": "produce; what changes in the plot",
+  "who-is-to-blame": "argue; responsibility"
+ },
+ "understand": {
+  "what": "in many old poems gods take part in what people do; one asks: who acts, and who is responsible?",
+  "degrees": "a god can advise, so that the human decides; can lend help to a human deed; can do something himself; or no god is there at all",
+  "why": "gods step in because of a bond, because of an offense, or because of a rule that they guard",
+  "both": "in Homer a god’s push does not take the blame from a person; people are often held responsible all the same",
+  "faith": "this lesson looks at the poems of Homer; what believers today say of God’s help in their life is their faith and is not tested here"
+ },
+ "can": {
+  "degree": {
+   "claim": "recognize",
+   "does": "says how large a god’s part in a scene is"
+  },
+  "motive": {
+   "claim": "explain",
+   "does": "says why a god steps in"
+  },
+  "rewrite": {
+   "claim": "produce",
+   "does": "tells a scene without the god and says what changes"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "weighs the share of a god and of a human in a deed"
+  }
+ },
+ "errors": {
+  "picks-who-a": {
+   "looks": "thinks the god only advises",
+   "suggests": "look for words, a dream or a warning",
+   "next": "ask: could the human say no?"
+  },
+  "picks-who-h": {
+   "looks": "thinks the god lends help",
+   "suggests": "look for a gift, strength or a guide",
+   "next": "ask who does the deed in the end"
+  },
+  "picks-who-d": {
+   "looks": "thinks the god does it himself",
+   "suggests": "ask whether any human hand is in it",
+   "next": "say who is the subject of the sentence"
+  },
+  "picks-who-n": {
+   "looks": "thinks that no god is in it",
+   "suggests": "look for a god’s name",
+   "next": "ask whether somebody is a god in disguise"
+  },
+  "picks-motive-b": {
+   "looks": "thinks it is because of a bond",
+   "suggests": "ask what the person is to the god",
+   "next": "look for mother, son, favorite, friend"
+  },
+  "picks-motive-o": {
+   "looks": "thinks it is because of an offense",
+   "suggests": "ask who has done something to the god",
+   "next": "look for something that came before"
+  },
+  "picks-motive-r": {
+   "looks": "thinks it is because of a rule",
+   "suggests": "ask whether the god likes the person at all",
+   "next": "look for “must”, “has sworn”, “it is laid down”"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-it",
+   "can": "degree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "a": "a god advises, a human decides",
+     "h": "a god lends help to a human deed",
+     "d": "a god does it",
+     "n": "humans alone"
+    },
+    "items": [
+     {
+      "t": "Achilles has half drawn his sword. Athena says: “Put it back.” He does.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Zeus sends Agamemnon a false dream. The king wakes and calls the army to battle.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Shoot, and you will be famous,” says Athena in the shape of a friend. Pandarus takes his bow.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Athena, dressed as a stranger, tells Telemachus to go and ask for news of his father. He gets a ship.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Iris tells old Priam to go to Achilles at night. His wife is against it. He goes.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "In a dream Athena tells Nausicaa to wash the clothes at the river. In the morning Nausicaa asks for the wagon.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Circe warns Odysseus of the Sirens. He has himself tied to the mast.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Keep the Bear on your left,” says Calypso. For seventeen days he steers that way.",
+      "g": "a",
+      "e": {
+       "h": "picks-who-h",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Thetis brings her son new armor from the god of fire. In the morning he goes out to fight.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Athena gives Diomedes strength in his knees and arms. He storms ahead.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Achilles has thrown and missed. Athena puts the spear back into his hand.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Hermes takes the reins and brings Priam’s wagon past the guards. Priam goes into the tent alone.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Athena makes Odysseus taller and his hair fuller. Then he speaks to the queen.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Athena hides Odysseus in a thick mist. Unseen, he walks through the city to the palace.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A sea goddess gives him her veil to hold him up. He swims for two days.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Hermes gives him a herb against Circe’s magic. With it he goes into her house.",
+      "g": "h",
+      "e": {
+       "a": "picks-who-a",
+       "d": "picks-who-d",
+       "n": "picks-who-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Apollo is angry, and for nine days sickness comes over the camp.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Aphrodite hides Paris in thick mist and carries him off.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Poseidon lifts Aeneas up and sets him down behind the lines.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Apollo strikes Patroclus on the back, and his armor falls off.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The river god rises against Achilles and drives him over the plain.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Zeus strikes the ship with lightning.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The ship that brought Odysseus home is almost in the harbor. Poseidon turns it into stone.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Athena holds back the dawn, so that the night grows longer.",
+      "g": "d",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "n": "picks-who-n"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The crew thinks there is gold in the bag and opens it.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“It was Odysseus who blinded you!” he shouts back from the ship.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He holds on under the belly of the ram and so gets out of the cave.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The old nurse washes the stranger’s foot, feels the scar and knows him.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Move the bed,” says Penelope. The man protests: it is built round a tree. Now she believes him.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Hector takes off his helmet, because his little son is afraid of the plume.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The swineherd shares his meal with a beggar whom he does not know.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Odysseus names the trees that his father gave him as a boy. The old man’s knees grow weak.",
+      "g": "n",
+      "e": {
+       "a": "picks-who-a",
+       "h": "picks-who-h",
+       "d": "picks-who-d"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-step-in",
+   "can": "motive",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "motive",
+    "groups": {
+     "b": "because of a bond",
+     "o": "because of an offense",
+     "r": "because of a rule"
+    },
+    "items": [
+     {
+      "t": "Thetis hears Achilles weep. She comes up from the sea, for she is his mother.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Aphrodite holds her robe before Aeneas, who is her son.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“You are clever, as I am,” says Athena to Odysseus with a smile.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Zeus has the dead Sarpedon carried gently home. Sarpedon was his son.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Made up: the river goddess carries the boat of the old ferryman, who has sung to her for fifty years.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Made up: “That one is under my wing,” says the owl god. “She once took me in.”",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Made up: the god of the wind has a grandson in the race. The sail fills.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Made up: the goddess of the hearth always comes to this one kitchen. She loves the laughter there.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Made up: “Why him?” “Because he makes me laugh,” says the god of thieves and opens the door.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Made up: every year the moon looks for the girl who was born in her light, and shines a little longer.",
+      "g": "b",
+      "e": {
+       "o": "picks-motive-o",
+       "r": "picks-motive-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Agamemnon has sent Apollo’s priest away with harsh words. Now the arrows of the god fly.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The crew has eaten the cattle of the sun god. He demands satisfaction.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Thamyris boasts that he can sing better than the Muses. They take his gift of song away.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A king has forgotten Artemis at the harvest offering. She sends a wild boar.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Made up: “My tree!” says the forest god. The woodcutter’s ax is suddenly heavy as an anvil.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Made up: the sailors laughed at the sea goddess. The wind drops, for a week.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Made up: somebody has scratched his own name over the god’s. In the morning his hand is stiff.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Made up: they used the spring as a garbage heap. The nymph lets it dry up.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Made up: “So I sing worse than a frog?” asks the god of music very quietly.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Made up: the invitation went to eleven of twelve goddesses. The twelfth comes, too.",
+      "g": "o",
+      "e": {
+       "b": "picks-motive-b",
+       "r": "picks-motive-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Zeus lays two lots on the golden scales. Hector’s sinks, and Apollo leaves him.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Zeus sends Hermes to Calypso: it is laid down that Odysseus shall come home.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Zeus watches over strangers and beggars; whoever harms a guest has to deal with him.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A god has sworn by the river Styx. Now he must do it, although he regrets it.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Made up: “I do not like you,” says the goddess of justice. “But you are in the right.”",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Made up: at the third knock the gatekeeper god must open, for whomever.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Made up: whoever touches the altar is safe. So the god stands between him and the men with spears.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Made up: the treaty was sworn in his name. When one side breaks it, thunder comes from a clear sky.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Made up: “Three wishes are three wishes,” sighs the god and carries out the third.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Made up: no god may undo what another has done. So she can only soften it.",
+      "g": "r",
+      "e": {
+       "b": "picks-motive-b",
+       "o": "picks-motive-o"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-god-out",
+   "can": "rewrite",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Achilles is furious with Agamemnon and draws his sword. Athena stands behind him, seen by nobody else, takes him by the hair and says: “Put it back.” He does.",
+      "q": "who or what can now hold back his hand?"
+     },
+     {
+      "s": "Old Priam wants to ask his enemy for his son’s body. Hermes, dressed as a young man, brings him through the camp of the enemies.",
+      "q": "how does an old man get past the guards, and what does it cost him?"
+     },
+     {
+      "s": "Odysseus stands on the beach, salty and in rags. Athena makes him tall and fine. Nausicaa looks at him in wonder.",
+      "q": "what does she see in him if nobody helps?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene, after Homer: {s}",
+   "ask": "write it in 120 words without any god | answer in the scene, not under it: {q} | under it write: what has become harder to believe? | what has become more interesting? | write what the god was good for in the poem | look at the hero: is he greater or smaller now?",
+   "watch": [
+    {
+     "see": "you put chance in the god’s place",
+     "means": "chance is a small god",
+     "next": "let somebody decide something"
+    },
+    {
+     "see": "the hero explains his feelings at length",
+     "means": "in Homer the god made them visible",
+     "next": "find a movement that shows them"
+    },
+    {
+     "see": "without the god the scene falls apart",
+     "means": "that is a finding",
+     "next": "write which part he was holding up"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-to-blame",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Pandarus shoots during a truce, and the war goes on. Athena, in the shape of a friend, had promised him fame.",
+      "a": "“She tricked me.”",
+      "b": "“You were glad to be tricked.”"
+     },
+     {
+      "s": "The crew is starving. Odysseus has made them swear not to touch the cattle of the sun god. A god has sent contrary winds for a month. He falls asleep, and they eat.",
+      "a": "“We had no choice.”",
+      "b": "“You had sworn.”"
+     },
+     {
+      "s": "Agamemnon has taken Achilles’ prize of honor. Later he says: “I am not to blame, but Zeus and Fate, who made me blind.” But he pays a large sum.",
+      "a": "“It was Zeus.”",
+      "b": "“Then why do you pay?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case, after Homer: {s}",
+   "ask": "one side says: {a} | the other says: {b} | give each side one more reason from the story | divide the blame: how much belongs to the human, how much to the god? | give a reason for your numbers | write what would have to be different for you to change them",
+   "watch": [
+    {
+     "see": "you give a hundred to one side",
+     "means": "that is possible; then the other side has no reason at all",
+     "next": "test whether this is true"
+    },
+    {
+     "see": "you say “there are no such gods”",
+     "means": "in the poem there are",
+     "next": "judge inside the story first"
+    },
+    {
+     "see": "today one says “I was tired” or “they talked me into it”",
+     "means": "the question is the same",
+     "next": "write one sentence for a case from a made-up school"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Helen and Paris, the judgment, gods and women": "left out for this age",
+  "miracles in living religions": "not scored, not compared with Homer",
+  "the wounds in the Iliad": "not described",
+  "“the Greeks had no idea of free will”": "an old theory (Snell) that many reject; one line at most"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/2199 (Iliad)",
+  "https://www.gutenberg.org/ebooks/1727 (Odyssey)",
+  "https://en.wikipedia.org/wiki/Deus_ex_machina"
+ ],
+ "lines": {
+  "who": "who does the deciding thing here?",
+  "who.a": "the human could also do otherwise",
+  "who.h": "the human does it, with a gift or with new strength",
+  "who.d": "the human only has it happen to him",
+  "who.n": "no god is named here",
+  "who.w1": "she asks, he obeys",
+  "who.w2": "the dream speaks, the king gives the order",
+  "who.w3": "she talks him into it, he shoots",
+  "who.w4": "the idea is hers, the voyage his",
+  "who.w5": "he has to choose between two voices",
+  "who.w6": "the dream hints, she gets going",
+  "who.w7": "he follows her advice",
+  "who.w8": "she names the course, he steers",
+  "who.w9": "the armor is divine, the fight is his",
+  "who.w10": "he fights with lent strength",
+  "who.w11": "he gets a second throw",
+  "who.w12": "the god drives, the old man does the hard part",
+  "who.w13": "the looks are a gift, the speech is his",
+  "who.w14": "the mist hides him, the walk is his",
+  "who.w15": "she lends it, he swims",
+  "who.w16": "the herb protects him, the walk is his",
+  "who.w17": "the god sends it",
+  "who.w18": "he does nothing himself",
+  "who.w19": "he is carried by the god",
+  "who.w20": "the god does it with his own hand",
+  "who.w21": "the river acts",
+  "who.w22": "it is his bolt",
+  "who.w23": "no human has a part in it",
+  "who.w24": "only a goddess can do that",
+  "who.w25": "greed is enough",
+  "who.w26": "his pride makes him call",
+  "who.w27": "it is his own idea",
+  "who.w28": "her hand remembers",
+  "who.w29": "she invents the test herself",
+  "who.w30": "a father sees his son’s fear",
+  "who.w31": "he does it out of kindness",
+  "who.w32": "the memory proves who he is",
+  "motive": "why does the god step in here?",
+  "motive.b": "love, kinship or liking for somebody",
+  "motive.o": "the god has been insulted or harmed",
+  "motive.r": "an oath, the right of guests, fate",
+  "motive.w1": "mother and son",
+  "motive.w2": "she protects her own",
+  "motive.w3": "she likes her equal",
+  "motive.w4": "the love of a father speaks",
+  "motive.w5": "an old friendship",
+  "motive.w6": "he is fond of her",
+  "motive.w7": "he helps his grandson",
+  "motive.w8": "she likes the people",
+  "motive.w9": "he has a weakness for him",
+  "motive.w10": "she is attached to the girl",
+  "motive.w11": "the insult hits the god himself",
+  "motive.w12": "his property was taken",
+  "motive.w13": "his boast has insulted them",
+  "motive.w14": "she has been passed over",
+  "motive.w15": "his tree was touched",
+  "motive.w16": "she answers the mockery",
+  "motive.w17": "he put himself in the god’s place",
+  "motive.w18": "her home was fouled",
+  "motive.w19": "he feels insulted",
+  "motive.w20": "she was left out",
+  "motive.w21": "fate decides, not liking",
+  "motive.w22": "what is fated must happen",
+  "motive.w23": "he guards the right of guests",
+  "motive.w24": "the oath binds him",
+  "motive.w25": "right counts, not liking",
+  "motive.w26": "the law of the gate",
+  "motive.w27": "the right of shelter",
+  "motive.w28": "he is the guardian of the treaty",
+  "motive.w29": "he must keep his word",
+  "motive.w30": "a law among gods"
+ }
+}

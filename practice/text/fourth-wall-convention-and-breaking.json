@@ -29,6 +29,18 @@
   "sees-evidence-where-none-is": {
    "means": "You may have been convinced by a strong word.",
    "next": "Point to the thing seen or heard on the stage."
+  },
+  "overlooks-the-effect": {
+   "means": "You may have missed that it names an effect on the audience.",
+   "next": "Ask whether it says what the audience feels, thinks or does."
+  },
+  "takes-praise-for-an-effect": {
+   "means": "You may have taken praise for an effect.",
+   "next": "Ask whether it says what the audience feels, thinks or does."
+  },
+  "does-not-see-the-wall": {
+   "means": "You may notice the wall only when somebody breaks it.",
+   "next": "Ask whether the people in the story act as if no one is watching."
   }
  },
  "tasks": {

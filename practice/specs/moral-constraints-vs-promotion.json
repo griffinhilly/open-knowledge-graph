@@ -1,0 +1,869 @@
+{
+ "topic": "moral-constraints-vs-promotion",
+ "learner": "self",
+ "understand": {
+  "promote": "to promote a value: bring about as much of it as possible, whoever does it; every act that helps is asked for",
+  "constraint": "a constraint: a limit on what I may do, even to prevent more of the same by others; “I do not lie, not even to stop two lies”",
+  "threshold": "a limit with a threshold: it holds until very much is at stake",
+  "whose doing": "a constraint speaks to each person about his or her own deeds; the technical name is agent-relative",
+  "pictures": "a fence and a scale: a fence says where one may not go; on a scale everything can be outweighed; Robert Nozick speaks of side constraints",
+  "riddle": "for constraints: a person is not there to be used; against: if lies are bad, why not do what makes them fewer?",
+  "middle": "one can have both: promote the good inside the fence",
+  "twin": "deontological-frameworks has the tests for what is a duty; this page has the shape of a limit"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "tells a limit, a goal and a limit with a threshold"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "works out what each kind of view asks for in a case with numbers"
+  },
+  "fence": {
+   "claim": "produce",
+   "does": "explains the riddle of constraints from both sides"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "plans something good inside limits"
+  }
+ },
+ "errors": {
+  "limit-for-goal": {
+   "looks": "mixes up “I may not do it” and “let there be little of it”",
+   "suggests": "may see that both are against the same thing",
+   "next": "ask: may the speaker do it once to stop it five times?"
+  },
+  "overlooks-the-threshold": {
+   "looks": "overlooks an “unless”",
+   "suggests": "“Never” and “never, unless very much is at stake” begin alike",
+   "next": "ask two things: is there a limit at all? Does a great danger open it?"
+  },
+  "misses-what-is-missing": {
+   "looks": "decides although a number is missing, or finds nothing although it is there",
+   "suggests": "it is easy to miss a number, or to miss that a number is not there",
+   "next": "write down what the text gives: how many are prevented, and where the limit is. Does this view need both?"
+  },
+  "overlooks-the-number": {
+   "looks": "the answer hangs on how much the deed prevents",
+   "suggests": "the answer hangs on how much the deed prevents",
+   "next": "ask: how many other wrongs does it stop, and is that enough for this person?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fence-goal-or-threshold",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shape",
+    "groups": {
+     "c": "a limit: I may not do it, whatever it would prevent (constraint)",
+     "p": "a goal: as much good as possible, whoever does it (promotion)",
+     "t": "a limit that gives way when very much is at stake (threshold)"
+    },
+    "items": [
+     {
+      "t": "I will not lie to her, not even if my lie would keep three others from lying.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "That others will cheat if I do not is their doing. My hands stay off the cards.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "There are things one does not do. Do not show me the sum.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Do not read a stranger's diary, no matter how much good you could do with it.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "“If you do not blame Tom, they will blame two others!” All the same, I may not blame Tom.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Rights are fences. One does not climb over them because the grass on the other side is greener.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "My promise to you is not a coin that I can change for two promises kept elsewhere.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Whatever good may come of it: a person is not there to be tricked by me.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "I ask first what I may do. Only among what is left do I look for the best.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Even to save the whole contest I would not hand in somebody else's drawing as mine.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "She would rather see five break their word than break her own.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "No number of glad faces gives me the right to open that letter.",
+      "g": "c",
+      "e": {
+       "p": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Lies are bad, so let there be as few as possible. If one of mine stops four, then I lie.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "What counts is how much trust there is in the end, not who has clean hands.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Of two ways take the one that leaves more people free. Who opens which door does not matter.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Kept promises are good. I break one if thereby ten are kept.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Do not ask whether it is you who does it. Ask whether the world has more fairness in it afterward.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "A wrong is a minus and a right is a plus. Add up, and choose the largest sum.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "It makes no difference whether I cause the harm or let it come. Less harm is less harm.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "If peace is the aim, then I will do whatever brings the most peace, always.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "“You would do that yourself?” “If it halves the number of thefts, of course.”",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "I am one person among many, and my own deeds get no special place in the count.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Each choice is a chance to make things go better, and one ought to take the better one every time.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Whoever loves honesty should want much honesty in the world, and pay for it with a little of his own if need be.",
+      "g": "p",
+      "e": {
+       "c": "limit-for-goal",
+       "t": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "One keeps one's word, whatever others do. Only if the whole village would be flooded otherwise may one break it.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "I do not open other people's letters, and three hurt feelings do not change that. To prevent a great disaster I would.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Up to a point the fence stands firm. Beyond that point it would be mad to stay behind it.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Never lie for a small gain, nor for a middling one. When everything hangs on it, you may.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "The right to be left alone weighs a great deal. It does not weigh more than the lives of a whole town.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "A little good does not open this door, a lot of good does not either. A catastrophe does.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "The more serious the wrong, the more must be at stake before I would even think of it.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "“So you do have your price!” “Not a price. But I would not let a city burn over a white lie.”",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "My limits are not for sale in daily life. For an emergency they have a glass to break, like a fire alarm.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Rules like this hold through storms. Through the end of the world they need not hold.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "Ten broken windows are no reason to lock up somebody who did nothing. I can imagine a danger so great that I would hesitate.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     },
+     {
+      "t": "It is forbidden, and it stays forbidden when it would be useful. Only the very worst could change that.",
+      "g": "t",
+      "e": {
+       "c": "overlooks-the-threshold",
+       "p": "overlooks-the-threshold"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-view-ask",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "decide",
+    "groups": {
+     "d": "do it",
+     "l": "do not do it",
+     "o": "the text does not tell enough"
+    },
+    "items": [
+     {
+      "t": "The deed: break one promise. It keeps 5 promises by others from being broken. Pia wants as few such wrongs as possible, whoever does them.",
+      "g": "d",
+      "e": {
+       "l": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then 3 lies by others are never told. For Pia only the total of such wrongs counts, her own among them.",
+      "g": "d",
+      "e": {
+       "l": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. That would keep 12 other letters from being opened. Pia wants as few such wrongs as possible, whoever does them.",
+      "g": "d",
+      "e": {
+       "l": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, 2 others could no longer cut it. For Pia only the total of such wrongs counts, her own among them.",
+      "g": "d",
+      "e": {
+       "l": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, 8 thefts by others do not happen. Pia wants as few such wrongs as possible, whoever does them.",
+      "g": "d",
+      "e": {
+       "l": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The deed: break one promise. It keeps 20 promises by others from being broken. Dana keeps to the limit, unless she can prevent at least 10.",
+      "g": "d",
+      "e": {
+       "l": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then 9 lies by others are never told. Dana lets the limit give way from 8 upward.",
+      "g": "d",
+      "e": {
+       "l": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. That would keep 50 other letters from being opened. Dana keeps to the limit, unless she can prevent at least 40.",
+      "g": "d",
+      "e": {
+       "l": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, 15 others could no longer cut it. Dana lets the limit give way from 15 upward.",
+      "g": "d",
+      "e": {
+       "l": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, 30 thefts by others do not happen. Dana keeps to the limit, unless she can prevent at least 6.",
+      "g": "d",
+      "e": {
+       "l": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The deed: break one promise. It keeps 40 promises by others from being broken. Cem never does such a thing himself, however many he could stop.",
+      "g": "l",
+      "e": {
+       "d": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then others lie less, and nobody can say by how much. Cem has a limit for his own deeds, and no number moves it.",
+      "g": "l",
+      "e": {
+       "d": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. That would keep 100 other letters from being opened. Cem never does such a thing himself, however many he could stop.",
+      "g": "l",
+      "e": {
+       "d": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, 25 others could no longer cut it. Cem has a limit for his own deeds, and no number moves it.",
+      "g": "l",
+      "e": {
+       "d": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, other thefts do not happen. The report does not give a figure. Cem never does such a thing himself, however many he could stop.",
+      "g": "l",
+      "e": {
+       "d": "limit-for-goal",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The deed: break one promise. It keeps 7 promises by others from being broken. Dana lets the limit give way from 20 upward.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then 11 lies by others are never told. Dana keeps to the limit, unless she can prevent at least 12.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. That would keep 30 other letters from being opened. Dana lets the limit give way from 50 upward.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, 4 others could no longer cut it. Dana keeps to the limit, unless she can prevent at least 10.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, 18 thefts by others do not happen. Dana lets the limit give way from 100 upward.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The deed: break one promise. It keeps no other promise from being broken. Pia wants as few such wrongs as possible, whoever does them.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. No other letter would be any safer for it. For Pia only the total of such wrongs counts, her own among them.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. The other thieves are deaf to it and stop at nothing. Pia wants as few such wrongs as possible, whoever does them.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then the others lie just as much as before. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. He would go back to sleep, and the others would cut it all the same. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "l",
+      "e": {
+       "d": "overlooks-the-number",
+       "o": "misses-what-is-missing"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The deed: break one promise. It keeps 9 promises by others from being broken. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then 14 lies by others are never told. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. That would keep 6 other letters from being opened. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, 22 others could no longer cut it. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, 60 thefts by others do not happen. Dana lets the limit give way when enough is at stake. She has not said what is enough.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The deed: break one promise. It keeps some promises by others from being broken; how many, nobody knows. Dana keeps to the limit, unless she can prevent at least 10.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Suppose that one lie is told here. Then others lie less, and nobody can say by how much. Dana lets the limit give way from 4 upward.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Somebody could open one letter that is not his. Other letters would be safer. The number is missing. Dana keeps to the limit, unless she can prevent at least 25.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Cutting the line once would wake up the guard. After that, fewer others would cut it. Nobody has counted. Dana lets the limit give way from 7 upward.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "One stolen apple, one loud alarm. Because of it, other thefts do not happen. The report does not give a figure. Dana keeps to the limit, unless she can prevent at least 30.",
+      "g": "o",
+      "e": {
+       "d": "misses-what-is-missing",
+       "l": "misses-what-is-missing"
+      },
+      "w": "w35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-riddle-of-the-fence",
+   "can": "fence",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Nele hates lies. With one lie to the class she could get four others to stop lying about the broken lamp.",
+      "x": "scale: one is fewer than four; fence: she would deceive people who trust her; the four are answerable for their own words"
+     },
+     {
+      "r": "Ali defends secrets. If he reads one private message, he can find out who has read ten others.",
+      "x": "scale: ten people are protected; fence: the one whose message he reads has done nothing"
+     },
+     {
+      "r": "A coach wants fair play. If she bends one rule in a small match, her team will reach the final and can stand up for fair play there.",
+      "x": "scale: more fair play in the end; fence: the other team is cheated today; and will it really come true?"
+     },
+     {
+      "r": "Rana wants people to choose for themselves. If she pushes one friend into the debate club, he will win over many others for free choice.",
+      "x": "scale: more freedom in all; fence: it is his choice that she takes away"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a small riddle: {r}",
+   "ask": "draw a scale and a fence | first speak for the scale: if the thing is bad, why not choose what makes it rarer? | then speak for the fence: what is different about doing it yourself? | some thoughts: {x} | find a question that each side would like to ask the other, and answer it as well as you can | which picture fits better here? say what the other picture still gets right",
+   "watch": [
+    {
+     "see": "you say that it will not work anyway",
+     "means": "perhaps so, but then the riddle is avoided",
+     "next": "suppose that it works for sure, and answer again"
+    },
+    {
+     "see": "the fence says only “because it is forbidden”",
+     "means": "then it has no reason yet",
+     "next": "look at the person on the other side of the fence"
+    },
+    {
+     "see": "the scale seems cold",
+     "means": "it thinks of the four, whom one easily forgets",
+     "next": "let one of the four speak"
+    },
+    {
+     "see": "you want a fence with a gate",
+     "means": "many thinkers do",
+     "next": "say what would have to happen before it opens"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "good-inside-the-fence",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a club wants to collect two hundred warm coats before winter",
+      "x": "inventing a sad story, taking coats from the lost and found, printing the names of those who gave nothing"
+     },
+     {
+      "g": "a class wants everybody to come to the vote on the new schedule",
+      "x": "telling people a false time limit, voting for others, making fun of those who stay at home"
+     },
+     {
+      "g": "a town wants less trash in its river",
+      "x": "filming people in secret and putting them online, blaming one family without proof"
+     },
+     {
+      "g": "a team wants the new players to stay",
+      "x": "promising them places that do not exist, telling lies about the other club"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody wants to do much good: {g}",
+   "ask": "write down the goal: what should there be more of? | list six ways to get there, clever ones and doubtful ones | draw the fence: which ways are out, however well they work? say who would be wronged | some that are out: {x} | of those that are left, choose the one that does most good | last: did the fence cost something? was it worth it?",
+   "watch": [
+    {
+     "see": "nothing is outside your fence",
+     "means": "then look for somebody who is tricked or shamed",
+     "next": "read the six ways as that person"
+    },
+    {
+     "see": "nearly everything is outside",
+     "means": "maybe the fence stands too close",
+     "next": "ask of each way who exactly is wronged"
+    },
+    {
+     "see": "the best way of all is outside",
+     "means": "that is what a limit costs",
+     "next": "say what you would answer to those who go without a coat"
+    },
+    {
+     "see": "a way is fine if people are asked first",
+     "means": "agreement often moves it inside",
+     "next": "write the question that you would ask them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "trolley, torture": "the old page's cases; replaced by lies, letters and secrets with small numbers",
+  "whether there are constraints": "never scored",
+  "the tests of duty": "deontological-frameworks"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://plato.stanford.edu/entries/nozick-political/",
+  "https://plato.stanford.edu/entries/consequentialism/",
+  "https://plato.stanford.edu/entries/rights/"
+ ],
+ "lines": {
+  "shape": "what shape does this view have?",
+  "shape.c": "it is about what the speaker does, and no gain opens the fence",
+  "shape.p": "it looks at the total, and the speaker's own deed is one item in it",
+  "shape.t": "it is a fence with a gate: small gains do not open it, a disaster does",
+  "decide": "what does this person's view say about the deed?",
+  "decide.d": "by this view the number is large enough",
+  "decide.l": "by this view nothing here opens the way",
+  "decide.o": "a number is missing: the limit, or how much is prevented",
+  "decide.w1": "one wrong of her own against 5 others: the total gets smaller, and that is all that counts for her",
+  "decide.w2": "one wrong of her own against 3 others: the total gets smaller, and that is all that counts for her",
+  "decide.w3": "one wrong of her own against 12 others: the total gets smaller, and that is all that counts for her",
+  "decide.w4": "one wrong of her own against 2 others: the total gets smaller, and that is all that counts for her",
+  "decide.w5": "one wrong of her own against 8 others: the total gets smaller, and that is all that counts for her",
+  "decide.w6": "20 is not below 10, so her limit gives way here",
+  "decide.w7": "9 is not below 8, so her limit gives way here",
+  "decide.w8": "50 is not below 40, so her limit gives way here",
+  "decide.w9": "15 is not below 15, so her limit gives way here",
+  "decide.w10": "30 is not below 6, so her limit gives way here",
+  "decide.w11": "the limit is about what he himself does; the number of others does not touch it",
+  "decide.w12": "the limit is about what he himself does; the number of others does not touch it",
+  "decide.w13": "the limit is about what he himself does; the number of others does not touch it",
+  "decide.w14": "the limit is about what he himself does; the number of others does not touch it",
+  "decide.w15": "the limit is about what he himself does; the number of others does not touch it",
+  "decide.w16": "7 is fewer than 20, so her limit still holds",
+  "decide.w17": "11 is fewer than 12, so her limit still holds",
+  "decide.w18": "30 is fewer than 50, so her limit still holds",
+  "decide.w19": "4 is fewer than 10, so her limit still holds",
+  "decide.w20": "18 is fewer than 100, so her limit still holds",
+  "decide.w21": "nothing is prevented, so it would only add one more wrong to the total",
+  "decide.w22": "nothing is prevented, so it would only add one more wrong to the total",
+  "decide.w23": "nothing is prevented, so it would only add one more wrong to the total",
+  "decide.w24": "nothing is prevented, so there is no reason to go past the limit",
+  "decide.w25": "nothing is prevented, so there is no reason to go past the limit",
+  "decide.w26": "without her limit nobody can tell whether 9 is enough",
+  "decide.w27": "without her limit nobody can tell whether 14 is enough",
+  "decide.w28": "without her limit nobody can tell whether 6 is enough",
+  "decide.w29": "without her limit nobody can tell whether 22 is enough",
+  "decide.w30": "without her limit nobody can tell whether 60 is enough",
+  "decide.w31": "the limit is known, the number is not",
+  "decide.w32": "the limit is known, the number is not",
+  "decide.w33": "the limit is known, the number is not",
+  "decide.w34": "the limit is known, the number is not",
+  "decide.w35": "the limit is known, the number is not"
+ }
+}

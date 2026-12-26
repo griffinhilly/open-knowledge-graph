@@ -1,0 +1,119 @@
+{
+ "title": "Calming stage fright",
+ "intro": "You are learning what your body does before a talk, and what may help. You need not be calm to speak.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "mixes-the-places": {
+   "means": "You mixed up where a technique acts. Some act in two places.",
+   "next": "Ask which part of the body does the work."
+  },
+  "takes-feeling-for-measuring": {
+   "means": "You mixed up what people say and what is measured in the body. Both are called results.",
+   "next": "Ask if somebody asked, or a device showed it."
+  },
+  "takes-one-for-the-other": {
+   "means": "You mixed up what the speaker feels and what listeners noticed. One may expect them to go together.",
+   "next": "Ask who judged it: the person or the listeners."
+  }
+ },
+ "tasks": {
+  "where-does-it-work": {
+   "title": "Where does it work?",
+   "about": "This checks that you can tell which part of the body a technique works on."
+  },
+  "felt-measured-or-noticed": {
+   "title": "Felt, measured, noticed?",
+   "about": "This checks that you can tell three kinds of research results apart."
+  },
+  "my-three-minutes": {
+   "title": "My three minutes",
+   "materials": "a watch, paper, water",
+   "setup": "Place and time:\n{w}",
+   "say": "Choose one thing for breath, one for muscles, and one for voice or hands. Leave out what does not suit your body.\nOne possible plan:\n{e}\nTry it now, slowly. It should be pleasant.\nWrite how it was: better, the same or worse. All are results.\nCross out what did nothing.\nWhat do you do last, before the first word?",
+   "watch": [
+    {
+     "see": "If one of the three does you good.",
+     "means": "Keep it, and practice it on calm days.",
+     "next": "Do it at the same place in your plan each time."
+    },
+    {
+     "see": "If you got dizzy, or your fingers tingled.",
+     "means": "You probably breathed too deep or too fast.",
+     "next": "Breathe as usual and sit down. Next time go slower and smaller, or leave the breath out."
+    },
+    {
+     "see": "If paying attention to your breath makes you more nervous.",
+     "means": "Many people know that.",
+     "next": "Take hands, feet or humming instead."
+    },
+    {
+     "see": "If you are still nervous.",
+     "means": "That is allowed, since people speak well with a racing heart too.",
+     "next": "Look at the first word and begin."
+    },
+    {
+     "see": "If fear stops you every day or for weeks.",
+     "means": "That is more than stage fright, and it can be treated.",
+     "next": "If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help.\nIf you ever think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911."
+    }
+   ],
+   "safety": "Nothing here may hurt or make you dizzy. If it does, stop, sit down and breathe as usual. Do not hold your breath. With asthma, pain or an injury, leave out what does not suit, and your doctor’s plan comes first. With strong chest pain, fainting or real trouble breathing, tell a grown-up at once and call 911.",
+   "values": {
+    "in a full hallway, two minutes before your turn; nobody is supposed to notice": "In a full hallway, two minutes before your turn. Nobody is supposed to notice.",
+    "in an empty room, five minutes": "In an empty room, five minutes.",
+    "on your seat in class, one minute": "On your seat in class, one minute.",
+    "at home in front of a computer, before a video talk": "At home in front of a computer, before a video talk.",
+    "press the feet against the floor and let go, three times; breathe out slowly; run the tongue along the teeth; say the first sentence in your head": "Press your feet against the floor and let go, three times. Breathe out slowly. Run your tongue along your teeth. Say the first sentence in your head.",
+    "circle the shoulders; hum; say the first sentence aloud, twice; sip water": "Circle your shoulders. Hum. Say the first sentence aloud, twice. Sip water.",
+    "open the fists under the table; let the air flow out slowly; look at the first word on the card": "Open your fists under the table. Let the air flow out slowly. Look at the first word on the card.",
+    "walk up and down; let the lips flutter; test sound and picture; put a glass of water ready": "Walk up and down. Let your lips flutter. Test sound and picture. Put a glass of water ready."
+   }
+  },
+  "the-story-of-the-power-pose": {
+   "title": "The power pose story",
+   "materials": "paper and pencil",
+   "setup": "A first study had 42 people hold wide or narrow poses. It found other hormone levels and a stronger feeling. A later study with 200 people found the feeling again, but not the hormones. One of the first researchers later said that she no longer believed in the effect.\nSomebody says:\n{s}",
+   "say": "Which kind of result does the sentence rest on: felt, measured, or noticed by others?\nDoes it go further than what was found?\nWrite it so that it is right. One way:\n{v}\nWhy do 200 people count for more than 42?\nPlan a fair test: who poses, who does something else, and who judges without knowing?\nLast, may one still use the pose if it feels good?",
+   "watch": [
+    {
+     "see": "If you keep feeling and hormone apart.",
+     "means": "That is what the argument was about.",
+     "next": "Use the same split on an ad for a drink."
+    },
+    {
+     "see": "If you say “Then the first researchers cheated.”",
+     "means": "A small study can show something by chance, without anybody cheating.",
+     "next": "Ask how large the group would have to be."
+    },
+    {
+     "see": "If you say yes to the last question.",
+     "means": "That is fine, since it costs nothing and you know what it can do.",
+     "next": "Write down what you do not expect from it."
+    }
+   ],
+   "safety": "The pose is only talked about. Stand, sit or lie as is comfortable for you.",
+   "values": {
+    "“A small first study found that; a larger one did not”": "“A small first study found that. A larger one did not.”",
+    "“Hormones did not change in the larger study; many people still said that they felt stronger, and researchers argue about how much of that is expectation”": "“Hormones did not change in the larger study. Many people still said that they felt stronger, and researchers argue about how much of that is expectation.”",
+    "“I felt stronger after it; I do not know if it was the pose”": "“I felt stronger after it. I do not know if it was the pose.”",
+    "“That does not follow: feeling stronger is one thing, a better talk another”": "“That does not follow. Feeling stronger is one thing, and a better talk another.”"
+   }
+  }
+ },
+ "lines": {
+  "place": "An invented speaker does this before a talk. Where does it work most directly? Tap one. Then tap the check mark.",
+  "place.b": "The speaker changes how slowly or how low the air flows.",
+  "place.m": "The speaker moves a part or lets go of it.",
+  "place.v": "The speaker gets ready the parts that do the speaking.",
+  "place.w1": "The speaker changes how slowly or how low the air flows. Many fast, deep breaths can make one dizzy.",
+  "place.w2": "The speaker gets ready the parts that do the speaking. In sign language, hands and face do what the voice does elsewhere.",
+  "kind": "This is a result from an invented study on nerves before a talk. What kind of result is it? Tap one. Then tap the check mark.",
+  "kind.f": "Somebody asked, and the person answered. It counts, and it shows nothing about the body or the talk.",
+  "kind.m": "A device or a laboratory gave a number. It does not say how it felt.",
+  "kind.o": "Listeners or judges gave their view, without knowing what the speaker felt.",
+  "kind.w1": "They reported it, and nobody measured. It counts, and it shows nothing about the body or the talk."
+ }
+}

@@ -42,15 +42,15 @@
    "suggests": "may have lost count, or looked only for equal parts",
    "next": "count the parts aloud, a finger on each"
   },
-  "misses-equal-ones": {
-   "looks": "calls two equal amounts different",
-   "suggests": "may go by the look of the numbers",
-   "next": "work out both and write them side by side"
-  },
   "counts-the-pieces-only": {
    "looks": "calls any 4 pieces fourths",
    "suggests": "may count the pieces and not compare them",
    "next": "lay the pieces on each other: are they the same size?"
+  },
+  "overlooks-the-equal-pieces": {
+   "looks": "says none though all the pieces are equal",
+   "suggests": "may have missed that all the pieces have the same size",
+   "next": "ask: are the pieces all the same size? How many are there?"
   }
  },
  "tasks": [
@@ -97,7 +97,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -106,7 +106,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -115,7 +115,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -124,7 +124,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -133,7 +133,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -142,7 +142,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -151,7 +151,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -160,7 +160,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -169,7 +169,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -178,7 +178,7 @@
       "e": {
        "third": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -187,7 +187,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -196,7 +196,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -205,7 +205,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -214,7 +214,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -223,7 +223,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -232,7 +232,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -241,7 +241,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -250,7 +250,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -259,7 +259,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -268,7 +268,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "fourth": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -277,7 +277,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -286,7 +286,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -295,7 +295,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -304,7 +304,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -313,7 +313,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -322,7 +322,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -331,7 +331,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -340,7 +340,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -349,7 +349,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {
@@ -358,7 +358,7 @@
       "e": {
        "half": "miscounts-the-parts",
        "third": "miscounts-the-parts",
-       "none": "misses-equal-ones"
+       "none": "overlooks-the-equal-pieces"
       }
      },
      {

@@ -41,6 +41,10 @@
   "forgets-the-surface": {
    "means": "Your child may look at how much water there is, and not at how much of it touches the air.",
    "next": "Ask, \"How much of the water touches the air in each?\""
+  },
+  "overlooks-the-liquid": {
+   "means": "Your child may have passed over the liquid. This group is for dry things only.",
+   "next": "Ask, \"Is it dry, or is there a liquid?\""
   }
  },
  "tasks": {

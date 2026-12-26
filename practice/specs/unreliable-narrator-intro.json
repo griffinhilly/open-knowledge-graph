@@ -1,0 +1,801 @@
+{
+ "topic": "unreliable-narrator-intro",
+ "learner": "self",
+ "understand": {
+  "what": "an unreliable narrator is one whose account clashes with what the story itself shows",
+  "shown": "the facts slip out in the same text: what others say and do, things, dates, results",
+  "ways": "three ways: wrong about what happened; right about what happened, but wrong about what it means; leaving out something that matters",
+  "why": "some do it on purpose, some are honestly mistaken, some see only what suits them; often the text lets you see that something is wrong before it lets you see why",
+  "work": "the reader builds a second story, the one that the shown facts tell, and stops where the facts stop",
+  "fair": "the kind of person who speaks is no sign; a clash in the text is"
+ },
+ "can": {
+  "rebuild": {
+   "claim": "explain",
+   "does": "says what most likely happened, going by the shown facts and no further"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "names the way in which the account misleads: false fact, false judgment, gap"
+  },
+  "honest": {
+   "claim": "transfer",
+   "does": "rewrites an unreliable account into an honest one, and the other way round"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a teller whose account slips, with facts that show it"
+  }
+ },
+ "errors": {
+  "takes-the-claim": {
+   "looks": "believes the narrator’s claim although the facts speak against it",
+   "suggests": "the voice sounds sure",
+   "next": "which fact in the text does not fit the claim?"
+  },
+  "past-the-facts": {
+   "looks": "makes up more than the facts show",
+   "suggests": "a crack in the account invites a whole new story",
+   "next": "which fact would you point to?"
+  },
+  "false-fact-for-judgment": {
+   "looks": "says that the event is told wrongly, when only its meaning is",
+   "suggests": "something is wrong, but what?",
+   "next": "did it happen as told? then only the judgment is off"
+  },
+  "judgment-for-false-fact": {
+   "looks": "says that only the meaning is off, when the event itself is told wrongly",
+   "suggests": "the narrator sounds friendly or proud",
+   "next": "compare the event with what is shown: is it the same?"
+  },
+  "gap-overlooked": {
+   "looks": "overlooks that something was left out",
+   "suggests": "what is told is true",
+   "next": "what does the other source add?"
+  },
+  "gap-for-wrong": {
+   "looks": "sees a gap where something is told wrongly",
+   "suggests": "the two often go together",
+   "next": "is something missing, or does something clash?"
+  }
+ },
+ "jobs": [
+  "counterexample: two honest reports in card honest-and-not",
+  "find the error: game which-way-does-it-mislead",
+  "new use: card honest-and-not, last step (reviews, excuses)"
+ ],
+ "left_out": {
+  "finding the detail that does not fit, and reasons for doubt": "the page on narrator reliability",
+  "how an I-teller knows things": "the page on first-person narration",
+  "illness, a hard childhood or a young age as a sign": "left out on purpose: they are no sign, and the old page hurt people with it"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/66.html",
+  "own passages"
+ ],
+ "lines": {
+  "real.i1": "what most likely happened? go by the facts that slip out",
+  "real.i1.why": "One after another they walk out, quietly. Listeners who are moved stay until the end.",
+  "real.i2": "what most likely happened? go by the facts that slip out",
+  "real.i2.why": "He says that she got it, but the piece is in his stomach.",
+  "real.i3": "what most likely happened? go by the facts that slip out",
+  "real.i3.why": "The looks and the water are no praise. More than that is not shown.",
+  "real.i4": "what most likely happened? go by the facts that slip out",
+  "real.i4.why": "It is leaning “now”: since he parked.",
+  "real.i5": "what most likely happened? go by the facts that slip out",
+  "real.i5.why": "He is told to sit, and he runs off.",
+  "real.i6": "what most likely happened? go by the facts that slip out",
+  "real.i6.why": "The letter had said June 1, and it is July 3.",
+  "real.i7": "what most likely happened? go by the facts that slip out",
+  "real.i7.why": "A ticket for a trip without a return is no compliment.",
+  "real.i8": "what most likely happened? go by the facts that slip out",
+  "real.i8.why": "The others carry the sofa, and him on top of it.",
+  "real.i9": "what most likely happened? go by the facts that slip out",
+  "real.i9.why": "When the door is open, the picture is behind it.",
+  "real.i10": "what most likely happened? go by the facts that slip out",
+  "real.i10.why": "Whoever closes the eyes in a staring contest has lost.",
+  "real.i11": "what most likely happened? go by the facts that slip out",
+  "real.i11.why": "Nobody plans to end up in a town whose name he has never heard.",
+  "real.i12": "what most likely happened? go by the facts that slip out",
+  "real.i12.why": "With wet feet on the lake, it is too late for a warning. Who made the hole, we do not learn.",
+  "real.i13": "what most likely happened? go by the facts that slip out",
+  "real.i13.why": "Whoever keeps a list of eleven times has not forgiven them.",
+  "real.i14": "what most likely happened? go by the facts that slip out",
+  "real.i14.why": "“In August” does not fit a short phone call.",
+  "real.i15": "what most likely happened? go by the facts that slip out",
+  "real.i15.why": "An open door says what the “please” was about.",
+  "real.i16": "what most likely happened? go by the facts that slip out",
+  "real.i16.why": "Three times round, “until the cat had gone”: he was waiting for it.",
+  "real.i17": "what most likely happened? go by the facts that slip out",
+  "real.i17.why": "The flag belongs to the mailbox. There was no Mrs. Ode.",
+  "real.i18": "what most likely happened? go by the facts that slip out",
+  "real.i18.why": "Whoever is told the day before cannot be surprised.",
+  "real.i19": "what most likely happened? go by the facts that slip out",
+  "real.i19.why": "Three heavy jobs for the others, and one photo for him.",
+  "real.i20": "what most likely happened? go by the facts that slip out",
+  "real.i20.why": "He gets up when the piece is moved back, and that is against the rules.",
+  "real.i21": "what most likely happened? go by the facts that slip out",
+  "real.i21.why": "Nobody corrects in red what he admires until it can hardly be seen.",
+  "real.i22": "what most likely happened? go by the facts that slip out",
+  "real.i22.why": "Whoever is calm does not lie under the bed and hold on to a cat.",
+  "real.i23": "what most likely happened? go by the facts that slip out",
+  "real.i23.why": "What matters, that the bucket is empty, he keeps to himself.",
+  "real.i24": "what most likely happened? go by the facts that slip out",
+  "real.i24.why": "Friends do not send nine pages through a lawyer.",
+  "way": "compare the narrator with what is shown: how does the account mislead?",
+  "way.w1": "There were four ahead of her, so the event itself is told wrongly.",
+  "way.f": "it tells an event wrongly",
+  "way.w2": "It came, and it was opened. His sentence is false.",
+  "way.w3": "Three jackets are wet, so there were three on board.",
+  "way.w4": "At nine he was on his way to the movies.",
+  "way.w5": "A door that is missing cannot be slammed.",
+  "way.w6": "Pages that hang together cannot have been read.",
+  "way.w7": "Somebody had been there before them.",
+  "way.w8": "Each of the five paid for him- or herself.",
+  "way.w9": "There was no bite at all.",
+  "way.w10": "Ten are missing, and only he was there.",
+  "way.w11": "They did laugh. The reason is another one.",
+  "way.j": "the event is right, but not what it is said to mean",
+  "way.w12": "The umbrella is a fact. It was meant kindly.",
+  "way.w13": "It is true that no letter came, but not for the reason that he gives.",
+  "way.w14": "He does sit in front. It is no honor.",
+  "way.w15": "It is true that he did not say hello. He had not heard.",
+  "way.w16": "The letters do come, but they want money.",
+  "way.w17": "The nuts are there. They are meant for the crow.",
+  "way.w18": "She did get the watch, but because she had repaired it.",
+  "way.w19": "There were flags, but not because of him.",
+  "way.w20": "The seat did stay empty. It was the smell.",
+  "way.w21": "The vase is broken, as he says. What he does not mention is the ball.",
+  "way.l": "it is all true, but something important is left out",
+  "way.w22": "It is true that he gave it back. He says nothing about the wheel.",
+  "way.w23": "Third is right. He does not say that nobody was behind him.",
+  "way.w24": "The five minutes are right. The bus is missing in his sentence.",
+  "way.w25": "What he says is true. That it was that very day he told nobody.",
+  "way.w26": "The hour is right. The tent goes unmentioned.",
+  "way.w27": "He did apologize. She adds what came after it.",
+  "way.w28": "All who sat the exam passed. He is silent about the five.",
+  "way.w29": "He did hand it in. He does not say what had been in it.",
+  "way.w30": "The handshake is true, and so are the other hundred and ninety-nine, which he does not mention."
+ },
+ "tasks": [
+  {
+   "id": "what-most-likely-happened",
+   "can": "rebuild",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "real",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I gave the speech of my life. People were so moved that they left the hall one by one, on tiptoe, to be alone with their thoughts.”",
+      "a": "The speech bored people, and so they left.",
+      "no": {
+       "The speech moved people deeply.": "takes-the-claim",
+       "Somebody had told people to leave the hall.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I let my little sister have the bigger piece. She was in the bathroom, so I ate it for her, before it went dry.”",
+      "a": "The narrator ate his sister’s piece.",
+      "no": {
+       "His sister got the bigger piece of the two.": "takes-the-claim",
+       "His sister had given the piece away.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The judges could not find words for my cake. They looked at one another for a long time. One of them asked for water.”",
+      "a": "The judges did not like the taste of the cake.",
+      "no": {
+       "The judges were speechless with delight.": "takes-the-claim",
+       "One of the judges fell ill from the cake.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I parked perfectly. The lamppost had been put up in a very foolish place, and is now leaning a little.”",
+      "a": "The narrator drove into the lamppost.",
+      "no": {
+       "The lamppost had been leaning for years.": "takes-the-claim",
+       "The narrator has no license to drive.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Our dog obeys me at once. I say ‘Sit!’, and he runs off, because he knows that I really want him to have some exercise.”",
+      "a": "The dog does not do what he is told.",
+      "no": {
+       "The dog can read the narrator’s wishes.": "takes-the-claim",
+       "The dog obeys only the narrator’s father.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I returned the book on time. Of course the library was closed on that day; it was the third of July, and the letter had said the first of June.”",
+      "a": "The book came back a month late.",
+      "no": {
+       "The book came back on the right day.": "takes-the-claim",
+       "The library had lost the letter.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I have a wonderful voice. My neighbor is so fond of it that he bought me a ticket for a trip, one way.”",
+      "a": "The neighbor would like some quiet.",
+      "no": {
+       "The neighbor loves the narrator’s singing.": "takes-the-claim",
+       "The neighbor is moving to another town.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Nobody can say that I did not help with the move. I sat on the sofa so that they would not forget it, and they carried us both.”",
+      "a": "The narrator did not carry anything.",
+      "no": {
+       "The narrator was a great help with the sofa.": "takes-the-claim",
+       "The others had asked the narrator to sit down.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“My painting was hung in the best place, right by the exit, behind the door. That way it is the last thing that visitors remember.”",
+      "a": "The painting hangs where hardly anyone sees it.",
+      "no": {
+       "The painting hangs in the place of honor.": "takes-the-claim",
+       "The painting is going to be sold next week.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I won the staring contest. My eyes were shut the longest, so they were the best rested.”",
+      "a": "The narrator closed his eyes, and so lost.",
+      "no": {
+       "The narrator won because of his rested eyes.": "takes-the-claim",
+       "The narrator’s rival had cheated him.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The trip was planned down to the last minute. In the evening we were in a town whose name I had never heard, and the people there were very kind about the tent.”",
+      "a": "They had lost their way and had to camp.",
+      "no": {
+       "They had arrived just as they had planned.": "takes-the-claim",
+       "They had been sent there by a false friend.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I told them about the hole in the boat right away, as soon as we were out on the lake and everybody had wet feet.”",
+      "a": "The narrator told them much too late.",
+      "no": {
+       "The narrator warned them in good time.": "takes-the-claim",
+       "The narrator had made the hole himself.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“My cousin and I are the best of friends. I have not forgotten one of the eleven times when he let me down; I have them in a list.”",
+      "a": "The narrator is still angry with the cousin.",
+      "no": {
+       "The narrator and the cousin are very close.": "takes-the-claim",
+       "The cousin keeps a list like that as well.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I am a careful gardener. I had only turned round to answer the phone, and when I came back in August everything was dead.”",
+      "a": "The garden was left alone for a long time.",
+      "no": {
+       "The garden died within a few minutes.": "takes-the-claim",
+       "A neighbor had poisoned the plants.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“They begged me to stay on as captain. ‘Please,’ they said, ‘please,’ and held the door open for me.”",
+      "a": "They wanted to be rid of the narrator.",
+      "no": {
+       "They wanted the narrator to stay.": "takes-the-claim",
+       "They had already elected his brother.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I am not superstitious. It was pure chance that I went round the block three times until the black cat had gone.”",
+      "a": "The narrator did not want to meet the cat.",
+      "no": {
+       "The narrator likes to walk around the block.": "takes-the-claim",
+       "The narrator is allergic to all cats.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“I do not need glasses. I said good morning to Mrs. Ode as always, and only wondered why she was wearing a mailbox flag.”",
+      "a": "The narrator was talking to a mailbox.",
+      "no": {
+       "Mrs. Ode was wearing a strange hat.": "takes-the-claim",
+       "Mrs. Ode was making fun of the narrator.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The surprise party for Lee was a success, and it was thanks to me. I had told Lee the day before, so that it would not come as a shock.”",
+      "a": "Lee knew about the party beforehand.",
+      "no": {
+       "Lee was completely surprised.": "takes-the-claim",
+       "Lee did not want to have a party.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“I divided the work fairly. The others did the digging, the hauling and the planting. I did the photo, in which I am holding the spade.”",
+      "a": "The others did nearly all of the work.",
+      "no": {
+       "Everybody did an equal part of the work.": "takes-the-claim",
+       "The narrator had hurt his back.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“My brother is a bad loser. When I had moved my piece back two squares, just to be sure, he left the table.”",
+      "a": "The brother left because of the cheating.",
+      "no": {
+       "The brother left because he was losing.": "takes-the-claim",
+       "The brother has never lost before.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The teacher admires my essays. She has written so much in red beside them that you can hardly see my own words.”",
+      "a": "The teacher found many mistakes.",
+      "no": {
+       "The teacher was full of admiration.": "takes-the-claim",
+       "The teacher had read the wrong essay.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I was very calm during the storm. I counted the lightning from under the bed, and the cat, whom I was holding on to, can confirm it.”",
+      "a": "The narrator was afraid of the storm.",
+      "no": {
+       "The narrator was calm all through the storm.": "takes-the-claim",
+       "The cat was more afraid than the narrator.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“I have always been honest with my customers. ‘This watch is waterproof,’ I say, and I show them the bucket. I do not say that the bucket is empty.”",
+      "a": "The narrator misleads the customers about the watches.",
+      "no": {
+       "The narrator tells the customers all they need to know.": "takes-the-claim",
+       "The narrator has stolen the watches.": "past-the-facts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“We parted as friends. He had only one more thing to say to me, and he sent it through his lawyer, on nine pages.”",
+      "a": "They parted in a quarrel that is not over.",
+      "no": {
+       "They parted on very good terms.": "takes-the-claim",
+       "They had been in business together.": "past-the-facts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-does-it-mislead",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "f": "it tells an event wrongly",
+     "j": "the event is right, but not what it is said to mean",
+     "l": "it is all true, but something important is left out"
+    },
+    "items": [
+     {
+      "t": "Narrator: “I was the first at the finish.”\nShown: in the photo of the finish, four runners are in front of her.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Narrator: “I never got a letter.”\nShown: the letter lies open in his drawer, with a coffee stain on it.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Narrator: “There were only the two of us on the boat.”\nShown: three life jackets are hanging up to dry.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Narrator: “At nine I was in bed.”\nShown: the movie ticket in his coat says 9:15.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Narrator: “She slammed the door in my face.”\nShown: the door to that house has been missing since the storm.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Narrator: “I read the whole book.”\nShown: from page 30 on, the pages have not been cut apart.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Narrator: “Nobody had touched the snow before us.”\nShown: in his own photo there is a track beside the tree.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Narrator: “I paid for all of them.”\nShown: the bill has five names on it, and beside each one “paid”.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Narrator: “The dog bit me for no reason.”\nShown: the doctor writes, “No bite. Scratches from a rosebush.”",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Narrator: “I had only one cookie.”\nShown: the plate held ten, and he was alone in the room. Now it is empty.",
+      "g": "f",
+      "e": {
+       "j": "judgment-for-false-fact",
+       "l": "gap-for-wrong"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Narrator: “They laughed at my joke. They think I am wonderful.”\nShown: they laughed because he had soup on his nose.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Narrator: “She gave me her umbrella. She wanted to be rid of me.”\nShown: she walks home in the rain and looks round to see whether he is dry.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Narrator: “Nobody wrote to me at camp. They have forgotten me.”\nShown: the camp mail was on strike for the whole month.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Narrator: “The teacher put me in the front row. A place of honor!”\nShown: in her notes it says, “Front row, so that he stops talking.”",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Narrator: “He did not say hello. He is stuck-up.”\nShown: he has been deaf in that ear since he was a child.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Narrator: “The bank sends me letters every week. They value me.”\nShown: on each one it says “Last reminder”.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Narrator: “Every morning the crow brings me a present.”\nShown: the crow drops nuts on the hard step to crack them.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Narrator: “Grandpa gave the watch to my cousin. He loves her more.”\nShown: on the note it says, “For Dina, who repaired it.”",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Narrator: “The whole street put out flags for my return.”\nShown: it was the national holiday.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Narrator: “Nobody wanted to sit beside me. They were in awe.”\nShown: he had been cleaning fish all morning.",
+      "g": "j",
+      "e": {
+       "f": "false-fact-for-judgment",
+       "l": "gap-for-wrong"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Narrator: “Then the vase was in pieces.”\nShown: a neighbor saw him playing ball in the hall.",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Narrator: “I gave her back the bicycle.”\nShown: her photo from that day shows it with only one wheel.",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Narrator: “I came in third.”\nShown: the list has three names on it.",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Narrator: “The hotel is five minutes from the beach.”\nShown: the bus timetable says, “Beach: 5 min. by express bus, twice a week.”",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Narrator: “Yes, I met him that day.”\nShown: the date is the day on which the money disappeared, and he had said nothing about it for a year.",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Narrator: “My plan saved us an hour.”\nShown: the log says, “One hour saved. Tent left behind.”",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Narrator: “I apologized to her.”\nShown: she says, “Yes, he did, and then he asked me to pay for the window.”",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Narrator: “All my pupils passed the exam.”\nShown: he had sent the five weakest home the day before.",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Narrator: “I found the wallet and took it to the office.”\nShown: the clerk writes, “Handed in by him, empty.”",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Narrator: “The king gave me his hand.”\nShown: the painter who was there writes, “He gave his hand to all two hundred.”",
+      "g": "l",
+      "e": {
+       "f": "gap-overlooked",
+       "j": "gap-overlooked"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "honest-and-not",
+   "can": "honest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "“The party was dull without me, I am sure. I did not go, because I had something better to do. Through the window I could see that they had balloons.”",
+      "s": "he was not invited, or did not dare to go in; the text shows only that he stood outside",
+      "h": "“I stood outside the window. They had balloons. I did not go in.”"
+     },
+     {
+      "u": "“I won the argument. In the end she said nothing more, and got off the train.”",
+      "s": "she had had enough of it, or it was her stop; her silence is no victory",
+      "h": "“She said nothing more and got off. I do not know why.”"
+     },
+     {
+      "u": "“My garden is the envy of the street. Yesterday somebody even took a photo of the weeds.”",
+      "s": "there are many weeds; why the photo was taken, nobody tells us",
+      "h": "“There are weeds in my garden. Somebody took a photo of them.”"
+     },
+     {
+      "u": "“I never lose anything. The keys have simply been somewhere else since Monday.”",
+      "s": "he has lost the keys",
+      "h": "“I have not been able to find my keys since Monday.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a narrator says: {u}",
+   "ask": "underline what you can believe, and mark with a wavy line what you cannot | what is shown? one view: {s} | write the honest version, with the same facts and without any claim that they do not carry; one way: {h} | what does the narrator want us to believe, and why may that be? stay careful: write “perhaps” | now the other way round: take an honest sentence of your own, such as “I forgot the milk”, and let a proud teller say it | look at an advertisement or a review: which facts slip out, and what is only claimed?",
+   "watch": [
+    {
+     "see": "the honest version calls the narrator a liar",
+     "means": "that is a judgment again",
+     "next": "only facts: who, what, when?"
+    },
+    {
+     "see": "everything is marked with the wavy line",
+     "means": "then no second story can be built",
+     "next": "which thing does the narrator mention without gaining by it?"
+    },
+    {
+     "see": "a sad life story is made up for the narrator",
+     "means": "the text does not hold it",
+     "next": "cross out what has no fact behind it"
+    },
+    {
+     "see": "the proud version becomes very funny",
+     "means": "that is one use of such tellers",
+     "next": "does the reader still see what happened?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-slip-in-the-story",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a cook who is sure that he is loved",
+      "f": "the guests bring their own salt"
+     },
+     {
+      "w": "a goalkeeper who is never to blame",
+      "f": "the score"
+     },
+     {
+      "w": "a tour guide who has never been to the castle before",
+      "f": "a door that leads into a broom closet"
+     },
+     {
+      "w": "a rooster who believes that he makes the sun rise",
+      "f": "one morning he has a sore throat"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "who tells it: {w} | a fact that slips out: {f}",
+   "ask": "write ten to twelve sentences with “I” | the teller is quite sure, and is mistaken or leaves something out | let three facts slip out: a thing, what somebody else does, a result | the teller explains each of them away | nobody in the text says what really happened | a partner writes down in three sentences what really happened, and points to the facts; alone: do it yourself after a day | do not use an illness, an accent or a person’s age as the reason; the facts have to do it",
+   "watch": [
+    {
+     "see": "the partner believes the teller",
+     "means": "the facts are too small, or all explained away",
+     "next": "let one of them stand without any comment"
+    },
+    {
+     "see": "the teller only tells lies",
+     "means": "then we have no hold",
+     "next": "which true thing is mentioned in passing?"
+    },
+    {
+     "see": "there is a clash, but nobody can say what really happened",
+     "means": "it may be meant so",
+     "next": "add a fact that rules one answer out"
+    },
+    {
+     "see": "the partner likes the teller",
+     "means": "that is a strength",
+     "next": "why does this teller need the other version so much?"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

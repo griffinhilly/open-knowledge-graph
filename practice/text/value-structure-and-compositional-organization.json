@@ -1,0 +1,207 @@
+{
+ "title": "The light and dark plan",
+ "intro": "You are learning to see the big light, middle and dark shapes of a whole picture. Then you can tell its key and change where it invites you to look.",
+ "errors": {
+  "counts-the-extremes-only": {
+   "means": "The extremes may catch your eye, so you counted only them.",
+   "next": "Count the fields of each group."
+  },
+  "takes-the-loudest-for-the-most": {
+   "means": "What is loud may seem large to you.",
+   "next": "Count the area."
+  },
+  "chooses-the-darkest-patch": {
+   "means": "You may be taking dark for contrast.",
+   "next": "Look for light right beside dark."
+  },
+  "forgets-the-neighbor": {
+   "means": "You may be looking at one field alone.",
+   "next": "Name the neighbor, since a step needs two."
+  },
+  "takes-the-smaller-step": {
+   "means": "Both fields differ from the rest, so you may have picked the smaller step.",
+   "next": "Subtract for each of them."
+  },
+  "goes-by-the-hue": {
+   "means": "You may be going by color names.",
+   "next": "Think of a gray copy."
+  },
+  "goes-by-detail": {
+   "means": "Details are interesting, so you may be going by them.",
+   "next": "Nearly close your eyes."
+  },
+  "takes-a-habit-for-a-law": {
+   "means": "A sentence you often hear may sound like a law.",
+   "next": "Look for one picture that breaks it."
+  },
+  "says-join": {
+   "means": "You may be thinking of things that belong together.",
+   "next": "Ask whether they touch and have one tone."
+  },
+  "says-split": {
+   "means": "You may be thinking of two names.",
+   "next": "Look for a step of tone inside the shape."
+  },
+  "says-leave": {
+   "means": "You may be looking at the change of hue or detail only.",
+   "next": "Check whether any field moves to another group."
+  }
+ },
+ "tasks": {
+  "read-the-plan": {
+   "title": "Read the plan",
+   "about": "This checks that you can name the key and find the largest step in a map of values."
+  },
+  "join-split-or-leave": {
+   "title": "Join, split or leave?",
+   "about": "This checks that you can tell what joins shapes, what splits them and what leaves the plan."
+  },
+  "three-tones-only": {
+   "title": "Three tones only",
+   "materials": "{p}; paper and pencil",
+   "setup": "Turn {p} into three tones.",
+   "say": "Draw a frame as large as a playing card. Nearly close your eyes and find the biggest shapes, seven at most. Leave the light ones white, shade the middle ones lightly and make the dark ones dark. Join what touches and has one tone, even if it is two things. Name the key: mostly light, dark or middle. Mark the largest step with a cross. Do your own eyes go there first? Write what else pulls your eye: a face, a word, a big thing.",
+   "watch": [
+    {
+     "see": "If there are twenty shapes:",
+     "means": "Details crept in.",
+     "next": "Halve the number by joining neighbors."
+    },
+    {
+     "see": "If each thing has its own shape:",
+     "means": "You drew names, not tones.",
+     "next": "Find two things that melt together."
+    },
+    {
+     "see": "If the cross is not where you look first:",
+     "means": "Faces and words pull too.",
+     "next": "Write that down, since it is no mistake."
+    },
+    {
+     "see": "When middle or dark is hard to decide:",
+     "means": "Some places lie on the border.",
+     "next": "Choose, and be the same all over the picture."
+    }
+   ]
+  },
+  "move-the-center": {
+   "title": "Move the center",
+   "materials": "paper and pencil",
+   "setup": "Take one simple scene and draw the same outline twice: {s}.",
+   "say": "Draw the scene small, then copy it or trace it at a window. In plan 1, put the largest step at the first thing. In plan 2, put it at the last thing. Change nothing else: no sizes, places or details. Name the key of each plan. Ask a partner where they look first, or turn the sheets upside down and test yourself. Write which fields you had to change around the thing, not on it.",
+   "watch": [
+    {
+     "see": "If both plans look alike:",
+     "means": "Only the thing was changed.",
+     "next": "Change the ground behind it."
+    },
+    {
+     "see": "If your eye still goes to the old place:",
+     "means": "It still has a strong step, or a face.",
+     "next": "Quiet that place down."
+    },
+    {
+     "see": "If all is dark now:",
+     "means": "The light has no room.",
+     "next": "Leave at least one light shape large."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "plan.i1": "Is this picture mostly light, middle or dark? Name its key. Tap one. Then tap the check mark.",
+  "plan.i1.why": "There are 12 fields. Light takes 8, middle 2 and dark 2.",
+  "plan.i2": "What key do these values make? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The count is 8 dark, 3 middle and 1 light.",
+  "plan.i3": "Count the tones. Which key is it? Tap one. Then tap the check mark.",
+  "plan.i3.why": "By area: light 2 of 12, middle 8, dark 2.",
+  "plan.i4": "Which key does this picture have? Tap one. Then tap the check mark.",
+  "plan.i4.why": "There are 12 fields. Light takes 8, middle 1 and dark 3.",
+  "plan.i5": "Is this picture mostly light, middle or dark? Name its key. Tap one. Then tap the check mark.",
+  "plan.i5.why": "The count is 8 dark, 2 middle and 2 light.",
+  "plan.i6": "What key do these values make? Tap one. Then tap the check mark.",
+  "plan.i6.why": "By area: light 1 of 12, middle 8, dark 3.",
+  "plan.i7": "Count the tones. Which key is it? Tap one. Then tap the check mark.",
+  "plan.i7.why": "Count the fields: light 8, middle 2, dark 2.",
+  "plan.i8": "Which key does this picture have? Tap one. Then tap the check mark.",
+  "plan.i8.why": "The count is 8 dark, 3 middle and 1 light.",
+  "plan.i9": "Is this picture mostly light, middle or dark? Name its key. Tap one. Then tap the check mark.",
+  "plan.i9.why": "By area: light 2 of 12, middle 8, dark 2.",
+  "plan.i10": "What key do these values make? Tap one. Then tap the check mark.",
+  "plan.i10.why": "Count the fields: light 8, middle 1, dark 3.",
+  "plan.i11": "Count the tones. Which key is it? Tap one. Then tap the check mark.",
+  "plan.i11.why": "There are 12 fields. Light takes 2, middle 2 and dark 8.",
+  "plan.i12": "Which key does this picture have? Tap one. Then tap the check mark.",
+  "plan.i12.why": "By area: light 1 of 12, middle 8, dark 3.",
+  "plan.i13": "Which field makes the largest step with its neighbors? Tap one. Then tap the check mark.",
+  "plan.i13.why": "The 1 lies beside a 9: a step of 8. The 6 stands out far less.",
+  "plan.i14": "Find the biggest jump in value. Where is it? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Beside fields near 5, the 9 jumps by 4, far more than the 6 does.",
+  "plan.i15": "At which place do light and dark differ most? Tap one. Then tap the check mark.",
+  "plan.i15.why": "The 2 among fields of about 8 makes a step of 6. The 6 makes a much smaller one.",
+  "plan.i16": "Where does the strongest step from light to dark lie? Tap one. Then tap the check mark.",
+  "plan.i16.why": "Compare the two odd fields. From 9 to about 5 is 4; the 6 stands out far less.",
+  "plan.i17": "Which field makes the largest step with its neighbors? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Beside fields near 2, the 8 jumps by 6, far more than the 4 does.",
+  "plan.i18": "Find the biggest jump in value. Where is it? Tap one. Then tap the check mark.",
+  "plan.i18.why": "The 8 among fields of about 2 makes a step of 6. The 4 makes a much smaller one.",
+  "plan.i19": "At which place do light and dark differ most? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Compare the two odd fields. From 9 to about 5 is 4; the 6 stands out far less.",
+  "plan.i20": "Where does the strongest step from light to dark lie? Tap one. Then tap the check mark.",
+  "plan.i20.why": "Beside fields near 2, the 9 jumps by 7, far more than the 4 does.",
+  "plan.i21": "Which field makes the largest step with its neighbors? Tap one. Then tap the check mark.",
+  "plan.i21.why": "The 2 lies beside a 9: a step of 7. The 6 makes a much smaller one.",
+  "plan.i22": "Where will the eye find the strongest edge? Tap one. Then tap the check mark.",
+  "plan.i22.why": "There dark meets light. Elsewhere dark meets dark.",
+  "plan.i23": "Why is it hard to say what the picture is mostly like? Tap one. Then tap the check mark.",
+  "plan.i23.why": "A key needs one group that covers most.",
+  "plan.i24": "You make the sail middle gray. What changes in the plan? Tap one. Then tap the check mark.",
+  "plan.i24.why": "The sail made the largest step. The key stays low.",
+  "plan.i25": "What joins them into fewer big shapes? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Spots that touch in one tone are seen as one shape.",
+  "plan.i26": "How many shapes does the value plan show there? Tap one. Then tap the check mark.",
+  "plan.i26.why": "With one value and no gap between them, the three melt together.",
+  "plan.i27": "What speaks against it? Tap one. Then tap the check mark.",
+  "plan.i27.why": "A picture of fog may live between 2 and 5. Which range you choose is a plan.",
+  "plan.i28": "What can you say for certain? Tap one. Then tap the check mark.",
+  "plan.i28.why": "The key describes the tones. A dark picture can show a merry feast by candlelight.",
+  "plan.i29": "The plan for this picture has how many main parts? Tap one. Then tap the check mark.",
+  "plan.i29.why": "The plan counts tones that belong together, not persons.",
+  "plan.i30": "Which change to the plan does that? Tap one. Then tap the check mark.",
+  "plan.i30.why": "The largest step should lie at the letter.",
+  "join": "Light is 1 to 3, middle 4 to 6, dark 7 to 9. What does this do to the plan of big shapes? Tap one. Then tap the check mark.",
+  "join.j": "It joins two shapes into one.",
+  "join.s": "It splits one shape in two.",
+  "join.l": "It leaves the plan as it is.",
+  "join.w1": "Tree and hill are now both dark, and they touch.",
+  "join.w2": "Both belong to the light group now.",
+  "join.w3": "Hair and wall melt into one dark shape.",
+  "join.w4": "Boat and sea are one light shape.",
+  "join.w5": "The hues differ, the tone does not.",
+  "join.w6": "The shadow links them.",
+  "join.w7": "Cat and rug are both middle now.",
+  "join.w8": "The path is gone from the plan.",
+  "join.w9": "Beard and collar make one dark shape.",
+  "join.w10": "Tower side and sky are both light.",
+  "join.w11": "The light road cuts the middle shape in two.",
+  "join.w12": "The dark shape is cut in two.",
+  "join.w13": "A dark stripe divides the light wall.",
+  "join.w14": "There is dark above and dark below now.",
+  "join.w15": "Two middle parts are left, one on each side.",
+  "join.w16": "The bridge cuts the light lake.",
+  "join.w17": "Light above and light below the band.",
+  "join.w18": "Two dark shapes hang left and right.",
+  "join.w19": "The sleeve is in two light parts.",
+  "join.w20": "The hill is divided by a light line broad enough to see.",
+  "join.w21": "Only the hue has changed.",
+  "join.w22": "A detail is no big shape.",
+  "join.w23": "It stays in the dark group.",
+  "join.w24": "The tree is still one dark shape.",
+  "join.w25": "It stays light.",
+  "join.w26": "All stay in the middle group.",
+  "join.w27": "The tone is the same.",
+  "join.w28": "They are still light.",
+  "join.w29": "Still dark.",
+  "join.w30": "No big shape has changed."
+ }
+}

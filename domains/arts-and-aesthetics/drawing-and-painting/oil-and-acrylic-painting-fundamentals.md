@@ -23,60 +23,87 @@ status: validated
 # Oil and Acrylic Painting: Fundamentals and Processes
 
 ## Core Idea
-Oils and acrylics are opaque paints that dry differently: oils cure slowly, allowing long working time and blending; acrylics dry quickly, requiring rapid decisions and preventing reblending. Both allow rich layering and can produce luminous, dimensional surfaces. Oil favors slow, careful rendering; acrylic favors bold, direct marks and fast coverage. Understanding drying time and viscosity shapes technique and workflow.
+Oil paint and acrylic paint both hold color in a binder, the stuff that makes the grains stick. Acrylic dries when its water leaves, often in minutes. Oil paint hardens by taking in oxygen, and that takes days or longer. So with oil there is time to blend, and with acrylic you can soon paint layer over layer. Neither is better, so ask what your picture needs.
 
 ## How It's Best Learned
-Paint the same still life in acrylic and in oil pastel or, only after sixth grade, in water-mixable oil with a grown-up beside you. Use paints with the AP seal and no warning on the label. Use no solvent, thinner or linseed oil. Only a grown-up handles cloths with oily paint: they can catch fire by themselves, so they go at once under water in a metal can with a tight lid. Notice how drying affects your approach and final results: acrylic is dry in minutes, oil paint stays wet for days, and oil pastel never sets hard.
+1. Write a plan for a small picture with three layers, and add the drying times.
+2. Paint it with acrylic. Note the minute when the first layer is dry.
+3. Draw the same picture with oil pastels. Try to blend it after an hour and after a day.
+4. Compare one soft change on both. How wide is it, and how easy was it?
+5. Write down for which picture you would choose which one.
+
+Work alone or with any partner. Use paint only with the AP seal and no warning on the label. Use no solvent, thinner or linseed oil, also none that is “odorless”.
+
+Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”. Only a grown-up handles cloths with oily paint. They can catch fire by themselves. So they go at once under water in a metal can with a tight lid.
+
+If you are stuck without paint, make the plan on paper only.
 
 ## Common Misconceptions
-- Oil is always more 'serious' or superior; acrylics are equally capable for professional work.
-- Thick paint (impasto) always looks better; thin layers can be equally expressive and luminous.
+- “Oil is for serious art, acrylic for beginners.” Museums show both.
+- “Oil paint dries like wet washing.” No water leaves. It takes in oxygen and hardens.
+- “If it feels dry, it is dry.” Thick paint has a skin long before the inside is hard.
+- “Dry acrylic can be washed out.” It has become plastic, so wash brushes while they are wet.
+- “Thinner without a smell is harmless.” It is still a solvent and is for grown-ups only.
 
 ## Questions
 
 ```yaml
-- question: "A painter wants to spend an entire session gradually building up smooth, seamlessly blended transitions between light and shadow on a portrait. Which medium is better suited to this goal, and why?"
+- question: "Somebody wants to go on blending the same shadow tomorrow. Which paint is still soft then?"
   type: multiple-choice
   options:
-    - "Acrylic — its fast drying time forces discipline and precision"
-    - "Oil — its slow oxidation-based drying allows wet paint to be pushed around and reworked for hours or days"
-    - "Either medium — both allow unlimited reworking as long as you use the right solvents"
-    - "Neither — seamless blending requires digital tools or pastel"
+    - "acrylic paint"
+    - "oil paint"
+    - "poster paint"
+    - "none of these"
   answer: 1
-  explanation: "Oil paint dries through oxidation, taking days to weeks to cure. This glacial pace is its primary advantage for this use case: you can blend passages seamlessly hours after laying them down, scrape off mistakes, and build subtle gradations by pushing wet paint. Acrylic dries through evaporation in minutes — blending must happen quickly before the paint skins over, making the kind of sustained, contemplative blending described impossible without special retarders."
+  explanation: "Oil hardens slowly by taking in oxygen. The others dry when their water leaves."
 
-- question: "What is the 'fat over lean' rule in oil painting, and why does it matter?"
+- question: "In oil painting, which layer belongs on top?"
   type: multiple-choice
   options:
-    - "Thicker paint should be applied first to create a stable foundation for thinner layers"
-    - "Each successive layer should contain more oil than the one beneath it, so slower-drying layers are on top of faster-drying ones, preventing cracking"
-    - "The darkest values should be painted first, with lighter values added later"
-    - "Fat brushes should be used for underpainting, lean brushes for final details"
+    - "the one with the least oil"
+    - "the one with the most oil"
+    - "the one that hardens first"
+    - "the one with the darkest color"
   answer: 1
-  explanation: "Fat refers to oil content (more oil = more 'fat'); lean refers to paint diluted with solvent and low in oil. Because oil-rich layers dry more slowly than lean ones, layering a lean (fast-drying) layer on top of a fat (slow-drying) one causes the top to dry and crack before the bottom finishes moving. Fat over lean — thin, low-oil layers first, richer layers on top — ensures each layer dries at a compatible rate. Violating this rule risks cracking as layers cure."
+  explanation: "More oil means slower hardening. If the top hardens before the layer below, it can crack."
 
-- question: "Acrylic paint can support rich, multi-layered surfaces built up within a single painting session because each layer dries within minutes."
+- question: "With acrylic you can paint several thin layers in one afternoon."
   type: true-false
   answer: true
-  explanation: "This is one of acrylic's key structural advantages over oil. Because water evaporates quickly, an acrylic layer can be dry enough to paint over in minutes — allowing glazes, scumbling, and opaque overpainting all within a single session. This is impossible with oil, which requires days between layers to avoid wet-into-wet mixing and the cracking problems the fat-over-lean rule addresses."
+  explanation: "A thin layer dries in minutes, because its water leaves quickly."
 
-- question: "Oil paint is generally considered superior to acrylic for professional or serious artistic work."
+- question: "A painter who uses acrylic cannot make serious art."
   type: true-false
   answer: false
-  explanation: "This is explicitly identified as a misconception in the topic. Acrylics are equally capable for professional work — many major contemporary painters work exclusively in acrylic. The choice between them is practical and situational: oil for long contemplative sessions requiring maximum blending control; acrylic for fast layering, plein air work, or projects where rapid coverage and multiple sessions in a day are needed. Neither medium is inherently more legitimate."
+  explanation: "Many well-known artists use it. Which paint fits depends on the picture and the time."
 
-- question: "Why does acrylics' fast drying time fundamentally change how a painter approaches mark-making, compared to working in oil?"
+- question: "How does the drying time change the way you work with acrylic and with oil?"
   type: short-answer
-  answer: "Because acrylic skins over in minutes, blending must happen immediately — you cannot push paint around indefinitely as you can in oil. Mistakes cannot be endlessly reworked; instead, you cover them with opaque layers once dry. This forces a more decisive, committed mark-making style. Rather than chasing seamless blends, many acrylic painters embrace bold, direct strokes. The medium rewards confidence and penalizes hesitation in a way that the forgiving, slow-drying oil medium does not."
-  explanation: "The deeper point is that drying time isn't just a logistical fact — it shapes the painter's psychological relationship with the canvas. Oil allows constant second-guessing and refinement; acrylic demands commitment. This is why the same subject painted in both media often looks and feels different: not just in surface quality, but in the energy of the marks themselves."
+  answer: "With acrylic you blend at once, or you lay new thin layers over dry ones. With oil there is time to blend, but you wait days between layers."
+  explanation: "Write the time beside each layer in your plan. Then you see the difference."
 ```
 
 ## Explainer
 
-You have already worked with oils and acrylics separately and understand their individual properties. This topic is about understanding them as a **comparative pair** — two opaque painting media that share fundamental techniques but demand different workflows because of one critical difference: drying time. Mastering both means you can choose the right medium for the right situation and transfer skills fluidly between them.
+Two pictures of a lemon can look alike. Yet one was finished at supper, and the other took three weeks.
 
-**Oil paint** dries through oxidation — a slow chemical reaction with air that takes days to weeks. This glacial pace is oil's greatest strength and its greatest constraint. On the positive side, you can blend passages seamlessly hours after laying them down, scrape off mistakes and rework areas, and build up subtle gradations that would be impossible with a fast-drying medium. A portrait painter working in oil can spend an entire session perfecting the transition from light to shadow on a cheek, pushing wet paint around until it is exactly right. The constraint is patience and planning: the **fat over lean** rule requires that each successive layer contain more oil (more "fat") than the one beneath it, preventing cracking as layers dry at different rates. This means your early layers should be thin and lean (adult painters dilute them with solvent, windows open, no flame, away from children), with thicker, richer paint reserved for later stages.
+Both oil paint and acrylic are pigment, the colored powder, held in a binder. In acrylic the binder is tiny drops of plastic in water. In oil paint it is a drying oil, often from flax seeds. Some makers use walnut or poppy oil.
 
-**Acrylic paint** dries through evaporation — water leaves the polymer emulsion, and the paint film forms in minutes. This speed fundamentally changes the painter's relationship with the canvas. Blending must happen quickly, within the few minutes before the paint skins over. Mistakes cannot be endlessly reworked; instead, you paint over them with opaque layers once the surface is dry. This forces a more decisive, committed mark-making style. Many acrylic painters embrace this by working in bold, direct strokes rather than chasing the smooth blending that oils handle more naturally. Acrylics also have a unique advantage: because each layer dries so fast, you can build up many layers in a single session — glazing, scumbling, and overpainting without waiting days between steps.
+Acrylic dries when the water leaves. The drops join, and a film stays. Thin layers are dry in minutes, and the dry film no longer dissolves in water. Oil paint takes in oxygen from the air. It hardens in days, and thick places take months or longer. A very thick lump of acrylic can also take months to dry all through.
 
-In practice, the two media converge more than they diverge. Both support the same core techniques: **underpainting** (establishing values in a monochrome layer first), **glazing** (applying thin transparent layers over dried opaque ones to modify color), **scumbling** (dragging a dry brush of opaque paint over a textured surface), and **impasto** (applying thick paint for texture and sculptural presence). The choice between them is often practical rather than aesthetic: oil for a long, contemplative studio session where you want maximum control over blending; acrylic for plein air work, rapid studies, or projects where you need to build layers quickly. Understanding both gives you a complete toolkit and the flexibility to match your medium to the demands of each painting.
+So with oil you can blend for hours. With acrylic you blend at once or build up in layers. A new acrylic layer can go on soon. In oil you wait days.
+
+Oil has an order. Layers with little oil go below, and layers with more oil go on top. Painters call this “fat over lean”. Otherwise the top may crack.
+
+Here is a plan with four layers.
+
+1. In acrylic, with 20 minutes each, start at 2:00. The next layers go on at 2:20, 2:40 and 3:00.
+2. In oil, with 4 days each, paint on days 1, 5, 9 and 13.
+3. Four layers have only three waits.
+
+Which one? For one afternoon and many layers, take acrylic. For one soft shadow over three evenings, take oil. Both can cover, glaze in thin clear layers and stand up in ridges.
+
+For you, paint needs the AP seal and no warning on the label. Turpentine, white spirit and other thinners give off harmful fumes and burn easily. Keep away from them. Dry pigment powder and paints with lead, cadmium or cobalt warnings are not for you. Cloths with oil paint can heat up and burn with no spark. A grown-up puts them at once under water in a metal can with a tight lid.
+
+Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”.

@@ -1,0 +1,938 @@
+{
+ "topic": "visual-contrast-in-elements",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: take a contrast apart: in which properties do two things differ, and in which are they alike?",
+  "list": "tone, hue, strength of color, size, shape, surface, direction",
+  "stack": "two things can differ in one way or in several at once",
+  "gray": "hue and tone are separate: red and green may be equally light; in a gray photo that contrast is gone",
+  "read": "for reading, the difference between light and dark counts; the rules for web pages measure it and leave the hue out"
+ },
+ "can": {
+  "apart": {
+   "claim": "recognize",
+   "does": "names every property in which two shapes differ"
+  },
+  "gray": {
+   "claim": "transfer",
+   "does": "predicts which contrast is left without color"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds pairs that differ in exactly the ways asked for"
+  },
+  "legible": {
+   "claim": "explain",
+   "does": "tests a notice for people who see little color"
+  }
+ },
+ "errors": {
+  "misses-one-difference": {
+   "looks": "leaves out a difference",
+   "suggests": "may stop after the first",
+   "next": "go through the list: size, tone, surface, shape, direction"
+  },
+  "names-something-equal": {
+   "looks": "names a property that is the same in both",
+   "suggests": "may go by a general feeling of difference",
+   "next": "read the same word in both lines and cross it out"
+  },
+  "takes-hue-for-tone": {
+   "looks": "thinks that a different color is always a different tone",
+   "suggests": "color catches the attention first",
+   "next": "compare the numbers for lightness"
+  },
+  "forgets-the-form": {
+   "looks": "forgets that size, shape and direction do not need color",
+   "suggests": "the word gray pulls the thought to color",
+   "next": "would you still see an outline?"
+  },
+  "overlooks-the-tone": {
+   "looks": "does not use the numbers for lightness",
+   "suggests": "may have read only the color names",
+   "next": "the larger the gap between the numbers, the clearer it is in gray"
+  },
+  "counts-on-the-form": {
+   "looks": "says the form still shows it where form does not differ",
+   "suggests": "no difference of form is left to see here. The shapes are alike, or their edges vanish too.",
+   "next": "Ask: can you still see an edge, and do the forms differ?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-the-contrast-apart",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "apart",
+    "items": [
+     {
+      "id": "i1",
+      "show": "First: small, pale, smooth, upright bar\nSecond: small, pale, rough, upright bar",
+      "a": "surface only",
+      "no": {
+       "tone and surface": "names-something-equal",
+       "surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "First: large, pale, smooth, upright oval\nSecond: large, pale, rough, slanted oval",
+      "a": "surface and direction",
+      "no": {
+       "size and direction": "names-something-equal",
+       "size, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "First: small, pale, smooth, slanted oval\nSecond: small, dark, smooth, slanted triangle",
+      "a": "tone and shape",
+      "no": {
+       "size and tone": "names-something-equal",
+       "tone only": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "First: small, dark, smooth, slanted bar\nSecond: small, pale, rough, upright bar",
+      "a": "tone, surface and direction",
+      "no": {
+       "surface and direction": "misses-one-difference",
+       "size, tone and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "First: small, pale, rough, slanted leaf\nSecond: large, pale, rough, slanted leaf",
+      "a": "size only",
+      "no": {
+       "size, tone and shape": "names-something-equal",
+       "size and tone": "names-something-equal"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "First: small, pale, rough, upright triangle\nSecond: small, pale, smooth, upright oval",
+      "a": "surface and shape",
+      "no": {
+       "tone and shape": "names-something-equal",
+       "size, tone and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "First: small, dark, smooth, upright bar\nSecond: large, dark, smooth, upright leaf",
+      "a": "size and shape",
+      "no": {
+       "size, tone and shape": "names-something-equal",
+       "surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "First: large, dark, rough, slanted oval\nSecond: large, pale, smooth, slanted bar",
+      "a": "tone, surface and shape",
+      "no": {
+       "tone and shape": "misses-one-difference",
+       "size, tone and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "First: small, dark, rough, upright oval\nSecond: small, pale, rough, upright oval",
+      "a": "tone only",
+      "no": {
+       "size, tone and surface": "names-something-equal",
+       "size, tone, surface and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "First: large, dark, smooth, slanted triangle\nSecond: large, pale, rough, slanted triangle",
+      "a": "tone and surface",
+      "no": {
+       "surface and shape": "names-something-equal",
+       "tone only": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "First: large, dark, smooth, upright triangle\nSecond: large, dark, rough, slanted triangle",
+      "a": "surface and direction",
+      "no": {
+       "shape and direction": "names-something-equal",
+       "size, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "First: large, pale, smooth, upright leaf\nSecond: small, dark, rough, upright leaf",
+      "a": "size, tone and surface",
+      "no": {
+       "tone and surface": "misses-one-difference",
+       "tone and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "First: small, dark, rough, slanted triangle\nSecond: small, dark, rough, upright triangle",
+      "a": "direction only",
+      "no": {
+       "tone and direction": "names-something-equal",
+       "size and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "First: small, pale, smooth, upright bar\nSecond: small, pale, smooth, slanted triangle",
+      "a": "shape and direction",
+      "no": {
+       "tone and direction": "names-something-equal",
+       "direction only": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "First: small, dark, smooth, slanted triangle\nSecond: small, pale, smooth, upright triangle",
+      "a": "tone and direction",
+      "no": {
+       "size, tone and surface": "names-something-equal",
+       "size and tone": "names-something-equal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "First: small, pale, smooth, slanted bar\nSecond: large, pale, smooth, upright oval",
+      "a": "size, shape and direction",
+      "no": {
+       "size, tone, shape and direction": "names-something-equal",
+       "shape and direction": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "First: small, dark, rough, upright bar\nSecond: small, dark, rough, upright triangle",
+      "a": "shape only",
+      "no": {
+       "size, tone, shape and direction": "names-something-equal",
+       "size, tone and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "First: large, dark, smooth, upright triangle\nSecond: large, dark, smooth, slanted oval",
+      "a": "shape and direction",
+      "no": {
+       "shape only": "misses-one-difference",
+       "size and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "First: large, dark, rough, slanted bar\nSecond: large, pale, rough, slanted triangle",
+      "a": "tone and shape",
+      "no": {
+       "size, tone, surface and shape": "names-something-equal",
+       "tone and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "First: large, dark, rough, upright oval\nSecond: small, pale, rough, upright leaf",
+      "a": "size, tone and shape",
+      "no": {
+       "size and tone": "misses-one-difference",
+       "size, tone and surface": "names-something-equal"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "First: small, pale, smooth, slanted oval\nSecond: small, dark, smooth, slanted oval",
+      "a": "tone only",
+      "no": {
+       "tone and shape": "names-something-equal",
+       "tone, surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "First: small, dark, rough, upright leaf\nSecond: large, dark, smooth, upright leaf",
+      "a": "size and surface",
+      "no": {
+       "surface only": "misses-one-difference",
+       "size and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "First: small, pale, rough, slanted triangle\nSecond: large, pale, smooth, slanted triangle",
+      "a": "size and surface",
+      "no": {
+       "surface only": "misses-one-difference",
+       "surface and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "First: small, pale, rough, slanted bar\nSecond: small, pale, smooth, upright triangle",
+      "a": "surface, shape and direction",
+      "no": {
+       "shape and direction": "misses-one-difference",
+       "tone, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "First: large, dark, rough, slanted oval\nSecond: large, dark, rough, slanted triangle",
+      "a": "shape only",
+      "no": {
+       "tone, surface and shape": "names-something-equal",
+       "size and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "First: large, dark, smooth, slanted oval\nSecond: large, dark, rough, slanted triangle",
+      "a": "surface and shape",
+      "no": {
+       "shape only": "misses-one-difference",
+       "tone, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First: small, dark, smooth, slanted oval\nSecond: large, dark, rough, slanted oval",
+      "a": "size and surface",
+      "no": {
+       "size and tone": "names-something-equal",
+       "size only": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "First: large, dark, smooth, upright oval\nSecond: small, dark, smooth, slanted triangle",
+      "a": "size, shape and direction",
+      "no": {
+       "size, surface and shape": "names-something-equal",
+       "size, tone and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "First: small, pale, rough, upright bar\nSecond: large, pale, rough, upright bar",
+      "a": "size only",
+      "no": {
+       "size, surface and shape": "names-something-equal",
+       "size and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "First: large, dark, rough, upright leaf\nSecond: small, pale, rough, upright leaf",
+      "a": "size and tone",
+      "no": {
+       "size only": "misses-one-difference",
+       "size, surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "First: small, dark, smooth, slanted bar\nSecond: large, pale, smooth, slanted bar",
+      "a": "size and tone",
+      "no": {
+       "size and surface": "names-something-equal",
+       "size, tone and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "First: small, dark, smooth, upright bar\nSecond: large, dark, smooth, slanted oval",
+      "a": "size, shape and direction",
+      "no": {
+       "surface and shape": "names-something-equal",
+       "size and shape": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "First: large, pale, smooth, upright triangle\nSecond: large, pale, rough, upright triangle",
+      "a": "surface only",
+      "no": {
+       "surface, shape and direction": "names-something-equal",
+       "surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "First: small, dark, smooth, upright triangle\nSecond: small, pale, smooth, slanted triangle",
+      "a": "tone and direction",
+      "no": {
+       "tone and surface": "names-something-equal",
+       "tone, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "First: large, dark, smooth, upright oval\nSecond: large, pale, smooth, slanted oval",
+      "a": "tone and direction",
+      "no": {
+       "tone and shape": "names-something-equal",
+       "tone, shape and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "First: small, pale, rough, slanted bar\nSecond: large, dark, smooth, slanted bar",
+      "a": "size, tone and surface",
+      "no": {
+       "size and surface": "misses-one-difference",
+       "size and direction": "names-something-equal"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "First: small, dark, smooth, slanted bar\nSecond: small, dark, rough, slanted bar",
+      "a": "surface only",
+      "no": {
+       "surface and direction": "names-something-equal",
+       "surface and shape": "names-something-equal"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "First: small, pale, rough, slanted triangle\nSecond: large, pale, rough, upright triangle",
+      "a": "size and direction",
+      "no": {
+       "size, tone and surface": "names-something-equal",
+       "size and tone": "names-something-equal"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "First: small, pale, rough, upright oval\nSecond: large, pale, smooth, upright oval",
+      "a": "size and surface",
+      "no": {
+       "size and tone": "names-something-equal",
+       "size only": "misses-one-difference"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "First: large, pale, smooth, slanted bar\nSecond: small, dark, rough, slanted bar",
+      "a": "size, tone and surface",
+      "no": {
+       "size, surface and direction": "names-something-equal",
+       "size, tone, surface and shape": "names-something-equal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-left-in-gray",
+   "can": "gray",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gray",
+    "groups": {
+     "n": "it is lost",
+     "t": "light and dark still show it",
+     "f": "only the form still shows it"
+    },
+    "items": [
+     {
+      "t": "Red (4) stripe on a green (4) stripe, equally wide",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Orange (6) letters, no outline, on a blue-green (6) wall",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Pink (8) dot beside a pale green (8) dot, both the same size",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "A violet (3) half and a brown (3) half of one square",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "A turquoise (5) tile among red (5) tiles of one kind",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Two equal ribbons, purple (4) and olive (4)",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "A map: forest green (5), next to it desert red (5)",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Rose (7) and gray (7), two equal beads",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "A blue (4) team and a red (4) team, same shirts, same cut",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Mustard (6) and lilac (6) wool in alternating rows",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Game pieces, red (4) and green (4), all shaped alike",
+      "g": "n",
+      "e": {
+       "t": "overlooks-the-tone",
+       "f": "counts-on-the-form"
+      }
+     },
+     {
+      "t": "Yellow (9) star on a navy (1) flag",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Light blue (8) bird on a dark blue (2) plate",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "White (10) rice in a red (4) bowl",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Cream (9) bead beside a black (0) bead",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Dark green (2) leaf on a pale green (8) leaf",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Lemon (9) and plum (2) stripes, equally wide",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Brown (3) dog on wheat (8)",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Sky (8) seen through a red (3) gate",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "Gold (7) thread on black (1) silk",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "A pale (8) and a deep (2) violet half of one circle",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "White (10) line on a gray (4) road",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-tone",
+       "f": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, two red (4) circles: one is twice as wide as the other",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, ten blue (5) sticks: nine upright, one lying",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, green (5) leaves: some round, some jagged",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, a red (4) triangle and a blue (4) circle",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "takes-hue-for-tone"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Gray (5) felt beside gray (5) glass, on a white shelf",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "In a white wall, a tall orange (6) door and a wide green (6) door",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, black (0) letters: some are twice as large as the others",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On black, pink (7) fish: eight swim left, one swims right",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On black, yellow (9) beads: some long, some round",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On cream, brown (4) lines: straight on top, wavy below",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     },
+     {
+      "t": "On white, two equal gray (5) stones: one is cracked all over",
+      "g": "f",
+      "e": {
+       "n": "forgets-the-form",
+       "t": "overlooks-the-tone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "exactly-these-differences",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "tone only",
+      "b": "size and direction",
+      "c": "shape, tone and surface"
+     },
+     {
+      "a": "surface only",
+      "b": "tone and shape",
+      "c": "size, direction and tone"
+     },
+     {
+      "a": "direction only",
+      "b": "surface and size",
+      "c": "tone, shape and direction"
+     },
+     {
+      "a": "size only",
+      "b": "shape and surface",
+      "c": "direction, tone and size"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "three pairs of simple shapes. First pair: {a}. Second pair: {b}. Third pair: {c}.",
+   "ask": "draw each pair so that it differs in just these ways and in no other | on the back write the solution | give the sheet to a partner, who names the differences; alone: mix the sheets and solve them tomorrow | any extra difference named? decide: did you draw it by accident? | which pair could you tell apart fastest? do you all agree? | without sight: use things from a drawer: two spoons of different size, smooth and rough cloth, and name the ways they differ by touch",
+   "watch": [
+    {
+     "see": "an extra difference creeps in",
+     "means": "drawing a large thing often makes it darker too",
+     "next": "trace the first shape and change only what is asked"
+    },
+    {
+     "see": "“surface” and “tone” get mixed up",
+     "means": "rough hatching also looks darker",
+     "next": "use dots on one and even gray of the same darkness on the other"
+    },
+    {
+     "see": "somebody finds a difference you did not plan",
+     "means": "a good eye",
+     "next": "add it to your solution, or redraw"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-notice-without-color",
+   "can": "legible",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a bus map: line A red, line B green",
+      "f": "dots on one line, dashes on the other"
+     },
+     {
+      "n": "a chart: yes votes blue, no votes orange",
+      "f": "a pattern of stripes in one of them"
+     },
+     {
+      "n": "a sign: red letters on a green ground",
+      "f": "white letters on dark green"
+     },
+     {
+      "n": "a calendar: school days black, free days dark red",
+      "f": "a frame around the free days"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the plan: {n}",
+   "ask": "draw it in pencil, with the grays that you think the colors would become | who loses something here: think of a person who sees red and green alike, a gray printout, dim light | keep the colors, and add a second difference; one idea: {f}; find another one | draw the mended version | explain in two sentences why color alone was not enough | the rules for web pages ask for a certain difference between light and dark in text, and leave the hue out: why might that be?",
+   "watch": [
+    {
+     "see": "you guess the grays differently",
+     "means": "color names say little about lightness",
+     "next": "say light, middle or dark for each color, then draw"
+    },
+    {
+     "see": "you throw the color out",
+     "means": "color helps many readers",
+     "next": "keep it, and add a sign, a pattern or a word"
+    },
+    {
+     "see": "the answer is “some people are color-blind”",
+     "means": "true, and there is more",
+     "next": "add the printer, the sun on a screen, old eyes"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where and how much": "contrast-visual-tension-and-variety",
+  "what stands out from a group": "contrast-and-focal-emphasis",
+  "that seeing contrast is an instinct against predators": "taken off the page: no source",
+  "warm and cool": "color-temperature",
+  "merge": "could be one page with contrast-visual-tension-and-variety: kinds, then spread"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5678963 (summary only)"
+ ],
+ "lines": {
+  "apart.i1": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i1.why": "Different: smooth and rough. All else is the same.",
+  "apart.i2": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i2.why": "Different: smooth and rough; upright and slanted. All else is the same.",
+  "apart.i3": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i3.why": "Different: pale and dark; oval and triangle. All else is the same.",
+  "apart.i4": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i4.why": "Different: dark and pale; smooth and rough; slanted and upright. All else is the same.",
+  "apart.i5": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i5.why": "Different: small and large. All else is the same.",
+  "apart.i6": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i6.why": "Different: rough and smooth; triangle and oval. All else is the same.",
+  "apart.i7": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i7.why": "Different: small and large; bar and leaf. All else is the same.",
+  "apart.i8": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i8.why": "Different: dark and pale; rough and smooth; oval and bar. All else is the same.",
+  "apart.i9": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i9.why": "Different: dark and pale. All else is the same.",
+  "apart.i10": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i10.why": "Different: dark and pale; smooth and rough. All else is the same.",
+  "apart.i11": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i11.why": "Different: smooth and rough; upright and slanted. All else is the same.",
+  "apart.i12": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i12.why": "Different: large and small; pale and dark; smooth and rough. All else is the same.",
+  "apart.i13": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i13.why": "Different: slanted and upright. All else is the same.",
+  "apart.i14": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i14.why": "Different: bar and triangle; upright and slanted. All else is the same.",
+  "apart.i15": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i15.why": "Different: dark and pale; slanted and upright. All else is the same.",
+  "apart.i16": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i16.why": "Different: small and large; bar and oval; slanted and upright. All else is the same.",
+  "apart.i17": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i17.why": "Different: bar and triangle. All else is the same.",
+  "apart.i18": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i18.why": "Different: triangle and oval; upright and slanted. All else is the same.",
+  "apart.i19": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i19.why": "Different: dark and pale; bar and triangle. All else is the same.",
+  "apart.i20": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i20.why": "Different: large and small; dark and pale; oval and leaf. All else is the same.",
+  "apart.i21": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i21.why": "Different: pale and dark. All else is the same.",
+  "apart.i22": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i22.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i23": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i23.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i24": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i24.why": "Different: rough and smooth; bar and triangle; slanted and upright. All else is the same.",
+  "apart.i25": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i25.why": "Different: oval and triangle. All else is the same.",
+  "apart.i26": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i26.why": "Different: smooth and rough; oval and triangle. All else is the same.",
+  "apart.i27": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i27.why": "Different: small and large; smooth and rough. All else is the same.",
+  "apart.i28": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i28.why": "Different: large and small; oval and triangle; upright and slanted. All else is the same.",
+  "apart.i29": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i29.why": "Different: small and large. All else is the same.",
+  "apart.i30": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i30.why": "Different: large and small; dark and pale. All else is the same.",
+  "apart.i31": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i31.why": "Different: small and large; dark and pale. All else is the same.",
+  "apart.i32": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i32.why": "Different: small and large; bar and oval; upright and slanted. All else is the same.",
+  "apart.i33": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i33.why": "Different: smooth and rough. All else is the same.",
+  "apart.i34": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i34.why": "Different: dark and pale; upright and slanted. All else is the same.",
+  "apart.i35": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i35.why": "Different: dark and pale; upright and slanted. All else is the same.",
+  "apart.i36": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i36.why": "Different: small and large; pale and dark; rough and smooth. All else is the same.",
+  "apart.i37": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i37.why": "Different: smooth and rough. All else is the same.",
+  "apart.i38": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i38.why": "Different: small and large; slanted and upright. All else is the same.",
+  "apart.i39": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i39.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i40": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i40.why": "Different: large and small; pale and dark; smooth and rough. All else is the same.",
+  "gray": "The numbers tell how light a color is: 0 is black, 10 is white. A photo is printed in grays only. What about the contrast between the two things or kinds? A start like “On white” only names the ground.",
+  "gray.n": "The two differ only in color, and color is gone. Their lightness is equal or almost equal.",
+  "gray.t": "The numbers are far apart, so one becomes light gray and the other dark.",
+  "gray.f": "The lightness is equal, but size, shape, surface or direction does not need color.",
+  "gray.w2": "The letters have shapes, but without a step in lightness no edge is left to show them.",
+  "gray.w13": "Both are blue, so the contrast was one of lightness from the start.",
+  "gray.w16": "The hue is the same; the lightness is not.",
+  "gray.w21": "One hue, two degrees of lightness: gray keeps that.",
+  "gray.w26": "Both turn into the same gray, but on white you still see triangle and circle."
+ }
+}

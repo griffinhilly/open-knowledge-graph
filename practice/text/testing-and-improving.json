@@ -49,6 +49,10 @@
   "one-go-is-enough": {
    "means": "The first result is exciting, so your child may trust a single try.",
    "next": "Ask, \"Would it come out the same again?\""
+  },
+  "clear-changes-missed": {
+   "means": "There is a lot in it, so your child may not see that each change is clear.",
+   "next": "Ask, \"Could you do this now? How many changes is it?\""
   }
  },
  "tasks": {

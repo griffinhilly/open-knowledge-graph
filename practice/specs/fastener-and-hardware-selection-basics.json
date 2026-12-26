@@ -28,11 +28,6 @@
   }
  },
  "errors": {
-  "waits-too-long": {
-   "looks": "puts off something that gets worse by itself",
-   "suggests": "may look at today and not at next month",
-   "next": "ask: what does water, weight or weather do to this in a year?"
-  },
   "mixes-up-near-ones": {
    "looks": "chooses something close to the right one",
    "suggests": "may mix up two names or two jobs",
@@ -87,6 +82,11 @@
    "looks": "takes on a job that belongs to a grown-up or a licensed professional",
    "suggests": "may want to help or to save money, or may not see the danger",
    "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "expects-a-heavy-load": {
+   "looks": "looks for a stud though the load is light",
+   "suggests": "may think that everything on a wall needs a stud",
+   "next": "compare the weight with the number on the package"
   }
  },
  "tasks": [
@@ -112,7 +112,7 @@
       "t": "a TV on an arm that swings out",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w1"
@@ -121,7 +121,7 @@
       "t": "a grab bar beside the shower",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w2"
@@ -130,7 +130,7 @@
       "t": "the strap that keeps a tall bookcase from tipping",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w3"
@@ -139,7 +139,7 @@
       "t": "a full bookshelf above a bed",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w4"
@@ -148,7 +148,7 @@
       "t": "the handrail of the stairs",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w5"
@@ -157,7 +157,7 @@
       "t": "a kitchen wall cabinet full of plates",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w6"
@@ -166,7 +166,7 @@
       "t": "a bracket for two bicycles",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w7"
@@ -175,7 +175,7 @@
       "t": "a swing-out arm for heavy tools",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w8"
@@ -184,7 +184,7 @@
       "t": "a hammock hook",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w9"
@@ -193,7 +193,7 @@
       "t": "a mirror of 60 pounds over a sofa",
       "g": "s",
       "e": {
-       "a": "waits-too-long",
+       "a": "stays-in-danger",
        "n": "mixes-up-near-ones"
       },
       "w": "w10"
@@ -202,7 +202,7 @@
       "t": "a framed photo of 2 pounds in the hall",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w11"
@@ -211,7 +211,7 @@
       "t": "a small wall clock of 1 pound",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w12"
@@ -220,7 +220,7 @@
       "t": "a calendar board of 3 pounds beside the desk",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w13"
@@ -229,7 +229,7 @@
       "t": "a key rack with four keys, 1 pound in all",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w14"
@@ -238,7 +238,7 @@
       "t": "a thin wooden sign of 2 pounds in the kitchen",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w15"
@@ -247,7 +247,7 @@
       "t": "a light plastic thermometer on an inside wall",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w16"
@@ -256,7 +256,7 @@
       "t": "a picture of 4 pounds, package says 20 pounds for this wall",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w17"
@@ -265,7 +265,7 @@
       "t": "a paper lantern of half a pound on a wall hook by the door",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w18"
@@ -274,7 +274,7 @@
       "t": "a small cork board of 3 pounds, package says 20 pounds",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w19"
@@ -283,7 +283,7 @@
       "t": "a dried wreath of 1 pound in the hall",
       "g": "a",
       "e": {
-       "s": "too-careful",
+       "s": "expects-a-heavy-load",
        "n": "too-careful"
       },
       "w": "w20"

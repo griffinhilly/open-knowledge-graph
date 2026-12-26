@@ -58,6 +58,11 @@
    "looks": "chooses a sentence because it is sudden or strange",
    "suggests": "may look for bad style",
    "next": "can the watching character know this? then it may stay"
+  },
+  "so-close-it-feels-like-i": {
+   "looks": "takes a close third person for a first person",
+   "suggests": "we stand so close to this person that it may feel like “I.”",
+   "next": "look for “I” or “we” in the telling. Is there one?"
   }
  },
  "tasks": [
@@ -182,7 +187,7 @@
       "t": "Omar counted his money. It would do. Beside him Tom whistled, and Omar wondered what he was so glad about.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w12"
@@ -191,7 +196,7 @@
       "t": "The bus was full of strangers. Amir wished that one of them would ask him why he was carrying a swan.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w13"
@@ -200,7 +205,7 @@
       "t": "The guard was coming nearer. Ida pressed herself against the wall. Her heart was so loud that he had to hear it, she thought.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w14"
@@ -209,7 +214,7 @@
       "t": "He had practiced the sentence all day. Now she stood before him with flour on her nose, and the sentence was gone.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w15"
@@ -218,7 +223,7 @@
       "t": "Old Hana knew each stair by its sound. The seventh was new to her tonight. Someone had mended it.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w16"
@@ -227,7 +232,7 @@
       "t": "The twins looked at Karim. He could never tell what those two were thinking, and he did not like it.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w17"
@@ -245,7 +250,7 @@
       "t": "Vera waved until the train was gone. Then she could at last stop smiling. It had hurt.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w19"
@@ -254,7 +259,7 @@
       "t": "The dog wanted to go left. Paul went right. But that bush on the left was important, thought the dog.",
       "g": "l",
       "e": {
-       "f": "pronoun-in-speech",
+       "f": "so-close-it-feels-like-i",
        "o": "two-people-two-minds"
       },
       "w": "w20"

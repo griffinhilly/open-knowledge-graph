@@ -1,0 +1,142 @@
+{
+ "title": "Adding integers",
+ "intro": "You are learning to add numbers above and below zero. A number line shows which way each step goes.",
+ "errors": {
+  "keeps-the-first-sign": {
+   "means": "The first number gives the sign only when its size is larger.",
+   "next": "Ask which of the two steps is longer."
+  },
+  "leaves-one-number-out": {
+   "means": "At least one number in the sum was not used.",
+   "next": "Cross out each number once you have used it."
+  },
+  "claims-too-much": {
+   "means": "The claim holds in some cases, but not always.",
+   "next": "Look for one case that breaks it."
+  },
+  "leaves-out-the-start": {
+   "means": "The first number is a place of its own, and you start there.",
+   "next": "Put a finger on the start before you step."
+  },
+  "goes-the-other-way": {
+   "means": "Adding a negative number moves you to the left.",
+   "next": "Say it as money: one more debt."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "two-numbers": {
+   "title": "Two numbers",
+   "about": "This checks that you can add two integers."
+  },
+  "larger-numbers": {
+   "title": "Larger numbers",
+   "about": "This checks that you can add larger integers."
+  },
+  "sums-with-a-sense": {
+   "title": "Sums with sense",
+   "about": "This checks that you can use sums in stories and find slips."
+  },
+  "two-ways-to-show-it": {
+   "title": "Two ways to show it",
+   "materials": "paper, a pencil and about 20 small paper bits, white and gray",
+   "setup": "Today’s sum is {s}.\nDraw a number line from −10 to 10. Each white bit counts +1, each gray bit −1.",
+   "say": "1. Say first if the answer is above or below zero.\n2. On the line, start at the first number, then step.\n3. With the bits, lay down both numbers. Take away pairs of one white and one gray. Count the rest: {r}.\n4. Which part of the line work matches taking away a pair? Check: {w}.\n5. Change one sign so that the answer changes the most, and try it.\n6. Why add the sizes for equal signs and subtract for different signs? Answer with the bits.",
+   "watch": [
+    {
+     "see": "If you count all of the bits:",
+     "means": "Some pairs stayed on the table.",
+     "next": "Take away each pair of one white and one gray, worth zero together."
+    },
+    {
+     "see": "If your line starts with a step from zero to the wrong side:",
+     "means": "The first number is a place, not a step.",
+     "next": "Put a finger on the first number, then move."
+    },
+    {
+     "see": "If your reason is “because of the rule”:",
+     "means": "The rule is a short form of what the bits show.",
+     "next": "Point at a pair that cancels."
+    }
+   ],
+   "safety": "Small bits: keep them away from very young children."
+  }
+ },
+ "lines": {
+  "add.i1": "−7 + 3 + 7 = ? Tap one. Then tap the check mark.",
+  "add.i1.why": "The pair −7 and 7 makes zero, so only 3 is left.",
+  "add.i2": "−25 + 19 + 25 + (−19) = ? Tap one. Then tap the check mark.",
+  "add.i2.why": "Two pairs of opposites are here, and each pair makes zero.",
+  "add.i3": "−4 + (−6) + 3 = ? Tap one. Then tap the check mark.",
+  "add.i3.why": "First −4 and −6 make −10, then you step 3 to the right.",
+  "add.i4": "8 + ? = 3. Which number is missing? Tap one. Then tap the check mark.",
+  "add.i4.why": "From 8 to 3 you go 5 to the left.",
+  "add.i5": "−6 + ? = −1. Which number is missing? Tap one. Then tap the check mark.",
+  "add.i5.why": "From −6 to −1 you go 5 to the right.",
+  "add.i6": "? + (−9) = −4. Which number is missing? Tap one. Then tap the check mark.",
+  "add.i6.why": "From 5 you go 9 to the left and land at −4.",
+  "add.i7": "What is the temperature now? Tap one. Then tap the check mark.",
+  "add.i7.why": "First −3 + 8 = 5, and then 5 + (−6) = −1.",
+  "add.i8": "How many points do you have now? Tap one. Then tap the check mark.",
+  "add.i8.why": "Of the 40 points, 15 bring you to zero, and 25 are left.",
+  "add.i9": "Which sum fits? Tap one. Then tap the check mark.",
+  "add.i9.why": "Down is a step to the left: a negative number is added.",
+  "add.i10": "Which sum fits? Tap one. Then tap the check mark.",
+  "add.i10.why": "The debt is −20. Paying back brings you toward zero.",
+  "add.i11": "Which sum is negative? Tap one. Then tap the check mark.",
+  "add.i11.why": "The larger size, 31, belongs to the negative number.",
+  "add.i12": "Which sum is the greatest? Tap one. Then tap the check mark.",
+  "add.i12.why": "The three sums are 7, −7 and −11.",
+  "add.i13": "Which one is equal to 6 + (−10)? Tap one. Then tap the check mark.",
+  "add.i13.why": "Adding −10 is the same as taking 10 away.",
+  "add.i14": "Which one is equal to −3 + 8? Tap one. Then tap the check mark.",
+  "add.i14.why": "You may change the order, so 8 + (−3) is the same as 8 − 3.",
+  "add.i15": "Which mistake fits? Tap one. Then tap the check mark.",
+  "add.i15.why": "She found 6 − 4 = 2, but both steps go left, so the sizes add to 10.",
+  "add.i16": "Which mistake fits? Tap one. Then tap the check mark.",
+  "add.i16.why": "The size 9 − 4 = 5 is right, but the longer step goes left, giving −5.",
+  "add.i17": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "add.i17.why": "Adding −8 and −2 makes −10, so the sum is −5.",
+  "add.i18": "Which sum shows that she is wrong? Tap one. Then tap the check mark.",
+  "add.i18.why": "The sum −2 + 7 = 5 is positive.",
+  "add.i19": "Which sum shows that he is wrong? Tap one. Then tap the check mark.",
+  "add.i19.why": "The sum is 4, less than 5.",
+  "add.i20": "What must be true? Tap one. Then tap the check mark.",
+  "add.i20.why": "Both −8 + 8 and 0 + 0 give 0.",
+  "add.i21": "Which one is possible? Tap one. Then tap the check mark.",
+  "add.i21.why": "For example −2 and −3.",
+  "add.i22": "When is a + b positive? Tap one. Then tap the check mark.",
+  "add.i22.why": "The longer step gives the sign: −2 + 7 = 5, but −7 + 2 = −5.",
+  "add.i23": "Where does it stop? Tap one. Then tap the check mark.",
+  "add.i23.why": "First 3 + (−5) = −2, then up to 0, then down to −4.",
+  "add.i24": "How far is the whole box off? Tap one. Then tap the check mark.",
+  "add.i24.why": "The heavy ones give 3 + 4 = 7, and the light ones give −7.",
+  "add.i25": "Which is the third? Tap one. Then tap the check mark.",
+  "add.i25.why": "First −4 + 6 = 2, and from 2 to −10 is 12 steps left.",
+  "add.i26": "What is the sum? Tap one. Then tap the check mark.",
+  "add.i26.why": "The numbers from −5 to 5 cancel in pairs, and 6 + 7 is left.",
+  "add.i27": "What are they worth together? Tap one. Then tap the check mark.",
+  "add.i27.why": "Six pairs make zero. Three chips with +1 are left.",
+  "add.i28": "How can you make 2 out of them? Tap one. Then tap the check mark.",
+  "add.i28.why": "Three of the five cancel the −3. Two are left.",
+  "add.i29": "Which sum gives −100? Tap one. Then tap the check mark.",
+  "add.i29.why": "Both signs are the same, so 63 + 37 = 100 and the minus stays.",
+  "add.i30": "Which sum cannot come out? Tap one. Then tap the check mark.",
+  "add.i30.why": "Turning one sign changes the sum by an even number. From 10 you reach only even sums."
+ }
+}

@@ -21,6 +21,10 @@
   "does-not-know-it-yet": {
    "means": "Your child may be new to this, or may have guessed.",
    "next": "Look at a picture together and ask what it does."
+  },
+  "danger-means-nobody": {
+   "means": "Your child sees the danger, which is good. A trained grown-up can do this job safely.",
+   "next": "Ask, \"Who has learned how to do this?\""
   }
  },
  "tasks": {

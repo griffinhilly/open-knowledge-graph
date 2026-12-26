@@ -1,0 +1,825 @@
+{
+ "topic": "value-studies-and-tonal-range",
+ "learner": "self",
+ "understand": {
+  "what": "a value study is a small, quick sketch in three to five tones that answers one question: where do light, middle and dark go?",
+  "group": "to make one, sort all values into light, middle and dark",
+  "leave": "texture, small things and hues are left for later",
+  "compare": "make several and change one thing at a time: the side of the light, the frame, the ground",
+  "judge": "judge a study by the job you gave it, not by whether it is pretty",
+  "free": "you may leave the plan later, but on purpose",
+  "twin": "this page: planning before you start; reading the plan of a finished picture is on value-structure-and-compositional-organization; the ruler of tones is on value-scale-and-tonal-range"
+ },
+ "can": {
+  "group": {
+   "claim": "transfer",
+   "does": "turns a scene into three tones and picks the study that does a job"
+  },
+  "leave": {
+   "claim": "recognize",
+   "does": "decides what belongs in a study and what waits"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "makes three studies that differ in one thing"
+  },
+  "follow": {
+   "claim": "produce",
+   "does": "carries one study over to a larger drawing and notes where it leaves the plan"
+  }
+ },
+ "errors": {
+  "swaps-two-groups": {
+   "looks": "mixes up light and dark places",
+   "suggests": "two fields changed places",
+   "next": "go field by field with a finger"
+  },
+  "puts-the-border-wrong": {
+   "looks": "puts a border value in the wrong group",
+   "suggests": "3 and 4, 6 and 7 lie close together",
+   "next": "light ends at 3, dark begins at 7"
+  },
+  "wants-detail-too-early": {
+   "looks": "wants details too early",
+   "suggests": "details are fun",
+   "next": "ask: would it be seen on a stamp?"
+  },
+  "takes-the-study-for-the-picture": {
+   "looks": "treats the study as the picture, or as useless",
+   "suggests": "its job is not clear",
+   "next": "say the question it answers"
+  },
+  "stops-at-the-first-plan": {
+   "looks": "stops at the first plan",
+   "suggests": "the first idea feels right",
+   "next": "make one more before you judge"
+  },
+  "goes-by-taste": {
+   "looks": "judges by taste",
+   "suggests": "the job was not named",
+   "next": "write the job over the sketch"
+  },
+  "says-study": {
+   "looks": "puts it into the study",
+   "suggests": "may find it important in the scene",
+   "next": "does it change a big light or dark shape?"
+  },
+  "says-later": {
+   "looks": "leaves it for later",
+   "suggests": "may think that all decisions wait",
+   "next": "is it a question of light and dark?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-tones-and-a-job",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "study",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a street scene:\n3 5 7 2\n1 4 9 5",
+      "a": "░▒█░ LMDL\n░▒█▒ LMDM",
+      "no": {
+       "▒▒█░ MMDL\n░▒█▒ LMDM": "puts-the-border-wrong",
+       "░▒▒░ LMML\n░██▒ LDDM": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a room scene:\n6 3 3 9\n6 7 5 3",
+      "a": "▒░░█ MLLD\n▒█▒░ MDML",
+      "no": {
+       "▒▒░█ MMLD\n▒█▒░ MDML": "puts-the-border-wrong",
+       "░▒░█ LMLD\n▒█▒░ MDML": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a forest scene:\n9 3 2 6\n7 8 6 5",
+      "a": "█░░▒ DLLM\n██▒▒ DDMM",
+      "no": {
+       "█░░▒ DLLM\n▒█▒▒ MDMM": "puts-the-border-wrong",
+       "█░░▒ DLLM\n█▒█▒ DMDM": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a harbor scene:\n4 6 6 4\n9 9 8 1",
+      "a": "▒▒▒▒ MMMM\n███░ DDDL",
+      "no": {
+       "▒▒▒░ MMML\n███░ DDDL": "puts-the-border-wrong",
+       "█▒▒▒ DMMM\n▒██░ MDDL": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a farm scene:\n2 5 7 8\n7 8 3 8",
+      "a": "░▒██ LMDD\n██░█ DDLD",
+      "no": {
+       "░▒██ LMDD\n▒█░█ MDLD": "puts-the-border-wrong",
+       "░▒██ LMDD\n█░██ DLDD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a stairway scene:\n4 8 5 3\n9 1 4 2",
+      "a": "▒█▒░ MDML\n█░▒░ DLML",
+      "no": {
+       "▒█▒░ MDML\n█░░░ DLLL": "puts-the-border-wrong",
+       "▒█░▒ MDLM\n█░▒░ DLML": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a market scene:\n9 1 5 7\n6 2 8 3",
+      "a": "█░▒█ DLMD\n▒░█░ MLDL",
+      "no": {
+       "█░▒▒ DLMM\n▒░█░ MLDL": "puts-the-border-wrong",
+       "█░▒█ DLMD\n░▒█░ LMDL": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a garden scene:\n3 3 4 8\n6 5 2 9",
+      "a": "░░▒█ LLMD\n▒▒░█ MMLD",
+      "no": {
+       "░░▒█ LLMD\n█▒░█ DMLD": "puts-the-border-wrong",
+       "░█▒░ LDML\n▒▒░█ MMLD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a roof scene:\n2 4 8 9\n9 3 3 1",
+      "a": "░▒██ LMDD\n█░░░ DLLL",
+      "no": {
+       "░░██ LLDD\n█░░░ DLLL": "puts-the-border-wrong",
+       "░▒██ LMDD\n░█░░ LDLL": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a beach scene:\n6 2 3 9\n9 8 6 5",
+      "a": "▒░░█ MLLD\n██▒▒ DDMM",
+      "no": {
+       "▒░░█ MLLD\n███▒ DDDM": "puts-the-border-wrong",
+       "█░░▒ DLLM\n██▒▒ DDMM": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a station scene:\n6 6 5 7\n8 3 8 7",
+      "a": "▒▒▒█ MMMD\n█░██ DLDD",
+      "no": {
+       "▒█▒█ MDMD\n█░██ DLDD": "puts-the-border-wrong",
+       "▒▒▒█ MMMD\n░███ LDDD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a workshop scene:\n4 4 3 3\n1 2 1 7",
+      "a": "▒▒░░ MMLL\n░░░█ LLLD",
+      "no": {
+       "▒▒░▒ MMLM\n░░░█ LLLD": "puts-the-border-wrong",
+       "░▒░░ LMLL\n░▒░█ LMLD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a bridge scene:\n2 6 7 9\n9 7 6 4",
+      "a": "░▒██ LMDD\n██▒▒ DDMM",
+      "no": {
+       "░▒▒█ LMMD\n██▒▒ DDMM": "puts-the-border-wrong",
+       "░██▒ LDDM\n██▒▒ DDMM": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a playground scene:\n4 8 8 3\n1 6 3 9",
+      "a": "▒██░ MDDL\n░▒░█ LMLD",
+      "no": {
+       "▒██▒ MDDM\n░▒░█ LMLD": "puts-the-border-wrong",
+       "░██▒ LDDM\n░▒░█ LMLD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a lake scene:\n5 4 3 2\n8 1 7 7",
+      "a": "▒▒░░ MMLL\n█░██ DLDD",
+      "no": {
+       "▒░░░ MLLL\n█░██ DLDD": "puts-the-border-wrong",
+       "░▒░░ LMLL\n█▒██ DMDD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Light ░ is 1 to 3, middle ▒ is 4 to 6, dark █ is 7 to 9.\nValues of a shop scene:\n6 7 2 2\n4 3 8 9",
+      "a": "▒█░░ MDLL\n▒░██ MLDD",
+      "no": {
+       "▒█░░ MDLL\n▒▒██ MMDD": "puts-the-border-wrong",
+       "▒█░░ MDLL\n░▒██ LMDD": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You have half an hour before you start a picture of a market.",
+      "a": "to try several plans of light and dark",
+      "no": {
+       "to finish the best stall in detail": "wants-detail-too-early",
+       "to choose the brand of paint": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "After ten minutes your study shows each brick of a wall.",
+      "a": "Too much: one tone for the wall.",
+      "no": {
+       "Good: now add the windows’ bolts.": "wants-detail-too-early",
+       "The wall must be left out.": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You have one study, and you like it.",
+      "a": "Make a second one with another light.",
+      "no": {
+       "Trace the first one three times.": "stops-at-the-first-plan",
+       "Go on until it is as large as the sheet.": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Study 1: light from the left. Study 2: light from the right. All else is equal.",
+      "a": "what the side of the light does",
+      "no": {
+       "which of the two things is prettier": "goes-by-taste",
+       "how large the final sheet must be": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Study 1 has another light, other places and another frame than study 2. You like study 2 better.",
+      "a": "Three things changed at once.",
+      "no": {
+       "Two studies are too many.": "stops-at-the-first-plan",
+       "Studies must not have a frame.": "goes-by-taste"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The task: the lighthouse must be the strongest step. Study A: light tower on light sky. Study B: light tower on dark cloud.",
+      "a": "B",
+      "no": {
+       "A": "swaps-two-groups",
+       "both, since the tower is the same": "goes-by-taste"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The task: the thief must hardly be seen. Study A: dark figure in a dark door. Study B: dark figure before a white wall.",
+      "a": "A",
+      "no": {
+       "B": "swaps-two-groups",
+       "neither: a thief needs color": "goes-by-taste"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The task: two groups of people must look like two groups. Both groups are middle gray and touch.",
+      "a": "Put a light gap between them.",
+      "no": {
+       "Draw all the faces.": "wants-detail-too-early",
+       "Make both groups dark.": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A study is as big as your thumb.",
+      "a": "There is no room for details.",
+      "no": {
+       "Small sheets are more beautiful.": "goes-by-taste",
+       "Nobody can find mistakes in it.": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The study says that the ground is dark. In the big drawing you slowly make it lighter and lighter.",
+      "a": "Look back at the study and decide.",
+      "no": {
+       "Forget it: studies do not count.": "takes-the-study-for-the-picture",
+       "Make a new sheet at once.": "stops-at-the-first-plan"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The scene has a field that is between 6 and 7. You cannot decide: middle or dark?",
+      "a": "Choose one and see how the shape reads.",
+      "no": {
+       "Leave the field empty.": "puts-the-border-wrong",
+       "Use a fourth and fifth tone for it.": "wants-detail-too-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You nearly close your eyes before the scene.",
+      "a": "Details fade and big shapes stay.",
+      "no": {
+       "Colors get stronger.": "goes-by-taste",
+       "The light turns to the other side.": "swaps-two-groups"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A friend says of your study, “That does not look like a finished picture.”",
+      "a": "It is not meant to be one.",
+      "no": {
+       "You are right, I will add shading.": "wants-detail-too-early",
+       "Finished pictures are not needed.": "takes-the-study-for-the-picture"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You compare three studies for a poster that has to be read from far away.",
+      "a": "which main shape is clear at arm’s length",
+      "no": {
+       "which one took you the longest": "takes-the-study-for-the-picture",
+       "which one has the most tones": "wants-detail-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "now-or-later",
+   "can": "leave",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "now",
+    "groups": {
+     "n": "It belongs in the study.",
+     "l": "It waits for the big picture."
+    },
+    "items": [
+     {
+      "t": "the side from which the light comes",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "whether the ground is light or dark",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the dark shape of the whole roof",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "where the largest step from light to dark lies",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "whether coat and door melt into one shape",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "the long shadow across the square",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the frame: a tall one or a wide one",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "whether the sky is lighter than the sea",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a light gap between two dark groups",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the light patch that a window throws on the floor",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "which of three figures stands out most",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "how much of the sheet is dark",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "leaving out a dark tree that spoils the plan",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a hill as one single middle tone",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a very bright lamp in a dark room",
+      "g": "n",
+      "e": {
+       "l": "says-later"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "the pattern on the curtain",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the eyelashes",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "each leaf of the tree",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the exact green of the grass",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the letters on the shop sign",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the shine on a button",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the wood grain of the table",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "the wrinkles in a sleeve",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the brand of the paint",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "the single bricks",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "whether the scarf is red or violet",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "your signature",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the fine hairs of the brush strokes",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "the number of windows on a far tower",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "the seams of the sail",
+      "g": "l",
+      "e": {
+       "n": "says-study"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-stamps-one-change",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a chair by a window",
+      "c": "the side of the light"
+     },
+     {
+      "s": "two cups and a jug",
+      "c": "the ground: light, middle, dark"
+     },
+     {
+      "s": "your street, from the window",
+      "c": "the frame: wide, square, tall"
+     },
+     {
+      "s": "a figure in a doorway",
+      "c": "the tone of the figure: light, middle, dark"
+     }
+    ]
+   },
+   "materials": "paper, one soft or ordinary pencil with a blunt tip; a timer if you like",
+   "setup": "three small frames in a row, each as big as a large stamp or a playing card; the scene: {s}",
+   "ask": "write the job above: what should be seen first? | sketch 1 in about three minutes: light, middle, dark, no lines inside | sketch 2 and 3: the same scene, but change only this: {c} | hold all three at arm’s length and nearly close your eyes | which one does the job? write why in one sentence, with the word step or shape | cannot choose? then the job is not clear yet: write it again",
+   "watch": [
+    {
+     "see": "the three look nearly alike",
+     "means": "the change was too shy",
+     "next": "go to the other extreme"
+    },
+    {
+     "see": "two things changed",
+     "means": "you lost the thread; it happens",
+     "next": "write the change under each frame first"
+    },
+    {
+     "see": "the sketches fill with detail",
+     "means": "the pencil is too sharp or the frame too large",
+     "next": "turn the pencil on its side"
+    },
+    {
+     "see": "the nicest one does not do the job",
+     "means": "liking and working are two things",
+     "next": "keep it for another picture"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-stamp-to-sheet",
+   "can": "follow",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "after ten minutes"
+     },
+     {
+      "d": "as soon as the big shapes stand"
+     },
+     {
+      "d": "each time you change to another part"
+     }
+    ]
+   },
+   "materials": "one of your small studies, a sheet of paper, pencil, eraser",
+   "setup": "draw the study again as a picture, about four times as wide",
+   "ask": "divide the study and the sheet into four fields each, to keep the places | put in the big shapes first: light, middle, dark | now you may add what waited: texture, small things | stop {d} and compare with the study | where the sheet has left the plan, decide: go back, or keep it, and write why | at the end lay both side by side: which question had the study already answered?",
+   "watch": [
+    {
+     "see": "the light shapes have shrunk",
+     "means": "shading creeps into them",
+     "next": "lift some of it with the eraser"
+    },
+    {
+     "see": "the picture has turned middle gray everywhere",
+     "means": "details have eaten the steps",
+     "next": "strengthen one dark shape"
+    },
+    {
+     "see": "you like the study better",
+     "means": "many painters know this",
+     "next": "note what it has that the sheet has not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names high key and low key": "value-structure-and-compositional-organization",
+  "charcoal and ink wash as techniques": "charcoal-drawing, ink-drawing-and-pen-techniques",
+  "full range as a duty": "it is a choice"
+ },
+ "sources": [
+  "https://www.proko.com/course-lesson/project-value-composition-thumbnails/assignments",
+  "https://paintinglessonswithmarla.com/?p=30338 (summary only)"
+ ],
+ "lines": {
+  "study.i1": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i1.why": "Go field by field. The top row 3, 5, 7, 2 gives LMDL, the lower row LMDM.",
+  "study.i2": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i2.why": "Go field by field. The top row 6, 3, 3, 9 gives MLLD, the lower row MDML.",
+  "study.i3": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i3.why": "Go field by field. The top row 9, 3, 2, 6 gives DLLM, the lower row DDMM.",
+  "study.i4": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i4.why": "Go field by field. The top row 4, 6, 6, 4 gives MMMM, the lower row DDDL.",
+  "study.i5": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i5.why": "Go field by field. The top row 2, 5, 7, 8 gives LMDD, the lower row DDLD.",
+  "study.i6": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i6.why": "Go field by field. The top row 4, 8, 5, 3 gives MDML, the lower row DLML.",
+  "study.i7": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i7.why": "Go field by field. The top row 9, 1, 5, 7 gives DLMD, the lower row MLDL.",
+  "study.i8": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i8.why": "Go field by field. The top row 3, 3, 4, 8 gives LLMD, the lower row MMLD.",
+  "study.i9": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i9.why": "Go field by field. The top row 2, 4, 8, 9 gives LMDD, the lower row DLLL.",
+  "study.i10": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i10.why": "Go field by field. The top row 6, 2, 3, 9 gives MLLD, the lower row DDMM.",
+  "study.i11": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i11.why": "Go field by field. The top row 6, 6, 5, 7 gives MMMD, the lower row DLDD.",
+  "study.i12": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i12.why": "Go field by field. The top row 4, 4, 3, 3 gives MMLL, the lower row LLLD.",
+  "study.i13": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i13.why": "Go field by field. The top row 2, 6, 7, 9 gives LMDD, the lower row DDMM.",
+  "study.i14": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i14.why": "Go field by field. The top row 4, 8, 8, 3 gives MDDL, the lower row LMLD.",
+  "study.i15": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i15.why": "Go field by field. The top row 5, 4, 3, 2 gives MMLL, the lower row DLDD.",
+  "study.i16": "Which study in three tones fits? (L light, M middle, D dark)",
+  "study.i16.why": "Go field by field. The top row 6, 7, 2, 2 gives MDLL, the lower row MLDD.",
+  "study.i17": "What are value studies for?",
+  "study.i17.why": "Trying is cheap while the sketch is small.",
+  "study.i18": "What do you tell yourself?",
+  "study.i18.why": "Single bricks do not change the plan of big shapes.",
+  "study.i19": "What is a good next step before the big sheet?",
+  "study.i19.why": "You can compare only if there are two.",
+  "study.i20": "What do you learn from the pair?",
+  "study.i20.why": "Only one thing differs, so you can see its effect.",
+  "study.i21": "Why is it hard to learn from this?",
+  "study.i21.why": "You cannot tell which change made the difference.",
+  "study.i22": "Which study does the job?",
+  "study.i22.why": "Light on dark is a large step, light on light a small one.",
+  "study.i23": "Which study does the job?",
+  "study.i23.why": "Dark in dark melts together.",
+  "study.i24": "Which change does the job?",
+  "study.i24.why": "A gap of another tone separates two shapes.",
+  "study.i25": "What is good about that size?",
+  "study.i25.why": "So only the big shapes are left to decide.",
+  "study.i26": "What do you do?",
+  "study.i26.why": "You may leave the plan, but on purpose.",
+  "study.i27": "What do you do?",
+  "study.i27.why": "Either can work. The study is there to try it out.",
+  "study.i28": "What does that do for the study?",
+  "study.i28.why": "That is the view you want on the small sheet.",
+  "study.i29": "What is a fair answer?",
+  "study.i29.why": "It answers one question: where do light and dark go?",
+  "study.i30": "What do you check?",
+  "study.i30.why": "The job names the test: far away only big, clear shapes count.",
+  "now": "you make a small study in three tones. does this belong in it, or does it wait?",
+  "now.n": "It belongs in the study.",
+  "now.l": "It waits for the big picture.",
+  "now.w1": "It decides where all the dark shapes lie.",
+  "now.w2": "It covers a large part of the picture.",
+  "now.w3": "A big dark shape is part of the plan.",
+  "now.w4": "That is one of the questions a study answers.",
+  "now.w5": "Joining shapes is a matter of tone.",
+  "now.w6": "It is a large dark shape.",
+  "now.w7": "It changes all big shapes.",
+  "now.w8": "Two of the largest areas are compared.",
+  "now.w9": "It splits one shape in two.",
+  "now.w10": "A clear light shape on a darker one.",
+  "now.w11": "Tone can decide it here.",
+  "now.w12": "That is the key of the plan.",
+  "now.w13": "It is cheap to try here.",
+  "now.w14": "One big shape, one tone.",
+  "now.w15": "A small shape, but the largest step.",
+  "now.w16": "Small steps inside one shape.",
+  "now.w17": "Too small to change the plan.",
+  "now.w18": "In the study the tree is one shape.",
+  "now.w19": "A study has no hues.",
+  "now.w20": "They are lost at this size.",
+  "now.w21": "Too small for the plan.",
+  "now.w22": "Texture inside one tone.",
+  "now.w23": "They lie within one tone group.",
+  "now.w24": "It has nothing to do with light and dark.",
+  "now.w25": "The wall is one tone here.",
+  "now.w26": "Hue is decided later; its tone counts now.",
+  "now.w27": "It comes at the very end.",
+  "now.w28": "That is a matter of the finish.",
+  "now.w29": "Nobody could count them on a stamp.",
+  "now.w30": "The sail is one light shape."
+ }
+}

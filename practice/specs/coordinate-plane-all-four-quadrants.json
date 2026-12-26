@@ -1,0 +1,563 @@
+{
+ "topic": "coordinate-plane-all-four-quadrants",
+ "learner": "self",
+ "understand": {
+  "pair": "the first number tells right or left, the second up or down; (3, 5) and (5, 3) are two points",
+  "sign": "left and down are negative; the signs alone tell the quadrant",
+  "axis": "a point with a zero in it lies on an axis and in no quadrant",
+  "apart": "points in one row or one column: the distance is the difference of the numbers that differ"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads the coordinates of a point and finds a point"
+  },
+  "quad": {
+   "claim": "recognize",
+   "does": "tells the quadrant from the signs"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds missing corners, distances and slips, tests claims about points"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a shape from pairs and describes one so that it can be drawn again"
+  }
+ },
+ "errors": {
+  "loses-the-minus": {
+   "looks": "leaves out a minus sign",
+   "suggests": "may have counted the steps and not looked at the side",
+   "next": "left of the y-axis the first number is negative, below the x-axis the second"
+  },
+  "takes-the-wrong-sign": {
+   "looks": "has the right numbers with a wrong sign",
+   "suggests": "may mix up the two sides of an axis",
+   "next": "say right or left, then up or down, before you write"
+  },
+  "puts-an-axis-point-in-a-quadrant": {
+   "looks": "puts a point on an axis into a quadrant",
+   "suggests": "may go by the one number that is not zero",
+   "next": "on an axis one number is zero; the quadrants begin beside it"
+  },
+  "mixes-up-the-axes": {
+   "looks": "takes the x-axis for the y-axis",
+   "suggests": "the zero stands for the direction in which you do not move",
+   "next": "which number is zero? in that direction you stay"
+  },
+  "adds-against-the-direction": {
+   "looks": "adds or subtracts where the other is needed",
+   "suggests": "may not have looked whether zero lies between",
+   "next": "count the steps to zero first, then the steps beyond"
+  },
+  "moves-the-wrong-corner": {
+   "looks": "changes the number that has to stay",
+   "suggests": "may not see which number two corners share",
+   "next": "corners above one another share x, corners side by side share y"
+  },
+  "takes-one-example-for-all": {
+   "looks": "goes by one example",
+   "suggests": "the claim is about every such point",
+   "next": "try a point in another quadrant"
+  },
+  "counts-the-marks": {
+   "looks": "counts points or lines and not the steps between them",
+   "suggests": "the start is not a step",
+   "next": "say zero while you stand still"
+  },
+  "thinks-order-does-not-matter": {
+   "looks": "takes (a, b) and (b, a) for one point",
+   "suggests": "true only when both numbers are equal",
+   "next": "mark both points"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-point",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "point",
+   "items": 8,
+   "params": {
+    "forms": [
+     "read",
+     "pick"
+    ]
+   }
+  },
+  {
+   "id": "which-quadrant",
+   "can": "quad",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "point",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quadrant"
+    ]
+   }
+  },
+  {
+   "id": "corners-axes-and-claims",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "grid",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three corners of a rectangle are (−3, 2), (4, 2) and (4, −5).",
+      "a": "(−3, −5)",
+      "no": {
+       "(−5, −3)": "swaps-x-and-y",
+       "(3, −5)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three corners of a square are (−1, −1), (−1, 3) and (3, 3).",
+      "a": "(3, −1)",
+      "no": {
+       "(−1, 3)": "swaps-x-and-y",
+       "(−3, −1)": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two points: (−6, 4) and (3, 4)",
+      "a": "9",
+      "no": {
+       "3": "adds-against-the-direction",
+       "10": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two points: (2, −7) and (2, −3)",
+      "a": "4",
+      "no": {
+       "10": "adds-against-the-direction",
+       "5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two points: (−5, −2) and (−5, 6)",
+      "a": "8",
+      "no": {
+       "4": "adds-against-the-direction",
+       "9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two points: (−9, 1) and (−4, 1)",
+      "a": "5",
+      "no": {
+       "13": "adds-against-the-direction",
+       "6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "on the y-axis",
+      "no": {
+       "in quadrant 4": "puts-an-axis-point-in-a-quadrant",
+       "on the x-axis": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "on the x-axis",
+      "no": {
+       "in quadrant 2": "puts-an-axis-point-in-a-quadrant",
+       "on the y-axis": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "(0, 4)",
+      "no": {
+       "(4, 0)": "mixes-up-the-axes",
+       "(4, 4)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Mia marks (−4, 7). She goes 7 to the left and 4 up.",
+      "a": "She used the numbers in the wrong order.",
+      "no": {
+       "She went left, but −4 means right.": "takes-the-wrong-sign",
+       "Nothing, she marked the right point.": "thinks-order-does-not-matter"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Omar marks (3, −2). He goes 3 to the right and 2 up.",
+      "a": "at (3, 2)",
+      "no": {
+       "at (2, 3)": "swaps-x-and-y",
+       "at (−3, 2)": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A point has the coordinates (a, b). a is negative and b is positive.",
+      "a": "left and up",
+      "no": {
+       "right and down": "swaps-x-and-y",
+       "left and down": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The two coordinates of a point are both negative.",
+      "a": "3",
+      "no": {
+       "2": "mixes-up-two-quadrants",
+       "4": "mixes-up-two-quadrants"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The product of the two coordinates of a point is positive.",
+      "a": "in quadrant 1 or 3",
+      "no": {
+       "in quadrant 1 only": "takes-one-example-for-all",
+       "in quadrant 2 or 4": "mixes-up-two-quadrants"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Both coordinates of a point are equal, and neither is zero.",
+      "a": "in quadrant 1 or 3",
+      "no": {
+       "in every quadrant": "does-not-test-the-claim",
+       "in quadrant 2 or 4": "mixes-up-two-quadrants"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ida: (a, b) and (b, a) are always two different points.",
+      "a": "(6, 6)",
+      "no": {
+       "(6, −6)": "does-not-test-the-claim",
+       "(0, 6)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You stand at (2, −1). You go 5 to the left and 4 up.",
+      "a": "at (−3, 3)",
+      "no": {
+       "at (6, −6)": "swaps-x-and-y",
+       "at (7, 3)": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You go 3 to the right and 6 down and land at (1, −2).",
+      "a": "at (−2, 4)",
+      "no": {
+       "at (4, −8)": "goes-the-wrong-way",
+       "at (−5, 1)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On a town map the station is at (0, 0). The school is at (−3, −2), the pool at (−3, 5). One unit is one block.",
+      "a": "7 blocks north",
+      "no": {
+       "3 blocks north": "adds-against-the-direction",
+       "7 blocks west": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a town map up is north and right is east. The library is at (4, −3). The bakery is at (−4, −3).",
+      "a": "west",
+      "no": {
+       "south": "swaps-x-and-y",
+       "east": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A point lies 3 steps from the x-axis and 5 steps from the y-axis.",
+      "a": "(−5, 3)",
+      "no": {
+       "(3, −5)": "swaps-x-and-y",
+       "(−3, 5)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "How many points lie exactly 3 steps from the x-axis and exactly 5 steps from the y-axis?",
+      "a": "4",
+      "no": {
+       "2": "finds-one-side-only",
+       "1": "finds-one-side-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A point is in quadrant 4. Someone puts a minus sign in front of both of its numbers.",
+      "a": "to quadrant 2",
+      "no": {
+       "to quadrant 3": "mixes-up-two-quadrants",
+       "It stays in quadrant 4.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A triangle has the corners (−2, 0), (4, 0) and (1, 5).",
+      "a": "6",
+      "no": {
+       "2": "adds-against-the-direction",
+       "7": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The corners (−4, 3), (2, 3), (2, −1) and (−4, −1) make a rectangle.",
+      "a": "24",
+      "no": {
+       "4": "adds-against-the-direction",
+       "35": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The corners (−4, 3), (2, 3), (2, −1) and (−4, −1) make a rectangle.",
+      "a": "(−1, 1)",
+      "no": {
+       "(1, −2)": "swaps-x-and-y",
+       "(3, 0)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Lea says: (−6, 2) lies higher than (1, −3), because 6 is more than 1.",
+      "a": "Her claim is right, her reason is wrong.",
+      "no": {
+       "Her claim and her reason are both right.": "does-not-test-the-claim",
+       "Her claim is wrong, her reason is right.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "(6, −4)",
+      "no": {
+       "(−9, −1)": "swaps-x-and-y",
+       "(−5, 2)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A line goes through (−2, 4) and (5, 4).",
+      "a": "The second number is 4.",
+      "no": {
+       "The first number is 4.": "swaps-x-and-y",
+       "Both numbers are positive.": "takes-one-example-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shape has a corner at (2, −3). In a mirror on the y-axis it has a twin.",
+      "a": "(−2, −3)",
+      "no": {
+       "(2, 3)": "mixes-up-the-two-axes",
+       "(−3, 2)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Kai lists points in quadrant 2: (−1, 6), (−8, 2), (−3, 0), (−5, 5).",
+      "a": "(−3, 0)",
+      "no": {
+       "(−8, 2)": "does-not-test-the-claim",
+       "(−5, 5)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "You fold the sheet along the x-axis.",
+      "a": "(−3, −4)",
+      "no": {
+       "(3, 4)": "mixes-up-the-two-axes",
+       "(4, −3)": "swaps-x-and-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-and-dictate",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a kite",
+      "p": "(0, 5), (3, 1), (0, −6), (−3, 1), back to the start",
+      "q": "all four",
+      "a": "(0, 5) and (0, −6): the first number is zero",
+      "x": "(−3, 1) to (3, 1)",
+      "l": "6"
+     },
+     {
+      "s": "an arrow",
+      "p": "(−6, 1), (1, 1), (1, 4), (6, −1), (1, −6), (1, −3), (−6, −3), back to the start",
+      "q": "all four",
+      "a": "none: no pair has a zero",
+      "x": "(−6, 1) to (1, 1)",
+      "l": "7"
+     },
+     {
+      "s": "a house",
+      "p": "(−4, −5), (4, −5), (4, 2), (0, 6), (−4, 2), back to the start",
+      "q": "all four",
+      "a": "(0, 6): the first number is zero",
+      "x": "(4, −5) to (4, 2)",
+      "l": "7"
+     },
+     {
+      "s": "a letter T",
+      "p": "(−5, 6), (5, 6), (5, 3), (1, 3), (1, −5), (−1, −5), (−1, 3), (−5, 3), back to the start",
+      "q": "all four",
+      "a": "none: no pair has a zero",
+      "x": "(1, 3) to (1, −5)",
+      "l": "8"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a second sheet",
+   "setup": "draw two axes that cross in the middle, 8 steps each way; write numbers on both; the shape for today: {s}",
+   "ask": "join these points in order: {p} | which quadrants does the shape touch? ({q}) | which corners, if any, lie on an axis? how can you tell from the numbers alone? ({a}) | how long is the line from {x}? work it out from the numbers, then count ({l}) | now draw a shape of your own with 5 to 8 corners, at least one in each quadrant; write down only the pairs | a partner draws it from the pairs; alone: put the drawing away and draw it again tomorrow from the pairs | compare both sheets",
+   "watch": [
+    {
+     "see": "the shape is tipped over or mirrored",
+     "means": "right and up were swapped somewhere",
+     "next": "say “right or left” at the first number and “up or down” at the second"
+    },
+    {
+     "see": "one corner is far off",
+     "means": "a minus sign may be lost there",
+     "next": "check that corner alone: which side of each axis?"
+    },
+    {
+     "see": "the length is one too much",
+     "means": "the marks were counted, not the steps",
+     "next": "start at zero on the first corner"
+    },
+    {
+     "see": "the second drawing is right but in another place on the sheet",
+     "means": "the shape is right; the crossing point was not",
+     "next": "write (0, 0) where the axes cross, before anything else"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding a drawn point on an axis with fresh numbers": "no form draws points on the axes; the list has them",
+  "distance between any two points": "topic segment-and-distance"
+ },
+ "sources": [
+  "https://www.varsitytutors.com/practice/subjects/middle-school-math/lessons/graph-points-in-four-quadrants",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63583/638893725737030000 (summary only)"
+ ],
+ "lines": {
+  "grid.i1": "Where is the fourth corner?",
+  "grid.i1.why": "It lies below (−3, 2) and level with (4, −5).",
+  "grid.i2": "Where is the fourth corner?",
+  "grid.i2.why": "It lies below (3, 3) and level with (−1, −1).",
+  "grid.i3": "How far apart are they?",
+  "grid.i3.why": "They lie in one row. 6 steps to the y-axis and 3 beyond it.",
+  "grid.i4": "How far apart are they?",
+  "grid.i4.why": "They lie in one column, both below the x-axis: 7 − 3 = 4.",
+  "grid.i5": "How far apart are they?",
+  "grid.i5.why": "They lie in one column: 2 steps up to the x-axis and 6 beyond it.",
+  "grid.i6": "How far apart are they?",
+  "grid.i6.why": "They lie in one row, both left of the y-axis: 9 − 4 = 5.",
+  "grid.i7": "Where is the point (0, −5)?",
+  "grid.i7.why": "Zero to the right or left, then 5 down: you never leave the y-axis.",
+  "grid.i8": "Where is the point (−7, 0)?",
+  "grid.i8.why": "7 to the left and no step up or down: you stay on the x-axis.",
+  "grid.i9": "Which point lies on the y-axis?",
+  "grid.i9.why": "On the y-axis the first number is zero.",
+  "grid.i10": "What went wrong?",
+  "grid.i10.why": "The first number, −4, tells right or left: 4 to the left, then 7 up.",
+  "grid.i11": "Where does he land?",
+  "grid.i11.why": "Up makes the second number positive. He should go 2 down.",
+  "grid.i12": "Where is it?",
+  "grid.i12.why": "Negative x means left, positive y means up. This is quadrant 2.",
+  "grid.i13": "In which quadrant is it?",
+  "grid.i13.why": "Left and down is quadrant 3.",
+  "grid.i14": "Where can the point be?",
+  "grid.i14.why": "Plus times plus is positive, and minus times minus as well.",
+  "grid.i15": "Where can the point be?",
+  "grid.i15.why": "Equal numbers have equal signs: (2, 2) or (−2, −2).",
+  "grid.i16": "Which point shows that she is wrong?",
+  "grid.i16.why": "When both numbers are equal, turning them around changes nothing.",
+  "grid.i17": "Where are you now?",
+  "grid.i17.why": "2 − 5 = −3, and −1 + 4 = 3.",
+  "grid.i18": "Where did you start?",
+  "grid.i18.why": "Go back: 3 to the left and 6 up.",
+  "grid.i19": "How do you walk from the school to the pool?",
+  "grid.i19.why": "The first number stays, so you go straight up: from −2 to 5.",
+  "grid.i20": "In which direction from the library is the bakery?",
+  "grid.i20.why": "Only the first number changes, from 4 to −4: that is to the left.",
+  "grid.i21": "Which point can it be?",
+  "grid.i21.why": "Steps from the x-axis go up or down, so they belong to y.",
+  "grid.i22": "What is the answer?",
+  "grid.i22.why": "(5, 3), (−5, 3), (−5, −3) and (5, −3): one in every quadrant.",
+  "grid.i23": "Where does it go?",
+  "grid.i23.why": "For example (5, −1) becomes (−5, 1).",
+  "grid.i24": "How long is the side on the x-axis?",
+  "grid.i24.why": "From −2 to 4 it is 2 steps to zero and 4 beyond.",
+  "grid.i25": "What is its area?",
+  "grid.i25.why": "It is 6 wide and 4 high.",
+  "grid.i26": "Which point lies inside it?",
+  "grid.i26.why": "x must lie between −4 and 2, y between −1 and 3.",
+  "grid.i27": "What is true?",
+  "grid.i27.why": "The second number tells how high: 2 is more than −3.",
+  "grid.i28": "Which point lies lowest?",
+  "grid.i28.why": "Low and high belong to the second number. −4 is the least.",
+  "grid.i29": "What do all its points have in common?",
+  "grid.i29.why": "The line is level, so every point on it is 4 steps up.",
+  "grid.i30": "Where is the twin?",
+  "grid.i30.why": "The y-axis is upright, so right and left trade places. The height stays.",
+  "grid.i31": "Which one does not belong?",
+  "grid.i31.why": "A zero puts the point on an axis, and an axis is in no quadrant.",
+  "grid.i32": "Which point meets (−3, 4)?",
+  "grid.i32.why": "The x-axis is level. The point goes from 4 above to 4 below."
+ }
+}

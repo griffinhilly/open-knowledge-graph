@@ -54,6 +54,16 @@
    "looks": "picks something that does not help",
    "suggests": "may be a guess",
    "next": "ask: what would the others hear or see then?"
+  },
+  "switches-passed-over": {
+   "looks": "thinks the others notice though both switches are off",
+   "suggests": "may have passed over one of the two switches. Here both picture and sound are off",
+   "next": "ask: what goes out now, picture or sound?"
+  },
+  "thinks-all-goes-out": {
+   "looks": "thinks the others see and hear everything",
+   "suggests": "may think that the others always see and hear everything",
+   "next": "ask: does the picture show it now? Does the sound go out?"
   }
  },
  "lines": {
@@ -200,14 +210,14 @@
       "t": "Camera off, muted: you eat an apple",
       "g": "no",
       "e": {
-       "yes": "one-switch-for-both"
+       "yes": "switches-passed-over"
       }
      },
      {
       "t": "You have left the call: you sing",
       "g": "no",
       "e": {
-       "yes": "one-switch-for-both"
+       "yes": "thinks-all-goes-out"
       }
      },
      {
@@ -228,21 +238,21 @@
       "t": "Camera covered with paper: you wave without a sound",
       "g": "no",
       "e": {
-       "yes": "one-switch-for-both"
+       "yes": "thinks-all-goes-out"
       }
      },
      {
       "t": "Camera off, muted: the dog barks",
       "g": "no",
       "e": {
-       "yes": "one-switch-for-both"
+       "yes": "switches-passed-over"
       }
      },
      {
       "t": "Camera on your face: you wiggle your toes in your socks",
       "g": "no",
       "e": {
-       "yes": "one-switch-for-both"
+       "yes": "thinks-all-goes-out"
       }
      },
      {

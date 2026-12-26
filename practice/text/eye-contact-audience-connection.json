@@ -1,0 +1,112 @@
+{
+ "title": "Reaching your listeners",
+ "intro": "You are learning ways to make listeners feel meant. Looking is one of them, and there are others.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "thinks-only-eyes-count": {
+   "means": "You may think that only eye contact reaches people. Many rules for speakers say so.",
+   "next": "Ask if the people notice that they are meant."
+  },
+  "overlooks-who-is-left-out": {
+   "means": "You missed that a part of the room is left out. A speaker often looks where somebody nods.",
+   "next": "Draw the room and shade in who is meant."
+  },
+  "takes-looking-away-for-rude": {
+   "means": "You may have missed the reason that was given. You may have learned “look at me when I speak to you.”",
+   "next": "Read the reason once more. The person says it."
+  }
+ },
+ "tasks": {
+  "who-is-reached": {
+   "title": "Who is reached?",
+   "about": "This checks that you can tell when listeners feel addressed."
+  },
+  "why-somebody-looks-away": {
+   "title": "Why look away?",
+   "about": "This checks that you can take in the reason why somebody does not look others in the eye."
+  },
+  "three-ways-to-reach-a-room": {
+   "title": "Three ways to reach",
+   "materials": "paper and pencil",
+   "setup": "An invented speaker:\n{s}",
+   "say": "Draw the room or the screen from above.\nPlan three means by which everybody notices “I am meant.” At most one of them is eye contact.\nSome ideas:\n{i}\nPut them at three places in a talk of one minute.\nWhat would you say if somebody demanded “Look at people!”?\nLast, if you like, try your plan with cups or chairs as listeners.",
+   "watch": [
+    {
+     "see": "If all four corners of your room get something.",
+     "means": "Then nobody has to be stared at.",
+     "next": "Halve your means and see if it still works."
+    },
+    {
+     "see": "If you wrote only “Look at them more.”",
+     "means": "That is one way, and for some a hard one.",
+     "next": "Add a question and a pause."
+    },
+    {
+     "see": "If eyes are too much for you as well.",
+     "means": "That is so for many people, and it is no fault.",
+     "next": "Look at the mouth, the forehead or the wall. Most people do not notice, and you need not explain it."
+    },
+    {
+     "see": "If somebody forces you to look them in the eye, and it hurts.",
+     "means": "Nobody has to put up with that.",
+     "next": "Tell a grown-up you trust what helps you instead."
+    }
+   ],
+   "safety": "Nobody has to look anybody in the eye for this. Cups will do.",
+   "values": {
+    "divide the room into four fields; one thought to each; a sticker on the card for the back corner": "Divide the room into four fields. Give one thought to each. Put a sticker on the card for the back corner.",
+    "look at foreheads, chins or the back wall; greet at the start; a question to each side; say if she likes: “I look away so that I can think”": "Look at foreheads, chins or the back wall. Greet at the start. Ask each side a question. Say, if she likes, “I look away so that I can think.”",
+    "arrange with the class: “Please say your name when you ask”; turn to the voice; pauses for reactions": "Arrange with the class: “Please say your name when you ask.” Turn to the voice. Pause for reactions.",
+    "a sticker beside the lens; look there for the first and last sentence; questions with the chat; names": "Put a sticker beside the lens and look there for the first and last sentence. Ask questions with the chat. Use names."
+   }
+  },
+  "how-far-does-the-study-reach": {
+   "title": "How far does it reach?",
+   "materials": "paper and pencil",
+   "setup": "A claim:\n{c}\nWhat is known:\n{f}",
+   "say": "Who took part, and in what?\nIs that the same as a talk in front of a class?\nDoes it support the claim, speak against it, or not reach that far?\nOne answer:\n{g}\nWrite the claim so that it is right.\nLast, plan a test with your class or family that fits better, without forcing anybody to look.",
+   "watch": [
+    {
+     "see": "If you say where the finding ends.",
+     "means": "That is what the sentence with the 3 seconds lacks.",
+     "next": "Look for a rule about sleep or learning that has been stretched in the same way."
+    },
+    {
+     "see": "If you call it worthless, since only 46 took part.",
+     "means": "A small study can be a good hint.",
+     "next": "Ask what a second one should do differently."
+    },
+    {
+     "see": "If you count seconds while you speak.",
+     "means": "Then you have no head left for your talk.",
+     "next": "Give one thought to one part of the room. That is enough."
+    }
+   ],
+   "safety": "In a test, nobody has to look anybody in the eye.",
+   "values": {
+    "nearly 500 visitors of a museum watched films of a face looking at them; about 3 seconds felt best on average, for most between 2 and 5": "Nearly 500 visitors of a museum watched films of a face looking at them. About 3 seconds felt best on average, and for most between 2 and 5.",
+    "it was about one face on film, not about talks; as a rule of thumb it is possible, as a law it is not": "It was about one face on film, not about talks. As a rule of thumb it is possible, but not as a law.",
+    "46 people talked for four minutes; the other one looked at their eyes, or mostly at their mouth; both groups felt the same amount of eye contact": "46 people talked for four minutes. The other one looked at their eyes, or mostly at their mouth. Both groups felt the same amount of eye contact.",
+    "it speaks against the claim, for talks face to face; how it is from a stage was not tested": "It speaks against the claim, for talks face to face. How it is from a stage was not tested.",
+    "in reports by autistic people many tell that eye contact is too much for them, and some that it hurts": "In reports by autistic people, many tell that eye contact is too much for them, and some that it hurts.",
+    "it speaks against it: for some, looking away is what makes listening possible": "It speaks against it. For some, looking away is what makes listening possible.",
+    "no study here; one can try it: film a cup as you look at the lens, then at the picture on the screen": "No study is given here. One can try it: film a cup as you look at the lens, then at the picture on the screen.",
+    "a trial can show it at once; it needs no study": "A trial can show it at once. It needs no study."
+   }
+  }
+ },
+ "lines": {
+  "reach": "This is a moment in an invented talk. What happens to the listeners? Tap one. Then tap the check mark.",
+  "reach.r": "People notice that they are meant, whether by looks, words or gestures.",
+  "reach.l": "Some get everything and others nothing. Mostly the speaker does not notice.",
+  "reach.n": "The words go to paper or wall. A glance is fine, but not while the main thing is said.",
+  "reach.w1": "People notice that they are meant, whether by looks, words or gestures. In a study, people did not notice the difference between a look at the eyes and one at the mouth.",
+  "reason": "An invented person tells why they do not look others in the eye. What is the reason? Tap one. Then tap the check mark.",
+  "reason.c": "It is a custom, as looking is one elsewhere. Neither is the only right one.",
+  "reason.b": "Eyes, brain, pain or light make it hard. Nobody owes anybody eye contact.",
+  "reason.t": "Looking away makes room for a thought or takes off pressure."
+ }
+}

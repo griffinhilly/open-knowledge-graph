@@ -29,43 +29,64 @@ status: validated
 # Grid Systems and Layout
 
 ## Core Idea
-A grid is an invisible structure of columns, rows, margins, and gutters that organizes content into a coherent spatial system. Grid systems emerged from Swiss International Style typography and remain the foundational layout tool in both print and digital design. The major grid types — manuscript (single column), column (multi-column), modular (rows and columns), and hierarchical (flow-based) — each suit different content and interaction patterns. Grids enforce visual consistency, speed up design production, and guide the reader's eye through content in a predictable sequence. Breaking the grid intentionally is a powerful technique, but only legible as a choice when the underlying grid is strong.
+A grid is a set of guide lines that the reader does not see. It has margins at the edges, columns for the content and gutters between the columns. Some grids have rows as well. Things start and end at these lines, and a large thing may take several columns. The grid saves you deciding each place anew. You may break it, but only one thing at a time, or nobody sees that you meant it.
 
 ## How It's Best Learned
-Overlay a grid analysis on five professional magazine spreads or websites using guides or paper tracing. Then build three different layouts from the same content using a manuscript, column, and modular grid to experience how the grid shapes the reading experience.
+1. Fold a sheet into four columns and three rows. The creases are your grid.
+2. Mark a finger’s width between the columns as a gutter.
+3. Write your content on slips and lay them along the lines.
+4. Let the main thing take two or four fields.
+5. Check the sum for a page: margins + columns + gutters = width.
+6. Lay the same slips in one narrow column, as on a phone. Does the order still make sense?
+
+If you are stuck, draw the page as a strip. Write a number into each piece, from edge to edge.
 
 ## Common Misconceptions
-- Grids are rigid rules that limit creativity — they are constraints that free designers from reinventing spatial decisions on every element.
-- Any arrangement of columns is a grid — a true grid system requires consistent gutters, margins, and a baseline that all elements snap to.
+- “In a grid everything has the same size.” A photo may take three columns, and a caption one.
+- “Four columns need four gutters.” They need three. Gutters lie only between columns.
+- “Grids were invented by Swiss designers.” They made the flexible grid well known. Books were laid out by plan long before.
+- “One thing out of line always looks bold.” It does only when the rest keeps to the line.
 
 ## Questions
 
 ```yaml
-- question: "A magazine designer is laying out a complex feature spread with a main article, two sidebars, pull quotes, and several photographs of varying sizes. Which grid type is best suited to handle this variety of content in a structured way?"
+- question: "A page is 100 wide. Margins are 5 on each side, there are 3 columns and gutters of 3. How wide is a column?"
   type: multiple-choice
-  options: ["Manuscript grid (single column)", "Column grid", "Modular grid", "Hierarchical grid"]
+  options:
+    - "33"
+    - "30"
+    - "28"
+    - "27"
   answer: 2
-  explanation: "A modular grid divides the page into both columns and rows, creating a matrix of cells that can be combined flexibly. This makes it ideal for complex layouts with multiple content types at different scales — a photo might span three columns and two rows, a sidebar might fit a single column and four rows. A column grid handles multi-column text well but lacks the row dimension needed for varied element heights. A manuscript grid is for long-form single-column text. A hierarchical grid is flow-based and less suited to structured multi-element layouts."
+  explanation: "100 − 10 − 6 = 84, and 84 ÷ 3 = 28. With 30 the gutters are forgotten, with 27 there is one gutter too many, and with 33 all empty strips are missing."
 
-- question: "Intentionally breaking the grid — placing an element outside the established column structure — is an effective design technique only when the underlying grid is strong and consistent."
+- question: "One photo out of line is seen as meant only if the other things keep to the lines."
   type: true-false
   answer: true
-  explanation: "A grid break reads as a deliberate, meaningful choice only because the viewer has already internalized the expected structure. If the grid is weak or inconsistent, a break is indistinguishable from a mistake. The design principle 'know the rules to break them' applies directly: grid violations create tension and emphasis only when the rule they violate is clearly established. This is why Swiss International Style designers, who developed grid theory, were also the most systematic practitioners of grid-breaking for dramatic effect."
+  explanation: "An exception needs a rule around it. If all things are a little off, one more is only one more."
 
-- question: "What is the function of gutters in a column grid, and why does reducing gutter width to zero (eliminating gutters entirely) harm readability even if the columns themselves are correctly proportioned?"
+- question: "Two columns stand side by side without a gutter. What will happen to readers, and how do you mend it? Work out the new column width for a page 80 wide with margins of 5 and a gutter of 6."
   type: short-answer
-  answer: "Gutters are the spaces between columns that visually separate content in adjacent columns and prevent the reader's eye from accidentally jumping across the column boundary while reading. Without gutters, text columns run together and the reader must work harder to track their place in a single column, which increases cognitive load and reading errors. Gutters also provide breathing room that makes the layout feel less dense and more legible. Proper proportioning of gutters relative to column width is part of what distinguishes a true grid system from a simple column arrangement."
-  explanation: "This tests understanding of why spatial structure matters beyond visual aesthetics. The gutter's function is optical — it creates a channel that guides the eye and prevents cross-column tracking errors. This connects directly to the prerequisite concept of whitespace and breathing room: empty space is not wasted space but active negative space that organizes and directs perception."
+  answer: "They read across into the other column. With a gutter: 80 − 10 − 6 = 64, and 64 ÷ 2 = 32, so each column is 32 wide."
+  explanation: "The gutter stops the eye at the end of each line. It takes its room from the columns."
 ```
 
 ## Explainer
 
-You have already studied balance in composition — the way elements distribute visual weight across a layout — and you have likely encountered the problem of trying to achieve balance without a systematic method: adjusting elements by eye, moving things around until they "feel right," then losing that feeling the moment you add another element. Grid systems are the answer to this problem. They encode spatial decisions into a reusable structure, so that balance, rhythm, and alignment are built into the layout system rather than negotiated element by element.
+A grid is a set of guide lines that vanish in the finished page. You plan with them, and the reader sees only the order they leave.
 
-The anatomy of a grid consists of four parts: columns (the vertical divisions that organize content), rows (horizontal divisions, most important in modular grids), gutters (the space between columns or rows), and margins (the space between the grid and the edge of the page or screen). These four measurements are set once, at the start of a layout project, and all subsequent element placement decisions snap to them. The key insight is that the grid is invisible in the final product but pervasive — every element's position, size, and relationship to neighboring elements is determined by it.
+A grid has a few parts. The margin is the empty strip at the edge. A column is a field from top to bottom that holds content. A gutter is the empty strip between columns. Some grids have rows too.
 
-The historical origin of modern grid theory is the Swiss International Style (also called International Typographic Style) of the 1950s and 1960s, developed by designers like Josef Müller-Brockmann at the Kunstgewerbeschule Zürich. Their goal was to create a design methodology that was rational, objective, and universally applicable rather than dependent on individual artistic intuition. The grid became their primary tool: a visual grammar that could order any content type into a coherent spatial system. This legacy is embedded in every contemporary design tool — Figma, InDesign, and CSS Grid all implement the same underlying concept.
+Here is a worked example. You are planning a leaflet 210 millimeters wide, with three languages. The margins are 15 on each side: 210 − 30 = 180. There are two gutters of 6: 180 − 12 = 168. You want three columns: 168 ÷ 3 = 56. So each column is 56 millimeters wide.
 
-Different grid types suit different content structures. A manuscript grid (single column with defined margins) is correct for continuous long-form reading — it minimizes interruption to the reading flow. A column grid supports multi-column content like newspapers, magazines, and web articles that need to present parallel information streams. A modular grid adds a row dimension, creating a matrix of cells that can be combined flexibly — this is the system underlying most complex editorial and dashboard layouts. A hierarchical grid abandons strict regularity in favor of a layout derived from the content's own structure, common in web design where content length is variable.
+A photo over two columns covers the gutter too. It is 56 + 6 + 56 = 118 millimeters wide. Check the whole page: 15 + 56 + 6 + 56 + 6 + 56 + 15 = 210.
 
-The relationship between proportion and scale (which you have encountered as a prerequisite) manifests in grid design through the choice of column widths and their ratios. Many canonical grids use proportions derived from the golden ratio or typographic point scales, ensuring that the grid feels harmonious rather than arbitrary. But the practical impact of these decisions is less about mathematical elegance and more about readability: columns that are too narrow force awkward hyphenation and uneven spacing; columns that are too wide make it hard for the eye to track back to the start of the next line. Grid design is, ultimately, an act of applied visual cognition — structuring space to reduce the effort required to read it.
+Which grid should you choose? One column suits a long story. Two or more suit texts that stand side by side. Columns and rows suit many pieces of different sizes.
+
+Columns should not be too wide. The strictest level of the web standard for easy reading stops at 80 characters a line. Columns should not be too narrow either, or words are cut all the time.
+
+You may break a grid. One picture out of line surprises when all else is in line.
+
+On a phone the columns go under one another. Check that the order still makes sense, also for people who listen.
+
+Planning pages is old. Scribes and printers did it long ago. After World War II, designers in Switzerland worked out the flexible grid that spread through the world. To try one, fold a sheet into four columns and three rows, and use the creases.

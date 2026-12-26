@@ -1,0 +1,173 @@
+{
+ "title": "Four ties that hold things together",
+ "intro": "You are learning four ties that make parts seem to belong together: repetition, likeness, nearness and a continued line.",
+ "errors": {
+  "takes-like-for-same": {
+   "means": "Likeness and repetition are close, so they are easy to swap.",
+   "next": "Ask: is it the very same piece again, or only a relative?"
+  },
+  "overlooks-the-room": {
+   "means": "Place and room are doing the work here. You may be looking at the things and not the gaps.",
+   "next": "Picture the things mixed all over the sheet. What is lost?"
+  },
+  "overlooks-the-line": {
+   "means": "These things lie along one line. You may have looked at each alone.",
+   "next": "Draw a finger along the things."
+  },
+  "uses-the-other-rule": {
+   "means": "This groups by the other tie. Both groupings are in the row.",
+   "next": "Read the question again: near, or alike?"
+  },
+  "follows-the-order": {
+   "means": "The next one in line is not always the partner.",
+   "next": "Look at the gaps and at the shapes."
+  },
+  "leans-on-the-place": {
+   "means": "Place is not what ties these. Scatter them, and you would still see that they belong.",
+   "next": "Ask what the things share, wherever they lie."
+  }
+ },
+ "tasks": {
+  "near-or-alike": {
+   "title": "Near or alike?",
+   "about": "This checks that you can group one row by nearness and by likeness."
+  },
+  "which-tie-holds-it": {
+   "title": "Which tie holds it?",
+   "about": "This checks that you can name the tie that holds a group together."
+  },
+  "four-strangers-four-ties": {
+   "title": "Four strangers, four ties",
+   "materials": "paper and pencil",
+   "setup": "Your four things: {a}.",
+   "say": "Draw them on four small sheets, or cut four cards. Now make four pictures in which they seem to belong together. In one, repeat something on all of them. In one, give them a shared quality. In one, bring them close with room around the group. In one, set them on a line that leads from one to the next. Ask a partner which picture feels most like one thing and why. Alone, choose yourself and write the reason.",
+   "watch": [
+    {
+     "see": "If all four pictures use the same trick:",
+     "means": "Only one tie was tried.",
+     "next": "Name the tie under each and fill the gap."
+    },
+    {
+     "see": "If a thing still looks left out:",
+     "means": "It shares nothing that is visible.",
+     "next": "Add one tie that it can take part in."
+    },
+    {
+     "see": "If you changed the things until they were equal:",
+     "means": "Unity came from making them the same.",
+     "next": "Keep their shapes and tie them another way."
+    }
+   ]
+  },
+  "when-two-ties-clash": {
+   "title": "When two ties clash",
+   "materials": "paper, pencil, two colors if you have them",
+   "setup": "Look at this case: {z}.",
+   "say": "Sketch it. Name the two ties and what each one tells the viewer. Before you explain, ask a partner what belongs together. Alone, look again the next day. Then mend the clash in two ways: once by changing {f}, once by another means. Say which mend needs less explaining. Now find one case where you would keep the clash on purpose.",
+   "watch": [
+    {
+     "see": "If both ties now say the same:",
+     "means": "The clash is gone.",
+     "next": "Check that nothing else got mixed up."
+    },
+    {
+     "see": "If your partner follows nearness and you meant likeness:",
+     "means": "Ties differ in strength from case to case.",
+     "next": "Make yours stronger and ask again."
+    },
+    {
+     "see": "If you add arrows to explain:",
+     "means": "The layout is not doing the work yet.",
+     "next": "Move things first, then see if arrows are needed."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "group.i1": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i1.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i2": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i2.why": "Numbers 5 and 2 are both circles. The gap between them does not count here.",
+  "group.i3": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i3.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i4": "Number 1 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i4.why": "Numbers 1 and 5 are both triangles. The gap between them does not count here.",
+  "group.i5": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i5.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i6": "Number 6 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i6.why": "Numbers 6 and 3 are both triangles. The gap between them does not count here.",
+  "group.i7": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i7.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i8": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i8.why": "Numbers 5 and 1 are both stars. The gap between them does not count here.",
+  "group.i9": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i9.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i10": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i10.why": "Numbers 5 and 2 are both squares. The gap between them does not count here.",
+  "group.i11": "Number 1 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i11.why": "Numbers 1 and 2 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i12": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i12.why": "Numbers 2 and 5 are both stars. The gap between them does not count here.",
+  "group.i13": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i13.why": "Numbers 4 and 6 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i14": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i14.why": "Numbers 5 and 1 are both circles. The gap between them does not count here.",
+  "group.i15": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i15.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i16": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i16.why": "Numbers 2 and 5 are both circles. The gap between them does not count here.",
+  "group.i17": "Number 3 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i17.why": "Numbers 3 and 2 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i18": "Number 1 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i18.why": "Numbers 1 and 4 are both triangles. The gap between them does not count here.",
+  "group.i19": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i19.why": "Numbers 4 and 6 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i20": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i20.why": "Numbers 5 and 2 are both squares. The gap between them does not count here.",
+  "group.i21": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i21.why": "Numbers 2 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i22": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i22.why": "Numbers 5 and 1 are both circles. The gap between them does not count here.",
+  "group.i23": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i23.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i24": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i24.why": "Numbers 2 and 5 are both squares. The gap between them does not count here.",
+  "group.i25": "Number 3 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i25.why": "Numbers 3 and 1 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i26": "Number 6 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i26.why": "Numbers 6 and 3 are both triangles. The gap between them does not count here.",
+  "group.i27": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i27.why": "Numbers 4 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i28": "Number 4 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i28.why": "Numbers 4 and 1 are both squares. The gap between them does not count here.",
+  "group.i29": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i29.why": "Numbers 6 and 5 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i30": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i30.why": "Numbers 5 and 2 are both circles. The gap between them does not count here.",
+  "group.i31": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i31.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i32": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i32.why": "Numbers 2 and 5 are both squares. The gap between them does not count here.",
+  "group.i33": "Number 2 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i33.why": "Numbers 2 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i34": "Number 5 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i34.why": "Numbers 5 and 2 are both stars. The gap between them does not count here.",
+  "group.i35": "Number 6 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i35.why": "Numbers 6 and 4 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i36": "Number 4 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i36.why": "Numbers 4 and 2 are both stars. The gap between them does not count here.",
+  "group.i37": "Number 4 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i37.why": "Numbers 4 and 3 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i38": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i38.why": "Numbers 2 and 4 are both triangles. The gap between them does not count here.",
+  "group.i39": "Number 5 looks for a partner. Go only by nearness. Which one belongs to it?",
+  "group.i39.why": "Numbers 5 and 4 stand in one group with no wide gap between them. Their shapes do not count here.",
+  "group.i40": "Number 2 looks for a partner. Go only by likeness of shape. Which one belongs to it?",
+  "group.i40.why": "Numbers 2 and 4 are both stars. The gap between them does not count here.",
+  "tie": "What ties these things together, by the description?",
+  "tie.r": "The very same piece comes back each time.",
+  "tie.l": "No two are equal, but they share a quality.",
+  "tie.n": "The things are unlike; standing close, with room around, makes them a group.",
+  "tie.c": "The things are unlike, but one line or curve leads from each to the next."
+ }
+}

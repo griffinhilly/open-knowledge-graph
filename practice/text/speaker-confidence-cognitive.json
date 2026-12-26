@@ -1,0 +1,125 @@
+{
+ "title": "Thoughts and stage fright",
+ "intro": "You are learning which thoughts make stage fright bigger, and how to answer them fairly.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "mixes-the-traps": {
+   "means": "You mixed up the three habits. Several can sit in one sentence.",
+   "next": "Ask if it is about later, about what others think, or about only two boxes."
+  },
+  "takes-praise-for-evidence": {
+   "means": "You took empty praise for a fair answer. It sounds friendly.",
+   "next": "Ask what in the sentence one could check."
+  },
+  "takes-scolding-for-help": {
+   "means": "You took scolding for an answer that helps. Many people talk to themselves like that.",
+   "next": "Ask if you would say it to a friend."
+  }
+ },
+ "tasks": {
+  "which-habit-of-thought": {
+   "title": "Which habit of thought?",
+   "about": "This checks that you can name the habit of thought behind a fear."
+  },
+  "evidence-praise-or-scolding": {
+   "title": "Evidence, praise, or scolding?",
+   "about": "This checks that you can tell a fair answer from empty praise and scolding."
+  },
+  "prediction-and-what-came": {
+   "title": "Predicted and what came",
+   "materials": "paper and pencil",
+   "setup": "An invented speaker predicted, before a talk:\n{p}\nWhat came:\n{w}",
+   "say": "Put a check or a cross behind each prediction.\nHow many came true? {n}.\nWhere one did come true, was it as bad as expected?\nWrite a fair sentence for next time. One way:\n{m}\nWhich prediction could the speaker prevent, which could they live with, and which does a grown-up have to stop?\nLast, is this fear right, partly right, or bigger than what came?",
+   "watch": [
+    {
+     "see": "If you say “It came true, and it was bearable.”",
+     "means": "That is worth more than “It will not happen.”",
+     "next": "Write a plan for the one thing that is likely."
+    },
+    {
+     "see": "If you count only what went wrong.",
+     "means": "Fear does that by itself.",
+     "next": "Write down two things that were as planned."
+    },
+    {
+     "see": "If you are often laughed at when you speak.",
+     "means": "Then your fear is right, and it is not your fault.",
+     "next": "Tell a teacher or another grown-up you trust. You can ask to speak to a smaller group."
+    },
+    {
+     "see": "If fear stops you every day or for weeks.",
+     "means": "That is more than stage fright, and it can be treated.",
+     "next": "If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help.\nIf you ever think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911."
+    }
+   ],
+   "safety": "These speakers are invented. Nobody has to give a talk for this.",
+   "values": {
+    "forgets the text; goes red; somebody laughs; the film does not start; nobody asks anything": "Forgets the text. Goes red. Somebody laughs. The film does not start. Nobody asks anything.",
+    "voice trembles; too short; the teacher frowns; all are bored": "Voice trembles. Too short. The teacher frowns. All are bored.",
+    "stutters; loses the cards; somebody films; falls over a cable; is laughed at": "Stutters. Loses the cards. Somebody films. Falls over a cable. Is laughed at.",
+    "went red; the film did not start; the other three did not happen": "She went red, and the film did not start. The other three did not happen.",
+    "voice trembled in the first two sentences; the talk took 4 of 5 minutes; the teacher wrote something down; three people asked questions": "His voice trembled in the first two sentences. The talk took 4 of 5 minutes. The teacher wrote something down. Three people asked questions.",
+    "stuttered several times; nothing else happened; two people said that they had learned something": "She stuttered several times, and nothing else happened. Two people said that they had learned something.",
+    "they did mock him, as they had the last time": "They did mock him, as they had the last time.",
+    "classmates in the back row mock him": "Classmates in the back row mock him.",
+    "her answer: “Going red happens, and I can go on. For the film I bring a picture.”": "Her answer: “Going red happens, and I can go on. For the film I bring a picture.”",
+    "his answer: “It trembles at first and then stops. I will add an example.”": "His answer: “It trembles at first and then stops. I will add an example.”",
+    "her answer: “I stutter, and they listened.”": "Her answer: “I stutter, and they listened.”",
+    "his fear was right; not the thought has to change but the back row: he tells the teacher, and somebody he trusts sits in front": "His fear was right. The back row has to change, not the thought. He tells the teacher, and somebody he trusts sits in front."
+   }
+  },
+  "go-through-it-in-your-mind": {
+   "title": "Go through it",
+   "materials": "paper and pencil",
+   "setup": "A moment in a talk:\n{m}",
+   "say": "Write five small steps for it, as if for a film.\nOne version:\n{s}\nGo through them slowly in your mind. What do you see, hear and hold?\nDo them once for real, saying your first sentence, alone if you like. Change your steps.\nIn one study, students did better in a test if they pictured how they studied, not the good grade. It is one study about tests. What does it say about a talk, and what not?\nWhy might picturing applause help less?",
+   "watch": [
+    {
+     "see": "If your steps could be filmed.",
+     "means": "Then there is something to practice.",
+     "next": "Go through them once more tomorrow."
+    },
+    {
+     "see": "If the picture tips over and everything goes wrong in it.",
+     "means": "That happens.",
+     "next": "Open your eyes, stop, and write the steps down instead."
+    },
+    {
+     "see": "If you see no pictures in your mind.",
+     "means": "Quite a few people do not, and it is no fault.",
+     "next": "Say the steps aloud, or lay out cards."
+    },
+    {
+     "see": "When you say to yourself “I am excited.”",
+     "means": "Many then feel more excited, but judges in a newer test saw no better talks.",
+     "next": "Use it if you like it."
+    }
+   ],
+   "safety": "If you would rather not picture it, write it down.",
+   "values": {
+    "from the seat to the first word": "From the seat to the first word.",
+    "from point one to point two": "From point one to point two.",
+    "the moment when you have lost the thread": "The moment when you have lost the thread.",
+    "a question that you cannot answer": "A question that you cannot answer.",
+    "get up, cards in the left hand, walk, put the water down, look at one friendly face, first sentence": "Get up, cards in the left hand, walk, put the water down, look at one friendly face, say the first sentence.",
+    "last word of point one, pause, next card, new picture, “Now to the second”": "Last word of point one, pause, next card, new picture, “Now to the second.”",
+    "stop, look at the card, breathe out, say “Let me say that again”, go on": "Stop, look at the card, breathe out, say “Let me say that again,” go on.",
+    "repeat the question, think, say “I do not know that; I will look it up”, next question": "Repeat the question, think, say “I do not know that. I will look it up.” Take the next question."
+   }
+  }
+ },
+ "lines": {
+  "trap": "An invented speaker thinks this. Which habit is at work most? Tap one. Then tap the check mark.",
+  "trap.c": "One small thing turns into a disaster to come.",
+  "trap.m": "The speaker claims to know what others think.",
+  "trap.a": "There are only two boxes, perfect or worthless, and nothing in between.",
+  "trap.w1": "One small thing turns into a disaster to come. The disaster is made up, and the stutter is not. People who stutter give good talks.",
+  "reply": "An invented speaker answers their own fear. What kind of answer is it? Tap one. Then tap the check mark.",
+  "reply.t": "It names something that has happened or that can be checked or done.",
+  "reply.e": "It sounds good, but nobody can know it, and it breaks at the first slip.",
+  "reply.s": "It adds a blow to the fear, and helps nobody."
+ }
+}

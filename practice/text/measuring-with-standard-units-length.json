@@ -33,6 +33,10 @@
   "goes-by-the-unit": {
    "means": "Your child may think that inches always win, because an inch is longer.",
    "next": "Change the inches to centimeters first, then compare the numbers."
+  },
+  "sees-a-gap-but-not-which": {
+   "means": "Your child may see that something is open, but not that the word for the unit is gone.",
+   "next": "Ask, \"6 what? 6 steps, or 6 inches?\""
   }
  },
  "tasks": {

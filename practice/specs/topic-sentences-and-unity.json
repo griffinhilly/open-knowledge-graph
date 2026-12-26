@@ -57,6 +57,11 @@
    "looks": "chooses a sentence that covers one detail",
    "suggests": "that detail was the most vivid",
    "next": "check it against each of the others"
+  },
+  "takes-a-helper-for-an-echo": {
+   "looks": "takes a supporting sentence for a repetition",
+   "suggests": "this sentence backs up the first one with something new. It may sound like the same idea again",
+   "next": "ask: does it tell something that the first sentence did not?"
   }
  },
  "tasks": [
@@ -83,7 +88,7 @@
       "w": "s1",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -92,7 +97,7 @@
       "w": "s2",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -101,7 +106,7 @@
       "w": "s3",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -110,7 +115,7 @@
       "w": "s4",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -119,7 +124,7 @@
       "w": "s5",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -128,7 +133,7 @@
       "w": "s6",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -137,7 +142,7 @@
       "w": "s7",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {
@@ -146,7 +151,7 @@
       "w": "s8",
       "e": {
        "o": "shuts-out-a-helper",
-       "e": "takes-an-echo-for-support"
+       "e": "takes-a-helper-for-an-echo"
       }
      },
      {

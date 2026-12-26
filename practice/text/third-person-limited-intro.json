@@ -1,0 +1,187 @@
+{
+ "title": "Third-person limited",
+ "intro": "You are learning to see whose thoughts a story gives you, and what that one person can know.",
+ "errors": {
+  "guess-for-slip": {
+   "means": "Both speak of another person’s feelings, so a guess may look like a slip.",
+   "next": "Look for “seemed”, “perhaps” or a sign it is read from."
+  },
+  "slip-for-guess": {
+   "means": "It may sound like an everyday remark.",
+   "next": "Ask how the viewpoint character could know this."
+  },
+  "thought-for-thing": {
+   "means": "A thought and a sight both belong to the view, so they can blur.",
+   "next": "Ask whether somebody beside this person could see it too."
+  },
+  "own-for-other": {
+   "means": "“He” and “she” are easy to swap.",
+   "next": "Check who is named as the viewpoint character."
+  },
+  "the-topic": {
+   "means": "The thing that is described may have caught your eye.",
+   "next": "Ask what is noticed first and what it is compared with."
+  },
+  "another-pair-of-eyes": {
+   "means": "One word may have seemed to fit.",
+   "next": "Find the words that come from this person’s life."
+  }
+ },
+ "tasks": {
+  "whose-mind-is-this": {
+   "title": "Whose mind is this?",
+   "about": "This checks that you can tell a thought, a sight, a guess and a slip apart."
+  },
+  "through-whose-eyes": {
+   "title": "Through whose eyes?",
+   "about": "This checks that you can tell who is seeing from what gets noticed."
+  },
+  "out-of-the-other-head": {
+   "title": "Out of the other head",
+   "materials": "paper and pencil",
+   "setup": "A passage that is meant to stay with one character:\n{t}",
+   "say": "Who is the viewpoint character, whose thoughts we get?\nWhere does the narrator slip into another head? One view: {x}.\nMend it with something seen or heard, or a guess. One way: {m}\nDoes the viewpoint character understand the sign? Decide, and show it.\nNow let this character draw the wrong conclusion.\nRead it aloud. Do you miss the thought that has gone?",
+   "watch": [
+    {
+     "see": "If you simply cut the sentence:",
+     "means": "Then it is gone, and so is what it told us.",
+     "next": "Show what would be seen from outside."
+    },
+    {
+     "see": "If you put in “seemed to be sorry”:",
+     "means": "That is allowed, and quickly done.",
+     "next": "Try a deed that says it without “seemed”."
+    },
+    {
+     "see": "If your sign is so faint that nobody gets it:",
+     "means": "That is common at first.",
+     "next": "Add a second sign, such as a spoken word."
+    },
+    {
+     "see": "If you would rather keep both minds:",
+     "means": "Then it is another kind of narrator, which is fine.",
+     "next": "Do it on purpose from the first line."
+    }
+   ]
+  },
+  "one-room-two-people": {
+   "title": "One room, two people",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{o}\nFirst person:\n{a}\nSecond person:\n{b}",
+   "say": "Describe the place in six sentences as the first one sees it, with “he” or “she”.\nThen write it as the second one sees it.\nDo not say who it is or what they feel.\nChoose what is noticed first, what it is compared with and what is missed.\nPut the same three things in both.\nA partner guesses the two. Alone, underline the telltale words.\nWhat do you notice first in a room?",
+   "watch": [
+    {
+     "see": "If your two texts name different things:",
+     "means": "Then it is a different place.",
+     "next": "Keep three things the same and change how they are seen."
+    },
+    {
+     "see": "If you name the feeling, as in “sadly she saw”:",
+     "means": "That is said, not shown.",
+     "next": "Pick a thing this person would look at for too long."
+    },
+    {
+     "see": "If your text says “I”:",
+     "means": "Then it is another kind of narrator.",
+     "next": "Put in “she” and see what changes."
+    },
+    {
+     "see": "If your place is described like a list:",
+     "means": "Nobody is looking yet.",
+     "next": "Begin with what this person needs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mind": "The story stays with Nia. What does this sentence give us? Tap one. Then tap the check mark.",
+  "mind.w1": "It is her wish.",
+  "mind.o": "Nia’s own thought or feeling.",
+  "mind.w2": "The judgment is hers.",
+  "mind.w3": "She makes up her own mind.",
+  "mind.w4": "A memory comes to her.",
+  "mind.w5": "The pity is hers.",
+  "mind.w6": "Only she knows of her shame.",
+  "mind.w7": "The question goes through her head, though no “she thought” is there.",
+  "mind.w8": "It is her own feeling about the stairs.",
+  "mind.w9": "The decision is made within her.",
+  "mind.w10": "She can hear it from where she is.",
+  "mind.p": "Something that Nia can see or hear.",
+  "mind.w11": "Anybody in the room could see it.",
+  "mind.w12": "It is said aloud.",
+  "mind.w13": "She can see the leaf.",
+  "mind.w14": "It is something she can watch.",
+  "mind.w15": "The scales can be heard through the wall.",
+  "mind.w16": "The yawn and the tooth can be seen.",
+  "mind.w17": "One look at the envelope is enough.",
+  "mind.w18": "She sees it through the window.",
+  "mind.w19": "“Probably”: she reads it from his look.",
+  "mind.g": "Nia’s guess about somebody else.",
+  "mind.w20": "“Seemed” marks it as an impression.",
+  "mind.w21": "“Perhaps”: she does not know.",
+  "mind.w22": "She concludes it from his step.",
+  "mind.w23": "“As if” is a comparison. Nia does not know whether there is one.",
+  "mind.w24": "The red eyes lead Nia to the idea.",
+  "mind.w25": "“Appeared” shows that it is Nia’s impression.",
+  "mind.w26": "“It looked as though”: she sees signs, no more.",
+  "mind.w27": "“Maybe”: she is only wondering.",
+  "mind.w28": "Nobody can see that. We are in his head now.",
+  "mind.x": "A slip into somebody else’s mind.",
+  "mind.w29": "He keeps it to himself, so Nia cannot know it.",
+  "mind.w30": "The teacher has not told her yet.",
+  "mind.w31": "It is the aunt’s memory.",
+  "mind.w32": "The wish is his, and she does not even see his face.",
+  "mind.w33": "Nia sees the dog asleep, but not the sausage.",
+  "mind.w34": "The smile can be seen; what he believes, she cannot know.",
+  "mind.w35": "The relief is the mother’s own secret.",
+  "mind.w36": "The old lady does not say it, so Nia cannot know.",
+  "eyes.i1": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i1.why": "Beams, pegs, and “such a shame” about nails: that is what a carpenter sees.",
+  "eyes.i2": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i2.why": "The open window, a bag that nobody holds, the way out: she is looking for a chance.",
+  "eyes.i3": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i3.why": "He sees tables by their numbers, and what is still to be done.",
+  "eyes.i4": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i4.why": "Knees are at eye level only for somebody small.",
+  "eyes.i5": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i5.why": "The leg, the color of the lips and what should be done: these are a doctor’s eyes.",
+  "eyes.i6": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i6.why": "Cloth, seams and thread are what he sees in a person.",
+  "eyes.i7": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i7.why": "Swells and a mast: she sees the land as if it were the sea.",
+  "eyes.i8": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i8.why": "He asks what will grow and what should have been done.",
+  "eyes.i9": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i9.why": "What she sees first is color, and only then a tractor.",
+  "eyes.i10": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i10.why": "She does not know the way, and “here” is strange to her.",
+  "eyes.i11": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i11.why": "She knows what stood there before.",
+  "eyes.i12": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i12.why": "Numbers, name plates, a dog to look out for, and houses to count: that is a round.",
+  "eyes.i13": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i13.why": "The stove is “the big thing”, and people are shoes: it is seen from below, by an animal.",
+  "eyes.i14": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i14.why": "He hears by the pan how hot it is, and thinks of salt.",
+  "eyes.i15": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i15.why": "He sits outside the kitchen and waits for his meal.",
+  "eyes.i16": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i16.why": "That a room gets lighter when somebody comes in is felt by one who is in love.",
+  "eyes.i17": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i17.why": "She knows whose toothpaste and whose shirt it is.",
+  "eyes.i18": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i18.why": "The clock, the excuse, the work that has not been done.",
+  "eyes.i19": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i19.why": "Pieces, a step to the side, a corner to be held: she sees a game.",
+  "eyes.i20": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i20.why": "He hears notes and a beat where others hear noise.",
+  "eyes.i21": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i21.why": "The roses come first, and then the people.",
+  "eyes.i22": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i22.why": "“As always” and the counting belong to somebody who has much time and little room.",
+  "eyes.i23": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i23.why": "“So this was how he lived”: she is seeing it for the first time.",
+  "eyes.i24": "Through whose eyes is this told? Tap one. Then tap the check mark.",
+  "eyes.i24.why": "She checks the doors and knows the rules."
+ }
+}

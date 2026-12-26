@@ -20,61 +20,89 @@ status: validated
 # Consequentialist Frameworks
 
 ## Core Idea
-Consequentialism evaluates actions, policies, or character by their outcomes or consequences rather than by intrinsic rightness or agent virtue. Consequentialists ask: what are the actual and foreseeable results, how do we measure good outcomes, and how do we compare states of affairs? This framework encompasses utilitarianism (maximize overall well-being), prioritarianism (give extra weight to worst-off), agent-centered views (prioritize agent's projects), and many applied ethics approaches focused on impact assessment.
+Consequentialism says that in the end only results make an act right or wrong: results of the act, or of the rule behind it. Some views in this family judge each act, and others judge the rules that people live by. The best known is utilitarianism, where everybody’s well-being counts, and counts the same. Some give extra weight to people who are worse off. Critics say that it asks too much and that nobody can know all results. Some add that it can wrong one person for the good of many.
 
 ## How It's Best Learned
-Apply consequentialist reasoning to a case: should you break a promise if doing so produces better overall outcomes? Notice what the framework highlights and what it seems to ignore.
+You can do this alone or with any partner.
+
+1. Take a small case, such as a broken promise that makes three people glad.
+2. Write down what comes of it: today, in a month, and if many people do it.
+3. Judge the act by itself.
+4. Judge the rule: which rule about promises would turn out best?
+5. Ask whether somebody has least, and whether that changes your answer.
+6. Pick one objection and let the view answer it.
+
+If you are stuck, ask of each reason: would it still stand if the results were the same either way? If it would, it is not a consequentialist reason.
 
 ## Common Misconceptions
-Not all consequentialists think only outcomes matter; many allow agent-relative projects, side constraints, or procedural fairness. Also, calculating consequences is difficult in practice, but that limitation on application doesn't refute the framework itself.
+- “Consequentialism means that the end justifies the means, so do what you like.” Everybody’s good counts, and lost trust counts too.
+- “Consequentialists have no rules.” Many say that you should follow the rules that turn out best.
+- “It is about what is good for me.” Most forms count all people alike.
+- “Results are hard to know, so the view is refuted.” It is a real difficulty, and other views must guess as well.
 
 ## Questions
 
 ```yaml
-- question: "Peter Singer argues that if you can prevent something very bad from happening without sacrificing anything of comparable moral importance, you are morally required to do so. This argument relies on which core feature of consequentialism?"
+- question: "Two plans do equally much good. One helps people who have plenty, the other helps people who have little. Who says that the second is better for that reason?"
   type: multiple-choice
   options:
-    - "The demandingness objection, which limits how much agents must sacrifice"
-    - "The impartiality requirement that gives all affected parties equal moral weight"
-    - "The distinction between duties and supererogatory acts"
-    - "An objective list theory of value that ranks basic needs above preferences"
-  answer: 1
-  explanation: "Singer's argument works precisely by applying consequentialism's impartiality requirement: your marginal utility from spending on luxuries is less than a stranger's gain from food or medicine, and equal weighting of all affected parties makes helping strangers morally required rather than optional. The demandingness objection (option A) is the criticism of this conclusion, not its foundation — it's what opponents say in response."
+    - "a thinker who holds the priority view"
+    - "a thinker who counts all gains as alike"
+    - "a thinker who looks at nothing but rights"
+    - "a thinker who asks only what was meant"
+  answer: 0
+  explanation: "The priority view gives extra weight to those who are worse off. If all gains count alike, the plans are tied. The other two do not start from results."
 
-- question: "Someone says 'the ends justify the means, so of course break the promise — that's just consequentialism.' What is most incomplete about this response?"
+- question: "“The end justifies the means, so break the promise. That is just consequentialism.” What does the speaker forget?"
   type: multiple-choice
   options:
-    - "Consequentialism treats promise-keeping as an intrinsic duty that cannot be overridden"
-    - "A full consequentialist calculation must include systemic effects — erosion of trust and the value of promise-keeping as a social practice"
-    - "Consequentialism is a metaethical theory, not a normative one"
-    - "Intentions matter equally to consequences under consequentialism"
-  answer: 1
-  explanation: "The 'ends justify the means' framing treats consequences too narrowly. A rigorous consequentialist calculation must include second-order effects: the erosion of trust, the devaluing of commitments as social institutions, and the precedent set. Option A is wrong — consequentialism doesn't treat promise-keeping as an intrinsic duty; that's a deontological claim. The point is that calculating consequences is harder than it first appears."
+    - "that a promise binds whatever comes of it"
+    - "that results do not count at all"
+    - "that only motives make acts right"
+    - "that lost trust is a result too"
+  answer: 3
+  explanation: "A careful consequentialist also counts what happens to trust. The other three answers leave consequentialism behind."
 
-- question: "Consequentialism's impartiality requirement implies that special obligations to family and friends may sometimes be morally impermissible if those resources could produce more good for strangers."
+- question: "If everybody's good counts the same, a gift to a friend may have to compete with help for a stranger."
   type: true-false
   answer: true
-  explanation: "True. This is precisely the 'demandingness objection' — if you must maximize overall good impartially, there is no privileged moral space for personal relationships. Most consequentialists either accept this demanding conclusion, argue for indirect versions (rule consequentialism) that preserve room for special relationships, or acknowledge it as a genuine tension the framework must address."
+  explanation: "That follows from equal counting. Critics find it too demanding. Some consequentialists answer that a world with friendships is a better one."
 
-- question: "The objections to consequentialism — demandingness, rights violations, integrity — show that the framework is fundamentally flawed and should be rejected."
+- question: "Rule consequentialists ask which rule would turn out best if people followed it."
   type: true-false
-  answer: false
-  explanation: "False. Objections reveal genuine tensions that any consequentialist theory must address, but they don't refute the framework. Every ethical theory faces counterintuitive cases. Understanding where a framework succeeds and strains is itself the most important lesson — the disagreements between frameworks track genuine tensions in moral life. 'Biting the bullet' on demanding implications may be the honest position."
+  answer: true
+  explanation: "Act consequentialists look at the single act instead. Both judge by results."
 
-- question: "What is the 'demandingness objection' to consequentialism, and why does it pose a genuine challenge rather than a simple refutation?"
+- question: "What does the objection “it asks too much” say, and how could a consequentialist answer?"
   type: short-answer
-  answer: "The objection holds that impartially maximizing good leaves no moral space for personal projects, special relationships, or limits on self-sacrifice — whenever your resources could produce more good elsewhere, impartial accounting requires you to give them up. It's a genuine challenge because it conflicts with something morally real: the significance of personal commitments and the intuition that morality has limits."
-  explanation: "Bernard Williams argued this alienates agents from their own integrity — consequentialism requires you to always calculate rather than act from character. Consequentialists respond variously: accepting the demanding conclusion, moving to rule consequentialism, or arguing that agent-relative values are themselves part of good outcomes. None of these responses fully dissolves the tension, which is why the objection is philosophically serious rather than easily dismissed."
+  answer: "The view seems to forbid rest, hobbies and gifts to friends whenever others could gain more. An answer: rested people with friends do more good over the years, or: yes, morality does ask a lot."
+  explanation: "Both the objection and the answers are taken seriously by philosophers. Naming both is what counts here."
 ```
 
 ## Explainer
 
-You've distinguished normative from metaethical questions: normative ethics asks what we ought to do, while metaethics asks about the nature and status of moral claims. **Consequentialism** is a normative theory — a systematic answer to "what makes an action right or wrong?" Its answer is simple in structure: an action is right if and only if it produces the best available outcomes. Everything else — intentions, rules, duties, character — matters only instrumentally, as means to producing good consequences. This distinguishes consequentialism sharply from **deontological** theories, which hold that some actions (lying, killing innocents) are intrinsically wrong regardless of outcomes, and from **virtue ethics**, which centers the character of the agent rather than the consequences of individual acts.
+Lin has promised to set up chairs for a feast. Now a cousin she rarely sees is in town for one hour. May she break the promise?
 
-The most influential consequentialist theory is **utilitarianism**, developed by Jeremy Bentham and refined by John Stuart Mill: the right action maximizes the sum total of well-being (utility) across all affected parties. Notice what this framework demands: you must consider *all* affected parties equally, without special weight given to yourself, your friends, or your society. This **impartiality requirement** is one of consequentialism's most demanding and controversial features. It implies, for instance, that giving money to a stranger in desperate need may be morally required rather than merely praiseworthy — if that money produces more good for the stranger than for you, then impartial accounting says you ought to give it. Peter Singer's influential arguments for effective altruism apply exactly this logic.
+One family of thinkers says: look at what comes of it. This is **consequentialism**, the view that in the end only results make an act right or wrong.
 
-The framework also requires a **theory of value** — an account of what good outcomes consist of. Different consequentialists disagree here. Hedonistic utilitarians say good outcomes are states of pleasure or happiness. Preference utilitarians say good outcomes are states where preferences are satisfied. **Objective list theorists** say some things (knowledge, friendship, achievement) are good independently of whether people prefer them or experience pleasure from them. The choice of value theory matters enormously: hedonism implies that a "happiness machine" that produces constant pleasure would constitute the best possible life; preference utilitarianism suggests that satisfying preferences — even harmful ones — is good; objective list theories resist both conclusions.
+The idea is old. The followers of Mozi in China argued this way more than two thousand years ago. In England, Jeremy Bentham and John Stuart Mill made one form famous. It is called **utilitarianism**: everybody’s well-being counts, and counts the same.
 
-Consequentialism faces persistent structural objections that reveal genuine tensions in the framework. The **demandingness objection** holds that maximizing impartially leaves no room for special obligations to family, no permissible personal projects, and perpetual demands on your resources. The **integrity objection** (Bernard Williams) argues that consequentialism alienates agents from their own commitments by requiring them to always calculate rather than act from character. And the **rights objection** holds that pure outcome-maximization can justify horrifying acts — torturing one innocent person to prevent harm to many — in a way that seems clearly wrong regardless of the numbers. These objections don't refute consequentialism — they expose what any consequentialist theory must either accommodate or bite the bullet on. Understanding where the framework succeeds and strains is itself the most important lesson: no theory handles all cases cleanly, and the disagreements between frameworks track genuine tensions in moral life.
+Try it on Lin, step by step.
+
+1. **The act.** What comes of it this once? A glad cousin, an hour of extra work for the others, and people who trust Lin a bit less. An **act consequentialist** weighs exactly this.
+2. **The rule.** What if everybody broke promises when something nicer came up? Nobody could plan a feast. A **rule consequentialist** asks which rule turns out best, and keeps to it.
+3. **Who has least?** Perhaps one of the helpers is worn out already. The **priority view** gives the harm to that person extra weight, because it counts the worse off for more.
+
+So one family can give different answers. What its members share is this: in the end, only results count.
+
+Critics raise at least three **objections**, which are reasons against a view.
+
+- It asks too much. There is always somebody who needs your free hour more.
+- Nobody can know all the results.
+- It could wrong one person for the good of many. Blame Tom, though he did nothing, and the class is calm.
+
+Consequentialists answer. Rested people do more good. We all have to work with good guesses. And a class in which innocent people are blamed is not a good result.
+
+Whether these answers are enough is still argued.
 
 

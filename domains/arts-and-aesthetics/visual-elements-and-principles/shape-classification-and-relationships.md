@@ -20,60 +20,78 @@ status: validated
 # Shape: Classification and Relationships
 
 ## Core Idea
-Shapes are two-dimensional forms defined by boundaries and fall into broad categories: geometric shapes (circles, squares, triangles) communicate order and precision, while organic shapes communicate natural growth and fluidity. Shapes interact through overlap, clustering, proximity, and negative space—these spatial relationships affect visual balance and meaning. How shapes relate to each other and to the space around them is as important as the shapes themselves.
+A shape is flat and has a boundary. Geometric shapes follow a rule that you can say in a sentence, and organic shapes do not. Two shapes can lie apart, touch, overlap or lie one inside the other. From two that overlap, you can make new ones: join them, cut one out, or keep only the shared part. No shape means the same everywhere.
 
 ## How It's Best Learned
-Draw and collect examples of geometric and organic shapes. Create compositions using only geometric shapes, then only organic shapes, then combinations to understand how shape categories affect feeling and meaning.
+1. Trace a mug twice so that the two circles lie apart. Do it again so that they touch, and again so that they overlap. Then draw a small circle inside a big one.
+2. Take the overlapping pair. Shade everything, which joins them. Shade one without the other, which cuts it out. Then shade only the shared part.
+3. Say the rule of each geometric shape you meet. What must be true of every side, corner or point?
+4. Look for one shape on three signs, and write what it means on each.
+
+If you are stuck, ask of any pair: is there a spot that belongs to both? If there is none, they are apart. If they share a point or an edge, they touch. If they share an area, they overlap, or one is inside the other.
 
 ## Common Misconceptions
-- Assuming shapes have universal symbolic meanings—a triangle might mean 'stability' in one context and 'danger' in another.
-- Ignoring the negative space around shapes—the space between and around shapes is as important as the filled shapes themselves.
+- “Things made by people are geometric, and things in nature are organic.” A honeycomb cell is geometric and a wavy pool is not. The outline decides.
+- “A square is not a rectangle.” It has four square corners, so it is one, with equal sides besides.
+- “A triangle means stability.” On a road sign it warns, and on a player it starts the music.
+- “Touching is a little overlapping.” Shapes that touch share an edge or a point, but no area.
 
 ## Questions
 
 ```yaml
-- question: "A graphic designer is creating a logo for a wilderness conservation organization and wants the design to feel natural and alive. Which shape strategy best leverages the visual associations of shape categories?"
+- question: "Which of these outlines is geometric, if you look only at the outline?"
   type: multiple-choice
   options:
-    - "Use only geometric shapes to communicate precision and attention to scientific detail"
-    - "Use organic shapes predominantly, since they visually associate with natural growth and living forms"
-    - "Use a triangle as the central shape because triangles universally represent growth in nature"
-    - "Alternate geometric and organic shapes in strict sequence to achieve visual balance"
-  answer: 1
-  explanation: "Organic shapes — irregular, curved, free-flowing forms — carry visual associations with natural growth, living things, and fluidity, making them well-suited for a conservation organization's identity. Geometric shapes, by contrast, feel constructed, human-made, and orderly. The claim that triangles 'universally represent growth' illustrates the common misconception that shapes have fixed symbolic meanings — context determines meaning, and a triangle might equally suggest danger, hierarchy, or stability depending on composition and setting."
+    - "A pool with a freely curved edge"
+    - "A puddle after a rainy night"
+    - "A torn scrap of printed paper"
+    - "A six-sided cell made by bees"
+  answer: 3
+  explanation: "A rule fits the cell: six sides, very nearly equal; it does not matter who made it."
 
-- question: "An art student evaluates a still life composition by squinting until the scene flattens into interlocking areas of light and dark. What is the student primarily analyzing?"
+- question: "Two disks overlap. You keep only the area that belongs to both. What do you get?"
   type: multiple-choice
   options:
-    - "The color temperature relationships between warm and cool areas"
-    - "The texture variety across different objects in the scene"
-    - "The negative shapes — the spaces between and around objects that form their own visual shapes"
-    - "The linear perspective recession toward a vanishing point"
-  answer: 2
-  explanation: "Squinting at a composition flattens values and suppresses detail, revealing the underlying pattern of positive shapes (objects) and negative shapes (the spaces between and around them). A skilled artist evaluates both: if the negative shapes are interesting and varied, the positive shapes almost always work compositionally as well. This technique reveals shape relationships that are harder to see when looking at the scene in full detail, and is a foundational habit of visual analysis."
+    - "A lens with two points"
+    - "A crescent with two tips"
+    - "A ring around a hole"
+    - "A peanut with a waist"
+  answer: 0
+  explanation: "The shared area is bounded by two arcs; a crescent is one disk without the other, and joining gives the peanut."
 
-- question: "A triangle universally communicates stability in visual compositions because of its geometric properties."
+- question: "If two shapes touch, they must share a whole edge."
   type: true-false
   answer: false
-  explanation: "No shape has a universal, fixed symbolic meaning independent of context. A triangle pointing upward can suggest stability (a solid base supporting a peak), but an inverted triangle suggests precariousness. A triangle in a warning sign communicates danger. A triangle formed by three figures in a Renaissance painting communicates harmony. The same geometric form acquires different meanings based on orientation, surrounding shapes, cultural associations, and compositional use. Contextual meaning always overrides any assumed inherent symbolism."
+  explanation: "Two circles touch in a single point; two tiles share an edge; what touching shapes never share is an area."
 
-- question: "The negative spaces between and around shapes in a composition are as important to visual design as the shapes themselves."
+- question: "Every square is a rectangle."
   type: true-false
   answer: true
-  explanation: "Negative space — the empty or background areas defined by the edges of positive shapes — actively participates in composition rather than serving as passive filler. When negative shapes are varied in size and interesting in contour, the composition tends to feel well-organized and dynamic. When negative shapes are monotonously similar or awkward, the positive shapes often look uncomfortable regardless of their individual quality. Skilled designers evaluate negative shapes as deliberately as positive ones, treating the entire picture plane as a system of interlocking shapes."
+  explanation: "A rectangle needs four sides and four square corners; the square has them, and equal sides as well."
 
-- question: "Why do skilled visual artists evaluate negative shapes as well as positive shapes when composing an image?"
+- question: "A classmate writes: “A triangle means danger.” Give one place where this is so and one where it is not. Then write the sentence so that it is true."
   type: short-answer
-  answer: "Because negative shapes — the spaces between and around objects — actively participate in the visual structure of a composition. If negative shapes are varied, interesting, and well-proportioned, the positive shapes nearly always work compositionally. If negative shapes are uniform or awkward, the composition will feel unbalanced regardless of how well-drawn the positive shapes are. The entire picture plane is a system of interlocking positive and negative shapes, all of which must be organized intentionally."
-  explanation: "The habit of reading negative space is one of the most fundamental shifts in visual thinking that art training produces. Beginners typically see only the objects (positive shapes) and treat the background as absence. Skilled artists see the picture plane as a mosaic of interlocking shapes that must all be considered. This is why squinting at a composition — which flattens it into a pattern of light and dark areas — is a standard diagnostic technique for assessing overall compositional structure."
+  answer: "Danger: a warning sign on a road; not: the play button, a slice of pizza, a roof; true version: on many road signs a triangle is a warning."
+  explanation: "A shape gets its meaning from its use and from what people have agreed on."
 ```
 
 ## Explainer
 
-From your study of the seven visual elements, you know that shape is one of the fundamental building blocks of any composition. Here we go deeper into how shapes are classified and how their relationships create visual meaning. The core distinction is between **geometric shapes** — circles, rectangles, triangles, and other mathematically regular forms — and **organic shapes** — irregular, curved, and free-flowing forms that suggest natural growth, bodies, leaves, and clouds.
+Some shapes follow a rule that you can say. In a circle, all points of the outline are equally far from the center. A square has four equal sides and four square corners. These are **geometric** shapes. A puddle follows no simple rule, so its shape is **organic**.
 
-This distinction matters because each category carries an inherent visual association. Geometric shapes feel constructed, orderly, and human-made. Think of the rectangle of a building, the circle of a clock, the triangle of a road sign. These shapes communicate precision and stability. Organic shapes feel alive, unpredictable, and natural. Think of the silhouette of a tree canopy, the contour of a shoreline, or the outline of a hand. A composition dominated by geometric shapes has a formal, structured feeling; one dominated by organic shapes feels loose, natural, and dynamic. Most effective compositions use both — the tension and contrast between geometric and organic shapes creates visual interest that neither category achieves alone.
+The maker does not matter. Bees build honeycomb cells that are very nearly geometric. A person can design a wavy pool that is organic. Many outlines lie somewhere in between.
 
-Beyond classification, the real power lies in how shapes **relate to each other**. When shapes overlap, they create depth — the shape in front reads as closer. When shapes cluster together with small gaps, they form visual groups that the eye reads as a single unit (this is the Gestalt principle of proximity at work). When shapes are isolated with large gaps between them, they feel disconnected. The spaces *between* shapes — the **negative shapes** — are just as important as the shapes themselves. A skilled artist evaluates both: if the negative shapes are interesting and varied, the positive shapes almost always work too. Try squinting at a composition until you can see only flat, interlocking shapes of light and dark — this flattened view reveals the shape relationships that underpin the image's structure.
+Classes can sit inside other classes. Every square is a rectangle, and every rectangle is a shape with four sides.
 
-Shape relationships also establish **visual hierarchy**. A large shape surrounded by small shapes draws attention through scale contrast. A single organic shape among geometric shapes draws attention through category contrast. A dark shape against light shapes draws attention through value contrast. These are all tools for directing the viewer's eye, and they work at every scale — from the overall layout of a poster to the arrangement of objects in a still life. The habit of thinking in terms of shapes and their relationships, rather than in terms of named objects, is one of the most fundamental shifts in visual thinking.
+**Two shapes can meet in different ways.** They can lie apart, touch, or overlap, and one can lie inside the other. To decide, ask: is there a spot that belongs to both?
+
+**A worked example.** Take two disks, each 4 inches wide. Each one reaches 2 inches from its center, so together they reach 4 inches.
+
+1. Put the centers 5 inches apart. There is a gap of 1 inch.
+2. Put them 4 inches apart. The disks touch in one point.
+3. Put them 3 inches apart. They overlap.
+4. Put them on the same center. One covers the other exactly.
+
+**New shapes from two.** Take the overlapping pair from step 3. Join both areas, and you get one shape. This is called a **union**. Cut one disk out of the other, and a crescent is left. This is **subtraction**. Keep only the shared part, and you get a lens with two points. This is the **intersection**. Many logos and signs are built like this.
+
+**Meaning** depends on where a shape is used. A triangle on a road sign warns you. A triangle on a music player starts the song. So first say where you see the shape, and then say what it means there.

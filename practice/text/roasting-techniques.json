@@ -29,6 +29,10 @@
   "believes-the-saying": {
    "means": "You hear everywhere that searing seals the juice in.",
    "next": "Think of the hiss in the pan. That is juice leaving."
+  },
+  "rests-what-is-done": {
+   "means": "You may know the 3-minute rest from whole cuts of beef, pork or lamb. This food is done at its number.",
+   "next": "Compare with the list of numbers."
   }
  },
  "tasks": {

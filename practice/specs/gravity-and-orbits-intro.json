@@ -67,6 +67,11 @@
    "looks": "chooses an answer that does not follow from the text",
    "suggests": "may have read too fast",
    "next": "read the text again and point to the words that decide"
+  },
+  "overlooks-what-changes": {
+   "looks": "says the pull stays the same though it gets weaker",
+   "suggests": "may have missed that the distance grows or that mass is lost",
+   "next": "ask what changes: the distance, a mass or neither"
   }
  },
  "tasks": [
@@ -165,7 +170,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w9"
      },
@@ -174,7 +179,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w10"
      },
@@ -183,7 +188,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w11"
      },
@@ -192,7 +197,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w12"
      },
@@ -201,7 +206,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w13"
      },
@@ -210,7 +215,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w14"
      },
@@ -219,7 +224,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w15"
      },
@@ -228,7 +233,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w16"
      },
@@ -327,7 +332,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w27"
      },
@@ -336,7 +341,7 @@
       "g": "w",
       "e": {
        "s": "mixes-up-stronger-and-weaker",
-       "n": "thinks-no-gravity-in-space"
+       "n": "overlooks-what-changes"
       },
       "w": "w28"
      },

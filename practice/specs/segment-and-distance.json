@@ -1,0 +1,566 @@
+{
+ "topic": "segment-and-distance",
+ "learner": "self",
+ "understand": {
+  "line": "on a number line the distance is |a − b|; it is never negative",
+  "add": "if B lies between A and C, then AB + BC = AC; if the three are not on one line, the way over B is longer",
+  "between": "between does not mean in the middle",
+  "plane": "across the plane the steps right and up are the short sides of a right triangle; the distance is the longest side"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "finds the distance between two points of a number line"
+  },
+  "plane": {
+   "claim": "produce",
+   "does": "finds the distance between two points given by coordinates"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "adds parts of a segment, sets up equations, tests betweenness, finds slips"
+  },
+  "paper": {
+   "claim": "explain",
+   "does": "compares measuring and working out, and shows why the way over a third point is not shorter"
+  }
+ },
+ "errors": {
+  "takes-between-for-the-middle": {
+   "looks": "puts B in the middle",
+   "suggests": "between only means somewhere on the segment",
+   "next": "nothing says that both parts are equal"
+  },
+  "adds-where-it-should-subtract": {
+   "looks": "adds the whole and a part",
+   "suggests": "the part lies inside the whole",
+   "next": "draw the segment and write the lengths on it"
+  },
+  "gives-x-and-not-the-length": {
+   "looks": "stops at the value of x",
+   "suggests": "a length was asked",
+   "next": "put x back in"
+  },
+  "forgets-to-square": {
+   "looks": "adds the steps and takes the root, or adds them only",
+   "suggests": "the squares belong inside",
+   "next": "right triangle: square, add, root"
+  },
+  "roots-each-part": {
+   "looks": "takes the root of each square alone",
+   "suggests": "then only the steps are left",
+   "next": "add first, take the root at the end"
+  },
+  "forgets-the-line": {
+   "looks": "uses AB + BC = AC for points that are not on one line",
+   "suggests": "the rule needs B on the segment",
+   "next": "draw the three points"
+  },
+  "takes-the-coordinate-for-the-length": {
+   "looks": "takes a place for a length",
+   "suggests": "a point at 7 is 7 from zero, not from A",
+   "next": "how many steps from A?"
+  },
+  "goes-by-the-order-of-the-letters": {
+   "looks": "takes the middle letter for the middle point",
+   "suggests": "letters are only names",
+   "next": "mark all three on a line"
+  },
+  "thinks-zero-is-no-distance": {
+   "looks": "says there is none",
+   "suggests": "zero steps is a distance too",
+   "next": "|a − a| = ?"
+  },
+  "thinks-negative-is-less-long": {
+   "looks": "takes a segment left of zero for shorter",
+   "suggests": "a length counts steps, wherever they are",
+   "next": "count the steps"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by where the segments lie",
+   "suggests": "only the length was compared",
+   "next": "put a strip of paper along each"
+  },
+  "loses-the-minus": {
+   "looks": "overlooks that one difference is negative",
+   "suggests": "1 − 7 is −6, 7 − 1 is 6",
+   "next": "what becomes of the sign when you square?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "along-the-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signedLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "apart"
+    ]
+   }
+  },
+  {
+   "id": "across-the-plane",
+   "can": "plane",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "segment",
+   "items": 8,
+   "params": {
+    "forms": [
+     "distance"
+    ]
+   }
+  },
+  {
+   "id": "parts-of-a-segment",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "seg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "B lies between A and C on a line. AB = 4 and AC = 11.",
+      "a": "7",
+      "no": {
+       "15": "adds-where-it-should-subtract",
+       "5.5": "takes-between-for-the-middle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "B lies between A and C on a line. AB = 6 and BC = 9.",
+      "a": "15",
+      "no": {
+       "3": "subtracts-the-sizes",
+       "12": "takes-between-for-the-middle"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "B lies between A and C. AB = x + 2, BC = 2x and AC = 17.",
+      "a": "10",
+      "no": {
+       "5": "gives-x-and-not-the-length",
+       "8.5": "takes-between-for-the-middle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "B lies between A and C. AB = 3x, BC = x + 4 and AC = 24.",
+      "a": "15",
+      "no": {
+       "5": "gives-x-and-not-the-length",
+       "12": "takes-between-for-the-middle"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A is at −4 and B is at 9 on a number line.",
+      "a": "13",
+      "no": {
+       "5": "subtracts-the-sizes",
+       "9": "takes-the-coordinate-for-the-length"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A is at −11 and B is at −3 on a number line.",
+      "a": "8",
+      "no": {
+       "14": "adds-the-sizes",
+       "−8": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A is at 3. The segment AB is 8 long.",
+      "a": "at 11 or −5",
+      "no": {
+       "only at 11": "finds-one-side-only",
+       "at 8 or −8": "takes-the-coordinate-for-the-length"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A is at 2, B at 10 and C at 5 on a number line.",
+      "a": "C",
+      "no": {
+       "B": "goes-by-the-order-of-the-letters",
+       "A": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "AB = 5, BC = 8 and AC = 13.",
+      "a": "B lies on the segment AC.",
+      "no": {
+       "B lies in the middle of AC.": "takes-between-for-the-middle",
+       "B lies beside the line AC.": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "AB = 5, BC = 8 and AC = 11.",
+      "a": "The points do not lie on one line.",
+      "no": {
+       "B lies on the segment AC.": "forgets-the-line",
+       "A lies on the segment BC.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On a number line AB = 5, BC = 12 and AC = 7.",
+      "a": "A",
+      "no": {
+       "B": "goes-by-the-order-of-the-letters",
+       "C": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "From (1, 2) to (4, 6)",
+      "a": "5",
+      "no": {
+       "7": "walks-along-the-grid",
+       "25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "From (−2, 1) to (4, 9)",
+      "a": "10",
+      "no": {
+       "14": "walks-along-the-grid",
+       "8": "takes-one-direction-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "From (−3, −4) to (0, 0)",
+      "a": "5",
+      "no": {
+       "−7": "thinks-distance-can-be-negative",
+       "1": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "From (2, −5) to (2, 6)",
+      "a": "11",
+      "no": {
+       "1": "subtracts-the-sizes",
+       "121": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "From (0, 0) to (2, 3)",
+      "a": "3 and 4",
+      "no": {
+       "4 and 5": "walks-along-the-grid",
+       "13 and 14": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: across 5, up 12\nLine 2: √(5² + 12²)\nLine 3: = 5 + 12\nLine 4: = 17",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "From (1, 1) to (7, 9)\nLine 1: across 7 + 1 = 8, up 9 + 1 = 10\nLine 2: √(64 + 100)",
+      "a": "The coordinates were added, not subtracted.",
+      "no": {
+       "The squares were left out.": "forgets-to-square",
+       "The root was taken too early.": "roots-each-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Someone works out x₁ − x₂ and someone else x₂ − x₁ for the same two points.",
+      "a": "A number and its opposite have equal squares.",
+      "no": {
+       "They do not; only one order is right.": "thinks-distance-can-be-negative",
+       "The two differences are equal.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "0",
+      "no": {
+       "1": "counts-the-marks",
+       "It has no distance.": "thinks-zero-is-no-distance"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three towns A, B and C. From A to B it is 30 miles, from B to C 20 miles, all in straight lines.",
+      "a": "from 10 to 50 miles",
+      "no": {
+       "only 50 miles": "forgets-the-line",
+       "only 10 or 50 miles": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Exits on a straight road stand at miles 12, 31 and 58.",
+      "a": "46 miles",
+      "no": {
+       "101 miles": "adds-where-it-should-subtract",
+       "58 miles": "takes-the-coordinate-for-the-length"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A shelf is 36 inches long. Books fill 14 inches from the left and 9 inches from the right.",
+      "a": "13 inches",
+      "no": {
+       "23 inches": "stops-one-step-early",
+       "22 inches": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "P, Q, R and S lie on a line in this order. PQ = 3, QR = 4 and PS = 12.",
+      "a": "5",
+      "no": {
+       "19": "adds-where-it-should-subtract",
+       "8": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two segments: from −8 to −1, and from 3 to 10.",
+      "a": "Both are equally long.",
+      "no": {
+       "the one from 3 to 10": "thinks-negative-is-less-long",
+       "the one from −8 to −1": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "AB and CD have the same length, 6.",
+      "a": "You can lay one exactly on the other.",
+      "no": {
+       "They have the same end points.": "may-be-guessing",
+       "They lie side by side.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "(−4, 3)",
+      "no": {
+       "(5, 5)": "takes-one-direction-only",
+       "(2, 3)": "walks-along-the-grid"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On a number line A is at −6 and B is at 10. C lies on the segment AB, 4 steps from A.",
+      "a": "at −2",
+      "no": {
+       "at −10": "goes-the-wrong-way",
+       "at 4": "takes-the-coordinate-for-the-length"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The straight distance from A to B is 5. B lies 3 steps to the right of A and some steps up.",
+      "a": "4",
+      "no": {
+       "2": "forgets-to-square",
+       "8": "adds-where-it-should-subtract"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Lia: if AB = BC, then B is the middle of the segment AC.",
+      "a": "A(0, 0), B(3, 4), C(6, 0)",
+      "no": {
+       "A(0, 0), B(3, 0), C(6, 0)": "does-not-test-the-claim",
+       "A(0, 0), B(2, 0), C(6, 0)": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-and-reckon",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(0, 0)",
+      "c": "(8, 6)",
+      "b": "(4, 3)",
+      "d": "8 across, 6 up, distance 10",
+      "s": "5 + 5 = 10",
+      "v": "yes: the sum is equal to AC; here B happens to be the middle"
+     },
+     {
+      "a": "(−6, −4)",
+      "c": "(6, 5)",
+      "b": "(2, 2)",
+      "d": "12 across, 9 up, distance 15",
+      "s": "10 + 5 = 15",
+      "v": "yes, but B is not the middle"
+     },
+     {
+      "a": "(−3, −8)",
+      "c": "(2, 4)",
+      "b": "(2, −8)",
+      "d": "5 across, 12 up, distance 13",
+      "s": "5 + 12 = 17",
+      "v": "no: the sum is larger than AC"
+     },
+     {
+      "a": "(−6, 0)",
+      "c": "(9, 8)",
+      "b": "(0, 8)",
+      "d": "15 across, 8 up, distance 17",
+      "s": "10 + 9 = 19",
+      "v": "no: the sum is larger than AC"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a strip of paper, a ruler if you like",
+   "setup": "draw axes with one box as one step; mark A{a} and C{c}",
+   "ask": "how many steps across and up is it from A to C? work out the distance ({d}) | mark box lengths on the strip and measure along AC: does it fit? | put B{b} on the sheet; work out AB and BC and add ({s}) | is B on the segment AC? how can you tell from the numbers alone? ({v}) | now move B to a corner of the grid that is clearly beside the line; is AB + BC larger or smaller than AC? try two places | say in one sentence when AB + BC = AC holds, and why no way over B can be shorter",
+   "watch": [
+    {
+     "see": "the strip has boxes counted along the slant",
+     "means": "a slant through a box is longer than its side",
+     "next": "mark the side of a box on the strip and use that"
+    },
+    {
+     "see": "your distance is larger than across and up together",
+     "means": "something was squared and the root is missing",
+     "next": "the straight way is never longer than the way along the grid"
+    },
+    {
+     "see": "“B is between because it lies in the middle of the sheet”",
+     "means": "between has a stricter meaning here",
+     "next": "add the two parts and compare"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "distances that keep a root": "topic midpoint-formula and the topics on roots; one item with an estimate here",
+  "finding a part of a segment from fresh numbers or with x": "no form; the list has it"
+ },
+ "sources": [
+  "https://accessdl.state.al.us/AventaCourses/access_courses/geometry_ua_v22/02_unit/02-02/02-02_learn_text.htm"
+ ],
+ "lines": {
+  "seg.i1": "How long is BC?",
+  "seg.i1.why": "AB + BC = AC, so BC = 11 − 4.",
+  "seg.i2": "How long is AC?",
+  "seg.i2.why": "Both parts together make the whole.",
+  "seg.i3": "How long is BC?",
+  "seg.i3.why": "x + 2 + 2x = 17, so x = 5 and BC = 2 × 5.",
+  "seg.i4": "How long is AB?",
+  "seg.i4.why": "4x + 4 = 24, so x = 5 and AB = 3 × 5.",
+  "seg.i5": "How long is AB?",
+  "seg.i5.why": "4 steps to zero and 9 beyond.",
+  "seg.i6": "How long is AB?",
+  "seg.i6.why": "|−11 − (−3)| = 8.",
+  "seg.i7": "Where can B be?",
+  "seg.i7.why": "8 steps to the right or 8 steps to the left of 3.",
+  "seg.i8": "Which point lies between the other two?",
+  "seg.i8.why": "5 lies between 2 and 10. The order of the letters does not count.",
+  "seg.i9": "What follows?",
+  "seg.i9.why": "The way over B is just as long as the direct way, so there is no detour.",
+  "seg.i10": "What follows?",
+  "seg.i10.why": "No two of the lengths add up to the third.",
+  "seg.i11": "Which point is between the others?",
+  "seg.i11.why": "5 + 7 = 12, so BA + AC = BC.",
+  "seg.i12": "How far is it in a straight line?",
+  "seg.i12.why": "3 across and 4 up: 9 + 16 = 25, and the root is 5.",
+  "seg.i13": "How far is it in a straight line?",
+  "seg.i13.why": "6 across and 8 up: 36 + 64 = 100.",
+  "seg.i14": "How far is it in a straight line?",
+  "seg.i14.why": "3 across and 4 up.",
+  "seg.i15": "How far is it in a straight line?",
+  "seg.i15.why": "The first numbers are equal, so only up counts: 5 + 6.",
+  "seg.i16": "Between which whole numbers is the distance?",
+  "seg.i16.why": "4 + 9 = 13, and the root of 13 lies between 3 and 4.",
+  "seg.i17": "Where is the first mistake?",
+  "seg.i17.why": "Add first: 25 + 144 = 169, and the root is 13.",
+  "seg.i18": "What went wrong?",
+  "seg.i18.why": "Across is 7 − 1 = 6, up is 9 − 1 = 8: the distance is 10.",
+  "seg.i19": "Why do both get the same distance?",
+  "seg.i19.why": "The difference is squared, and its sign disappears.",
+  "seg.i20": "How far is a point from itself?",
+  "seg.i20.why": "|a − a| = 0. So a distance is zero or more, not always more than zero.",
+  "seg.i21": "What can the distance from A to C be?",
+  "seg.i21.why": "50 if B lies between them, 10 if C lies between A and B, and anything between when the towns make a triangle.",
+  "seg.i22": "How far is it from the first to the last?",
+  "seg.i22.why": "58 − 12 = 46, or 19 + 27 = 46.",
+  "seg.i23": "How long is the free part?",
+  "seg.i23.why": "36 − 14 − 9 = 13.",
+  "seg.i24": "How long is RS?",
+  "seg.i24.why": "12 − 3 − 4 = 5.",
+  "seg.i25": "Which one is longer?",
+  "seg.i25.why": "Both are 7 long.",
+  "seg.i26": "What do you know about the segments?",
+  "seg.i26.why": "They are called congruent. Where they lie does not matter.",
+  "seg.i27": "Which point is 5 away from (0, 0)?",
+  "seg.i27.why": "16 + 9 = 25, and the root is 5.",
+  "seg.i28": "Where is C?",
+  "seg.i28.why": "From A you go 4 steps toward B, and −6 + 4 = −2.",
+  "seg.i29": "How many steps up is it?",
+  "seg.i29.why": "The squares fit: 9 + 16 = 25, and the root of 16 is 4.",
+  "seg.i30": "Which points show that she is wrong?",
+  "seg.i30.why": "Here AB and BC are both 5, but B does not lie on the segment AC."
+ }
+}

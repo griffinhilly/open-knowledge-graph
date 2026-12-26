@@ -1,0 +1,935 @@
+{
+ "topic": "theme-identification-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a theme is what a story suggests about people or life; said as a full sentence that could be true outside the story too",
+  "nottopic": "one word such as “courage” is a topic; the theme says something about it",
+  "notevent": "an event has the people and things of this one story in it",
+  "notorder": "a theme is not an order to the reader; “be brave” is advice, “fear can shrink once it is said aloud” is a theme",
+  "proof": "you find it by what the story makes happen: what was chosen, what came of it, what changed; words of the text have to back it",
+  "many": "one story can carry several themes, and two readers can word one theme in two ways"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a topic, a theme and an event apart"
+  },
+  "bears": {
+   "claim": "explain",
+   "does": "picks the theme that the events of a short story back, and rejects one that they contradict or never touch"
+  },
+  "prove": {
+   "claim": "transfer",
+   "does": "mends a theme that is too short, too wide or not backed, and proves it with places in a text"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes one event twice so that it carries two different themes"
+  }
+ },
+ "errors": {
+  "topic-for-theme": {
+   "looks": "takes a topic for a theme",
+   "suggests": "may think that naming the subject is enough",
+   "next": "what does the story say about it? make a full sentence"
+  },
+  "event-for-theme": {
+   "looks": "takes an event of the story for its theme",
+   "suggests": "may be retelling",
+   "next": "could this sentence be true of people who are not in the story?"
+  },
+  "theme-for-event": {
+   "looks": "takes a general statement for an event",
+   "suggests": "a thing named in it may look like a scene",
+   "next": "who does it, and when? if nobody, it is no event"
+  },
+  "theme-for-topic": {
+   "looks": "takes a full statement for a topic",
+   "suggests": "may look only at the subject",
+   "next": "does the sentence claim something?"
+  },
+  "against-the-story": {
+   "looks": "chooses a theme that the outcome contradicts",
+   "suggests": "may go by a familiar saying",
+   "next": "what came of the choice in the end?"
+  },
+  "fine-but-not-shown": {
+   "looks": "chooses a wise sentence that this story never touches",
+   "suggests": "true in life is not the same as shown here",
+   "next": "which words of the story back it?"
+  }
+ },
+ "jobs": [
+  "counterexample and find-the-error: card a-theme-in-the-repair-shop",
+  "new use: the same card, last step (a film, a song)",
+  "reason: game which-theme-do-the-events-back"
+ ],
+ "left_out": {
+  "the lesson that a fable states": "the page on fables",
+  "what a thing in the story stands for": "the page on symbols",
+  "the same theme in several books": "the page on universal themes"
+ },
+ "sources": [
+  "https://www.edutopia.org/article/handy-strategy-teaching-theme",
+  "https://srlevine.people.stanford.edu/sites/g/files/sbiybj25166/files/media/file/journal_of_the_learning_sciences_2018_levine.pdf (summary only)"
+ ],
+ "lines": {
+  "kind": "what is this: a topic, a theme or an event?",
+  "kind.w1": "It names a kind of friendship and claims nothing about it.",
+  "kind.o": "a topic: it names a subject",
+  "kind.w2": "Which price? Nothing is claimed yet, so it is a subject.",
+  "kind.w3": "A subject with many possible stories; no claim is made.",
+  "kind.w4": "It tells you what a story is about, not what it says about it.",
+  "kind.w5": "It sounds deep, but it names a question and gives no answer.",
+  "kind.w6": "There is no claim here; leaving could turn out well or badly.",
+  "kind.w7": "“Power” hints at a claim, but no sentence says what words can do.",
+  "kind.w8": "Where does it end? The phrase leaves that open.",
+  "kind.w9": "It names hope, and does not say what hope does.",
+  "kind.w10": "A wish is named; what comes of it is not said.",
+  "kind.w11": "Subject and place, but no claim.",
+  "kind.w12": "The phrase points to a subject; it does not say how they do.",
+  "kind.w13": "A full claim about secrets, true or not, for more than one story.",
+  "kind.m": "a theme: it claims something about life",
+  "kind.w14": "It claims something about people in general.",
+  "kind.w15": "The fence is no scene here; the sentence claims something about shutting others out.",
+  "kind.w16": "It says something about a feeling that many people know.",
+  "kind.w17": "It speaks of all who win in this way, not of one winner.",
+  "kind.w18": "A claim about apologies, not about one of them.",
+  "kind.w19": "It claims what can happen to fear.",
+  "kind.w20": "“You” means anybody here.",
+  "kind.w21": "A claim that can be tested in many stories.",
+  "kind.w22": "It says something about power and people in general.",
+  "kind.w23": "A full claim about families.",
+  "kind.w24": "It is about storytellers in general, not about one of them.",
+  "kind.w25": "It sounds large, but it happens in one village.",
+  "kind.e": "an event: it happens in one story",
+  "kind.w26": "One person, one day: it happens.",
+  "kind.w27": "Forgiveness is a big subject, but this is one scene.",
+  "kind.w28": "One king finds it out; that is part of a plot.",
+  "kind.w29": "It tells that he understands, not what he understands.",
+  "kind.w30": "It may mean much, but the sentence tells what happens.",
+  "kind.w31": "It happens to her; a theme would say it of winners.",
+  "kind.w32": "One friendship, one boat.",
+  "kind.w33": "One person does something.",
+  "kind.w34": "Lying is the subject; this town does it once.",
+  "kind.w35": "It is a scene, even though it makes you think.",
+  "kind.w36": "One father, one moment.",
+  "bears.i1": "which theme do the events of this story back?",
+  "bears.i1.why": "Three weeks without sleep, for a crack that did not matter: the hiding was the burden.",
+  "bears.i2": "which theme do the events of this story back?",
+  "bears.i2.why": "He could be glad of the peace. Instead he does the absent neighbor’s half.",
+  "bears.i3": "which theme do the events of this story back?",
+  "bears.i3.why": "The lights go, but her fingers still know the piece.",
+  "bears.i4": "which theme do the events of this story back?",
+  "bears.i4.why": "The wall kept his water and cost him his baker.",
+  "bears.i5": "which theme do the events of this story back?",
+  "bears.i5.why": "After the first lie come the photo, the letter and the visit, and in May it takes all his evenings.",
+  "bears.i6": "which theme do the events of this story back?",
+  "bears.i6.why": "She helps him, and lets it look as if he were helping her.",
+  "bears.i7": "which theme do the events of this story back?",
+  "bears.i7.why": "The slow one does what a captain should: she makes sure that nobody is lost.",
+  "bears.i8": "which theme do the events of this story back?",
+  "bears.i8.why": "He meant it well, and it covered the names that she loved.",
+  "bears.i9": "which theme do the events of this story back?",
+  "bears.i9.why": "The bridge is good for the travelers, and Alder loses its baker and its school.",
+  "bears.i10": "which theme do the events of this story back?",
+  "bears.i10.why": "The language that she was laughed at for is the one that the woman needs.",
+  "bears.i11": "which theme do the events of this story back?",
+  "bears.i11.why": "Each has an equal part, and nobody has a boat.",
+  "bears.i12": "which theme do the events of this story back?",
+  "bears.i12.why": "The reason is gone, and he goes there all the same.",
+  "bears.i13": "which theme do the events of this story back?",
+  "bears.i13.why": "Both give, neither takes, and the bread is cold.",
+  "bears.i14": "which theme do the events of this story back?",
+  "bears.i14.why": "She has moved on, but the buyers want the old window.",
+  "bears.i15": "which theme do the events of this story back?",
+  "bears.i15.why": "Her word did not move them; her two lines did.",
+  "bears.i16": "which theme do the events of this story back?",
+  "bears.i16.why": "The servant’s smile may be the order or the truth; the prince cannot tell.",
+  "bears.i17": "which theme do the events of this story back?",
+  "bears.i17.why": "Another city, another trade, and the same watch at the window.",
+  "bears.i18": "which theme do the events of this story back?",
+  "bears.i18.why": "They waited for something great, and it was the windows.",
+  "bears.i19": "which theme do the events of this story back?",
+  "bears.i19.why": "They were busy arguing, and the man took the seat.",
+  "bears.i20": "which theme do the events of this story back?",
+  "bears.i20.why": "He eats the burned soup, and later he makes it like that for her.",
+  "bears.i21": "which theme do the events of this story back?",
+  "bears.i21.why": "The picture is the same; only the name behind it has changed.",
+  "bears.i22": "which theme do the events of this story back?",
+  "bears.i22.why": "They still climb together, and he never carries the bag again.",
+  "bears.i23": "which theme do the events of this story back?",
+  "bears.i23.why": "They have bought years, and they spend them on guard.",
+  "bears.i24": "which theme do the events of this story back?",
+  "bears.i24.why": "The ones who nod would have let her do it; Otto does not.",
+  "bears.i25": "which theme do the events of this story back?",
+  "bears.i25.why": "The statue still stands, but the name is gone.",
+  "bears.i26": "which theme do the events of this story back?",
+  "bears.i26.why": "He has the grade already, and still he needs to know.",
+  "bears.i27": "which theme do the events of this story back?",
+  "bears.i27.why": "The mirror hides the hole, so nobody mends the roof.",
+  "bears.i28": "which theme do the events of this story back?",
+  "bears.i28.why": "The money is there, but the walks with Ida have become worth more to him.",
+  "bears.i29": "which theme do the events of this story back?",
+  "bears.i29.why": "In the worst bed he hears what the innkeeper never heard.",
+  "bears.i30": "which theme do the events of this story back?",
+  "bears.i30.why": "There is no finished picture, but a yard full of people."
+ },
+ "tasks": [
+  {
+   "id": "topic-theme-or-event",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "o": "a topic: it names a subject",
+     "m": "a theme: it claims something about life",
+     "e": "an event: it happens in one story"
+    },
+    "items": [
+     {
+      "t": "friendship between old and young",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the price of keeping a secret",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "growing up in two languages",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "jealousy among brothers and sisters",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "what courage really is",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "leaving home for the first time",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the power of words",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "loyalty, and where it ends",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "hope in hard times",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the wish to belong",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "truth and lies in a small town",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "how people treat a newcomer",
+      "g": "o",
+      "e": {
+       "m": "topic-for-theme",
+       "e": "topic-for-theme"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A secret grows heavier the longer it is kept.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "People can miss a place and still be right to leave it.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A fence keeps out friends as well as thieves.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Being needed can feel like being loved.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Those who win alone celebrate alone.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "An apology costs less than the silence before it.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Fear can shrink once it is said aloud.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You can be lonely in a full room.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Help that is not asked for can hurt.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Power shows what a person was like before.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Families are made by care as much as by birth.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Whoever tells the story decides who the villain is.",
+      "g": "m",
+      "e": {
+       "o": "theme-for-topic",
+       "e": "theme-for-event"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Everyone in the village learns to trust the stranger.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Amina keeps the secret until the day of the wedding.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The brothers forgive each other at the harbor.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A king finds out that nobody has told him the truth.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "In the end Duc understands what courage is.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The last tree on the island is cut down.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "She wins the race and has nobody to tell.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "An old friendship breaks over a borrowed boat.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Priya leaves home and does not look back.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The whole town lies to protect one boy.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Two enemies share a tent and a pot of rice.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "For the first time his father says that he was wrong.",
+      "g": "e",
+      "e": {
+       "o": "event-for-theme",
+       "m": "event-for-theme"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-theme-do-the-events-back",
+   "can": "bears",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bears",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Kwame hides the crack in the borrowed drum. For three weeks he cannot sleep. When he shows it at last, the owner says, “That crack? It has been there for years.”",
+      "a": "Hiding a thing can weigh more than the thing itself.",
+      "no": {
+       "A secret does no harm if it is kept well.": "against-the-story",
+       "Music brings strangers together.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Every spring the two neighbors argue about the hedge. One spring the house next door is empty. Mr. Sato trims his side, then stands there, and trims the other side too.",
+      "a": "People can miss even those they quarrel with.",
+      "no": {
+       "A quarrel ends well once the other one goes away.": "against-the-story",
+       "Hard work is its own reward in the end.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lucia practices the hard piece until her fingers know it. On the evening itself the lights fail, and she plays on in the dark.",
+      "a": "What is truly learned stays when all else fails.",
+      "no": {
+       "Practice is wasted when luck turns against you.": "against-the-story",
+       "A good friend tells you the truth.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The richest man on the island builds a wall around his well. In the dry year the others move away. There is nobody left to bake his bread.",
+      "a": "Those who shut others out can lose what they need.",
+      "no": {
+       "Those who guard what they own are safe.": "against-the-story",
+       "It takes courage to say that you are sorry.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tomasz tells the class that his uncle is an astronaut. Then he needs a photo, a letter, a visit. By May he spends all his evenings on the uncle.",
+      "a": "One lie can ask for many more.",
+      "no": {
+       "A good lie makes life easier for the one who tells it.": "against-the-story",
+       "Everybody needs a hero to look up to.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Grandfather cannot read, and he has kept it from everyone. Mei finds out and says nothing. The next evening she asks him to “check” her reading, and she points at every word.",
+      "a": "Help can be given without shaming anyone.",
+      "no": {
+       "Those who need help should be told so plainly.": "against-the-story",
+       "Old people know more than young ones.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The team votes for the fastest runner as captain. In the first storm on the mountain it is slow Ximena who counts heads, twice, and finds that one is missing.",
+      "a": "The best at a task is not always the best leader.",
+      "no": {
+       "A leader has to be ahead of all the others.": "against-the-story",
+       "Nature can be beaten with good equipment.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ivan wants to surprise his sister and paints her old desk white. Under the paint are the names of all her friends, which she had cut into the wood.",
+      "a": "A kind plan can go wrong if you do not ask.",
+      "no": {
+       "A gift is right as long as it is meant well.": "against-the-story",
+       "Things last longer if you take care of them.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The new bridge is so fast that nobody stops in Alder any more. The baker closes, then the school. From the train you can read the name of the town, if you are quick.",
+      "a": "What helps many people can cost a few people a lot.",
+      "no": {
+       "Everybody gains when travel becomes faster.": "against-the-story",
+       "A teacher can change a whole life.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Hana is laughed at for her accent, so she stops talking. Then a lost woman asks the whole bus for help, in Hana’s language.",
+      "a": "What sets you apart may be what somebody needs.",
+      "no": {
+       "It is safest to hide whatever makes you different.": "against-the-story",
+       "Honest people have nothing to be afraid of.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two sisters inherit one boat. They saw it in half, so that it is fair.",
+      "a": "Being fair is not the same as being sensible.",
+      "no": {
+       "Equal shares make everybody happy.": "against-the-story",
+       "The sea gives, and the sea takes.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The guard has watched the empty warehouse for thirty years. He is told that nothing was ever stored in it. The next evening he puts on his cap and goes there again.",
+      "a": "A habit can outlive its reason.",
+      "no": {
+       "People stop at once when a task turns out to be useless.": "against-the-story",
+       "Money cannot buy a good night’s sleep.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Farid gives his little brother the bigger half. The brother gives it back, and takes the smaller one. They push the plate back and forth until the bread is cold.",
+      "a": "Two people can be kind and still not get anywhere.",
+      "no": {
+       "Whoever gives first will lose.": "against-the-story",
+       "Children should obey their parents.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "When the painter was poor, she painted what she saw from her window. Now that she is famous, people want the window again and again. She has moved twice since then.",
+      "a": "Success can keep you in a place that you have left.",
+      "no": {
+       "Success sets an artist free to paint anything.": "against-the-story",
+       "Nothing is as beautiful as the view at home.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Nobody believes Oona that the dam is leaking; she is nine. She draws a line on the wall at the height of the water, and another one the next day. On the third day the mayor comes to look.",
+      "a": "Evidence can speak where a voice is not heard.",
+      "no": {
+       "A child has to wait until she is older to be heard.": "against-the-story",
+       "Water is stronger than stone.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The prince orders that nobody may be sad on his birthday. All day he sees nothing but smiles. In the evening he asks his servant, “Is anybody happy?” The servant smiles.",
+      "a": "A feeling that is ordered tells you nothing.",
+      "no": {
+       "A ruler can make people happy if he wants to.": "against-the-story",
+       "A birthday is a good time to look back.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Bela swore never to be like his father. He moved to another city, learned another trade, and now, when his son is late, he stands at the window with the same watch in his hand.",
+      "a": "We can carry on what we meant to leave behind.",
+      "no": {
+       "Whoever moves far enough away starts with a clean page.": "against-the-story",
+       "It is rude to be late.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "For years the village waits for the great doctor. She comes, looks around, and opens the windows. “That is all?” they ask. Within a week the coughing stops.",
+      "a": "The answer may be simpler than people hope.",
+      "no": {
+       "Only a costly cure is a good one.": "against-the-story",
+       "Those who wait will be forgotten.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Noura and Jan both want the last seat on the boat. While they argue about who was there first, a man sits down on it and nods to them politely.",
+      "a": "While two people fight, a third may win.",
+      "no": {
+       "Whoever argues longest gets what is right.": "against-the-story",
+       "Travel makes people wiser.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Old Beata burns the soup each time her grandson comes, and each time he asks for more. When she can no longer cook, he burns the soup for her.",
+      "a": "Love can show itself in odd ways.",
+      "no": {
+       "People should say what they think of a meal.": "against-the-story",
+       "Good food needs good ingredients.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The jury praises the picture of the unknown painter. When it comes out that a boy of eleven painted it, they look again and find mistakes.",
+      "a": "What we know about a person changes what we see.",
+      "no": {
+       "A work is judged only by what is in it.": "against-the-story",
+       "Talent needs a good teacher.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The two climbers never speak of the day when one of them let go of the bag with the food. They climb together for ten more years. Each time the other one carries the bag.",
+      "a": "You can forgive someone and still remember.",
+      "no": {
+       "Whoever forgives has forgotten all about it.": "against-the-story",
+       "The way matters more than the peak.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The clockmaker sells time: one more hour for a coin. The rich buy whole years and spend them guarding their coins.",
+      "a": "Having more time does not mean using it well.",
+      "no": {
+       "Whoever has more time has a better life.": "against-the-story",
+       "Honest work is worth its price.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "All of Jia’s friends agree with her about everything. When she suggests that they swim across the winter lake, they agree as well. Only grumpy Otto says, “That is stupid.”",
+      "a": "A true friend may be the one who says no.",
+      "no": {
+       "Good friends are those who agree with you.": "against-the-story",
+       "Winter is a time to rest.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The town puts up a statue of the general. Pigeons sit on it, children climb on it, and after fifty years a girl asks who the man with the pigeons was.",
+      "a": "Fame can fade faster than stone.",
+      "no": {
+       "Great deeds are never forgotten.": "against-the-story",
+       "Animals and people should live in peace.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Samir learns that his favorite teacher gave him the good grade out of pity. He takes the test once more, on his own, at the kitchen table, with the clock running.",
+      "a": "Praise means little if you do not trust it.",
+      "no": {
+       "A good grade is good, wherever it comes from.": "against-the-story",
+       "Teachers work harder than people think.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The queen has a mirror that shows her only what is good. She has not noticed the hole in her roof. It rains into the throne room.",
+      "a": "Hearing only good news can do harm.",
+      "no": {
+       "Looking on the bright side solves most problems.": "against-the-story",
+       "A house should be as large as a family.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Wen saves for two years for the red bicycle. When he can pay for it, he has got so used to walking to school with Ida that he leaves it in the shop.",
+      "a": "What we want can change on the way to it.",
+      "no": {
+       "Whoever saves long enough will want it even more.": "against-the-story",
+       "Exercise keeps you well.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The stranger is given the worst bed in the inn. In the night he hears water in the wall and wakes the whole house. The innkeeper had never slept in that room.",
+      "a": "People at the edge may see what others miss.",
+      "no": {
+       "Those in charge know their house best.": "against-the-story",
+       "A good night’s sleep is worth more than gold.": "fine-but-not-shown"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rosa collects bottle caps for a giant picture of the sea. People begin to bring her caps, first one, then bags of them. The picture is never finished, but on Fridays her yard is full.",
+      "a": "Work can pay off in a way that nobody planned.",
+      "no": {
+       "Work is wasted if it does not reach its goal.": "against-the-story",
+       "Children see the world with clearer eyes.": "fine-but-not-shown"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-theme-in-the-repair-shop",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A boy practices a card trick for a month. At the party it fails. Everyone laughs, and he laughs too, and does it wrong again on purpose.",
+      "t": "Failure.",
+      "d": "it is one word: a topic",
+      "g": "You can turn a failure into something of your own. Backed by “laughs too” and “on purpose”."
+     },
+     {
+      "s": "A woman returns a wallet to its owner. He counts the money in front of her before he says thank you.",
+      "t": "Honest people are always rewarded.",
+      "d": "the story shows the opposite: he counts first",
+      "g": "Doing right does not mean that others will trust you. Backed by “counts the money in front of her”."
+     },
+     {
+      "s": "Two friends promise to write every day. In June they write every day, in July once a week. In August a postcard comes with only a drawing on it, and it makes her laugh out loud.",
+      "t": "Two friends write to each other over the summer.",
+      "d": "it retells the plot",
+      "g": "A friendship can be close without many words. Backed by “only a drawing” and “laugh out loud”."
+     },
+     {
+      "s": "The youngest is told to stay out of the kitchen. She stands in the door and sees that the cook has put salt into the sugar jar. Nobody listens. The cake is salty.",
+      "t": "Children know better than adults.",
+      "d": "it is far too wide: one child, one cake",
+      "g": "It can cost you something not to listen to the smallest one. Backed by “Nobody listens. The cake is salty”."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | the theme somebody wrote down: “{t}”",
+   "ask": "what is wrong with this theme? one word, a retelling, too wide, or against the story? | mend it: one full sentence about people, without a name from the story | put a finger on the words of the story that back it | test it: can you think of a person who is not in the story and for whom it might be true? | now look: the trouble: {d}. One good answer: {g} Yours may be another one | do the same with a film or a song that you know well",
+   "watch": [
+    {
+     "see": "the new theme is still one word or two",
+     "means": "the subject is found, the claim is missing",
+     "next": "ask: what does the story say about it?"
+    },
+    {
+     "see": "the new theme begins with “always” or “never”",
+     "means": "one story cannot prove so much",
+     "next": "try “can” or “may”"
+    },
+    {
+     "see": "it is a piece of advice, such as “be honest”",
+     "means": "that is a lesson for the reader",
+     "next": "say what happens to people who are, or are not"
+    },
+    {
+     "see": "another theme than the one given, with words to back it",
+     "means": "one story can carry several",
+     "next": "keep both, and see which has more words behind it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-event-two-themes",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "somebody finds an umbrella on a bus",
+      "a": "small things can join strangers",
+      "b": "people keep what they can get away with"
+     },
+     {
+      "e": "a boy is chosen last for the team",
+      "a": "being left out can make you see others more clearly",
+      "b": "a joke can hide a hurt"
+     },
+     {
+      "e": "a family gets a dog for one week only",
+      "a": "love does not need much time",
+      "b": "it can be wise not to get used to something"
+     },
+     {
+      "e": "a tree is cut down in front of a school",
+      "a": "people see the worth of a thing when it is gone",
+      "b": "a loss can make room for something new"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one event: {e} | theme 1: {a} | theme 2: {b}",
+   "ask": "write the event twice, six to eight sentences each | the first version makes a reader think of theme 1, the second of theme 2 | the event stays the same; you choose what people do, what comes of it, and where you stop | neither theme may stand in the text | give both to a partner: what does each one suggest about people? | alone: read them again tomorrow and write under each what it seems to say",
+   "watch": [
+    {
+     "see": "somebody in the story says the theme aloud",
+     "means": "the reader has nothing left to find",
+     "next": "cut the sentence and let a deed show it"
+    },
+    {
+     "see": "both versions end in the same way",
+     "means": "the end carries much of the theme",
+     "next": "change what comes of the choice"
+    },
+    {
+     "see": "the reader finds a third theme",
+     "means": "that happens, and it is no fault",
+     "next": "ask which words led there"
+    },
+    {
+     "see": "the second version is only sadder",
+     "means": "mood is not yet a claim",
+     "next": "what does somebody do or decide there?"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

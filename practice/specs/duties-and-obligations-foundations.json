@@ -1,0 +1,872 @@
+{
+ "topic": "duties-and-obligations-foundations",
+ "learner": "self",
+ "understand": {
+  "duty": "something that I ought to do whether or not I feel like it; whoever fails it without a good reason can be blamed",
+  "where from": "W. D. Ross named grounds such as: a promise given, a wrong to repair, thanks owed, help that I can give, harm to avoid",
+  "to whom": "many duties are owed to somebody, who can hold me to it or let me off",
+  "strict and wide": "some leave no choice (do not cheat), some leave you the when and how (help others at times); Kant called them perfect and imperfect",
+  "beyond": "some good acts nobody can demand; the word for this is supererogation",
+  "clash": "two duties can collide; then one gives way here, and something may still be owed",
+  "elsewhere": "in African thought, writes the Stanford Encyclopedia, duty to one another stands at the center, before rights",
+  "twin": "deontological-frameworks has the theories that make duty the measure of right; this page has the duties themselves"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "finds where a duty comes from"
+  },
+  "room": {
+   "claim": "recognize",
+   "does": "tells a strict duty, one with leeway, and a gift beyond duty"
+  },
+  "clash": {
+   "claim": "transfer",
+   "does": "decides between two duties and says what is still owed"
+  },
+  "whom": {
+   "claim": "produce",
+   "does": "says a duty to the person to whom it is owed"
+  }
+ },
+ "errors": {
+  "wrong-ground": {
+   "looks": "names another ground for the duty",
+   "suggests": "may see that something is owed and not why",
+   "next": "ask what happened before: a promise, a wrong, a kindness, or nothing special?"
+  },
+  "leeway-overlooked": {
+   "looks": "mixes up a strict duty and one with leeway",
+   "suggests": "may think that a duty with leeway is no real duty, or that all duties are strict",
+   "next": "ask: may you choose the day, the person or the amount?"
+  },
+  "gift-for-duty": {
+   "looks": "mixes up what is owed and what goes beyond",
+   "suggests": "a duty and a gift can both be good deeds, so they can look alike",
+   "next": "ask: could the person be blamed for never doing it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-duty-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "p": "from a word that was given",
+     "r": "from a wrong that must be made good",
+     "t": "from thanks for a kindness",
+     "h": "from the help that one can give",
+     "n": "from the rule not to do harm"
+    },
+    "items": [
+     {
+      "t": "Rosa said that she would feed the fish while they are away. So she goes.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The band shook hands on it: equal shares. Now each of them owes the others a share.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "“But you told me you would come!” Dan puts on his shoes.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Lena signed up for the late shift. It is late, and she stands at the counter.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Whoever joined the crew agreed to wash up on Sundays. It is Sunday.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The tailor had named a day. He sews until midnight.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Mr. Park swore to keep the recipe to himself. He bites his tongue when they ask.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "“Until Friday,” Noah had said when he took the skates. It is Friday, and he brings them.",
+      "g": "p",
+      "e": {
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Kim's ball broke the pane. She rings the bell and offers to pay.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "He had told a false story about Ali. Now he goes from one to the other and sets it right.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The paper printed the wrong name. The next day it prints a correction.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Because Gus had spilled soup on her notes, he copies them out for her.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The company dirtied the brook. It has to clean it.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "“I left you out on purpose. I am sorry. Come, take my place.”",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Mona took a coin from the jar last week. Tonight she puts one back.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The king had burned the bridge. The village demands that he build a new one.",
+      "g": "r",
+      "e": {
+       "p": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "For a year the old man had taught Eli to carve, for nothing. Eli carries his wood in.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "When their barn burned, the neighbors came. Now that a neighbor's roof leaks, they go.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "“You sat with me when nobody else did. Of course I come.”",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "A stranger found her purse and wanted no reward. She writes him a long letter.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The runner looks for the woman who once gave him his first pair of shoes. He wants her at the finish.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Aunt Bea paid for her nephew's lessons. He plays at her birthday.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "After the season the team washes the bus of the driver who took them everywhere for free.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "They hid his grandfather during the war. He still lights a candle and visits their children.",
+      "g": "t",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "h": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "An unknown man stands lost at the corner with a map. Pia knows the way.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The woman ahead drops her oranges. Omar bends down.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "A hiker calls from across the stream that he has no more water. Jan has two bottles.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Somebody on the train cannot reach the shelf. Tall Vera stands up.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Far away a flood has taken the houses. Those who have enough send blankets.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "Nobody asked Ina, and she knows no one there. But the line for soup is long, and hands are short.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "A tourist has lost his glasses in the grass. Two people whom he has never seen kneel down and search.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "The new girl sits alone. Lee has room on his bench and waves.",
+      "g": "h",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "n": "wrong-ground"
+      }
+     },
+     {
+      "t": "It would be a great joke, but it would shame Paul in front of everybody. Mia swallows it.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "Tom could win by tripping the other runner. He must not.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "The rumor is juicy. If it is passed on, a family will suffer. It stops with Ruth.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "You do not throw stones where somebody may be walking below.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "Selling the cracked ladder would bring ten dollars. The buyer would fall. She takes it to the dump.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "The factory may not let its poison run into the river.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "Even in anger Kurt does not read out what would break her heart.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     },
+     {
+      "t": "Before he burns the leaves he checks the wind, so that no smoke gets into the school.",
+      "g": "n",
+      "e": {
+       "p": "wrong-ground",
+       "r": "wrong-ground",
+       "t": "wrong-ground",
+       "h": "wrong-ground"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "strict-leeway-or-gift",
+   "can": "room",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "room",
+    "groups": {
+     "s": "strict duty: no choice about whether, when or toward whom",
+     "l": "duty with leeway: one must do some of it, and may choose",
+     "g": "beyond duty: good, and nobody could demand it"
+    },
+    "items": [
+     {
+      "t": "You should not cheat at the game, not in this round and not in the next.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Lin gave you ten dollars until today. Today they are due, and they are due to Lin.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Whoever counts the votes counts each one, exactly.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "You must not say about others what you know to be false.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "The guard slept badly last night. He still may not sleep on this watch.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "The book belongs to the library. It ought to be back on the 5th, not on the 6th.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "“You promised to be at the gate at six.” At six she is at the gate.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Never take a thing that belongs to somebody else without asking.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "The nurse writes down each dose. Leaving one out would not be all right on any day.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Pay the workers what was agreed, all of them, on the day that was agreed.",
+      "g": "s",
+      "e": {
+       "l": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Everybody should do something for others now and then. What and when is up to you.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Make something of your gifts. Whether you choose the violin or the workshop, nobody else can say.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "People who have plenty ought to give a part away. The cause they may pick themselves.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Be thankful to those who raised you. There are a hundred ways to show it.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Take some care of the world that comes after us, each in his own place.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "A citizen ought to take some part in the life of the town. Not at every meeting, of course.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "You ought to go on learning all your life. No one can tell you which book comes next.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Good neighbors lend a hand at times. This Saturday you may say no.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Whoever has a craft owes it to the world to pass it on to somebody, sooner or later.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Friends should be there for each other. Nobody has to answer each message within the hour.",
+      "g": "l",
+      "e": {
+       "s": "leeway-overlooked",
+       "g": "gift-for-duty"
+      }
+     },
+     {
+      "t": "All owed two hours. Ken stayed until dawn, so that the others could sleep.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "She won the prize fairly and gave all of it to the runner-up, whom she hardly knew.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "The debt was his to demand. He tore up the note.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "A stranger drove them three hundred miles through the snow and wanted no thanks.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Nobody asks for it: each winter an unknown person leaves a sack of wood at every poor door.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "After her own shift the baker taught beginners each night for free, year after year.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Grandpa Ito's one good coat now belongs to a man whom he does not know. It was a present.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "He had already done his full share. Then he did the share of the sick man as well, and told no one.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "Lou had the last seat by right. She stood for nine hours so that a tired stranger could sit.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     },
+     {
+      "t": "The garden was worth a fortune. They let the town have it for nothing.",
+      "g": "g",
+      "e": {
+       "s": "gift-for-duty",
+       "l": "gift-for-duty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-two-duties-collide",
+   "can": "clash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Ada promised to be at the rehearsal at five. On the way she meets a man who has lost his way and speaks no English.",
+      "x": "a promise and help; five minutes of help hardly hurt the rehearsal; a word of excuse is owed; if the solo began at five, it might be different"
+     },
+     {
+      "c": "Ben knows from a friend, in confidence, that the friend scratched the teacher's car. The teacher asks him.",
+      "x": "a confidence and honesty; he can say that he will not answer; he can press his friend to speak; if somebody else is blamed, more is at stake"
+     },
+     {
+      "c": "Carla owes her aunt a visit for all her help. On the same day she had promised a neighbor to look after his dog.",
+      "x": "thanks and a promise; the visit can move, the dog cannot; a call to the aunt is owed"
+     },
+     {
+      "c": "Dmitri broke a cup at the feast and wants to stay to find out how to replace it. His ride home, which he had agreed to, leaves now.",
+      "x": "a repair and an agreement; a note with his number keeps both alive"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two duties, one hour: {c}",
+   "ask": "name both duties and where each comes from | make the best case for each, two sentences | decide for this case, and say which fact decided it | the duty that gave way: is anything still owed? what, and to whom? | some thoughts: {x} | change one fact so that you would decide the other way",
+   "watch": [
+    {
+     "see": "one of the two is suddenly no duty at all",
+     "means": "then why was the case hard?",
+     "next": "write what the person on that side would be right to complain about"
+    },
+    {
+     "see": "you found a way to do both, in part",
+     "means": "often the best way",
+     "next": "say what each side still has to swallow"
+    },
+    {
+     "see": "you decided and feel no need to say anything to anybody",
+     "means": "a duty that gives way can leave a rest",
+     "next": "write one honest sentence to the person who had to wait"
+    },
+    {
+     "see": "somebody else decides the other way",
+     "means": "thinkers do too",
+     "next": "find the fact that weighs more for them"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-to-the-person",
+   "can": "whom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Return borrowed things.",
+      "x": "“Mr. Lee, I have your drill. You lent it to me until Sunday, and I will bring it back unless you tell me to keep it.”"
+     },
+     {
+      "n": "Keep the stairs clean.",
+      "x": "“Neighbors, it is my week. You all did yours, so I sweep today.”"
+     },
+     {
+      "n": "Tell the truth about mistakes.",
+      "x": "“Coach, I gave you the wrong time. You planned the bus by it, so you must know.”"
+     },
+     {
+      "n": "Leave the forest as you found it.",
+      "x": "“You who come after us: we take our trash along, because it is your forest too.” Hard: who can let us off? Some say nobody, some say that it is owed to the living things or to God"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a duty as a note on the wall: “{n}”",
+   "ask": "the note has no people in it; put them back | who owes it? to whom? because of what? who could let you off? | write it as one sentence that you could say to that person | one version: {x} | is there a duty with nobody to say it to? then who, if anyone, is wronged when it is broken?",
+   "watch": [
+    {
+     "see": "your sentence says “one should”",
+     "means": "then nobody is speaking yet",
+     "next": "begin with a name and “I owe you”"
+    },
+    {
+     "see": "nobody could let you off",
+     "means": "some duties are like that",
+     "next": "say why: is the person far away, not yet born, or is nobody the owner?"
+    },
+    {
+     "see": "the sentence sounds stiff",
+     "means": "it is for a real person",
+     "next": "say it aloud and cross out what you would never say"
+    },
+    {
+     "see": "there are several people to whom it is owed",
+     "means": "common with shared things",
+     "next": "choose one and write the sentence for that person"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "theories that make duty the measure of right": "deontological-frameworks",
+  "which duty wins": "never scored",
+  "must, may and need not": "the card must-may-or-need-not of normativity-and-ought",
+  "duties toward oneself": "named in one item only (make something of your gifts); no case with self-harm"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/william-david-ross/",
+  "https://plato.stanford.edu/entries/kant-moral/",
+  "https://plato.stanford.edu/entries/supererogation/",
+  "https://plato.stanford.edu/entries/special-obligations/",
+  "https://plato.stanford.edu/entries/african-ethics/"
+ ],
+ "lines": {
+  "source": "where does this duty come from?",
+  "source.p": "somebody promised or agreed, and others count on it",
+  "source.r": "the person has done harm and owes a repair",
+  "source.t": "somebody did the person good before",
+  "source.h": "nothing went before; somebody is in need, and help is possible",
+  "source.n": "the duty is to leave something undone, because it would hurt somebody",
+  "room": "as the sentence tells it: how much room is there?",
+  "room.s": "whoever leaves it out this time already wrongs somebody",
+  "room.l": "nobody can demand this very act today, and yet never doing any would be wrong",
+  "room.g": "nobody could complain if it had not been done"
+ }
+}

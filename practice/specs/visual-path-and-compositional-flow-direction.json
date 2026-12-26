@@ -1,0 +1,780 @@
+{
+ "topic": "visual-path-and-compositional-flow-direction",
+ "learner": "self",
+ "understand": {
+  "plan": "a path is an order you hope for: first, second, third; it follows from what the reader needs",
+  "record": "whether people take it is a question for a test: ask what they saw first, second, third, or let them do a task",
+  "read": "read a record in steps: how many started there? how many saw it at all? how many had the whole order?",
+  "found": "in a test with paintings, most viewers found the main places, but the order differed from the planned one",
+  "scan": "on web pages full of plain text, many people scan in the shape of an F; headings, lists and bold words change that; no one shape holds for all pages",
+  "start": "a strong start helps, but things that must not be missed have to stand so that any order works"
+ },
+ "can": {
+  "rec": {
+   "claim": "explain",
+   "does": "reads records of what viewers saw and draws no more than they hold"
+  },
+  "say": {
+   "claim": "recognize",
+   "does": "tells what was planned, what was found and what claims too much"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "plans an order, tests it and changes one thing"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "compares two readers of one page and explains the difference"
+  }
+ },
+ "errors": {
+  "plan-for-result": {
+   "looks": "takes what the designer planned as what people did",
+   "suggests": "the designer knows the page too well",
+   "next": "who was asked, and what did they do?"
+  },
+  "one-count-for-another": {
+   "looks": "mixes seen first, seen at all and seen in order",
+   "suggests": "the three counts sound alike",
+   "next": "say the question that each number answers"
+  },
+  "some-for-all": {
+   "looks": "makes a rule for all from a part",
+   "suggests": "may skip those who did otherwise",
+   "next": "how many did not?"
+  },
+  "letter-shapes-as-laws": {
+   "looks": "says that people read in a Z or an F everywhere",
+   "suggests": "it is taught that way",
+   "next": "on which kind of page was it found?"
+  },
+  "asks-the-wrong-person": {
+   "looks": "asks somebody who knows the page, or tells the answer in the question",
+   "suggests": "such people are at hand",
+   "next": "who has never seen it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-record",
+   "can": "rec",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rec",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Planned order: Date, Place, Price. 6 people named what they saw first, second, third:\n3 × Date, Place, Price; 1 × Date, Price, Place; 1 × Place, Date, Price; 1 × Price, Date, Place",
+      "a": "4",
+      "no": {
+       "3": "one-count-for-another",
+       "6": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Planned order: Date, Place, Price. 6 people named what they saw first, second, third:\n3 × Date, Place, Price; 1 × Date, Price, Place; 1 × Place, Date, Price; 1 × Price, Date, Place",
+      "a": "3",
+      "no": {
+       "4": "one-count-for-another",
+       "2": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Planned order: Title, Photo, Name. 8 people named what they saw first, second, third:\n3 × Title, Photo, Name; 4 × Photo, Title, Name; 1 × Photo, Name, Title",
+      "a": "3",
+      "no": {
+       "5": "one-count-for-another",
+       "1": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Planned order: Title, Photo, Name. 8 people named what they saw first, second, third:\n3 × Title, Photo, Name; 4 × Photo, Title, Name; 1 × Photo, Name, Title",
+      "a": "3",
+      "no": {
+       "7": "one-count-for-another",
+       "8": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Planned order: Map, Key, Scale. 8 people named what they saw first, second, third:\n4 × Map, Key, Scale; 2 × Map, Scale, Key; 1 × Key, Map, Scale; 1 × Key, Scale, Map",
+      "a": "6",
+      "no": {
+       "4": "one-count-for-another",
+       "5": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Planned order: Map, Key, Scale. 8 people named what they saw first, second, third:\n4 × Map, Key, Scale; 2 × Map, Scale, Key; 1 × Key, Map, Scale; 1 × Key, Scale, Map",
+      "a": "4",
+      "no": {
+       "6": "one-count-for-another",
+       "5": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Planned order: Offer, Terms, Button. 10 people named what they saw first, second, third:\n6 × Offer, Button, Terms; 3 × Button, Offer, Terms; 1 × Offer, Terms, Button",
+      "a": "7",
+      "no": {
+       "1": "one-count-for-another",
+       "10": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Planned order: Offer, Terms, Button. 10 people named what they saw first, second, third:\n6 × Offer, Button, Terms; 3 × Button, Offer, Terms; 1 × Offer, Terms, Button",
+      "a": "1",
+      "no": {
+       "7": "one-count-for-another",
+       "10": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A poster was seen for five seconds. Of 10 people, 9 remember the picture, 6 the title, 2 the date.",
+      "a": "the date",
+      "no": {
+       "the picture": "one-count-for-another",
+       "the title": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The designer: “First you see the bird, then the title.” Nobody else has seen the poster yet.",
+      "a": "a plan",
+      "no": {
+       "a result": "plan-for-result",
+       "a law": "letter-shapes-as-laws"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Of 20 people, 12 looked at the headline first and 8 at the photo.",
+      "a": "Most, but not all, began at the headline.",
+      "no": {
+       "People begin at the headline.": "some-for-all",
+       "The headline is read before all else.": "some-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A book says: “All readers scan a page in the shape of a Z.”",
+      "a": "On which pages, with which people?",
+      "no": {
+       "How large should the Z be?": "letter-shapes-as-laws",
+       "Why not in the shape of an S?": "letter-shapes-as-laws"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Tests of web pages found scans in the shape of an F, above all on pages of plain, unbroken text.",
+      "a": "use clear headings and lists",
+      "no": {
+       "put everything along an F": "letter-shapes-as-laws",
+       "write longer lines of text": "letter-shapes-as-laws"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Many people scan plain English pages in the shape of an F. Then pages in Arabic, which runs from right to left, were tested.",
+      "a": "the F mirrored",
+      "no": {
+       "the same F as in English": "letter-shapes-as-laws",
+       "no pattern of any kind": "some-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tester asks: “Did you see the big red button first?”",
+      "a": "It names the answer.",
+      "no": {
+       "It is too short.": "asks-the-wrong-person",
+       "It asks for a color.": "asks-the-wrong-person"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pia tests her page with her sister, who watched her draw it.",
+      "a": "The sister knows where things are.",
+      "no": {
+       "Sisters are too young to test.": "asks-the-wrong-person",
+       "A single test is never any use.": "some-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a test with paintings, viewers visited most of the planned places, but seldom in the planned order.",
+      "a": "so that each part makes sense alone",
+      "no": {
+       "so that it works in one order only": "plan-for-result",
+       "with more paint on the first part": "some-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Version A: 3 of 10 find the phone number in ten seconds. Version B: 8 of 10.",
+      "a": "the time and the kind of people",
+      "no": {
+       "the order planned by the designer": "plan-for-result",
+       "the number of colors on the page": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Five people test a form. Four of them miss the same box.",
+      "a": "mend the box, then test again",
+      "no": {
+       "ask 500 more before doing anything": "some-for-all",
+       "tell people to be more careful": "plan-for-result"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Every tester began at the title, but no tester found the price.",
+      "a": "The start worked, the path did not.",
+      "no": {
+       "The path worked, as the start was right.": "one-count-for-another",
+       "Neither the start nor the path worked.": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ken says: “My path works for everyone.” One tester uses a program that reads the page aloud, and hears the price first.",
+      "a": "The order for the ear was not planned.",
+      "no": {
+       "The tester used the page wrongly.": "plan-for-result",
+       "Everyone means everyone who sees.": "some-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A museum counts: of 50 visitors, 30 turn left at the door, 15 right, 5 go straight on.",
+      "a": "at the door, before they part",
+      "no": {
+       "on the left, where most of them go": "some-for-all",
+       "on the right, to turn them around": "plan-for-result"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two designers disagree on what people see first.",
+      "a": "asking people who do not know the page",
+      "no": {
+       "asking the designer who is older": "asks-the-wrong-person",
+       "looking up which corner is best": "letter-shapes-as-laws"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A page was tested only with people who read well and see well.",
+      "a": "people who see or read with difficulty",
+      "no": {
+       "nobody: a path is a path for all": "some-for-all",
+       "people who did not like the page": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Planned order: Sun, Boat, Fish. 5 people named what they saw first, second, third:\n2 × Sun, Boat, Fish; 2 × Sun, Fish, Boat; 1 × Boat, Sun, Fish",
+      "a": "4",
+      "no": {
+       "2": "one-count-for-another",
+       "5": "some-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Planned order: Sun, Boat, Fish. 5 people named what they saw first, second, third:\n2 × Sun, Boat, Fish; 2 × Sun, Fish, Boat; 1 × Boat, Sun, Fish",
+      "a": "2",
+      "no": {
+       "4": "one-count-for-another",
+       "1": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Of 12 people, 12 saw the title, 9 the map and 4 the price.",
+      "a": "the price",
+      "no": {
+       "the map": "one-count-for-another",
+       "the title": "one-count-for-another"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I drew an arrow, so people go to page two.” Nobody has tried the page yet.",
+      "a": "a count of what people did",
+      "no": {
+       "a second arrow beside the first": "plan-for-result",
+       "the opinion of the person who drew it": "asks-the-wrong-person"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Four friends were tested, and all four saw the title first. The report says: “All people see the title first.”",
+      "a": "“All four friends saw the title first.”",
+      "no": {
+       "“Nearly all people see the title first.”": "some-for-all",
+       "“The eye always starts at a title.”": "letter-shapes-as-laws"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ten people have seen version A. Now version B is ready.",
+      "a": "ten people who have not seen A",
+      "no": {
+       "the same ten, for they know the page": "asks-the-wrong-person",
+       "only the designer, who knows both": "asks-the-wrong-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-result-or-rule",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "say",
+    "groups": {
+     "p": "a plan",
+     "f": "a finding",
+     "c": "a claim that is too large"
+    },
+    "items": [
+     {
+      "t": "Readers should get to the map before the text.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "I want 9 of 10 testers to see the price second.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "The arrow is there to send people to page two.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "We hope that the title stops them.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "The date is meant to come right after the title.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "The warning ought to be read before the steps.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "My idea: photo, name, then phone number.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "At least 8 of 10 readers are meant to find the address.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "Let us lead them from the question to the answer.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "The dots are to take visitors to the stairs.",
+      "g": "p",
+      "e": {
+       "f": "plan-for-result",
+       "c": "plan-for-result"
+      }
+     },
+     {
+      "t": "7 of 10 visitors began at the map.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "In our hall, 12 of 30 people missed the arrow.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "Three testers read the steps before the warning.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "Of nine readers, one found the address in ten seconds.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "Half of the group named the photo first.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "Two of the five older testers did not see the pale text.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "With the new heading, 9 of 12 found the price.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "Our eight testers all missed the blue link.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "After five seconds, 4 of 11 remembered the date.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "The tester who listened to the page heard the menu first.",
+      "g": "f",
+      "e": {
+       "p": "plan-for-result",
+       "c": "some-for-all"
+      }
+     },
+     {
+      "t": "The eye always starts at the upper left.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "Everybody looks at faces first.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "People read every page in a Z.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "A bright spot is seen before anything else by all.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "No reader ever begins at the bottom.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "Viewers cannot help following a curve.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "All people leave a page at the lower right.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "Whoever sees red looks at it at once.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "Each viewer takes the path the artist chose.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     },
+     {
+      "t": "Nobody reads small print.",
+      "g": "c",
+      "e": {
+       "p": "some-for-all",
+       "f": "some-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-it-and-ask",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a notice about a lost glove",
+      "o": "what is lost, where, whom to tell"
+     },
+     {
+      "x": "a poster for a chess afternoon",
+      "o": "what, when, where"
+     },
+     {
+      "x": "a label for a jar of dried beans",
+      "o": "what is inside, how much, use before when"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "page: {x} | planned order: {o}",
+   "ask": "draw it in ten minutes on one sheet | show it to somebody for five seconds, turn it over, ask: What did you see first? Next? What else? | write it down as it is said | ask at least three people; alone: look for five seconds after a day and write down what stayed | compare with the plan: start, seen at all, whole order | change one thing, and test with somebody new | then read the page aloud from top to bottom: does the order make sense for a listener?",
+   "watch": [
+    {
+     "see": "the start fits, the rest does not",
+     "means": "common; viewers in studies did the same",
+     "next": "make sure that each part can be understood alone"
+    },
+    {
+     "see": "two things were changed at once",
+     "means": "now you cannot tell which one helped",
+     "next": "go back and change them one after the other"
+    },
+    {
+     "see": "everybody names the order you hoped for",
+     "means": "good, or your question gave it away",
+     "next": "read out the exact words you used"
+    }
+   ],
+   "safety": "use made-up names and numbers on the page, not your own address or phone"
+  },
+  {
+   "id": "trace-two-readers",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a page of a newspaper or a printed flyer",
+      "q1": "find out what it is about",
+      "q2": "find one phone number or one date"
+     },
+     {
+      "x": "a bus timetable or a price list",
+      "q1": "find out who made it",
+      "q2": "find the first bus after noon, or the cheapest thing"
+     },
+     {
+      "x": "the back of a food package",
+      "q1": "find out what is inside",
+      "q2": "find where it was made"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "page: {x}",
+   "ask": "reader one, or you in the first round: {q1} | reader two, or you in the second round: {q2} | each moves a finger along while looking | sketch both ways as lines on a small copy | where do they differ? | write two sentences: what in the page and what in the task made the difference? | one sentence more: what would have helped reader two?",
+   "watch": [
+    {
+     "see": "the ways are quite different",
+     "means": "the task steers the eyes as well as the page",
+     "next": "try a third task on the same page"
+    },
+    {
+     "see": "the finger moves line by line",
+     "means": "may be reading, not searching",
+     "next": "give a time limit of ten seconds"
+    },
+    {
+     "see": "the thing cannot be found at all",
+     "means": "news about the page, not about the reader",
+     "next": "what word would you look for?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the cues themselves": "visual-movement-directing-the-eye",
+  "faults in a layout and their repair": "gesture-and-visual-flow",
+  "levels of importance": "visual-hierarchy-in-design"
+ },
+ "sources": [
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://www.mdpi.com/1995-8692/13/2/19",
+  "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+  "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+ ],
+ "lines": {
+  "rec.i1": "How many people started with “Date”?",
+  "rec.i1.why": "Count the lists that begin with Date: 4 of 6.",
+  "rec.i2": "How many people had the whole planned order?",
+  "rec.i2.why": "All three places must fit the plan: 3 of 6.",
+  "rec.i3": "How many people started with “Title”?",
+  "rec.i3.why": "Count the lists that begin with Title: 3 of 8.",
+  "rec.i4": "How many people had the whole planned order?",
+  "rec.i4.why": "All three places must fit the plan: 3 of 8.",
+  "rec.i5": "How many people started with “Map”?",
+  "rec.i5.why": "Count the lists that begin with Map: 6 of 8.",
+  "rec.i6": "How many people had the whole planned order?",
+  "rec.i6.why": "All three places must fit the plan: 4 of 8.",
+  "rec.i7": "How many people started with “Offer”?",
+  "rec.i7.why": "Count the lists that begin with Offer: 7 of 10.",
+  "rec.i8": "How many people had the whole planned order?",
+  "rec.i8.why": "All three places must fit the plan: 1 of 10.",
+  "rec.i9": "What must change first, if people have to come on the right day?",
+  "rec.i9.why": "Eight of ten would not know when to come.",
+  "rec.i10": "What is this sentence so far?",
+  "rec.i10.why": "It says what is hoped for; a result needs viewers.",
+  "rec.i11": "Which sentence is true?",
+  "rec.i11.why": "8 of 20 began elsewhere.",
+  "rec.i12": "Which question should you ask?",
+  "rec.i12.why": "A claim about all readers needs a test; we found no such test for the Z.",
+  "rec.i13": "What can a designer do about it?",
+  "rec.i13.why": "The F appears when nothing helps the reader; headings and lists give better places to stop.",
+  "rec.i14": "What was found?",
+  "rec.i14.why": "Scanning follows the habit of reading.",
+  "rec.i15": "What is wrong with the question?",
+  "rec.i15.why": "Better: “What did you see first?”",
+  "rec.i16": "Why is that a weak test?",
+  "rec.i16.why": "Somebody who has seen the page grow cannot see it for the first time.",
+  "rec.i17": "How would you plan a safety poster, then?",
+  "rec.i17.why": "If the order cannot be relied on, no part may depend on another having been read.",
+  "rec.i18": "What else must be the same for a fair comparison?",
+  "rec.i18.why": "If B had more time or sharper readers, the number would not speak for the page.",
+  "rec.i19": "What is the best next step?",
+  "rec.i19.why": "Four of five is a clear hint; a new small test shows whether the repair worked.",
+  "rec.i20": "Which sentence is true?",
+  "rec.i20.why": "A first look and the way to the goal are two counts.",
+  "rec.i21": "What does this case show?",
+  "rec.i21.why": "A page has an order for the voice as well, and one case is enough to break “everyone”.",
+  "rec.i22": "Where should a sign stand that nobody may miss?",
+  "rec.i22.why": "On the left it would miss 20 of 50.",
+  "rec.i23": "What settles it?",
+  "rec.i23.why": "It is a question about viewers, so viewers must answer it.",
+  "rec.i24": "Whom does the result leave out?",
+  "rec.i24.why": "A result belongs to those who were asked; older and low-vision readers may do otherwise.",
+  "say": "what kind of sentence is this?",
+  "say.p": "Somebody says what readers are meant to do; nobody has tried it yet.",
+  "say.f": "People were watched or asked, and the sentence keeps to those people.",
+  "say.c": "It speaks of everybody or always, and one person who does otherwise would break it.",
+  "rec.i25": "How many people started with “Sun”?",
+  "rec.i25.why": "Count the lists that begin with Sun: 4 of 5.",
+  "rec.i26": "How many people had the whole planned order?",
+  "rec.i26.why": "All three places must fit the plan: 2 of 5.",
+  "rec.i27": "Which part was missed most often?",
+  "rec.i27.why": "Eight of 12 did not see the price, 3 missed the map and nobody the title.",
+  "rec.i28": "What is missing?",
+  "rec.i28.why": "An arrow shows what is hoped for. Only a test shows what people do.",
+  "rec.i29": "Which sentence keeps to the test?",
+  "rec.i29.why": "The result belongs to the four who were asked.",
+  "rec.i30": "Whom should you ask about B?",
+  "rec.i30.why": "Whoever has seen A knows what to look for and where."
+ }
+}

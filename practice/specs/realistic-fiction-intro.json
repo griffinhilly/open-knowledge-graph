@@ -1,0 +1,865 @@
+{
+ "topic": "realistic-fiction-intro",
+ "learner": "self",
+ "understand": {
+  "what": "realistic fiction is invented, but everything in it could happen in our world",
+  "invented": "“realistic” does not mean “true”: the people and events are made up",
+  "unlikely": "something may be very unlikely and still possible; only the impossible takes a story out of realistic fiction",
+  "time": "the story may play today or long ago; set in an earlier time it is also called historical fiction",
+  "dreams": "what a character dreams, imagines or claims does not have to be possible; the story itself stays realistic",
+  "limits": "borders are not always sharp; some stories leave open whether a ghost was there"
+ },
+ "can": {
+  "possible": {
+   "claim": "recognize",
+   "does": "sorts events into everyday, unlikely but possible, and impossible"
+  },
+  "takesout": {
+   "claim": "explain",
+   "does": "finds the one detail that takes a story out of realistic fiction, among details that are only odd or old"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "replaces an impossible rescue by a possible one"
+  },
+  "ordinary": {
+   "claim": "produce",
+   "does": "writes a scene without any wonder in which something matters"
+  }
+ },
+ "errors": {
+  "unlikely-is-impossible": {
+   "looks": "takes something rare for impossible",
+   "suggests": "“that never happens” is often said of rare things",
+   "next": "is there a law of nature that forbids it?"
+  },
+  "impossible-is-unlikely": {
+   "looks": "takes something impossible for rare",
+   "suggests": "may have read it only in passing",
+   "next": "could it be filmed without any trick?"
+  },
+  "everyday-for-unlikely": {
+   "looks": "takes an everyday thing for a rare one",
+   "suggests": "may look for something special",
+   "next": "how often does it happen in a town?"
+  },
+  "unlikely-for-everyday": {
+   "looks": "takes a rare thing for an everyday one",
+   "suggests": "may look only at whether it is possible",
+   "next": "how many people do you know to whom this has happened?"
+  },
+  "everyday-for-impossible": {
+   "looks": "takes an everyday thing for an impossible one",
+   "suggests": "probably read too fast",
+   "next": "read the sentence again"
+  },
+  "old-is-unreal": {
+   "looks": "takes an old-fashioned detail for an impossible one",
+   "suggests": "may think that realistic means today",
+   "next": "could it have happened a hundred years ago?"
+  },
+  "odd-is-unreal": {
+   "looks": "takes a strange but possible detail for the break",
+   "suggests": "may go by surprise",
+   "next": "how could it happen without magic?"
+  }
+ },
+ "jobs": [
+  "counterexample: what is dreamed or told may be impossible, in which-detail-takes-it-out and in the lesson",
+  "find the error: card no-wonder-at-the-end",
+  "new use: card one-ordinary-afternoon"
+ ],
+ "left_out": {
+  "telling true reports from fiction": "the page on fact and fiction",
+  "the rules of magic": "the page on fantasy",
+  "kinds of stories by their opening": "the page on genres"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "poss": "could it happen in our world?",
+  "poss.w1": "Every draw starts anew, so it is possible, only very rare.",
+  "poss.u": "yes, but it is very unlikely",
+  "poss.w2": "Somebody finds it; that it is he would be an enormous chance, but no law forbids it.",
+  "poss.w3": "It could be so in any hospital; to meet by chance is very rare.",
+  "poss.w4": "Snow has been seen there a few times; it is rare, not impossible.",
+  "poss.w5": "Parrots copy words. That one says the right word at the right moment is a rare chance.",
+  "poss.w6": "Such trips have been reported; most lost cats do not make them.",
+  "poss.w7": "It can happen on a flat table, but hardly ever does.",
+  "poss.w8": "Twins have been parted as babies; to find out so late is rare.",
+  "poss.w9": "It has happened in real matches, a few times among very many.",
+  "poss.w10": "Nothing prevents it, but chance alone will hardly do it.",
+  "poss.w11": "A root can grow through a ring, and it has been found so; hardly anybody will see it.",
+  "poss.w12": "Lightning can hit a place again; three times in a year is rare.",
+  "poss.w13": "To meet him at the age of twelve, one of them would have to travel in time.",
+  "poss.i": "no, not in our world",
+  "poss.w14": "Stone cannot move by itself.",
+  "poss.w15": "What does not exist yet cannot be read.",
+  "poss.w16": "A dog can lead the way, but it cannot explain it in sentences.",
+  "poss.w17": "Held breath does not lift a body into the air.",
+  "poss.w18": "Bodies change all the time; nothing stops that for a day.",
+  "poss.w19": "Paint does not change into a new window by itself.",
+  "poss.w20": "Snow has no muscles and no will.",
+  "poss.w21": "A clock can strike wrongly, but no day comes back.",
+  "poss.w22": "A shadow is only the place where light is missing; it cannot be traded.",
+  "poss.w23": "Sound does not turn into stone.",
+  "poss.w24": "Water cannot be folded, and a lake does not fit into a pocket.",
+  "poss.w25": "It happens in many schools every month.",
+  "poss.a": "yes, it is an everyday thing",
+  "poss.w26": "Nearly every town knows such days.",
+  "poss.w27": "Many people do this before a speech.",
+  "poss.w28": "Where people live side by side, this is common.",
+  "poss.w29": "It happens in many kitchens each day.",
+  "poss.w30": "Most people know that feeling.",
+  "poss.w31": "Many people mix up names in a big family.",
+  "poss.w32": "This is one of the most common talks at breakfast.",
+  "poss.w33": "It feels like bad luck, and it happens to everyone.",
+  "poss.w34": "People say so every day.",
+  "poss.w35": "In each match somebody loses.",
+  "poss.w36": "It happens to everybody who is still growing.",
+  "out.i1": "which detail takes the story out of realistic fiction?",
+  "out.i1.why": "Gas lamps were real, and a man can carry a monkey. No lamp can ask for anything.",
+  "out.i2": "which detail takes the story out of realistic fiction?",
+  "out.i2.why": "Collecting doors is odd, but possible. Summer behind a door in a yard is not.",
+  "out.i3": "which detail takes the story out of realistic fiction?",
+  "out.i3.why": "Telegrams were real, and people do climb out of windows. Nobody lands in the past.",
+  "out.i4": "which detail takes the story out of realistic fiction?",
+  "out.i4.why": "A hundred trips are a strange habit, and a feather pen is old. A pond cannot row.",
+  "out.i5": "which detail takes the story out of realistic fiction?",
+  "out.i5.why": "A cassette plays what was recorded. It cannot react to what she says now.",
+  "out.i6": "which detail takes the story out of realistic fiction?",
+  "out.i6.why": "One phone for a village was once common. A very long scarf only takes a very long time.",
+  "out.i7": "which detail takes the story out of realistic fiction?",
+  "out.i7.why": "Chess by mail was a real custom, and anyone can paint a stranger from imagination.",
+  "out.i8": "which detail takes the story out of realistic fiction?",
+  "out.i8.why": "Coaches were the buses of earlier times, and nineteen hats can be carried. Horses do not speak.",
+  "out.i9": "which detail takes the story out of realistic fiction?",
+  "out.i9.why": "Some people really can whistle two notes. Shirts need hands to fold them.",
+  "out.i10": "which detail takes the story out of realistic fiction?",
+  "out.i10.why": "Nobody lives that long, and nobody looks thirty after it.",
+  "out.i11": "which detail takes the story out of realistic fiction?",
+  "out.i11.why": "Many people talk to things. The thing that answers is what cannot be.",
+  "out.i12": "which detail takes the story out of realistic fiction?",
+  "out.i12.why": "Nine feet of cheese can be piled up. A tower cannot thank anybody.",
+  "out.i13": "which detail takes the story out of realistic fiction?",
+  "out.i13.why": "Some twins do invent words. That each written word comes true is beyond our world.",
+  "out.i14": "which detail takes the story out of realistic fiction?",
+  "out.i14.why": "Before there were fridges, ice was delivered to homes. A penguin at home is odd. Ice that lasts through a summer in the heat is impossible.",
+  "out.i15": "which detail takes the story out of realistic fiction?",
+  "out.i15.why": "A typewriter writes only what somebody types.",
+  "out.i16": "which detail takes the story out of realistic fiction?",
+  "out.i16.why": "Greeting statues and playing for them is odd, but anyone could do it. Statues cannot clap.",
+  "out.i17": "which detail takes the story out of realistic fiction?",
+  "out.i17.why": "Paper has no power over people’s memory.",
+  "out.i18": "which detail takes the story out of realistic fiction?",
+  "out.i18.why": "Whoever walks or skis in snow leaves tracks. A curious fox may follow a person.",
+  "out.i19": "which detail takes the story out of realistic fiction?",
+  "out.i19.why": "People do wear glass eyes and take them out. Glass cannot see or report.",
+  "out.i20": "which detail takes the story out of realistic fiction?",
+  "out.i20.why": "A dull menu is possible, and so is a coal stove. A soup does not show a far street.",
+  "out.i21": "which detail takes the story out of realistic fiction?",
+  "out.i21.why": "People do come for odd things. Nobody becomes seven again.",
+  "out.i22": "which detail takes the story out of realistic fiction?",
+  "out.i22.why": "To change places, one has to move.",
+  "out.i23": "which detail takes the story out of realistic fiction?",
+  "out.i23.why": "In a flood, animals have been brought upstairs. A piano gives no milk.",
+  "out.i24": "which detail takes the story out of realistic fiction?",
+  "out.i24.why": "An old radio can play voices, but it cannot climb or drink tea. His having no love for music is odd, no more."
+ },
+ "tasks": [
+  {
+   "id": "everyday-unlikely-impossible",
+   "can": "possible",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "poss",
+    "groups": {
+     "a": "yes, it is an everyday thing",
+     "u": "yes, but it is very unlikely",
+     "i": "no, not in our world"
+    },
+    "items": [
+     {
+      "t": "The same woman wins the big lottery twice.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A message in a bottle is found by the sender’s own grandson.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two strangers on a plane find out that they were born on the same day in the same room.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It snows in the Sahara.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A parrot calls “Fire!” and wakes the house in time.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A lost cat finds its way home over two hundred miles.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "She throws a coin, and it lands on its edge.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A sixty-year-old learns that he has a twin.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The goalkeeper scores with a kick from his own goal.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "All nine players of a team have the same first name.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A ring lost in the garden comes up years later around a carrot.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Lightning strikes the same tree three times in one year.",
+      "g": "u",
+      "e": {
+       "a": "unlikely-for-everyday",
+       "i": "unlikely-is-impossible"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The boy shakes hands with his own great-great-grandfather, who is twelve years old.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The statue in the park turns its head.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "She reads the letter before it has been written.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The dog explains the way to the station in two sentences.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He holds his breath and floats up to the ceiling of the hall.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "For one day nobody in the whole world grows older.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The picture on the wall grows a new window each night.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "She knocks three times, and the snowman steps aside.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The old clock strikes thirteen, and yesterday begins again.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The twins trade shadows.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Every word that he says falls to the floor as a small stone.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The girl folds the lake and puts it into her pocket.",
+      "g": "i",
+      "e": {
+       "a": "impossible-is-unlikely",
+       "u": "impossible-is-unlikely"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Two friends do not talk for a week because of a joke.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The bus is late, and it rains.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A boy practices a speech in front of the bathroom mirror.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The neighbors complain about the noise.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Somebody burns the rice.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A girl is nervous on her first day at a new school.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Grandmother calls the wrong name first, then the right one.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A family cannot agree on where to go on Sunday.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The phone runs out of power just when it is needed.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "He says that he is fine, and he is not.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The team loses the match, and the ride home is quiet.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "She outgrows her favorite jacket.",
+      "g": "a",
+      "e": {
+       "u": "everyday-for-unlikely",
+       "i": "everyday-for-impossible"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-detail-takes-it-out",
+   "can": "takesout",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "out",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Berlin, 1928. Hedy lights the gas lamps on her street. At the corner stands a man with a monkey on his shoulder. One lamp asks her not to put it out.",
+      "a": "the lamp that speaks",
+      "no": {
+       "the gas lamps in the street": "old-is-unreal",
+       "the man with the monkey": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Paulo collects doors. He has forty of them in his yard. He has written a letter to each one, by hand. Behind the green one it is always summer.",
+      "a": "the summer behind the green door",
+      "no": {
+       "the letters that are written by hand": "old-is-unreal",
+       "the forty doors in the yard": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The telegram came at noon. Aunt Rut read it, put on her red boots, and climbed out of the window. She landed on the street three days earlier.",
+      "a": "the landing three days earlier",
+      "no": {
+       "the telegram that comes at noon": "old-is-unreal",
+       "the way out through the window": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Every evening the retired sailor rows across the pond and back, exactly a hundred times. He writes it in his log with a feather pen. In May the pond rowed him.",
+      "a": "the pond that rows him",
+      "no": {
+       "the pen made of a feather": "old-is-unreal",
+       "the hundred trips each evening": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Anjali’s grandfather sends her a cassette from Pune with his stories on it. He sneezes in the middle of each one. When she asks the cassette a question, he answers it.",
+      "a": "the answer to her question",
+      "no": {
+       "the stories on a cassette": "old-is-unreal",
+       "a sneeze in every story": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The village has one phone, in the shop. On Sundays all stand in line for it. The shopkeeper knits a scarf that is by now as long as the street. Last week the dead miller called.",
+      "a": "the call from the dead miller",
+      "no": {
+       "the one phone for the whole village": "old-is-unreal",
+       "the scarf as long as the street": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tove plays chess by mail with a man in Chile; each move takes three weeks. She has never seen him. She has painted his picture, and since then it has moved its eyes.",
+      "a": "the eyes that move in the picture",
+      "no": {
+       "the chess game by mail": "old-is-unreal",
+       "the painting of a man she has not seen": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The coach left at dawn, with four horses. Inside sat a lady with nineteen hats. At the bridge the horses stopped, and the first horse said, “Not again.”",
+      "a": "the words of the first horse",
+      "no": {
+       "the coach with its four horses": "old-is-unreal",
+       "the nineteen hats of the lady": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Milo’s brother can whistle two notes at once. Their mother washes the clothes by hand in the yard. When the shirts are dry, they walk into the house and fold themselves.",
+      "a": "the shirts that fold themselves",
+      "no": {
+       "the washing by hand in the yard": "old-is-unreal",
+       "the whistle with two notes": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The boarder in room six pays with silver coins and sleeps in the bathtub. He has lived there since 1790, and he looks thirty.",
+      "a": "his age",
+      "no": {
+       "the silver coins": "old-is-unreal",
+       "his bed in the bathtub": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Khadija’s bicycle is older than her father. She talks to it. She has named it Lightning. On the hill it answered her for the first time.",
+      "a": "the answer of the bicycle",
+      "no": {
+       "the age of the bicycle": "old-is-unreal",
+       "the talk with the bicycle": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "For the fair they built a tower of cheese, nine feet high. The mayor rang a hand bell. The tower bowed, thanked everybody, and left.",
+      "a": "the bow and the thanks of the tower",
+      "no": {
+       "the bell that is rung by hand": "old-is-unreal",
+       "the tower made of cheese": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The twins have a language of their own, which nobody else understands. They write it on a slate with chalk. What they write down happens the next day, word for word.",
+      "a": "the writing that comes true",
+      "no": {
+       "the slate and the chalk": "old-is-unreal",
+       "the language of the twins": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "He delivered ice, block by block, up the stairs, as his father had done. One customer kept a block for her penguin. In August he carried up a block that did not get wet, or smaller, all summer.",
+      "a": "the ice that does not melt",
+      "no": {
+       "the job of carrying ice": "old-is-unreal",
+       "the penguin of the customer": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the attic Nils finds a typewriter, a stuffed owl and nine left shoes. He types his name. Under it the machine writes, “And what do you want?”",
+      "a": "the question from the machine",
+      "no": {
+       "the typewriter in the attic": "old-is-unreal",
+       "the nine left shoes": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The night watchman walks through the museum with a lantern. He greets every statue by name. At four o’clock he plays the violin for them. At five they clap.",
+      "a": "the applause of the statues",
+      "no": {
+       "the lantern of the watchman": "old-is-unreal",
+       "the violin at four o’clock": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mrs. Adeyemi has kept every calendar since 1951. She has marked each day on which it rained. If she tears out a page, nobody can remember that day any more.",
+      "a": "the days that are forgotten by all",
+      "no": {
+       "the calendar from 1951": "old-is-unreal",
+       "the marks for each day of rain": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "To see her sister, Marit skis for two days and sleeps in a hut without power. A fox follows her all the way. She looks down at once: the soft snow shows no tracks, of the fox or of her own skis.",
+      "a": "the snow that shows no tracks",
+      "no": {
+       "the hut without any power": "old-is-unreal",
+       "the fox that follows her": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The class writes with ink and gets inky fingers. The teacher has a glass eye, which he keeps in a cup at lunch. From the cup it goes on watching them and tells him everything.",
+      "a": "the eye that tells him everything",
+      "no": {
+       "the ink on the fingers": "old-is-unreal",
+       "the glass eye in the cup": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Eskil’s uncle has eaten the same soup every day for thirty years. He heats it on a coal stove. One evening he looks into the pot and sees the street where Eskil is walking.",
+      "a": "the street in the pot",
+      "no": {
+       "the stove that burns coal": "old-is-unreal",
+       "the same soup for thirty years": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The barber sings while he cuts. He is a bad singer, and people come from far away to hear it. He shaves with an open razor. Whoever he shaves is seven years old again until supper.",
+      "a": "the men who are seven again",
+      "no": {
+       "the shaving with an open razor": "old-is-unreal",
+       "the people who come for bad singing": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On the train to Lahore a man sells combs, songs and advice. A steam engine pulls the train. Each time it whistles, all the passengers change places without having moved.",
+      "a": "the change of places",
+      "no": {
+       "the engine that runs on steam": "old-is-unreal",
+       "the sale of songs and advice": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Greta was ten in the year of the great flood. The cow stood on the second floor for a week. They milked it beside the piano. When the water had gone, the piano gave milk.",
+      "a": "the milk from the piano",
+      "no": {
+       "the flood in the year she was ten": "old-is-unreal",
+       "the cow on the second floor": "odd-is-unreal"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Chidi repairs radios in a shop as small as a closet. He has never listened to music. Tonight an old set climbs down from the shelf and asks him for a cup of tea.",
+      "a": "the radio that asks for tea",
+      "no": {
+       "the old radio on the shelf": "old-is-unreal",
+       "the repairman who hears no music": "odd-is-unreal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-wonder-at-the-end",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Sadia has forgotten her lines. The curtain goes up. Suddenly a warm light fills her, and all the words are there.",
+      "b": "the warm light solves it, and she does nothing",
+      "w": "her friend in the front row moves her lips; Sadia begins with the last line and works back; she says, “I have forgotten it,” and the hall laughs with her"
+     },
+     {
+      "s": "The family cannot pay the rent. On the last day they find a bag of gold in the garden.",
+      "b": "the gold falls from the sky, so to speak: possible, but nothing led to it",
+      "w": "they rent out the big room and sleep in the small one; they lose the home, and the story goes on from there"
+     },
+     {
+      "s": "Lukas and his father have not spoken for a year. One night an angel tells each of them what to do.",
+      "b": "somebody from outside our world does the talking for them",
+      "w": "the father leaves a repaired watch on the table; Lukas wears it at breakfast"
+     },
+     {
+      "s": "The bike is stolen. Yara closes her eyes, sees the street where it stands, and goes there.",
+      "b": "she sees what she cannot see",
+      "w": "she asks at the three shops that buy used bikes; the bike stays gone, and she builds one out of two old ones"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s}",
+   "ask": "what solves the trouble here, and why would it not work in realistic fiction? | write the ending anew: only what could happen in our world, and at least one person has to do something for it | your ending does not have to be happy | compare: the trouble: {b}. Possible endings: {w}. Yours may be another one | check every step: could it be filmed without a trick? | think of a film with a rescue that comes from nowhere: what could have led to it?",
+   "watch": [
+    {
+     "see": "the new ending is a lucky chance",
+     "means": "it is possible, but nobody earned it",
+     "next": "let somebody do something that makes the luck likelier"
+    },
+    {
+     "see": "the new ending is sad",
+     "means": "that is allowed",
+     "next": "what has changed for the person, all the same?"
+    },
+    {
+     "see": "a grown-up comes and solves everything",
+     "means": "possible, too",
+     "next": "what does the main character do?"
+    },
+    {
+     "see": "everything stays as it was",
+     "means": "that can be true to life",
+     "next": "show in one detail that something is different"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-ordinary-afternoon",
+   "can": "ordinary",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a laundromat",
+      "t": "two people reach for the same last dryer"
+     },
+     {
+      "p": "a school bus",
+      "t": "somebody keeps a seat free, and nobody comes"
+     },
+     {
+      "p": "a kitchen",
+      "t": "a cake for somebody who says that he does not like birthdays"
+     },
+     {
+      "p": "a waiting room",
+      "t": "a boy knows the answer to a stranger’s crossword"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p} | what happens: {t}",
+   "ask": "write one page; nothing impossible, nothing huge: no crime, no accident, no wonder | something has to matter to somebody all the same; decide what | show it by three small things: a look, an object, a sentence that is not finished | read it to a partner: what mattered here, and to whom? | alone: mark the sentence at which it begins to matter | the people are invented; do not write about somebody you know in a way that they would not like",
+   "watch": [
+    {
+     "see": "then an explosion comes in",
+     "means": "the small thing was not trusted",
+     "next": "what would this person lose if nothing happened?"
+    },
+    {
+     "see": "everything is described, nothing matters",
+     "means": "the wish is missing",
+     "next": "what does one of them want in this minute?"
+    },
+    {
+     "see": "the text says “this mattered a lot to him”",
+     "means": "said, not shown",
+     "next": "what do his hands do?"
+    },
+    {
+     "see": "it sounds just like something that really happened",
+     "means": "that is what realistic means; it is still invented",
+     "next": "keep it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

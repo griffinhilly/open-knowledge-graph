@@ -60,6 +60,11 @@
    "looks": "keeps both rules, but has five beats",
    "suggests": "may have counted sounds and not beats",
    "next": "write 2 over each long one and 1 over the others"
+  },
+  "misses-the-new-start": {
+   "looks": "takes a new beginning for the same part",
+   "suggests": "may not have compared the beginnings",
+   "next": "ask: is the first sound the same?"
   }
  },
  "tasks": [
@@ -100,7 +105,7 @@
       "t": "short rest short short / rest short short short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -124,7 +129,7 @@
       "t": "long rest short / short short rest short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -148,7 +153,7 @@
       "t": "long rest short / rest short long",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "wrong-group"
       }
      },
@@ -172,7 +177,7 @@
       "t": "rest short long / short long rest",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "wrong-group"
       }
      },
@@ -196,7 +201,7 @@
       "t": "short short rest short / long rest short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -220,7 +225,7 @@
       "t": "rest short long / long rest short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "wrong-group"
       }
      },
@@ -244,7 +249,7 @@
       "t": "rest short short short / short rest short short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -268,7 +273,7 @@
       "t": "short rest short short / long rest short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -292,7 +297,7 @@
       "t": "short short rest short / rest long short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -316,7 +321,7 @@
       "t": "long rest short / rest long short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "looks-at-the-wrong-end"
       }
      },
@@ -324,7 +329,7 @@
       "t": "short rest long / rest long short",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "wrong-group"
       }
      },
@@ -332,7 +337,7 @@
       "t": "short rest long / long short rest",
       "g": "nw",
       "e": {
-       "same": "misses-the-change",
+       "same": "misses-the-new-start",
        "start": "wrong-group"
       }
      }

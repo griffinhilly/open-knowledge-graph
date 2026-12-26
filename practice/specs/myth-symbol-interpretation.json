@@ -1,0 +1,899 @@
+{
+ "topic": "myth-symbol-interpretation",
+ "learner": "self",
+ "jobs": {
+  "what-does-it-do": "recognize the work of a thing in a story",
+  "where-from": "tell support from a pasted meaning",
+  "one-thing-two-stories": "produce; one thing, two meanings",
+  "strike-the-list": "argue against a symbol list with a counterexample"
+ },
+ "understand": {
+  "what": "a symbol is a thing in a story that also stands for something more; the thing itself stays there",
+  "place": "what it stands for depends on the story and on the people who tell it; the same snake guards here and deceives there",
+  "proof": "a reading needs support: words and events in the story, or what is known of the people who used the sign",
+  "list": "lists of symbols (“water means birth”) are guesses for any story; they cannot replace looking",
+  "open": "some things have more than one meaning, and some have none"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says what a thing does in a story before asking what it means"
+  },
+  "support": {
+   "claim": "explain",
+   "does": "tells where the support for a reading comes from"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "gives one thing two meanings in two short stories"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "breaks a line of a symbol list and puts a method in its place"
+  }
+ },
+ "errors": {
+  "picks-job-g": {
+   "looks": "thinks it guards",
+   "suggests": "ask who is safer because of it",
+   "next": "look for “before the door”, “over him”"
+  },
+  "picks-job-t": {
+   "looks": "thinks it threatens",
+   "suggests": "ask who has to fear it",
+   "next": "look for swallowing, burning, breaking"
+  },
+  "picks-job-h": {
+   "looks": "thinks it heals",
+   "suggests": "ask whether somebody is better or younger afterward",
+   "next": "look for new skin, a new leaf"
+  },
+  "picks-job-m": {
+   "looks": "thinks it leads astray",
+   "suggests": "ask who is deceived",
+   "next": "look for a false light or sweet words"
+  },
+  "picks-from-s": {
+   "looks": "thinks it rests on the story",
+   "suggests": "look for a scene or a word that is named",
+   "next": "ask: could you find it in the text?"
+  },
+  "picks-from-p": {
+   "looks": "thinks it rests on the people",
+   "suggests": "look for a source outside the story",
+   "next": "ask who used it so, and where"
+  },
+  "picks-from-l": {
+   "looks": "thinks it is only pasted on",
+   "suggests": "perhaps there is a reason in the sentence",
+   "next": "look for “stands for” without a “because”"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "g": "it guards or shelters",
+     "t": "it threatens",
+     "h": "it heals or renews",
+     "m": "it leads astray"
+    },
+    "items": [
+     {
+      "t": "Egypt: the cobra on the king’s forehead rears up against his enemies.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A Buddhist tradition: the serpent king Mucalinda spreads his hood over the Buddha in the rain.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Greece: a serpent that never sleeps lies round the tree with the Golden Fleece.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Made up: the oak puts down its branches like arms round the hut when the storm comes.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Made up: a ring of water lies round the island. No army has ever got over it.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Made up: all night the fire burns at the cave’s mouth, and the eyes outside stay outside.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Made up: the geese scream whenever somebody comes near the gate.",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Made up: grandmother’s red thread is round each wrist. “So that you are not lost to me.”",
+      "g": "g",
+      "e": {
+       "t": "picks-job-t",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Egypt: every night the serpent Apophis attacks the sun god’s boat.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Norse: the serpent round the world rises, and the sea comes over the land.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Made up: the river has already taken two houses and is licking at the third.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Made up: a spark flies toward the full barn.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Made up: every night the black ravens settle one house closer to the king’s bed.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Made up: the tree’s roots lift the city wall, stone by stone.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Made up: the wind asks at each window whether it is really shut.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Made up: the mirror shows a crack in the king’s face. In the evening he is afraid of it.",
+      "g": "t",
+      "e": {
+       "g": "picks-job-g",
+       "h": "picks-job-h",
+       "m": "picks-job-m"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Greece: a snake winds round the staff of Asclepius, the god of doctors.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Mesopotamia: the snake carries off the plant, sheds its skin and is young.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Made up: she washes in the spring, and the year falls off her like dust.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Made up: after the great fire the first green comes out of the ash, and the ash feeds it.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Made up: the old pear tree is grafted with a twig, and next year it has blossoms.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Made up: the bird lays its feather on the wound, and the fever goes down.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Made up: when the bell rings again after forty years, people come back into the village.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Made up: she puts a bowl of soup before him. After the third spoon he knows his name again.",
+      "g": "h",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "m": "picks-job-m"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The Bible, Genesis 3: the serpent says, “You will not die.”",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Made up: a light dances over the swamp and is always three steps ahead.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Made up: the parrot has learned the captain’s voice. “All clear,” it calls into the fog.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Made up: the water in the desert moves away when they come.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Made up: the golden apple is hollow, and in it is a slip of paper: “Fooled.”",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Made up: the signpost has been turned round. It still looks very sure.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Made up: the mask smiles. Behind it nobody smiles.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Made up: at the inn there are lights in every window, and nobody is in.",
+      "g": "m",
+      "e": {
+       "g": "picks-job-g",
+       "t": "picks-job-t",
+       "h": "picks-job-h"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-from",
+   "can": "support",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "from",
+    "groups": {
+     "s": "on the story itself",
+     "p": "on the people who used the sign",
+     "l": "on a ready-made list"
+    },
+    "items": [
+     {
+      "t": "“The lamp goes out each time somebody lies. So it stands for the truth here.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The two trees grow side by side, as the old couple lived. They stand for being faithful.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“She counts the steps to the well only on the days she is afraid. The well has to do with her fear.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The bird is silent as long as the king is unjust. It sings again at the end.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The coat gets heavier with every debt, says the teller.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“He never gives the key away, not even to his son. It is his power.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The river is called ‘my brother’ three times. For her it is family.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“When they make peace, the wall gets a door. The wall was their quarrel.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The snow begins with the mother’s departure and melts when her letter comes.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“The third chair stays empty in every scene. Somebody is missing, and all know it.”",
+      "g": "s",
+      "e": {
+       "p": "picks-from-p",
+       "l": "picks-from-l"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“The kings of Egypt wore the cobra on their foreheads, so for their people she meant royal protection.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Snakes were kept in the temples of Asclepius. Visitors connected them with healing.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“In China the dragon was embroidered on the emperor’s robe. There he meant power and good luck.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“In this region people plant a tree when somebody is born. So the listeners think of a life.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“On old gravestones here there is often a ship. It has to do with the last journey.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“The painter wrote in a letter that the lemon was meant for deceit: fine outside, sour inside.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“At this people’s weddings the bride wears red. White would have frightened the first listeners.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The town had the bear on its coins. Everybody knew who was meant by the bear.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“In the fishermen’s songs a gull is always a drowned sailor. This tale comes from the same harbor.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“In this village an owl was painted on the night watchman’s door. So the listeners think of somebody who stays awake.”",
+      "g": "p",
+      "e": {
+       "s": "picks-from-s",
+       "l": "picks-from-l"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“There is water in the third line. Water, that means birth, so somebody is born.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“There is a tree in it, and trees are growth. So the whole tale is about growing.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Three brothers, three wishes: three is a holy number, so the tale is a holy one.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“A snake comes in at the window. The snake is evil here, as snakes always are.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Black stands for death, so the black cat will die.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“On the Internet it says: bird equals freedom. So the hen in the yard is freedom.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“A bridge is always a decision. It does not matter who walks over it.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“Night means the unconscious; that is how it is in dreams, too.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“She gets a ring from her aunt. Every ring is eternity, because it is round.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The rose is love, so the gardener loves somebody.”",
+      "g": "l",
+      "e": {
+       "s": "picks-from-s",
+       "p": "picks-from-p"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-two-stories",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a key",
+      "a": "it means trust",
+      "b": "it means being shut out"
+     },
+     {
+      "t": "a river",
+      "a": "it means parting",
+      "b": "it means coming home"
+     },
+     {
+      "t": "a crow",
+      "a": "it means a good memory",
+      "b": "it means a joke at the wrong time"
+     },
+     {
+      "t": "an empty chair",
+      "a": "it means a welcome",
+      "b": "it means a quarrel"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the thing: {t}",
+   "ask": "story one, 70 words: {a} | story two, 70 words: {b} | never say the meaning aloud | give the thing something to do in each | let it come up twice in each story, the second time changed | give both to somebody, or read them tomorrow: which word gave the meaning away? | write one sentence: where did the meaning come from, if not from the thing?",
+   "watch": [
+    {
+     "see": "you have written “the key was a sign of”",
+     "means": "now the reader has nothing to do",
+     "next": "cut the sentence and trust the scene"
+    },
+    {
+     "see": "the thing lies about and does nothing",
+     "means": "then it is decoration",
+     "next": "let somebody need it, hide it or give it away"
+    },
+    {
+     "see": "both stories feel the same",
+     "means": "perhaps only the ending differs",
+     "next": "change who has the thing in his hand"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "strike-the-list",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“Snake: evil, deceit”",
+      "h": "the snake on the doctors’ staff; the serpent king who shelters the Buddha; the snake in Genesis 3"
+     },
+     {
+      "l": "“Water: birth, new life”",
+      "h": "a flood; a cup of tea; a river that parts two sisters"
+     },
+     {
+      "l": "“White: innocence”",
+      "h": "in parts of Asia people wear white at funerals; snow; a sheet of paper"
+     },
+     {
+      "l": "“Dragon: monster, enemy”",
+      "h": "the dragon on the Chinese emperor’s robe; the dragon that guards the treasure in northern tales"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a line from a list of symbols: {l}",
+   "ask": "write one story in which it fits | write one in which it does not; a hint: {h} | say what decides the meaning in each: the story, or the people who told it | strike the line out and put three questions in its place, to ask of any story | try your three questions on one tale that you know",
+   "watch": [
+    {
+     "see": "you add more meanings to the list",
+     "means": "the list gets longer and not better",
+     "next": "write how one finds out, not what comes out"
+    },
+    {
+     "see": "you say “it can mean anything”",
+     "means": "not in one certain story",
+     "next": "ask which readings this story does not allow"
+    },
+    {
+     "see": "you are not sure whether the thing is a symbol at all",
+     "means": "sometimes it is only a thing",
+     "next": "take it out: what is missing?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Jung’s inborn symbols": "myth-psychological-interpretation-jung",
+  "comparing whole tales": "comparative-mythology-patterns",
+  "the swastika and other signs that were taken over by hate groups": "too large for this page",
+  "holy signs of Native nations": "theirs to explain"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Uraeus",
+  "https://en.wikipedia.org/wiki/Rod_of_Asclepius",
+  "https://en.wikipedia.org/wiki/Mucalinda",
+  "https://en.wikipedia.org/wiki/Apep",
+  "own spec: comparative-mythology-patterns (twin: there likeness and its causes, here one symbol in one story)"
+ ],
+ "lines": {
+  "job": "what does the thing mainly do here?",
+  "job.g": "something is kept safe by it",
+  "job.t": "something is in danger because of it",
+  "job.h": "something gets well or begins again",
+  "job.m": "somebody believes something wrong because of it",
+  "job.w1": "she protects the king",
+  "job.w2": "he shelters him for seven days",
+  "job.w3": "it watches the fleece",
+  "job.w4": "the tree shelters",
+  "job.w5": "the water keeps the island safe",
+  "job.w6": "the fire keeps animals away",
+  "job.w7": "the birds stand watch",
+  "job.w8": "the thread should protect",
+  "job.w9": "the sun is in danger",
+  "job.w10": "it drowns the land",
+  "job.w11": "the water endangers the houses",
+  "job.w12": "the fire can burn everything",
+  "job.w13": "something bad comes nearer",
+  "job.w14": "the tree destroys the wall",
+  "job.w15": "it tries to get in",
+  "job.w16": "the picture frightens him",
+  "job.w17": "it belongs to healing",
+  "job.w18": "it becomes new",
+  "job.w19": "the water renews her",
+  "job.w20": "something begins again",
+  "job.w21": "the tree comes back to life",
+  "job.w22": "the feather heals",
+  "job.w23": "with the bell life returns",
+  "job.w24": "the soup brings him back",
+  "job.w25": "its words deceive",
+  "job.w26": "it draws travelers off the path",
+  "job.w27": "the ship trusts a false voice",
+  "job.w28": "they follow a false picture",
+  "job.w29": "its shine promises too much",
+  "job.w30": "people believe the sign",
+  "job.w31": "the smile is false",
+  "job.w32": "the lights promise company",
+  "from": "what does this reading rest on?",
+  "from.s": "words or events in it support the reading",
+  "from.p": "graves, buildings, customs or other texts support it",
+  "from.l": "the meaning is pasted on, without a look at story or people",
+  "from.w1": "the lamp reacts to lies",
+  "from.w2": "tree and life are compared in the plot",
+  "from.w3": "well and fear always come together",
+  "from.w4": "the song hangs on justice",
+  "from.w5": "the teller links coat and debt",
+  "from.w6": "how he treats it shows it",
+  "from.w7": "the word is in the text",
+  "from.w8": "the wall changes with the quarrel",
+  "from.w9": "snow and absence go together",
+  "from.w10": "the empty chair is shown again and again",
+  "from.w11": "pictures of kings show it",
+  "from.w12": "temple customs support it",
+  "from.w13": "robes show the use",
+  "from.w14": "a custom explains it",
+  "from.w15": "graves are the source",
+  "from.w16": "the letter explains the lemon",
+  "from.w17": "the wedding custom counts",
+  "from.w18": "the coins show it",
+  "from.w19": "other songs support it",
+  "from.w20": "the painted door supports it",
+  "from.w21": "nobody asked which water",
+  "from.w22": "every tree would say the same",
+  "from.w23": "no look at the brothers",
+  "from.w24": "“as always” instead of a look",
+  "from.w25": "a color is made into a plot",
+  "from.w26": "an equation for all birds",
+  "from.w27": "who walks does matter",
+  "from.w28": "a ready answer for each night",
+  "from.w29": "a sausage slice is round as well",
+  "from.w30": "perhaps he only sells roses"
+ }
+}

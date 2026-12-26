@@ -1,0 +1,870 @@
+{
+ "topic": "atmospheric-recession-in-landscape",
+ "learner": "self",
+ "understand": {
+  "plan": "divide a landscape into three to five planes, from near to far, and give each a range of light and dark",
+  "fall": "on an evenly hazy day the darkest dark gets lighter from plane to plane, the span shrinks, details go, colors get weaker",
+  "jump": "one plane that is too dark, too detailed or too strong in color jumps forward",
+  "weather": "the weather sets how fast it falls: slow in clean air, quick in mist, at once in fog; the color of the veil goes with the light",
+  "limits": "cloud shadows, low light and white things can turn the order round; it is a plan, not a law",
+  "twin": "this page: how to plan and mend the planes; why the air does it and how much is on atmospheric-perspective-and-depth-illusion; other depth clues are on color-temperature-spatial-perception-depth"
+ },
+ "can": {
+  "order": {
+   "claim": "transfer",
+   "does": "finds the plane that breaks the order and mends it"
+  },
+  "brush": {
+   "claim": "recognize",
+   "does": "assigns a decision to the near plane, the far plane or the weather"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "plans and draws a landscape in four planes"
+  },
+  "weather": {
+   "claim": "produce",
+   "does": "draws one scene in two kinds of weather"
+  }
+ },
+ "errors": {
+  "points-to-the-farthest": {
+   "looks": "points to the farthest plane",
+   "suggests": "it is the one the rule talks about most",
+   "next": "compare each plane with the one before it"
+  },
+  "points-to-the-nearest": {
+   "looks": "points to a plane that is in order",
+   "suggests": "may have compared only one end of the range",
+   "next": "look at the darkest number of each plane"
+  },
+  "sees-no-break": {
+   "looks": "sees no break",
+   "suggests": "the numbers look alike at first",
+   "next": "write the darkest numbers in a row"
+  },
+  "sees-a-break-that-is-not-there": {
+   "looks": "sees a break where there is none",
+   "suggests": "a question like this seems to ask for one",
+   "next": "check whether the row falls all the way"
+  },
+  "makes-far-always-blue": {
+   "looks": "relies on blue",
+   "suggests": "blue hills are the best-known case",
+   "next": "try it in gray first"
+  },
+  "turns-near-and-far-round": {
+   "looks": "turns near and far round",
+   "suggests": "weak and near can get mixed up",
+   "next": "near: strong; far: weak, on a hazy day"
+  },
+  "paints-what-it-knows": {
+   "looks": "paints what it knows, not what can be seen",
+   "suggests": "knowing is strong",
+   "next": "ask: could you count them from here?"
+  },
+  "changes-one-thing-only": {
+   "looks": "changes one thing that hardly matters",
+   "suggests": "it was the first idea",
+   "next": "start with light and dark"
+  },
+  "takes-the-rule-for-a-law": {
+   "looks": "takes the rule for a law",
+   "suggests": "it works so often",
+   "next": "ask where the light falls today"
+  },
+  "says-near": {
+   "looks": "gives it to the near plane",
+   "suggests": "may think of strength",
+   "next": "would you see it across a valley?"
+  },
+  "says-far": {
+   "looks": "gives it to the far plane",
+   "suggests": "may think of the picture as a whole",
+   "next": "would the haze leave it there?"
+  },
+  "says-weather": {
+   "looks": "leaves it to the weather",
+   "suggests": "the weather decides much, but not this",
+   "next": "is it so on each hazy day?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-plane-jumps",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "jumps",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 white to 9 black. From near to far: meadow 2 to 8; wood 3 to 7; hill 4 to 6; mountain 4 to 5. The day is evenly hazy.",
+      "a": "none of them",
+      "no": {
+       "the mountain": "sees-a-break-that-is-not-there",
+       "the wood": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An evenly hazy day, white is 1, black is 9. Nearest: fence 1 to 8. Then come field 2 to 9 and village 3 to 6. Farthest: ridge 4 to 5.",
+      "a": "the field",
+      "no": {
+       "the ridge": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Four planes in even haze, on a scale from 1 (white) to 9 (black). Front: reeds 2 to 9. Behind it: lake shore 3 to 7. Farther: forest 3 to 8. Last: far range 3 to 4.",
+      "a": "the forest",
+      "no": {
+       "the far range": "points-to-the-farthest",
+       "the lake shore": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A plan for a picture in even haze lists, starting close by, rocks 1 to 9, pier 3 to 8, island 4 to 7, far coast 5 to 8. White is 1 and black is 9.",
+      "a": "the far coast",
+      "no": {
+       "the pier": "points-to-the-nearest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The haze is even. You note lightest and darkest value (1 white, 9 black) from front to back: meadow 1 to 9 / wood 2 to 8 / hill 3 to 6 / mountain 4 to 5.",
+      "a": "none of them",
+      "no": {
+       "the mountain": "sees-a-break-that-is-not-there",
+       "the hill": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 white to 9 black. From near to far: fence 2 to 8; field 3 to 9; village 4 to 6; ridge 4 to 5. The day is evenly hazy.",
+      "a": "the field",
+      "no": {
+       "the ridge": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An evenly hazy day, white is 1, black is 9. Nearest: reeds 2 to 8. Then come lake shore 3 to 7 and forest 4 to 8. Farthest: far range 4 to 5.",
+      "a": "the forest",
+      "no": {
+       "the far range": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Four planes in even haze, on a scale from 1 (white) to 9 (black). Front: rocks 2 to 9. Behind it: pier 2 to 6. Farther: island 3 to 5. Last: far coast 3 to 4.",
+      "a": "none of them",
+      "no": {
+       "the far coast": "sees-a-break-that-is-not-there",
+       "the island": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A plan for a picture in even haze lists, starting close by, meadow 1 to 8, wood 3 to 9, hill 4 to 7, mountain 5 to 6. White is 1 and black is 9.",
+      "a": "the wood",
+      "no": {
+       "the mountain": "points-to-the-farthest",
+       "the hill": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The haze is even. You note lightest and darkest value (1 white, 9 black) from front to back: fence 1 to 9 / field 2 to 7 / village 3 to 8 / ridge 3 to 4.",
+      "a": "the village",
+      "no": {
+       "the ridge": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 white to 9 black. From near to far: reeds 1 to 8; lake shore 2 to 7; forest 3 to 6; far range 4 to 7. The day is evenly hazy.",
+      "a": "the far range",
+      "no": {
+       "the lake shore": "points-to-the-nearest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An evenly hazy day, white is 1, black is 9. Nearest: rocks 2 to 8. Then come pier 2 to 9 and island 3 to 5. Farthest: far coast 3 to 4.",
+      "a": "the pier",
+      "no": {
+       "the far coast": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Four planes in even haze, on a scale from 1 (white) to 9 (black). Front: meadow 1 to 9. Behind it: wood 3 to 8. Farther: hill 4 to 9. Last: mountain 5 to 6.",
+      "a": "the hill",
+      "no": {
+       "the mountain": "points-to-the-farthest",
+       "the wood": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A plan for a picture in even haze lists, starting close by, fence 1 to 8, field 2 to 6, village 2 to 5, ridge 2 to 6. White is 1 and black is 9.",
+      "a": "the ridge",
+      "no": {
+       "the field": "points-to-the-nearest",
+       "the fence": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The haze is even. You note lightest and darkest value (1 white, 9 black) from front to back: reeds 2 to 9 / lake shore 3 to 7 / forest 3 to 5 / far range 3 to 4.",
+      "a": "none of them",
+      "no": {
+       "the far range": "sees-a-break-that-is-not-there",
+       "the forest": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 white to 9 black. From near to far: rocks 1 to 8; pier 2 to 9; island 3 to 6; far coast 3 to 4. The day is evenly hazy.",
+      "a": "the pier",
+      "no": {
+       "the far coast": "points-to-the-farthest",
+       "the island": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An evenly hazy day, white is 1, black is 9. Nearest: meadow 1 to 9. Then come wood 2 to 8 and hill 3 to 9. Farthest: mountain 4 to 5.",
+      "a": "the hill",
+      "no": {
+       "the mountain": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Four planes in even haze, on a scale from 1 (white) to 9 (black). Front: fence 1 to 9. Behind it: field 2 to 7. Farther: village 3 to 6. Last: ridge 3 to 7.",
+      "a": "the ridge",
+      "no": {
+       "the field": "points-to-the-nearest",
+       "the fence": "points-to-the-nearest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plan for a picture in even haze lists, starting close by, reeds 1 to 9, lake shore 2 to 7, forest 3 to 6, far range 3 to 4. White is 1 and black is 9.",
+      "a": "none of them",
+      "no": {
+       "the far range": "sees-a-break-that-is-not-there",
+       "the lake shore": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The haze is even. You note lightest and darkest value (1 white, 9 black) from front to back: rocks 2 to 8 / pier 3 to 9 / island 3 to 5 / far coast 3 to 4.",
+      "a": "the pier",
+      "no": {
+       "the far coast": "points-to-the-farthest",
+       "none of them": "sees-no-break"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You draw four planes, but all of them have the same dark lines.",
+      "a": "Make the lines of the far planes lighter.",
+      "no": {
+       "Make the lines of the near plane lighter.": "turns-near-and-far-round",
+       "Add more lines to the far planes.": "paints-what-it-knows"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The far ridge looks right, but its trees are drawn one by one.",
+      "a": "the fine detail",
+      "no": {
+       "its place behind the hill": "points-to-the-farthest",
+       "its pale tone": "turns-near-and-far-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The far range is pale, but the sky behind it is just as pale.",
+      "a": "the line between range and sky",
+      "no": {
+       "the whole foreground": "points-to-the-nearest",
+       "the order of the planes": "sees-a-break-that-is-not-there"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your picture has a misty day. The near plane is weak and gray as well.",
+      "a": "Give the near plane its strongest darks.",
+      "no": {
+       "Make the far plane darker.": "turns-near-and-far-round",
+       "Paint the far plane blue.": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A storm is coming: a dark cloud shadow lies on the far hills, the near field is in the sunlight.",
+      "a": "No, shadow can turn the order round.",
+      "no": {
+       "Yes, the rule holds in any light.": "takes-the-rule-for-a-law",
+       "Yes, hills are never dark.": "takes-the-rule-for-a-law"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You change only the hue of the far hill to blue. It stays as dark as the near tree.",
+      "a": "Its contrast is still that of a near thing.",
+      "no": {
+       "Blue comes forward.": "turns-near-and-far-round",
+       "It must be larger.": "changes-one-thing-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The scene is in fog that ends the view at 200 m.",
+      "a": "two or three near ones, then only gray",
+      "no": {
+       "five, up to the mountains": "paints-what-it-knows",
+       "none, since fog has no depth": "sees-no-break"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The far town has a red roof. You keep it bright red.",
+      "a": "It jumps out of its plane.",
+      "no": {
+       "It sinks behind the hill.": "turns-near-and-far-round",
+       "It turns blue by itself.": "makes-far-always-blue"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You have a pencil only, and the day is hazy.",
+      "a": "the falling step between light and dark",
+      "no": {
+       "nothing, without blue there is none": "makes-far-always-blue",
+       "the size of the sheet": "changes-one-thing-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The planes are in order, but the picture still looks like stage scenery: four flat boards.",
+      "a": "Let some planes run into one another.",
+      "no": {
+       "Make all four equally dark.": "turns-near-and-far-round",
+       "Draw a black line round each.": "paints-what-it-knows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "near-far-or-weather",
+   "can": "brush",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plane",
+    "groups": {
+     "n": "the near plane",
+     "f": "the far plane",
+     "w": "It depends on weather and light."
+    },
+    "items": [
+     {
+      "t": "the darkest dark of the whole picture",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the largest step between light and dark",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "single blades of grass",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the cracks in the bark",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the strongest green of the grass",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a stone with a clear light and a clear dark side",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the pattern on a gate",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "leaves with sharp dark gaps between them",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the full span from light to dark, for instance 1 to 9",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the mesh of a wire fence",
+      "g": "n",
+      "e": {
+       "f": "says-far",
+       "w": "says-weather"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a wood drawn as one even shape",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "a span of one or two steps only",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a roof whose red is nearly mixed into gray",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a mountain without any inner lines",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a tone nearly equal to the sky above the horizon",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "light and shadow sides that hardly differ",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a village as a few pale specks",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the lightest of all the darks",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "trunks and crowns in one tone",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a ridge that is only an outline against the sky",
+      "g": "f",
+      "e": {
+       "n": "says-near",
+       "w": "says-weather"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the color of the veil: blue, white or orange",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the speed at which the planes get paler",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "mountains that are seen one day and gone the next",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the number of planes that can be told apart",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a dark cloud shadow on the middle plane",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the lit side of the trees: left or right",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "a horizon that is sharp, or gone",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a brown tint over all things",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "the distance at which the darks begin to fade",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "light that comes up from snow in the valley",
+      "g": "w",
+      "e": {
+       "n": "says-near",
+       "f": "says-far"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-planes",
+   "can": "four",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a fence, a field, a wood, a mountain"
+     },
+     {
+      "s": "a boat, a pier, an island, a far coast"
+     },
+     {
+      "s": "a railing, roofs, a tower, hills behind the city"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; a strip with the values 1 to 9, or just the numbers",
+   "setup": "plan and draw, from near to far: {s}",
+   "ask": "draw four strips one over another, the nearest at the bottom | write a range for each, such as 1 to 9, 2 to 7 ...; the last number must fall, and the span must shrink | shade a small sample beside each strip | now draw the scene over the plan, the farthest plane first | near: single things; far: one shape | nearly close your eyes: does a plane jump forward? mend its darkest dark first | let a path or a river run through two planes",
+   "watch": [
+    {
+     "see": "the mountain is as dark as the fence",
+     "means": "you know that rock is dark",
+     "next": "lift it with the eraser, or darken the fence"
+    },
+    {
+     "see": "the far wood has leaves",
+     "means": "you drew what you know",
+     "next": "one tone, one edge"
+    },
+    {
+     "see": "the four planes look like boards",
+     "means": "each has a hard lower edge",
+     "next": "let one fade out at its foot"
+    },
+    {
+     "see": "all is pale",
+     "means": "the near plane lacks its darks",
+     "next": "put the 9 in the front"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-hill-other-weather",
+   "can": "weather",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "clean air after rain",
+      "b": "thick mist"
+     },
+     {
+      "a": "a clear noon",
+      "b": "a dusty evening"
+     },
+     {
+      "a": "haze",
+      "b": "a storm cloud over the far hills, sunlight in front"
+     }
+    ]
+   },
+   "materials": "paper, pencil; colors or color names if you like",
+   "setup": "one simple landscape with three planes, twice: {a} and {b}",
+   "ask": "copy the outlines, or trace them at a window | write for each weather: how fast does it get paler? which color has the veil? what cannot be seen at all? | write a range from 1 to 9 for each plane, twice | shade both | cover the titles: can a partner name the weather? | write one place where the usual order is turned round, or why there is none",
+   "watch": [
+    {
+     "see": "both look alike",
+     "means": "the ranges were copied",
+     "next": "change the far plane most"
+    },
+    {
+     "see": "mist drawn as a white line",
+     "means": "mist lies between things",
+     "next": "lighten all that is behind it"
+    },
+    {
+     "see": "in the storm the far hills are pale though they lie in shadow",
+     "means": "habit won",
+     "next": "give them the dark they need today"
+    }
+   ],
+   "safety": "do not go out in a storm to draw; use your memory"
+  }
+ ],
+ "left_out": {
+  "why air is blue": "atmospheric-perspective-and-depth-illusion",
+  "paints and glazes": "landscape-painting-and-spatial-representation"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aerial_perspective"
+ ],
+ "lines": {
+  "jumps.i1": "Which plane jumps forward out of the order?",
+  "jumps.i1.why": "The darkest values fall: 8, 7, 6, 5. The spans shrink as well.",
+  "jumps.i2": "Which plane jumps forward out of the order?",
+  "jumps.i2.why": "Its darkest value is 9. The fence, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i3": "Which plane jumps forward out of the order?",
+  "jumps.i3.why": "Its darkest value is 8. The lake shore, which is nearer, has 7. Farther planes should be weaker.",
+  "jumps.i4": "Which plane jumps forward out of the order?",
+  "jumps.i4.why": "Its darkest value is 8. The island, which is nearer, has 7. Farther planes should be weaker.",
+  "jumps.i5": "Which plane jumps forward out of the order?",
+  "jumps.i5.why": "The darkest values fall: 9, 8, 6, 5. The spans shrink as well.",
+  "jumps.i6": "Which plane jumps forward out of the order?",
+  "jumps.i6.why": "Its darkest value is 9. The fence, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i7": "Which plane jumps forward out of the order?",
+  "jumps.i7.why": "Its darkest value is 8. The lake shore, which is nearer, has 7. Farther planes should be weaker.",
+  "jumps.i8": "Which plane jumps forward out of the order?",
+  "jumps.i8.why": "The darkest values fall: 9, 6, 5, 4. The spans shrink as well.",
+  "jumps.i9": "Which plane jumps forward out of the order?",
+  "jumps.i9.why": "Its darkest value is 9. The meadow, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i10": "Which plane jumps forward out of the order?",
+  "jumps.i10.why": "Its darkest value is 8. The field, which is nearer, has 7. Farther planes should be weaker.",
+  "jumps.i11": "Which plane jumps forward out of the order?",
+  "jumps.i11.why": "Its darkest value is 7. The forest, which is nearer, has 6. Farther planes should be weaker.",
+  "jumps.i12": "Which plane jumps forward out of the order?",
+  "jumps.i12.why": "Its darkest value is 9. The rocks, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i13": "Which plane jumps forward out of the order?",
+  "jumps.i13.why": "Its darkest value is 9. The wood, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i14": "Which plane jumps forward out of the order?",
+  "jumps.i14.why": "Its darkest value is 6. The village, which is nearer, has 5. Farther planes should be weaker.",
+  "jumps.i15": "Which plane jumps forward out of the order?",
+  "jumps.i15.why": "The darkest values fall: 9, 7, 5, 4. The spans shrink as well.",
+  "jumps.i16": "Which plane jumps forward out of the order?",
+  "jumps.i16.why": "Its darkest value is 9. The rocks, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i17": "Which plane jumps forward out of the order?",
+  "jumps.i17.why": "Its darkest value is 9. The wood, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i18": "Which plane jumps forward out of the order?",
+  "jumps.i18.why": "Its darkest value is 7. The village, which is nearer, has 6. Farther planes should be weaker.",
+  "jumps.i19": "Which plane jumps forward out of the order?",
+  "jumps.i19.why": "The darkest values fall: 9, 7, 6, 4. The spans shrink as well.",
+  "jumps.i20": "Which plane jumps forward out of the order?",
+  "jumps.i20.why": "Its darkest value is 9. The rocks, which is nearer, has 8. Farther planes should be weaker.",
+  "jumps.i21": "What is the best first step?",
+  "jumps.i21.why": "Equal lines pull all planes to one distance.",
+  "jumps.i22": "What pulls it forward?",
+  "jumps.i22.why": "From there you could not see single trees.",
+  "jumps.i23": "What has gone?",
+  "jumps.i23.why": "That can be right in haze. If you want to see the range, keep one step between them.",
+  "jumps.i24": "How can the depth come back?",
+  "jumps.i24.why": "Depth lies in the difference between near and far.",
+  "jumps.i25": "Must you make the far hills paler than the field?",
+  "jumps.i25.why": "The rule compares like with like. Light and shadow can be stronger than the veil.",
+  "jumps.i26": "Why does it hardly move back?",
+  "jumps.i26.why": "The veil lowers contrast. Blue alone does not.",
+  "jumps.i27": "How many planes do you need?",
+  "jumps.i27.why": "What lies behind the fog is not seen, even if you know that it is there.",
+  "jumps.i28": "What will happen?",
+  "jumps.i28.why": "Mix it toward the color of the haze, or use it on purpose as an accent.",
+  "jumps.i29": "What carries the distance?",
+  "jumps.i29.why": "Contrast does most of the work, and gray can show it.",
+  "jumps.i30": "What may help?",
+  "jumps.i30.why": "A path, a river or a slope leads from one plane into the next.",
+  "plane": "you paint a landscape on a hazy day. where does this decision belong?",
+  "plane.n": "the near plane",
+  "plane.f": "the far plane",
+  "plane.w": "It depends on weather and light.",
+  "plane.w1": "Least air lies before it.",
+  "plane.w2": "Contrast is strongest close by.",
+  "plane.w3": "Only here could you see them.",
+  "plane.w4": "They are visible only from close by.",
+  "plane.w5": "Colors are strongest with little air between.",
+  "plane.w6": "Both sides can differ widely here.",
+  "plane.w7": "Fine marks belong close by.",
+  "plane.w8": "Small dark gaps are lost farther away.",
+  "plane.w9": "Farther off the span shrinks.",
+  "plane.w10": "From afar the wires cannot be seen.",
+  "plane.w11": "Single trees cannot be told apart.",
+  "plane.w12": "Little contrast is left.",
+  "plane.w13": "Haze weakens its color.",
+  "plane.w14": "Its folds have gone in the haze.",
+  "plane.w15": "It has come close to the color of the haze.",
+  "plane.w16": "The veil has evened them out.",
+  "plane.w17": "Windows and doors are too small and too weak.",
+  "plane.w18": "The dark has been lifted by the light of the air.",
+  "plane.w19": "The step between them is gone.",
+  "plane.w20": "Nothing inside it can be seen.",
+  "plane.w21": "It takes the color of the air and of the light in it.",
+  "plane.w22": "Slowly in clean air, quickly in mist.",
+  "plane.w23": "Fog hides them, wind may clear the view.",
+  "plane.w24": "Mist leaves two, a clear day five.",
+  "plane.w25": "It depends on where the clouds are.",
+  "plane.w26": "That is a matter of the hour.",
+  "plane.w27": "Look at the air of that day.",
+  "plane.w28": "Only on a dusty day.",
+  "plane.w29": "In fog after a few steps, on a clear day after kilometers.",
+  "plane.w30": "Only if there is snow, and light on it."
+ }
+}

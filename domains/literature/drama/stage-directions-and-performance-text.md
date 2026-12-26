@@ -23,60 +23,93 @@ status: validated
 # Stage Directions and Performance Text
 
 ## Core Idea
-Stage directions are the playwright's written instructions within a script specifying movement, setting, tone, and physical action — everything outside the spoken dialogue. As a literary element, stage directions vary enormously: ancient Greek plays have almost none; Shaw's are novelistic essays; Beckett's are minimal but legally precise. Stage directions constitute a second layer of text that exists for reading purposes but is translated, adapted, or ignored in production. The gap between a playwright's directions and a director's realization reveals the collaborative and interpretive nature of drama as a form that exists fully only in performance.
+A stage direction is a part of a script that is not spoken. It tells where and when, who does what, how a line is said, and what is heard or lit. The audience does not get the direction itself, only what is made of it. It works if it can be turned into something to see or hear. Some writers give few directions and some many, and the rest is for the company to decide.
 
 ## How It's Best Learned
-Compare the opening stage directions of three plays from different periods: a Greek play (none), a Shakespeare folio (sparse), a Shaw play (elaborate), and a Beckett play (exact but minimal). Analyze what each playwright assumes about the reader versus the theatre practitioner.
+You can do this alone or with any partner.
+
+1. Take one page of a script and mark everything that is not spoken.
+2. Sort the marks: place and time, action, tone, light and sound.
+3. For each, ask what the audience would see or hear.
+4. Cross out what nobody could see or hear. Why might the writer have put it there?
+5. Play one direction in two ways.
+6. Look for a direction hidden in the lines, such as “Put down that chair!”
+7. In an old play, look for brackets. Which directions come from an editor?
+
+If you are stuck, close your eyes and run the scene like a film. Where do you see nothing?
 
 ## Common Misconceptions
-- Stage directions are not legally binding instructions that productions must follow — they are authorial suggestions with varying degrees of authority.
-- In Shakespeare's texts, many stage directions were added by later editors rather than written by Shakespeare himself.
+- “The directions are read aloud.” As a rule they are not spoken. They are turned into play.
+- “Few directions mean a careless writer.” The company may have known what to do, or much was left open on purpose.
+- “All directions in Shakespeare are his own.” Later editors added many. Good editions mark them.
+- “A theater may always change what it likes.” For newer plays, the writer or the heirs give permission, and may set terms.
+- “A direction tells you the reason.” It often gives only the deed.
 
 ## Questions
 
 ```yaml
-- question: "Two scholars debate a production that ignores Beckett's precise stage directions. Scholar A says it is 'performing a different play.' Scholar B says the actors are just 'interpreting the text.' Which response best captures the key insight about stage directions?"
+- question: "“Enter ROSA, who had an unhappy childhood. She waters a plastic plant.” An actor asks, “What can I play here, and what not?” Which answer is right?"
   type: multiple-choice
   options:
-    - "Scholar A is correct: stage directions are legally binding and productions must follow them"
-    - "Scholar B is correct: stage directions are purely optional suggestions that any actor can freely ignore"
-    - "Both contain partial truths — directions carry different authority depending on the playwright, and diverging from them is always an interpretive act with meaningful consequences"
-    - "Stage directions are never part of the literary text — only dialogue matters"
-  answer: 2
-  explanation: "This topic's key insight is that the gap between a playwright's directions and a director's realization is itself an interpretive act. Stage directions are not legally binding, but they are not meaningless either — the degree of authority varies enormously (Shaw vs. Shakespeare vs. Beckett), and choosing to honor or ignore them is always a claim about the play. Option A overstates their authority; option B understates it; option D misidentifies the literary text."
+  - "The plant can be played; the childhood cannot be seen."
+  - "Both can be played, since both are in the script."
+  - "Neither can be played, because nothing is spoken."
+  - "The childhood can be played; a plastic plant cannot be watered."
+  answer: 0
+  explanation: "Watering can be shown. The childhood is a note that may help the actor, but the audience does not learn of it from this entrance."
 
-- question: "A student notes that Shakespeare's plays have very sparse stage directions and concludes Shakespeare was 'a careless playwright who didn't care about production details.' What does this analysis miss?"
+- question: "In an old play there is hardly more than “Enter” and “Exit”. What may you conclude for sure?"
   type: multiple-choice
   options:
-    - "Shakespeare wrote his plays to be read as literature, not performed"
-    - "Sparse directions in Shakespeare's texts reflect shared Elizabethan theatrical conventions — a company trained in those conventions needed far fewer written instructions"
-    - "Stage directions were added by editors to all Shakespeare texts and thus don't reflect his intentions"
-    - "Shakespeare preferred giving verbal direction to actors rather than writing instructions"
-  answer: 1
-  explanation: "The amount of detail in stage directions is not proportional to how much a playwright cared about production — it reflects what the playwright could assume. Elizabethan companies shared a deep set of theatrical conventions about space, movement, and performance style, so minimal text conveyed maximum information. Greek tragedy, Shakespeare, Shaw, and Beckett each calibrate their directions to what their original performance communities needed. Sparseness can mean high trust in convention, not indifference."
+  - "The writer did not care how it was played."
+  - "The actors stood still the whole time and only spoke their lines."
+  - "The rest has been lost over the years."
+  - "The page alone does not tell us how it was played."
+  answer: 3
+  explanation: "There may be many reasons: the company knew what to do, or the writer was there to tell them. From the page alone we cannot decide it."
 
-- question: "A playwright who writes minimal stage directions may be demanding more precision from performers, not granting more freedom — as in Beckett's exact but sparse instructions."
+- question: "A very short stage direction can be very strict."
   type: true-false
   answer: true
-  explanation: "Beckett's directions are brief but absolute — the precise number of steps, exact duration of pauses, exact positioning of props. 'Pause' in Beckett is structural, not ornamental. This shows that volume of directions is not equivalent to degree of authorial control. Brevity can mean exactness, not permissiveness. The comparison with Shaw (whose lengthy directions read like novelistic essays) illustrates that more words does not mean more authority over the production."
+  explanation: "“He takes nine steps” is short, and it leaves no choice about the number. A long direction can leave much more open."
 
-- question: "Stage directions and dialogue are equivalent forms of dramatic text — both reach the audience in the same way."
+- question: "The audience gets the stage directions in the same way as the dialogue."
   type: true-false
   answer: false
-  explanation: "This is the core distinction that makes drama different from other literary forms. Dialogue travels to the audience through actors' speech. Stage directions belong to an intermediate zone: they are written instructions for practitioners (directors, actors, designers) who then transform — or discard — them before anything reaches the audience. A stage direction is 'written text that exists primarily to disappear.' In a novel, every word reaches the reader directly; in drama, stage directions may never reach the audience at all."
+  explanation: "The dialogue is heard. A direction is turned into movement, light, sound or tone, and many people in the hall never think of the words behind it."
 
-- question: "What does it mean to say that a dramatic script contains 'at least two texts'? How does this distinguish drama from other literary forms?"
+- question: "“NOAH (kindly): You can keep it.” Change only the word in brackets so that the line means nearly the opposite. Then turn the bracket into an action."
   type: short-answer
-  answer: "One text is the dialogue, which reaches the audience directly through actors' spoken performance. The other is the stage directions — instructions to practitioners that are transformed, adapted, or discarded before anything reaches the audience. In a novel, every word on the page reaches the reader directly. In drama, stage directions exist in an intermediate zone, addressed to the company rather than the audience, existing 'primarily to disappear' into production choices. This duality — text that is written to be transformed — is unique to drama."
-  explanation: "Recognizing this duality is the foundation of dramaturgy: reading a play as literature means constructing an imagined production in your mind, with stage directions as architecture. When a production diverges from the directions (as they almost always do), the divergence itself is interpretive. The two-text framework explains why dramatic analysis must attend to both what is said and what is staged — and why the gap between them is where interpretation lives."
+  answer: "For example (coldly): now he wants nothing more to do with it. As an action: He pushes it across the table with one finger."
+  explanation: "The words stay the same, and the direction changes what they mean. An action does the work where a word for the tone did it before."
 ```
 
 ## Explainer
 
-Stage directions occupy a peculiar position in dramatic literature: they are written text that exists primarily to disappear. When you read a novel, every word on the page reaches the reader directly. When you read a play, the dialogue travels to a live audience through actors — but stage directions belong to an intermediate zone, written for practitioners who will then transform (or discard) them in production. This duality is what makes stage directions so interesting as a literary element. They are simultaneously authorial inscription and practical instruction, and the gap between the two reveals how drama works differently from all other literary forms.
+“He opens the box. Pause. He closes it again.” Nobody will speak these words, and yet a whole hall may hold its breath.
 
-**Stage directions** can be divided into two broad functions: they describe the world of the play (setting, time, physical environment) and they prescribe action within it (entrances and exits, gestures, tone of delivery). You've already studied theatrical conventions, so you know that drama is a collaborative art. Stage directions are the playwright's attempt to control that collaboration from the page. But the degree of control varies enormously across history and temperament. Greek tragedy offers almost no directions because the conventions of performance — masks, chorus, specific theater spaces — were shared knowledge. Shakespeare's Folio is similarly sparse: "Enter Hamlet" tells a company everything it needs because Elizabethan theatrical convention filled in the rest. Shaw's prefaces and stage directions, by contrast, read like short stories, describing characters' psychologies and physical appearances in novelistic detail that no audience could directly perceive.
+A stage direction is a part of a script that is not spoken. It is often in brackets or in slanted type.
 
-Beckett offers the most instructive case. His directions are minimal but absolute — the precise number of steps a character takes, the exact duration of a pause, the precise positioning of a lamp. Where Shaw's directions seem addressed to an imagined reader, Beckett's are addressed to the company with legal precision. "Pause" in Beckett is not ornamental; it is structural. This matters because it shows that brevity in stage directions does not equal permissiveness. A playwright who writes less may be demanding more exactness, not less.
+It gives four kinds of thing. It gives place and time: “A shed, at night.” It gives an action: “She sits.” It gives a tone: “(softly)”. It gives light and sound: “A bell rings.”
 
-The critical insight this topic builds toward is the **performance text** concept: a dramatic script contains at least two texts — the dialogue and the stage directions — and neither is complete without the other. When you read a play as literature, you are constructing an imagined production in your mind, using stage directions as architecture for that imagined space. When a production diverges from stage directions (as they almost always do), the divergence itself is an interpretive act. Reading stage directions analytically means asking: what does the playwright assume? What is left to performers? Where does authorial intention end and theatrical collaboration begin? These questions are unique to drama among literary forms.
+Two words come up often. “Enter” means that somebody comes on stage. “Exit” means that somebody goes off.
+
+Here is a short scene. “A kitchen, evening. MIRA, who has had a long day, comes in and drops her bag. JON (without turning round): There is soup. Outside, a car drives off.”
+
+Step 1: find place and time. It is a kitchen in the evening.
+
+Step 2: find the actions. Mira comes in and drops her bag.
+
+Step 3: find the manner. Jon speaks without turning round, a deed that goes with the line.
+
+Step 4: find the sound. A car drives off.
+
+Step 5: find what nobody can see. It is “who has had a long day”. The actor must turn it into a slow walk or a falling bag.
+
+Step 6: find what is open. Why does Jon not turn round? The director and the actor decide.
+
+Some writers give a lot. George Bernard Shaw opens “Arms and the Man” with a long description of a bedroom. It gives the season and year: “late in November in the year 1885”. The old Greek plays have come down to us with almost none.
+
+In old plays, editors have added directions to help readers. The Folger editions of Shakespeare mark such additions with brackets.
+
+Must directions be followed? In 1984 a theater near Boston set Samuel Beckett’s “Endgame” in a subway tunnel. Beckett objected. The play was performed, and the program printed his protest and the theater’s answer.

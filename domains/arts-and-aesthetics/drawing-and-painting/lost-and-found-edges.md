@@ -23,59 +23,91 @@ status: validated
 # Lost and Found Edges
 
 ## Core Idea
-A lost edge is where an object's outline merges softly with the background, often at lower value contrast; a found edge is sharp and well-defined. Using lost and found edges creates visual rhythm, directs attention, and prevents a drawing from looking flat or outlined. By varying edge quality, you suggest depth, light conditions, and compositional emphasis.
+Some edges in a drawing are clear and some disappear. An edge is found when light meets dark. It is lost when both sides have nearly the same gray, such as a black coat before a night sky. If the clear parts are well placed, a viewer fills in the rest. You decide which edges to lose, so it is not the same as leaving something out.
 
 ## How It's Best Learned
-Begin with a complete drawing, then selectively soften and sharpen edges using erasers, blending stumps, and controlled layering. Observe master drawings to see how artists handle edges around focal areas versus peripheral regions.
+1. Put a mug near a window or a lamp, with a dark thing behind it.
+2. Half close your eyes. Follow its rim with a finger in the air. Where does it vanish?
+3. Draw it lightly. Then shade both sides of the vanished place with the same gray.
+4. Make the opposite edge clear, with dark beside light.
+5. Look through a small hole in a paper strip at the lost place. If you see no border, it is lost.
+6. Ask somebody, or look again after a break. Can you still tell what it is?
+
+Work alone or with any partner.
+
+If you are stuck, number the two neighbors from 0 to 10 and bring the numbers together.
 
 ## Common Misconceptions
-A lost edge is not the same as an unfinished edge—it is a deliberate visual choice. Over-softening all edges creates a muddy, unfocused image.
+- “A lost edge is a place I forgot.” It is planned, and the found parts lead the viewer to it.
+- “To lose an edge I must smudge it.” Give both sides the same gray, and it goes without rubbing.
+- “Edges get lost only in the dark.” White beside white gets lost too.
+- “The more lost edges, the better.” If all are lost, there is nothing to hold on to.
+- “Different colors always make a clear edge.” Red and green can have the same gray.
 
 ## Questions
 
 ```yaml
-- question: "You complete a portrait and every boundary — the figure against the background, the hair against the sky, the clothing against the wall — is sharp and clearly defined. A mentor describes the result as looking 'like a coloring book.' Why?"
+- question: "In a drawing every edge is equally sharp, and it looks like a coloring book. What would change that most?"
   type: multiple-choice
   options:
-    - "You used too many tonal values, creating a technically complex but visually flat image"
-    - "Every edge is treated as a found edge, giving equal visual weight to focal and peripheral areas and eliminating compositional hierarchy"
-    - "You used too little contrast throughout, causing forms to blend into the background"
-    - "Your proportions are incorrect, which makes the figure look cartoonish regardless of edge treatment"
+    - "thicker outlines all round"
+    - "some edges matched in gray"
+    - "a larger sheet of paper"
+    - "more small details inside"
   answer: 1
-  explanation: "When every edge receives the same hard, consistent treatment, there is no variation to guide the viewer's eye. Found edges arrest attention; lost edges let the eye glide past. A drawing where all edges are found gives equal visual priority to peripheral areas (clothing, background) and the focal point (eyes, face), which destroys the compositional hierarchy that makes a drawing feel alive and directed. 'Coloring book' is apt: a coloring book outline is a uniform hard edge around every shape, undifferentiated by importance."
+  explanation: "Where two neighbors have the same gray, the edge gets lost, and the clear edges stand out more."
 
-- question: "In a portrait, which area would most logically receive the sharpest, most fully found edges?"
+- question: "You want viewers to look at the face first. What helps?"
   type: multiple-choice
   options:
-    - "The background wall, to anchor the composition in a stable ground plane"
-    - "The hair and clothing, to provide visual interest at the periphery of the figure"
-    - "The eyes and light-catching planes of the face, to direct the viewer's attention to the focal point"
-    - "The shadow side of the face, to make the shadow areas dramatically pop"
-  answer: 2
-  explanation: "Found edges are where you want the eye to land. In a portrait, that is almost always the eyes and the prominently lit, structurally important planes of the face. Masters like Sargent render these with precise, confident edges while allowing hair, clothing, and backgrounds to dissolve into lost edges that keep focus where it belongs. Sharpening the shadow side (Option D) would actually pull attention away from the lit focal areas. Sharpening the background (Option A) or peripheral clothing (Option B) competes with the face for attention."
+    - "Put the biggest step from light to dark there."
+    - "Outline the clothes more darkly than the face."
+    - "Lose the edges of the eyes and the mouth."
+    - "Give the wall behind it a sharp pattern."
+  answer: 0
+  explanation: "A strong edge draws the eye. It is a tool, not a law: some pictures do it another way."
 
-- question: "Deliberately softening edges at the periphery of a composition while sharpening edges at the focal area is a technique for controlling where the viewer's eye travels through the image."
+- question: "A dark coat before a wall of the same dark gray has a lost edge."
   type: true-false
   answer: true
-  explanation: "This is the core function of lost and found edges as a compositional tool. Found edges arrest the eye because the visual system is wired to detect contrast boundaries; lost edges allow the eye to pass through without stopping. By placing found edges at the focal point and losing edges elsewhere, you create a natural hierarchy: the viewer's gaze lands on the sharpest areas first, then drifts through the softer peripheral areas, creating a sense of movement and guided discovery rather than the flat, uniform attention distribution of a coloring-book outline."
+  explanation: "Both sides are alike, so there is no step to see."
 
-- question: "A lost edge in a drawing indicates that the artist ran out of time or left that area unfinished."
+- question: "A lost edge shows that the artist ran out of time."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about lost edges. A lost edge is a deliberate visual choice, not an accident or oversight. It is created intentionally by reducing value contrast between adjacent areas, blending tones together, or softening boundaries with a stump or eraser. A well-placed lost edge requires the same craft as a well-placed found edge — the difference is that the lost edge asks the artist to suppress the instinct to define every boundary, which takes deliberate restraint. Over-softening all edges produces a muddy, unfocused image; the skill is in choosing which edges to lose."
+  explanation: "It is planned. The clear parts nearby still tell the viewer what the shape is."
 
-- question: "Why is it a mistake to draw every boundary with an equally hard, consistent edge? What does varying edge quality accomplish that uniform outlining cannot?"
+- question: "Name two ways to make an edge disappear without erasing the thing."
   type: short-answer
-  answer: "A consistent hard outline around every form ignores how light and spatial relationships actually create boundaries. High value contrast produces found edges that attract the eye; similar values produce lost edges that let the eye pass. Uniform hard edges give equal visual weight to every part of the drawing, destroying compositional hierarchy — the viewer's eye has nowhere specific to land and no natural path to travel. Varying edge quality creates a hierarchy: found edges at the focal point arrest attention, while lost edges in peripheral areas let the eye glide through, creating depth, visual rhythm, and a sense of selective focus that mirrors how we actually perceive a scene."
-  explanation: "The practical target is roughly 20% found edges at most — enough sharpness to feel resolved, but not so much that every boundary competes for equal attention. This ratio is one of the clearest markers separating intermediate from advanced drawing, and it costs nothing to implement except the awareness that not all edges deserve equal treatment."
+  answer: "Give both sides the same gray. Or let the gray change so slowly that no border can be seen."
+  explanation: "Check it through a small hole in a strip of paper: if you cannot find the border, the edge is lost."
 ```
 
 ## Explainer
 
-From your work with value and blending, you understand how to create smooth tonal transitions and how light and shadow define form. Lost and found edges take that understanding one step further by asking: what happens at the boundary where one form meets another, or where an object meets the background? The answer — which most beginners miss — is that these boundaries are not uniform. Some edges are crisp and sharp; others dissolve softly into their surroundings. This variation is not random. It follows the logic of light, attention, and compositional design.
+Look at a dark coat in the evening. Where the lamp shines on it, you see its rim. Where the night begins, you do not. Still, you see a whole coat.
 
-A **found edge** occurs where there is high value contrast between two adjacent areas — a dark object against a bright background, or a sunlit surface meeting a deep shadow. Your eye locks onto these edges because the visual system is wired to detect contrast boundaries. A **lost edge** occurs where adjacent values are close — a shadowed side of a face merging into a dark background, or two similar-toned surfaces meeting at a gentle curve. At these boundaries, the edge seems to disappear; the forms bleed into one another. Both types are present in nearly every scene you observe, but beginners tend to draw every edge as a found edge — a hard, consistent outline around every form — because they are drawing what they know is there rather than what they actually see.
+A found edge is where light meets dark. A lost edge is where two neighbors are nearly the same gray.
 
-The artistic power of lost and found edges lies in their effect on the viewer's eye. Found edges arrest attention; lost edges let the eye glide past. By strategically placing found edges at your focal point and losing edges in peripheral areas, you create a natural hierarchy of attention within the drawing. The viewer's gaze lands on the sharp edges first and then drifts through the softer areas, creating a sense of movement and discovery. This is why portraits by masters like Sargent feel so alive: the eyes and the light-catching planes of the face are rendered with razor-sharp found edges, while the hair, clothing, and background dissolve into lost edges that keep the focus where it belongs.
+An edge needs two sides. The same gray jug can be found before a white wall and lost before a gray one.
 
-To practice, take a completed drawing and consciously edit the edges. Identify your focal area and sharpen the edges there using precise, confident marks or increased value contrast. Then move to the periphery and soften edges with a blending stump, a finger, or by reducing value contrast between adjacent areas. The rule of thumb is that you want no more than about twenty percent of your edges to be fully found — the rest should range from slightly soft to completely lost. This ratio prevents the drawing from looking like a coloring book while ensuring it has enough sharpness to feel resolved. Edge control is one of the clearest markers separating intermediate work from advanced work, and it costs nothing to implement — only the awareness that not all boundaries deserve equal treatment.
+To compare grays, use a scale from 0, white paper, to 10, black. The bigger the difference, the clearer the edge.
+
+Many beginners draw a line round everything, because they know where the thing stops.
+
+Here is a pear in lamp light, from start to end.
+
+1. The light side of the pear is 2, and the wall behind it is 7. The difference is 5, so this edge is found.
+2. The dark side of the pear is 8, and the table shadow is 5. The difference is 3, so this edge is soft.
+3. You want it lost, so shade the table beside it to 8. Now the difference is 0.
+4. Erase the outline there.
+5. Look through a small hole in a paper strip. You see no border.
+6. Step back. It is still a pear, because the light side and the stalk are clear.
+
+There are two ways to lose an edge. You can match the grays. Or you can let one gray run slowly into the other. An old Italian word for slow, smoky changes is sfumato.
+
+Rubbing alone does not lose an edge if black still stands beside white.
+
+If you lose everything, the viewer has nothing to hold on to. There is no right number of lost edges.
+
+To test your picture, half close your eyes. You can also show it to somebody for three seconds.

@@ -11,8 +11,8 @@
    "next": "Ask yourself: was the lid on, was the heat low, did it rest?"
   },
   "misses-the-steam": {
-   "means": "You may think water alone does it.",
-   "next": "Ask yourself: what cooks the top layer?"
+   "means": "You may think of the lid and the heat first, while the amount of water explains it.",
+   "next": "Compare the cups of water with the cups of grain."
   },
   "heats-it-again": {
    "means": "You may know that heat kills germs.",
@@ -27,7 +27,7 @@
    "next": "Tell yourself: cold only slows them; count the days."
   },
   "counts-days-only": {
-   "means": "You may think the refrigerator makes up for them.",
+   "means": "You may be counting days, while here the warm hours count.",
    "next": "Begin with the moment the heat went off."
   },
   "wrong-group": {

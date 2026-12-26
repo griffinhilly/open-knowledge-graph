@@ -67,6 +67,11 @@
    "looks": "names another cause",
    "suggests": "wind has many",
    "next": "what would change if the Earth stood still?"
+  },
+  "forgets-rest-and-equator": {
+   "looks": "sees an effect where there is none at all",
+   "suggests": "may have missed that it is at rest, or moves level at the equator",
+   "next": "ask: is it moving, and is it away from the equator?"
   }
  },
  "tasks": [
@@ -308,7 +313,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r1"
      },
@@ -317,7 +322,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r2"
      },
@@ -326,7 +331,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r3"
      },
@@ -335,7 +340,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r4"
      },
@@ -344,7 +349,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r5"
      },
@@ -353,7 +358,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r6"
      },
@@ -362,7 +367,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r7"
      },
@@ -371,7 +376,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r8"
      },
@@ -451,7 +456,7 @@
       "t": "A rock rests on a hillside in Norway.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r17"
@@ -460,7 +465,7 @@
       "t": "A lake at 40° north lies perfectly still.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r18"
@@ -469,7 +474,7 @@
       "t": "A balloon drifts level along the equator toward the west.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r19"
@@ -478,7 +483,7 @@
       "t": "A parked truck in Canada stands there for a week.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r20"
@@ -487,7 +492,7 @@
       "t": "A ship glides level across the equator, at the very moment of crossing.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r21"
@@ -496,7 +501,7 @@
       "t": "A tower at the South Pole sways not at all.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r22"
@@ -505,7 +510,7 @@
       "t": "Air lies calm over a valley in Peru at 12° south.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r23"
@@ -514,7 +519,7 @@
       "t": "A buoy at anchor in still water keeps its place.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r24"
@@ -524,7 +529,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r25"
      },
@@ -533,7 +538,7 @@
       "g": "y",
       "e": {
        "l": "thinks-it-never-counts",
-       "z": "thinks-there-is-none"
+       "z": "thinks-it-never-counts"
       },
       "w": "r26"
      },
@@ -559,7 +564,7 @@
       "t": "A boulder has lain in one place in Iceland for a thousand years.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r29"
@@ -568,7 +573,7 @@
       "t": "A drone hovers over one spot in Finland.",
       "g": "z",
       "e": {
-       "y": "thinks-it-always-counts",
+       "y": "forgets-rest-and-equator",
        "l": "thinks-there-is-none"
       },
       "w": "r30"

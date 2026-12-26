@@ -1,0 +1,119 @@
+{
+ "title": "What kind of person?",
+ "intro": "You are learning virtue ethics, which begins with the question what kind of person to be.",
+ "errors": {
+  "takes-another-part": {
+   "means": "You may see that something is not quite right, and not yet what.",
+   "next": "Go through four questions: what did the person do? Why? With what feeling? Was the case seen rightly?"
+  },
+  "feeling-for-reason": {
+   "means": "A wrong motive can look like a lack of joy.",
+   "next": "Ask: what does the person want to get, and how does it feel to the person?"
+  },
+  "deed-for-person": {
+   "means": "You may be going by the topic of the question.",
+   "next": "Ask: would the answer be “do this” or “be like this”?"
+  },
+  "moment-for-life": {
+   "means": "A good life can sound like a pleasant evening.",
+   "next": "Ask: how long a time does the question look at?"
+  }
+ },
+ "tasks": {
+  "what-is-still-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether you can find the part of a full virtue that is missing."
+  },
+  "deed-person-or-life": {
+   "title": "Deed, person or life?",
+   "about": "This checks whether you can tell what a question looks at."
+  },
+  "two-virtues-one-sentence": {
+   "title": "Two virtues at once",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two virtues pull at you:\n{c}",
+   "say": "Say what each virtue asks for.\nWrite what somebody would say who has only the first, then somebody who has only the second.\nThen find words or an act that serve both. One way:\n{x}\nWhat did you have to notice about this person and this moment to find it? That is practical wisdom.",
+   "watch": [
+    {
+     "see": "If your sentence is kind and leaves out the truth:",
+     "means": "One of the two virtues has won.",
+     "next": "Add the fact in five words."
+    },
+    {
+     "see": "If your sentence is true and stings:",
+     "means": "The other virtue has won.",
+     "next": "Say first what you honestly liked, or ask what the person wants to know."
+    },
+    {
+     "see": "If you would choose other words for another person:",
+     "means": "That is the very point of practical wisdom.",
+     "next": "Say which fact about the person changes the words."
+    },
+    {
+     "see": "If there is no way to serve both:",
+     "means": "That can happen.",
+     "next": "Choose, and say what you are sorry about."
+    }
+   ],
+   "values": {
+    "Honesty and kindness. A friend asks how you liked her poem, and you found it weak.": "Honesty and kindness. A friend asks how you liked her poem, and you found it weak.",
+    "Courage and care. Your team climbs on a shaky wall and calls for you.": "Courage and care. Your team climbs on a shaky wall and calls for you.",
+    "Fairness and mercy. Tim was late for the third time, and the rule says that he sits out. He looks worn out.": "Fairness and mercy. Tim was late for the third time, and the rule says that he sits out. He looks worn out.",
+    "Loyalty and truthfulness. A friend wants you to say that he was at your house.": "Loyalty and truthfulness. A friend wants you to say that he was at your house.",
+    "“The line with the gate stayed with me. I got lost in the middle. Shall we look at it together?”": "“The line with the gate stayed with me. I got lost in the middle. Shall we look at it together?”",
+    "to say no aloud takes courage too: “I am not going up there, and I would like you to come down.”": "To say no aloud takes courage too: “I am not going up there, and I would like you to come down.”",
+    "the rule holds, and somebody asks him what is going on and whether he needs help": "The rule holds, and somebody asks him what is going on and whether he needs help.",
+    "“I will not say that. But I will come with you when you explain it.”": "“I will not say that. But I will come with you when you explain it.”"
+   }
+  },
+  "what-would-you-answer": {
+   "title": "What would you answer?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An objection to virtue ethics:\n“{o}”",
+   "say": "Make the objection stronger with an example of your own.\nThen answer as somebody who holds the view. Some thoughts:\n{x}\nSay what is left over.\nThen turn it round. Does a view that goes by rules or by results have the same problem?",
+   "watch": [
+    {
+     "see": "If your example is about somebody bad:",
+     "means": "The objection is about hard cases for good people.",
+     "next": "Choose two people who both mean well."
+    },
+    {
+     "see": "If your answer only repeats “be good”:",
+     "means": "The critic will not be satisfied.",
+     "next": "Name the virtue and what it would notice here."
+    },
+    {
+     "see": "If rules have the same trouble:",
+     "means": "That is often true.",
+     "next": "Say whether it helps the view or only shares the problem."
+    },
+    {
+     "see": "If something is left over:",
+     "means": "That is honest.",
+     "next": "Put it as a question."
+    }
+   ],
+   "values": {
+    "It does not tell me what to do. “Be wise” is no help on a Tuesday morning.": "It does not tell me what to do. “Be wise” is no help on a Tuesday morning.",
+    "Good people disagree. Which one should I follow?": "Good people disagree. Which one should I follow?",
+    "If I ask all day whether I am virtuous, I think only of myself.": "If I ask all day whether I am virtuous, I think only of myself.",
+    "Some grow up with good examples and some do not. It is unfair to judge people by that.": "Some grow up with good examples and some do not. It is unfair to judge people by that.",
+    "words such as honest, cruel or fair do say something: do what is honest; and rules need a good eye as well": "Words such as honest, cruel or fair do say something: do what is honest. And rules need a good eye as well.",
+    "maybe there is more than one good way; they agree on much that they would never do; two doctors differ too": "Maybe there is more than one good way. Good people agree on much that they would never do. Two doctors differ too.",
+    "whoever is kind thinks of the other person; the question about oneself is for quiet hours": "Whoever is kind thinks of the other person. The question about oneself is for quiet hours.",
+    "Aristotle did think that upbringing matters much; one can start late; and to say what is good is not yet to look down on somebody": "Aristotle did think that upbringing matters much. One can start late. And to say what is good is not yet to look down on somebody."
+   }
+  }
+ },
+ "lines": {
+  "part": "Virtue ethics looks at four things. Which one is missing here? Tap one. Then tap the check mark.",
+  "part.a": "The wish is good, and nothing is done.",
+  "part.r": "The act is right, and it is done for a gain or for show.",
+  "part.f": "The act and the reason are right, and it is done with an inner groan.",
+  "part.w": "The person means well and acts, and overlooks what this case needs.",
+  "ask": "What does the question look at? Tap one. Then tap the check mark.",
+  "ask.d": "The answer would say what to do here, or whether one act was right.",
+  "ask.p": "The answer would name a trait, or how one comes to have it.",
+  "ask.l": "The answer would look at many years, or at all that a good life needs."
+ }
+}

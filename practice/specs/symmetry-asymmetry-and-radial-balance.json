@@ -1,0 +1,918 @@
+{
+ "topic": "symmetry-asymmetry-and-radial-balance",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: symmetry can be checked square by square, balance has to be judged by people",
+  "fact": "a mirror is there or not; anybody who checks finds the same",
+  "judge": "whether a picture seems steady, calm or lively is a judgment; people often agree, not always",
+  "pairs": "to check a mirror you need pairs: same row, same distance from the line; one pair that differs breaks it",
+  "mend": "a broken pair can be mended on either side, so there are two ways to mend one break",
+  "logic": "every exact mirror has equal amounts on both sides; equal amounts do not make a mirror"
+ },
+ "can": {
+  "mend": {
+   "claim": "produce",
+   "does": "finds the square that breaks a mirror"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a fact about a picture from a judgment, and both from a contradiction"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "makes a mirror picture asymmetrical and keeps it steady in the eyes of others"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "writes a short argument that a mirror has equal amounts, and shows why the reverse fails"
+  }
+ },
+ "errors": {
+  "right-row-wrong-square": {
+   "looks": "finds the row, but picks a square that already has its twin",
+   "suggests": "may count from the wrong end",
+   "next": "number the squares 1 to 5; 1 goes with 5, 2 goes with 4"
+  },
+  "picks-a-whole-row": {
+   "looks": "picks a square in a row that is in order",
+   "suggests": "may go by a dark spot that catches the eye",
+   "next": "read each row from both ends until one differs"
+  },
+  "takes-taste-for-fact": {
+   "looks": "treats a judgment as something that can be measured",
+   "suggests": "may feel sure, and take that for proof",
+   "next": "ask: could two careful people disagree after looking closely?"
+  },
+  "takes-fact-for-taste": {
+   "looks": "treats something that can be checked as an opinion",
+   "suggests": "may think that everything about art is opinion",
+   "next": "ask: how would I check it? count, fold, measure"
+  },
+  "misses-the-contradiction": {
+   "looks": "does not see that the two parts of the sentence cannot both be true",
+   "suggests": "may read only the first half",
+   "next": "draw the smallest case, three squares in a row"
+  },
+  "sees-a-contradiction-that-is-not-there": {
+   "looks": "calls a possible sentence impossible",
+   "suggests": "nothing in this sentence rules the rest out. A picture can be like this.",
+   "next": "Draw the smallest picture that fits it."
+  }
+ },
+ "tasks": [
+  {
+   "id": "mend-the-mirror",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLDLL, DLLLD, LDDDL, LDLLL, DDLDD",
+      "a": "row 4, square 2",
+      "no": {
+       "row 4, square 1": "right-row-wrong-square",
+       "row 3, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "⬛ ⬛ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DDLLL, LDDDL, LDLLD, LDDDL, DDLLD",
+      "a": "row 1, square 5",
+      "no": {
+       "row 4, square 5": "picks-a-whole-row",
+       "row 1, square 2": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDLDD, LDDDL, DLDLD, DLDDD, LLDLL",
+      "a": "row 4, square 2",
+      "no": {
+       "row 1, square 3": "picks-a-whole-row",
+       "row 4, square 3": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLDLD, LLDLD, LLLLL, LLDLD, LLDLL",
+      "a": "row 1, square 5",
+      "no": {
+       "row 4, square 2": "picks-a-whole-row",
+       "row 1, square 2": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DDDDD, DLDLD, LDDDL, DLDDD, LLLLL",
+      "a": "row 4, square 4",
+      "no": {
+       "row 2, square 4": "picks-a-whole-row",
+       "row 2, square 3": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "⬛ ⬛ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DDLLD, DLLDL, DLDDD, DLLDD, DDLLD",
+      "a": "row 2, square 5",
+      "no": {
+       "row 1, square 2": "picks-a-whole-row",
+       "row 1, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "⬛ ⬛ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDLLD, DDDDD, LDLDL, LLLLL, LLDLL",
+      "a": "row 1, square 2",
+      "no": {
+       "row 1, square 3": "right-row-wrong-square",
+       "row 2, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DLLLL, LDDLL, DDLLD, LLDLL, DLLLL",
+      "a": "row 2, square 2",
+      "no": {
+       "row 1, square 2": "picks-a-whole-row",
+       "row 2, square 4": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: DLLLD, LDLDL, DLLLD, LDLLL, DDLDD",
+      "a": "row 4, square 4",
+      "no": {
+       "row 4, square 1": "right-row-wrong-square",
+       "row 3, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬛ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LDLLL, DLLDD, DDDLL, DLLDD, DDLLL",
+      "a": "row 1, square 1",
+      "no": {
+       "row 4, square 3": "picks-a-whole-row",
+       "row 1, square 3": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DLLLD, LLLLL, LLLDL, DDDDD, LLLLL",
+      "a": "row 3, square 4",
+      "no": {
+       "row 2, square 4": "picks-a-whole-row",
+       "row 2, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: LLDLD, DDLDL, LLLLD, DDLDL, LLLLD",
+      "a": "row 5, square 3",
+      "no": {
+       "row 2, square 2": "picks-a-whole-row",
+       "row 2, square 3": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDDDD, LDDDL, DLLLD, DDLLD, LLDLL",
+      "a": "row 4, square 2",
+      "no": {
+       "row 4, square 3": "right-row-wrong-square",
+       "row 3, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "⬛ ⬛ ⬛ ⬜ ⬜\n⬜ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬛ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDDLL, LLLDL, DDDLD, DLLDL, DDDLL",
+      "a": "row 4, square 1",
+      "no": {
+       "row 5, square 1": "picks-a-whole-row",
+       "row 4, square 2": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\nRow by row, D dark, L light: LLDLL, LDDDD, DLDLD, DDDDD, DLDLD",
+      "a": "row 2, square 5",
+      "no": {
+       "row 2, square 2": "right-row-wrong-square",
+       "row 1, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLDLL, DDLLD, LDLLL, DDLLL, LLDLL",
+      "a": "row 2, square 5",
+      "no": {
+       "row 2, square 1": "right-row-wrong-square",
+       "row 5, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: DDLDD, DDLDL, DLDLD, DLLLD, DDDDD",
+      "a": "row 2, square 5",
+      "no": {
+       "row 5, square 4": "picks-a-whole-row",
+       "row 5, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "⬜ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛\n⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬛ ⬛ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDD, LDDDD, DLLDL, LDDLD, LDDDD",
+      "a": "row 2, square 4",
+      "no": {
+       "row 1, square 4": "picks-a-whole-row",
+       "row 1, square 3": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\nRow by row, D dark, L light: DLLLL, DLLLD, DDDDD, LLDLL, DLDLD",
+      "a": "row 1, square 1",
+      "no": {
+       "row 1, square 4": "right-row-wrong-square",
+       "row 5, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "⬛ ⬜ ⬜ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DLLDL, DLDLD, DLLDD, DLDLD, LLLDL",
+      "a": "row 1, square 1",
+      "no": {
+       "row 4, square 1": "picks-a-whole-row",
+       "row 1, square 4": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "⬛ ⬛ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DDDLD, DDDDD, DDLDD, DLLLD, LLDLL",
+      "a": "row 1, square 4",
+      "no": {
+       "row 1, square 1": "right-row-wrong-square",
+       "row 2, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\nRow by row, D dark, L light: DLDLD, LLLLD, LLLLD, LLLLD, DLLLD",
+      "a": "row 5, square 3",
+      "no": {
+       "row 5, square 5": "right-row-wrong-square",
+       "row 4, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDDDL, LDDDL, LLDLD, LLDLL, DDLDD",
+      "a": "row 3, square 5",
+      "no": {
+       "row 1, square 1": "picks-a-whole-row",
+       "row 1, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "⬛ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DDDDL, LLLLL, LDLDD, LLLLL, DLDDL",
+      "a": "row 1, square 2",
+      "no": {
+       "row 2, square 3": "picks-a-whole-row",
+       "row 2, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DLDLD, DDDDL, DLLLD, DDLDD, LLDLL",
+      "a": "row 2, square 5",
+      "no": {
+       "row 2, square 2": "right-row-wrong-square",
+       "row 5, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "⬜ ⬜ ⬜ ⬛ ⬜\n⬜ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬛ ⬛ ⬜\n⬜ ⬜ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLLDL, LLDDD, LLDDL, LLDDD, LLLDD",
+      "a": "row 5, square 5",
+      "no": {
+       "row 4, square 5": "picks-a-whole-row",
+       "row 5, square 2": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: DLLLD, DLLLD, DDDDL, DLLLD, LLDLL",
+      "a": "row 3, square 1",
+      "no": {
+       "row 3, square 3": "right-row-wrong-square",
+       "row 2, square 3": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "⬜ ⬛ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬛\n⬜ ⬜ ⬜ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDLDD, LDLDD, LLLLD, LLLDD, LDLDD",
+      "a": "row 2, square 2",
+      "no": {
+       "row 5, square 3": "picks-a-whole-row",
+       "row 2, square 3": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLDLD, LLLLL, DLDLD, DLDLD, LLLLL",
+      "a": "row 1, square 1",
+      "no": {
+       "row 4, square 1": "picks-a-whole-row",
+       "row 4, square 2": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "⬛ ⬜ ⬜ ⬛ ⬜\n⬜ ⬜ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬛ ⬜\nRow by row, D dark, L light: DLLDL, LLLDD, DLLLD, LDLDD, DLLDL",
+      "a": "row 2, square 2",
+      "no": {
+       "row 1, square 2": "picks-a-whole-row",
+       "row 1, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬛ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLLLL, LDDDL, DDDDD, LDDDL, DLDLL",
+      "a": "row 5, square 5",
+      "no": {
+       "row 5, square 3": "right-row-wrong-square",
+       "row 1, square 5": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "⬜ ⬛ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬛ ⬛ ⬛\n⬜ ⬛ ⬜ ⬛ ⬜\n⬜ ⬛ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LDLLL, LDLDD, DLDDD, LDLDL, LDLLL",
+      "a": "row 4, square 5",
+      "no": {
+       "row 1, square 5": "picks-a-whole-row",
+       "row 4, square 2": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DLDLD, LLLLL, DLDLD, DLLLD, DDDDL",
+      "a": "row 5, square 5",
+      "no": {
+       "row 2, square 4": "picks-a-whole-row",
+       "row 5, square 4": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "⬛ ⬛ ⬛ ⬛ ⬜\n⬛ ⬛ ⬛ ⬜ ⬜\n⬛ ⬜ ⬛ ⬛ ⬜\n⬛ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬛ ⬜\nRow by row, D dark, L light: DDDDL, DDDLL, DLDDL, DDLLL, DDDDL",
+      "a": "row 4, square 3",
+      "no": {
+       "row 4, square 4": "right-row-wrong-square",
+       "row 1, square 4": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LLLLL, LLDLL, DLLDD, DLLLD, DDLDD",
+      "a": "row 3, square 2",
+      "no": {
+       "row 4, square 2": "picks-a-whole-row",
+       "row 4, square 3": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "⬛ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬜ ⬜ ⬜ ⬜\nRow by row, D dark, L light: DLLLL, LDLDD, DDLLL, DDLDD, DLLLL",
+      "a": "row 4, square 1",
+      "no": {
+       "row 1, square 5": "picks-a-whole-row",
+       "row 1, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "⬜ ⬛ ⬛ ⬛ ⬜\n⬜ ⬜ ⬜ ⬜ ⬜\n⬜ ⬛ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬛\nRow by row, D dark, L light: LDDDL, LLLLL, LDDLL, DDLDD, DDLDD",
+      "a": "row 3, square 4",
+      "no": {
+       "row 3, square 3": "right-row-wrong-square",
+       "row 4, square 4": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "⬜ ⬛ ⬛ ⬛ ⬛\n⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬛ ⬛ ⬜ ⬜\n⬜ ⬜ ⬛ ⬜ ⬜\n⬜ ⬛ ⬛ ⬛ ⬛\nRow by row, D dark, L light: LDDDD, LLLLL, DDDLL, LLDLL, LDDDD",
+      "a": "row 4, square 3",
+      "no": {
+       "row 5, square 3": "picks-a-whole-row",
+       "row 4, square 5": "right-row-wrong-square"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "⬜ ⬜ ⬜ ⬜ ⬜\n⬛ ⬜ ⬜ ⬜ ⬛\n⬜ ⬛ ⬛ ⬛ ⬜\n⬛ ⬜ ⬛ ⬜ ⬛\n⬜ ⬛ ⬜ ⬜ ⬜\nRow by row, D dark, L light: LLLLL, DLLLD, LDDDL, DLDLD, LDLLL",
+      "a": "row 5, square 4",
+      "no": {
+       "row 5, square 1": "right-row-wrong-square",
+       "row 3, square 1": "picks-a-whole-row"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "⬜ ⬜ ⬛ ⬜ ⬜\n⬛ ⬛ ⬜ ⬛ ⬛\n⬛ ⬛ ⬜ ⬛ ⬜\n⬛ ⬜ ⬜ ⬛ ⬛\n⬜ ⬜ ⬛ ⬜ ⬜\nRow by row, D dark, L light: LLDLL, DDLDD, DDLDL, DLLDD, LLDLL",
+      "a": "row 4, square 2",
+      "no": {
+       "row 5, square 4": "picks-a-whole-row",
+       "row 4, square 4": "right-row-wrong-square"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-judge-or-impossible",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "f": "You can check it on the picture",
+     "j": "People have to judge it",
+     "x": "It cannot be true of any picture"
+    },
+    "items": [
+     {
+      "t": "Its left half is the mirror of its right half.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "There are more dark squares above the middle than below.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The largest shape touches the left edge.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Five equal petals stand around one point.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Nothing stands in the exact center.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Turned upside down, it looks the same.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The two towers have the same height.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "One of its nine tiles is turned another way than the rest.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The red shape is nearer to the edge than the blue one.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "No fold gives two equal halves.",
+      "g": "f",
+      "e": {
+       "j": "takes-fact-for-taste",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Its left side seems about to tip over.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The empty right side makes it restful.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "This mirror plan looks more solemn than the other.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The small dark bird holds the big pale hill in balance.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The picture feels crowded.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "It would be livelier with the door off center.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The two halves match so well that it is dull.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The wheel in the middle seems to spin.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Asymmetry suits this story better.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "Both sides pull equally strongly on me.",
+      "g": "j",
+      "e": {
+       "f": "takes-taste-for-fact",
+       "x": "sees-a-contradiction-that-is-not-there"
+      }
+     },
+     {
+      "t": "The halves mirror each other, but only the left has a window.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It is an exact mirror, with four dark squares left of the line and five right of it.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Everything is the same size, and one part is the largest.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It is a mirror picture, and the bird is higher on the right than its twin on the left.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Eight equal rays stand evenly around the middle, and one side has no rays.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "All five shapes are round, and one of the five is a square.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The only dot stands in the middle and also in the corner.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The halves are twins, but only one half has any color in it.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A quarter turn changes nothing, yet only the top edge has a dark square.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The mirror line runs down the middle, and every single part is to its left.",
+      "g": "x",
+      "e": {
+       "f": "misses-the-contradiction",
+       "j": "misses-the-contradiction"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-mirror-to-steady",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a table with a jug in the middle and one cup on each side",
+      "b": "both cups on one side"
+     },
+     {
+      "a": "a gate with a tree on each side",
+      "b": "one tree gone, the other much larger"
+     },
+     {
+      "a": "a face in the middle and an equal star left and right",
+      "b": "the face moved toward one edge"
+     },
+     {
+      "a": "a title in the middle and an equal picture left and right",
+      "b": "one picture twice as wide, the other gone"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your mirror picture: {a}",
+   "ask": "draw it quickly as an exact mirror; plain shapes will do, or tear them from paper | now break the mirror: {b} | move, enlarge, shrink or darken the parts until the picture seems steady to you again; no new mirror | write one sentence that can be checked and one that is only your judgment | ask somebody which way it would tip on a finger; alone: turn it upside down and look again | if the answers differ, change one thing and ask once more | without sight: use three cups and a tray, feel the distances, and judge by touch",
+   "watch": [
+    {
+     "see": "you end with a mirror again",
+     "means": "the easiest way to be steady",
+     "next": "keep one side with fewer parts than the other"
+    },
+    {
+     "see": "two people disagree about which way it tips",
+     "means": "nobody has to be wrong: that is a judgment",
+     "next": "write down both answers and what each of them looked at"
+    },
+    {
+     "see": "the sentence that can be checked has “nice” or “calm” in it",
+     "means": "that word is a judgment",
+     "next": "use a number, a place or a distance"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "equal-is-not-enough",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "three rows of three squares"
+     },
+     {
+      "n": "three rows of five squares"
+     },
+     {
+      "n": "two rows of six squares"
+     }
+    ]
+   },
+   "materials": "squared paper or a ruler, pencil",
+   "setup": "your field: {n}",
+   "ask": "fill some squares so that left and right mirror each other | explain in two or three sentences why both sides must have the same number of dark squares, whatever mirror you draw | hint: pair each dark square with its twin; what about the middle column? | now the other way: fill the field again with equal numbers left and right, but with no mirror | so what is wrong with the argument “equal numbers, therefore mirror”? | write a rule that is always true, beginning with “If a picture is an exact mirror, then ...”",
+   "watch": [
+    {
+     "see": "the reason is one example",
+     "means": "one drawing cannot show “always”",
+     "next": "say it for any dark square: where is its twin?"
+    },
+    {
+     "see": "the middle column causes trouble",
+     "means": "its squares are their own twins and belong to neither side",
+     "next": "leave them out of the count"
+    },
+    {
+     "see": "the second field turns out to be a mirror",
+     "means": "easy to do by accident",
+     "next": "move one dark square one row down"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming the three plans": "balance-symmetrical-asymmetrical-radial",
+  "mirror, turn and slide": "symmetry-types-characteristics-and-effects",
+  "whether symmetry is more beautiful": "taste; one study is told on the page, nothing is scored",
+  "merge": "could be one page with balance-symmetrical-asymmetrical-radial"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5937629/fullTextXML",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3485801/fullTextXML"
+ ],
+ "lines": {
+  "mend.i1": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i1.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i2": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i2.why": "Square 5 of row 1 should match square 5 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i3": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i3.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i4": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i4.why": "Square 5 of row 1 should match square 5 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i5": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i5.why": "In row 4, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i6": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i6.why": "Square 5 of row 2 should match square 5 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i7": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i7.why": "In row 1, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i8": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i8.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i9": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i9.why": "In row 4, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i10": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i10.why": "Square 1 of row 1 should match square 1 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i11": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i11.why": "In row 3, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i12": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i12.why": "Square 3 of row 5 should match square 3 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i13": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i13.why": "In row 4, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i14": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i14.why": "Square 1 of row 4 should match square 1 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i15": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i15.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i16": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i16.why": "Square 5 of row 2 should match square 5 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i17": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i17.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i18": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i18.why": "Square 4 of row 2 should match square 4 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i19": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i19.why": "In row 1, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i20": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i20.why": "Square 1 of row 1 should match square 1 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i21": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i21.why": "In row 1, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i22": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i22.why": "Square 3 of row 5 should match square 3 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i23": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i23.why": "In row 3, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i24": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i24.why": "Square 2 of row 1 should match square 2 of row 5. One is dark, one is light. All other pairs match.",
+  "mend.i25": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i25.why": "In row 2, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i26": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i26.why": "Square 5 of row 5 should match square 5 of row 1. One is dark, one is light. All other pairs match.",
+  "mend.i27": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i27.why": "In row 3, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i28": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i28.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i29": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i29.why": "In row 1, square 1 should match square 5. One is dark, one is light. All other pairs match.",
+  "mend.i30": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i30.why": "Square 2 of row 2 should match square 2 of row 4. One is dark, one is light. All other pairs match.",
+  "mend.i31": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i31.why": "In row 5, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i32": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i32.why": "Square 5 of row 4 should match square 5 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i33": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i33.why": "In row 5, square 5 should match square 1. One is dark, one is light. All other pairs match.",
+  "mend.i34": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i34.why": "Square 3 of row 4 should match square 3 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i35": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i35.why": "In row 3, square 2 should match square 4. One is dark, one is light. All other pairs match.",
+  "mend.i36": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i36.why": "Square 1 of row 4 should match square 1 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i37": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i37.why": "In row 3, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i38": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i38.why": "Square 3 of row 4 should match square 3 of row 2. One is dark, one is light. All other pairs match.",
+  "mend.i39": "The left should mirror the right. One square is wrong. Changing which one mends it?",
+  "mend.i39.why": "In row 5, square 4 should match square 2. One is dark, one is light. All other pairs match.",
+  "mend.i40": "The top should mirror the bottom. One square is wrong. Changing which one mends it?",
+  "mend.i40.why": "Square 2 of row 4 should match square 2 of row 2. One is dark, one is light. All other pairs match.",
+  "kind": "What kind of statement is this about a picture?",
+  "kind.f": "Count, fold or measure: everybody who does it carefully gets the same answer.",
+  "kind.j": "It tells how the picture strikes somebody. Another careful viewer may say something else.",
+  "kind.x": "The parts of the sentence exclude each other.",
+  "kind.w14": "The sizes can be measured, but “holds in balance” is what a viewer feels.",
+  "kind.w17": "The match can be checked. “Dull” cannot.",
+  "kind.w21": "A window on the left needs its twin on the right. Without it there is no mirror.",
+  "kind.w22": "In a mirror each dark square has a twin, so both sides have the same number.",
+  "kind.w23": "If all are equal, no part is larger than the rest.",
+  "kind.w24": "Twins in a left-right mirror stand at the same height.",
+  "kind.w25": "Evenly around means on every side.",
+  "kind.w26": "If all five are round, none of them has corners.",
+  "kind.w27": "One dot has one place.",
+  "kind.w28": "Color belongs to the match. With color on one side only the halves differ.",
+  "kind.w29": "The quarter turn brings the top edge to the side, so the side needs its dark square too.",
+  "kind.w30": "Then the right half is empty, and the left has no twins."
+ }
+}

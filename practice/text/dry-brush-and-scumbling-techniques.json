@@ -1,0 +1,178 @@
+{
+ "title": "Dry brush and scumbling",
+ "intro": "You are learning to make broken strokes and thin veils of paint that let the layer below show through.",
+ "errors": {
+  "expects-gaps": {
+   "means": "You may expect gaps where the paint fills everything, as if the brush alone made them.",
+   "next": "Ask how much paint, how much push, and how rough the paper is."
+  },
+  "expects-full-cover": {
+   "means": "You may expect full cover where gaps stay, as if every stroke of paint covered.",
+   "next": "Ask what reaches the hollows of the paper."
+  },
+  "forgets-the-wet-layer": {
+   "means": "You may be overlooking whether the layer below is dry, by looking only at the brush.",
+   "next": "Ask first whether the layer below is wet or dry."
+  },
+  "changes-the-wrong-thing": {
+   "means": "You may be changing something that does not cause the fault.",
+   "next": "Name paint, pressure, paper and dryness, and test them one by one."
+  },
+  "mixes-up-the-two": {
+   "means": "You may be mixing up dry brush, scumbling and glaze, since each leaves the lower layer visible.",
+   "next": "Ask whether you see separate skips or a thin rubbed veil."
+  }
+ },
+ "tasks": {
+  "what-will-the-stroke-do": {
+   "title": "What will the stroke do?",
+   "about": "This checks that you can predict a broken, closed or smeared stroke."
+  },
+  "one-thing-to-change": {
+   "title": "One thing to change",
+   "about": "This checks that you can find the cause of a result and test it fairly."
+  },
+  "count-the-white": {
+   "title": "Count the white",
+   "materials": "a soft pencil or wax crayon, a pencil sharpener, rough paper such as drawing paper or a paper bag, a ruler",
+   "setup": "Today you change one thing only: {v}.",
+   "say": "1. Draw three squares, 1 inch (2.5 cm) wide.\n2. Hold the pencil flat and fill them with the side of the lead: {how}.\n3. Guess which square will show the most paper.\n4. Rule a grid of 4 by 4 boxes over each. Count boxes with white specks.\n5. Write the three numbers in a row. Do they rise or fall?\n6. Say your rule, starting “The more …”\n7. Draw a patch of old wall, bark or stone. Use your rule to keep gaps.",
+   "watch": [
+    {
+     "see": "If all three numbers are 16:",
+     "means": "Your hand was light everywhere, or the paper is very rough.",
+     "next": "Make the third square much stronger, and count again."
+    },
+    {
+     "see": "If all three numbers are 0:",
+     "means": "The paper is too smooth, or your hand too heavy.",
+     "next": "Try a paper bag and hold the pencil at its far end."
+    },
+    {
+     "see": "If the numbers jump up and down:",
+     "means": "Something else may have changed too, such as the angle of the pencil.",
+     "next": "Repeat one square and see if you get the same number."
+    },
+    {
+     "see": "If the numbers follow your rule:",
+     "means": "You can now plan the gaps.",
+     "next": "Use the lightest setting for one thing and the strongest for its shadow."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "a-light-veil-over-the-dark": {
+   "title": "A light veil over dark",
+   "materials": "with paint: white and one dark color, stiff brush, paper towel, rough paper; without paint: a dark crayon or pencil and a white or pale crayon, or pencil and eraser",
+   "setup": "Your picture is {p}, and {k}.",
+   "say": "1. Fill a hand-sized patch dark. Let paint dry until it no longer feels cool.\n2. Wipe the brush until a test stroke looks scratchy.\n3. Rub the light color loosely over the dark. With crayon, use the flat side. With pencil, lift broken lights with an eraser edge.\n4. Stop after two passes.\n5. Look from close and from five steps. Write a word for each.\n6. Look through a coin-sized hole in paper at three places.\n7. Make a second patch with ten passes. What was lost?",
+   "watch": [
+    {
+     "see": "If no dark shows through the hole:",
+     "means": "There was too much paint, too many passes or too much push.",
+     "next": "Make the next patch with half the paint."
+    },
+    {
+     "see": "If the light color has turned into a middle color:",
+     "means": "The dark was still wet.",
+     "next": "Wait until it is dry all through, then rub again."
+    },
+    {
+     "see": "If the two colors look like one from five steps:",
+     "means": "Your eye mixes what it cannot tell apart.",
+     "next": "Find the distance at which it happens."
+    },
+    {
+     "see": "If you like the ten-pass patch better:",
+     "means": "That is your choice as a painter.",
+     "next": "Say what each patch would be good for."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner."
+  }
+ },
+ "lines": {
+  "stroke": "What will this stroke do? Tap one. Then tap the check mark.",
+  "stroke.b": "Little paint and light pressure reach only the bumps.",
+  "stroke.s": "Enough paint or enough push fills the hollows too.",
+  "stroke.m": "The layer below is still wet, so the brush moves it.",
+  "stroke.w1": "Hardly any paint is there, and it touches only the bumps.",
+  "stroke.w2": "The threads of the canvas catch the trace of paint, and the holes stay free.",
+  "stroke.w3": "A pencil follows the same rule: the bumps turn gray, the hollows stay white.",
+  "stroke.w4": "A light rub leaves a thin veil, and the dry blue shows through.",
+  "stroke.w5": "A flat, fast brush has no time to press paint into the hollows.",
+  "stroke.w6": "The scratchy test shows that the brush holds just a trace.",
+  "stroke.w7": "Old lumps work like rough paper: only their tops catch the yellow.",
+  "stroke.w8": "The wax rubs off on the high places only.",
+  "stroke.w9": "Two light passes touch the same bumps twice; deep hollows stay free.",
+  "stroke.w10": "One loose circle with a trace of paint cannot cover the brown.",
+  "stroke.w11": "Runny paint flows down into the hollows.",
+  "stroke.w12": "Pressure pushes the bristles down into the hollows.",
+  "stroke.w13": "Smooth paper has no hollows to skip, and there is plenty of paint.",
+  "stroke.w14": "Each pass from a new side reaches gaps that the last one left.",
+  "stroke.w15": "Hard scrubbing works the paint into every hole of the cloth.",
+  "stroke.w16": "Hard pressure flattens the bumps and fills the hollows with gray.",
+  "stroke.w17": "A full load each time brings more paint than the bumps can hold.",
+  "stroke.w18": "Squeezing sets the paint free, and it runs everywhere.",
+  "stroke.w19": "Every coat fills some of the gaps that were left.",
+  "stroke.w20": "Water carries the ink down into the hollows.",
+  "stroke.w21": "The shine says wet: the brush picks the blue up.",
+  "stroke.w22": "Oil paint stays wet for days, so the white mixes with it.",
+  "stroke.w23": "Sticky paint is not a dry layer yet: it tears and moves.",
+  "stroke.w24": "The brush lands in water and pushes the color about.",
+  "stroke.w25": "Fresh ridges give way, and the brush takes paint along.",
+  "stroke.w26": "Paint that comes off on a finger will come off on a brush.",
+  "stroke.w27": "Scrubbing breaks the thin skin and stirs the soft paint.",
+  "stroke.w28": "Dark, damp paper means that the paint has not set.",
+  "stroke.w29": "No puddles is not yet dry: the color still moves.",
+  "stroke.w30": "A few minutes are too short for most layers, so the brown comes along.",
+  "fix.i1": "What do you change first? Tap one. Then tap the check mark.",
+  "fix.i1.why": "The paper is rough already. The full brush floods it.",
+  "fix.i2": "What is missing? Tap one. Then tap the check mark.",
+  "fix.i2.why": "Gaps need high and low places. Smooth paper has none.",
+  "fix.i3": "What went wrong? Tap one. Then tap the check mark.",
+  "fix.i3.why": "On a wet layer the brush mixes both colors.",
+  "fix.i4": "What happens to the gaps? Tap one. Then tap the check mark.",
+  "fix.i4.why": "Every pass can reach a hollow that the last one missed.",
+  "fix.i5": "Why does it change on the way? Tap one. Then tap the check mark.",
+  "fix.i5.why": "The first part of the stroke takes most of the paint.",
+  "fix.i6": "Which repair makes the plan work? Tap one. Then tap the check mark.",
+  "fix.i6.why": "The lower layer has to be dry before anything is rubbed over it.",
+  "fix.i7": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "fix.i7.why": "Pressure and smooth paper can close the gaps in spite of the wiping.",
+  "fix.i8": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "fix.i8.why": "With enough runny paint even very rough paper fills up.",
+  "fix.i9": "What does this trial show? Tap one. Then tap the check mark.",
+  "fix.i9.why": "Two things changed at once. A fair test changes one.",
+  "fix.i10": "Which pair of strokes is a fair test? Tap one. Then tap the check mark.",
+  "fix.i10.why": "Only the hand may differ, or you cannot tell the cause.",
+  "fix.i11": "Is this a scumble? Tap one. Then tap the check mark.",
+  "fix.i11.why": "In a scumble the upper paint is thin, opaque and usually lighter. A glaze is clear and darkens.",
+  "fix.i12": "Which name fits best? Tap one. Then tap the check mark.",
+  "fix.i12.why": "Separate skips from a nearly dry brush are dry brush.",
+  "fix.i13": "Which name fits best? Tap one. Then tap the check mark.",
+  "fix.i13.why": "A light, loosely rubbed veil over a dry layer is a scumble.",
+  "fix.i14": "Where do the two mix? Tap one. Then tap the check mark.",
+  "fix.i14.why": "The specks stay separate on the paper. From far away the eye cannot part them.",
+  "fix.i15": "How can you study the same effect? Tap one. Then tap the check mark.",
+  "fix.i15.why": "The side of the lead rides over the bumps, just as a dry brush does.",
+  "fix.i16": "What can open that spot again? Tap one. Then tap the check mark.",
+  "fix.i16.why": "New specks of the lower color bring its look back. More green closes it further.",
+  "fix.i17": "What is true about it for dry brush? Tap one. Then tap the check mark.",
+  "fix.i17.why": "Some painters like the wild marks. A stiff, whole brush is easier to steer.",
+  "fix.i18": "Which paper is rougher, most likely? Tap one. Then tap the check mark.",
+  "fix.i18.why": "With equal paint and pressure, rougher paper keeps more hollows free.",
+  "fix.i19": "What is the next small step? Tap one. Then tap the check mark.",
+  "fix.i19.why": "A test on scrap costs nothing and tells how much paint is left.",
+  "fix.i20": "Why do the gaps help here? Tap one. Then tap the check mark.",
+  "fix.i20.why": "The blue gaps part the white strokes. The eye sees many small lights, not one white patch.",
+  "fix.i21": "When can you scumble over it? Tap one. Then tap the check mark.",
+  "fix.i21.why": "The slowest part decides. Shine means that there is still water.",
+  "fix.i22": "Which change can you not undo well? Tap one. Then tap the check mark.",
+  "fix.i22.why": "Paper that has been pressed flat stays flat, and the gaps are gone.",
+  "fix.i23": "What is wrong with this? Tap one. Then tap the check mark.",
+  "fix.i23.why": "If nothing shows through, it is simply a new coat.",
+  "fix.i24": "Which hand and brush fit? Tap one. Then tap the check mark.",
+  "fix.i24.why": "Only little paint and a light hand together keep the dark cracks open."
+ }
+}

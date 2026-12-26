@@ -57,6 +57,14 @@
   "swaps-two-steps": {
    "means": "Two steps changed places. You may know the steps but not what each one needs.",
    "next": "For each step, ask what must be done before it."
+  },
+  "swaps-a-sound-part": {
+   "means": "This swaps a part that may still be whole. It may look worn because it moves or hangs crooked.",
+   "next": "Ask whether anything is worn or broken, or only loose or out of place."
+  },
+  "overlooks-old-paint": {
+   "means": "You may not know what old paint can hold.",
+   "next": "Paint from before 1978 may hold lead. Nobody sands or scrapes it before a test."
   }
  },
  "tasks": {

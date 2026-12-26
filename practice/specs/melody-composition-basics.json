@@ -73,6 +73,11 @@
    "looks": "treats something you can count as an opinion",
    "suggests": "may think that nothing in music can be checked",
    "next": "ask: could two people count it and agree?"
+  },
+  "takes-taste-for-advice": {
+   "looks": "takes a liking for advice",
+   "suggests": "may hear a wish in it, but it gives no rule to follow",
+   "next": "ask: does it tell you what to do, or what somebody likes?"
   }
  },
  "tasks": [
@@ -834,7 +839,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -842,7 +847,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -850,7 +855,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -858,7 +863,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -866,7 +871,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -874,7 +879,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -882,7 +887,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -890,7 +895,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -898,7 +903,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      },
      {
@@ -906,7 +911,7 @@
       "g": "t",
       "e": {
        "f": "takes-taste-for-a-fact",
-       "a": "takes-taste-for-a-fact"
+       "a": "takes-taste-for-advice"
       }
      }
     ]

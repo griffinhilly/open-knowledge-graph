@@ -1,0 +1,152 @@
+{
+ "title": "Design in rounds",
+ "intro": "You are learning to design in rounds: a brief, many ideas, a trial piece, a test and one change at a time.",
+ "errors": {
+  "falls-for-the-first": {
+   "means": "The first idea is there, and it is your own.",
+   "next": "Ask which two others you have drawn."
+  },
+  "too-finished-too-early": {
+   "means": "Beautiful work is satisfying to make.",
+   "next": "Ask what is the cheapest way to answer your question."
+  },
+  "changes-all-at-once": {
+   "means": "All the changes may have seemed needed.",
+   "next": "Ask which one made the difference."
+  },
+  "tests-with-the-wrong-ones": {
+   "means": "The people nearby are easy to ask.",
+   "next": "Ask who will use it."
+  },
+  "no-measure-for-done": {
+   "means": "The brief may have no measure.",
+   "next": "Say what has to happen so that you can stop."
+  }
+ },
+ "tasks": {
+  "which-step-is-this": {
+   "title": "Which step is this?",
+   "about": "This checks that you can tell the steps of the design process apart."
+  },
+  "what-would-you-do-next": {
+   "title": "What would you do next?",
+   "about": "This checks that you can choose a sensible next step."
+  },
+  "three-rounds-in-an-hour": {
+   "title": "Three rounds in an hour",
+   "materials": "paper, scrap paper and pencil; folding and tearing are enough",
+   "setup": "Task: {x}.\nDone when it: {m}.",
+   "say": "Write a brief in three lines: for whom, what it must do, and the limits (paper, pencil, one hour). Draw six ideas, one minute each, each quite unlike the one before.\nMake two of them roughly from scrap paper. Test both in the same way and write what happened, not how you feel. Change one thing and test again, then once more. Write what you changed, what it did and what is still open.",
+   "values": {
+    "somebody gets the hat done without asking": "lets somebody finish the hat without asking"
+   },
+   "watch": [
+    {
+     "see": "If all six ideas are alike:",
+     "means": "The first one has a hold on you.",
+     "next": "Draw one that works the opposite way."
+    },
+    {
+     "see": "If you changed three things at once:",
+     "means": "Now you cannot tell which one mattered.",
+     "next": "Go back one step."
+    },
+    {
+     "see": "If it works in the first round:",
+     "means": "The test may have been easy.",
+     "next": "Make it harder: a heavier book, another table, somebody else’s hands."
+    }
+   ]
+  },
+  "write-the-brief-backward": {
+   "title": "Write the brief backward",
+   "materials": "pencil and paper",
+   "setup": "Finished thing: {x}.",
+   "say": "Look at it closely, or remember it. Write the brief it could have had: for whom, what it must do, which limits, and how one knows that it is good.\nWhom did this brief forget? Think of left-handed people, small hands, weak sight or one arm. Add a line for them. Sketch three different things that would meet the new brief. Which would you try first, and with whom?",
+   "watch": [
+    {
+     "see": "If your brief describes the look:",
+     "means": "“A long handle with a bowl” is already a solution.",
+     "next": "Ask what it is for, such as “bring soup to the mouth”."
+    },
+    {
+     "see": "If you find that nobody was forgotten:",
+     "means": "We think of ourselves first.",
+     "next": "Use the thing with your other hand."
+    },
+    {
+     "see": "If your three sketches are three of the same thing:",
+     "means": "Its name holds on to you.",
+     "next": "Write the task without the name of the thing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step": "Which step is this? Tap one. Then tap the check mark.",
+  "step.b": "It settles for whom, for what, within which limits, and how success is measured.",
+  "step.i": "Different ways are collected; none has been chosen or built yet.",
+  "step.t": "One of the ideas is made real, as roughly as the question allows.",
+  "step.u": "Somebody uses the piece, and one watches, asks or counts.",
+  "next.i1": "What is the cheapest trial piece that can tell you? Tap one. Then tap the check mark.",
+  "next.i1.why": "People can point with a finger; nothing has to work for that.",
+  "next.i2": "What is the cheapest trial piece that can tell you? Tap one. Then tap the check mark.",
+  "next.i2.why": "Whether it holds depends on the paper and the glue; a drawing cannot tear.",
+  "next.i3": "What do you know? Tap one. Then tap the check mark.",
+  "next.i3.why": "Any of the three, or all together, may have done it.",
+  "next.i4": "Whom do you ask next? Tap one. Then tap the check mark.",
+  "next.i4.why": "The two have learned step 3 by now; only new people show whether it can be understood.",
+  "next.i5": "What would you have advised on day one? Tap one. Then tap the check mark.",
+  "next.i5.why": "With only one idea there is nothing to compare it with.",
+  "next.i6": "Whose ads did better? Tap one. Then tap the check mark.",
+  "next.i6.why": "Their ads got more clicks and better marks, and they felt surer. It was one small study with one task.",
+  "next.i7": "You have time for 15 testers. What is the better plan? Tap one. Then tap the check mark.",
+  "next.i7.why": "After the first five you mend, and the next five can find what was hidden or newly made.",
+  "next.i8": "What is missing? Tap one. Then tap the check mark.",
+  "next.i8.why": "Groups that differ a lot have different troubles.",
+  "next.i9": "What is missing most? Tap one. Then tap the check mark.",
+  "next.i9.why": "Without that, nobody can choose between two signs, or stop.",
+  "next.i10": "What now? Tap one. Then tap the check mark.",
+  "next.i10.why": "The measure in the brief is met; to go on without a goal costs time that is needed elsewhere.",
+  "next.i11": "What could be done? Tap one. Then tap the check mark.",
+  "next.i11.why": "People find it easier to criticize what is not finished; and a task shows more than an opinion.",
+  "next.i12": "What has gone wrong? Tap one. Then tap the check mark.",
+  "next.i12.why": "On the wall there will be nobody who whispers. Keep silent and watch.",
+  "next.i13": "What is that? Tap one. Then tap the check mark.",
+  "next.i13.why": "A paper piece is quickly thrown away; a printed run of a thousand is not.",
+  "next.i14": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "next.i14.why": "If even they rewrite, going round again is part of the work and no lack of talent.",
+  "next.i15": "Is going back a mistake? Tap one. Then tap the check mark.",
+  "next.i15.why": "The steps are a loop. Write down what has changed in the brief, and why.",
+  "next.i16": "What helps to choose? Tap one. Then tap the check mark.",
+  "next.i16.why": "The brief says for whom and for what; many sketches drop out at once.",
+  "next.i17": "Which example speaks against it? Tap one. Then tap the check mark.",
+  "next.i17.why": "The limit gives the poem its form. That does not prove that every limit helps.",
+  "next.i18": "What should the next test change? Tap one. Then tap the check mark.",
+  "next.i18.why": "Dim light, distance and hurry are what the sign has to cope with.",
+  "next.i19": "What is unfair? Tap one. Then tap the check mark.",
+  "next.i19.why": "Whoever has done the task once is faster the second time. Let half begin with B.",
+  "next.i20": "What would a designer do? Tap one. Then tap the check mark.",
+  "next.i20.why": "Real use is the longest test; it can start another round.",
+  "next.i21": "Which plan fits? Tap one. Then tap the check mark.",
+  "next.i21.why": "The process can be large or small; a few minutes of choice are always possible.",
+  "next.i22": "What do you write down? Tap one. Then tap the check mark.",
+  "next.i22.why": "Four of five sounds good, but this reader will meet the page as well; stronger contrast helps all five.",
+  "next.i23": "Which note is of use? Tap one. Then tap the check mark.",
+  "next.i23.why": "It tells what people did, and so where the thing could stand.",
+  "next.i24": "What would widen the choice? Tap one. Then tap the check mark.",
+  "next.i24.why": "Three ways that differ little are nearly one way.",
+  "next.i25": "What is the cheapest trial piece that can tell you? Tap one. Then tap the check mark.",
+  "next.i25.why": "Whether it holds depends on the cardboard and the folds. The pattern does not matter for that.",
+  "next.i26": "What most likely made the difference? Tap one. Then tap the check mark.",
+  "next.i26.why": "Only the arrow was changed. Another test would make you surer.",
+  "next.i27": "Which line would tell you when to stop? Tap one. Then tap the check mark.",
+  "next.i27.why": "It can be counted. The other two never tell you that you are done.",
+  "next.i28": "What is weak about this test? Tap one. Then tap the check mark.",
+  "next.i28.why": "Good players do not need the leaflet, so they cannot show where a beginner gets lost.",
+  "next.i29": "What does he have? Tap one. Then tap the check mark.",
+  "next.i29.why": "The posters differ in one small thing only. A different idea would show something else.",
+  "next.i30": "Which fact helps you more? Tap one. Then tap the check mark.",
+  "next.i30.why": "The sign is there so that people find the door. What they did tells more than what they said."
+ }
+}

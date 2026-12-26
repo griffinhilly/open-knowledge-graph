@@ -1,0 +1,746 @@
+{
+ "topic": "speech-anxiety-physical-techniques",
+ "learner": "self",
+ "understand": {
+  "body": "before a talk the body gets ready: faster heart, shorter breath, tight muscles, dry mouth; unpleasant, in most cases harmless",
+  "breath": "slow breathing: many people feel calmer with it; whether breathing out has to be longer than breathing in is not settled; a comfortable slow rhythm is enough",
+  "fast": "many deep, fast breaths can make you dizzy and your fingers tingle; then breathe as usual",
+  "muscle": "muscle relaxation: tense a part a little, let go, notice the difference; no part that hurts",
+  "warm": "voice and mouth: hum, move the lips and tongue, sip water",
+  "pose": "power poses: in a first small study people in wide poses had other hormones; a larger one with 200 people did not find that; people do often say that they feel stronger",
+  "kinds": "three kinds of findings: what people say they feel, what is measured in the body, what others notice; one does not prove the other",
+  "practice": "try it on calm days first; it does not replace preparing, and nobody has to become calm in order to speak"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds the part of the body on which a technique works"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells three kinds of findings apart"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "puts together a short warm-up that fits a place"
+  },
+  "story": {
+   "claim": "explain",
+   "does": "follows a claim through later studies and words it carefully"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-the-places": {
+   "looks": "mixes up where a technique acts",
+   "suggests": "some act in two places",
+   "next": "ask: which part of the body does the work?"
+  },
+  "takes-feeling-for-measuring": {
+   "looks": "mixes up what people say and what is measured in the body",
+   "suggests": "both are called results",
+   "next": "ask: did somebody ask, or did a device show it?"
+  },
+  "takes-one-for-the-other": {
+   "looks": "mixes up what the speaker feels and what listeners noticed",
+   "suggests": "one expects them to go together",
+   "next": "ask: who judged it: the person or the listeners?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-work",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "place",
+    "groups": {
+     "b": "on the breath",
+     "m": "on tight muscles",
+     "v": "on what speaks: voice, lips, signing hands"
+    },
+    "items": [
+     {
+      "t": "Asha lets the air flow out slowly, as if through a straw.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Bruno breathes in through his nose, without lifting his shoulders.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Chloe puts a hand on her belly and feels it rise and sink.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Davi counts softly to four while the air goes out.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Elsa lets the next breath come by itself.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Femi breathes as slowly as is comfortable, for two minutes.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Greta sighs once and lets the air out.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Hamid pictures a candle that flickers but does not go out.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Asha breathes slowly and evenly together with a friend.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Bruno breathes along with a slow dot on a screen.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Chloe stops the fast, deep breaths and breathes as usual.",
+      "g": "b",
+      "e": {
+       "m": "mixes-the-places",
+       "v": "mixes-the-places"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Davi makes a fist and opens it again.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Elsa circles her shoulders.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Femi presses his palms together and lets go.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Greta shakes out her hands.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Hamid pushes his feet against the floor, then loosens them.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Asha rolls her wheelchair up and down the hall to get rid of the tension.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Bruno leans against the wall and lets his back go soft.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Chloe pulls her shoulders up and lets them drop.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Davi lets his head sink forward a little, only as far as it is pleasant.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Elsa stretches one arm, then the other.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Femi pulls his toes up inside his shoes and lets them go.",
+      "g": "m",
+      "e": {
+       "b": "mixes-the-places",
+       "v": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Greta hums a low note.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Hamid sips some water against his dry mouth.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Asha says “red lorry, yellow lorry” slowly and clearly.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Bruno moves his lips through the first line without a sound.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Chloe lets her lips flutter like a horse.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Davi says the first sentence half aloud.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Elsa slides from a high note to a low one.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Femi moves his tongue along his teeth.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Greta reads one line in a whisper, then in a normal voice.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Hamid makes an “m” until his lips tingle.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      }
+     },
+     {
+      "t": "Asha signs her first sentence with warm, loose fingers.",
+      "g": "v",
+      "e": {
+       "b": "mixes-the-places",
+       "m": "mixes-the-places"
+      },
+      "w": "w2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "felt-measured-or-noticed",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "f": "what people said they felt",
+     "m": "what was measured in the body",
+     "o": "what others noticed"
+    },
+    "items": [
+     {
+      "t": "After the pose most wrote: “I feel stronger.”",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "On a line from 0 to 10 they marked less fear.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "“I felt calmer,” said seven of ten after slow breathing.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "They said that they were more excited than before.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Most did not feel any difference.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "In the diary “tense” came up less often.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "They reported that their hearts were pounding.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "They chose the picture of a relaxed face for themselves.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "After humming they called their voices “freer”.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Asked in the evening, they were more satisfied with themselves.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Half of them wrote that they felt braver.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-measuring",
+       "o": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "The heart beat eight times less per minute.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The hormone in the saliva was the same in both groups.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The hands were two degrees warmer.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "Blood pressure did not change.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "They took nine breaths a minute instead of sixteen.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The sensor showed less tension in the neck muscle.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The skin of the fingers was damper than before.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The pupils grew wider.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The laboratory found less cortisol after ten minutes.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The voice trembled at a higher frequency, the device showed.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "The pulse was quick before the talk and slow after it.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-measuring"
+      }
+     },
+     {
+      "t": "Judges found both groups equally convincing.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Listeners did not see who had practiced the pose.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Three teachers gave the talks their marks.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "The audience rated the second group as easier to follow.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Viewers of the film guessed who was nervous, and were often wrong.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Strangers found her voice pleasant.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "The jury noticed fewer slips in the talks after the break.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Most listeners could name the three main points.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Classmates thought he was calm. He was not.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Nobody in the room had noticed the shaking hand.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     },
+     {
+      "t": "Two raters counted how often the speakers looked up.",
+      "g": "o",
+      "e": {
+       "f": "takes-one-for-the-other"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "my-three-minutes",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "in a full hallway, two minutes before your turn; nobody is supposed to notice",
+      "e": "press the feet against the floor and let go, three times; breathe out slowly; run the tongue along the teeth; say the first sentence in your head"
+     },
+     {
+      "w": "in an empty room, five minutes",
+      "e": "circle the shoulders; hum; say the first sentence aloud, twice; sip water"
+     },
+     {
+      "w": "on your seat in class, one minute",
+      "e": "open the fists under the table; let the air flow out slowly; look at the first word on the card"
+     },
+     {
+      "w": "at home in front of a computer, before a video talk",
+      "e": "walk up and down; let the lips flutter; test sound and picture; put a glass of water ready"
+     }
+    ]
+   },
+   "materials": "a watch, paper; water",
+   "setup": "place and time: {w}",
+   "ask": "choose one thing for the breath, one for the muscles, one for voice or hands; leave out what does not suit your body | one possible plan: {e} | try it now, slowly; it should be pleasant | write down how it was: better, the same, worse; all three are results | cross out what did nothing | last: what is the last thing you do before the first word?",
+   "watch": [
+    {
+     "see": "one of the three does you good",
+     "means": "keep it and practice it on calm days",
+     "next": "do it at the same place in your plan each time"
+    },
+    {
+     "see": "you got dizzy, or your fingers tingled",
+     "means": "you probably breathed too deep or too fast",
+     "next": "breathe as usual, sit down; next time slower and smaller, or leave the breath out"
+    },
+    {
+     "see": "paying attention to your breath makes you more nervous",
+     "means": "many people know that",
+     "next": "take hands, feet or humming instead"
+    },
+    {
+     "see": "you are still nervous",
+     "means": "that is allowed; people speak well with a racing heart too",
+     "next": "look at the first word and begin"
+    },
+    {
+     "see": "fear stops you every day or for weeks",
+     "means": "more than stage fright, and it can be treated",
+     "next": "if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+    }
+   ],
+   "safety": "nothing here may hurt or make you dizzy: then stop, sit down, breathe as usual | do not hold your breath | asthma, pain or an injury: leave out what does not suit; your doctor’s plan comes first | strong chest pain, fainting or real trouble breathing: tell a grown-up at once, 911"
+  },
+  {
+   "id": "the-story-of-the-power-pose",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Stand like a hero for two minutes, and your hormones change!”",
+      "v": "“A small first study found that; a larger one did not”"
+     },
+     {
+      "s": "“Power poses are complete nonsense.”",
+      "v": "“Hormones did not change in the larger study; many people still said that they felt stronger, and researchers argue about how much of that is expectation”"
+     },
+     {
+      "s": "“It works, I have tried it.”",
+      "v": "“I felt stronger after it; I do not know if it was the pose”"
+     },
+     {
+      "s": "“Whoever stands wide gives the better talk.”",
+      "v": "“That does not follow: feeling stronger is one thing, a better talk another”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "first study: 42 people, wide or narrow poses; afterward other hormone levels and a stronger feeling. later: 200 people; the feeling again, the hormones not. one of the first researchers later said that she no longer believed in the effect | somebody says: {s}",
+   "ask": "which kind of result does the sentence rest on: felt, measured, or noticed by others? | does it go further than what was found? | write it so that it is right | one way: {v} | why do 200 people count for more than 42? | plan a fair test: who poses, who does something else, who judges without knowing? | last: may one still use the pose if it feels good?",
+   "watch": [
+    {
+     "see": "you keep feeling and hormone apart",
+     "means": "that is what the argument was about",
+     "next": "use the same split on an ad for a drink"
+    },
+    {
+     "see": "you say: “Then the first researchers cheated”",
+     "means": "a small study can show something by chance, without anybody cheating",
+     "next": "ask how large the group would have to be"
+    },
+    {
+     "see": "you say yes to the last question",
+     "means": "fine: it costs nothing, and you know what it can do",
+     "next": "write down what you do not expect from it"
+    }
+   ],
+   "safety": "the pose is only talked about; stand, sit or lie as is comfortable for you"
+  }
+ ],
+ "left_out": {
+  "thoughts before a talk": "speaker-confidence-cognitive and speech-anxiety-management have them",
+  "exact counts for breathing": "left out: studies do not agree on them"
+ },
+ "sources": [
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11310264/ (summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/ (summary only: longer breath out no better than equal)",
+  "https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf (summary only: 200 people)",
+  "https://en.wikipedia.org/wiki/Power_posing (summary only)",
+  "https://medlineplus.gov/ency/patientinstructions/000874.htm",
+  "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/",
+  "42 people in the first pose study: https://en.wikipedia.org/wiki/Power_posing (opened)",
+  "https://medlineplus.gov/ency/article/003071.htm (opened: fast deep breathing, dizziness, tingling)",
+  "https://www.ebi.ac.uk/europepmc/ record PMC10395759 (abstract read)",
+  "https://en.wikipedia.org/wiki/Power_posing (opened)"
+ ],
+ "lines": {
+  "place": "an invented speaker does this before a talk. where does it work most directly?",
+  "place.b": "the speaker changes how slowly or how low the air flows",
+  "place.m": "the speaker moves a part or lets go of it",
+  "place.v": "The speaker gets ready the parts that do the speaking.",
+  "place.w1": "the speaker changes how slowly or how low the air flows | many fast, deep breaths can make one dizzy",
+  "place.w2": "The speaker gets ready the parts that do the speaking. In sign language, hands and face do what the voice does elsewhere.",
+  "kind": "a result from an invented study on nerves before a talk. what kind of result is it?",
+  "kind.f": "somebody asked, and the person answered; it counts, and it shows nothing about the body or the talk",
+  "kind.m": "a device or a laboratory gave a number; it does not say how it felt",
+  "kind.o": "listeners or judges gave their view, without knowing what the speaker felt",
+  "kind.w1": "somebody asked, and the person answered; it counts, and it shows nothing about the body or the talk | they reported it; nobody measured"
+ }
+}

@@ -37,6 +37,10 @@
   "does-not-know-it-yet": {
    "means": "Your child may be new to this, or may have guessed.",
    "next": "Read the clue again and ask your child to say what it tells."
+  },
+  "more-seems-louder": {
+   "means": "Your child may think that one more player makes it louder, and often it does.",
+   "next": "Ask, \"What does the clue tell: who plays, or how loud?\""
   }
  },
  "tasks": {

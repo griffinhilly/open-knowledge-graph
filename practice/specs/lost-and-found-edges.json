@@ -1,0 +1,785 @@
+{
+ "topic": "lost-and-found-edges",
+ "learner": "self",
+ "understand": {
+  "found": "a found edge is easy to see, because the two sides differ much in light and dark",
+  "lost": "a lost edge can hardly be seen, because both sides have nearly the same gray, or because the change between them is slow",
+  "where": "lost edges turn up where shadow meets shadow, or light meets light",
+  "fill": "the viewer’s mind fills in the missing piece if enough of the shape is found nearby",
+  "squint": "half-closed eyes hide small detail and show which edges are lost",
+  "choice": "which edge to lose is a choice; there is no fixed percentage",
+  "notsame": "a lost edge is planned; an unfinished place gives no hint of the shape"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "compares two grays and says whether the edge between them is found, soft or lost"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says why an edge is lost, what the viewer can still read, and where a rule fails"
+  },
+  "gray": {
+   "claim": "produce",
+   "does": "loses an edge by matching the gray on both sides, not by rubbing"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "chooses which edges of a scene to lose"
+  }
+ },
+ "errors": {
+  "sees-an-edge-by-knowing": {
+   "looks": "calls an edge clear though both sides are nearly the same gray",
+   "suggests": "may think of the thing and not of the grays",
+   "next": "cover the names and compare only the two numbers"
+  },
+  "overlooks-strong-contrast": {
+   "looks": "calls an edge lost though the grays differ much",
+   "suggests": "may think that dark always means lost",
+   "next": "subtract the two numbers"
+  },
+  "judges-by-one-side": {
+   "looks": "looks at only one of the two sides",
+   "suggests": "an edge needs two neighbors",
+   "next": "say both grays aloud"
+  },
+  "takes-lost-for-unfinished": {
+   "looks": "takes a planned lost edge for a mistake or an unwanted gap",
+   "suggests": "may expect a line around everything",
+   "next": "look for the found pieces near it: do they carry the shape?"
+  },
+  "makes-a-rule-too-strong": {
+   "looks": "makes a rule that does not always hold",
+   "suggests": "may have learned a tip as a law",
+   "next": "look for one picture in which it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "lost-soft-or-found",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gray",
+    "groups": {
+     "l": "lost",
+     "s": "soft",
+     "f": "found"
+    },
+    "items": [
+     {
+      "t": "black hair 9, dark wall 9",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "white cup 1, sunny window 0",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "shadow side of a pear 7, shadow on the table 8",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "gray cat 5, gray sofa 5",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "snow on a roof 1, pale sky 1",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "black coat 10, night street 9",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "sleeve in shade 6, wall behind it 7",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "sand 3, sunlit dog 2",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "tree trunk 8, hedge behind it 8",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "fog 2, far boat 3",
+      "g": "l",
+      "e": {
+       "s": "judges-by-one-side",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "cheek in shade 6, neck 4",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "green apple 5, brown table 7",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "hill 4, sky 1",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "dark jeans 8, floor 5",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "gray stone 4, dark moss 8",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "blond hair 2, wall 4",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "bread 3, wooden board 6",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "curtain 7, night window 10",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "river 5, bank 9",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "plate 0, tablecloth 2",
+      "g": "s",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "f": "sees-an-edge-by-knowing"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "white shirt 0, dark door 9",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "crow 10, snow 1",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "lit nose 1, shadow behind it 7",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "dark pot 8, sunny wall 2",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "gray lamp post 6, evening sky 1",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "rim of a glass 0, black tray 10",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "pale hand 2, navy coat 9",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "middle gray fence 5, fresh snow 0",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "moon 0, night cloud 8",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "dark window 9, light house wall 3",
+      "g": "f",
+      "e": {
+       "l": "overlooks-strong-contrast",
+       "s": "judges-by-one-side"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-missing-line-does",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a drawing the left side of a black hat melts into a black wall. The right side stands against a lamp.",
+      "a": "The found side tells enough for both.",
+      "no": {
+       "A hat is always drawn in black.": "judges-by-one-side",
+       "The wall is part of the hat.": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want to lose the edge between a dark jug (8) and a gray wall (4).",
+      "a": "Make the wall beside it darker, about 8.",
+      "no": {
+       "Draw a thinner line round the jug.": "sees-an-edge-by-knowing",
+       "Make the wall beside it lighter, about 0.": "overlooks-strong-contrast"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The same gray jug (5) stands half before black (10) and half before gray (5).",
+      "a": "before the gray",
+      "no": {
+       "before the black": "overlooks-strong-contrast",
+       "nowhere, it is one jug": "sees-an-edge-by-knowing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pupil leaves the left half of a face white, without a mark. The page is white too.",
+      "a": "Ask a viewer where the left side ends.",
+      "no": {
+       "Count the lines in the right half of the page.": "judges-by-one-side",
+       "Look for a signature on the page.": "makes-a-rule-too-strong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Every good drawing has exactly one found edge in five.”",
+      "a": "Pictures differ, so no share fits all.",
+      "no": {
+       "It should be one found edge in ten.": "makes-a-rule-too-strong",
+       "Good drawings have no found edges.": "makes-a-rule-too-strong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Lost edges are always in the shadow.”",
+      "a": "a white cup before a sunlit white wall",
+      "no": {
+       "a black shoe on a dark carpet": "judges-by-one-side",
+       "a dark coat in front of a dark night sky": "judges-by-one-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You half close your eyes in front of a bowl of fruit.",
+      "a": "which edges fade first",
+      "no": {
+       "which fruit is the ripest": "sees-an-edge-by-knowing",
+       "the exact outline of each fruit": "sees-an-edge-by-knowing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Trial 1: you rub an edge until it is blurred, but one side stays black and the other white.",
+      "a": "No, dark and light still meet there.",
+      "no": {
+       "Yes, every rubbed edge is lost.": "makes-a-rule-too-strong",
+       "Yes, because no line is left.": "overlooks-strong-contrast"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A drawing of a boy at night: hat, coat and wall are all black. Only nose, chin and one hand are light.",
+      "a": "the three light places",
+      "no": {
+       "the outline of his coat": "sees-an-edge-by-knowing",
+       "the darkness of the wall": "judges-by-one-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All edges of a crowd are drawn equally clear. You wish the viewer would find the girl with the kite.",
+      "a": "Lose some edges of the people around her.",
+      "no": {
+       "Add a clear line round everybody.": "sees-an-edge-by-knowing",
+       "Lose the edges of the girl and the kite.": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your lost edge is a black patch 4 inches wide. Nobody can tell what is in it.",
+      "a": "Find one short piece of the rim again.",
+      "no": {
+       "Outline the whole shape again.": "sees-an-edge-by-knowing",
+       "Rub the patch until it is gray.": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A friend says: “You forgot to finish the back of the chair.” You lost it on purpose.",
+      "a": "Ask two more people what they see.",
+      "no": {
+       "Tell the friend to look longer and harder.": "takes-lost-for-unfinished",
+       "Outline the chair at once.": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On the light side a cheek is 2 and the background is 2. On the dark side the cheek is 7 and the background is 2.",
+      "a": "the dark side",
+      "no": {
+       "the light side": "judges-by-one-side",
+       "both sides alike": "sees-an-edge-by-knowing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Red apple and green leaf have the same gray in a black-and-white photo.",
+      "a": "It gets lost, though the colors differ.",
+      "no": {
+       "It stays clear, since red is not green.": "sees-an-edge-by-knowing",
+       "It turns white in the drawing.": "judges-by-one-side"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You draw a line of the same thickness round a pear. Its shaded side touches a dark cloth of the same gray.",
+      "a": "what you know, not what you see",
+      "no": {
+       "what you see, not what you know": "sees-an-edge-by-knowing",
+       "the shadow of the cloth": "judges-by-one-side"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Three edges in a sketch: 1 against 2, 3 against 9, 5 against 8.",
+      "a": "3 against 9",
+      "no": {
+       "5 against 8": "overlooks-strong-contrast",
+       "1 against 2": "overlooks-strong-contrast"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You make a wall darker so that a dark coat gets lost. Now the white collar stands out more.",
+      "a": "The step from collar to wall has grown.",
+      "no": {
+       "The collar has become whiter.": "judges-by-one-side",
+       "The coat has become lighter.": "judges-by-one-side"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Somebody lost every edge in a drawing of a harbor, also those of the ships.",
+      "a": "Nothing leads the eye to a ship.",
+      "no": {
+       "The harbor looks nearer to the viewer.": "makes-a-rule-too-strong",
+       "The ships look sharper.": "overlooks-strong-contrast"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A lamp moves so that the shadow side of a vase gets light from a white wall.",
+      "a": "It may be found again.",
+      "no": {
+       "It gets lost even more.": "overlooks-strong-contrast",
+       "Edges do not depend on light.": "sees-an-edge-by-knowing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A step in a plan reads: “First draw a dark line round everything, then lose the edges.”",
+      "a": "Dark lines are hard to take away.",
+      "no": {
+       "Lost edges need darker lines.": "sees-an-edge-by-knowing",
+       "Edges must be lost in ink only.": "makes-a-rule-too-strong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two drawings show the same bottle. In A its shadow side is lost, in B it is outlined.",
+      "a": "They treat one edge differently.",
+      "no": {
+       "A is better because it is softer.": "makes-a-rule-too-strong",
+       "B is better because it is complete.": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A sheet of white paper lies on a white table. A thin gray shadow shows on one side only.",
+      "a": "one",
+      "no": {
+       "four": "sees-an-edge-by-knowing",
+       "none": "overlooks-strong-contrast"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want the viewer to look at the hands of a baker, not at the apron.",
+      "a": "at the rim of the hands",
+      "no": {
+       "at the rim of the apron": "judges-by-one-side",
+       "nowhere in the picture": "takes-lost-for-unfinished"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A shape has found edges on top and on the right. Left and bottom are lost.",
+      "a": "completes it in the mind",
+      "no": {
+       "sees two separate shapes": "takes-lost-for-unfinished",
+       "sees nothing at all there": "takes-lost-for-unfinished"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "match-the-gray",
+   "can": "gray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a mug in front of a dark background",
+      "how": "darken the background beside its shaded side until both are alike"
+     },
+     {
+      "a": "a ball on a shaded table",
+      "how": "darken the table beside the shaded side of the ball until both are alike"
+     },
+     {
+      "a": "an egg in front of white paper",
+      "how": "leave the light side and the paper equally white, with no line between"
+     }
+    ]
+   },
+   "materials": "pencil, paper, eraser, a strip of paper with a hole as big as a pea",
+   "setup": "draw {a} with very light lines; the light comes from one side",
+   "ask": "shade the thing first: light side, dark side | now lose one edge without rubbing it: {how} | check by measuring with your eyes: lay the strip over the edge so that the hole shows both sides; can you see where one stops? | keep the edge on the other side clear: make its two sides as different as you can | turn the paper upside down and squint; follow the rim with a finger and stop where you lose it | mark that place on the back of the sheet; is it where you wanted it? | show it to a partner for three seconds, or look away and back yourself: what thing is it?",
+   "watch": [
+    {
+     "see": "you still see a thin line in the hole",
+     "means": "the first outline is too dark",
+     "next": "lift it with the eraser and match the grays again"
+    },
+    {
+     "see": "the thing can no longer be told",
+     "means": "too much of the rim is lost",
+     "next": "find one short piece again, near the top"
+    },
+    {
+     "see": "the lost edge looks like a smudge",
+     "means": "it was rubbed, not matched",
+     "next": "add gray on the lighter side with strokes"
+    },
+    {
+     "see": "both sides are lost",
+     "means": "the background is the same everywhere",
+     "next": "change the background on one side only"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "hide-and-show",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody waits at a bus stop at night under one lamp",
+      "q": "what does the lamp find, and what does the night take?"
+     },
+     {
+      "s": "a white cat sits on a snowy wall; its shadow side is blue-gray",
+      "q": "which edges can stay away in the snow?"
+     },
+     {
+      "s": "a boat comes out of the fog",
+      "q": "which end of the boat is found first?"
+     },
+     {
+      "s": "a reader sits by a window; the room behind is dark",
+      "q": "which side of the reader has the clearest edge?"
+     }
+    ]
+   },
+   "materials": "pencil, paper, eraser",
+   "setup": "your scene, from your head and with no real person: {s}",
+   "ask": "draw it small, as big as a playing card, with light lines only | give each part a number from 0 (white) to 10 (black) and write the numbers in | circle the neighbors that differ by 1 or less: those edges get lost | think: {q} | now shade by your numbers, and draw no outline at a circled place | cover the lost part with your thumb; does the picture say the same? then the viewer needs only the rest | change one number so that one lost edge is found again; what does the picture say now?",
+   "watch": [
+    {
+     "see": "no two neighbors are alike",
+     "means": "then nothing gets lost",
+     "next": "move one number until it meets its neighbor"
+    },
+    {
+     "see": "an outline runs round a circled place",
+     "means": "the hand draws what it knows",
+     "next": "erase it there and shade both sides alike"
+    },
+    {
+     "see": "the dark takes the most important thing",
+     "means": "the plan and the story do not fit yet",
+     "next": "put the biggest step in gray at that thing"
+    },
+    {
+     "see": "somebody reads the scene in another way",
+     "means": "lost edges leave room for guesses",
+     "next": "find one more short edge, or keep the riddle"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "sharp and soft by tool and by cause of light": "hard-edges-soft-edges-control",
+  "which picture is more beautiful": "a matter of taste",
+  "a fixed share such as twenty percent": "no source found; dropped from the page"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sfumato",
+  "https://en.wikipedia.org/wiki/Chiaroscuro (from memory, please check)",
+  "own number rule of the game: a convention, named in the question"
+ ],
+ "lines": {
+  "gray": "Gray steps run from 0 (white paper) to 10 (black). Our rule here: a difference of 0 or 1 is lost, 2 to 4 is soft, 5 or more is found. Which edge is this?",
+  "gray.l": "The two sides are at most one step apart.",
+  "gray.s": "The two sides are two to four steps apart.",
+  "gray.f": "The two sides are five or more steps apart.",
+  "gray.w1": "9 minus 9 is 0. The hair melts into the wall.",
+  "gray.w2": "1 minus 0 is 1. Light can swallow an edge as well as dark.",
+  "gray.w3": "8 minus 7 is 1. Two shadows run together.",
+  "gray.w4": "The difference is 0, although a cat and a sofa are very different things.",
+  "gray.w5": "The difference is 0. You know the roof is there, but its rim is lost.",
+  "gray.w6": "10 minus 9 is 1. The coat sinks into the street.",
+  "gray.w7": "7 minus 6 is 1, so the sleeve has no clear rim there.",
+  "gray.w8": "3 minus 2 is 1. A pale dog can get lost in pale sand.",
+  "gray.w9": "The difference is 0, so the trunk melts into the hedge.",
+  "gray.w10": "3 minus 2 is 1. The boat is hardly there.",
+  "gray.w11": "6 minus 4 is 2: you see it, but it does not jump out.",
+  "gray.w12": "7 minus 5 is 2, a quiet edge.",
+  "gray.w13": "4 minus 1 is 3. The hill shows without shouting.",
+  "gray.w14": "8 minus 5 is 3, so the edge stays quiet.",
+  "gray.w15": "8 minus 4 is 4, the last step that still counts as soft here.",
+  "gray.w16": "4 minus 2 is 2. Pale does not mean lost: compare both sides.",
+  "gray.w17": "6 minus 3 is 3. Both are middle grays, but not the same.",
+  "gray.w18": "10 minus 7 is 3. Two dark things can still differ.",
+  "gray.w19": "9 minus 5 is 4, just below the line for found.",
+  "gray.w20": "2 minus 0 is 2. Two light things can still differ.",
+  "gray.w21": "9 minus 0 is 9. Nothing in this picture is easier to see.",
+  "gray.w22": "10 minus 1 is 9, so every feather at the rim shows.",
+  "gray.w23": "7 minus 1 is 6, a clear edge.",
+  "gray.w24": "8 minus 2 is 6, a clear edge.",
+  "gray.w25": "6 minus 1 is 5. Five is enough for found.",
+  "gray.w26": "10 minus 0 is 10, the strongest edge there is.",
+  "gray.w27": "9 minus 2 is 7. The hand stands out from the coat.",
+  "gray.w28": "5 minus 0 is 5. Even a middle gray is found against white.",
+  "gray.w29": "8 minus 0 is 8. The moon is cut out sharply.",
+  "gray.w30": "9 minus 3 is 6, a clear edge.",
+  "edge.i1": "Why does the hat still read as a hat?",
+  "edge.i1.why": "Clear pieces nearby let the mind complete the shape.",
+  "edge.i2": "Which change does it without any rubbing?",
+  "edge.i2.why": "An edge gets lost when both sides have the same gray.",
+  "edge.i3": "Where is its edge lost?",
+  "edge.i3.why": "5 beside 5 has no difference. 5 beside 10 has.",
+  "edge.i4": "How can you test whether this is a lost edge?",
+  "edge.i4.why": "If the found parts lead a viewer to the hidden side, the edge is lost and not missing.",
+  "edge.i5": "What is wrong with this rule?",
+  "edge.i5.why": "No fixed share holds. A paper-cut picture has only found edges.",
+  "edge.i6": "Which case breaks this rule?",
+  "edge.i6.why": "Light beside light is lost as well.",
+  "edge.i7": "What does that show you?",
+  "edge.i7.why": "Squinting hides details. Edges with little difference vanish first.",
+  "edge.i8": "Is the edge lost?",
+  "edge.i8.why": "Rubbing makes it softer. The big step from black to white still shows.",
+  "edge.i9": "What carries the shape of the boy?",
+  "edge.i9.why": "The coat has no visible edge. The light places show where he is.",
+  "edge.i10": "What could help?",
+  "edge.i10.why": "If her neighbors get quiet, her clear edges stand out.",
+  "edge.i11": "What is the smallest repair?",
+  "edge.i11.why": "A short found piece is often enough to lead the eye.",
+  "edge.i12": "What is a fair way to check?",
+  "edge.i12.why": "One viewer may miss it. Several show whether the found pieces lead far enough.",
+  "edge.i13": "Which side has the found edge?",
+  "edge.i13.why": "7 beside 2 differs by 5. 2 beside 2 does not differ.",
+  "edge.i14": "What happens to the edge in a pencil drawing?",
+  "edge.i14.why": "A pencil shows light and dark, not color.",
+  "edge.i15": "What did you draw there?",
+  "edge.i15.why": "At that place no edge is visible. The line comes from knowing the pear.",
+  "edge.i16": "Which one would a viewer see first?",
+  "edge.i16.why": "9 minus 3 is 6, the biggest step of the three.",
+  "edge.i17": "Why?",
+  "edge.i17.why": "The collar did not change, but its neighbor did.",
+  "edge.i18": "What did that cost?",
+  "edge.i18.why": "Without any clear edge the shapes run into one gray.",
+  "edge.i19": "What may happen to the edge that was lost?",
+  "edge.i19.why": "Light changes the grays, and the grays make the edge.",
+  "edge.i20": "What makes this hard?",
+  "edge.i20.why": "Begin with faint lines, so that some of them can vanish.",
+  "edge.i21": "What can you say for sure?",
+  "edge.i21.why": "You can see the difference. Which is better depends on the aim.",
+  "edge.i22": "How many sides of the sheet have a found or soft edge?",
+  "edge.i22.why": "Only the side with the shadow has a step in gray. The others are lost in white.",
+  "edge.i23": "Where do you put the biggest step in gray?",
+  "edge.i23.why": "A big step from light to dark draws the eye. Put it where you want it.",
+  "edge.i24": "What does a viewer usually do?",
+  "edge.i24.why": "We fill in the rest if the found pieces fit together."
+ }
+}

@@ -1,0 +1,779 @@
+{
+ "topic": "oil-and-acrylic-painting-fundamentals",
+ "learner": "self",
+ "understand": {
+  "same": "both are pigment in a binder; the binder is a drying oil in one and tiny plastic drops in water in the other",
+  "dry": "acrylic dries when its water leaves: a thin layer in minutes; oil paint hardens by taking in oxygen: days, thick layers months or longer",
+  "blend": "oil stays soft long enough to blend for hours; acrylic must be blended at once or built up in layers",
+  "layers": "over dry acrylic you can paint again soon; in oil, layers with more oil go on top of layers with less",
+  "wash": "wet acrylic washes out with water and soap, dry acrylic does not",
+  "choose": "neither is better; time, blending, layers and place decide",
+  "safe": "AP seal and no warning on the label for you; thinners such as turpentine and white spirit, sprays, dry pigment powder, paints with lead, cadmium or cobalt warnings and oily cloths are for grown-ups only and away from you"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells by a property whether oil, acrylic or both is meant"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans layers with drying times, and says who does what with solvents and cloths"
+  },
+  "clock": {
+   "claim": "produce",
+   "does": "makes a work calendar for the same picture in both paints"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "paints one picture in two quick media and compares how the drying changes the work"
+  }
+ },
+ "errors": {
+  "swaps-the-two": {
+   "looks": "swaps oil and acrylic",
+   "suggests": "the pictures can look alike",
+   "next": "ask: water leaves, or oil hardens?"
+  },
+  "sees-no-common-ground": {
+   "looks": "overlooks what both share",
+   "suggests": "the differences are taught most",
+   "next": "ask: could you do this with both?"
+  },
+  "forgets-drying-time": {
+   "looks": "paints on before the layer is ready",
+   "suggests": "a skin feels dry",
+   "next": "write the hour or the day beside each layer"
+  },
+  "wrong-order-of-layers": {
+   "looks": "puts the slow layer under the fast one",
+   "suggests": "the order is easy to turn round",
+   "next": "ask: which layer hardens last?"
+  },
+  "takes-over-a-grown-ups-job": {
+   "looks": "does a job with solvent, spray or oily cloth",
+   "suggests": "it is described in many books as a normal step",
+   "next": "who does this, where, and where does the cloth go?"
+  },
+  "one-is-better": {
+   "looks": "ranks the paints as such",
+   "suggests": "famous old paintings are in oil",
+   "next": "better for what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "oil-acrylic-or-both",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "o": "oil paint",
+     "a": "acrylic paint",
+     "b": "both"
+    },
+    "items": [
+     {
+      "t": "It hardens by taking in oxygen from the air.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The painter goes on blending yesterday’s cheek.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Its binder is often pressed from the seeds of flax.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Some makers use walnut oil or poppy oil as its binder.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A cloth used with it can heat up and burn with no spark.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Layers with more oil belong on top.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It was already used in Europe 500 years ago for large pictures.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Between two layers the painter waits for days.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Classic tubes of it are thinned with turpentine by grown-up painters.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "In the evening the paint on the plate is as soft as at noon.",
+      "g": "o",
+      "e": {
+       "a": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It dries when its water leaves.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A thin layer can be painted over in the same hour.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Its binder is plastic in tiny drops.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A forgotten brush is stiff by the evening, and water does not help.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Fresh spots come out of a shirt with water and soap, dry ones stay.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Five layers in one afternoon are no trouble.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The painter sprays a little water on the plate to keep the paint soft.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It was first made in the 20th century.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A soft change of color has to be blended within minutes.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Painting fast is a must here if two wet colors shall mix on the canvas.",
+      "g": "a",
+      "e": {
+       "o": "swaps-the-two",
+       "b": "sees-no-common-ground"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It consists of pigment and a binder.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A light color can be laid over a dark one.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is used by well-known artists today.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Thick strokes can stand up from the canvas.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Thin, clear layers can be laid over a dry layer.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It can be put on with a brush, a cloth or a strip of cardboard.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A thick layer needs much longer than a thin one.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It can be used on canvas, board or card that has been prepared.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Tubes can carry a warning label, depending on the pigment.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Red and yellow make orange on the plate.",
+      "g": "b",
+      "e": {
+       "o": "swaps-the-two",
+       "a": "swaps-the-two"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-layers",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Acrylic: each thin layer needs 20 minutes to dry. You plan 4 layers and start at 2:00.",
+      "a": "3:00",
+      "no": {
+       "3:20": "forgets-drying-time",
+       "2:40": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Oil: each thin layer needs 4 days. The painter lays 3 layers, the first on day 1.",
+      "a": "day 9",
+      "no": {
+       "day 13": "forgets-drying-time",
+       "day 5": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Acrylic needs 20 minutes for each layer, oil 3 days. Both pictures get 5 layers.",
+      "a": "80 minutes or 12 days",
+      "no": {
+       "100 minutes or 15 days": "forgets-drying-time",
+       "20 minutes or 3 days": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Oil layer A has much oil, layer B little. Both are to be painted on one canvas by a grown-up.",
+      "a": "A, because it hardens later",
+      "no": {
+       "B, because it hardens sooner": "wrong-order-of-layers",
+       "either, order does not matter": "wrong-order-of-layers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Old books call it “fat over lean”.",
+      "a": "much oil in the paint",
+      "no": {
+       "a thick brush": "wrong-order-of-layers",
+       "a wide canvas": "wrong-order-of-layers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You painted a sky in acrylic from blue to pink. After ten minutes you want to blend it better.",
+      "a": "new thin layers over the dry sky",
+      "no": {
+       "rubbing the dry border with water": "swaps-the-two",
+       "rubbing harder with a cloth": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A grown-up has wiped oil paint off with a cloth. The cloth lies crumpled in the bin.",
+      "a": "call the grown-up at once",
+      "no": {
+       "push the cloth down with your hand": "takes-over-a-grown-ups-job",
+       "spread it on the radiator": "takes-over-a-grown-ups-job"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A video says: “Clean your brush in turpentine.” You paint with acrylic.",
+      "a": "water and soap",
+      "no": {
+       "white spirit": "takes-over-a-grown-ups-job",
+       "“odorless” thinner": "takes-over-a-grown-ups-job"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You find a tube with a warning: “Contains cadmium.”",
+      "a": "Leave it shut and give it to a grown-up.",
+      "no": {
+       "Use it, but only with gloves.": "takes-over-a-grown-ups-job",
+       "Use it, but only in thin layers and outdoors.": "takes-over-a-grown-ups-job"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A powder in an old jar without a label is a wonderful blue.",
+      "a": "keep it shut and tell a grown-up",
+      "no": {
+       "mix a little of it with some water": "takes-over-a-grown-ups-job",
+       "smell it to find out": "takes-over-a-grown-ups-job"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Oil is for real artists, acrylic is for beginners.”",
+      "a": "Museums show serious work in both.",
+      "no": {
+       "Acrylic is for real artists now.": "one-is-better",
+       "Oil is always harder to use.": "one-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You have one afternoon, a small room and need three layers.",
+      "a": "acrylic",
+      "no": {
+       "oil": "swaps-the-two",
+       "neither": "sees-no-common-ground"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A grown-up painter wants to work on one soft shadow for three evenings.",
+      "a": "oil",
+      "no": {
+       "acrylic": "swaps-the-two",
+       "both equally well": "sees-no-common-ground"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A picture of 1890 shows soft, blended skies. Somebody says: “Acrylic, of course.”",
+      "a": "There was no acrylic paint then.",
+      "no": {
+       "Skies cannot be painted in acrylic.": "one-is-better",
+       "Acrylic cannot be blended at all.": "one-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A thin coat feels dry after ten minutes, a thick lump beside it also has a skin.",
+      "a": "much later than over the thin coat",
+      "no": {
+       "at the same time as the thin coat": "forgets-drying-time",
+       "sooner than over the thin coat": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Your brush with acrylic paint is to lie for one hour while you eat.",
+      "a": "wash it in water with soap",
+      "no": {
+       "wrap it in a cloth with some oil": "takes-over-a-grown-ups-job",
+       "leave it on the plate": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two sketches of a lemon: one in acrylic, one in oil pastels. The next day you rub each with a finger.",
+      "a": "the oil pastel",
+      "no": {
+       "the acrylic": "swaps-the-two",
+       "neither": "forgets-drying-time"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Someone paints acrylic over an oil layer that is still soft.",
+      "a": "The top cracks or comes off.",
+      "no": {
+       "The top makes the oil dry in minutes.": "forgets-drying-time",
+       "Both mix into one new paint.": "sees-no-common-ground"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You compare: both paints, same picture, same size, but acrylic on card and oil on canvas.",
+      "a": "The ground differs as well.",
+      "no": {
+       "The picture is the same.": "sees-no-common-ground",
+       "The size is the same.": "sees-no-common-ground"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your acrylic dries too fast in the summer sun.",
+      "a": "go into the shade, use smaller parts",
+      "no": {
+       "stir in a little cooking oil from the kitchen": "swaps-the-two",
+       "stir in a thinner": "takes-over-a-grown-ups-job"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A thin first drawing in paint, one color, shows light and dark. Colors come later.",
+      "a": "in both",
+      "no": {
+       "only in oil": "sees-no-common-ground",
+       "only in acrylic": "sees-no-common-ground"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The label reads: AP seal, “conforms to ASTM D4236”, no warning.",
+      "a": "It is fit for you to paint with.",
+      "no": {
+       "It is good to eat.": "takes-over-a-grown-ups-job",
+       "It never leaves stains.": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Oil paint that mixes with water: a tube says so in large letters.",
+      "a": "Its cloths can still heat up.",
+      "no": {
+       "It dries in about ten minutes.": "forgets-drying-time",
+       "It has no oil in it.": "swaps-the-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-calendar-for-two-paints",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a lemon on a blue plate",
+      "l": "ground, big shapes, light and shade, highlight"
+     },
+     {
+      "p": "a hut in the snow",
+      "l": "ground, sky, hut, smoke"
+     },
+     {
+      "p": "a red boat",
+      "l": "ground, water, boat, reflections"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; no paint",
+   "setup": "the picture: {p}; its layers: {l}",
+   "ask": "draw a small sketch and number the layers in the order in which they are laid | rule two rows of boxes: acrylic, one box for ten minutes; oil, one box for a day | thin acrylic layer: count 20 minutes; thin oil layer: count 4 days; real times differ with paint, thickness and weather | enter painting and waiting; when is each picture finished? | mark in color where two wet colors still can be blended in each row | which layer would you change if you had only one hour? which one if you had a month? | add a line “who does it”: in oil, a grown-up does thinner and cloths; what stays for you? | check: does any layer begin before the one below is dry?",
+   "watch": [
+    {
+     "see": "the last wait is counted as well",
+     "means": "the picture is painted when the last layer is on; it is dry later",
+     "next": "write both days down"
+    },
+    {
+     "see": "all layers of the oil row lie in one day",
+     "means": "then wet meets wet",
+     "next": "that is a way of its own, but not layers"
+    },
+    {
+     "see": "acrylic wins in every line",
+     "means": "speed is not everything",
+     "next": "look at the colored boxes for blending"
+    },
+    {
+     "see": "the row “who does it” is empty",
+     "means": "it belongs to the plan",
+     "next": "write a name or “a grown-up” beside each job"
+    }
+   ],
+   "safety": "paper only; no solvent or thinner at all, also none that is “odorless”; real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label; oily cloths: grown-up only; cloths with oil paint or linseed oil can heat up and burn with no spark; the grown-up puts them at once under water in a metal can with a tight lid, never crumpled, in a heap, in a bin or in the laundry"
+  },
+  {
+   "id": "fast-and-slow-lemon",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a lemon or an onion",
+      "w": "the soft change from light to shade"
+     },
+     {
+      "o": "a mug",
+      "w": "the soft side and the crisp rim"
+     },
+     {
+      "o": "a sky at sunset from your head",
+      "w": "the change from one color to the next"
+     }
+    ]
+   },
+   "materials": "two of these: acrylic paint, washable paint, oil pastels, colored pencils, a soft pencil; two cards of the same size",
+   "setup": "the same picture twice, with a fast and a slow material: {o}; look at {w}",
+   "ask": "fast: acrylic, or another paint that dries in minutes; slow: oil pastels, which never set hard; without paint: colored pencil and soft pencil, one you cannot rub well and one you can | draw the same light shape on both cards | card 1: work for ten minutes, then again after a break of ten minutes | card 2: the same times | after the break try to blend the same place on both: what happens? | measure the soft change on both cards: how many millimeters wide is it? | rub each with a clean finger the next day: which one smears? | write: with the fast one I had to ..., with the slow one I could ...",
+   "watch": [
+    {
+     "see": "the fast card shows stripes",
+     "means": "it was dry before it was blended",
+     "next": "use smaller parts and blend at once"
+    },
+    {
+     "see": "the slow card is muddy",
+     "means": "it was blended too long",
+     "next": "stop sooner, wipe the tool clean"
+    },
+    {
+     "see": "you like one much better",
+     "means": "that is a taste, and it may change with the picture",
+     "next": "name one thing the other did better"
+    },
+    {
+     "see": "both cards look the same",
+     "means": "then the material did not decide here",
+     "next": "try a larger soft change"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label; oily cloths: grown-up only; cloths with oil paint or linseed oil can heat up and burn with no spark; the grown-up puts them at once under water in a metal can with a tight lid, never crumpled, in a heap, in a bin or in the laundry"
+  }
+ ],
+ "left_out": {
+  "first use of each paint": "oil-painting-basics, acrylic-painting-fundamentals",
+  "thick paint": "impasto-thick-paint-application",
+  "exact drying hours of a brand": "they differ; read the label"
+ },
+ "sources": [
+  "https://eclecticlight.co/2015/02/01/fat-over-lean-understanding-oil-paint/",
+  "https://goldenartistcolors.com/justpaint/suggested-drying-times-between-acrylic-layers/ (summary only)",
+  "https://doh.wa.gov/ro/node/17085",
+  "https://www.kent.edu/facilitiesplanning/art-safety-painting-and-drawing",
+  "https://www.acmiart.org/materials-safety",
+  "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/art-class-teachers.html",
+  "oily cloths: SAFETY-FACTS, row Oily rags (National Park Service, Bend Fire Department)"
+ ],
+ "lines": {
+  "which": "Which paint does this fit?",
+  "which.o": "Oil hardens slowly by taking in oxygen.",
+  "which.a": "Water leaves quickly and a plastic film stays.",
+  "which.b": "This holds for the two paints alike.",
+  "which.w1": "Drying oils take in oxygen. No water has to leave.",
+  "which.w2": "Only slow paint is still soft the next day.",
+  "which.w3": "Linseed oil comes from flax seeds.",
+  "which.w4": "Walnut, poppy and flax oil all harden in air.",
+  "which.w5": "The drying oil in the cloth gives off heat. A grown-up puts it under water in a metal can.",
+  "which.w6": "This rule is about oil content, so it belongs to oil paint.",
+  "which.w7": "Acrylic paint came only in the 20th century.",
+  "which.w8": "Slow hardening makes slow layers.",
+  "which.w9": "Oil does not mix with water, so thinners are used, and they are not for you.",
+  "which.w10": "Hours change little in it.",
+  "which.w11": "The water goes off into the air.",
+  "which.w12": "A thin film dries in minutes.",
+  "which.w13": "The drops join into a film when the water has gone.",
+  "which.w14": "The dry plastic film no longer dissolves in water.",
+  "which.w15": "Fresh paint is still mixed with water.",
+  "which.w16": "Each thin layer is dry before you have washed the brush.",
+  "which.w17": "As long as water is there, it stays soft.",
+  "which.w18": "The plastic binder is a modern material.",
+  "which.w19": "After that the film has set.",
+  "which.w20": "They stay wet for a short time only.",
+  "which.w21": "Every paint needs color and something that holds it.",
+  "which.w22": "Both can cover, at least in more than one coat.",
+  "which.w23": "Both are found in museums of modern art.",
+  "which.w24": "Stiff paint keeps its ridges in both.",
+  "which.w25": "Such glazes are possible in both.",
+  "which.w26": "The tool does not depend on the binder.",
+  "which.w27": "This is true for water that leaves and for oxygen that comes in.",
+  "which.w28": "Both hold on such grounds.",
+  "which.w29": "The danger comes from single pigments, such as cadmium, in either binder.",
+  "which.w30": "Mixing depends on the pigments.",
+  "plan.i1": "When can you paint the fourth layer, if painting takes no time?",
+  "plan.i1.why": "Before layer four, three layers have to dry: 3 times 20 minutes.",
+  "plan.i2": "On which day at the earliest comes the third?",
+  "plan.i2.why": "Two waits of 4 days: day 1, day 5, day 9.",
+  "plan.i3": "How much waiting lies between layer 1 and layer 5?",
+  "plan.i3.why": "Between five layers lie four waits.",
+  "plan.i4": "Which one goes on top?",
+  "plan.i4.why": "If the top hardens before the layer below, it can crack.",
+  "plan.i5": "What does “fat” mean here?",
+  "plan.i5.why": "Fat means rich in oil, lean means little oil.",
+  "plan.i6": "What is the way now?",
+  "plan.i6.why": "The film has set. A fresh layer can be blended while it is wet.",
+  "plan.i7": "What do you do?",
+  "plan.i7.why": "It can heat up and burn. The grown-up puts it under water in a metal can with a tight lid.",
+  "plan.i8": "What do you use?",
+  "plan.i8.why": "Wet acrylic needs no solvent. Thinners are for grown-ups only, also those without a smell.",
+  "plan.i9": "What is right?",
+  "plan.i9.why": "For you only paint with the AP seal and no warning on the label.",
+  "plan.i10": "What do you do with it?",
+  "plan.i10.why": "Dry pigment can get into your lungs, and some pigments are poisonous.",
+  "plan.i11": "What answers this best?",
+  "plan.i11.why": "The paint does not decide how good a picture is.",
+  "plan.i12": "Which paint fits?",
+  "plan.i12.why": "Three thin layers of acrylic dry in one afternoon, and it needs no solvent.",
+  "plan.i13": "Which paint fits?",
+  "plan.i13.why": "Oil paint is still soft on the next evening.",
+  "plan.i14": "What speaks against it?",
+  "plan.i14.why": "Acrylic paint is a child of the 20th century.",
+  "plan.i15": "When may you paint over the lump?",
+  "plan.i15.why": "Under the skin the lump is still wet.",
+  "plan.i16": "What do you do first?",
+  "plan.i16.why": "In an hour the paint in the hairs would be hard for good.",
+  "plan.i17": "Which one will smear?",
+  "plan.i17.why": "Oil pastel never sets hard. Acrylic has become a film.",
+  "plan.i18": "What is likely?",
+  "plan.i18.why": "A quick film on a slow, oily layer does not hold well.",
+  "plan.i19": "What spoils the comparison?",
+  "plan.i19.why": "Only the paint should differ, or you cannot say what made the difference.",
+  "plan.i20": "Which step is fine for you?",
+  "plan.i20.why": "Heat and wind take the water away faster.",
+  "plan.i21": "In which paint can this be done?",
+  "plan.i21.why": "Such an underpainting works with either.",
+  "plan.i22": "What does this tell you?",
+  "plan.i22.why": "The seal is about health in normal use, not about eating or stains.",
+  "plan.i23": "What stays the same as in other oil paint?",
+  "plan.i23.why": "It still holds a drying oil. A grown-up takes care of the cloths."
+ }
+}

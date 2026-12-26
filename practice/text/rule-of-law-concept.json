@@ -21,6 +21,10 @@
   "good-law-for-bound-power": {
    "means": "You may think that a bad law cannot be used by the book.",
    "next": "Ask: would the text be the same if the law demanded something else?"
+  },
+  "asks-only-right-or-wrong": {
+   "means": "You may be asking only whether it feels right or wrong.",
+   "next": "Ask: is it about who gets to rule, or about what the law says?"
   }
  },
  "tasks": {

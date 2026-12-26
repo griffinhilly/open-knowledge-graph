@@ -75,6 +75,11 @@
    "looks": "thinks mixed things cannot be parted",
    "suggests": "picking by hand looks hopeless",
    "next": "ask: in what do they differ?"
+  },
+  "magnet-without-metal": {
+   "looks": "takes a magnet where nothing sticks to it",
+   "suggests": "may like the magnet best, but nothing here sticks to one",
+   "next": "ask: what would the magnet pull at?"
   }
  },
  "lines": {
@@ -318,7 +323,7 @@
       "t": "Flour and dry beans",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -326,7 +331,7 @@
       "t": "Sand and pebbles",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -334,7 +339,7 @@
       "t": "Sugar and walnuts",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -342,7 +347,7 @@
       "t": "Salt and dry pasta",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -350,7 +355,7 @@
       "t": "Rice and big beans",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -358,7 +363,7 @@
       "t": "Fine soil and stones",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       }
      },
@@ -366,7 +371,7 @@
       "t": "Glass beads and glass marbles",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "misses-the-easy-way"
       },
       "w": "r1"
@@ -393,7 +398,7 @@
       "t": "Small lentils and big foam balls",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "sieve-by-weight"
       },
       "w": "r4"
@@ -402,7 +407,7 @@
       "t": "Heavy little glass beads and light big corks",
       "g": "s",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "n": "sieve-by-weight"
       },
       "w": "r5"
@@ -411,7 +416,7 @@
       "t": "Salt that is dissolved in water",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-dissolved"
       },
       "w": "r6"
@@ -420,7 +425,7 @@
       "t": "White sugar and white salt, equally fine",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-equal-size"
       }
      },
@@ -437,7 +442,7 @@
       "t": "Red beads and blue beads of one size",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-equal-size"
       },
       "w": "r8"
@@ -455,7 +460,7 @@
       "t": "Food coloring in water",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-dissolved"
       },
       "w": "r10"
@@ -464,7 +469,7 @@
       "t": "Wooden beads and glass beads of one size",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-equal-size"
       },
       "w": "r11"
@@ -482,7 +487,7 @@
       "t": "Sugar stirred into tea",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-dissolved"
       },
       "w": "r13"
@@ -491,7 +496,7 @@
       "t": "Green peas and green clay balls, equally big",
       "g": "n",
       "e": {
-       "m": "magnet-for-all-metal",
+       "m": "magnet-without-metal",
        "s": "sieve-for-equal-size"
       }
      },

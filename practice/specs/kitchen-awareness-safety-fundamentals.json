@@ -58,6 +58,11 @@
    "looks": "leaves the danger or works around it",
    "suggests": "may want to finish first",
    "next": "ask: who walks here next?"
+  },
+  "trusts-being-careful": {
+   "looks": "keeps the danger and trusts in being careful",
+   "suggests": "may think that care is enough",
+   "next": "say: first take the danger away: sleeves up, feet on the floor"
   }
  },
  "lines": {
@@ -337,8 +342,8 @@
       "show": "A cook has long, wide sleeves and walks up to the stove.",
       "a": "The cook rolls them up past the elbow",
       "no": {
-       "Stand a bit to the side": "later-is-fine",
-       "Hold them away from the flame": "later-is-fine"
+       "Stand a bit to the side": "trusts-being-careful",
+       "Hold them away from the flame": "trusts-being-careful"
       }
      },
      {
@@ -355,7 +360,7 @@
       "show": "The big bowl is on the top shelf.",
       "a": "Ask a tall person to get it down",
       "no": {
-       "Climb onto the counter": "later-is-fine",
+       "Climb onto the counter": "trusts-being-careful",
        "Pull it with a spoon": "grabs-first"
       }
      },

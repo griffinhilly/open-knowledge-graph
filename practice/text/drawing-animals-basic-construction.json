@@ -1,0 +1,177 @@
+{
+ "title": "Building animal drawings from shapes",
+ "intro": "You are learning to start an animal with a back line and a few big shapes. You also learn to find joints and compare lengths.",
+ "errors": {
+  "knee-in-the-middle": {
+   "means": "You may be taking the joint in the middle of the leg for a knee, because ours is there.",
+   "next": "Start at the body and count: hip, knee, heel, toes."
+  },
+  "front-for-hind": {
+   "means": "You may be mixing up the front and hind legs, which look alike at first sight.",
+   "next": "Remember: front legs hang on the shoulder blade, hind legs on the hips."
+  },
+  "details-first": {
+   "means": "You may be beginning with fur, eyes or stripes, because they make an animal easy to know.",
+   "next": "Cover them and check the body."
+  },
+  "counts-wrong": {
+   "means": "You may have miscounted a proportion or divided the wrong way round.",
+   "next": "Write how many times the head fits in."
+  },
+  "all-animals-alike": {
+   "means": "You may be carrying one animal over to all. One plan helps, but lengths differ.",
+   "next": "Measure this animal."
+  }
+ },
+ "tasks": {
+  "whose-joint-is-it": {
+   "title": "Whose joint is it?",
+   "about": "This checks that you can match an animal’s leg joints with your own."
+  },
+  "measure-and-mend": {
+   "title": "Measure and mend",
+   "about": "This checks that you can use head lengths and repair an animal drawing."
+  },
+  "three-shapes-and-a-back": {
+   "title": "Three shapes and a back",
+   "materials": "a printed photo or a book with {a}, seen from the side; thin paper, pencil, ruler",
+   "setup": "Your animal is {a}.",
+   "say": "1. Lay thin paper on the photo. Draw one line for head, neck, back and tail.\n2. Add an egg for the ribs, a smaller egg for the hips, a head shape.\n3. Dot the joints: shoulder, elbow, wrist; hip, knee, heel.\n4. Answer: {q}\n5. Put the photo away. Draw it again, larger, by eye.\n6. Divide body by head in photo and drawing. Are the numbers close?\n7. Now draw the outline. Eyes, fur and hooves come last.",
+   "watch": [
+    {
+     "see": "If you marked the middle joint of the hind leg as the knee:",
+     "means": "This is a very common slip.",
+     "next": "Count from the hip: knee first, then heel."
+    },
+    {
+     "see": "If the two numbers differ by more than a half:",
+     "means": "The head or the body slipped.",
+     "next": "Keep the head and make the body fit."
+    },
+    {
+     "see": "If the animal stands like a table:",
+     "means": "The back line was straight, or the hind legs have no bend.",
+     "next": "Begin with the line of the back again."
+    },
+    {
+     "see": "If the fur looks good but the body does not:",
+     "means": "The details came first.",
+     "next": "Lay thin paper on top and look for the three shapes."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse photos, books, toys or films only. Do not go near, follow, feed or touch strange or wild animals."
+  },
+  "stretch-it-into-another": {
+   "title": "Stretch it into another",
+   "materials": "your construction of {f}, or a new quick one; paper, pencil",
+   "setup": "Start with {f}. Change only these lengths: {t}.",
+   "say": "1. Write the start in head lengths: body, neck, front leg, hind leg.\n2. Change the numbers, for example twice or half as long.\n3. Draw the new animal from the numbers: back line, three shapes, joint dots.\n4. Keep the joint order: shoulder, elbow, wrist; hip, knee, heel.\n5. Which real animal is it most like? If none, what could it do well?\n6. Check a picture of that animal. Which number was farthest off?\n7. Lift one front and one hind foot. Does it still stand over its feet?",
+   "watch": [
+    {
+     "see": "If a joint is missing in the long leg:",
+     "means": "A longer leg has longer parts, not fewer joints.",
+     "next": "Put the dots back."
+    },
+    {
+     "see": "If it still looks like the first animal:",
+     "means": "The changes are too small.",
+     "next": "Double one length."
+    },
+    {
+     "see": "If it tips over:",
+     "means": "The weight is not over the feet.",
+     "next": "Move the feet under the ribs and hips."
+    },
+    {
+     "see": "If somebody says that such an animal does not exist:",
+     "means": "It need not exist, since the frame is what counts.",
+     "next": "Show where its joints are."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "limb": "Which part of our own body matches this joint? Tap one. Then tap the check mark.",
+  "limb.w": "It lies between forearm and hand, on a front limb.",
+  "limb.e": "It lies between upper arm and forearm.",
+  "limb.k": "It lies between thigh and lower leg.",
+  "limb.a": "It lies between lower leg and foot.",
+  "limb.w1": "Riders call it the knee, but it sits where our wrist sits.",
+  "limb.w2": "The front paw is the hand, so the joint above it is the wrist.",
+  "limb.w3": "A wing is an arm. The forward bend is the wrist.",
+  "limb.w4": "Fingers begin beyond the wrist.",
+  "limb.w5": "The paw folds down at the wrist.",
+  "limb.w6": "The flipper hides an arm. Between forearm and hand lies the wrist.",
+  "limb.w7": "A cow stands on the tips of its fingers, so the wrist is far up.",
+  "limb.w8": "High at the chest, pointing back: the elbow.",
+  "limb.w9": "Above it lies the upper arm, below it the forearm.",
+  "limb.w10": "Forearms on the floor: it rests on its elbows.",
+  "limb.w11": "Shoulder, elbow, wrist: the same order as in our arm.",
+  "limb.w12": "It points back like our elbow.",
+  "limb.w13": "Between upper arm and forearm.",
+  "limb.w14": "However short the arm, the joint above the forearm is the elbow.",
+  "limb.w15": "The true knee of a horse is close to the belly, not in the middle of the leg.",
+  "limb.w16": "Thigh above, lower leg below, pointing forward like our knee.",
+  "limb.w17": "A bird’s knee lies high up under the feathers.",
+  "limb.w18": "Thigh and lower leg meet there.",
+  "limb.w19": "First comes the hip, then the knee.",
+  "limb.w20": "Below the thigh, pointing forward: the knee.",
+  "limb.w21": "Between thigh and lower leg is always the knee.",
+  "limb.w22": "It is called the hock, and it matches our ankle and heel.",
+  "limb.w23": "It looks like a knee turned round, but it is the ankle.",
+  "limb.w24": "A dog walks on its toes, so its heel is off the ground.",
+  "limb.w25": "The back end of the foot is the heel.",
+  "limb.w26": "Deer walk on the tips of their toes, with the heel high up.",
+  "limb.w27": "Foot and lower leg meet there.",
+  "limb.w28": "Bears put the whole foot down, with the heel.",
+  "anim.i1": "How many heads long is the body? Tap one. Then tap the check mark.",
+  "anim.i1.why": "10 divided by 4 is 2 1/2.",
+  "anim.i2": "How long is the body? Tap one. Then tap the check mark.",
+  "anim.i2.why": "6 times 2 1/2 is 15.",
+  "anim.i3": "What do you change? Tap one. Then tap the check mark.",
+  "anim.i3.why": "The head goes three times into the back: 3 times 5 is 15.",
+  "anim.i4": "How much is that? Tap one. Then tap the check mark.",
+  "anim.i4.why": "60 percent of 500 is 300. The hind legs carry the other 200.",
+  "anim.i5": "What does a photo of a horse show? Tap one. Then tap the check mark.",
+  "anim.i5.why": "The heel of the hind leg stands out to the back. The front leg is straighter.",
+  "anim.i6": "Which order would help? Tap one. Then tap the check mark.",
+  "anim.i6.why": "Large shapes settle the length. Stripes come last.",
+  "anim.i7": "Which joint did you turn round? Tap one. Then tap the check mark.",
+  "anim.i7.why": "The knee, high up, points forward. The heel, in the middle, points back.",
+  "anim.i8": "Which pair breaks this rule at once? Tap one. Then tap the check mark.",
+  "anim.i8.why": "The plan is alike, the lengths are not.",
+  "anim.i9": "What do you do? Tap one. Then tap the check mark.",
+  "anim.i9.why": "Follow the photo. The ribs are the bigger shape here.",
+  "anim.i10": "Where are thigh and lower leg? Tap one. Then tap the check mark.",
+  "anim.i10.why": "In sitting, hip, knee and heel fold up tightly. Draw the fold as one egg shape.",
+  "anim.i11": "Which change does most of the work? Tap one. Then tap the check mark.",
+  "anim.i11.why": "Lengths make the animal, spots only decorate it.",
+  "anim.i12": "What bends there? Tap one. Then tap the check mark.",
+  "anim.i12.why": "The knee is hidden higher up under the feathers.",
+  "anim.i13": "What does the drawing of the lizard need? Tap one. Then tap the check mark.",
+  "anim.i13.why": "Dogs carry the body over the legs. Lizards spread theirs.",
+  "anim.i14": "What are you missing? Tap one. Then tap the check mark.",
+  "anim.i14.why": "Shapes and joints can be turned and folded, an outline cannot.",
+  "anim.i15": "Which line do you begin with? Tap one. Then tap the check mark.",
+  "anim.i15.why": "The line of the back shows what the animal is doing.",
+  "anim.i16": "What is right? Tap one. Then tap the check mark.",
+  "anim.i16.why": "Elephants have knees like other mammals. Thick skin hides them.",
+  "anim.i17": "Is the photo wrong? Tap one. Then tap the check mark.",
+  "anim.i17.why": "What points at us looks short.",
+  "anim.i18": "What does this show? Tap one. Then tap the check mark.",
+  "anim.i18.why": "Head and body both look bigger, by the same factor.",
+  "anim.i19": "Which part do you enlarge, if you look at frogs and kangaroos? Tap one. Then tap the check mark.",
+  "anim.i19.why": "Both push off with long, strong hind legs.",
+  "anim.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "anim.i20.why": "The front “knee” is a wrist. When it folds, the hoof goes back and the joint points forward.",
+  "anim.i21": "What do you check next? Tap one. Then tap the check mark.",
+  "anim.i21.why": "Try with lengths first. Coat and teeth come at the end.",
+  "anim.i22": "Which number is most out of place for a dachshund? Tap one. Then tap the check mark.",
+  "anim.i22.why": "A dachshund has very short legs for its body.",
+  "anim.i23": "What is the best plan? Tap one. Then tap the check mark.",
+  "anim.i23.why": "Wild animals need distance. A photo or a film helps with the rest.",
+  "anim.i24": "Which big shape helps to place it? Tap one. Then tap the check mark.",
+  "anim.i24.why": "The udder hangs between the hind legs, under the hips."
+ }
+}

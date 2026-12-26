@@ -1,0 +1,823 @@
+{
+ "topic": "design-process-and-iteration",
+ "learner": "self",
+ "understand": {
+  "steps": "steps that come back: brief, several ideas, quick trial piece, test with people, change, test again",
+  "brief": "brief: a short text that says for whom, what it must do, limits, and how one will know that it is good enough",
+  "several": "in one study, 33 people, none of them professional designers (14 had some experience), took part; those who tried several versions side by side before getting feedback made better web ads than those who improved one after another",
+  "trial": "a trial piece (prototype) is as rough as the question allows: paper for “do they find it?”, real stuff for “does it hold?”",
+  "one": "change one thing at a time, or you do not know what helped",
+  "five": "small tests often: one tester finds about a third of the problems on average, five about 85 percent, in one well-known estimate; very different groups need testers of their own",
+  "stop": "stop when the goal in the brief is met, or time or money runs out; say what is still open"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "places a piece of work in the process"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "chooses the next sensible step and the fitting trial piece"
+  },
+  "loop": {
+   "claim": "transfer",
+   "does": "goes through brief, ideas, trial piece, test and change"
+  },
+  "brief": {
+   "claim": "produce",
+   "does": "writes the brief that a finished thing seems to follow"
+  }
+ },
+ "errors": {
+  "falls-for-the-first": {
+   "looks": "goes on with the first idea",
+   "suggests": "it is there, and it is one’s own",
+   "next": "which two others have you drawn?"
+  },
+  "too-finished-too-early": {
+   "looks": "makes a perfect piece before anybody has tried it",
+   "suggests": "beautiful work is satisfying",
+   "next": "what is the cheapest way to answer your question?"
+  },
+  "changes-all-at-once": {
+   "looks": "changes several things between two tests",
+   "suggests": "all seem to need it",
+   "next": "which one made the difference?"
+  },
+  "tests-with-the-wrong-ones": {
+   "looks": "asks people who are not meant or who know it already",
+   "suggests": "they are near",
+   "next": "who will use it?"
+  },
+  "no-measure-for-done": {
+   "looks": "does not know when it is good enough",
+   "suggests": "the brief has no measure",
+   "next": "what has to happen so that you can stop?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-is-this",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "b": "brief: what is needed",
+     "i": "ideas: many ways",
+     "t": "trial piece",
+     "u": "test with people"
+    },
+    "items": [
+     {
+      "t": "“It must fit into a coat pocket and cost under two dollars.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "“It is for people who water plants for a neighbor.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "“We are done when 8 of 10 find the room alone.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "We ask the cook what goes wrong in the kitchen each day.",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "“No glass, since it hangs above the stairs.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "“The leaflet has to be ready by May 2.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "We write down which languages the readers speak.",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "“It should be usable with one hand.”",
+      "g": "b",
+      "e": {
+       "i": "no-measure-for-done",
+       "t": "no-measure-for-done",
+       "u": "no-measure-for-done"
+      }
+     },
+     {
+      "t": "Twelve little sketches in ten minutes, none of them finished.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "What would it look like if it were round? Or if it folded?",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "Everybody writes three ways on slips and lays them on the table.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "We collect how others have solved it, in five countries.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "Upside down, without words, as a game: we try all in our heads.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "Three totally different covers on one sheet, thumb-sized.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "We draw the worst possible sign, to get to new thoughts.",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "“What if the box itself were the instructions?”",
+      "g": "i",
+      "e": {
+       "b": "falls-for-the-first",
+       "t": "falls-for-the-first",
+       "u": "falls-for-the-first"
+      }
+     },
+     {
+      "t": "The app is drawn on paper cards, one for each screen.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "We tape a box together from old cardboard, in the real size.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "The sign hangs there as a sheet from the copier, with the real words.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "I sew one pocket from an old shirt, before I cut the good cloth.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "The game gets buttons as pieces, and a board drawn by hand.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "We mark the new path with string on the lawn.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "One page of the book is laid out in full, with real text.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "A chair of cardboard, only to see how high it is.",
+      "g": "t",
+      "e": {
+       "b": "too-finished-too-early",
+       "i": "too-finished-too-early",
+       "u": "too-finished-too-early"
+      }
+     },
+     {
+      "t": "Two neighbors play the game; we keep silent and take notes.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "“Please find the opening hours.” We look at the clock.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "Six people try to open the box with gloves on.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "We watch where visitors stop in front of the sign.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "A blind reader listens to the page and tells us what is missing.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "With the new arrows up, we count how many still go to the wrong door.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "After use we ask: What was hard?",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "t": "Five children fold the boat by the leaflet; three get stuck at step 4.",
+      "g": "u",
+      "e": {
+       "b": "tests-with-the-wrong-ones",
+       "i": "tests-with-the-wrong-ones",
+       "t": "tests-with-the-wrong-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-do-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want to know whether people find the button “Help” on a new screen.",
+      "a": "a drawing of the screen on paper",
+      "no": {
+       "the finished app with all its parts": "too-finished-too-early",
+       "a list of reasons for the button": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want to know whether a paper bag holds three books.",
+      "a": "a bag of the real paper",
+      "no": {
+       "a neat drawing of the bag": "too-finished-too-early",
+       "a poll among readers of books": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Between test 1 and test 2 the title, the color and the place of the button were changed. Now more people find it.",
+      "a": "that the new version works better",
+      "no": {
+       "that the color has made the difference": "changes-all-at-once",
+       "that the title has made the difference": "changes-all-at-once"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two of five testers fail at step 3. You change step 3.",
+      "a": "new people who have not seen the page before",
+      "no": {
+       "the same two, since they know the trouble": "tests-with-the-wrong-ones",
+       "nobody, since the fault has been mended": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mara has one idea and polishes it for a week.",
+      "a": "sketch several quite different ones first",
+      "no": {
+       "polish it for two weeks instead": "too-finished-too-early",
+       "keep it secret until it is done": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a study, 33 people, none of them professional designers, made a web ad. One group made several versions before getting feedback, the other improved one version step by step.",
+      "a": "those who made several versions first",
+      "no": {
+       "those who improved a single one": "falls-for-the-first",
+       "neither: there was no difference": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One tester finds about 31 percent of the problems on average, five together about 85, according to one estimate.",
+      "a": "three rounds of five, changes between",
+      "no": {
+       "one round of fifteen at the very end, when all is done": "too-finished-too-early",
+       "one single tester, but the best one you know": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A game is for grandparents and grandchildren. Five children have tested it.",
+      "a": "testers from the other group",
+      "no": {
+       "five more children": "tests-with-the-wrong-ones",
+       "a prettier box": "too-finished-too-early"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Brief: “Make a nice sign.”",
+      "a": "for whom, and how one knows that it works",
+      "no": {
+       "which kind of nice wood or paper to use": "too-finished-too-early",
+       "the name of the person who will draw it": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Brief: “Eight of ten first-time visitors find room 12 without asking.” In the last test nine did.",
+      "a": "stop, or set a new goal on purpose",
+      "no": {
+       "go on until everyone calls it perfect": "no-measure-for-done",
+       "begin again with a different idea": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A trial piece looks so finished that testers only say: “Very nice!”",
+      "a": "show a rougher piece and give them a task",
+      "no": {
+       "add more details, so they say more": "too-finished-too-early",
+       "tell them which answer is expected": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "While a tester searches, you say: “It is at the top right.”",
+      "a": "You have answered your own test question for the tester.",
+      "no": {
+       "You should have said it earlier, at the start.": "tests-with-the-wrong-ones",
+       "You should have chosen a more clever tester.": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The test shows that the whole idea does not work.",
+      "a": "a cheap result, if it comes early",
+      "no": {
+       "a sign that you should not have tested": "too-finished-too-early",
+       "a sign that the testers did it wrong": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone says: “Talented people get it right the first time.”",
+      "a": "Drafts by famous authors are full of changes.",
+      "no": {
+       "Some people are quicker at drawing than others.": "falls-for-the-first",
+       "Some first sketches are sold for a lot of money.": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "From test 2 you go back to the brief: the bag is needed by people with one hand, too.",
+      "a": "no: the test has taught you something",
+      "no": {
+       "yes: a brief must never be changed": "no-measure-for-done",
+       "yes: steps go in one direction only": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The team has 40 sketches and cannot decide.",
+      "a": "the brief",
+      "no": {
+       "forty more sketches": "no-measure-for-done",
+       "a coin": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Limits kill ideas.”",
+      "a": "a 17-syllable poem that people know by heart",
+      "no": {
+       "a poster that was never printed for lack of money": "no-measure-for-done",
+       "a film that was never finished for lack of time": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A sign was tested in the office, on a desk, by daylight. It will hang in a parking garage.",
+      "a": "the place",
+      "no": {
+       "the title": "changes-all-at-once",
+       "the testers’ age": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two versions, A and B. Each tester sees both, always A first.",
+      "a": "B profits from what was learned with A",
+      "no": {
+       "A comes before B in the alphabet": "falls-for-the-first",
+       "nothing, since everybody has seen both": "changes-all-at-once"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The final sign is up. After a month people still ask the way.",
+      "a": "watch where people get lost",
+      "no": {
+       "point out that it was tested": "no-measure-for-done",
+       "print the same sign again": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have one hour for a birthday card.",
+      "a": "five tiny sketches, choose one, draw it",
+      "no": {
+       "fifty sketches and three rounds of tests": "no-measure-for-done",
+       "the first idea at once, in ink and glue": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A tester with low vision cannot read your trial piece at all. The other four can.",
+      "a": "a problem to be mended",
+      "no": {
+       "an exception to be left out": "tests-with-the-wrong-ones",
+       "80 percent, so it is done": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Notes after a test: “They were too stupid to find it.”",
+      "a": "“4 of 5 looked for it on the left.”",
+      "no": {
+       "“They should have read it twice.”": "tests-with-the-wrong-ones",
+       "“It went badly, I think.”": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You wrote the brief and drew ten ideas. The three best are all about the same thing: a round box.",
+      "a": "one idea that is not a box of any kind",
+      "no": {
+       "a fourth round box in a new color": "falls-for-the-first",
+       "the first round box, drawn neatly": "too-finished-too-early"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You want to know whether a cardboard stand holds a heavy book.",
+      "a": "a rough stand of the same cardboard",
+      "no": {
+       "a colored drawing of the stand": "too-finished-too-early",
+       "a finished stand with a printed pattern": "too-finished-too-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Test 1: 3 of 10 people find the door. You change only the arrow. Test 2, with ten new people like the first: 8 of 10 find it.",
+      "a": "the arrow",
+      "no": {
+       "the color of the door": "changes-all-at-once",
+       "the talent of the maker": "falls-for-the-first"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A brief says: “a sign for the pool”.",
+      "a": "“8 of 10 swimmers find the showers alone.”",
+      "no": {
+       "“It should be the nicest sign in town.”": "no-measure-for-done",
+       "“We work on it as long as it is fun.”": "no-measure-for-done"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A leaflet explains chess to beginners. The club tests it with its best players.",
+      "a": "The testers know too much.",
+      "no": {
+       "The leaflet was not in color yet.": "too-finished-too-early",
+       "The best players are too few.": "tests-with-the-wrong-ones"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ivo has drawn six posters. In each one the same dog stands in the middle, every time in another color.",
+      "a": "one idea in six colors",
+      "no": {
+       "six quite different ideas": "falls-for-the-first",
+       "a poster that is ready to print": "too-finished-too-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You ask three people: “Do you like my sign?” All say yes. Then two of them walk past the door it points to.",
+      "a": "Two of them walked past the door.",
+      "no": {
+       "All three of them like the sign.": "no-measure-for-done",
+       "Neither: only an expert can judge it.": "tests-with-the-wrong-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-rounds-in-an-hour",
+   "can": "loop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a bookmark that does not fall out",
+      "m": "stays in when you hold the book upside down over a bed"
+     },
+     {
+      "x": "a paper stand that holds a phone or a card upright",
+      "m": "stands for one minute on a table and can be lifted with one hand"
+     },
+     {
+      "x": "folding instructions for a paper hat, without words",
+      "m": "somebody gets the hat done without asking"
+     }
+    ]
+   },
+   "materials": "paper, scrap paper, pencil; folding and tearing are enough",
+   "setup": "task: {x} | done when: {m}",
+   "ask": "write the brief in three lines: for whom, what it must do, limits (paper, pencil, one hour) | draw six ideas, one minute each, each quite different from the one before | choose two and make both roughly from scrap paper | test both in the same way; write down what happened, not how you feel about it | change one thing and test again; then once more | write: what did you change, and what did it do? what is still open?",
+   "watch": [
+    {
+     "see": "all six ideas are alike",
+     "means": "the first one holds on to you",
+     "next": "draw one that works the opposite way"
+    },
+    {
+     "see": "three things were changed at once",
+     "means": "now you cannot tell",
+     "next": "go back one step"
+    },
+    {
+     "see": "it works in the first round",
+     "means": "maybe the test was easy",
+     "next": "make it harder: heavier book, another table, someone else’s hands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-brief-backward",
+   "can": "brief",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a spoon"
+     },
+     {
+      "x": "a school timetable on paper"
+     },
+     {
+      "x": "a button-up shirt"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "finished thing: {x}",
+   "ask": "look at it closely, or remember it | write the brief that it could have had: for whom, what it must do, which limits, how one knows that it is good | whom did this brief forget? think of left-handed people, small hands, weak sight, one arm | add one line for them | sketch three different things that would meet the new brief | which of them would you try out first, and with whom?",
+   "watch": [
+    {
+     "see": "the brief describes the look",
+     "means": "“a long handle with a bowl” is already a solution",
+     "next": "what is it for? “bring soup to the mouth”"
+    },
+    {
+     "see": "nobody was forgotten",
+     "means": "we think of ourselves first",
+     "next": "use the thing with your other hand"
+    },
+    {
+     "see": "the three sketches are three spoons",
+     "means": "the word spoon holds you",
+     "next": "write the task without the name of the thing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the engineering side: loads, materials, safety": "engineering-design-process",
+  "how to speak about work": "design-critique-and-feedback",
+  "message and reader": "visual-communication-strategy"
+ },
+ "sources": [
+  "https://hci.stanford.edu/publications/2010/parallel-prototyping/ParallelPrototyping2010-submitted.pdf",
+  "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+ ],
+ "lines": {
+  "step": "which step is this?",
+  "step.b": "It settles for whom, for what, within which limits, and how success is measured.",
+  "step.i": "Different ways are collected; none has been chosen or built yet.",
+  "step.t": "One of the ideas is made real, as roughly as the question allows.",
+  "step.u": "Somebody uses the piece, and one watches, asks or counts.",
+  "next.i1": "What is the cheapest trial piece that can tell you?",
+  "next.i1.why": "People can point with a finger; nothing has to work for that.",
+  "next.i2": "What is the cheapest trial piece that can tell you?",
+  "next.i2.why": "Whether it holds depends on the paper and the glue; a drawing cannot tear.",
+  "next.i3": "What do you know?",
+  "next.i3.why": "Any of the three, or all together, may have done it.",
+  "next.i4": "Whom do you ask next?",
+  "next.i4.why": "The two have learned step 3 by now; only new people show whether it can be understood.",
+  "next.i5": "What would you have advised on day one?",
+  "next.i5.why": "With only one idea there is nothing to compare it with.",
+  "next.i6": "Whose ads did better?",
+  "next.i6.why": "Their ads got more clicks and better marks, and they felt surer. It was one small study with one task.",
+  "next.i7": "You have time for 15 testers. What is the better plan?",
+  "next.i7.why": "After the first five you mend, and the next five can find what was hidden or newly made.",
+  "next.i8": "What is missing?",
+  "next.i8.why": "Groups that differ a lot have different troubles.",
+  "next.i9": "What is missing most?",
+  "next.i9.why": "Without that, nobody can choose between two signs, or stop.",
+  "next.i10": "What now?",
+  "next.i10.why": "The measure in the brief is met; to go on without a goal costs time that is needed elsewhere.",
+  "next.i11": "What could be done?",
+  "next.i11.why": "People find it easier to criticize what is not finished; and a task shows more than an opinion.",
+  "next.i12": "What has gone wrong?",
+  "next.i12.why": "On the wall there will be nobody who whispers. Keep silent and watch.",
+  "next.i13": "What is that?",
+  "next.i13.why": "A paper piece is quickly thrown away; a printed run of a thousand is not.",
+  "next.i14": "Which fact speaks against it?",
+  "next.i14.why": "If even they rewrite, going round again is part of the work and no lack of talent.",
+  "next.i15": "Is going back a mistake?",
+  "next.i15.why": "The steps are a loop. Write down what has changed in the brief, and why.",
+  "next.i16": "What helps to choose?",
+  "next.i16.why": "The brief says for whom and for what; many sketches drop out at once.",
+  "next.i17": "Which example speaks against it?",
+  "next.i17.why": "The limit gives the poem its form. That does not prove that every limit helps.",
+  "next.i18": "What should the next test change?",
+  "next.i18.why": "Dim light, distance and hurry are what the sign has to cope with.",
+  "next.i19": "What is unfair?",
+  "next.i19.why": "Whoever has done the task once is faster the second time. Let half begin with B.",
+  "next.i20": "What would a designer do?",
+  "next.i20.why": "Real use is the longest test; it can start another round.",
+  "next.i21": "Which plan fits?",
+  "next.i21.why": "The process can be large or small; a few minutes of choice are always possible.",
+  "next.i22": "What do you write down?",
+  "next.i22.why": "Four of five sounds good, but this reader will meet the page as well; stronger contrast helps all five.",
+  "next.i23": "Which note is of use?",
+  "next.i23.why": "It tells what people did, and so where the thing could stand.",
+  "next.i24": "What would widen the choice?",
+  "next.i24.why": "Three ways that differ little are nearly one way.",
+  "next.i25": "What is the cheapest trial piece that can tell you?",
+  "next.i25.why": "Whether it holds depends on the cardboard and the folds. The pattern does not matter for that.",
+  "next.i26": "What most likely made the difference?",
+  "next.i26.why": "Only the arrow was changed. Another test would make you surer.",
+  "next.i27": "Which line would tell you when to stop?",
+  "next.i27.why": "It can be counted. The other two never tell you that you are done.",
+  "next.i28": "What is weak about this test?",
+  "next.i28.why": "Good players do not need the leaflet, so they cannot show where a beginner gets lost.",
+  "next.i29": "What does he have?",
+  "next.i29.why": "The posters differ in one small thing only. A different idea would show something else.",
+  "next.i30": "Which fact helps you more?",
+  "next.i30.why": "The sign is there so that people find the door. What they did tells more than what they said."
+ }
+}

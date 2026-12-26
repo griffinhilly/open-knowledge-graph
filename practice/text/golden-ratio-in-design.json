@@ -1,0 +1,152 @@
+{
+ "title": "The golden ratio",
+ "intro": "You are learning what the golden ratio is, how to test a rectangle for it, and why finding it on an object proves little.",
+ "errors": {
+  "finds-phi-by-sight": {
+   "means": "You may think that near is close enough.",
+   "next": "Divide long by short. Then check whether the rest after the square has the same ratio."
+  },
+  "divides-the-wrong-pair": {
+   "means": "The definition has three lengths, and you may have paired the wrong two.",
+   "next": "Write whole, long and short next to the numbers."
+  },
+  "mixes-two-ratios": {
+   "means": "There are several famous ratios, and you may have taken one for another.",
+   "next": "Say what each can do: keep its shape when halved, or when a square is cut off."
+  },
+  "takes-a-match-for-a-plan": {
+   "means": "A match can feel like a discovery.",
+   "next": "Ask who measured, from where to where, and what the maker wrote."
+  },
+  "takes-liking-for-a-law": {
+   "means": "The ratio is often told as a law of beauty.",
+   "next": "Ask who was asked, and what else they could choose."
+  },
+  "throws-the-tool-away": {
+   "means": "You may be swinging from one side to the other.",
+   "next": "A tool can be handy without being magic."
+  }
+ },
+ "tasks": {
+  "which-ratio-is-it": {
+   "title": "Which ratio is it?",
+   "about": "This checks that you can find the golden ratio by sums and judge claims about it."
+  },
+  "sum-find-or-legend": {
+   "title": "Sum, choice or claim?",
+   "about": "This checks that you can tell a calculation, a design choice and a claim apart."
+  },
+  "cut-a-square-off": {
+   "title": "Cut a square off",
+   "materials": "paper, pencil and ruler; tear along the ruler, no blade needed",
+   "setup": "First rectangle: {a}.\nSecond rectangle: {b}.",
+   "say": "Draw both rectangles and tear them out along a ruler. In each, fold the short side onto the long side. This marks a square. Crease it and tear it off.\nDivide long by short, before and after. Which rectangle kept its ratio? Do it again with the rest.\nThen take a plain sheet of paper and fold it in half. What happens to its ratio?",
+   "watch": [
+    {
+     "see": "If the rest of the first rectangle has a slightly different ratio:",
+     "means": "That is correct: whole numbers come near phi and never hit it.",
+     "next": "Compare how far off the second rectangle is."
+    },
+    {
+     "see": "If your sheet of letter paper goes from about 1.29 to about 1.55 when halved:",
+     "means": "Only paper near 1 to 1.41, such as A4, keeps its shape.",
+     "next": "Halve it once more and see it return to 1.29."
+    },
+    {
+     "see": "If somebody asks for a proof:",
+     "means": "The definition holds it: whole to long equals long to short.",
+     "next": "Call the short side 1 and the long side x. The rest is 1 by x − 1, so x ÷ 1 must equal 1 ÷ (x − 1)."
+    }
+   ]
+  },
+  "hunt-with-honest-rules": {
+   "title": "Hunt with honest rules",
+   "materials": "pencil and paper",
+   "setup": "Object: {x}.\nPossible points: {y}.",
+   "say": "Round one: measure any ten lengths you like. Divide pairs until you find a ratio between 1.55 and 1.68. Note how many pairs you tried.\nRound two: first decide on three lengths only and write them down. Then measure and divide.\nCompare the matches in the two rounds. Write two sentences: what does round one prove about the maker?",
+   "watch": [
+    {
+     "see": "If round one finds a match quickly:",
+     "means": "Free choice does that.",
+     "next": "Look for 1.41 or 1.5 among the same lengths, and see whether they turn up too."
+    },
+    {
+     "see": "If round two finds a match as well:",
+     "means": "One match can be chance or a real plan.",
+     "next": "Ask what would show a plan: a note, a template, the same ratio again and again."
+    },
+    {
+     "see": "If neither round finds a match:",
+     "means": "That is a result too.",
+     "next": "Write it down, because people seldom report it, and so the legend lives."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "phi.i1": "How long is the long side, if the rectangle is golden? Tap one. Then tap the check mark.",
+  "phi.i1.why": "100 × 1.618 is about 162.",
+  "phi.i2": "How long is the long side, if the rectangle is golden? Tap one. Then tap the check mark.",
+  "phi.i2.why": "200 × 1.618 is about 324.",
+  "phi.i3": "How long is the long side, if the rectangle is golden? Tap one. Then tap the check mark.",
+  "phi.i3.why": "300 × 1.618 is about 485.",
+  "phi.i4": "How long is the long side, if the rectangle is golden? Tap one. Then tap the check mark.",
+  "phi.i4.why": "500 × 1.618 is about 809.",
+  "phi.i5": "How long is the long side, if the rectangle is golden? Tap one. Then tap the check mark.",
+  "phi.i5.why": "50 × 1.618 is about 81.",
+  "phi.i6": "How wide is the wide part? Tap one. Then tap the check mark.",
+  "phi.i6.why": "The whole divided by the long part is 1.618: 1000 ÷ 1.618 is about 618.",
+  "phi.i7": "How wide is the wide part? Tap one. Then tap the check mark.",
+  "phi.i7.why": "The whole divided by the long part is 1.618: 600 ÷ 1.618 is about 371.",
+  "phi.i8": "How wide is the wide part? Tap one. Then tap the check mark.",
+  "phi.i8.why": "The whole divided by the long part is 1.618: 800 ÷ 1.618 is about 494.",
+  "phi.i9": "How wide is the wide part? Tap one. Then tap the check mark.",
+  "phi.i9.why": "The whole divided by the long part is 1.618: 900 ÷ 1.618 is about 556.",
+  "phi.i10": "How wide is the wide part? Tap one. Then tap the check mark.",
+  "phi.i10.why": "The whole divided by the long part is 1.618: 1200 ÷ 1.618 is about 742.",
+  "phi.i11": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i11.why": "89 ÷ 55 is about 1.618.",
+  "phi.i12": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i12.why": "144 ÷ 89 is about 1.618.",
+  "phi.i13": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i13.why": "55 ÷ 34 is about 1.618.",
+  "phi.i14": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i14.why": "99 ÷ 70 is about 1.414.",
+  "phi.i15": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i15.why": "297 ÷ 210 is about 1.414.",
+  "phi.i16": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i16.why": "140 ÷ 99 is about 1.414.",
+  "phi.i17": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i17.why": "90 ÷ 60 is exactly 1.5.",
+  "phi.i18": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i18.why": "120 ÷ 80 is exactly 1.5.",
+  "phi.i19": "Which ratio does it have? Tap one. Then tap the check mark.",
+  "phi.i19.why": "150 ÷ 100 is exactly 1.5.",
+  "phi.i20": "Which two divisions show that it is nearly golden? Tap one. Then tap the check mark.",
+  "phi.i20.why": "Whole to long is 1.625, long to short is 1.6; they are almost equal.",
+  "phi.i21": "Was the first one golden? Tap one. Then tap the check mark.",
+  "phi.i21.why": "10 ÷ 6 is about 1.67 and 6 ÷ 4 is 1.5; in a golden one both are the same.",
+  "phi.i22": "What does the sum show? Tap one. Then tap the check mark.",
+  "phi.i22.why": "297 ÷ 210 and 210 ÷ 148 are both about 1.41; the golden ratio stays when a square is cut off, not when it is halved.",
+  "phi.i23": "What is weak here? Tap one. Then tap the check mark.",
+  "phi.i23.why": "Whoever may choose where to measure will find a match somewhere; choose the points first, then measure.",
+  "phi.i24": "What follows? Tap one. Then tap the check mark.",
+  "phi.i24.why": "40 distances give 780 pairs; a few near 1.62 are to be expected by chance.",
+  "phi.i25": "Which find would be good evidence that a builder planned with the golden ratio? Tap one. Then tap the check mark.",
+  "phi.i25.why": "A plan shows a purpose; a fit or a feeling after the fact does not.",
+  "phi.i26": "What does it show? Tap one. Then tap the check mark.",
+  "phi.i26.why": "It says that 1 to 6 was liked less; it does not crown one ratio.",
+  "phi.i27": "Which rule gives these numbers? Tap one. Then tap the check mark.",
+  "phi.i27.why": "16 × 1.618 is about 26, and 26 × 1.618 is about 42.",
+  "phi.i28": "What should the designer do? Tap one. Then tap the check mark.",
+  "phi.i28.why": "No reader gains from a ratio that cuts off words.",
+  "phi.i29": "Which sentence is a fair summary? Tap one. Then tap the check mark.",
+  "phi.i29.why": "The mathematics is sound, the ratio can be used, and the promise of beauty rests on weak evidence.",
+  "phi.i30": "What do real measurements of nautilus shells say? Tap one. Then tap the check mark.",
+  "phi.i30.why": "The shell is a spiral, but its growth is not the golden one; the story is told far more often than it is measured.",
+  "claim": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "claim.m": "Anybody can check it by calculating or by a proof.",
+  "claim.d": "It tells what a designer decided to do; another choice was open.",
+  "claim.c": "It says something about people, makers or nature; a sum alone cannot settle it."
+ }
+}

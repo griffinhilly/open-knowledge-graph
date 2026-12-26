@@ -25,6 +25,22 @@
   "brown-means-safe": {
    "means": "A brown outside looks done.",
    "next": "A thermometer in the thickest part tells."
+  },
+  "takes-browning-for-burning": {
+   "means": "Dry food on good heat may sound like burning, but it only browns.",
+   "next": "Ask: does it get black, or just brown?"
+  },
+  "sees-steam-too-soon": {
+   "means": "You may expect water here, but it has been kept away or can leave the pan.",
+   "next": "Ask where the water is, and whether it can get out."
+  },
+  "too-wet-to-burn": {
+   "means": "You may look for burning, but with this much water or this little heat the food stays pale.",
+   "next": "Ask: is there water in the pan, or is the pan cool?"
+  },
+  "misses-the-burning": {
+   "means": "You may not see yet that this is too hot or lasts too long.",
+   "next": "Ask: how hot is it, and for how long?"
   }
  },
  "tasks": {

@@ -1,0 +1,200 @@
+{
+ "title": "Changing a recipe",
+ "intro": "You are learning to ask what each thing does in a recipe, so you can swap it safely and change amounts.",
+ "errors": {
+  "job-not-seen": {
+   "means": "You may have gone by the thing itself, not by what it does in this dish.",
+   "next": "Ask yourself: does it bind, raise, wet, thicken or give taste here?"
+  },
+  "allergen-stays": {
+   "means": "Names can hide an allergen.",
+   "next": "Read the list and the word “contains”."
+  },
+  "takes-it-out": {
+   "means": "It seems a small amount, so leaving it out may look fine.",
+   "next": "Ask yourself: what will fall apart without it?"
+  },
+  "counts-wrong": {
+   "means": "Small spoons and parts of cups are easy to mix.",
+   "next": "Write one line for each thing."
+  },
+  "scale-is-not-all": {
+   "means": "Everything else was multiplied, so the time may seem to follow.",
+   "next": "Ask yourself: did the food get thicker, or only wider?"
+  },
+  "over-careful": {
+   "means": "Baking has strict rules, so every change may seem risky.",
+   "next": "Ask yourself: is this one for taste only?"
+  },
+  "age-forgotten": {
+   "means": "Honey is natural, so it may seem right for everyone.",
+   "next": "Ask yourself: how old is the guest?"
+  }
+ },
+ "tasks": {
+  "its-job": {
+   "title": "Its job",
+   "about": "This checks that you can tell what a thing does in a recipe."
+  },
+  "swap-shop": {
+   "title": "Swap shop",
+   "about": "This checks that you can choose a swap that does the job and is safe for the guest."
+  },
+  "cook-for-the-guest": {
+   "title": "Cook for the guest",
+   "materials": "Paper and a pencil",
+   "setup": "The dish:\n{dish}\nWho comes:\n{guest}",
+   "say": "Write beside each thing its job.\nCross out what the guest cannot have.\nWrite a swap that does the same job.\nWrite which label has to be read, and what you would ask the guest.\nHow is the guest’s food kept apart from the rest?\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your swap has the same allergen under another name:",
+     "means": "Butter, whey and casein are all milk.",
+     "next": "Say the allergen, then read the list word by word."
+    },
+    {
+     "see": "If you made a separate plate far from the others:",
+     "means": "It is safe, but it feels lonely.",
+     "next": "Find a version all can eat."
+    },
+    {
+     "see": "If you wrote what to ask:",
+     "means": "The guest knows best.",
+     "next": "Put the question first, before the cooking."
+    },
+    {
+     "see": "If you said a little will not hurt:",
+     "means": "A trace can be enough for a severe reaction.",
+     "next": "Take it out completely."
+    },
+    {
+     "see": "If someone’s lips swell or breathing gets hard:",
+     "means": "That can be a severe reaction.",
+     "next": "Tell a grown-up at once: epinephrine first if it is there, then 911."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "pancakes: flour, milk, egg, butter, baking powder": "Pancakes: flour, milk, egg, butter, baking powder.",
+    "a guest allergic to milk and one allergic to egg": "A guest allergic to milk and one allergic to egg.",
+    "oat or soy drink; flax and water; oil; check that no swap brings soy trouble to someone else; clean pan first": "Oat or soy drink.\nFlax and water.\nOil.\nCheck that no swap brings soy trouble to someone else.\nClean pan first.",
+    "fried rice: rice, egg, soy sauce, peas, sesame oil": "Fried rice: rice, egg, soy sauce, peas, sesame oil.",
+    "a guest allergic to egg and wheat": "A guest allergic to egg and wheat.",
+    "leave the egg out, tofu if soy is fine; tamari without wheat by its label; clean wok first": "Leave the egg out, tofu if soy is fine.\nTamari without wheat by its label.\nClean wok first.",
+    "spaghetti with meat sauce and cheese": "Spaghetti with meat sauce and cheese.",
+    "a guest who eats no meat and one with celiac disease": "A guest who eats no meat and one with celiac disease.",
+    "lentils for the meat; gluten-free pasta in its own pot and colander; cheese at the table": "Lentils for the meat.\nGluten-free pasta in its own pot and colander.\nCheese at the table.",
+    "peanut noodles with lime": "Peanut noodles with lime.",
+    "a guest allergic to peanuts and tree nuts": "A guest allergic to peanuts and tree nuts.",
+    "sunflower seed butter whose label is free of nuts, or a ginger sauce; sesame only after asking": "Sunflower seed butter whose label is free of nuts, or a ginger sauce.\nSesame only after asking."
+   }
+  },
+  "one-change": {
+   "title": "One change",
+   "materials": "Paper and a pencil",
+   "setup": "The idea:\n{idea}",
+   "say": "What is the job of the thing you change?\nWhat stays exactly the same?\nWrite what you expect for look, bite and taste.\nDraw a small table for two versions.\nA hint:\n{hint}\nWho bakes or cooks? A grown-up works the oven. You measure, compare and taste when it has cooled.",
+   "watch": [
+    {
+     "see": "If you changed two things:",
+     "means": "You cannot tell which one mattered.",
+     "next": "Save the second for next time."
+    },
+    {
+     "see": "If you wrote what you expect:",
+     "means": "Now a surprise teaches you something.",
+     "next": "Say why you expect it."
+    },
+    {
+     "see": "If you taste raw dough to compare:",
+     "means": "Raw flour and egg can carry germs.",
+     "next": "Compare the baked ones."
+    },
+    {
+     "see": "If the new version is worse:",
+     "means": "You have learned what the thing was for.",
+     "next": "Write it beside the recipe."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "cookies with half the sugar": "Cookies with half the sugar.",
+    "sugar also keeps them soft and helps them brown: expect paler, harder cookies": "Sugar also keeps them soft and helps them brown: expect paler, harder cookies.",
+    "bread with a third of whole grain flour": "Bread with a third of whole grain flour.",
+    "whole grain takes up more water: expect a stiffer dough": "Whole grain takes up more water: expect a stiffer dough.",
+    "muffins with oil in place of butter": "Muffins with oil in place of butter.",
+    "bean soup with sweet potato in place of carrots": "Bean soup with sweet potato in place of carrots.",
+    "safe to change: it only gets sweeter and thicker": "Safe to change: it only gets sweeter and thicker.",
+    "no taste of butter, a moister crumb; take the amount from a tested recipe": "No taste of butter, a moister crumb.\nTake the amount from a tested recipe."
+   }
+  }
+ },
+ "lines": {
+  "job": "If you had to replace it here, what must the new thing do? Tap one. Then tap the check mark.",
+  "job.b": "Without it the dish falls apart.",
+  "job.r": "It makes gas or carries air.",
+  "job.t": "It turns something thin into something that stays on the spoon.",
+  "job.f": "The dish works without it; choose what you like and may eat.",
+  "job.w1": "Banana binds and wets; it hardly lifts.",
+  "job.w2": "Cashews are tree nuts: ask about allergies.",
+  "swp.i1": "What can bind them? Tap one. Then tap the check mark.",
+  "swp.i1.why": "Flax and water stand for 5 minutes until it is thick; mayonnaise holds egg.",
+  "swp.i2": "Which one fits? Tap one. Then tap the check mark.",
+  "swp.i2.why": "Goat milk is milk too; some spreads hold milk, so the list is read.",
+  "swp.i3": "Is almond butter fine? Tap one. Then tap the check mark.",
+  "swp.i3.why": "Almonds are tree nuts, another common allergen, and packed with peanuts in many plants.",
+  "swp.i4": "Good idea? Tap one. Then tap the check mark.",
+  "swp.i4.why": "Rice, corn or buckwheat flour with a gluten-free label is the way.",
+  "swp.i5": "What is the trouble? Tap one. Then tap the check mark.",
+  "swp.i5.why": "Tamari is often made without wheat; the label decides.",
+  "swp.i6": "How do you get 1 cup? Tap one. Then tap the check mark.",
+  "swp.i6.why": "It stands for 5 minutes; the sour part wakes the baking soda.",
+  "swp.i7": "What goes wrong? Tap one. Then tap the check mark.",
+  "swp.i7.why": "Baking soda needs something sour.",
+  "swp.i8": "Which mix does the job? Tap one. Then tap the check mark.",
+  "swp.i8.why": "Soda and a dry acid make gas when they get wet. It takes about ⅝ teaspoon of cream of tartar.",
+  "swp.i9": "How much? Tap one. Then tap the check mark.",
+  "swp.i9.why": "Cornstarch thickens about twice as well as flour.",
+  "swp.i10": "How many eggs? Tap one. Then tap the check mark.",
+  "swp.i10.why": "4 × 3 = 12.",
+  "swp.i11": "How many cups? Tap one. Then tap the check mark.",
+  "swp.i11.why": "15 ÷ 6 = 2½, and 2½ × 2 = 5.",
+  "swp.i12": "How much cumin? Tap one. Then tap the check mark.",
+  "swp.i12.why": "2½ × ¾ = 1⅞, a little less than 2; for spices start low.",
+  "swp.i13": "How much rice? Tap one. Then tap the check mark.",
+  "swp.i13.why": "6 ÷ 8 = ¾, and ¾ × ⅔ = ½.",
+  "swp.i14": "What will it be like? Tap one. Then tap the check mark.",
+  "swp.i14.why": "Deeper means longer; two pans of the first size keep the time.",
+  "swp.i15": "How long does each tray take? Tap one. Then tap the check mark.",
+  "swp.i15.why": "The cookies are as thick as before; one tray after the other is easiest.",
+  "swp.i16": "What happens in the pan? Tap one. Then tap the check mark.",
+  "swp.i16.why": "Egg was the glue; mashed beans, flax or crumbs can take over.",
+  "swp.i17": "What happens? Tap one. Then tap the check mark.",
+  "swp.i17.why": "Walnuts hold nothing up.",
+  "swp.i18": "What does it bring? Tap one. Then tap the check mark.",
+  "swp.i18.why": "¼ cup for an egg works in soft cakes, not in a sponge or an omelet.",
+  "swp.i19": "How much? Tap one. Then tap the check mark.",
+  "swp.i19.why": "Dried herbs are stronger. Use about a third: 1 teaspoon for 1 tablespoon fresh, then taste.",
+  "swp.i20": "What do you say? Tap one. Then tap the check mark.",
+  "swp.i20.why": "Honey can hold germs that make babies very ill.",
+  "swp.i21": "What changes? Tap one. Then tap the check mark.",
+  "swp.i21.why": "Both hold much fat; ask about allergies as always.",
+  "swp.i22": "What does not carry over? Tap one. Then tap the check mark.",
+  "swp.i22.why": "Tofu is already cooked; it only gets brown and warm.",
+  "swp.i23": "What is the next step? Tap one. Then tap the check mark.",
+  "swp.i23.why": "With three changes nobody knows which one did it.",
+  "swp.i24": "Which swap works? Tap one. Then tap the check mark.",
+  "swp.i24.why": "Tahini is ground sesame; many breads and dips hold it too.",
+  "swp.i25": "How much yogurt? Tap one. Then tap the check mark.",
+  "swp.i25.why": "12 ÷ 4 = 3, and 3 × ⅓ = 1.",
+  "swp.i26": "What do you do? Tap one. Then tap the check mark.",
+  "swp.i26.why": "Almonds are tree nuts too, and grinding removes nothing. Basil, oil and cheese make a pesto by themselves, if the guest may eat them.",
+  "swp.i27": "What may take its place? Tap one. Then tap the check mark.",
+  "swp.i27.why": "The job is crunch, so any crisp vegetable will do.",
+  "swp.i28": "What is missing? Tap one. Then tap the check mark.",
+  "swp.i28.why": "Rice flour builds no net. Psyllium or egg can do that job, if nobody is allergic to it.",
+  "swp.i29": "Is it a good swap? Tap one. Then tap the check mark.",
+  "swp.i29.why": "A trace can be enough, and heat does not remove an allergen.",
+  "swp.i30": "What is a careful start? Tap one. Then tap the check mark.",
+  "swp.i30.why": "18 ÷ 6 = 3, so the full amount is 3 tablespoons. For spices you start lower, because you cannot take them out."
+ }
+}

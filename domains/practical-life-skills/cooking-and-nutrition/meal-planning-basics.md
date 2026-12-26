@@ -37,47 +37,83 @@ status: validated
 # Meal Planning Basics
 
 ## Core Idea
-Meal planning is the practice of deciding in advance what to cook over a period (typically a week), which reduces decision fatigue, decreases food waste, and makes it easier to meet nutritional goals. Effective planning considers nutritional balance across the week rather than within each meal, uses batch cooking (preparing large portions of grains, proteins, or sauces to combine differently across multiple meals), and accounts for realistic time constraints each day. A good plan also builds a grocery list directly from recipes to avoid redundant purchases.
+Planning meals means deciding before you are hungry. First you look at the days, then at the shelf, then you plan and write the list. Food that spoils soon comes first, and cans and frozen food come last. Two dinners can share one cabbage. One evening stays open, since no week goes as planned.
 
 ## How It's Best Learned
-Plan one week of dinners, derive a shopping list, and execute it. Compare actual food waste at week's end against weeks with no planning. Practice 'skeleton planning': plan main proteins and grains, leave vegetables flexible to incorporate what's on sale or in season.
+You can do this alone or with a partner.
+
+1. Draw five boxes for five evenings. Write in each how much time that evening has.
+2. Look with a grown-up at what is already there.
+3. Ask each person at home for one dish.
+4. Put the food that spoils first into the first boxes.
+5. Let two dinners share something, and leave one box open.
+6. Write the list.
+7. After the week, ask what worked. Change one thing.
+
+Allergies stand at the top of the page. Do not count or write down what others eat.
+
+If you are stuck, ask: which evening is the shortest? Start there.
+
+Cooking is something to do with a grown-up, who does the work at the stove and with sharp knives.
 
 ## Common Misconceptions
-- Meal planning requires identical meals each day — the goal is having components available, not predetermined identical plates.
-- Meal planning only saves money for large families — even a single person reduces waste and impulse spending significantly.
+- “A plan must be full.” An open evening saves it.
+- “First the shop, then ideas.” First come the days and the shelf.
+- “Every dinner needs new things.” Two dinners can share one food.
+- “A changed plan has failed.” A plan is there to be changed.
+- “The big pack is always cheaper.” Not when half of it spoils.
 
 ## Questions
 
 ```yaml
-- question: "Which approach best describes effective meal planning?"
+- question: "What comes first when you plan a week?"
   type: multiple-choice
   options:
-    - "Cooking the same fixed breakfast, lunch, and dinner every day of the week"
-    - "Preparing a set of flexible components (grains, proteins, vegetables) that can be combined into different meals"
-    - "Planning every meal from scratch with a unique new recipe each day"
-    - "Only planning dinners and leaving all other meals to be decided spontaneously"
-  answer: 1
-  explanation: "Meal planning is about having components available and flexible — not predetermined identical plates. Batch-cooking a grain like rice or a protein like roasted chicken lets you recombine them in different ways, reducing decision fatigue while maintaining variety."
+    - "the shopping list"
+    - "the hardest recipe"
+    - "the days: who is home, how long"
+    - "the cheapest food in the shop"
+  answer: 2
+  explanation: "A plan that does not fit the days is not cooked. After the days comes the shelf, then the dishes, then the list."
 
-- question: "Meal planning only delivers meaningful savings and benefits for households with multiple people, not for individuals living alone."
+- question: "Fresh fish that was bought on Sunday can be planned for Wednesday."
   type: true-false
   answer: false
-  explanation: "Even a single person benefits significantly: less food waste (buying only what is planned means fewer items spoil), fewer impulse purchases at the grocery store, and less reliance on expensive takeout on unplanned nights. The percentage reduction in waste can actually be larger for one person since portions are more precisely controlled."
+  explanation: "Raw fish keeps 1 to 2 days in the refrigerator. For later days it goes into the freezer at once."
 
-- question: "What is 'skeleton planning,' and what practical advantage does it offer over fully scripted meal plans?"
+- question: "Chili for 4 takes 2 cans of beans. How many cans for 10 people, and what do you do with a cooked rest?"
   type: short-answer
-  answer: "Skeleton planning means committing to the main structural elements of meals — proteins and grains — in advance, while leaving vegetables flexible to incorporate whatever is on sale or in season. The advantage is cost savings from seasonal produce and reduced rigidity, so the plan survives real-world variation (a sale, an unexpected event) without collapsing entirely."
-  explanation: "Fully scripted plans break down when one ingredient is unavailable or expensive. A skeleton plan preserves the decision-reducing benefit of planning while allowing tactical flexibility at the store, which is especially useful when building a grocery list that balances nutrition and budget."
+  answer: "5 cans, because 10 is two and a half times 4. The rest goes into flat boxes in the cold within 2 hours, 1 hour if it is hotter than 90°F. Eat it within 3 to 4 days or freeze it."
+  explanation: "Amounts are multiplied. Six more people never means six more cans."
 ```
 
 ## Explainer
 
-You already know the basics of nutrition — macronutrients, food groups, how to read a label — but that knowledge alone doesn't tell you what to actually cook on Tuesday night. Meal planning bridges the gap between nutritional knowledge and day-to-day eating. The core insight is simple: decisions made in advance under no pressure are better than decisions made at 6pm when you're hungry and tired.
+It is 6 p.m. Everyone is hungry, the refrigerator is full, and nobody knows what to cook. Meal planning means answering that question days before.
 
-The mechanics of a solid weekly plan work in three phases. First, choose your anchors: decide on your main protein sources and grains for the week (chicken thighs, lentils, brown rice, pasta). These are your skeleton. Second, build a grocery list directly from whatever recipes or combinations you intend to make — this eliminates redundant purchases and the "I forgot the key ingredient" problem that sends people to restaurants. Third, do one batch-cooking session (typically on a Sunday) to prepare the time-consuming components, so weeknight assembly is fast.
+It has four steps, in this order.
 
-A critical concept here is thinking in components, not meals. If you roast a tray of vegetables and cook a pot of rice on Sunday, those aren't just "Sunday dinner" — they're ingredients for grain bowls, stir-fries, fried rice, and salads across the week. This component approach is why meal planning doesn't mean eating the same thing every day. It's more like mise en place (the chef's practice of prepping ingredients before service) applied to your week.
+1. Days: who is home, and how much time is there?
+2. Shelf: what is already there?
+3. Dishes: what fits each day?
+4. List: what is still missing?
 
-Your unit-rate and ratio skills come in directly when scaling recipes. A recipe that serves 4 costs $12 to make. If you're cooking for one, you calculate the per-serving cost ($3) and decide whether to scale down or batch-cook and store portions. Reading nutrition labels lets you verify that your planned week actually hits the macronutrient balance you're aiming for — this is where planning intersects with nutritional knowledge rather than just convenience.
+**One example.** You plan five dinners for five people and shop on Sunday. You write down what each day's new food costs.
 
-Common planning failure modes are worth anticipating: over-planning (scheduling elaborate meals on nights with low energy leads to abandonment), under-accounting for leftovers, and ignoring shelf life (planning fish on Wednesday when you shop Sunday is riskier than planning it on Monday). A good plan is realistic about your actual schedule, not an idealized version of it.
+- Monday: fresh fish, $11.
+- Tuesday, home late: bread, hummus and salad, $4.
+- Wednesday, a long evening: stew from a whole roast, $14.
+- Thursday: the stew again, with noodles, $2.
+- Friday: open.
+
+That makes $31. What was on the shelf did not have to be bought.
+
+The fish comes first because it spoils first. Raw fish, poultry and ground meat keep 1 to 2 days in the refrigerator. Roasts and chops keep 3 to 5, and cooked food 3 to 4. So Thursday's stew is still in time.
+
+Plans differ from home to home. Some cooks have one hot plate, and some live far from a shop. Others get a food bank bag on Thursday. Then you leave days open and look into the bag first.
+
+Two dinners can share one food, such as a cabbage or a pot of stew. To cook for more people, multiply. Chili for 4 takes 2 cans of beans, so chili for 10 takes 5. A big pack is cheaper only if it gets used before it spoils. Write any allergies at the top of the plan, where every cook sees them.
+
+When the day changes, ask which food cannot wait. Cook or freeze that one.
+
+Every day has its meals, also for someone who works nights. The plan is there to help you. It is not a test.

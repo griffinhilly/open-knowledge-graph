@@ -40,7 +40,7 @@
   },
   "takes-it-for-a-name-word": {
    "looks": "calls a pointing or asking word personal",
-   "suggests": "may think: it stands for a person",
+   "suggests": "may think that it stands for a person or a thing",
    "next": "ask: does it point, ask, or just name?"
   },
   "wrong-group": {

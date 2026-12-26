@@ -1,0 +1,119 @@
+{
+ "title": "Who answers, and who can be wronged",
+ "intro": "You are learning two questions: who must answer for a deed, and who can be wronged.",
+ "errors": {
+  "cause-for-blame": {
+   "means": "You may be looking only at what happened.",
+   "next": "Ask: could it see a reason and act on it?"
+  },
+  "excuse-overlooked": {
+   "means": "Whether somebody is to blame depends on two things, and one of them is easy to miss.",
+   "next": "Ask two things: did the person know? Could the person do otherwise?"
+  },
+  "agent-for-patient": {
+   "means": "Who must answer and who can be wronged are easy to mix up.",
+   "next": "Think of a dog. Does it answer in court? Can one be cruel to it?"
+  },
+  "cause-for-question": {
+   "means": "All three questions can be asked about one and the same event.",
+   "next": "Ask: would the answer name a cause, somebody who must answer, or somebody who can be wronged?"
+  }
+ },
+ "tasks": {
+  "can-we-ask-for-an-answer": {
+   "title": "Can we ask why?",
+   "about": "This checks whether you can find what is there or missing before somebody can be blamed."
+  },
+  "which-of-three-questions": {
+   "title": "Three questions",
+   "about": "This checks whether you can tell apart who caused it, who answers and who can be wronged."
+  },
+  "the-robot-dropped-it": {
+   "title": "The machine did it",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A machine went wrong:\n{m}",
+   "say": "List everybody who had a hand in it: who built it, sold it, set it up, used it or could have stopped it.\nWhat could each one know and do?\nMark who owes an answer, and say what kind: an explanation, a repair or a change.\nSome thoughts:\n{x}\nDid the machine see a reason, or follow a setting? What would you need to find out before calling it an agent?",
+   "watch": [
+    {
+     "see": "If only the machine is on your list:",
+     "means": "Then nobody can be asked for an answer.",
+     "next": "Ask who chose the settings and who could look."
+    },
+    {
+     "see": "If everybody is to blame a little:",
+     "means": "That is possible.",
+     "next": "Say who could have stopped it most easily."
+    },
+    {
+     "see": "If you say that the machine is an agent:",
+     "means": "Some thinkers expect that this may come true one day.",
+     "next": "Write which sign would convince you, and which would not."
+    },
+    {
+     "see": "If you say that a machine can never be an agent:",
+     "means": "Others argue so too.",
+     "next": "Write what is missing, and whether it must stay missing."
+    }
+   ],
+   "values": {
+    "A delivery robot leaves a cake in the rain.": "A delivery robot leaves a cake in the rain.",
+    "A program that sorts letters throws away all that are written by hand.": "A program that sorts letters throws away all that are written by hand.",
+    "A chess program tells a beginner: “You will never learn this.”": "A chess program tells a beginner: “You will never learn this.”",
+    "A machine waters a garden during a flood.": "A machine waters a garden during a flood.",
+    "the rain setting was never tested; the shop had read a warning; the customer had typed “leave it outside”": "The rain setting was never tested. The shop had read a warning. The customer had typed “leave it outside”.",
+    "it had been shown only printed ones; somebody chose these; nobody looked into the bin for a year": "It had been shown only printed letters. Somebody chose these. Nobody looked into the bin for a year.",
+    "it put together words that it had been given; somebody decided that it may talk to beginners unchecked": "It put together words that it had been given. Somebody decided that it may talk to beginners unchecked.",
+    "the timer did what it was told; the gardener was away; the maker had left out a rain sensor to save money": "The timer did what it was told. The gardener was away. The maker had left out a rain sensor to save money."
+   }
+  },
+  "where-does-the-line-run": {
+   "title": "Test the line",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody draws a line:\n“{l}”",
+   "say": "First say what is good about this line.\nThen look for a case that does not fit.\nSome thoughts:\n{x}\nIs the line about agents, who answer, or patients, who can be wronged?\nWrite a better line, or say why one line is not enough.\nStay with animals, machines, firms and forests. No human being has to pass a test to count.",
+   "watch": [
+    {
+     "see": "If you look for a case among people:",
+     "means": "Human dignity does not hang on a skill, as the Universal Declaration says.",
+     "next": "Stay with the cases on the card."
+    },
+    {
+     "see": "If your line fits all cases but one:",
+     "means": "That one case is worth more than the others.",
+     "next": "Say what is special about it."
+    },
+    {
+     "see": "If you need two lines:",
+     "means": "One for agents and one for patients is a good result.",
+     "next": "Write each in one sentence."
+    },
+    {
+     "see": "If you do not know what an ape or a machine understands:",
+     "means": "Nobody knows for sure.",
+     "next": "Write what one could watch or test."
+    }
+   ],
+   "values": {
+    "Only those who have duties can be wronged.": "Only those who have duties can be wronged.",
+    "Whoever follows rules in a group is a moral agent.": "Whoever follows rules in a group is a moral agent.",
+    "Whatever talks about right and wrong is a moral agent.": "Whatever talks about right and wrong is a moral agent.",
+    "A firm cannot be blamed. Only people can.": "A firm cannot be blamed. Only people can.",
+    "good: rights and duties belong together among people who deal with one another; but a dog has no duties, and most people think that one can be cruel to it": "What is good: rights and duties belong together among people who deal with one another. The trouble: a dog has no duties, and most people think that one can be cruel to it.",
+    "good: it looks at what is done; but ants follow rules too; do apes that share food know why?": "What is good: it looks at what is done. The trouble: ants follow rules too. Do apes that share food know why?",
+    "good: agents can give reasons; but a recording talks too; does it mean what it says?": "What is good: agents can give reasons. The trouble: a recording talks too. Does it mean what it says?",
+    "good: in the end people act; but the firm keeps its name when all the people have changed, and it can pay and change its rules": "What is good: in the end people act. The trouble: the firm keeps its name when all the people have changed, and it can pay and change its rules."
+   }
+  }
+ },
+ "lines": {
+  "blame": "Something went wrong. What does the text show? Tap one. Then tap the check mark.",
+  "blame.y": "The person knew what could happen and was free to do otherwise.",
+  "blame.k": "The person acted, but could not know what would come of it.",
+  "blame.f": "The person was pushed, held or carried along, or the body did it alone.",
+  "blame.t": "Nobody acts here, since only a thing or a force is at work.",
+  "which": "Which question is asked? Tap one. Then tap the check mark.",
+  "which.c": "The question asks what made it happen, whether or not anybody is at fault.",
+  "which.a": "The question asks who can give reasons, make good or be blamed.",
+  "which.p": "The question asks who or what can be wronged, or what is owed to them."
+ }
+}

@@ -21,6 +21,10 @@
   "takes-the-list-for-the-folder": {
    "means": "You may be taking the browser’s list for the file itself.",
    "next": "Ask what the list says after a file has been moved."
+  },
+  "doubts-the-usual-place": {
+   "means": "You may expect another place, though nobody has chosen one.",
+   "next": "Ask whether somebody changed the setting or moved the file."
   }
  },
  "tasks": {

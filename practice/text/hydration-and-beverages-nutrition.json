@@ -1,0 +1,204 @@
+{
+ "title": "Water and other drinks",
+ "intro": "You are learning what is in the cup, what to drink when, and what to do when someone gets too hot.",
+ "errors": {
+  "energy-drink-as-sport-drink": {
+   "means": "The names and cans look alike.",
+   "next": "Look for one word on the can: caffeine."
+  },
+  "believes-the-front": {
+   "means": "You may have gone by a name or a picture, not by the list.",
+   "next": "Turn it round and read the list."
+  },
+  "one-number-for-all": {
+   "means": "One number is easy to remember.",
+   "next": "Ask yourself: what about heat, moving, fever and size?"
+  },
+  "allergen-in-the-cup": {
+   "means": "People often think of food first when they think of allergies.",
+   "next": "Read the word “contains” on the label."
+  },
+  "waits-with-heat-signs": {
+   "means": "Everybody sweats in the heat, so signs are easy to pass over.",
+   "next": "Ask yourself: is the person dizzy, sick, confused or hot?"
+  },
+  "sees-a-rule-too-strict": {
+   "means": "A clear ban may feel like the safe answer.",
+   "next": "Ask yourself: is it for every day or now and then?"
+  },
+  "hidden-caffeine": {
+   "means": "Caffeine can hide behind the name of a plant.",
+   "next": "Look for coffee, tea, mate, cola nut and guarana in the list."
+  },
+  "germs-forgotten": {
+   "means": "Water looks clean in any bottle.",
+   "next": "Ask yourself: whose mouth was on it?"
+  }
+ },
+ "tasks": {
+  "what-is-in-the-cup": {
+   "title": "What is in the cup?",
+   "about": "This checks that you can read from the list what kind of drink it is."
+  },
+  "drinks-and-days": {
+   "title": "Drinks and days",
+   "about": "This checks that you can judge cases about drinks, heat and claims."
+  },
+  "front-and-back": {
+   "title": "Front and back",
+   "materials": "Paper and a pencil",
+   "setup": "The front:\n{front}\nThe list on the back:\n{back}",
+   "say": "Write what the front wants you to feel.\nWrite what the list says, in plain words.\nWhich word matters most for a young person or an allergic guest?\nDraw an honest front.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your honest front still sells:",
+     "means": "Then it says what the drink really is.",
+     "next": "Read it to someone who would like to buy it."
+    },
+    {
+     "see": "If you overlooked guarana or mate:",
+     "means": "They are plants with caffeine.",
+     "next": "Underline them as you would the word caffeine."
+    },
+    {
+     "see": "If you called a drink good or bad:",
+     "means": "That does not say what is in it.",
+     "next": "Say what, for whom, and how often."
+    },
+    {
+     "see": "If this makes you think a lot about what you may drink:",
+     "means": "Reading labels is a skill, not a duty.",
+     "next": "Put the card away, and tell a grown-up you trust if it stays on your mind."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "“ENERGY! Feel the storm.” A lightning bolt.": "“ENERGY! Feel the storm.” A lightning bolt.",
+    "water, sugar, taurine, caffeine 160 mg, guarana": "Water, sugar, taurine, caffeine 160 mg, guarana.",
+    "caffeine twice: caffeine and guarana; not for children or teenagers": "Caffeine twice: caffeine and guarana.\nNot for children or teenagers.",
+    "“Pure fruit power.” Six fruits.": "“Pure fruit power.” Six fruits.",
+    "water, sugar, apple juice 5%, flavors": "Water, sugar, apple juice 5%, flavors.",
+    "mostly sweet water; six fruits on the front, one in the list": "Mostly sweet water.\nSix fruits on the front, one in the list.",
+    "“Sport. For champions.” A runner.": "“Sport. For champions.” A runner.",
+    "water, sugar, salts, flavor": "Water, sugar, salts, flavor.",
+    "sweet water with salts; useful after long, hard sport or heavy sweat; for an easy hour water does it": "Sweet water with salts.\nUseful after long, hard sport or heavy sweat.\nFor an easy hour water does it.",
+    "“Barista oat. So creamy.” A cow winks.": "“Barista oat. So creamy.” A cow winks.",
+    "water, oats, canola oil, calcium": "Water, oats, canola oil, calcium.",
+    "no milk in it, fine for a milk allergy if the label says so; oats can carry traces of wheat": "No milk in it, fine for a milk allergy if the label says so.\nOats can carry traces of wheat."
+   }
+  },
+  "water-for-a-day": {
+   "title": "Water for a day",
+   "materials": "Paper and a pencil",
+   "setup": "The day:\n{plan}",
+   "say": "What drinks are there, and how do people get them?\nWhen are the pauses?\nWrite four signs of too much heat and what is done.\nWhat costs nothing?\nCompare with this answer:\n{key}\nWho should know your plan?",
+   "watch": [
+    {
+     "see": "If your plan needs many bought bottles:",
+     "means": "A tap and cups do it too.",
+     "next": "Find the nearest tap or refill place."
+    },
+    {
+     "see": "If the pauses have times:",
+     "means": "People will really drink.",
+     "next": "Say who calls them."
+    },
+    {
+     "see": "If your signs say dizzy, sick, headache, confused:",
+     "means": "You could help someone.",
+     "next": "Write 911 beside confused or fainting."
+    },
+    {
+     "see": "If there is an energy drink in the plan:",
+     "means": "It is not for children or teenagers.",
+     "next": "Swap it for water and a salty snack."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "a sports day for 40 children, 90°F, one tap in the yard": "A sports day for 40 children, 90°F, one tap in the yard.",
+    "cups or named bottles; tap signs; a drink pause every 20 minutes; shade; who watches for dizzy children?": "Cups or named bottles.\nTap signs.\nA drink pause every 20 minutes.\nShade.\nWho watches for dizzy children?",
+    "a walk with Grandfather, 85°F, two hours, benches": "A walk with Grandfather, 85°F, two hours, benches.",
+    "go early; a bottle for each; pauses in the shade; his doctor’s advice on drinking counts": "Go early.\nA bottle for each.\nPauses in the shade.\nHis doctor’s advice on drinking counts.",
+    "a move to a new home, five helpers, no cups there": "A move to a new home, five helpers, no cups there.",
+    "bottles with names, a jug; salty snacks; ask about allergies": "Bottles with names, a jug.\nSalty snacks.\nAsk about allergies.",
+    "a bus trip of six hours, a small cousin gets sick in buses": "A bus trip of six hours, a small cousin gets sick in buses.",
+    "small sips; pauses; a bag; something plain to eat": "Small sips.\nPauses.\nA bag.\nSomething plain to eat."
+   }
+  }
+ },
+ "lines": {
+  "cup": "You read the list on the back; what is this drink? Tap one. Then tap the check mark.",
+  "cup.w": "Water is the main part, with no sugar and no caffeine.",
+  "cup.s": "Sugar or syrup stands in the list, and there is no caffeine.",
+  "cup.c": "Coffee, tea, guarana, yerba mate, cola or caffeine stands in the list.",
+  "cup.m": "Milk, soy, oats, rice or nuts are the base.",
+  "cup.w1": "A sport drink: water, sugar and salts.",
+  "cup.w2": "Hibiscus is a flower without caffeine.",
+  "cup.w3": "Honey is a sugar too; never for babies under one year.",
+  "cup.w4": "Guarana is a plant full of caffeine; children’s doctors say no to energy drinks.",
+  "cup.w5": "Green tea has caffeine, less than coffee.",
+  "cup.w6": "No sugar does not mean no caffeine.",
+  "cup.w7": "Almonds are tree nuts, a common allergen.",
+  "day.i1": "What do you answer? Tap one. Then tap the check mark.",
+  "day.i1.why": "Children’s doctors say energy drinks are not for children and teenagers.",
+  "day.i2": "What now? Tap one. Then tap the check mark.",
+  "day.i2.why": "Call Poison Help 1-800-222-1222 or a doctor; 911 if someone faints, has chest pain or trouble breathing.",
+  "day.i3": "Which drink fits? Tap one. Then tap the check mark.",
+  "day.i3.why": "Sport drinks are for long, hard sport or heavy sweat.",
+  "day.i4": "What helps besides water? Tap one. Then tap the check mark.",
+  "day.i4.why": "Sweat carries salt out; food gives it back.",
+  "day.i5": "What is true? Tap one. Then tap the check mark.",
+  "day.i5.why": "Food and other drinks give water as well; thirst and hot days tell you when to drink more.",
+  "day.i6": "What have they to do with drinking? Tap one. Then tap the check mark.",
+  "day.i6.why": "A good part of our water comes with food.",
+  "day.i7": "What do you do first? Tap one. Then tap the check mark.",
+  "day.i7.why": "These are signs of heat illness; confused, fainting or very hot skin: 911 at once, and cool with water.",
+  "day.i8": "What is this? Tap one. Then tap the check mark.",
+  "day.i8.why": "Shade, wet cloths, water on skin; nothing to drink for someone who is not fully awake.",
+  "day.i9": "What do you know from the list? Tap one. Then tap the check mark.",
+  "day.i9.why": "The front sells, the list tells.",
+  "day.i10": "What does zero sugar tell you about it? Tap one. Then tap the check mark.",
+  "day.i10.why": "Two different things; caffeine is why it is not for you.",
+  "day.i11": "What do you do? Tap one. Then tap the check mark.",
+  "day.i11.why": "Almonds are tree nuts; heat does not help; use a clean cup and spoon.",
+  "day.i12": "Which one is out? Tap one. Then tap the check mark.",
+  "day.i12.why": "Lactose-free milk still holds milk protein.",
+  "day.i13": "What is a kind thought? Tap one. Then tap the check mark.",
+  "day.i13.why": "City notices tell when water has to be boiled; ask at school for free refill places.",
+  "day.i14": "What is a calmer truth? Tap one. Then tap the check mark.",
+  "day.i14.why": "Water and milk are the everyday drinks; a party is a party.",
+  "day.i15": "What is right? Tap one. Then tap the check mark.",
+  "day.i15.why": "People need water when it is hot; pauses are part of safe sport.",
+  "day.i16": "What do you say? Tap one. Then tap the check mark.",
+  "day.i16.why": "Too much water in a short time thins the salt in the blood and can kill.",
+  "day.i17": "What is a good way to share? Tap one. Then tap the check mark.",
+  "day.i17.why": "Mouths share germs, a cup does not; or look for the nearest tap.",
+  "day.i18": "What is one difference? Tap one. Then tap the check mark.",
+  "day.i18.why": "Juice is sweet and quickly drunk; for ages 7 to 18 doctors advise at most a cup a day.",
+  "day.i19": "What might be in it? Tap one. Then tap the check mark.",
+  "day.i19.why": "Black and green tea contain it; it can keep you awake for hours.",
+  "day.i20": "How do you tell them apart? Tap one. Then tap the check mark.",
+  "day.i20.why": "Sport drinks hold sugar and salts, energy drinks hold caffeine.",
+  "day.i21": "Who should not have energy drinks? Tap one. Then tap the check mark.",
+  "day.i21.why": "Caffeine passes to the baby, and young bodies react more strongly.",
+  "day.i22": "What is the plan for water? Tap one. Then tap the check mark.",
+  "day.i22.why": "Drink before you are very thirsty; rest in the shade; work with a grown-up near.",
+  "day.i23": "Which drink, and who decides? Tap one. Then tap the check mark.",
+  "day.i23.why": "There are special drinks with salts from the pharmacy for this.",
+  "day.i24": "What do they share? Tap one. Then tap the check mark.",
+  "day.i24.why": "People who drink no milk find it elsewhere.",
+  "day.i25": "What now? Tap one. Then tap the check mark.",
+  "day.i25.why": "Getting worse in spite of help is a reason for 911. Someone stays with the teammate.",
+  "day.i26": "Where is the fruit in the list? Tap one. Then tap the check mark.",
+  "day.i26.why": "The list starts with what there is most of.",
+  "day.i27": "How much caffeine is in the can? Tap one. Then tap the check mark.",
+  "day.i27.why": "2 × 80 = 160. That makes it an energy drink to leave alone.",
+  "day.i28": "Does the body need water? Tap one. Then tap the check mark.",
+  "day.i28.why": "You lose water with each breath too. The need changes, but it never stops.",
+  "day.i29": "What do you say? Tap one. Then tap the check mark.",
+  "day.i29.why": "Soybeans stand in the list. The taste does not matter, a trace can be enough.",
+  "day.i30": "What is a fairer sentence? Tap one. Then tap the check mark.",
+  "day.i30.why": "A sweet drink at a party is not poison. It is just not the drink for every day."
+ }
+}

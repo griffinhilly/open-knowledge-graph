@@ -1,0 +1,804 @@
+{
+ "topic": "seasoning-and-flavor-basics",
+ "learner": "self",
+ "understand": {
+  "five": "salt makes tastes clearer, sour lifts, fat rounds and carries, sweet softens, savory (umami) fills, chili and herbs give contrast",
+  "name": "first name what is wrong, then add its counterweight, a little at a time",
+  "when": "hard and dry things early, fresh soft ones late, matters of liking at the table",
+  "boil": "a pot that boils down gets saltier by itself",
+  "taste": "taste only cooked, cooled food, with a clean spoon each time; never raw meat, egg, dough or batter",
+  "tongue": "there is no single right taste; home, age and a cold nose change it"
+ },
+ "can": {
+  "fix": {
+   "claim": "transfer",
+   "does": "names from a description what a dish lacks and in which order to try"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "tells when a seasoning goes in"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "changes one cold food step by step and writes what changes"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "gives a cook advice in the right order"
+  }
+ },
+ "errors": {
+  "salt-for-all": {
+   "looks": "reaches for salt whatever is missing",
+   "suggests": "salt is the best-known helper",
+   "next": "ask: is it dull, flat, harsh or heavy?"
+  },
+  "one-sided-fix": {
+   "looks": "adds more of what is too much",
+   "suggests": "it is the bottle in the hand",
+   "next": "name what is too strong, then its counterweight"
+  },
+  "time-misread": {
+   "looks": "adds a thing at the wrong moment",
+   "suggests": "the recipe names it in one list",
+   "next": "ask: is it hard and dry, or soft and fresh?"
+  },
+  "unsafe-taste": {
+   "looks": "tastes what is raw, too hot, or from a used spoon",
+   "suggests": "tasting is what cooks do",
+   "next": "ask: is it cooked, cooled, and is the spoon clean?"
+  },
+  "counts-wrong": {
+   "looks": "slips in amounts",
+   "suggests": "spoons are small and add up",
+   "next": "write it in teaspoons"
+  },
+  "one-right-taste": {
+   "looks": "believes in one correct taste",
+   "suggests": "recipes sound sure",
+   "next": "ask: right for whom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-missing",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mis",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lentil soup: thick, fragrant, but every spoon tastes far away and dull. No salt yet.",
+      "a": "a pinch of salt",
+      "no": {
+       "a big spoon of sugar": "one-sided-fix",
+       "another hour of cooking": "time-misread"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lentil soup again: salty enough, yet flat and heavy.",
+      "a": "a little lemon or vinegar",
+      "no": {
+       "another pinch of salt": "salt-for-all",
+       "a spoon of butter on top": "one-sided-fix"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tomato sauce bites the tongue, sharp and sour.",
+      "a": "a little oil or a pinch of sugar",
+      "no": {
+       "a splash of vinegar and some lemon": "one-sided-fix",
+       "a good deal more salt than before": "salt-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Chili is so hot that nobody can eat it.",
+      "a": "more beans and tomato, yogurt on top",
+      "no": {
+       "a glass of cold water poured into the pot": "one-sided-fix",
+       "more cumin and some more black pepper": "one-sided-fix"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Greens taste bitter.",
+      "a": "salt and lemon",
+      "no": {
+       "more greens and water": "one-sided-fix",
+       "longer time in the sun": "time-misread"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Curry smells of raw spice and feels like dust.",
+      "a": "warming the spices in oil",
+      "no": {
+       "a big pinch of salt": "salt-for-all",
+       "lemon at the start": "time-misread"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Pumpkin soup is sweet, smooth and boring.",
+      "a": "chili, ginger or lime",
+      "no": {
+       "honey and more cream": "one-sided-fix",
+       "a longer time on low heat": "time-misread"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A stew was perfect at noon. By six it had boiled down and is too salty.",
+      "a": "water left, salt stayed",
+      "no": {
+       "salt grows when it is warm": "salt-for-all",
+       "the meat gave its salt back": "salt-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fried rice is salty but still tastes thin.",
+      "a": "mushrooms, a little soy, browned onion",
+      "no": {
+       "another spoon of salt on top of it": "salt-for-all",
+       "a cup of hot water, stirred in well": "one-sided-fix"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Salad dressing: 3 spoons of oil, no vinegar.",
+      "a": "greasy and dull",
+      "no": {
+       "sharp and sour": "one-sided-fix",
+       "salty and crisp": "salt-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lemon juice cooked in the soup for an hour. It tastes flat.",
+      "a": "at the end",
+      "no": {
+       "at the very start": "time-misread",
+       "the day before": "time-misread"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Dried bay leaves were thrown on top at the table.",
+      "a": "they need time in the pot",
+      "no": {
+       "they need salt on them": "salt-for-all",
+       "nothing, they are soft": "time-misread"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fresh basil boiled for forty minutes.",
+      "a": "a gray leaf with little smell",
+      "no": {
+       "twice as much of the basil taste": "time-misread",
+       "a leaf that is much saltier now": "salt-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A dish for 4 has 1 teaspoon of salt. It is cooked for 10.",
+      "a": "2 teaspoons, taste, then up to 2½",
+      "no": {
+       "7 teaspoons, then taste": "counts-wrong",
+       "2½ tablespoons at once": "counts-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Kosher salt runs out. The recipe says 2 teaspoons of coarse salt. There is fine salt.",
+      "a": "less, about half to start",
+      "no": {
+       "the same, since salt is salt": "counts-wrong",
+       "twice as much, since it is finer": "counts-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“This needs salt”, says one. “No, it is fine”, says another.",
+      "a": "both, for their own tongue",
+      "no": {
+       "the one who cooks more often": "one-right-taste",
+       "the one who read the recipe": "one-right-taste"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Baba says her stew needs no lemon; at the neighbor’s house it always gets some.",
+      "a": "kitchens differ",
+      "no": {
+       "one family is wrong": "one-right-taste",
+       "lemon spoils stew": "one-right-taste"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cook tastes the raw meatball mix to check the salt.",
+      "a": "fry a tiny one first, then taste",
+      "no": {
+       "taste only half a spoon": "unsafe-taste",
+       "add salt before tasting it raw": "unsafe-taste"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Soup bubbles. A cook puts the spoon straight into the mouth.",
+      "a": "time for it to cool",
+      "no": {
+       "a second pinch of salt": "unsafe-taste",
+       "a deeper spoon": "unsafe-taste"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One spoon goes from pot to mouth to pot.",
+      "a": "a clean spoon for each taste",
+      "no": {
+       "a wooden spoon, it is natural": "unsafe-taste",
+       "a rinse in the soup": "unsafe-taste"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Food tastes of nothing to Omar this week. He has a cold.",
+      "a": "his nose is blocked",
+      "no": {
+       "he has eaten too much salt": "salt-for-all",
+       "the food has gone old": "time-misread"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The doctor told Grandmother to use little salt.",
+      "a": "garlic, lemon, herbs, toasted spice",
+      "no": {
+       "soy sauce and salted fish": "salt-for-all",
+       "sea salt, for it is natural": "salt-for-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Vinegar was added twice. Now it is too sour.",
+      "a": "more of the dish, or a little fat",
+      "no": {
+       "a third spoon of the same vinegar": "one-sided-fix",
+       "a lot of salt to push it back": "salt-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rice pudding is very sweet and tires the tongue.",
+      "a": "a pinch of salt or some grated lemon peel",
+      "no": {
+       "one more spoon of sugar, or a little honey": "one-sided-fix",
+       "a long rest on the stove": "time-misread"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A soup got two pinches of salt. The cook tastes at once, without a stir.",
+      "a": "the salt is not spread through the pot yet",
+      "no": {
+       "salt needs a whole day to work": "time-misread",
+       "two pinches are too few to taste in any pot": "salt-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Dried herbs from an old jar have no smell at all.",
+      "a": "very little, for the smell is what gives the taste",
+      "no": {
+       "a great deal, since old herbs get stronger": "time-misread",
+       "they make it salty": "salt-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A stew for 12 needs 3 bay leaves. Now 8 people eat.",
+      "a": "2",
+      "no": {
+       "3, spices never change": "counts-wrong",
+       "7": "counts-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The cook has tasted 15 spoons of hot chili. It seems mild now.",
+      "a": "someone else tastes a cooled spoonful",
+      "no": {
+       "another big spoon of chili powder, well stirred": "one-sided-fix",
+       "a taste from the used spoon": "unsafe-taste"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A guest is allergic to sesame. The noodles need a nutty note.",
+      "a": "toasted sunflower seeds, if the guest says yes",
+      "no": {
+       "sesame oil, since it is only a drop": "unsafe-taste",
+       "white sesame": "unsafe-taste"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two bowls of cut tomato: one with a pinch of salt, one without. Both rest for ten minutes.",
+      "a": "more juice at the bottom of the bowl",
+      "no": {
+       "the tomatoes have turned sour": "time-misread",
+       "nothing at all": "salt-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-in",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "win",
+    "groups": {
+     "a": "at the start",
+     "z": "in the last minutes",
+     "p": "at the table, each for themselves"
+    },
+    "items": [
+     {
+      "t": "two bay leaves",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "a cinnamon stick",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "whole cumin seeds, warmed in oil by the cook",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "dried thyme",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "chopped onion",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "a piece of dried chili for the whole pot, mild",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "star anise",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "whole black peppercorns",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "dried mushrooms",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "fresh cilantro leaves",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "a squeeze of lime for the whole pot",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "chopped parsley",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "fresh basil",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "chives, cut fine",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "a spoon of miso, stirred in off the heat",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "garam masala, a pinch for the smell",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "fresh dill",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "grated lemon peel",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "very hot chili sauce",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "crushed peanuts, if nobody is allergic",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "pickled chilies",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "extra salt",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "raw onion rings",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "blue cheese",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "fish sauce, for those who like it",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "wasabi",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "a bowl of chili flakes",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     },
+     {
+      "t": "whole cloves",
+      "g": "a",
+      "e": {
+       "z": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "fresh mint leaves",
+      "g": "z",
+      "e": {
+       "a": "time-misread",
+       "p": "time-misread"
+      }
+     },
+     {
+      "t": "grated cheese, for those who eat milk foods",
+      "g": "p",
+      "e": {
+       "a": "one-right-taste",
+       "z": "one-right-taste"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "taste-in-steps",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "base": "plain yogurt",
+      "steps": "a pinch of salt; then lemon; then cucumber or mint",
+      "note": "a dip much like raita or tzatziki"
+     },
+     {
+      "base": "mashed beans from a can",
+      "steps": "a pinch of salt; then lemon or vinegar; then a little oil and cumin",
+      "note": "a spread like many bean dips"
+     },
+     {
+      "base": "canned tomatoes, a few spoons",
+      "steps": "a pinch of salt; then a pinch of sugar; then a little oil",
+      "note": "the cold start of a sauce"
+     },
+     {
+      "base": "mashed avocado",
+      "steps": "a pinch of salt; then lime; then a little chili",
+      "note": "on the way to guacamole"
+     }
+    ]
+   },
+   "materials": "one cold food from the card, small bowls, clean spoons, salt, something sour, one or two extras; paper",
+   "setup": "ask first who is allergic to what | the food: {base}; a grown-up opens the can or cuts | put three spoons into each of three bowls",
+   "ask": "leave bowl one plain | add in small steps: {steps} | use a clean spoon for each taste | write one word for each: dull, clear, sharp, round | which step changed most? | for you to know: {note} | ask a second person: do they agree?",
+   "watch": [
+    {
+     "see": "If you added two things at once",
+     "means": "You cannot tell which one did it.",
+     "next": "Go back to the plain bowl."
+    },
+    {
+     "see": "If your words are only good and bad",
+     "means": "They do not help the next cook.",
+     "next": "Try dull, flat, sharp, round, heavy."
+    },
+    {
+     "see": "If your partner likes another bowl best",
+     "means": "Tongues and homes differ.",
+     "next": "Write both answers down."
+    },
+    {
+     "see": "If it got too salty",
+     "means": "It cannot be taken out.",
+     "next": "Add more of the plain food."
+    }
+   ],
+   "safety": "cold food only: no stove, no blade | nothing raw such as egg, meat, dough or batter is tasted"
+  },
+  {
+   "id": "advice-for-a-pot",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pot": "black bean soup, thick, 1 teaspoon of salt in it for 8 people, tastes heavy",
+      "key": "sour first: lime; then taste; perhaps a pinch of salt; cilantro at the end"
+     },
+     {
+      "pot": "chicken broth with noodles, clear, no salt, smells good, tastes of little",
+      "key": "a pinch of salt, stir, taste; then perhaps ginger or spring onion"
+     },
+     {
+      "pot": "tomato curry, sharp, salty enough, a bit thin",
+      "key": "fat: a little coconut milk or yogurt off the heat; then a pinch of sugar; let some water leave"
+     },
+     {
+      "pot": "cabbage stew, sweet and mild, two hours old",
+      "key": "something sour, something hot at the table, dill at the end"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the pot: {pot}",
+   "ask": "write what is too much and what is missing | write three steps in order, each with small amount, stir, taste | who tastes, with which spoon, how hot? | what goes on the table for each person? | compare: {key} | why this order?",
+   "watch": [
+    {
+     "see": "If salt is your first step though it is salty enough",
+     "means": "Then something else is missing.",
+     "next": "Try sour, fat or heat."
+    },
+    {
+     "see": "If your advice has no amounts",
+     "means": "A cook may pour.",
+     "next": "Write pinch, half a spoon, a squeeze."
+    },
+    {
+     "see": "If you wrote what each person can add at the table",
+     "means": "Everybody can enjoy the same pot.",
+     "next": "Name two small bowls."
+    },
+    {
+     "see": "If the taster takes the used spoon",
+     "means": "Germs go back into the pot.",
+     "next": "Write clean spoon beside it."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "tasting at the stove": "hot food: a grown-up fills a spoonful onto a small plate",
+  "salt, sour and fat one by one": "basic-flavor-components-salt-acid-fat",
+  "how much salt is healthy": "no counting; only a case with a doctor’s advice"
+ },
+ "lines": {
+  "mis.i1": "what first?",
+  "mis.i1.why": "salt makes other tastes clearer; a pinch, a stir, a taste",
+  "mis.i2": "what now?",
+  "mis.i2.why": "sour wakes up a heavy dish",
+  "mis.i3": "what softens it?",
+  "mis.i3.why": "fat and sweet round off sour",
+  "mis.i4": "what helps most?",
+  "mis.i4.why": "more of the rest spreads the heat, and milk foods calm it",
+  "mis.i5": "which two help?",
+  "mis.i5.why": "salt hides bitter taste better than sugar does",
+  "mis.i6": "what was missed?",
+  "mis.i6.why": "a grown-up warms ground spice in oil for a short time; many tastes dissolve in fat",
+  "mis.i7": "what gives it an edge?",
+  "mis.i7.why": "contrast is what is missing",
+  "mis.i8": "what happened?",
+  "mis.i8.why": "season at the end when a dish boils down",
+  "mis.i9": "what adds depth?",
+  "mis.i9.why": "savory taste, umami, fills the middle; soy sauce is salty, so go slowly",
+  "mis.i10": "what is it like?",
+  "mis.i10.why": "oil carries taste, but sour is missing",
+  "mis.i11": "when is it better added?",
+  "mis.i11.why": "the fresh smell flies off in the heat",
+  "mis.i12": "what is wrong?",
+  "mis.i12.why": "hard, dry leaves give taste slowly, and they are taken out before eating",
+  "mis.i13": "what is left of it?",
+  "mis.i13.why": "soft herbs go in at the end",
+  "mis.i14": "how much salt is a good first step?",
+  "mis.i14.why": "10 ÷ 4 = 2½; a little less first, for you can add but not take out",
+  "mis.i15": "how much goes in?",
+  "mis.i15.why": "fine grains pack tighter, so a spoon of them holds more salt",
+  "mis.i16": "who is right?",
+  "mis.i16.why": "cook it a little mild and put salt, lemon and chili on the table",
+  "mis.i17": "what does that show?",
+  "mis.i17.why": "what tastes right is learned at home; both can be good",
+  "mis.i18": "what is safer?",
+  "mis.i18.why": "a grown-up cooks a small piece to 160°F, with poultry to 165°F, and lets it cool",
+  "mis.i19": "what is missing?",
+  "mis.i19.why": "a spoonful on a small plate cools in a minute",
+  "mis.i20": "what is better?",
+  "mis.i20.why": "mouths have germs, and others eat from the pot",
+  "mis.i21": "what is the reason?",
+  "mis.i21.why": "much of what we call taste is smell; ask someone else to taste",
+  "mis.i22": "what brings taste without it?",
+  "mis.i22.why": "sea salt is salt; the others wake up food in other ways",
+  "mis.i23": "what do you try?",
+  "mis.i23.why": "and next time by the half spoon",
+  "win": "a stew cooks for an hour; when does this go in for the best taste?",
+  "win.a": "hard, dry, whole or raw; it needs time or warm oil to give its taste",
+  "win.z": "soft or fresh; long heat drives its smell away",
+  "win.p": "it is strong or a matter of liking, and some may not want it",
+  "mis.i24": "What is a good counterweight?",
+  "mis.i24.why": "Sweet needs something that pulls the other way.",
+  "mis.i25": "Why can the taste mislead?",
+  "mis.i25.why": "Stir, wait a moment, then taste.",
+  "mis.i26": "What will they do for the stew?",
+  "mis.i26.why": "Air and light have carried the smell off. Rub them and sniff before they go in.",
+  "mis.i27": "How many leaves is that?",
+  "mis.i27.why": "3 ÷ 12 × 8 = 2.",
+  "mis.i28": "What should happen before more chili goes in?",
+  "mis.i28.why": "Tongues get used to strong tastes. The guests start fresh.",
+  "mis.i29": "What is safe?",
+  "mis.i29.why": "You ask first and read the label. A trace can be enough for a severe reaction.",
+  "mis.i30": "What do you see in the salted one?",
+  "mis.i30.why": "Salt draws water out of the pieces. That juice carries much taste."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "tastes, spices in oil, bitter and salt, fine and coarse salt: cooking books and the page, from memory"
+ ]
+}

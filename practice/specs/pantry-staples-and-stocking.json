@@ -59,6 +59,21 @@
    "looks": "shops first and looks later",
    "suggests": "the shelf at the back is easy to forget",
    "next": "say: look, list, shop"
+  },
+  "throws-out-to-be-safe": {
+   "looks": "throws out what keeps in the right place",
+   "suggests": "may throw things out to be on the safe side, but this keeps in the right place",
+   "next": "ask how cold or dry it must stand"
+  },
+  "cold-for-everything": {
+   "looks": "puts shelf food into the refrigerator",
+   "suggests": "a refrigerator may seem best for everything, but this does not need it",
+   "next": "ask: is it dry, sour or still closed?"
+  },
+  "shelf-for-what-needs-cold": {
+   "looks": "leaves on the shelf what needs the cold",
+   "suggests": "may think it keeps on a shelf, since so much in a kitchen does",
+   "next": "ask: was it cold in the shop, or is it cut, cooked or homemade? Then it needs the cold"
   }
  },
  "tasks": [
@@ -84,8 +99,8 @@
       "t": "a closed bag of rice",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r1"
      },
@@ -93,8 +108,8 @@
       "t": "dry lentils in a jar",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r2"
      },
@@ -102,8 +117,8 @@
       "t": "a closed can of tomatoes",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r3"
      },
@@ -111,8 +126,8 @@
       "t": "dry spaghetti, bag closed with a clip",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r4"
      },
@@ -120,8 +135,8 @@
       "t": "a jar of sugar",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r5"
      },
@@ -129,7 +144,7 @@
       "t": "white vinegar, open since May",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
+       "r": "cold-for-everything",
        "n": "date-is-safety"
       },
       "w": "r6"
@@ -138,8 +153,8 @@
       "t": "whole peppercorns in a tin",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r7"
      },
@@ -147,8 +162,8 @@
       "t": "salt",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r8"
      },
@@ -156,8 +171,8 @@
       "t": "oats in a box with a lid",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r9"
      },
@@ -165,8 +180,8 @@
       "t": "an unopened jar of peanut butter",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r10"
      },
@@ -174,8 +189,8 @@
       "t": "an unopened can of chickpeas, flat and dry",
       "g": "p",
       "e": {
-       "r": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "r": "cold-for-everything",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r11"
      },
@@ -184,7 +199,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r12"
      },
@@ -193,7 +208,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r13"
      },
@@ -201,8 +216,8 @@
       "t": "eggs from the cold case",
       "g": "r",
       "e": {
-       "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "p": "shelf-for-what-needs-cold",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r14"
      },
@@ -210,8 +225,8 @@
       "t": "cooked rice from an hour ago",
       "g": "r",
       "e": {
-       "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "p": "shelf-for-what-needs-cold",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r15"
      },
@@ -220,7 +235,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r16"
      },
@@ -228,8 +243,8 @@
       "t": "homemade garlic oil, made today",
       "g": "r",
       "e": {
-       "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "p": "shelf-for-what-needs-cold",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r17"
      },
@@ -237,8 +252,8 @@
       "t": "cut melon",
       "g": "r",
       "e": {
-       "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "p": "shelf-for-what-needs-cold",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r18"
      },
@@ -246,8 +261,8 @@
       "t": "fresh pasta from the cold case",
       "g": "r",
       "e": {
-       "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "p": "shelf-for-what-needs-cold",
+       "n": "throws-out-to-be-safe"
       },
       "w": "r19"
      },
@@ -256,7 +271,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r20"
      },
@@ -265,7 +280,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r21"
      },
@@ -274,7 +289,7 @@
       "g": "r",
       "e": {
        "p": "goes-by-the-pack",
-       "n": "date-is-safety"
+       "n": "throws-out-to-be-safe"
       },
       "w": "r22"
      },

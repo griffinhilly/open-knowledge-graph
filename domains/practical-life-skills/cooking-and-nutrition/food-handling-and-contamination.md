@@ -23,53 +23,84 @@ status: validated
 # Food Handling and Contamination Prevention
 
 ## Core Idea
-Cross-contamination—when bacteria from one food contaminates another—is a primary cause of foodborne illness. Prevention requires separating raw and cooked foods, using dedicated cutting boards for produce and raw meat, and proper handwashing. Temperature control and timing are equally critical to overall food safety.
+Germs from raw meat, eggs or dirty hands can travel to food that nobody cooks. They have three roads: hands, tools and drops. So make ready food first, leave raw meat until last, and then use soap. Heat helps only the food that gets hot. Allergens take the same roads, but heat does not help against them at all.
+
+## How It's Best Learned
+
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. Everything on this page can be learned at a table with paper. You can work alone or with a partner.
+
+1. Learn the three roads: hands, tools and drops.
+2. Wash your hands with soap for 20 seconds. Find the places you usually miss.
+3. Play through a meal with paper strips. You have one board and one knife. Which order is safe?
+4. Watch a cooking video and call out each road that opens.
+5. Before the next meal, offer to wash the greens under running water, and to call out “Clean plate!”
+6. Leave raw meat, its board and its knife to a grown-up.
+
+Raw chicken is not washed. If you are stuck, ask: from what, by what, to what?
+
+For a cut, put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
+
+## Common Misconceptions
+
+- “Raw chicken must be washed.” Water splashes its germs around. Only heat kills them.
+- “The board looks clean.” Germs cannot be seen. Soap and hot water are needed.
+- “Cooking repairs everything.” Not the salad, not every poison, and no allergen.
+- “Only meat is risky.” Raw eggs, flour, sprouts and unwashed produce can carry germs too.
+- “Gloves keep food clean.” A dirty glove is a dirty hand.
 
 ## Questions
 
 ```yaml
-- question: "You carefully cook chicken to 165°F, fully killing all pathogens. You then set the cooked chicken on the same cutting board you used to prepare the raw chicken earlier. Is the chicken safe to eat?"
+- question: "A cook has one board. In which order is a chicken salad dinner made?"
   type: multiple-choice
   options:
-    - "Yes — cooking to 165°F destroys all bacteria, so the cooked chicken is safe regardless of what surface it touches afterward"
-    - "No — placing cooked chicken on a board contaminated by raw chicken re-contaminates the food, with no further cooking step to eliminate the transferred bacteria"
-    - "Yes — bacteria from raw and cooked chicken are the same organisms, so no new contamination risk is introduced"
-    - "No — but only if the board has visible residue; a visually clean board poses no contamination risk"
+    - "chicken, a rinse, then lettuce"
+    - "lettuce, then chicken, then soap"
+    - "both side by side on the board"
+    - "chicken, a dry wipe, then lettuce"
   answer: 1
-  explanation: "Cooking kills pathogens present in the food up to that point, but it cannot prevent re-contamination afterward. Bacteria on the cutting board from the raw chicken transfer back onto the cooked meat on contact. Now the food carries live pathogens with no remaining heat treatment to destroy them. Option D is particularly dangerous — bacteria are microscopic; a visually clean surface can still carry dangerous contamination. This is why the 'separate' step in Clean-Separate-Cook-Chill applies both before and after cooking."
+  explanation: "The lettuce is never cooked, so it goes first. After the chicken, board, knife and hands get soap and hot water."
 
-- question: "Raw chicken is stored above a bowl of salad greens in the refrigerator, and the chicken package leaks. Which route of cross-contamination does this represent?"
+- question: "Raw chicken touched the tomatoes. Then the chicken was cooked to 170°F. Which food is the risk?"
   type: multiple-choice
   options:
-    - "Surface contamination — bacteria transferred through contact with a shared solid surface"
-    - "Drip contamination — liquid from the raw protein falls directly onto ready-to-eat food below"
-    - "Hand contamination — bacteria transferred via the cook's unwashed hands"
-    - "Airborne contamination — bacteria aerosolized by the refrigerator's circulating air"
-  answer: 1
-  explanation: "Drip contamination occurs when liquids from raw proteins (which contain pathogens as a matter of routine) fall onto foods stored below — especially ready-to-eat foods like salad greens that won't receive a cooking step to kill transferred bacteria. This is one of the most common refrigerator-related contamination errors and is entirely prevented by a simple rule: raw proteins always go on the lowest shelf, below all other foods. The other routes (surface, hands) require direct contact; drip contamination operates at a distance through gravity."
+    - "the chicken"
+    - "both of them"
+    - "the tomatoes"
+    - "neither of them"
+  answer: 2
+  explanation: "Heat helped only the chicken. The tomatoes stayed raw and took the germs along."
 
-- question: "Using color-coded cutting boards — red for raw meat, green for vegetables — is a professional kitchen standard that creates a physical system preventing cross-contamination through surface transfer."
-  type: true-false
-  answer: true
-  explanation: "Color-coded boards implement the 'separate' principle as a physical system rather than a mental one. Relying on memory to avoid using the same board for meat and vegetables introduces failure risk; a dedicated color-coded board makes the separation automatic and verifiable. This is the same logic as physical separation in the refrigerator: convert a judgment call into a structural constraint. Professional kitchens use this because the cost of a foodborne illness outbreak vastly exceeds the cost of a few extra boards."
-
-- question: "Rinsing your hands with water alone after handling raw meat is sufficient to prevent cross-contamination, as long as you do it promptly."
+- question: "Raw chicken should be rinsed before it is cooked."
   type: true-false
   answer: false
-  explanation: "Water alone removes only a fraction of surface bacteria through mechanical action; soap is essential because it breaks down the fatty membranes that bacteria use to adhere to skin. Without soap, most bacteria remain on the hands despite rinsing. The CDC-recommended technique is 20 seconds of scrubbing with soap — all surfaces, between fingers, under nails — to combine the chemical action of soap with the mechanical action of friction. 'Promptly' is not a meaningful modifier here; the issue is not timing but technique."
+  explanation: "Rinsing splashes germs onto the sink, the counter and other food. Heat to 165°F (74°C) does the work."
 
-- question: "Why isn't cooking food to the correct internal temperature sufficient on its own to ensure safe food? What does each step of the Clean-Separate-Cook-Chill system address that the others cannot?"
+- question: "A pan is safe for a guest with a peanut allergy when it was very hot."
+  type: true-false
+  answer: false
+  explanation: "Heat does not remove an allergen. The pan and the tools are washed with soap, or others are used."
+
+- question: "Name the three roads by which germs reach ready food, with one example each."
   type: short-answer
-  answer: "Cooking kills pathogens present in the food up to that point, but it cannot prevent re-contamination after cooking, doesn't address bacteria that multiply before cooking during prolonged exposure to the danger zone, and doesn't prevent surface or hand transfer to ready-to-eat foods that won't be cooked at all. Each step in Clean-Separate-Cook-Chill closes a different pathway: Clean (handwashing and surface sanitation) prevents hand and surface transfer; Separate prevents cross-contamination between raw proteins and other foods; Cook destroys pathogens through heat; Chill limits bacterial multiplication by keeping food out of the danger zone (40–140°F). Skipping any one step leaves a gap the others cannot compensate for."
-  explanation: "A concrete example illustrates why: you could cook chicken perfectly (Cook), but if you then rest it on the contaminated board (skipping Separate after cooking), the food is unsafe. Or you could keep the board clean (Clean and Separate) but leave raw chicken at room temperature for two hours before cooking (skipping Chill) — the bacteria multiply to dangerous levels before the cooking step even begins. The system works only when all four elements are applied together."
+  answer: "Hands: from raw egg to bread. Tools: one knife for meat and cucumber. Drops: a leaking pack above the salad."
+  explanation: "Whoever knows the road can close it."
 ```
 
 ## Explainer
 
-From your study of kitchen safety and food temperature, you already know that bacteria thrive in the "danger zone" between 40°F and 140°F (4°C–60°C), and that cooking to the right internal temperature kills pathogens. **Cross-contamination** is the other half of the food safety equation: it describes how bacteria move from a contaminated source to a safe one. The most dangerous transfer is from raw meat, poultry, or seafood — which routinely carry pathogens like Salmonella, E. coli, and Campylobacter — to foods that will be eaten raw or already-cooked foods. Once transferred, those bacteria multiply rapidly if the food re-enters the danger zone, with no cooking step left to destroy them.
+Here is a puzzle. The chicken was done, at 170°F, and yet people got ill. Who carried the germs? It was the lettuce. It had been cut on the board where the raw chicken lay.
 
-The main routes of cross-contamination are surfaces, hands, and drips. A cutting board used for raw chicken and then used for salad greens transfers bacteria directly. Hands that touch raw meat and then reach for a spice jar coat the jar lid in bacteria that will contaminate every future cook's hands. Raw meat stored above ready-to-eat foods in the refrigerator allows drip contamination — a common and easily prevented hazard. The solution to all three routes is the same in principle: treat raw proteins as "contaminated by default" and create barriers between them and everything else. Color-coded cutting boards (red for meat, green for vegetables) are a professional kitchen standard that translates this principle into a physical system.
+Moving germs from one food to another is called cross-contamination. It has three roads. Hands carry germs from a raw egg to a slice of bread. Tools carry them when one knife cuts meat and then cucumber. Drops carry them when a pack of meat leaks onto the salad below.
 
-Handwashing is the single most effective contamination barrier, but effectiveness depends on technique. Rinsing with water alone removes only a fraction of surface bacteria; soap is necessary because it breaks down the fatty membranes that bacteria use to adhere to skin. The CDC-recommended 20 seconds of scrubbing — all surfaces, between fingers, under nails — provides mechanical removal in addition to the soap's chemical effect. The critical moments for handwashing are after touching raw meat, after touching the trash, after touching your face or phone, and before touching food that will be served without further cooking.
+**One example.** You make tacos in a kitchen with one board. First the salsa and lettuce are cut and put into closed bowls. Then a grown-up cuts and cooks the chicken. Board, knife, sink and hands get soap. Hands are scrubbed for 20 seconds. The cooked chicken reaches 165°F (74°C) and goes onto a clean plate. What is left goes into the cold within 2 hours, 1 hour if it is hotter than 90°F.
 
-Temperature control and separation work together rather than as alternatives. Even if you use separate boards and wash your hands, leaving raw chicken at room temperature while you chop vegetables for an hour allows bacteria to multiply to dangerous levels before cooking. Even if you cook chicken thoroughly, letting it rest on a board that previously held raw chicken re-contaminates the surface. Safe food handling is a system: **Clean** (wash hands and surfaces), **Separate** (raw proteins away from ready-to-eat foods), **Cook** (to the correct internal temperature), and **Chill** (refrigerate promptly). Each step closes a different contamination pathway; skipping any one of them leaves an opening that the others cannot compensate for.
+Do not wash raw chicken. The water only splashes germs around, and heat does the killing.
+
+Meat is not the only source. Eggs, flour, sprouts and unwashed melons can carry germs too. Fresh produce goes under running water without soap. Bagged salad that says it is washed is not washed again.
+
+Allergens are foods that can make some people's bodies react badly. They travel by the same roads, a trace is enough, and heat does not help. Use clean tools and a separate pan, and ask your guest. A severe reaction can start within minutes, with a swollen face, tongue or throat, hard breathing or fainting. Tell a grown-up at once. Use epinephrine at once if it is there, then call 911. With no grown-up near, you call 911.
+
+Someone with diarrhea or vomiting does not cook for others. See a doctor for bloody diarrhea or a fever above 102°F. The same goes for illness for more than 3 days, or when no drink stays down.
+
+Families have their own kitchen habits. If you want one changed, explain the reason kindly.

@@ -1,0 +1,829 @@
+{
+ "topic": "stocks-and-broths",
+ "learner": "self",
+ "understand": {
+  "out": "in hot water taste moves out of bones, meat, vegetables and herbs",
+  "body": "collagen from skin, joints and bones turns into gelatin; it gives body, not much taste; plants have none",
+  "steam": "water boils off, salt and taste stay, so salt comes at the end",
+  "gentle": "a gentle simmer keeps it clear; hard boiling makes it cloudy, and some cooks want that",
+  "names": "stock and broth are used differently by cooks and shops",
+  "cold": "flat boxes about 2 inches (5 cm) deep, into the cold within 2 hours, 1 above 90°F (32°C); 3 to 4 days; freeze the rest"
+ },
+ "can": {
+  "part": {
+   "claim": "explain",
+   "does": "says what each part gives to a pot of stock"
+  },
+  "pot": {
+   "claim": "explain",
+   "does": "explains and calculates what happens in the pot and after it"
+  },
+  "cool": {
+   "claim": "transfer",
+   "does": "plans the way of a hot pot into the cold"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "designs a stock for one dish from what is there"
+  }
+ },
+ "errors": {
+  "works-the-wrong-way": {
+   "looks": "has the effect of heat, time or salt back to front",
+   "suggests": "the pot hides what happens inside",
+   "next": "say who moves: taste out of the food, or water out of the pot?"
+  },
+  "gelatin-is-flavor": {
+   "looks": "takes a firm jelly for a strong taste",
+   "suggests": "both come from long cooking",
+   "next": "ask: is this about how it feels, or how it tastes?"
+  },
+  "big-pot-in-the-cold": {
+   "looks": "cools the soup in one deep pot",
+   "suggests": "it is the least work",
+   "next": "ask: how far is the middle from the cold?"
+  },
+  "clock-forgotten": {
+   "looks": "does not count the hours",
+   "suggests": "soup looks the same all day",
+   "next": "write the time at which the heat went off"
+  },
+  "one-name-one-thing": {
+   "looks": "believes that stock and broth have one fixed meaning",
+   "suggests": "a book may have said so",
+   "next": "read the list on two boxes"
+  },
+  "uses-too-much": {
+   "looks": "adds something that spoils the pot",
+   "suggests": "more seems better",
+   "next": "ask: what will half the water do to this taste?"
+  },
+  "counts-wrong": {
+   "looks": "stops one step early or turns the division round",
+   "suggests": "cups, people and boxes stand in one question",
+   "next": "write all the cups first, then divide by one box"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-went-into-it",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "b": "body: it makes the liquid thick on the tongue",
+     "f": "taste",
+     "t": "trouble: leave it out"
+    },
+    "items": [
+     {
+      "t": "chicken feet, well cleaned",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a split veal knuckle",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "pig’s trotter",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "chicken wing tips",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "beef joints with white cartilage",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a sheet of plain gelatin",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "fish heads and skin for a jellied broth",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "oxtail joints, for the way it coats the spoon",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a roasted onion with its brown skin",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "dried shiitake mushrooms",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a strip of kombu seaweed, warmed gently",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "bonito flakes, soaked for a few minutes",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a slice of ginger and a spring onion",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "two bay leaves",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "parsley stems, washed",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "carrot and celery",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a spoon of tomato paste, browned by the cook",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "charred onion and star anise for pho",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "the full salt of the finished soup, on the first morning",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the paper bag of innards from inside the bird, liver and all",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a whole head of cabbage in a stock for every use",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "carrots with soft, moldy ends",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "onions burned to black coal",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      }
+     },
+     {
+      "t": "a cup of milk at the start",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "potato peel that is green",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "frozen gravy that stood out all Sunday",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "chicken necks with their skin",
+      "g": "b",
+      "e": {
+       "f": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "a few peppercorns",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "fresh thyme",
+      "g": "f",
+      "e": {
+       "b": "gelatin-is-flavor",
+       "t": "uses-too-much"
+      }
+     },
+     {
+      "t": "celery leaves that have turned to slime",
+      "g": "t",
+      "e": {
+       "b": "uses-too-much",
+       "f": "uses-too-much"
+      },
+      "w": "wx1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-the-pot",
+   "can": "pot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Eight cups go in. After two hours five are left.",
+      "a": "gone as steam",
+      "no": {
+       "in the bones": "works-the-wrong-way",
+       "turned to jelly": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Stock tastes thin, but it sets to a firm jelly in the cold.",
+      "a": "taste, not body",
+      "no": {
+       "body, not taste": "gelatin-is-flavor",
+       "more gelatin": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Stock has much taste but stays runny in the cold.",
+      "a": "wing tips or feet in the pot",
+      "no": {
+       "a slower burner and more water": "works-the-wrong-way",
+       "more salt at the end": "uses-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cook lets the pot boil hard for hours.",
+      "a": "cloudy",
+      "no": {
+       "clear as tea": "works-the-wrong-way",
+       "pale and set": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two boxes: “chicken stock” and “chicken broth”.",
+      "a": "the list on the box",
+      "no": {
+       "stock is always made of bones": "one-name-one-thing",
+       "broth is always thinner": "one-name-one-thing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Four cups of broth hold 2 teaspoons of salt. Half the water boils off.",
+      "a": "2 teaspoons",
+      "no": {
+       "1 teaspoon": "works-the-wrong-way",
+       "4 teaspoons": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A recipe wants the stock boiled down to a third. The box says salted.",
+      "a": "takes one without salt",
+      "no": {
+       "adds water at the end only": "works-the-wrong-way",
+       "adds the salt first": "uses-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Off the heat at 6:00 p.m. The pot is still on the stove at 8:30 p.m.",
+      "a": "throw it out",
+      "no": {
+       "boil it again": "clock-forgotten",
+       "chill it quickly now": "clock-forgotten"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Five quarts of hot stock in one tall pot go into the refrigerator.",
+      "a": "the middle stays warm for hours",
+      "no": {
+       "the jelly will not set": "gelatin-is-flavor",
+       "the taste goes into the shelf": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A grown-up sets the pot in a sink of ice water and stirs.",
+      "a": "to get through the warm zone fast",
+      "no": {
+       "to make it set to a jelly": "gelatin-is-flavor",
+       "to take the salt out": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Stock from Sunday noon stands in the refrigerator.",
+      "a": "Wednesday or Thursday",
+      "no": {
+       "the next Sunday": "clock-forgotten",
+       "as long as it smells good": "clock-forgotten"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A family makes stock once a month.",
+      "a": "frozen in cups, with a date",
+      "no": {
+       "in one big pot in the cold": "big-pot-in-the-cold",
+       "on the stove, boiled daily": "clock-forgotten"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fat sits on the cold stock like a lid.",
+      "a": "lift it off or stir it in",
+      "no": {
+       "throw the stock away": "uses-too-much",
+       "call it jelly and measure it": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Vegetable stock stays runny, whatever you do.",
+      "a": "plants have no collagen",
+      "no": {
+       "it was cooked too gently": "works-the-wrong-way",
+       "the salt came too late": "uses-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Fish bones: 30 minutes. Beef bones: many hours.",
+      "a": "fish bones are thin and give fast",
+      "no": {
+       "beef is dirtier than fish": "works-the-wrong-way",
+       "fish has no taste to give": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Bone broth heals your joints.” It costs three times as much.",
+      "a": "a sales line",
+      "no": {
+       "a fact about jelly": "gelatin-is-flavor",
+       "what stock means": "one-name-one-thing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A soup kitchen cooks 40 bowls from bones a butcher gave away.",
+      "a": "bones cost little and give much",
+      "no": {
+       "bones hold more salt than meat": "works-the-wrong-way",
+       "free bones need no cold": "clock-forgotten"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Dashi is ready in 10 minutes, beef stock in 6 hours.",
+      "a": "time depends on what gives the taste",
+      "no": {
+       "dashi cannot be a real stock": "one-name-one-thing",
+       "beef stock is six times as strong": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook salts at the very end.",
+      "a": "then the amount of water is settled",
+      "no": {
+       "salt stops the jelly": "gelatin-is-flavor",
+       "salt makes water boil away": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The stock tastes dull. It has salt enough.",
+      "a": "a few drops of lemon",
+      "no": {
+       "another hour of standing warm": "clock-forgotten",
+       "more bones after the straining": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Hot jars of homemade chicken stock are to stand in the pantry.",
+      "a": "low-acid food needs a pressure canner",
+      "no": {
+       "glass takes the taste out": "works-the-wrong-way",
+       "only broth may, not stock": "one-name-one-thing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Frozen stock in a full glass jar.",
+      "a": "the jar cracks",
+      "no": {
+       "the stock turns bitter": "uses-too-much",
+       "the jelly boils off": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cook has only water, an onion and a carrot.",
+      "a": "yes, it is a light vegetable broth",
+      "no": {
+       "no, without bones it is nothing": "one-name-one-thing",
+       "no, it will never be safe": "uses-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Six cups of stock, frozen in half cups.",
+      "a": "12",
+      "no": {
+       "3": "counts-wrong",
+       "6": "counts-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "9 cups of salted broth are boiled down to 3 cups.",
+      "a": "3 times as salty",
+      "no": {
+       "6 times as salty": "works-the-wrong-way",
+       "a third as salty": "works-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A cook strains the stock and looks at the soft, gray carrots.",
+      "a": "into the water",
+      "no": {
+       "into the steam and out of the window": "works-the-wrong-way",
+       "nowhere, carrots have no taste": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Stock was poured into flat boxes at 5:30 p.m. The heat went off at 5:00 p.m.",
+      "a": "by 7:00 p.m.",
+      "no": {
+       "by 7:30 p.m.": "clock-forgotten",
+       "by midnight": "clock-forgotten"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A guest is allergic to fish. The box of soup base lists bonito.",
+      "a": "takes another base",
+      "no": {
+       "boils it for an hour to clear it": "one-name-one-thing",
+       "strains it, so no fish is left": "one-name-one-thing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The stock sets to a jelly in the cold. A helper thinks it has spoiled.",
+      "a": "it turns liquid again",
+      "no": {
+       "it gets even firmer": "gelatin-is-flavor",
+       "it falls into lumps and stays so": "gelatin-is-flavor"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The box holds 4 cups. A soup for 10 needs 1½ cups for each person.",
+      "a": "4",
+      "no": {
+       "3": "counts-wrong",
+       "15": "counts-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-cooling",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pot": "10 cups of chicken stock, heat off at 7:15 p.m.; flat boxes hold 2 cups each",
+      "key": "five boxes; in the cold by 9:15 p.m. at the latest; use by day 3 or 4 or freeze"
+     },
+     {
+      "pot": "6 cups of beef stock, heat off at 1:40 p.m., 93°F in the kitchen; boxes hold 1½ cups",
+      "key": "four boxes; above 90°F only 1 hour: by 2:40 p.m.; use by day 3 or 4 or freeze"
+     },
+     {
+      "pot": "14 cups of vegetable stock, heat off at 5:50 p.m.; boxes hold 2 cups",
+      "key": "seven boxes; in the cold by 7:50 p.m.; use by day 3 or 4 or freeze"
+     },
+     {
+      "pot": "9 cups of pho broth, heat off at 8:20 p.m.; boxes hold 3 cups, about 2 inches deep",
+      "key": "three boxes; in the cold by 10:20 p.m.; use by day 3 or 4 or freeze"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the pot: {pot}",
+   "ask": "how many flat boxes? | the latest time for the cold | the label: name, day, last day | write the plan as orders, with a name for each; pouring hot stock is a grown-up’s job | compare: {key}",
+   "watch": [
+    {
+     "see": "If you gave the pot itself a place in the refrigerator",
+     "means": "The middle would stay warm for hours.",
+     "next": "Divide it into flat boxes."
+    },
+    {
+     "see": "If you missed the heat of the day",
+     "means": "Above 90°F (32°C) the limit is half as long.",
+     "next": "Read the line again and circle the degrees."
+    },
+    {
+     "see": "If your label has three facts",
+     "means": "Nobody has to guess on Thursday.",
+     "next": "Offer it to whoever cooks."
+    },
+    {
+     "see": "If you poured the hot stock yourself in the plan",
+     "means": "Hot stock burns badly.",
+     "next": "Write a grown-up’s name beside that step."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "a-stock-from-your-shelf",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "a noodle soup",
+      "hint": "ginger, spring onion, dried mushroom; body from wing tips, or none"
+     },
+     {
+      "dish": "a bean stew without meat",
+      "hint": "onion, carrot, celery, bay leaf, tomato paste; the beans themselves thicken it"
+     },
+     {
+      "dish": "a rice dish that should be golden",
+      "hint": "onion with its skin, parsley stems, a carrot"
+     },
+     {
+      "dish": "a sour soup such as tom yum",
+      "hint": "lemongrass, lime leaf, shrimp shells; shellfish is a common allergy: ask first"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish}",
+   "ask": "choose three things for taste, one for body or none, and one to leave out | write why, in half a sentence each | when does the salt come? | how long, and how will you know? | an idea: {hint} | give it a name",
+   "watch": [
+    {
+     "see": "If everything on your list gives taste and nothing gives body",
+     "means": "That is fine for a light soup.",
+     "next": "Say how it should feel on the tongue, then decide."
+    },
+    {
+     "see": "If salt stands at the top",
+     "means": "It will be too strong when water has boiled off.",
+     "next": "Move it to the last line."
+    },
+    {
+     "see": "If you used what others throw away",
+     "means": "That is how stock was invented.",
+     "next": "Name one more: stems, tops, shells."
+    },
+    {
+     "see": "If shellfish or another common allergen is in it",
+     "means": "A guest could be allergic.",
+     "next": "Write contains and the name on the box."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "making stock": "a big hot pot: a grown-up does it",
+  "stock against broth": "sources contradict each other, so it is never scored",
+  "hours for each bone": "sources differ widely; only short and long are used",
+  "canning": "only said that it needs a pressure canner"
+ },
+ "lines": {
+  "part": "what does this mostly give to the pot?",
+  "part.b": "skin, feet, joints and plain gelatin give body, not much taste",
+  "part.f": "taste and smell move out of it into the water",
+  "part.t": "it makes the pot bitter, cloudy, too salty or unsafe",
+  "part.w1": "they are nearly all skin and joint, so they are full of collagen",
+  "part.w2": "the skin also colors the liquid golden brown",
+  "part.w3": "kombu gives a savory taste to Japanese dashi",
+  "part.w4": "water boils away and salt stays, so the pot gets too salty",
+  "part.w5": "liver can turn a stock bitter",
+  "part.w6": "it takes over the smell of the pot",
+  "part.w7": "soft food with mold is thrown away",
+  "part.w8": "it curdles and burns during long cooking",
+  "part.w9": "green potatoes are thrown away",
+  "part.w10": "too many warm hours: heat does not undo that",
+  "pot.i1": "where are the other three?",
+  "pot.i1.why": "water leaves, taste and salt stay",
+  "pot.i2": "what is missing?",
+  "pot.i2.why": "jelly comes from collagen; for taste the pot needs vegetables, meat, time or less water",
+  "pot.i3": "what would change that?",
+  "pot.i3.why": "those parts are rich in collagen",
+  "pot.i4": "what will it look like?",
+  "pot.i4.why": "hard boiling breaks fat and bits into tiny drops; some cooks want that, as in ramen broth",
+  "pot.i5": "what tells them apart?",
+  "pot.i5.why": "cooks and shops use the names differently",
+  "pot.i6": "how much salt is left?",
+  "pot.i6.why": "the same salt now sits in two cups, so it tastes twice as salty",
+  "pot.i7": "what does the cook do?",
+  "pot.i7.why": "what is salty now will be three times as salty",
+  "pot.i8": "what now?",
+  "pot.i8.why": "two and a half hours in the warm; some germ poisons survive boiling",
+  "pot.i9": "what is the trouble?",
+  "pot.i9.why": "flat boxes about 2 inches deep cool much faster",
+  "pot.i10": "what is that for?",
+  "pot.i10.why": "cold from outside and stirring from inside save hours",
+  "pot.i11": "what is a safe last day?",
+  "pot.i11.why": "soup and stock keep 3 to 4 days in the cold",
+  "pot.i12": "how does it last?",
+  "pot.i12.why": "frozen at 0°F (-18°C) it stays safe; for taste about 3 months are a good plan",
+  "pot.i13": "what can the cook do with it?",
+  "pot.i13.why": "cold fat is hard and easy to lift; how much stays is a matter of taste",
+  "pot.i14": "why?",
+  "pot.i14.why": "collagen is found in animals; some seaweed can thicken in another way",
+  "pot.i15": "why the difference?",
+  "pot.i15.why": "small, thin bones are done soon; too long can make fish stock harsh",
+  "pot.i16": "what is that?",
+  "pot.i16.why": "it is food; a claim about healing needs a study, and the box shows none",
+  "pot.i17": "why is that clever cooking?",
+  "pot.i17.why": "taste and body come out of parts that nobody buys; they are kept cold like all raw meat",
+  "pot.i18": "what follows?",
+  "pot.i18.why": "thin flakes and seaweed give up their taste at once",
+  "pot.i19": "why wait?",
+  "pot.i19.why": "only the finished pot shows how much is needed",
+  "pot.i20": "what might wake it up?",
+  "pot.i20.why": "sour makes other tastes clearer",
+  "pot.i21": "why not?",
+  "pot.i21.why": "without it the poison of botulism can form; the freezer is the simple way",
+  "pot.i22": "what may happen?",
+  "pot.i22.why": "water takes more room as ice; leave space on top",
+  "pot.i23": "is that worth a pot?",
+  "pot.i23.why": "many soups in the world start just like this",
+  "pot.i24": "how many boxes are that?",
+  "pot.i24.why": "6 ÷ ½ = 12",
+  "part.wx1": "slimy food is spoiled and is thrown away",
+  "pot.i25": "How salty is a spoonful now?",
+  "pot.i25.why": "9 ÷ 3 = 3. All the salt now sits in a third of the water.",
+  "pot.i26": "Where did their taste go?",
+  "pot.i26.why": "That is what a stock is for. The parts have given what they had.",
+  "pot.i27": "When must the boxes be in the cold?",
+  "pot.i27.why": "The clock starts when the heat goes off. It is 2 hours, or 1 hour if it is hotter than 90°F.",
+  "pot.i28": "What does the cook do?",
+  "pot.i28.why": "Bonito is a fish. Heat and a sieve do not remove an allergen.",
+  "pot.i29": "What happens when it is warmed?",
+  "pot.i29.why": "Gelatin melts in the warm and sets in the cold. Jelly is a sign of body.",
+  "pot.i30": "How many boxes are bought?",
+  "pot.i30.why": "10 × 1½ = 15 cups, and 15 ÷ 4 = 3¾, so 4 boxes."
+ },
+ "sources": [
+  "https://www.fda.gov/media/74435/download (storage chart, read)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://extension.psu.edu/preparing-and-preserving-your-own-chicken-or-turkey-stock",
+  "https://www.cdc.gov/botulism/prevention/home-canned-foods.html (summary only)",
+  "liver turns stock bitter, times for fish and dashi: cooking books, from memory"
+ ]
+}

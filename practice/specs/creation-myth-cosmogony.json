@@ -1,0 +1,925 @@
+{
+ "topic": "creation-myth-cosmogony",
+ "learner": "self",
+ "jobs": {
+  "how-does-it-come": "recognize four ways",
+  "all-some-or-none": "test a sentence on four accounts",
+  "begin-a-world": "produce; write a beginning in one way",
+  "fair-words": "write about a faith so that its people can agree"
+ },
+ "understand": {
+  "what": "a creation account tells how the world, living things or people came to be; the school word is cosmogony",
+  "ways": "in many of them the world comes by a word, from a body, from an egg or by birth; one account can have several of these, and there are other ways",
+  "faith": "Genesis is holy to Jews and Christians, the Qur’an to Muslims, the Vedas to Hindus; many Native nations have accounts of their own that belong to them; none of them is “just a story” to its people",
+  "four": "compared here: Genesis 1; the Babylonian Enuma Elish; the Greek Theogony of Hesiod; the Norse account in Snorri’s Edda",
+  "science": "science asks how things happened and tests the answers; what a creation account means to its people is another question, and believers themselves see the relation in different ways"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells in which way something comes to be in a creation account"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "checks a sentence against four creation accounts"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes the beginning of a made-up world in one way and keeps to it"
+  },
+  "revise": {
+   "claim": "explain",
+   "does": "rewrites a sentence about a faith so that its people would accept it"
+  }
+ },
+ "errors": {
+  "picks-way-w": {
+   "looks": "thinks it is by a word",
+   "suggests": "look for speaking, calling or thinking",
+   "next": "ask: is anything used up?"
+  },
+  "picks-way-b": {
+   "looks": "thinks it is from a body",
+   "suggests": "look for skull, bone, breath, eye",
+   "next": "ask whose body it was"
+  },
+  "picks-way-e": {
+   "looks": "thinks it is from an egg",
+   "suggests": "look for shell, yolk or hatching",
+   "next": "ask what was inside"
+  },
+  "picks-way-g": {
+   "looks": "thinks it is by birth",
+   "suggests": "look for mother, father, daughter, son",
+   "next": "ask who are the parents"
+  },
+  "picks-count-a": {
+   "looks": "thinks it is true of all four",
+   "suggests": "go through them one by one",
+   "next": "find the one without it"
+  },
+  "picks-count-s": {
+   "looks": "thinks it is true of some",
+   "suggests": "name one that has it and one that has not",
+   "next": "if you cannot, it is all or none"
+  },
+  "picks-count-n": {
+   "looks": "thinks it is true of none",
+   "suggests": "look at the table again, row by row",
+   "next": "perhaps one of them has it after all"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-come",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "w": "by a word or a thought",
+     "b": "from a body",
+     "e": "from an egg",
+     "g": "by birth"
+    },
+    "items": [
+     {
+      "t": "Genesis 1: “Let there be light,” and there was light.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The Qur’an says of God: when He wills a thing, He says to it “Be,” and it is.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Egypt, the stone of King Shabaka: the god Ptah thinks it in his heart and names it with his tongue.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The Gospel of John opens: “In the beginning was the Word.”",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Made up: the first one named the river, and at the name it began to flow.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Made up: she thought of blue for so long that it stood above her.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Made up: nobody dared to say “mountain”. Then one did, and they had to walk round it.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Made up: he counted, and with every number there was one star more.",
+      "g": "w",
+      "e": {
+       "b": "picks-way-b",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Norse: the gods make the sky of the giant Ymir’s skull.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Babylon: Marduk splits Tiamat, and one half becomes the sky.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "China: Pangu dies, and his breath becomes wind and clouds.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A hymn of the Rigveda, holy to Hindus: from the eye of Purusha comes the sun.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Norse: his bones become mountains, his hair the trees.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "China: his left eye becomes the sun, his right eye the moon.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Made up: where the old turtle lay down for the last time there are hills now.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Made up: the giantess wept until she was only river.",
+      "g": "b",
+      "e": {
+       "w": "picks-way-w",
+       "e": "picks-way-e",
+       "g": "picks-way-g"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Finland, “Kalevala”: a duck’s eggs break; the lower half becomes the earth.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "China: for 18,000 years Pangu sleeps in something like a hen’s egg.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "India: in old texts that are holy to Hindus a golden germ, or egg, floats at the beginning.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Finland, “Kalevala”: the yolk becomes the sun and the white becomes the moon.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Greece, among the followers of Orpheus: a shining god hatches at the beginning.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Made up: Night sat for a long time, and then it knocked from inside.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Made up: the crack ran once around; above it was the sky and below it the sea.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Made up: nobody knows who laid it. It was warm, and it was everything.",
+      "g": "e",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "g": "picks-way-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Greece, Hesiod: Night is the mother of Day.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Greece, Hesiod: Earth bears the starry sky, as large as herself.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Babylon: fresh water and salt water mix, and the first gods come from them.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Egypt, Heliopolis: Air and Moisture have two children, Earth and Sky.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Norse: Bor and Bestla have three sons, and one of them is Odin.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Made up: Wind and Dust married. Their eldest is the desert.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Made up: the sea had twelve daughters, and each took a coast.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Made up: Silence was expecting. It was a girl, and they called her Rain.",
+      "g": "g",
+      "e": {
+       "w": "picks-way-w",
+       "b": "picks-way-b",
+       "e": "picks-way-e"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-some-or-none",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "groups": {
+     "a": "for all four",
+     "s": "for some of them",
+     "n": "for none of them"
+    },
+    "items": [
+     {
+      "t": "The sky has a beginning in it.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "There is at least one divine being in it.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The sea is spoken of.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It is told step by step, one thing after another.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The stars get their place or their beginning.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "It begins before there are any people.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "We can read it today, because somebody wrote it down.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Night or day is mentioned.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "At its start the world is not yet as we know it.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The moon comes into it.",
+      "g": "a",
+      "e": {
+       "s": "picks-count-s",
+       "n": "picks-count-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "One God alone makes everything.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Parts of the world are made from a body.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "It is spread over days, and on the seventh there is rest.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Earth is a mother who bears the sky.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "People are made in the image of God.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Ice melts, and a cow licks salty blocks.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The making of the first people is told.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "At the beginning two waters mix.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“And God saw that it was good” is said again and again.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "There is fighting before the world has its order.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The first two people are made from trees.",
+      "g": "s",
+      "e": {
+       "a": "picks-count-a",
+       "n": "picks-count-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The world hatches from an egg.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "People make the gods.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The world has always been just as it is today.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A fish pulls the earth out of the sea.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The sun is the very first thing of all.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The world comes from a song of birds.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It is told that there are many people before there is any land.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The world is made by mistake by somebody who is asleep.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The sea is dug by people with shovels.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Everything is finished in one single moment.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "When everything is finished, the world has no sky.",
+      "g": "n",
+      "e": {
+       "a": "picks-count-a",
+       "s": "picks-count-s"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "begin-a-world",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "by a word: something is said, and it is there",
+      "f": "there must be a word that is not said",
+      "q": "who hears the first word?"
+     },
+     {
+      "w": "from an egg: something hatches",
+      "f": "the shell is still to be seen somewhere",
+      "q": "what was before the egg, and do you want to say it?"
+     },
+     {
+      "w": "by birth: the parts of the world are a family",
+      "f": "two of them do not speak to one another",
+      "q": "what does this quarrel explain?"
+     },
+     {
+      "w": "by hand: somebody shapes it, and it does not work the first time",
+      "f": "one spoiled try is still used today",
+      "q": "does the one who made it know that it is good?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the way: {w}",
+   "ask": "write 100 to 130 words about the beginning of a world that you invent | keep this in mind: {f} | use no gods or figures from a real religion | the last sentence says what is there now | answer under it: {q} | write what kind of world this is: orderly, risky, a family, a work?",
+   "watch": [
+    {
+     "see": "it sounds like Genesis or like a film",
+     "means": "these are strong patterns",
+     "next": "change who acts, or let nobody act"
+    },
+    {
+     "see": "everything is there at once",
+     "means": "then there is no story",
+     "next": "let one thing be missing and come last"
+    },
+    {
+     "see": "you ask what was before",
+     "means": "many old accounts leave that open as well",
+     "next": "leave it open in a beautiful sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fair-words",
+   "can": "revise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Genesis is just a myth of the Jews.”",
+      "h": "for Jews and Christians it is holy scripture; “just” judges it",
+      "m": "say who tells it, where it stands and what it says"
+     },
+     {
+      "s": "“The Hindus used to believe that the world came from an egg.”",
+      "h": "Hindus live today; there are several accounts in their holy texts; and a hymn of the Rigveda asks whether anybody knows it at all",
+      "m": "present tense; “one of several”"
+     },
+     {
+      "s": "“The Indians have funny stories about how the earth began.”",
+      "h": "there are hundreds of Native nations, each with its own name; many accounts are holy, and some are not meant for outsiders",
+      "m": "name the nation, or say nothing"
+     },
+     {
+      "s": "“Science has shown that creation stories are stupid.”",
+      "h": "science tests how things happened; it does not measure what a story means to people",
+      "m": "two questions, two sentences"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence from a school essay: {s}",
+   "ask": "underline the word that hurts or is wrong | think about: {h} | rewrite it with this help: {m} | read it as if somebody of this faith sat beside you | write which rule you have used, so that it helps with the next sentence",
+   "watch": [
+    {
+     "see": "your sentence says nothing any more",
+     "means": "respect does not mean being vague",
+     "next": "put back who, where and what"
+    },
+    {
+     "see": "you wrote “they believe, but in truth”",
+     "means": "this judges as well",
+     "next": "stop after what they say"
+    },
+    {
+     "see": "you do not know the right name",
+     "means": "then look it up on the pages of the people themselves",
+     "next": "until then write less"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "creation accounts of Native nations": "many are told only by certain people or at certain times; named, not told, not scored",
+  "Kronos and the cutting of the sky": "violence; not needed",
+  "whether a creation account is true": "a question of faith; not scored",
+  "creation in the Eddas in detail": "norse-eddas-cosmology-creation"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/348 (Hesiod)",
+  "https://www.gutenberg.org/ebooks/14726 (Eddas)",
+  "https://www.gutenberg.org/ebooks/5186 (Kalevala)",
+  "https://en.wikipedia.org/wiki/Pangu",
+  "https://en.wikipedia.org/wiki/Hiranyagarbha",
+  "https://en.wikipedia.org/wiki/Memphite_Theology",
+  "from memory: Genesis 1; Enuma Elish; Rigveda 10.90 and 10.129"
+ ],
+ "lines": {
+  "way": "how does something come to be here?",
+  "way.w": "it is said or thought, and it is there",
+  "way.b": "a being’s body becomes parts of the world",
+  "way.e": "something hatches or a shell breaks",
+  "way.g": "Somebody has children, and gods or parts of the world come to be.",
+  "way.w1": "God speaks, and it is there",
+  "way.w2": "one word is enough",
+  "way.w3": "thought and name bring it about",
+  "way.w4": "the word stands at the beginning",
+  "way.w5": "the name makes the river",
+  "way.w6": "a thought becomes the sky",
+  "way.w7": "the spoken word is suddenly there",
+  "way.w8": "counting aloud brings the stars",
+  "way.w9": "the skull becomes the sky",
+  "way.w10": "her body is divided",
+  "way.w11": "his breath goes on as wind",
+  "way.w12": "the sun comes from the eye of a cosmic being",
+  "way.w13": "the parts of the giant are used",
+  "way.w14": "the eyes stand in the sky now",
+  "way.w15": "the turtle has become land",
+  "way.w16": "she herself becomes the water",
+  "way.w17": "the shell becomes land",
+  "way.w18": "the world is inside with him",
+  "way.w19": "all lies closed in it",
+  "way.w20": "the parts of the egg are placed",
+  "way.w21": "he breaks out of a shell",
+  "way.w22": "something wants to hatch",
+  "way.w23": "the shell opens in two halves",
+  "way.w24": "all lies closed and warm",
+  "way.w25": "day is born of night",
+  "way.w26": "the sky is her son",
+  "way.w27": "the two waters are the parents",
+  "way.w28": "earth and sky are brother and sister",
+  "way.w29": "Odin has a father and a mother",
+  "way.w30": "the desert is their son",
+  "way.w31": "the coasts are a family",
+  "way.w32": "rain is a daughter",
+  "count": "four accounts: Genesis 1, Enuma Elish, Hesiod’s Theogony, the Norse account. For how many is this true?",
+  "count.a": "each of the four has it",
+  "count.s": "one, two or three have it",
+  "count.n": "it is in none of the four",
+  "count.w1": "spoken, split, born, made of a skull",
+  "count.w2": "God, Marduk, Gaia, Odin and others",
+  "count.w3": "seas, Tiamat, Pontus, Ymir’s blood",
+  "count.w4": "each has an order of events",
+  "count.w5": "made, set up, born, thrown up as sparks",
+  "count.w6": "people come late or are not told of",
+  "count.w7": "scroll, clay tablet and book",
+  "count.w8": "each speaks of darkness and light",
+  "count.w9": "no land, mixed water, a gap, ice and fire",
+  "count.w10": "the lesser light, Marduk’s moon, Selene, Mani",
+  "count.w11": "only in Genesis 1",
+  "count.w12": "Babylon and the North have it, the other two do not",
+  "count.w13": "the seven days belong to Genesis 1",
+  "count.w14": "only in Hesiod",
+  "count.w15": "Genesis 1 says so, the other three do not",
+  "count.w16": "only in the Norse account",
+  "count.w17": "three have it; the Theogony tells only of the first woman",
+  "count.w18": "only in Enuma Elish",
+  "count.w19": "this line comes back again and again in Genesis 1 alone",
+  "count.w20": "in three of them; not in Genesis 1",
+  "count.w21": "the North tells of Ask and Embla, the others of nothing similar",
+  "count.w22": "that is told in China and Finland, for example",
+  "count.w23": "nowhere among the four",
+  "count.w24": "each of them tells of a beginning",
+  "count.w25": "none of the four has a fish like that",
+  "count.w26": "light, waters, a gap or ice come before it",
+  "count.w27": "no bird sings here",
+  "count.w28": "land comes first in each",
+  "count.w29": "nobody makes it asleep",
+  "count.w30": "people do not make the sea",
+  "count.w31": "all four tell of several steps",
+  "count.w32": "at the end each of them has one"
+ }
+}

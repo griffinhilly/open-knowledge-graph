@@ -23,61 +23,85 @@ status: validated
 # Moral Authority and Justification
 
 ## Core Idea
-Morality makes claims on us—we ought to act in certain ways. But why should we accept those claims? What gives morality authority? Answers range from divine command and natural law to social contract and the inherent value of conscious beings. Justifying morality's authority is distinct from determining its content.
+You know what is right, and it costs you something. Why are you bound to do it? This is the question of moral authority: what gives a moral demand its force. People have answered with God’s will, an agreement, human nature, or reason itself. Some join two of these, and others doubt that there is such an authority. It is a different question from what is right, who punishes, or what moves you.
 
 ## How It's Best Learned
-Ask yourself: why should you be moral when it costs you? If you answer 'because it's right,' reflect on what makes something right. Different answers point to different sources of moral authority.
+You can do this alone or with any partner.
+
+1. Take a duty that you are sure of, such as giving back a found wallet.
+2. Imagine that nobody would ever know, so that fear and praise fall away.
+3. Ask: what still binds the finder?
+4. Let four voices answer: God’s will, an agreement, human nature and reason.
+5. Ask of each: what if somebody does not believe in this source?
+6. Look for two answers that could stand together.
+
+If you are stuck, check that you are not answering another question: what is right, what is the penalty, or what makes people do it.
 
 ## Common Misconceptions
-- Confusing morality's authority with its enforcement (something can be authoritatively binding without being enforceable). - Assuming one source of justification must underlie all morality (different moral claims may ground in different sources). - Thinking moral authority requires external enforcement or reward (moral obligations can bind intrinsically).
+- “Without a penalty there is no duty.” A penalty enforces a rule. It does not show why something is right.
+- “If it binds me, I must feel like doing it.” Being bound and being moved are two things.
+- “It is either religion or nothing.” There are other answers, and there are people who join faith and reason.
+- “Plato’s question proves believers wrong.” It asks them something, and they have several answers.
+- “All moral demands must have the same source.” That is one view among others.
 
 ## Questions
 
 ```yaml
-- question: "The Euthyphro dilemma asks: is something good because God commands it, or does God command it because it is already good? Why does this pose a problem for divine command theory?"
+- question: "Plato raised a question that later readers put like this: is it good because God wills it, or does God will it because it is good? What is it about?"
   type: multiple-choice
   options:
-    - "It proves that God does not exist and therefore cannot ground moral authority"
-    - "If good = whatever God commands, morality becomes arbitrary (God could have made cruelty obligatory); if God commands what is already good, then goodness is independent of His commands — either way, divine command theory fails to explain the source of moral authority"
-    - "It shows that natural law theory is the only coherent alternative"
-    - "It proves that moral authority can only come from social contracts, not divine sources"
-  answer: 1
-  explanation: "The dilemma's force is that it forecloses both options for the divine command theorist. Horn one (good = commanded) makes morality arbitrary — God's commands would be the explanation for goodness, but then God could have commanded anything and that would be 'good.' Horn two (commanded = already good) admits that goodness exists independently of God's will, which means divine commands are tracking a moral reality they didn't create — undermining the claim that God's will is the source of moral authority."
+    - "what the good rests on"
+    - "whether there are any gods"
+    - "what the gods forbid"
+    - "who obeys the gods"
+  answer: 0
+  explanation: "The question is about the ground of goodness. It leaves open whether there are gods. Believers have several answers, for example that God himself is good."
 
-- question: "A person asks: 'I know cheating is wrong, but why am I genuinely obligated not to do it if I can get away with it without punishment?' This question is primarily about:"
+- question: "“I know that cheating is wrong. But why am I bound, if nobody will ever know?” What does the speaker ask about?"
   type: multiple-choice
   options:
-    - "The definition of the word 'wrong' in moral language"
-    - "The content of morality — specifically which actions are prohibited"
-    - "The source and authority of moral obligations — what makes them binding even when unenforced"
-    - "Whether different ethical frameworks agree on the wrongness of cheating"
-  answer: 2
-  explanation: "This question separates content (what we ought to do) from authority (why we are genuinely bound to do it). The person already grants that cheating is 'wrong' — they're asking why that wrongness creates a real obligation on them in the absence of external enforcement. This is the question of moral authority, and answering it requires choosing among sources: rational requirements, social agreements, inherent value of persons, divine command, and so on."
+    - "the right thing to do"
+    - "the penalty for cheating"
+    - "the way to stop wanting it"
+    - "the ground of the duty"
+  answer: 3
+  explanation: "The speaker already knows what is right, and nobody will punish. The question is what gives the demand its force."
 
-- question: "A moral obligation is only genuinely binding if there is an external authority or threat of punishment that enforces it."
+- question: "To ask who punishes a wrong is the same as to ask why it is wrong."
   type: true-false
   answer: false
-  explanation: "This confuses moral authority with legal or social enforcement. Many moral obligations (e.g., keeping a promise to someone who cannot punish you for breaking it) are considered binding even without enforcement. The whole point of investigating moral authority is to ask whether obligations can bind intrinsically — through the nature of reason, personhood, or the moral facts themselves — rather than requiring an external enforcer."
+  explanation: "A penalty can be missing or unfair. The ground of a duty is another question."
 
-- question: "Determining the source of moral authority (why moral claims bind us at all) is a separate question from determining the content of morality (which specific actions are right or wrong)."
+- question: "Two people can agree on what is right and disagree about why it binds them."
   type: true-false
   answer: true
-  explanation: "These are genuinely distinct questions. You could agree with a consequentialist about what actions maximize welfare while disagreeing entirely about why welfare considerations create binding obligations. Conversely, a divine command theorist and a Kantian might agree on many specific moral rules (don't lie, don't murder) while offering completely different accounts of what makes those rules authoritative. Keeping the questions separate prevents confusing 'what should I do?' with 'why should I do anything at all?'"
+  explanation: "One gives the wallet back because God asks for it. The other would want the same rule for all."
 
-- question: "Explain the Euthyphro dilemma and why it poses a problem for divine command theory as a justification for moral authority."
+- question: "Name two sources to which people trace the force of morality, and one question that each has to answer."
   type: short-answer
-  answer: "The Euthyphro dilemma asks: is something morally good because God commands it, or does God command it because it is morally good? If the former, morality is arbitrary — God could have commanded cruelty and it would be 'good,' which seems wrong. If the latter, then goodness is independent of God's will; moral facts exist that God is tracking, and those facts, not God's commands, are the ultimate source of moral authority. Either way, divine command theory fails to provide a non-circular grounding for moral obligations."
-  explanation: "The dilemma is a fork in the road with no good exit for the divine command theorist. It shows that simply appealing to God's will doesn't settle where goodness comes from — it either makes goodness arbitrary (which undermines it) or presupposes a moral standard God didn't create (which makes His commands derivative, not foundational). This is why many religious ethicists have moved toward natural law theory or other frameworks that don't reduce moral goodness entirely to divine will."
+  answer: "For example, God’s will: is it good because God wills it? An agreement: what about those who never agreed? Human nature: do all people need the same? Reason: why should clear thinking make me kind?"
+  explanation: "Every answer has its strengths and its hard question."
 ```
 
 ## Explainer
 
-From your study of normativity and moral language, you know that moral claims are normative — they do not merely describe how people behave but prescribe how they *ought* to behave. This raises an immediate and deep question: what makes that "ought" binding? When someone says "you ought not lie," they are doing more than expressing a preference or predicting your behavior — they are claiming a kind of authority over your action. This topic asks: where does that authority come from, and can it be justified?
+There is an empty road, and on it a wallet with an address. Nobody saw you. You know what is right: send it back. But a question will not leave you. Why am I bound to, if nobody will ever know?
 
-The oldest answer is **divine command theory**: moral obligations are authoritative because they originate from God's commands. This view has the advantage of grounding morality in something maximally authoritative — God's will. But it faces a problem posed by Plato in the *Euthyphro*: is something morally good because God commands it, or does God command it because it is morally good? If the former, morality seems arbitrary (God could have commanded cruelty and that would have made cruelty good). If the latter, then moral goodness is independent of God's commands, and the divine command theory doesn't actually explain the source of moral authority — it just relocates it. **Natural law theory** is a related view that grounds morality in the rational order of nature: what is morally required is what accords with the natural ends of human beings. This attempts to make moral authority objective without making it arbitrary.
+This is the question of **moral authority**, what gives a moral demand its force. It is not the question of what is right, because you know that. It is not who punishes, because nobody will. And it is not what gets you to do it, since perhaps nothing does yet.
 
-**Social contract theories** offer a secular alternative. On this view, moral authority derives from agreement — either an actual agreement among people (Hobbes, Locke) or a hypothetical agreement that rational agents would reach under fair conditions (Rawls). The appeal is that this grounds moral authority in reasons agents can themselves endorse: you are bound by moral rules you would have agreed to if you were reasoning well. The limitation is explaining why hypothetical agreements bind us: if I didn't actually agree, why does what I would have agreed to create real obligations for me? **Kantian constructivism** responds by grounding authority in the requirements of practical reason itself — the **categorical imperative** derives moral authority from what any fully rational agent must will. Authority on this view is not external (God, society) but internal: it is what you commit yourself to in virtue of being a rational agent at all.
+Here is the same wallet with four answers.
 
-**Expressivism** and **error theory** offer more skeptical perspectives. Expressivists (like Blackburn and Gibbard) argue that moral claims do not state facts at all — they express attitudes or make prescriptions. On this view, moral authority is not a matter of discovering binding obligations but of the social and emotional pressures that make moral norms stick. Error theorists (like Mackie) go further: moral claims purport to describe objective facts, but no such facts exist, so all moral claims are technically false. These views do not necessarily lead to nihilism — expressivists argue that moral practice can be fully justified even without objective moral facts — but they do require reconceiving what "moral authority" means. The question for any account is ultimately the same: when morality makes a claim on you, what gives that claim the power to demand your compliance even when compliance is costly?
+1. **God’s will.** “The One who made us asks for honesty, and nothing is hidden from God.” The school name for this is **divine command**.
+2. **An agreement.** “All of us would sign the rule that found things go back.” This is the idea of a **social contract**. Hobbes, Locke and Rousseau worked it out.
+3. **Human nature.** “People can only live well where they trust one another.” This is close to what is called **natural law**.
+4. **Reason.** “I would want my own wallet back. I cannot make an exception only for myself.” This is Kant’s road.
+
+The answers can be joined. Some believers hold that God made human nature, and that reason can learn from it what is good.
+
+Each answer has a hard question. Plato asked one of the first. In later words: is it good because God wills it, or does God will it because it is good? Many believers reply that God himself is good, so the two cannot come apart.
+
+For an agreement: what about somebody who never agreed? For human nature: do all people really need the same? For reason: why should clear thinking make me care?
+
+Some doubt the whole search. There are only feelings and customs, they say. They too usually send the wallet back.
 
 

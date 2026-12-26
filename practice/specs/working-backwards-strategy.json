@@ -1,0 +1,554 @@
+{
+ "topic": "working-backwards-strategy",
+ "learner": "self",
+ "understand": {
+  "end": "start at the known end and ask what came just before",
+  "undo": "each step is undone by its opposite: + by −, × by ÷",
+  "order": "the last step is undone first",
+  "check": "go forward once with your answer: it must lead to the known end",
+  "when": "it fits when the end is known and each step can be undone; otherwise choose another way"
+ },
+ "can": {
+  "undo": {
+   "claim": "produce",
+   "does": "undoes the steps of an equation in the right order"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "goes backward through stories with money, time, shares and moves, tells when it fits, finds slips"
+  },
+  "invent": {
+   "claim": "explain",
+   "does": "makes a number puzzle, solves another one and explains the order of undoing"
+  }
+ },
+ "errors": {
+  "undoes-in-the-same-order": {
+   "looks": "undoes the first step first",
+   "suggests": "like taking off your socks before your shoes",
+   "next": "which step came last?"
+  },
+  "does-the-steps-again": {
+   "looks": "does the steps forward from the end",
+   "suggests": "the end is known, the start is asked",
+   "next": "what was the number before the last step?"
+  },
+  "undoes-one-step-only": {
+   "looks": "stops after one step back",
+   "suggests": "there is a step before it",
+   "next": "check forward from your answer"
+  },
+  "divides-one-part-only": {
+   "looks": "divides the end, but not the number that was added or taken away",
+   "suggests": "whoever divides first must divide every part",
+   "next": "undo the last step first, then divide"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part only",
+   "suggests": "every part must be multiplied, not just the first",
+   "next": "undo the last step first"
+  },
+  "takes-the-part-of-the-wrong-whole": {
+   "looks": "takes the half of what was left for the half of the start",
+   "suggests": "half of what?",
+   "next": "how much was there just before this step?"
+  },
+  "uses-it-where-it-does-not-fit": {
+   "looks": "works backward where the end is not known, or a step cannot be undone",
+   "suggests": "the plan needs one known end",
+   "next": "do you know exactly where it ends?"
+  },
+  "adds-where-it-should-subtract": {
+   "looks": "goes on in time or number, not back",
+   "suggests": "back in time means subtract",
+   "next": "is the start before or after?"
+  },
+  "counts-the-last-slip-too": {
+   "looks": "lets the frog slip after it is out",
+   "suggests": "at the top it is done",
+   "next": "draw the last day"
+  },
+  "leaves-out-the-slips": {
+   "looks": "counts the climbs only",
+   "suggests": "two nights lie between",
+   "next": "write day and night one after the other"
+  },
+  "takes-half-the-time": {
+   "looks": "halves the time together with the number",
+   "suggests": "one week back is one halving",
+   "next": "what was there one week before?"
+  },
+  "undoes-with-the-wrong-step": {
+   "looks": "takes half for the undoing of a square",
+   "suggests": "squaring is a number times itself",
+   "next": "which number times itself gives it?"
+  },
+  "misses-that-both-change": {
+   "looks": "leaves the other one as it was",
+   "suggests": "what one gives, the other gets",
+   "next": "write both numbers for before and after"
+  },
+  "finds-one-side-only": {
+   "looks": "finds one answer where there are more",
+   "suggests": "may have stopped at the first one",
+   "next": "try the other direction, or the other sign"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the story that was not asked for",
+   "suggests": "may have stopped reading at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "undoes-one-step-the-wrong-way": {
+   "looks": "one step is not turned into its opposite",
+   "suggests": "a plus is undone by a minus",
+   "next": "what undoes a plus?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "does not try the answer out",
+   "suggests": "one try would show it",
+   "next": "play it through"
+  }
+ },
+ "tasks": [
+  {
+   "id": "undo-the-steps",
+   "can": "undo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two",
+     "twoOver",
+     "paren"
+    ],
+    "neg": 0
+   }
+  },
+  {
+   "id": "stories-from-the-end",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A number is doubled, then 5 is added. The result is 17.",
+      "a": "6",
+      "no": {
+       "39": "does-the-steps-again",
+       "3.5": "undoes-in-the-same-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A number is multiplied by 3, then 4 is taken away. The result is 20.",
+      "a": "8",
+      "no": {
+       "24": "undoes-one-step-only",
+       "56": "does-the-steps-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "7 is added to a number, then the sum is doubled. The result is 30.",
+      "a": "8",
+      "no": {
+       "11.5": "undoes-in-the-same-order",
+       "15": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A number is divided by 4, then 3 is added. The result is 10.",
+      "a": "28",
+      "no": {
+       "37": "undoes-in-the-same-order",
+       "7": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three steps: add 2, multiply by 5, take away 10.",
+      "a": "the last step: add 10",
+      "no": {
+       "the first step: take away 2": "undoes-in-the-same-order",
+       "the last step: take away 10 again": "does-the-steps-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Forward: divide by 2, then add 7.",
+      "a": "subtract 7, then multiply by 2",
+      "no": {
+       "multiply by 2, then subtract 7": "undoes-in-the-same-order",
+       "add 7, then divide by 2": "does-the-steps-again"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You must be at school at 8:00. The way takes 25 minutes, breakfast 15, dressing 10.",
+      "a": "at 7:10",
+      "no": {
+       "at 8:50": "adds-where-it-should-subtract",
+       "at 7:35": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A film ends at 9:20 in the evening. It lasts 1 hour 45 minutes.",
+      "a": "at 7:35",
+      "no": {
+       "at 11:05": "adds-where-it-should-subtract",
+       "at 8:35": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Dough rises 90 minutes, bakes 40 minutes and cools 20 minutes. You want to eat at 6:00.",
+      "a": "at 3:30",
+      "no": {
+       "at 5:00": "undoes-one-step-only",
+       "at 8:30": "adds-where-it-should-subtract"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ina spends half of her money on a book. Then she buys a pen for 3 dollars and has 5 dollars left.",
+      "a": "16 dollars",
+      "no": {
+       "13 dollars": "takes-the-part-of-the-wrong-whole",
+       "8 dollars": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Omar gives away half of his cards, and then half of the rest. 6 cards are left.",
+      "a": "24",
+      "no": {
+       "12": "undoes-one-step-only",
+       "18": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A frog in a well climbs 3 feet each day and slips back 1 foot each night. After the third day's climb it is at the top.",
+      "a": "7 feet",
+      "no": {
+       "6 feet": "counts-the-last-slip-too",
+       "9 feet": "leaves-out-the-slips"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "After losing 12 points and then winning 30, Rae has 45 points.",
+      "a": "27",
+      "no": {
+       "63": "does-the-steps-again",
+       "15": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A bus: at the first stop 6 get on, at the second 4 get off. Now there are 19 people.",
+      "a": "17",
+      "no": {
+       "21": "does-the-steps-again",
+       "23": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You walk 3 blocks north, 2 east and 1 south.",
+      "a": "1 north, 2 west, 3 south",
+      "no": {
+       "3 south, 1 north, 2 east": "does-the-steps-again",
+       "1 south, 2 east, 3 north": "does-the-steps-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A plant doubles its leaves every week. After 6 weeks it has 64 leaves.",
+      "a": "after 5 weeks",
+      "no": {
+       "after 3 weeks": "takes-half-the-time",
+       "after 2 weeks": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A plant doubles its leaves every week. After 6 weeks it has 64 leaves.",
+      "a": "1",
+      "no": {
+       "32": "undoes-one-step-only",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a game you may take 1 or 2 stones. Whoever takes the last one wins. It is your turn.",
+      "a": "3",
+      "no": {
+       "2": "does-not-test-the-claim",
+       "1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The sum of three numbers is 50. The third is 20, the second is half of the third.",
+      "a": "20",
+      "no": {
+       "30": "undoes-one-step-only",
+       "10": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You want a mean of 8 over 4 quizzes. The first three are 7, 9 and 6.",
+      "a": "10",
+      "no": {
+       "8": "may-be-guessing",
+       "32": "undoes-one-step-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "After a price cut of 6 dollars and a fee of 2 dollars added, you pay 21 dollars.",
+      "a": "25 dollars",
+      "no": {
+       "17 dollars": "does-the-steps-again",
+       "29 dollars": "undoes-one-step-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: a number times 4, plus 8, gives 40\nLine 2: 40 ÷ 4 = 10\nLine 3: 10 − 8 = 2",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: start, minus 9, then half of it, gives 11\nLine 2: 11 × 2 = 22\nLine 3: 22 − 9 = 13",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A number is squared. The result is 49.",
+      "a": "7 or −7",
+      "no": {
+       "only 7": "finds-one-side-only",
+       "24.5": "undoes-with-the-wrong-step"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A number is multiplied by 0. The result is 0.",
+      "a": "Every number fits.",
+      "no": {
+       "The number was 0.": "uses-it-where-it-does-not-fit",
+       "No number fits.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "The end and all steps are known.",
+      "no": {
+       "The start and all steps are known.": "uses-it-where-it-does-not-fit",
+       "Neither the start nor the end is known.": "uses-it-where-it-does-not-fit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "How many squares are there on a sheet of 3 by 3 boxes, of any size?",
+      "a": "count in order: size 1, size 2, size 3",
+      "no": {
+       "start with the answer and undo it": "uses-it-where-it-does-not-fit",
+       "double the number of boxes": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You found 6 by going back.",
+      "a": "go forward once with 6",
+      "no": {
+       "go back once more from 6": "may-be-guessing",
+       "double it to be safe": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two friends share: Jo gives Ty as many shells as Ty has. Now both have 12.",
+      "a": "18",
+      "no": {
+       "24": "may-be-guessing",
+       "12": "misses-that-both-change"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two numbers were added. The result is 12.",
+      "a": "Many pairs fit.",
+      "no": {
+       "It was 6 and 6.": "uses-it-where-it-does-not-fit",
+       "It was 12 and 0.": "uses-it-where-it-does-not-fit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-a-number-puzzle",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "times 3, then plus 5",
+      "b": "minus 5, then divide by 3",
+      "w": "for the number 4 the end is 17; divided by 3 first it gives no whole number"
+     },
+     {
+      "s": "plus 4, then times 2",
+      "b": "divide by 2, then minus 4",
+      "w": "for the number 3 the end is 14; minus 4 first gives 10, and half of it is 5, not 3"
+     },
+     {
+      "s": "times 2, then minus 1, then times 3",
+      "b": "divide by 3, then plus 1, then divide by 2",
+      "w": "for the number 5 the end is 27; divided by 2 first it gives 13.5, and no way leads to 5"
+     },
+     {
+      "s": "plus 6, then divide by 2, then plus 1",
+      "b": "minus 1, then times 2, then minus 6",
+      "w": "for the number 8 the end is 8; minus 6 first gives 2, then 4, then 3, not 8"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "think of a number from 1 to 10 and keep it hidden; use these steps: {s}",
+   "ask": "write each step with its result on a sheet and fold it over | on the front write only the steps and the end | now forget the number: go back from the end, step by step ({b}) | does it come out? if not, compare with the folded part line by line | why must the last step be undone first? show it with this puzzle: what comes out in the wrong order? ({w}) | make a puzzle with a step that cannot be undone clearly; what goes wrong? | give your puzzle to somebody, or solve it yourself next week",
+   "watch": [
+    {
+     "see": "the steps are undone from the top down",
+     "means": "the order of reading was kept",
+     "next": "shoes and socks: what comes off first?"
+    },
+    {
+     "see": "“minus 5” is undone with “divide”",
+     "means": "each step has its own opposite",
+     "next": "say them in pairs: plus and minus, times and divide"
+    },
+    {
+     "see": "the puzzle with a step that cannot be undone still works",
+     "means": "try the steps times 0, or a square",
+     "next": "which other number gives the same end?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "“think of a number” in words with fresh numbers": "no form; the equations have them, the list has fixed ones"
+ },
+ "sources": [
+  "https://journals.helsinki.fi/lumat/article/view/1243 (summary only)"
+ ],
+ "lines": {
+  "back.i1": "Which number was it?",
+  "back.i1.why": "17 − 5 = 12, and 12 ÷ 2 = 6.",
+  "back.i2": "Which number was it?",
+  "back.i2.why": "20 + 4 = 24, and 24 ÷ 3 = 8.",
+  "back.i3": "Which number was it?",
+  "back.i3.why": "30 ÷ 2 = 15, and 15 − 7 = 8.",
+  "back.i4": "Which number was it?",
+  "back.i4.why": "10 − 3 = 7, and 7 × 4 = 28.",
+  "back.i5": "What do you undo first?",
+  "back.i5.why": "The last step forward is the first one back.",
+  "back.i6": "Which way leads back?",
+  "back.i6.why": "Opposite steps, in the opposite order. Try it with 10: 5, 12, 5, 10.",
+  "back.i7": "When must you get up at the latest?",
+  "back.i7.why": "25 + 15 + 10 = 50 minutes before 8:00.",
+  "back.i8": "When did it begin?",
+  "back.i8.why": "One hour back is 8:20, and 45 minutes back is 7:35.",
+  "back.i9": "When must the dough be ready to rise?",
+  "back.i9.why": "90 + 40 + 20 = 150 minutes before 6:00.",
+  "back.i10": "How much did she have at first?",
+  "back.i10.why": "Before the pen she had 8 dollars. That is the other half.",
+  "back.i11": "How many did he have?",
+  "back.i11.why": "Before the second step 12, before the first 24.",
+  "back.i12": "How deep is the well?",
+  "back.i12.why": "Three climbs and two slips: 9 − 2.",
+  "back.i13": "How many points were there at first?",
+  "back.i13.why": "45 − 30 = 15, and 15 + 12 = 27.",
+  "back.i14": "How many were there at first?",
+  "back.i14.why": "19 + 4 = 23, and 23 − 6 = 17.",
+  "back.i15": "Which way leads you back step by step?",
+  "back.i15.why": "The last step first, and each one in the opposite direction.",
+  "back.i16": "When did it have 32?",
+  "back.i16.why": "One week back means half as many.",
+  "back.i17": "How many did it have at the start?",
+  "back.i17.why": "64, 32, 16, 8, 4, 2, 1: six halvings.",
+  "back.i18": "How many stones should be left for the other one after your turn?",
+  "back.i18.why": "From 3 the other can only leave 2 or 1, and you take the rest.",
+  "back.i19": "What is the first?",
+  "back.i19.why": "50 − 20 = 30, and 30 − 10 = 20.",
+  "back.i20": "What must the fourth be?",
+  "back.i20.why": "The sum must be 4 × 8 = 32, and 32 − 22 = 10.",
+  "back.i21": "What was the price at first?",
+  "back.i21.why": "21 − 2 = 19, and 19 + 6 = 25.",
+  "back.i22": "Where is the first mistake?",
+  "back.i22.why": "Undo the last step first: 40 − 8 = 32, and 32 ÷ 4 = 8.",
+  "back.i23": "Where is the first mistake?",
+  "back.i23.why": "The opposite of “minus 9” is “plus 9”: 31.",
+  "back.i24": "What do you find when you go back?",
+  "back.i24.why": "Both squares are 49. Some steps have two ways back.",
+  "back.i25": "What do you find when you go back?",
+  "back.i25.why": "This step wipes out where you came from. It cannot be undone.",
+  "back.i26": "Which problem fits best to working backward?",
+  "back.i26.why": "You need a known end to start from.",
+  "back.i27": "Which plan fits better than working backward?",
+  "back.i27.why": "No end is known here. In order: 9 + 4 + 1 = 14.",
+  "back.i28": "What do you do before you write it down as the answer?",
+  "back.i28.why": "Only the way forward shows that it leads to the known end.",
+  "back.i29": "How many did Jo have at first?",
+  "back.i29.why": "Ty's number doubled, so Ty had 6 and got 6. Jo had 12 + 6.",
+  "back.i30": "What do you find when you go back?",
+  "back.i30.why": "Both 5 + 7 and 10 + 2 give 12. With both numbers unknown, the step cannot be undone."
+ }
+}

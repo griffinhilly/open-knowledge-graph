@@ -1,0 +1,804 @@
+{
+ "topic": "mystery-genre-characteristics",
+ "learner": "self",
+ "understand": {
+  "what": "a mystery is a story built around a riddle: something has happened or is hidden, and somebody wants to find out what",
+  "nocrime": "it does not need a crime or a detective; a missing recipe and a curious neighbor will do",
+  "clue": "a clue is a detail that helps to answer the riddle; a false trail, also called a red herring, points the wrong way",
+  "fair": "many readers expect fair play: the clues that are needed stand in the text before the solution is told",
+  "test": "a solution is good if it explains all the clues, not only one",
+  "suspense": "a mystery asks “what has happened?”, suspense asks “what will happen?”; one story can have both"
+ },
+ "can": {
+  "solve": {
+   "claim": "recognize",
+   "does": "picks the explanation that fits all the clues"
+  },
+  "question": {
+   "claim": "explain",
+   "does": "tells the question of a mystery from the question of suspense and from no open question"
+  },
+  "fair": {
+   "claim": "transfer",
+   "does": "judges whether a solution is fair by looking for its clues, and mends one that is not"
+  },
+  "plant": {
+   "claim": "produce",
+   "does": "writes a small mystery with two clues and one false trail"
+  }
+ },
+ "errors": {
+  "one-clue-only": {
+   "looks": "takes an explanation that fits one clue and clashes with another",
+   "suggests": "the first fitting idea is tempting",
+   "next": "go through the other clues one by one"
+  },
+  "not-in-the-text": {
+   "looks": "takes an explanation for which there is no clue",
+   "suggests": "it would be exciting",
+   "next": "which detail speaks for it?"
+  },
+  "suspense-for-mystery": {
+   "looks": "takes the fear of what comes for the riddle of what was",
+   "suggests": "both make you read on",
+   "next": "has it happened already?"
+  },
+  "mystery-for-suspense": {
+   "looks": "takes a riddle about the past for suspense",
+   "suggests": "both make you read on",
+   "next": "do we fear something, or do we want to find out something?"
+  },
+  "question-where-none": {
+   "looks": "sees an open question where all is told",
+   "suggests": "may expect one",
+   "next": "what do we still not know?"
+  },
+  "question-overlooked": {
+   "looks": "overlooks the open question",
+   "suggests": "it may be asked without a question mark",
+   "next": "what would you like to know now?"
+  }
+ },
+ "jobs": [
+  "counterexample: a mystery without a crime, throughout game which-explanation-fits-all",
+  "find the error: card was-that-fair",
+  "new use: card a-riddle-in-the-kitchen"
+ ],
+ "left_out": {
+  "hints that prepare what is to come in any story": "the page on foreshadowing",
+  "how sure a conclusion is": "the page on inference",
+  "telling a mystery from other kinds by its opening": "the page on genres"
+ },
+ "sources": [
+  "https://www.open.edu/openlearn/history-the-arts/agatha-christie-and-the-golden-age-detective-fiction/content-section-5.1"
+ ],
+ "lines": {
+  "solve.i1": "which explanation fits all the clues?",
+  "solve.i1.why": "Crumbs on the floor and a dog without hunger fit together. With the window shut, no bird came in.",
+  "solve.i2": "which explanation fits all the clues?",
+  "solve.i2.why": "Many children, lost gloves, a new one each day: somebody picks them up. His own gloves would come in pairs, and again and again.",
+  "solve.i3": "which explanation fits all the clues?",
+  "solve.i3.why": "One plug and cleaning day fit a gap of ten minutes. An old clock would lose time on the other days too.",
+  "solve.i4": "which explanation fits all the clues?",
+  "solve.i4.why": "The lunch box in the evening and dark curtains by day fit night work. Dislike would explain the door, but not the box.",
+  "solve.i5": "which explanation fits all the clues?",
+  "solve.i5.why": "The same lines in the scrapbook tell where the pages are. Pages that fall out do not leave a clean cut.",
+  "solve.i6": "which explanation fits all the clues?",
+  "solve.i6.why": "He buys fish for somebody else, and the cat has its fixed times.",
+  "solve.i7": "which explanation fits all the clues?",
+  "solve.i7.why": "A clean envelope has not traveled for years, and the new shelves tell when it came to light.",
+  "solve.i8": "which explanation fits all the clues?",
+  "solve.i8.why": "With only one of them it is right. So neither of them alone can be the reason.",
+  "solve.i9": "which explanation fits all the clues?",
+  "solve.i9.why": "The wide flat track leads from the old place to the new one. A new snowman would need no track.",
+  "solve.i10": "which explanation fits all the clues?",
+  "solve.i10.why": "It rings with the truck, and never without one. Children do not wait for trucks.",
+  "solve.i11": "which explanation fits all the clues?",
+  "solve.i11.why": "In the morning there was no high tide to be seen. Who painted it, the clues do not tell.",
+  "solve.i12": "which explanation fits all the clues?",
+  "solve.i12.why": "Two suitcases that look alike, a trumpet, and a man who hums and is looking for something.",
+  "solve.i13": "which explanation fits all the clues?",
+  "solve.i13.why": "The same order and the same hour each night fit a round. A forgotten lamp does not move.",
+  "solve.i14": "which explanation fits all the clues?",
+  "solve.i14.why": "Three times a week instead of once, and the pot stands in water.",
+  "solve.i15": "which explanation fits all the clues?",
+  "solve.i15.why": "Eight grams are only about a spoonful. That explains the tiny bread and the full bag. A cool oven or a hungry guest does not explain the bag.",
+  "solve.i16": "which explanation fits all the clues?",
+  "solve.i16.why": "Five books, one printer, one day: the fault lies there, and nobody had to tear anything.",
+  "solve.i17": "which explanation fits all the clues?",
+  "solve.i17.why": "The key is at home, and somebody tall has set the seat.",
+  "solve.i18": "which explanation fits all the clues?",
+  "solve.i18.why": "All the chairs were on the tables, so none was forgotten. The hair tells who wants to get to the window.",
+  "solve.i19": "which explanation fits all the clues?",
+  "solve.i19.why": "Dorn and Horn look alike on a plate that is hard to read. That he means it, no clue says.",
+  "solve.i20": "which explanation fits all the clues?",
+  "solve.i20.why": "It lies low, and water runs out: it has filled up on the way.",
+  "solve.i21": "which explanation fits all the clues?",
+  "solve.i21.why": "It was there before and after, and somebody was paid for hiding something.",
+  "solve.i22": "which explanation fits all the clues?",
+  "solve.i22.why": "Under the table, on Tuesdays only, and with new teeth: that is Bobo. Poor laces would break on other days as well.",
+  "solve.i23": "which explanation fits all the clues?",
+  "solve.i23.why": "He moves his lips along and needs no open book, so he knows when each piece ends.",
+  "solve.i24": "which explanation fits all the clues?",
+  "solve.i24.why": "No ferry for two days, and the rose is two days late.",
+  "quest": "what does the text make you want to know?",
+  "quest.w1": "Somebody has laid a seventh place. Who, and for whom?",
+  "quest.m": "what has happened: a riddle",
+  "quest.w2": "It was written long ago. We want to know what lies behind it.",
+  "quest.w3": "It has been turned already, and we wonder how and by whom.",
+  "quest.w4": "The birds have gone. What drove them away?",
+  "quest.w5": "The question lies in the past: who locked it, and why?",
+  "quest.w6": "Somebody cut him out. We want to know who he was.",
+  "quest.w7": "Somebody must just have touched it. Who?",
+  "quest.w8": "One too many: how did that come about?",
+  "quest.w9": "It has gone wrong several times, and Tilda looks for the reason.",
+  "quest.w10": "He is gone, and the question remains: who is she to him?",
+  "quest.w11": "We see the branch and fear what will come next.",
+  "quest.s": "what will happen: suspense",
+  "quest.w12": "Will his voice hold? That lies ahead.",
+  "quest.w13": "Will the match light? We are waiting for it.",
+  "quest.w14": "We are afraid for them: what will come now?",
+  "quest.w15": "We know what has happened. We tremble at what it will lead to.",
+  "quest.w16": "Will they make it? The answer lies ahead.",
+  "quest.w17": "The lie is no riddle to us; we wait for what will happen at noon.",
+  "quest.w18": "Will they get it in time? We look ahead.",
+  "quest.w19": "We know more than they do, and wait for them to meet.",
+  "quest.w20": "Everybody holds their breath: what will come?",
+  "quest.w21": "The loss is explained and over.",
+  "quest.n": "nothing is left open",
+  "quest.w22": "The answer comes at once, and nothing is left to fear.",
+  "quest.w23": "We know why, and how it ended.",
+  "quest.w24": "The question is asked and answered in the same breath.",
+  "quest.w25": "The worry is over; we know how it came out.",
+  "quest.w26": "All goes as usual.",
+  "quest.w27": "Found, unlocked, done: nothing is open.",
+  "quest.w28": "The light is explained, and nobody is in danger.",
+  "quest.w29": "There is neither a riddle nor a threat.",
+  "quest.w30": "The race is run, and the result is known."
+ },
+ "tasks": [
+  {
+   "id": "which-explanation-fits-all",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "solve",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The cake has gone. There are crumbs under the table, but none on it. The dog does not want his supper. The window is shut.",
+      "a": "The dog has eaten it under the table.",
+      "no": {
+       "A bird has carried it off.": "one-clue-only",
+       "A neighbor has borrowed it for a party.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Every morning one glove hangs on Mr. Abe’s fence. It is never the same one. Snow lies on the street, and many children pass by on their way to school.",
+      "a": "Somebody hangs up what the children lose.",
+      "no": {
+       "Mr. Abe hangs up his own gloves to dry.": "one-clue-only",
+       "A thief leaves secret signs for his gang.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Each Monday morning the clock in the hall is ten minutes slow, until the caretaker sets it. After that it stays right all week. On Sundays the hall is cleaned, and there is only one plug.",
+      "a": "The cleaner unplugs the clock on Sundays.",
+      "no": {
+       "The clock is old, and gets slower and slower.": "one-clue-only",
+       "Somebody turns it back to win time for himself.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The new neighbor never opens the door by day. In the evening he leaves with a lunch box. His curtains are thick and dark.",
+      "a": "He works at night and sleeps by day.",
+      "no": {
+       "He does not like his neighbors.": "one-clue-only",
+       "He is hiding from the police.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three pages are missing from the diary. The cut is clean. In the scrapbook next to it, three pages are full of dried flowers, and the paper has the same lines.",
+      "a": "She used the pages for her flowers.",
+      "no": {
+       "The pages fell out because the diary is old.": "one-clue-only",
+       "Her brother wanted to read her secrets.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Aunt Vera’s cat gets fatter, although she feeds it less. It comes home at eight and at six. Two houses along lives a widower who buys fish and does not like it.",
+      "a": "He is feeding the cat his fish as well.",
+      "no": {
+       "It is fat because it does not move.": "one-clue-only",
+       "Somebody wants to steal the cat.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The letter took nineteen years. The stamp is old, and the envelope is as clean as new. Last week the post office got new shelves.",
+      "a": "It had slipped behind the old shelves.",
+      "no": {
+       "It was sent on from one country to the next.": "one-clue-only",
+       "The sender mailed it only last week.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In the choir somebody sings a wrong note at each rehearsal. When Edda is ill, it is right. When Edda is back and Jonna is ill, it is right as well.",
+      "a": "It goes wrong only when both sing.",
+      "no": {
+       "It is Edda who sings the wrong note.": "one-clue-only",
+       "Somebody in the choir does it as a joke.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The snowman has moved one yard closer to the house. There are boot prints around him, and between his old place and the new one there is a wide, flat track.",
+      "a": "Somebody pushed him on a sled or board.",
+      "no": {
+       "Somebody built a second one overnight.": "one-clue-only",
+       "He slid by himself, because he wanted to get in.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The bell rang, but nobody was at the door. It rang again when the truck drove by. At night, when no trucks run, it is silent.",
+      "a": "The shaking from the trucks rings it.",
+      "no": {
+       "Children ring it and run away.": "one-clue-only",
+       "Somebody wants to frighten the family.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The painter says that he painted the harbor on the spot this morning. In the picture the tide is high. The tide table on the wall says: low tide, seven to noon.",
+      "a": "He did not paint it this morning.",
+      "no": {
+       "He is a painter who works very fast.": "one-clue-only",
+       "He bought the picture from a pupil.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two suitcases look alike. In one of them Mrs. Lund finds a man’s shoes and a trumpet. A tall man is walking up and down on the platform, humming, with a suitcase in his hand.",
+      "a": "Their suitcases were mixed up.",
+      "no": {
+       "Somebody packed the wrong things for her.": "one-clue-only",
+       "The man is a smuggler who uses her.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Each night one light is on in the empty school. It moves from window to window, always in the same order, and it goes out at eleven.",
+      "a": "A guard is making his round through the school.",
+      "no": {
+       "Somebody forgot to turn off a lamp.": "one-clue-only",
+       "Two pupils are looking for the exam papers.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Benno’s plant dies, though he waters it once a week, as it says on the card. His sister waters it once a week, too. So does his father. The pot stands in water.",
+      "a": "It is getting too much water.",
+      "no": {
+       "It is getting too little water.": "one-clue-only",
+       "Somebody has put salt into the pot.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The recipe says 8 ounces of flour. The scale shows only grams. The bread is as small as a cookie, and the bag of flour is still almost full.",
+      "a": "The flour was weighed in the wrong unit.",
+      "no": {
+       "The oven was not hot enough.": "one-clue-only",
+       "Somebody has eaten half of the bread.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The last page of the library book is not there. In the library’s four other copies it is missing, too. All five came from the same printer, on the same day.",
+      "a": "The page was missing from the start.",
+      "no": {
+       "One reader tore it out of all five.": "one-clue-only",
+       "The author has something to hide.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Lotta’s bike is locked in its place, but the seat is higher than yesterday. The key hangs on its hook. Her brother has grown two inches this year.",
+      "a": "Her brother has ridden it.",
+      "no": {
+       "A thief tried it out in the yard.": "one-clue-only",
+       "Somebody wants her to fall off.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the evening all the chairs of the café stand on the tables. In the morning one is on the floor, by the window, always the same one. On the windowsill lies a cat hair.",
+      "a": "A cat knocks it down at night.",
+      "no": {
+       "The waiter forgets one chair every evening.": "one-clue-only",
+       "A ghost sits down by the window at night.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Everyone in the house gets mail, except for Mr. Dorn on the third floor. Mr. Horn on the second floor gets twice as much as the others. The writing on the name plates is hard to read.",
+      "a": "Mr. Horn gets Mr. Dorn’s mail.",
+      "no": {
+       "Nobody ever writes to Mr. Dorn.": "one-clue-only",
+       "Mr. Horn steals the mail to annoy him.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The rowers are always first, but this week they come last. Their boat lies lower in the water than the others. When they lift it out, water runs from it for a minute.",
+      "a": "The boat has a leak and fills up.",
+      "no": {
+       "The rowers have trained too little.": "one-clue-only",
+       "The other team has bribed them.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On the photo from 1950, the tower has a clock. On the photo from 1940 it has one, and on the one from 1945 it has none. The mayor’s office writes in 1946: “Paid to the smith, for one hiding place.”",
+      "a": "The clock was taken down and hidden for a time.",
+      "no": {
+       "The photo from 1945 shows another tower.": "one-clue-only",
+       "The smith stole the clock and sold it.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Samu’s shoelaces are broken every Tuesday. On Tuesdays he does his homework under the table. Under the table lives Bobo, who is four months old and has new teeth.",
+      "a": "Bobo, a puppy, chews through them.",
+      "no": {
+       "Samu’s laces are of poor quality.": "one-clue-only",
+       "A classmate plays a trick on him.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "At the concert one listener claps after every piece a moment too early. He knows none of the musicians. His lips move. Before him lies a closed book of music.",
+      "a": "He knows the pieces by heart.",
+      "no": {
+       "He is bored and wants to go home.": "one-clue-only",
+       "He has been paid to disturb the concert.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Every year on May 3 a red rose lies at the statue of the unknown swimmer. This year it lay there on May 5. On May 3 and 4 there was no ferry, because of the storm.",
+      "a": "The one who brings it comes from across the water.",
+      "no": {
+       "The one who brings it had forgotten the day.": "one-clue-only",
+       "The swimmer in the statue is still alive.": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-keeps-you-reading",
+   "can": "question",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "quest",
+    "groups": {
+     "m": "what has happened: a riddle",
+     "s": "what will happen: suspense",
+     "n": "nothing is left open"
+    },
+    "items": [
+     {
+      "t": "When they came back from the lake, the table was laid for seven. There were six of them.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "On the last page of Grandpa’s calendar was a phone number and the word “Sorry”.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The statue had stood in the square for a hundred years. On Monday it was facing the other way.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "All the birds had left the island, in one night, in the middle of June.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The box was empty. But why had somebody locked it three times?",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "My aunt has one photo of her wedding. The man beside her has been cut out.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The piano had not been played for years. The key of C was warm.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In the class photo there are twenty-four children. The teacher swore that there were only twenty-three.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The recipe worked for everyone, except when Olaf’s name was read out first. Tilda began to take notes.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The old lighthouse keeper left his house to a woman whose name nobody in town had ever heard.",
+      "g": "m",
+      "e": {
+       "s": "mystery-for-suspense",
+       "n": "mystery-for-suspense"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The branch bent. Below it the picnic went on, and nobody looked up.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In five minutes Tarek would have to sing. His mouth was as dry as paper.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "They had one match left. The wind was getting up.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Do not turn round,” said Lucia quietly. “Just walk on, as if nothing had happened.”",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The cook had put the wrong jar on the king’s tray. The tray was already on its way upstairs.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The ferry left at six. It was seven minutes to six, and between them and the harbor lay the market.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Nadia had told the lie at breakfast. At noon the only person who knew better was coming to visit.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The water had reached the second step. The key was on the ninth hook, in the cellar.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The two rivals had been given neighboring rooms. Each still thought that the other was at home.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The tightrope walker put his foot on the rope. The band stopped playing.",
+      "g": "s",
+      "e": {
+       "m": "suspense-for-mystery",
+       "n": "question-overlooked"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Jonas had lost his cap. It lay under the bench. He put it on and went home.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The noise in the attic was a loose shutter. Father nailed it down.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The train was late because of snow. At nine everybody was in bed.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "They wondered who had sent the flowers. There was a card: “From Aunt Inge.” She always sent some on this day.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lara was nervous before the test. She passed it, and bought an ice cream.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In the evening the ship reached the harbor, as it did every Friday. The fishermen went to supper.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The missing key was in Paul’s pocket. He laughed, unlocked the door and made tea.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The strange light on the hill came from the shepherd’s lamp. He waved, as always, and they waved back.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It was a quiet Sunday. They ate pancakes, played cards, and took a walk around the pond.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The two brothers raced to the gate. Emil won, as he always does, and they went in for lunch.",
+      "g": "n",
+      "e": {
+       "m": "question-where-none",
+       "s": "question-where-none"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "was-that-fair",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Who has been drinking the milk at night? Is it the cat, the uncle or the baby-sitter? On the last page it turns out: it was a man from the circus, of whom we have never heard.",
+      "v": "not fair: he turns up only in the solution",
+      "m": "early on, a circus poster hangs in the street, and somebody has left a big wet shoeprint"
+     },
+     {
+      "s": "The ring has disappeared at dinner. Early on we read that the hostess “wound the wool with quick fingers”. At the end the ring is found inside the ball of wool.",
+      "v": "fair: the wool was there; we only read past it",
+      "m": "nothing has to be mended; you could add a false trail"
+     },
+     {
+      "s": "Someone has been moving the garden gnomes. The detective says at the end, “I knew at once, by a hair that I had found and told nobody about.”",
+      "v": "not fair: the detective kept a clue from us",
+      "m": "let him pick up something in chapter two and put it into his pocket; we see that he has found something"
+     },
+     {
+      "s": "Who writes the anonymous poems? All the poems leave out the letter K. In chapter one we read about Milla’s typewriter: “The K had been stuck for years.”",
+      "v": "fair: both clues are in the text",
+      "m": "nothing; if it is too easy, put the typewriter in the middle of a list of things"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the mystery, in short: {s}",
+   "ask": "could a reader have found it out? underline what would have led there | is it fair? one view: {v} | mend it or make it better; one way: {m} | what if there are two solutions that both fit the clues? add a clue that rules one out | “fair play” is a custom of this kind of story, not a law: can you think of a reason to break it?",
+   "watch": [
+    {
+     "see": "“I did not guess it, so it is unfair”",
+     "means": "to be surprised is not the same as to be cheated",
+     "next": "was the clue there before the end?"
+    },
+    {
+     "see": "the added clue gives everything away",
+     "means": "then there is no riddle left",
+     "next": "hide it among other things or behind a joke"
+    },
+    {
+     "see": "the added clue stands just before the solution",
+     "means": "that is too late to help",
+     "next": "move it into the first third"
+    },
+    {
+     "see": "another judgment than the one above, with reasons",
+     "means": "what counts as fair is a matter of degree",
+     "next": "point to the line that you go by"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-riddle-in-the-kitchen",
+   "can": "plant",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "every Friday there is one spoon less in the drawer",
+      "a": "it goes out with the lunch boxes, and lies in the locker at school",
+      "f": "the new neighbor collects silver"
+     },
+     {
+      "r": "somebody finishes the crossword before Father gets up",
+      "a": "the grandmother, who says that she needs no glasses",
+      "f": "the mail carrier is always so early"
+     },
+     {
+      "r": "the plant on the stairs has a new pot each month",
+      "a": "the caretaker practices pottery at night",
+      "f": "the children on the second floor were seen with clay on their hands"
+     },
+     {
+      "r": "a song can be heard in the cellar, always the same three notes",
+      "a": "water dripping into three different buckets",
+      "f": "somebody in the house has bought a flute"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the riddle: {r} | the solution: {a} | a false trail: {f}",
+   "ask": "write one page; the riddle stands in the first two sentences | plant two clues for the solution, in passing, in the middle of something else | plant the false trail so that a reader will like it | stop before the solution, and write it on another piece of paper | a partner reads, guesses, and names the clues that led there | alone: read it again after a day and ask of the solution: does it explain everything? | nobody in the riddle has to be bad",
+   "watch": [
+    {
+     "see": "the partner guesses it at once",
+     "means": "one clue is too loud",
+     "next": "move it away from the riddle, into a list"
+    },
+    {
+     "see": "the partner has no chance",
+     "means": "the clues are missing or too thin",
+     "next": "write them in once more, in another form"
+    },
+    {
+     "see": "the false trail is just as good as the solution",
+     "means": "then there are two answers",
+     "next": "which small fact rules the false one out?"
+    },
+    {
+     "see": "the solution turns up as a surprise to yourself",
+     "means": "writers know this",
+     "next": "go back and plant its clues"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

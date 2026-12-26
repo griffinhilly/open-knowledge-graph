@@ -21,59 +21,108 @@ status: validated
 # Vices and Moral Defects of Character
 
 ## Core Idea
-Vices are defective character traits—habitual dispositions to feel, think, or act poorly. They are the absence or corruption of virtue: cowardice is the vice opposite courage, and cruelty is the vice opposite compassion. Understanding vices is essential to understanding how character can degrade and what moral education must work against.
+A vice is a settled bad habit of feeling and acting, such as cowardice, greed or spite. One bad act is a slip, not yet a vice. Many virtues have two vices beside them: courage stands between cowardice and rashness. Vices mostly grow slowly, by repeating, by copying and with a small excuse each time. Being shy, slow, sad or tired is no vice.
 
 ## How It's Best Learned
-Study vices by considering how they develop: through repeated bad action, poor modeling, or failure to cultivate good habits. Notice that vices, like virtues, are stable traits, not mere slips or mistakes.
+You can do this alone or with any partner.
+
+1. Take a figure from a book or film whom you do not like.
+2. List what the figure does, not what the figure is.
+3. Ask: how often? Who is wronged? Does it bother the figure?
+4. Give the habit a name. Look for the vice on the other side too.
+5. Tell how it may have begun, in small steps with excuses.
+6. Mark where it could have turned.
+
+If you are stuck, ask what the figure wants too much, or fears too much.
 
 ## Common Misconceptions
-- Confusing vice with a single bad action (a vice is a settled disposition; one act doesn't make you vicious). - Thinking vices and virtues are simple opposites (the relationship is more complex: a vice can involve excess or deficiency of a quality that virtue balances). - Assuming vices are always consciously chosen (people often become vicious through inattention or habituation rather than deliberate choice).
+- “He lied, so he is a liar.” One act shows little.
+- “Each virtue has one opposite.” Aristotle often finds two: too little and too much.
+- “People choose their vices.” Mostly they slide into them.
+- “Shy people are cowards.” Shyness wrongs nobody.
+- “A vice is forever.” It was learned, and another habit can be learned.
 
 ## Questions
 
 ```yaml
-- question: "According to Aristotle's framework, which statement correctly describes the relationship between courage and its opposing vices?"
+- question: "Courage lies between two vices, says Aristotle. Which two?"
   type: multiple-choice
   options:
-    - "Courage has one opposite vice: cowardice, which is its deficiency"
-    - "Courage has two opposing vices: cowardice (deficiency) and recklessness (excess)"
-    - "Excessive courage becomes cowardice — the virtue is its own opposite at extremes"
-    - "Cardinal virtues like courage have no opposing vices because they cannot be corrupted"
-  answer: 1
-  explanation: "Aristotle's doctrine of the mean holds that each virtue sits between two vices — one of excess and one of deficiency. Courage is the mean between cowardice (insufficient response to danger) and recklessness or rashness (excessive disregard for danger). This structure prevents the naive view that virtue is simply 'more of a good thing' — excess corrupts as surely as deficiency, just in a different direction."
+    - "rashness and cowardice"
+    - "cowardice and cruelty"
+    - "envy and rashness"
+    - "laziness and vanity"
+  answer: 0
+  explanation: "The coward fears too much and dares too little. The rash person does the opposite. The other words name different vices."
 
-- question: "Which scenario best illustrates how vices typically develop according to the habituation account?"
+- question: "How do vices usually grow, on this account?"
   type: multiple-choice
   options:
-    - "A person deliberately chooses dishonesty as their life philosophy after careful reflection"
-    - "A person repeatedly avoids difficult conversations, finds reasons to defer each time, and eventually finds avoidance automatic and comfortable"
-    - "A person commits a single serious dishonest act and thereby becomes vicious"
-    - "A person inherits their character dispositions genetically and cannot substantially change them"
-  answer: 1
-  explanation: "Vices typically form through repeated small failures to cultivate better habits — not through dramatic choices. The person rarely identifies themselves as becoming vicious; they simply find the easier path again and again until avoidance or deception becomes the default response. This is the habituation account: the same mechanism that builds virtues (practice until natural) builds vices when the wrong actions are repeated and reinforced."
+    - "by one very bad deed"
+    - "by a plan to become bad"
+    - "by birth, once and for all"
+    - "by small steps with excuses"
+  answer: 3
+  explanation: "The same practice that builds good habits builds bad ones. Few people decide to become stingy."
 
-- question: "Committing a dishonest act makes a person vicious, in the same way that performing a courageous act makes a person virtuous."
+- question: "Whoever tells one lie has the vice of dishonesty."
   type: true-false
   answer: false
-  explanation: "A vice (or virtue) is a settled disposition — a stable character trait — not a single act. One lie does not make someone a liar any more than one brave moment makes someone courageous. The habituation account requires repeated action until the disposition becomes characteristic: the dishonest person habitually deceives, feels comfortable with deception, and reaches for it automatically. A single act reveals neither character nor vice."
+  explanation: "A vice is a settled habit. One act is a slip, and it can still be wrong."
 
-- question: "A person can develop a vice through inattention and neglect rather than through conscious choices to act badly."
+- question: "A person can slide into a vice without ever choosing it."
   type: true-false
   answer: true
-  explanation: "Most vicious people don't think of themselves as vicious. A coward rarely chooses cowardice — they find reasons to avoid difficult situations repeatedly until avoidance becomes their automatic response. Vices form through the slow accumulation of failures to cultivate better habits. This is why the misconception that vices are consciously chosen is important to correct: it makes vice seem more dramatic and deliberate than it typically is, underestimating how ordinary inattention shapes character."
+  explanation: "Step by step, each step small and with a good excuse, until it no longer bothers the person."
 
-- question: "What does it mean to say that vices are 'defects' rather than merely preferences, and why does this matter for how we understand moral education?"
+- question: "Rob is shy, and Theo always lets others take the blame. Why is only one of these a vice?"
   type: short-answer
-  answer: "To call vices 'defects' is to say they corrupt the person's own functioning as a human being — not merely that they harm others or violate rules. The cruel person's perceptions and emotional responses are distorted by their cruelty; the envious person misreads others' goods as personal threats. Vice involves a failure of practical reason and emotional responsiveness that affects how the vicious person sees the world, not just how they act. For moral education, this means it isn't sufficient to produce compliant behavior — education must shape the character traits, emotional responses, and perceptions from which right action naturally flows. Addressing actions without addressing character produces performance, not virtue."
-  explanation: "This is why Aristotle thinks moral formation must begin early: once a vice is entrenched, the person's perceptions are shaped by it in ways that make change genuinely difficult. The envious person doesn't just act badly and know it — they perceive others' advantages as genuinely threatening. Changing behavior requires first changing the evaluative lens through which experience is interpreted."
+  answer: "Theo's habit wrongs others, he does it again and again, and he could be asked to change it. Shyness is a temper and wrongs nobody."
+  explanation: "Three questions help: how often, who is wronged, and can it be asked of the person?"
 ```
 
 ## Explainer
 
-From your study of virtue and character, you know that virtues are stable dispositions cultivated through practice—the courageous person doesn't calculate bravery each time; they simply respond courageously because of who they are. Vices are the mirror image: **vices** are settled dispositions to feel, think, and act badly. They are not the same as a single bad act, just as virtue is not a single good act. A person who lies once under pressure is not thereby a liar; a person who habitually deceives, who feels comfortable with deception, who reaches for it automatically—that person has developed the vice of dishonesty.
+Nobody in the village lends Aron anything any more. How did it come to that?
 
-Aristotle's framework of excess and deficiency is the classical tool for understanding how vices relate to virtues. Virtue occupies the **mean** between two vices: courage lies between cowardice (deficient response to danger) and recklessness (excessive disregard for danger). This means virtues don't simply have one opposite vice but two. Generosity is corrupted either by miserliness (giving too little) or by profligacy (giving without judgment or limit). This structure prevents the naive view that virtue is merely "more of a good thing"—each virtue requires calibration, and excess corrupts as surely as deficiency.
+It began with a rake that he brought back a week late. “They do not need it in winter,” he thought. Then came a broken ladder that he did not mention. “It was old anyway.” After some years he borrowed, broke and forgot, and it no longer bothered him.
 
-How do vices form? The habituation account says the same mechanism that builds virtues can build vices. Repeated cowardly actions make cowardice easier; it becomes the path of least resistance. But vices also form through neglect and inattention—not through dramatic choices but through the slow accumulation of small failures to cultivate better habits. This is why the common misconception that vices are consciously chosen is important to correct: most vicious people don't think of themselves as vicious. The coward rarely thinks "I am choosing cowardice"; they simply find reasons to avoid the difficult situation, again and again, until avoidance becomes automatic.
+One late rake is a slip. What Aron has now is a **vice**, a settled bad habit of acting and feeling. Philosophers call such a settled way a **disposition**.
 
-What makes vices **defects** rather than merely preferences is that they corrupt the person's functioning as a human being. The cruel person's cruelty isn't just bad for its victims—it represents a failure of the cruel person's own practical reason and emotional responsiveness. Vices involve feelings, judgments, and perceptions, not just actions: the envious person doesn't merely act badly; they perceive others' goods as threats, which distorts their evaluative responses across many situations. This is why moral education must address character formation early—once a vice is entrenched, the person's perceptions and emotional responses are shaped by it in ways that make change difficult. The goal of ethics, on this picture, is not just to get people to act rightly but to become people for whom right action is natural.
+Ask three questions about Aron.
+
+1. **How often?** For years.
+2. **Who is wronged?** The neighbors.
+3. **Could he be asked to change?** Yes.
+
+So the word “vice” fits.
+
+Now think of Hana, who hardly speaks in a new group. How often? Always. Who is wronged? Nobody. So this is no vice, only a **temper**, the way somebody is by nature.
+
+The Greek thinker Aristotle noticed that many virtues have a vice on each side. A **virtue** is a good trait of character. One vice is too little, called **deficiency**. The other is too much, called **excess**. The coward and the rash person both miss courage. The stingy and the wasteful both miss generosity.
+
+Not everything has a right amount. Aristotle did not think that a little spite is better than none.
+
+Here are names of vices in plain words.
+
+- **cowardice**: letting fear decide what you do
+- **rashness**: rushing into danger without thought
+- **stinginess**: hating to give anything away
+- **wastefulness**: throwing money or things away
+- **vanity**: caring too much how you are admired
+- **arrogance**: thinking yourself better than others
+- **envy**: being pained by another’s good luck
+- **flattery**: false praise to get something
+- **boastfulness**: talking yourself up
+- **laziness**: not doing your share although you could
+- **spite**: wanting to hurt somebody
+- **greed**: always wanting more than your part
+- **hypocrisy**: preaching what you do not practice
+- **gullibility**: believing things too easily
+- **ingratitude**: taking help without thanks
+
+Others drew different maps. Buddhist teachers trace bad acts to greed, hatred and **delusion**, which means not seeing how things are. Mencius in China thought that everybody has good beginnings, like sprouts. Where they are not cared for, they wither.
+
+Most vices grow without a decision: by repeating, by copying others, by an excuse each time. That is also good news. A habit grew in small steps, and it can be turned in small steps. Aron could begin with one rake, returned today.
+
+Be careful with words. “He returned it broken and said nothing” says more, and is fairer, than “He is a bad person.”

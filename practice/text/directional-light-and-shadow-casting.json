@@ -1,0 +1,217 @@
+{
+ "title": "Where the shadow falls",
+ "intro": "You are learning to tell where a cast shadow falls and how long it is. Then you can draw it before you see it.",
+ "errors": {
+  "toward-the-lamp": {
+   "means": "You may think of the light and its shadow as a pair on one side.",
+   "next": "Put a finger from the light to the thing and go on."
+  },
+  "mixes-up-up-and-down": {
+   "means": "You may have turned only one of the two directions.",
+   "next": "Draw one line from the light through the thing."
+  },
+  "turns-the-length-round": {
+   "means": "High and long sound alike, so the rule may have flipped.",
+   "next": "Think of evening: low Sun, long shadow."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "The difference is easier to see than the share.",
+   "next": "Ask how many times its height the stick’s shadow is."
+  },
+  "copies-a-number": {
+   "means": "You may have stopped halfway.",
+   "next": "Say what this number stands for."
+  },
+  "treats-a-lamp-like-the-sun": {
+   "means": "You know that the Sun makes parallel shadows, and used that for a lamp.",
+   "next": "Draw the lamp as a dot, with lines from it."
+  },
+  "treats-the-sun-like-a-lamp": {
+   "means": "You may picture the Sun close by, as in a picture book.",
+   "next": "Treat the Sun as endlessly far away."
+  },
+  "mixes-the-two-shadows": {
+   "means": "Both are called shadow, so they are easy to mix.",
+   "next": "Ask on what this dark lies."
+  },
+  "says-ok": {
+   "means": "You may have checked one thing only.",
+   "next": "Check each shadow against the light."
+  },
+  "says-wrong": {
+   "means": "You may be using the rule for the Sun on a lamp, or the other way round.",
+   "next": "Ask first: Sun or near lamp?"
+  }
+ },
+ "tasks": {
+  "where-will-it-fall": {
+   "title": "Where will it fall?",
+   "about": "This checks that you can work out the direction and length of a cast shadow."
+  },
+  "can-this-be": {
+   "title": "Can this be?",
+   "about": "This checks that you can find the shadow plan that cannot be right."
+  },
+  "find-the-hidden-lamp": {
+   "title": "Find the hidden lamp",
+   "materials": "three small things that stand up, such as erasers; a large sheet of paper; pencil and ruler; {l}",
+   "setup": "Your light is {l}. Stand the three things apart on the sheet. Draw round their feet and their shadows.",
+   "say": "Before you look at the lines, bet: parallel or a fan? Take the things away and draw one long line through each shadow and its foot. Carry the lines on toward the light. Do they meet, and where? Is that spot below the lamp? Move one thing and draw where its shadow will fall before you put it there. Give the sheet to a partner, or look again tomorrow: can the light be found from the lines?",
+   "watch": [
+    {
+     "see": "If the lines do not quite meet:",
+     "means": "A lamp is wide, and edges are soft.",
+     "next": "Take the middle of each shadow."
+    },
+    {
+     "see": "If you use a window and the lines miss one another:",
+     "means": "A window is a large light.",
+     "next": "Describe how soft the shadows are."
+    },
+    {
+     "see": "If the lines are nearly parallel:",
+     "means": "The light is far away compared with the table.",
+     "next": "Move it closer, or note how far it is."
+    },
+    {
+     "see": "If there are two sets of shadows:",
+     "means": "A second light is on.",
+     "next": "Switch it off, or turn the sheet away from it."
+    }
+   ],
+   "safety": "Never look into a lamp or at the Sun, and do not shine a flashlight into eyes. Do not touch a lamp that gets hot.",
+   "values": {
+    "a table lamp that is already on, standing at one side": "a table lamp that is already on, standing at one side",
+    "a flashlight lying on a pile of books, pointed at the table": "a flashlight lying on a pile of books, pointed at the table",
+    "the light of one window, with the lamps off": "the light of one window, with the lamps off"
+   }
+  },
+  "light-that-is-not-there": {
+   "title": "Light that is not there",
+   "materials": "paper, pencil, ruler",
+   "setup": "Draw {s} from the side or from above, as simple as a map. Your light: {l}.",
+   "say": "Mark the light as a dot, or as an arrow if it is the Sun. For a near light, mark its foot, right below it on the ground. Draw a line on the ground from that foot through the foot of the thing. For the length, make a side view. Draw a line from the light over the top of the thing to the ground. Shade the sides turned away. Does each shadow point away? Then build in one mistake and let a partner find it.",
+   "watch": [
+    {
+     "see": "If all shadows are parallel though the lamp is near:",
+     "means": "The rule for the Sun slipped in.",
+     "next": "Draw lines from the foot of the lamp."
+    },
+    {
+     "see": "If the shadow is only a blob under the thing:",
+     "means": "The length was not worked out.",
+     "next": "Make the side view."
+    },
+    {
+     "see": "If the dark side of the thing faces the light:",
+     "means": "One of the two was drawn by habit.",
+     "next": "Put your finger on the light and point."
+    },
+    {
+     "see": "If the ruler makes it stiff:",
+     "means": "That is fine for a plan.",
+     "next": "Redraw it freely over the plan."
+    }
+   ],
+   "safety": "Draw the candle. Do not light one.",
+   "values": {
+    "one candle, drawn only, between them": "one candle, drawn only, between them"
+   }
+  }
+ },
+ "lines": {
+  "fall.i1": "Which way does the shadow on the table fall? Tap one. Then tap the check mark.",
+  "fall.i1.why": "The shadow lies on the side away from the lamp.",
+  "fall.i2": "Toward which side does the shadow lie on the table? Tap one. Then tap the check mark.",
+  "fall.i2.why": "Light from the lamp is stopped, so the dark falls on the far side.",
+  "fall.i3": "Where on the table will you find the shadow? Tap one. Then tap the check mark.",
+  "fall.i3.why": "Draw from lamp to thing and go on: the shadow lies there.",
+  "fall.i4": "The lamp is on. Which way does the shadow reach? Tap one. Then tap the check mark.",
+  "fall.i4.why": "A shadow points away from its lamp.",
+  "fall.i5": "Where does the shadow of a flagpole point? Tap one. Then tap the check mark.",
+  "fall.i5.why": "A shadow points away from the Sun, and across from east lies west.",
+  "fall.i6": "Which way will a flagpole’s shadow lie? Tap one. Then tap the check mark.",
+  "fall.i6.why": "The Sun is in the west, so the shadow reaches east.",
+  "fall.i7": "Think of a flagpole now. Where does its shadow go? Tap one. Then tap the check mark.",
+  "fall.i7.why": "Turn your back on the south: the shadow runs north.",
+  "fall.i8": "A flagpole stands in this sunlight. Where does its shadow point? Tap one. Then tap the check mark.",
+  "fall.i8.why": "Opposite south-east is north-west, and shadows lie opposite the Sun.",
+  "fall.i9": "What length is the shadow of the tree? Tap one. Then tap the check mark.",
+  "fall.i9.why": "Under one Sun both share: each shadow is 2 times the height.",
+  "fall.i10": "Work out the shadow of the house. How long is it? Tap one. Then tap the check mark.",
+  "fall.i10.why": "The stick shows the share, half the height, so use it again.",
+  "fall.i11": "Use the stick to find the shadow of the lamp post. Tap one. Then tap the check mark.",
+  "fall.i11.why": "Here every shadow is 3 times as long as its thing is tall.",
+  "fall.i12": "How long is the shadow of the tower? Tap one. Then tap the check mark.",
+  "fall.i12.why": "The stick’s shadow is 1.5 times its height, and the Sun treats both alike.",
+  "fall.i13": "What length is the shadow of the wall? Tap one. Then tap the check mark.",
+  "fall.i13.why": "Under one Sun both share: each shadow is 3 times the height.",
+  "fall.i14": "Work out the shadow of the mast. How long is it? Tap one. Then tap the check mark.",
+  "fall.i14.why": "The stick shows the share, half the height, so use it again.",
+  "fall.i15": "Use the stick to find the shadow of the statue. Tap one. Then tap the check mark.",
+  "fall.i15.why": "Here every shadow is 2 times as long as its thing is tall.",
+  "fall.i16": "How long is the shadow of the tent? Tap one. Then tap the check mark.",
+  "fall.i16.why": "The stick’s shadow is 2.5 times its height, and the Sun treats both alike.",
+  "fall.i17": "How do their shadows lie? Tap one. Then tap the check mark.",
+  "fall.i17.why": "The Sun is so far away that its rays are as good as parallel.",
+  "fall.i18": "How do their shadows lie? Tap one. Then tap the check mark.",
+  "fall.i18.why": "A near lamp sends its light in all directions.",
+  "fall.i19": "Is this a mistake? Tap one. Then tap the check mark.",
+  "fall.i19.why": "Parallel shadows belong to the Sun. With a near lamp they spread.",
+  "fall.i20": "Is this a mistake? Tap one. Then tap the check mark.",
+  "fall.i20.why": "Side by side on flat ground, both shadows must lie the same way.",
+  "fall.i21": "Are they parallel on the real ground? Tap one. Then tap the check mark.",
+  "fall.i21.why": "Like rails: parallel lines on the ground seem to run apart toward you.",
+  "fall.i22": "What happens to the shadow? Tap one. Then tap the check mark.",
+  "fall.i22.why": "Steep light goes past the rim and soon reaches the table.",
+  "fall.i23": "What happens to the shadow of a tree on flat ground? Tap one. Then tap the check mark.",
+  "fall.i23.why": "Flat light travels far before it touches the ground.",
+  "fall.i24": "What happens to the shadow on the wall? Tap one. Then tap the check mark.",
+  "fall.i24.why": "Close to the lamp, the hand blocks a wider part of the light.",
+  "fall.i25": "Which one is the cast shadow? Tap one. Then tap the check mark.",
+  "fall.i25.why": "A cast shadow falls on something else. The dark side is the form shadow.",
+  "fall.i26": "What do you do with the cast shadow? Tap one. Then tap the check mark.",
+  "fall.i26.why": "If the shadow touches, the ball rests on the table.",
+  "fall.i27": "Why is the far end soft? Tap one. Then tap the check mark.",
+  "fall.i27.why": "From far away on the ground, a part of the disk shows past the pole’s top. That gives a half-shadow.",
+  "fall.i28": "What about its cast shadow? Tap one. Then tap the check mark.",
+  "fall.i28.why": "Light comes from the whole sky, so no single side is dark.",
+  "fall.i29": "What is wrong? Tap one. Then tap the check mark.",
+  "fall.i29.why": "Bright spot and shadow lie on opposite sides of the ball.",
+  "fall.i30": "How many cast shadows can there be? Tap one. Then tap the check mark.",
+  "fall.i30.why": "Each lamp makes its own, and the other lamp lightens it.",
+  "can": "Can this picture be right? Tap one. Then tap the check mark.",
+  "can.y": "Yes, one light can do this.",
+  "can.n": "No, one light cannot do this.",
+  "can.w1": "One direction, one share: that is the Sun.",
+  "can.w2": "Each points away from the candle.",
+  "can.w3": "Near the lamp the light is steep, far off it is flat.",
+  "can.w4": "Flat light makes all shadows long.",
+  "can.w5": "The shadow follows whatever it falls on.",
+  "can.w6": "Bright spot and shadow lie on opposite sides.",
+  "can.w7": "The whole sky is the lamp.",
+  "can.w8": "It flies, so there is a gap between it and its shadow.",
+  "can.w9": "Light from straight above leaves the shadow under the thing.",
+  "can.w10": "The hand is near the lamp.",
+  "can.w11": "Both darks lie away from the light.",
+  "can.w12": "They point away from the window.",
+  "can.w13": "Same share, larger height.",
+  "can.w14": "Each points outward, away from the lamp.",
+  "can.w15": "The farther from the mast, the softer the edge.",
+  "can.w16": "The Sun would send both the same way.",
+  "can.w17": "Shadows point away from the light.",
+  "can.w18": "Under one Sun, equal heights have equal shadows on flat ground.",
+  "can.w19": "Low light makes long shadows.",
+  "can.w20": "The left cup’s shadow must point left.",
+  "can.w21": "Bright spot and shadow must lie on opposite sides.",
+  "can.w22": "Light from straight above cannot do that.",
+  "can.w23": "A near lamp makes a fan.",
+  "can.w24": "A sky that is evenly bright gives no such shadow.",
+  "can.w25": "If it rests there, shadow and ball touch.",
+  "can.w26": "The higher thing has the longer shadow.",
+  "can.w27": "The side toward the window must be the light one.",
+  "can.w28": "One Sun, one direction.",
+  "can.w29": "They must point outward, away from the lamp.",
+  "can.w30": "It must grow."
+ }
+}

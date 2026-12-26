@@ -28,47 +28,73 @@ status: validated
 # Gestalt Principles in Design
 
 ## Core Idea
-Gestalt psychology describes how the human visual system organizes sensory input into coherent, meaningful wholes rather than isolated parts. The core principles — proximity (nearby elements are grouped), similarity (alike elements belong together), closure (the mind completes incomplete shapes), continuity (the eye follows paths), figure-ground (perception flips between object and background) — directly explain how viewers naturally parse layouts, logos, and interfaces. Designers who internalize these laws can predict how audiences will 'read' a composition before it is built. Violating gestalt principles unintentionally creates confusion; violating them intentionally can create intrigue.
+Readers see groups before they read words. What is near, alike, framed together or in one line seems to belong together. A layout works when the groups you see are the groups that are meant. So check your gaps first: a label must be clearly nearer to its own box than to the next one.
 
 ## How It's Best Learned
-Analyze existing logos and UI screens by naming which gestalt principle each compositional choice exploits. Then redesign a simple layout, deliberately using only one principle at a time to understand its isolated effect.
+1. Take a form or a menu and trace it, with scribbles in place of words.
+2. Circle what seems to belong together.
+3. Compare with the meaning. Which circle is wrong?
+4. Mend it by changing one gap. Only then think of a frame or a color.
+5. Use one look for one meaning.
+6. Ask a new reader to circle the groups.
+
+If you are stuck, measure two gaps: from the word to its box, and from the word to the next box. Which is smaller? The first one should be clearly smaller.
 
 ## Common Misconceptions
-- Gestalt principles are abstract theory with no practical application — in fact, they are among the most actionable perceptual laws available to designers.
-- Closure only applies to geometric shapes; it equally applies to type, icons, and spatial groupings in UI.
+- “If the words are right, the page is clear.” Readers see the groups first.
+- “More frames and colors make more order.” Space parts groups without adding anything.
+- “A headline may look like a link.” One look should have one meaning.
+- “The principles tell what each viewer sees.” They tell what most people tend to see, so test with a reader.
 
 ## Questions
 
 ```yaml
-- question: "A navigation menu groups five links together with tight spacing, then separates them from the search bar with a large gap. Which Gestalt principle is doing the primary organizational work here?"
+- question: "In a form, each word stands exactly halfway between two boxes. People fill in the wrong box. What is the smallest repair?"
   type: multiple-choice
   options:
-    - "Similarity — the links share the same typographic style"
-    - "Closure — the viewer mentally completes the group boundary"
-    - "Proximity — nearby elements are perceived as belonging together"
-    - "Continuity — the eye follows a linear path through the elements"
-  answer: 2
-  explanation: "The primary driver is proximity: the tight spacing between links signals they form a group, while the large gap separates that group from the search bar. Similarity (shared style) reinforces the grouping but is not the dominant principle being described. Closure and continuity are operating, but proximity explains the group boundary most directly."
+    - "Move each word closer to its box."
+    - "Draw an arrow from each word."
+    - "Print each word in its own color."
+    - "Put a frame around the whole form."
+  answer: 0
+  explanation: "A gap that differs says which box belongs to the word; arrows and colors add more to read, and one frame around all parts nothing."
 
-- question: "The Gestalt principle of closure mainly applies to incomplete geometric shapes, not to text or interface elements."
+- question: "If two fields stand far apart, readers cannot see them as one group."
   type: true-false
   answer: false
-  explanation: "Closure is a general perceptual tendency to complete any incomplete pattern — the visual system fills in missing information to perceive a coherent whole. This applies equally to partially obscured type (we read a partially hidden letter), icons with gaps (the FedEx arrow uses negative space), and spatial groupings in UI where whitespace implies containers even without explicit borders."
+  explanation: "A common panel, frame or look can join them over a distance."
 
-- question: "What practical design advantage does understanding the figure-ground relationship give a designer?"
+- question: "On a web page all links are blue. A blue headline is not a link. What will happen, and what would you change?"
   type: short-answer
-  answer: "It lets the designer control which element the viewer perceives as the subject (figure) versus the background (ground), and use deliberate ambiguity or contrast to direct attention or create visual interest."
-  explanation: "Figure-ground perception is not passive — it flips based on contrast, size, color, and context. A designer who understands this can ensure the primary content always reads as figure against a receding ground, or can exploit ambiguity (as in many logos) to create engaging, memorable imagery. Without this understanding, accidental figure-ground reversals can make important content disappear into the background."
+  answer: "People will click on the headline; give it another look, for example black and larger, and keep blue for links."
+  explanation: "One look for one meaning; a likeness that means nothing misleads."
 ```
 
 ## Explainer
 
-The Gestalt psychologists of early 20th-century Germany made a simple but profound observation: the human visual system does not passively record a scene like a camera — it actively organizes what it sees into meaningful structures. The whole, they argued, is different from the sum of its parts. When you look at three dots arranged in a triangle, you see a triangle, not three isolated dots. This organizing tendency is not learned; it is built into perception itself. Understanding the specific principles that drive it gives designers direct access to how viewers will automatically parse any layout they create.
+People fill in a form, and many write their town into the box for the street. Whose fault is it? Very often the fault is in the layout.
 
-**Proximity** is the most immediately useful principle: elements close to each other are assumed to belong together. This is why a well-designed form groups related fields (first name, last name) with tight spacing and separates unrelated sections with generous whitespace — no labels or borders needed to signal the grouping. **Similarity** adds a second layer: elements that share color, shape, size, or texture are perceived as a category. This is how navigation links signal "these are all the same kind of thing" even when they're spread across a header.
+Readers see groups before they read. Things that are near, alike, framed together or in one line seem to belong together. The page says this without any words.
 
-**Closure** operates when the visual system fills in missing information to perceive a complete shape. You see this in logos built from incomplete outlines (the viewer's mind completes the circle), in partially cropped photographs where you assume the rest of the figure continues beyond the frame, and in whitespace-defined containers in UI where no border is drawn but the spatial enclosure creates an implied box. **Continuity** guides the eye along implied paths — a row of elements suggests a horizontal scan direction; a column suggests vertical. Designers exploit continuity to guide reading order without explicit arrows.
+**A worked example.** A word stands halfway between two boxes, 8 mm from each.
 
-**Figure-ground** is perhaps the subtlest principle: perception alternates between what is treated as the object (figure) and what recedes as context (ground). The famous Rubin's vase (two faces or a vase, depending on which region you treat as figure) is a deliberate exploitation of this ambiguity. In most design contexts you want unambiguous figure-ground separation so the primary content always reads forward — sufficient contrast, clear boundaries, and appropriate negative space all serve this. But intentional figure-ground ambiguity (as in the FedEx logo's hidden arrow) creates memorability by rewarding a second look.
+1. Readers must guess which box it names.
+2. Move the word so that it is 2 mm from its own box.
+3. It is now 14 mm from the other box.
+4. Now readers see pairs.
 
-The key practical insight is that these principles are predictive, not descriptive. You can use them before building anything: sketch a layout and ask which Gestalt forces are active. If proximity is grouping things you don't want grouped, add whitespace. If similarity is creating false categories, differentiate the visual attributes. Gestalt principles do not replace taste or judgment — they are a perceptual grammar that tells you what your viewer will see whether you intended it or not.
+Nothing was added. Only a gap changed. Space can part groups without adding a single line or color.
+
+**Likeness** works too. A STOP button that looks like three light buttons seems to be one of them. Leave more space around it, or give it another form and color.
+
+**On a map,** rivers and roads need two different looks. Where two lines cross, the eye follows the smooth way, so that must be the right way.
+
+**Frames** are strong. A common frame or colored field can join things that stand far apart. But too many frames are noise.
+
+**Gaps in a letter** can be closed by the eye. A letter in stripes still reads when it is large. Test it in the size in which you will use it.
+
+When you mend a page, start with space, then likeness, then frames. Take something away before you add something.
+
+**Check your page** by turning the words into scribbles and circling the groups. Then ask a new reader to do the same. Someone who listens to the page does not hear gaps, so give each group a heading.
+
+These principles describe tendencies. They are not laws, and a test with real readers is still needed.

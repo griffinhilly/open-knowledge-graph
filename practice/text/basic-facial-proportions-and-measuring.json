@@ -1,0 +1,181 @@
+{
+ "title": "Basic face proportions and measuring",
+ "intro": "You are learning a guide for placing features on a drawn head, and how to check it by measuring. Real faces differ from the guide, and your measurement counts.",
+ "errors": {
+  "from-the-hairline": {
+   "means": "You may have measured from the hairline, taking the face for the whole head.",
+   "next": "Find the very top of the head first, then measure down."
+  },
+  "eyes-too-high": {
+   "means": "You may be placing the eyes too high, as many beginners do.",
+   "next": "Halve the whole head, then look again."
+  },
+  "eyes-too-low": {
+   "means": "You may have measured from the wrong end, or placed the eyes too low.",
+   "next": "Say aloud where you measured from."
+  },
+  "wrong-part": {
+   "means": "You may be mixing halves, thirds and fifths.",
+   "next": "Write down your rule: half of the head, a third of the face, or a fifth of the width."
+  },
+  "takes-average-for-law": {
+   "means": "You may be treating the guide as a law.",
+   "next": "Ask what was measured on this head."
+  }
+ },
+ "tasks": {
+  "eyes-and-the-middle": {
+   "title": "Eyes and the middle",
+   "about": "This checks that you can compare measured eye heights with the guide."
+  },
+  "from-one-length": {
+   "title": "Work from one length",
+   "about": "This checks that you can work out places on a head and see where the guide stops fitting."
+  },
+  "fold-measure-place": {
+   "title": "Build a guide head",
+   "materials": "paper, pencil, ruler, eraser",
+   "setup": "A made-up adult seen from the front. The head is {h} cm high and {w} cm wide at the eyes.",
+   "say": "1. Draw an egg this size, very lightly.\n2. Halve the height with a light line. The eyes go here.\n3. Cut the line into five equal parts. Parts two and four are eyes.\n4. Choose a hairline. Cut hairline to chin into thirds: brows, bottom of nose, chin.\n5. Draw ears from brows to bottom of nose.\n6. Measure: is each eye equally far from its edge?\n7. Turn the sheet upside down. Correct one thing.\n8. Erase the guide lines. Change one thing, such as a higher brow. Write by how much.",
+   "watch": [
+    {
+     "see": "If the eyes lie above the line:",
+     "means": "Your hand put them where it expected them.",
+     "next": "Measure from the top of the head, not from the hairline."
+    },
+    {
+     "see": "If the five parts are unequal:",
+     "means": "The eyes were probably drawn before the parts.",
+     "next": "Rule the parts first, then the eyes."
+    },
+    {
+     "see": "If the brows touch the eyes:",
+     "means": "The hairline sits too low.",
+     "next": "Move the hairline up and divide again."
+    },
+    {
+     "see": "If it looks like nobody in particular:",
+     "means": "An average looks like that.",
+     "next": "Move away from it in two places."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nNobody measures or comments on another person’s face or body. You need no photos of real people. There is no ideal: averages are only a place to start."
+  },
+  "three-people-from-one-guide": {
+   "title": "Three made-up people",
+   "materials": "thin paper to trace on, or a window by day; pencil, ruler",
+   "setup": "You change only one measure: {c}.",
+   "say": "1. Draw one guide head with simple lines.\n2. Trace it three times: unchanged, this measure one fifth smaller, one fifth larger.\n3. Write the length in millimeters beside each.\n4. Give all three the same hair and lines.\n5. Lay them side by side and name them.\n6. Which two are easiest to tell apart? Ask a partner, or look after a break.\n7. Try smaller changes, one tenth or one twentieth. When do you stop seeing it?\n8. Last, draw a small child with the eye line below the middle.",
+   "watch": [
+    {
+     "see": "If somebody calls one of the three prettier or ugly:",
+     "means": "This card is about difference, not about a prize.",
+     "next": "Ask what is different, and by how much."
+    },
+    {
+     "see": "If all three look the same:",
+     "means": "The change is too small, or something else changed too.",
+     "next": "Measure again and make the change one third."
+    },
+    {
+     "see": "If other lines have moved as well:",
+     "means": "You cannot tell what made the difference.",
+     "next": "Trace again and change only one measure."
+    },
+    {
+     "see": "When the child head looks like a small adult:",
+     "means": "The eye line may be too high, or the nose too long.",
+     "next": "Move the eyes down and shorten the lower face."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nNobody measures or comments on another person’s face or body. You need no photos of real people. There is no ideal: averages are only a place to start."
+  }
+ },
+ "lines": {
+  "mid": "Measure from the top of the head to the chin. For the adult guide (eyes in the middle), where do these eyes lie? Tap one. Then tap the check mark.",
+  "mid.h": "There is less head above the eyes than below them.",
+  "mid.o": "There is as much head above the eyes as below them.",
+  "mid.l": "There is more head above the eyes than below them.",
+  "mid.w1": "Half of 20 is 10. 7 from the top is higher than the guide.",
+  "mid.w2": "The whole is 18, its half 9. 6 from the top is higher than the guide.",
+  "mid.w3": "24 minus 15 leaves 9 from the top, and half is 12. That is higher than the guide.",
+  "mid.w4": "The head runs over 16 cm, its middle is 8 below the top. Here it is 6. That is higher than the guide.",
+  "mid.w5": "The fold is the middle, so this is higher than the guide.",
+  "mid.w6": "Half of 20 is 10. 10 from the top is just the guide.",
+  "mid.w7": "The whole is 18, its half 9. 9 from the top is just the guide.",
+  "mid.w8": "24 minus 12 leaves 12 from the top, and half is 12. That is just the guide.",
+  "mid.w9": "The head runs over 16 cm, its middle is 8 below the top. Here it is 8. That is just the guide.",
+  "mid.w10": "The fold is the middle, so this is just the guide.",
+  "mid.w11": "Half of 20 is 10. 13 from the top is lower than the guide.",
+  "mid.w12": "The whole is 18, its half 9. 11 from the top is lower than the guide.",
+  "mid.w13": "24 minus 9 leaves 15 from the top, and half is 12. That is lower than the guide.",
+  "mid.w14": "The head runs over 16 cm, its middle is 8 below the top. Here it is 10. That is lower than the guide.",
+  "mid.w15": "The fold is the middle, so this is lower than the guide.",
+  "mid.w16": "3 above and 5 below: the eyes sit above the middle.",
+  "mid.w17": "One third is less than half, so the eyes sit too high for the guide.",
+  "mid.w18": "The part above is shorter, so the eyes are above the middle.",
+  "mid.w19": "The middle is at 5, and 4 comes before it.",
+  "mid.w20": "The fold halves the head.",
+  "mid.w21": "Both parts are equally long.",
+  "mid.w22": "5 is half of 10.",
+  "mid.w23": "Only the middle stays at its place when you turn the head round.",
+  "mid.w24": "Equal parts above and below.",
+  "mid.w25": "6 above and 4 below: the eyes lie below the middle.",
+  "mid.w26": "7 is more than 5. For a baby this is common; the guide is for adults.",
+  "mid.w27": "The part below is shorter, so the eyes are below the middle.",
+  "mid.w28": "The middle is at 5, and 6 comes after it.",
+  "mid.w29": "If the brows are on the middle, the eyes under them are below it.",
+  "mid.w30": "A quarter is only half of a half, so the eyes sit far above the middle.",
+  "len.i1": "How far below the top does the guide put the eyes? Tap one. Then tap the check mark.",
+  "len.i1.why": "Half of 22 is 11.",
+  "len.i2": "How far below the top does the guide put the eyes? Tap one. Then tap the check mark.",
+  "len.i2.why": "Half of 26 is 13.",
+  "len.i3": "How far below the top does the guide put the eyes? Tap one. Then tap the check mark.",
+  "len.i3.why": "Half of 14 is 7.",
+  "len.i4": "How far below the hairline does the guide put the brows? Tap one. Then tap the check mark.",
+  "len.i4.why": "The face has three equal parts in the guide. A third of 15 is 5.",
+  "len.i5": "How far below the hairline does the guide put the brows? Tap one. Then tap the check mark.",
+  "len.i5.why": "The face has three equal parts in the guide. A third of 18 is 6.",
+  "len.i6": "How far below the hairline does the guide put the brows? Tap one. Then tap the check mark.",
+  "len.i6.why": "The face has three equal parts in the guide. A third of 12 is 4.",
+  "len.i7": "How far above the chin does the guide put the bottom of the nose? Tap one. Then tap the check mark.",
+  "len.i7.why": "Bottom of the nose to chin is one of three equal parts: 15 divided by 3 is 5.",
+  "len.i8": "How far above the chin does the guide put the bottom of the nose? Tap one. Then tap the check mark.",
+  "len.i8.why": "Bottom of the nose to chin is one of three equal parts: 21 divided by 3 is 7.",
+  "len.i9": "How wide is one eye in the guide? Tap one. Then tap the check mark.",
+  "len.i9.why": "The guide counts five eye widths across: 15 divided by 5 is 3.",
+  "len.i10": "How wide is one eye in the guide? Tap one. Then tap the check mark.",
+  "len.i10.why": "The guide counts five eye widths across: 20 divided by 5 is 4.",
+  "len.i11": "How wide is one eye in the guide? Tap one. Then tap the check mark.",
+  "len.i11.why": "The guide counts five eye widths across: 10 divided by 5 is 2.",
+  "len.i12": "How far apart does the guide put the inner corners of the two eyes? Tap one. Then tap the check mark.",
+  "len.i12.why": "In the guide one more eye would just fit between the two.",
+  "len.i13": "How far apart does the guide put the inner corners of the two eyes? Tap one. Then tap the check mark.",
+  "len.i13.why": "In the guide one more eye would just fit between the two.",
+  "len.i14": "How tall does the guide draw the ears? Tap one. Then tap the check mark.",
+  "len.i14.why": "From the brows to the bottom of the nose is one third: 18 divided by 3 is 6.",
+  "len.i15": "Where does the guide put the brows, measured from the top of the head? Tap one. Then tap the check mark.",
+  "len.i15.why": "6 cm to the hairline and one third of 18, which is 6: together 12.",
+  "len.i16": "What was measured wrongly? Tap one. Then tap the check mark.",
+  "len.i16.why": "Half of the face is lower than half of the head.",
+  "len.i17": "What do you draw? Tap one. Then tap the check mark.",
+  "len.i17.why": "The guide is a start. What you measured on this head counts.",
+  "len.i18": "What follows? Tap one. Then tap the check mark.",
+  "len.i18.why": "Faces differ. A rule that many faces do not fit is no law.",
+  "len.i19": "Which change makes the head look younger to many viewers? Tap one. Then tap the check mark.",
+  "len.i19.why": "Small children have a large skull above a small face.",
+  "len.i20": "Does the guide still fit? Tap one. Then tap the check mark.",
+  "len.i20.why": "When the head tilts, some parts turn away and look shorter.",
+  "len.i21": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "len.i21.why": "Nearer to your eye the pencil covers more. Keep the arm straight both times.",
+  "len.i22": "What can you say? Tap one. Then tap the check mark.",
+  "len.i22.why": "Distances differ from face to face. Neither is better.",
+  "len.i23": "What do you do? Tap one. Then tap the check mark.",
+  "len.i23.why": "The guide helps you to notice the difference. Then you draw what is there.",
+  "len.i24": "How do you find the middle for the eyes? Tap one. Then tap the check mark.",
+  "len.i24.why": "The hat stands above the skull, and the brim lies below its top. Feel for the round form."
+ },
+ "words": {
+  "In one study of more than 1,000 young adults, only about one in three had eyes exactly one eye width apart.": "Suppose only one in three measured faces has eyes exactly one eye width apart."
+ }
+}

@@ -21,6 +21,14 @@
   "swaps-two-steps": {
    "means": "You may know the parts but not the link between them.",
    "next": "Ask of each pair which one makes the other possible."
+  },
+  "missed-in-both": {
+   "means": "It is not in the old texts, so you may take it for something added. But they say the opposite.",
+   "next": "Name the line that speaks against it."
+  },
+  "does-not-fit-the-picture": {
+   "means": "It may not fit your picture of gods and beginnings, so you may think the texts say otherwise.",
+   "next": "Look at the lesson: which line tells it?"
   }
  },
  "tasks": {

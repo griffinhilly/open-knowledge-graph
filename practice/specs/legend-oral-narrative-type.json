@@ -62,6 +62,11 @@
    "looks": "says that it does not claim to be true",
    "suggests": "it may only be hard to believe",
    "next": "ask: does the teller say that it happened?"
+  },
+  "overlooks-the-old-source": {
+   "looks": "calls it added though it is in the oldest source",
+   "suggests": "may have missed that the oldest source already has it",
+   "next": "ask which source is the oldest, and what it tells"
   }
  },
  "tasks": [
@@ -177,7 +182,7 @@
       "t": "Children leave Hamelin: a church window from about 1300 is said to have shown it.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w10"
@@ -186,7 +191,7 @@
       "t": "Robin Hood is an outlaw already in the first ballads that we have.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w11"
@@ -195,7 +200,7 @@
       "t": "Arthur as a leader in war: the first text that tells of his battles is from the 9th century.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w12"
@@ -204,7 +209,7 @@
       "t": "Tell and the shot at the apple: both are in the White Book of Sarnen of 1474.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w13"
@@ -213,7 +218,7 @@
       "t": "The hitchhiker who vanishes from the car: the first collection of reports, in the 1940s, has 79 of them.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w14"
@@ -222,7 +227,7 @@
       "t": "“The stone fell from the sky,” says the entry of the priest who was there that night.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w15"
@@ -231,7 +236,7 @@
       "t": "The bell that rings by itself is in the oldest of the five versions, and in the other four as well.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w16"
@@ -240,7 +245,7 @@
       "t": "The bridge: the earliest letter on the matter, two weeks after the storm, already names it.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w17"
@@ -249,7 +254,7 @@
       "t": "A song from the year of the shipwreck already mentions the captain’s dog.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w18"
@@ -258,7 +263,7 @@
       "t": "The lost ring is in the first letter about the wedding, and in every later account.",
       "g": "o",
       "e": {
-       "l": "says-added-too-soon",
+       "l": "overlooks-the-old-source",
        "u": "says-it-is-open"
       },
       "w": "w29"

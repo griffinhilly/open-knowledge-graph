@@ -37,6 +37,14 @@
   "adds-instead": {
    "means": "Your child may be taking the first idea.",
    "next": "Act the story out with easy whole numbers."
+  },
+  "sees-one-change-only": {
+   "means": "Your child may have counted the change of one number only.",
+   "next": "Compare the numbers one at a time and ask, \"Did both change?\""
+  },
+  "turns-the-change-round": {
+   "means": "Your child may have turned the change round. The first number changed, and the pieces did not.",
+   "next": "Ask, \"Is there more to cut up now, or less?\""
   }
  },
  "tasks": {

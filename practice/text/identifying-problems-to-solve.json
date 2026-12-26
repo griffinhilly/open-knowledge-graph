@@ -25,6 +25,10 @@
   "too-big": {
    "means": "Your child cares about it, which is good.",
    "next": "Ask, \"Which small piece of it happens near us?\""
+  },
+  "overlooks-the-clear-words": {
+   "means": "Your child may have missed that this says just what goes wrong.",
+   "next": "Ask, \"What would I see if I stood there?\""
   }
  },
  "tasks": {

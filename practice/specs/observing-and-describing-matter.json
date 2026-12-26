@@ -70,6 +70,11 @@
    "looks": "would taste or smell something unknown",
    "suggests": "tasting is how we learn about food",
    "next": "say: never taste or sniff something unknown; look, and ask a grown-up"
+  },
+  "hears-praise-or-blame": {
+   "looks": "takes a plain remark for a liking",
+   "suggests": "may hear praise or blame in a plain remark",
+   "next": "ask: would everybody who looks have to agree?"
   }
  },
  "lines": {
@@ -130,7 +135,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -138,7 +143,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -146,7 +151,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -154,7 +159,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -162,7 +167,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -170,7 +175,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {
@@ -178,7 +183,7 @@
       "g": "seen",
       "e": {
        "guess": "guess-or-noticed",
-       "like": "mixes-noticing-and-liking"
+       "like": "hears-praise-or-blame"
       }
      },
      {

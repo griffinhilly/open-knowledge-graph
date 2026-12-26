@@ -1,0 +1,178 @@
+{
+ "title": "Lost and found edges",
+ "intro": "You are learning when an edge shows and when it disappears. You also learn how a viewer fills in what you leave unclear.",
+ "errors": {
+  "sees-an-edge-by-knowing": {
+   "means": "You may be calling an edge clear because you know the thing is there, though the grays are alike.",
+   "next": "Cover the names and compare only the two numbers."
+  },
+  "overlooks-strong-contrast": {
+   "means": "You may be calling an edge lost though the grays differ much, as if dark always meant lost.",
+   "next": "Subtract the two numbers."
+  },
+  "judges-by-one-side": {
+   "means": "You may be looking at only one of the two sides, but an edge needs two neighbors.",
+   "next": "Say both grays aloud."
+  },
+  "takes-lost-for-unfinished": {
+   "means": "You may be taking a planned lost edge for a mistake, expecting a line around everything.",
+   "next": "Look for found pieces nearby and ask whether they carry the shape."
+  },
+  "makes-a-rule-too-strong": {
+   "means": "You may be making a tip into a rule that does not always hold.",
+   "next": "Look for one picture in which it fails."
+  }
+ },
+ "tasks": {
+  "lost-soft-or-found": {
+   "title": "Lost, soft or found?",
+   "about": "This checks that you can judge an edge from the two grays."
+  },
+  "what-the-missing-line-does": {
+   "title": "What the missing line does",
+   "about": "This checks that you can lose an edge on purpose and predict what a viewer sees."
+  },
+  "match-the-gray": {
+   "title": "Match the gray",
+   "materials": "pencil, paper, eraser, a paper strip with a hole as big as a pea",
+   "setup": "Draw {a} with very light lines. The light comes from one side.",
+   "say": "1. Shade the light side and dark side of your object.\n2. Now lose one edge without rubbing: {how}.\n3. Lay the hole over the edge. Can you see where one side stops?\n4. On the other side, make the two grays as different as you can.\n5. Turn the sheet upside down, squint and trace the rim until you lose it.\n6. Mark that spot on the back. Is it where you wanted it?\n7. Show a partner for three seconds, or look again yourself. What is it?",
+   "watch": [
+    {
+     "see": "If you still see a thin line in the hole:",
+     "means": "The first outline is too dark.",
+     "next": "Lift it with the eraser and match the grays again."
+    },
+    {
+     "see": "If the thing can no longer be told:",
+     "means": "Too much of the rim is lost.",
+     "next": "Find one short piece again, near the top."
+    },
+    {
+     "see": "If the lost edge looks like a smudge:",
+     "means": "It was rubbed and not matched.",
+     "next": "Add gray on the lighter side with strokes."
+    },
+    {
+     "see": "If both sides are lost:",
+     "means": "The background is the same everywhere.",
+     "next": "Change the background on one side only."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "hide-and-show": {
+   "title": "Hide and show",
+   "materials": "pencil, paper, eraser",
+   "setup": "Your scene, from your head with no real person: {s}.",
+   "say": "1. Draw it small, as big as a playing card, in light lines.\n2. Write a number on each part, 0 for white to 10 for black.\n3. Circle neighbors that differ by 1 or less. Those edges get lost.\n4. Think: {q}\n5. Shade by your numbers. Draw no outline at a circled place.\n6. Cover a lost part with your thumb. Does the picture say the same?\n7. Change one number to find an edge again. What does it say now?",
+   "watch": [
+    {
+     "see": "If no two neighbors are alike:",
+     "means": "Then nothing gets lost.",
+     "next": "Move one number until it meets its neighbor."
+    },
+    {
+     "see": "If an outline runs round a circled place:",
+     "means": "Your hand drew what it knows.",
+     "next": "Erase it there and shade both sides alike."
+    },
+    {
+     "see": "If the dark takes the most important thing:",
+     "means": "The plan and the story do not fit yet.",
+     "next": "Put the biggest step in gray at that thing."
+    },
+    {
+     "see": "If somebody reads the scene another way:",
+     "means": "Lost edges leave room for guesses.",
+     "next": "Find one more short edge, or keep the riddle."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "gray": "Gray steps run from 0 (white paper) to 10 (black). Our rule here uses the difference. 0 or 1 is lost, 2 to 4 is soft, 5 or more is found. Which edge is this? Tap one. Then tap the check mark.",
+  "gray.l": "The two sides are at most one step apart.",
+  "gray.s": "The two sides are two to four steps apart.",
+  "gray.f": "The two sides are five or more steps apart.",
+  "gray.w1": "9 minus 9 is 0. The hair melts into the wall.",
+  "gray.w2": "1 minus 0 is 1. Light can swallow an edge as well as dark.",
+  "gray.w3": "8 minus 7 is 1. Two shadows run together.",
+  "gray.w4": "The difference is 0, although a cat and a sofa are very different things.",
+  "gray.w5": "The difference is 0. You know the roof is there, but its rim is lost.",
+  "gray.w6": "10 minus 9 is 1. The coat sinks into the street.",
+  "gray.w7": "7 minus 6 is 1, so the sleeve has no clear rim there.",
+  "gray.w8": "3 minus 2 is 1. A pale dog can get lost in pale sand.",
+  "gray.w9": "The difference is 0, so the trunk melts into the hedge.",
+  "gray.w10": "3 minus 2 is 1. The boat is hardly there.",
+  "gray.w11": "6 minus 4 is 2: you see it, but it does not jump out.",
+  "gray.w12": "7 minus 5 is 2, a quiet edge.",
+  "gray.w13": "4 minus 1 is 3. The hill shows without shouting.",
+  "gray.w14": "8 minus 5 is 3, so the edge stays quiet.",
+  "gray.w15": "8 minus 4 is 4, the last step that still counts as soft here.",
+  "gray.w16": "4 minus 2 is 2. Pale does not mean lost: compare both sides.",
+  "gray.w17": "6 minus 3 is 3. Both are middle grays, but not the same.",
+  "gray.w18": "10 minus 7 is 3. Two dark things can still differ.",
+  "gray.w19": "9 minus 5 is 4, just below the line for found.",
+  "gray.w20": "2 minus 0 is 2. Two light things can still differ.",
+  "gray.w21": "9 minus 0 is 9. Nothing in this picture is easier to see.",
+  "gray.w22": "10 minus 1 is 9, so every feather at the rim shows.",
+  "gray.w23": "7 minus 1 is 6, a clear edge.",
+  "gray.w24": "8 minus 2 is 6, a clear edge.",
+  "gray.w25": "6 minus 1 is 5. Five is enough for found.",
+  "gray.w26": "10 minus 0 is 10, the strongest edge there is.",
+  "gray.w27": "9 minus 2 is 7. The hand stands out from the coat.",
+  "gray.w28": "5 minus 0 is 5. Even a middle gray is found against white.",
+  "gray.w29": "8 minus 0 is 8. The moon is cut out sharply.",
+  "gray.w30": "9 minus 3 is 6, a clear edge.",
+  "edge.i1": "Why does the hat still read as a hat? Tap one. Then tap the check mark.",
+  "edge.i1.why": "Clear pieces nearby let the mind complete the shape.",
+  "edge.i2": "Which change does it without any rubbing? Tap one. Then tap the check mark.",
+  "edge.i2.why": "An edge gets lost when both sides have the same gray.",
+  "edge.i3": "Where is its edge lost? Tap one. Then tap the check mark.",
+  "edge.i3.why": "5 beside 5 has no difference. 5 beside 10 has.",
+  "edge.i4": "How can you test whether this is a lost edge? Tap one. Then tap the check mark.",
+  "edge.i4.why": "If the found parts lead a viewer to the hidden side, the edge is lost and not missing.",
+  "edge.i5": "What is wrong with this rule? Tap one. Then tap the check mark.",
+  "edge.i5.why": "No fixed share holds. A paper-cut picture has only found edges.",
+  "edge.i6": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "edge.i6.why": "Light beside light is lost as well.",
+  "edge.i7": "What does that show you? Tap one. Then tap the check mark.",
+  "edge.i7.why": "Squinting hides details. Edges with little difference vanish first.",
+  "edge.i8": "Is the edge lost? Tap one. Then tap the check mark.",
+  "edge.i8.why": "Rubbing makes it softer. The big step from black to white still shows.",
+  "edge.i9": "What carries the shape of the boy? Tap one. Then tap the check mark.",
+  "edge.i9.why": "The coat has no visible edge. The light places show where he is.",
+  "edge.i10": "What could help? Tap one. Then tap the check mark.",
+  "edge.i10.why": "If her neighbors get quiet, her clear edges stand out.",
+  "edge.i11": "What is the smallest repair? Tap one. Then tap the check mark.",
+  "edge.i11.why": "A short found piece is often enough to lead the eye.",
+  "edge.i12": "What is a fair way to check? Tap one. Then tap the check mark.",
+  "edge.i12.why": "One viewer may miss it. Several show whether the found pieces lead far enough.",
+  "edge.i13": "Which side has the found edge? Tap one. Then tap the check mark.",
+  "edge.i13.why": "7 beside 2 differs by 5. 2 beside 2 does not differ.",
+  "edge.i14": "What happens to the edge in a pencil drawing? Tap one. Then tap the check mark.",
+  "edge.i14.why": "A pencil shows light and dark, not color.",
+  "edge.i15": "What did you draw there? Tap one. Then tap the check mark.",
+  "edge.i15.why": "At that place no edge is visible. The line comes from knowing the pear.",
+  "edge.i16": "Which one would a viewer see first? Tap one. Then tap the check mark.",
+  "edge.i16.why": "9 minus 3 is 6, the biggest step of the three.",
+  "edge.i17": "Why? Tap one. Then tap the check mark.",
+  "edge.i17.why": "The collar did not change, but its neighbor did.",
+  "edge.i18": "What did that cost? Tap one. Then tap the check mark.",
+  "edge.i18.why": "Without any clear edge the shapes run into one gray.",
+  "edge.i19": "What may happen to the edge that was lost? Tap one. Then tap the check mark.",
+  "edge.i19.why": "Light changes the grays, and the grays make the edge.",
+  "edge.i20": "What makes this hard? Tap one. Then tap the check mark.",
+  "edge.i20.why": "Begin with faint lines, so that some of them can vanish.",
+  "edge.i21": "What can you say for sure? Tap one. Then tap the check mark.",
+  "edge.i21.why": "You can see the difference. Which is better depends on the aim.",
+  "edge.i22": "How many sides of the sheet have a found or soft edge? Tap one. Then tap the check mark.",
+  "edge.i22.why": "Only the side with the shadow has a step in gray. The others are lost in white.",
+  "edge.i23": "Where do you put the biggest step in gray? Tap one. Then tap the check mark.",
+  "edge.i23.why": "A big step from light to dark draws the eye. Put it where you want it.",
+  "edge.i24": "What does a viewer usually do? Tap one. Then tap the check mark.",
+  "edge.i24.why": "We fill in the rest if the found pieces fit together."
+ }
+}

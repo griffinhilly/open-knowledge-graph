@@ -50,7 +50,7 @@
   },
   "gap-does-not-matter": {
    "looks": "misses a gap or something that carries no current",
-   "suggests": "a tiny gap is easy to overlook",
+   "suggests": "may have missed a gap, something that carries no current, or two wires at the same end of the battery",
    "next": "trace the loop with a finger, without lifting it"
   },
   "misses-the-loop": {

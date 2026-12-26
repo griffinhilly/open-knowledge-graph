@@ -54,8 +54,8 @@
   },
   "misreads-the-spot": {
    "looks": "misses that the tip was in the wrong place",
-   "suggests": "may trust any number",
-   "next": "ask: where did the tip sit?"
+   "suggests": "may trust any sign or number, also one taken in the wrong way",
+   "next": "ask yourself: where did the tip sit, or was nothing measured?"
   },
   "wrong-group": {
    "looks": "puts it in another group, with no clear pattern",

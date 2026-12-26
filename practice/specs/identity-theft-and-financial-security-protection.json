@@ -92,6 +92,16 @@
    "looks": "picks the largest or the smallest one",
    "suggests": "may have gone by the size of the sum",
    "next": "a theft can be small or large. Look for the receipt"
+  },
+  "mixes-up-the-freeze-rules": {
+   "looks": "has a rule of the freeze or the fraud alert wrong",
+   "suggests": "the two are easy to mix up, and there are many rumors",
+   "next": "a freeze is asked for at each bureau, stays until it is lifted and leaves the score alone; a fraud alert is asked for at one"
+  },
+  "sees-one-account-only": {
+   "looks": "does not see what a password, a code or a mail account opens",
+   "suggests": "may look at one account by itself",
+   "next": "ask: what else could a thief open with this, and what would still stop them?"
   }
  },
  "tasks": [
@@ -640,7 +650,7 @@
       "show": "Ravi uses one password for mail, games and shop. The game site is broken into.",
       "a": "mail and shop as well",
       "no": {
-       "only the game": "one-lock-for-all",
+       "only the game": "sees-one-account-only",
        "nothing, if he plays no more": "waits"
       }
      },
@@ -667,8 +677,8 @@
       "show": "A friend says: “A freeze ruins your credit score.”",
       "a": "It does not change the score.",
       "no": {
-       "It lowers it a little each month.": "one-lock-for-all",
-       "It lowers it until it is lifted.": "one-lock-for-all"
+       "It lowers it a little each month.": "mixes-up-the-freeze-rules",
+       "It lowers it until it is lifted.": "mixes-up-the-freeze-rules"
       }
      },
      {
@@ -695,7 +705,7 @@
       "a": "it opens her account, so nobody gets it",
       "no": {
        "it proves to the bank that he works there": "uses-the-strangers-way",
-       "it is of no use to him": "one-lock-for-all"
+       "it is of no use to him": "sees-one-account-only"
       }
      },
      {
@@ -712,7 +722,7 @@
       "show": "A site offers a contest and asks for a social security number.",
       "a": "leave the site; a contest needs no such number",
       "no": {
-       "give a friend's number": "makes-it-worse",
+       "give a friend's number": "waits",
        "give it, since the site has a lock and looks nice": "uses-the-strangers-way"
       }
      },
@@ -739,8 +749,8 @@
       "show": "A code by text or a code from an app: which is safer than a password alone?",
       "a": "Both are safer than none.",
       "no": {
-       "Neither helps at all.": "one-lock-for-all",
-       "With a code, any password will do.": "one-lock-for-all"
+       "Neither helps at all.": "sees-one-account-only",
+       "With a code, any password will do.": "sees-one-account-only"
       }
      },
      {
@@ -757,8 +767,8 @@
       "show": "One bureau is told to freeze the report of Bela.",
       "a": "Each must be asked separately.",
       "no": {
-       "They are told by themselves.": "one-lock-for-all",
-       "They do not matter.": "one-lock-for-all"
+       "They are told by themselves.": "mixes-up-the-freeze-rules",
+       "They do not matter.": "mixes-up-the-freeze-rules"
       }
      },
      {
@@ -766,8 +776,8 @@
       "show": "Bela places a fraud alert at one bureau.",
       "a": "The first one must tell them.",
       "no": {
-       "They never hear of it.": "one-lock-for-all",
-       "Bela has to pay them.": "one-lock-for-all"
+       "They never hear of it.": "mixes-up-the-freeze-rules",
+       "Bela has to pay them.": "mixes-up-the-freeze-rules"
       }
      },
      {
@@ -776,7 +786,7 @@
       "a": "New passwords for other sites are sent there.",
       "no": {
        "It has the most letters, so it needs the longest one.": "waits",
-       "It is not; only the bank counts.": "one-lock-for-all"
+       "It is not; only the bank counts.": "sees-one-account-only"
       }
      },
      {
@@ -784,7 +794,7 @@
       "show": "Grandpa keeps his password on a note under the keyboard at the club.",
       "a": "Anybody in the room can read it.",
       "no": {
-       "It is too long.": "one-lock-for-all",
+       "It is too long.": "waits",
        "Nothing, it is only a club.": "waits"
       }
      },
@@ -811,8 +821,8 @@
       "show": "A page wants a second email and a phone number in case Ana forgets her password.",
       "a": "She can get her account back.",
       "no": {
-       "It makes the page look better.": "one-lock-for-all",
-       "The page can then guess her password.": "one-lock-for-all"
+       "It makes the page look better.": "sees-one-account-only",
+       "The page can then guess her password.": "sees-one-account-only"
       }
      },
      {
@@ -838,8 +848,8 @@
       "show": "Cem wants a password that he can keep in his head.",
       "a": "several words that have nothing to do with him",
       "no": {
-       "his name, his birth year and the name of his street": "makes-it-worse",
-       "the word “password” with a 1": "makes-it-worse"
+       "his name, his birth year and the name of his street": "waits",
+       "the word “password” with a 1": "waits"
       }
      },
      {
@@ -865,8 +875,8 @@
       "show": "A freeze has been on for two years.",
       "a": "No, it lasts until you lift it.",
       "no": {
-       "Yes, after one year.": "one-lock-for-all",
-       "Yes, after 90 days.": "one-lock-for-all"
+       "Yes, after one year.": "mixes-up-the-freeze-rules",
+       "Yes, after 90 days.": "mixes-up-the-freeze-rules"
       }
      }
     ]

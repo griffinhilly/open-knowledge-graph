@@ -29,6 +29,10 @@
   "doubts-a-right-answer": {
    "means": "You said no to a right answer. The word may lack the ending “-ly.”",
    "next": "Ask: what does the word tell about?"
+  },
+  "reason-spoils-the-answer": {
+   "means": "The answer is right. The weak reason may have put you off.",
+   "next": "Judge the answer first, and only then the reason."
   }
  },
  "tasks": {

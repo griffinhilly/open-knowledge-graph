@@ -1,0 +1,195 @@
+{
+ "title": "Stage directions",
+ "intro": "You are learning to read the unspoken parts of a script and to ask what an audience could see or hear.",
+ "errors": {
+  "action-for-tone": {
+   "means": "Both stand in brackets beside a name, so they can blur.",
+   "next": "Ask whether it changes the voice or the body."
+  },
+  "scene-for-action": {
+   "means": "A place and an event in it can both be seen.",
+   "next": "Ask whether it is there when the curtain opens or somebody does it."
+  },
+  "effect-for-scene": {
+   "means": "Light, sound and place all make up the world of the play.",
+   "next": "Ask whether it is built and put there, or switched on and heard."
+  },
+  "effect-for-action": {
+   "means": "Both happen during the scene, so who does it may have slipped past.",
+   "next": "Ask whether an actor or the crew does it."
+  },
+  "playable": {
+   "means": "It may look hard to play.",
+   "next": "Ask what an actor or the crew would do."
+  },
+  "sounds-odd": {
+   "means": "What is odd may have seemed impossible.",
+   "next": "Ask whether you could see or hear it."
+  }
+ },
+ "tasks": {
+  "what-does-it-give": {
+   "title": "What does it give?",
+   "about": "This checks that you can name what a stage direction gives."
+  },
+  "what-can-nobody-see": {
+   "title": "What can nobody see?",
+   "about": "This checks that you can spot the part that no audience could see or hear."
+  },
+  "one-direction-two-ways": {
+   "title": "One direction, two ways",
+   "materials": "a partner, or two objects that you move and speak for",
+   "setup": "The scene:\n{s}\nThe direction to test:\n{d}",
+   "say": "What does the script fix, and what does it leave open?\nPlay it, following the direction exactly.\nFollow it just as exactly and mean something else. For example: {v}.\nWhat changed: speed, distance, look or pause?\nNow go against it once. What is lost and gained?\nChoose which of the three you would show, and say why.",
+   "watch": [
+    {
+     "see": "If both versions look the same:",
+     "means": "The change is only in your head.",
+     "next": "Change one thing that a camera could film."
+    },
+    {
+     "see": "If you are adding new lines:",
+     "means": "Then it is a different scene.",
+     "next": "Keep the words and change the pause."
+    },
+    {
+     "see": "If you say that the direction decides everything:",
+     "means": "It names the deed, not the reason.",
+     "next": "Ask who chose how long the pause was."
+    },
+    {
+     "see": "If you talk it over and do not play:",
+     "means": "That is common.",
+     "next": "Play first and talk later."
+    }
+   ],
+   "safety": "Stay at floor level, and hold or push nobody."
+  },
+  "directions-for-strangers": {
+   "title": "Directions for strangers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A scene of one minute:\n{p}\nThe rule:\n{n}",
+   "say": "Write the script: place, entrances, actions and one sound.\nStrike out what nobody could see or hear.\nLeave one thing open on purpose and mark it for yourself.\nGive it to two people and stay quiet while they play. Alone, play it a day later, exactly as written.\nWhere did they ask or guess?\nMend one direction. Keep one that led to a good surprise.",
+   "watch": [
+    {
+     "see": "If you wrote “She is sad about her old school”:",
+     "means": "This cannot be seen.",
+     "next": "Write what she does, so that we would guess it."
+    },
+    {
+     "see": "If every finger movement is set:",
+     "means": "Then nothing is left for the players, and it is slow to read.",
+     "next": "Keep the three directions that carry the scene."
+    },
+    {
+     "see": "If the players do something quite different:",
+     "means": "The direction can be read two ways, or was too short.",
+     "next": "Find the word that sent them there."
+    },
+    {
+     "see": "If you call out what you meant:",
+     "means": "The page has to do it.",
+     "next": "Write it down, then try again."
+    }
+   ],
+   "safety": "Use no real knives, flames or high places in the scene."
+  }
+ },
+ "lines": {
+  "gives": "What does this stage direction give? Tap one. Then tap the check mark.",
+  "gives.w1": "It says where we are and what stands there.",
+  "gives.w": "The place or the time.",
+  "gives.w2": "It gives the place and the time.",
+  "gives.w3": "Where and when.",
+  "gives.w4": "It describes the room before anybody comes.",
+  "gives.w5": "It is the place, with the things in it.",
+  "gives.w6": "Time and place of the scene.",
+  "gives.w7": "The room as we find it.",
+  "gives.w8": "Place and season.",
+  "gives.w9": "Place and year.",
+  "gives.w10": "“Exit” means that she goes off the stage.",
+  "gives.d": "Something that a person does.",
+  "gives.w11": "It is an action.",
+  "gives.w12": "He does it with his body.",
+  "gives.w13": "Nothing is said. She counts.",
+  "gives.w14": "They come on stage.",
+  "gives.w15": "They move.",
+  "gives.w16": "Two actions, one after the other.",
+  "gives.w17": "He changes his position.",
+  "gives.w18": "We see her do it.",
+  "gives.w19": "The bracket tells how loud the line is.",
+  "gives.h": "How a line is said.",
+  "gives.w20": "It is about the voice.",
+  "gives.w21": "It tells how the words should sound.",
+  "gives.w22": "“Sweetly” is the tone of the line.",
+  "gives.w23": "It gives the speed.",
+  "gives.w24": "It gives the mood in the voice.",
+  "gives.w25": "It tells which voice she uses.",
+  "gives.w26": "It gives the speed of the line.",
+  "gives.w27": "It is about how the words are said.",
+  "gives.w28": "That is done with the lamps.",
+  "gives.e": "Light or sound from the crew.",
+  "gives.w29": "The sound comes from the crew.",
+  "gives.w30": "All the lights go out at once.",
+  "gives.w31": "It is a sound that is played in.",
+  "gives.w32": "No actor does it. We hear it from offstage.",
+  "gives.w33": "The lamps change.",
+  "gives.w34": "We hear it, but nobody on stage is playing.",
+  "gives.w35": "One lamp picks out one thing.",
+  "gives.w36": "A sound, and then its end.",
+  "play.i1": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i1.why": "The wish lies in her past. The boot cake is odd, but it can be made.",
+  "play.i2": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i2.why": "Curtains can be seen. Who gave them can’t.",
+  "play.i3": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i3.why": "We hear this laugh, and not the months before it.",
+  "play.i4": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i4.why": "She can look thoughtful, but nobody will see “seven”.",
+  "play.i5": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i5.why": "We see the suit and the soup. A direction about what we will never learn cannot be played.",
+  "play.i6": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i6.why": "Being smarter could show later, by what it does. This walk does not show it.",
+  "play.i7": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i7.why": "We don’t see the house. The cello and its wrong notes can be heard.",
+  "play.i8": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i8.why": "We see a coat that does not fit. Whose it is must be said by somebody.",
+  "play.i9": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i9.why": "We see one letter. The other two would have to be mentioned or shown.",
+  "play.i10": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i10.why": "No bird comes, and so his fear stays hidden. An umbrella tree can be built.",
+  "play.i11": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i11.why": "Six places we can count. What she knows we cannot see.",
+  "play.i12": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i12.why": "The yawn may let us guess, but it can have other reasons.",
+  "play.i13": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i13.why": "We see the wall and hear the gull. What the author believes stays on paper.",
+  "play.i14": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i14.why": "No one in the hall can see a price.",
+  "play.i15": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i15.why": "His village would have to be named by someone.",
+  "play.i16": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i16.why": "Chairs and popcorn can be seen, but not a day that did not take place.",
+  "play.i17": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i17.why": "Two noses are easy to show, and the shop is not.",
+  "play.i18": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i18.why": "That is a note to the reader. A pause may give the line weight, but it can’t say this.",
+  "play.i19": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i19.why": "Next year lies outside the scene.",
+  "play.i20": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i20.why": "Since nobody could read it, nobody can know how it was spelled.",
+  "play.i21": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i21.why": "Four minutes can’t be seen in a face.",
+  "play.i22": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i22.why": "We hear that nobody mentions it, but not that they agreed on this.",
+  "play.i23": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i23.why": "The tune can be heard. Where it comes from can’t.",
+  "play.i24": "Which part can no audience see or hear? Tap one. Then tap the check mark.",
+  "play.i24.why": "The audience may well think that it is a mistake."
+ },
+ "words": {
+  "what will be next year": "next year’s events",
+  "the hand that helps": "the hand that helps out",
+  "that the curtains were a present": "who gave the curtains",
+  "his whistling": "his cheerful whistling"
+ }
+}

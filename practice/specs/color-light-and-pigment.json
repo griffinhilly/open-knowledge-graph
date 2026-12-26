@@ -1,0 +1,905 @@
+{
+ "topic": "color-light-and-pigment",
+ "learner": "self",
+ "understand": {
+  "chain": "color needs three things: light that falls on something or shines, a thing that sends part of it on, and an eye",
+  "send": "a thing can send out light itself (screen), send back part of the light that falls on it (paint, print, leaf), or let part of it through (stained glass, filter)",
+  "pigment": "a pigment is a colored powder in paint or ink; it soaks up part of the light and sends back the rest",
+  "lamp": "change the light and the same thing can look different; without red light nothing looks red",
+  "steady": "the brain corrects for the light, so white paper seems white by day and by lamp; a strongly colored lamp defeats it",
+  "model": "red, green and blue light is a simple model that is good enough for the game; real things send back a little of many colors",
+  "twin": "this page: why one thing has a color, and what light does to it; what comes out when colors are mixed is on mixing-colors-additive-and-subtractive"
+ },
+ "can": {
+  "lamp": {
+   "claim": "transfer",
+   "does": "works out the look of a thing under a colored lamp"
+  },
+  "source": {
+   "claim": "recognize",
+   "does": "says whether a color comes from sent, returned or passed light"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "compares one set of colors in two lights and explains the difference"
+  },
+  "advise": {
+   "claim": "produce",
+   "does": "writes advice for choosing a color where the light will be different"
+  }
+ },
+ "errors": {
+  "keeps-the-daylight-color": {
+   "looks": "gives the color seen in daylight",
+   "suggests": "may think that the color sits in the thing alone",
+   "next": "ask: is that light in the lamp at all?"
+  },
+  "takes-the-lamp-color": {
+   "looks": "gives the color of the lamp",
+   "suggests": "may think that a lamp paints things",
+   "next": "ask what the thing sends back of this light"
+  },
+  "blacks-out": {
+   "looks": "calls it black though some light comes back",
+   "suggests": "may have looked for all parts at once",
+   "next": "one shared color of light is enough to see something"
+  },
+  "adds-lamp-and-thing": {
+   "looks": "adds the lamp and the thing together",
+   "suggests": "treats the thing as a second lamp",
+   "next": "the thing sends no new light; it only keeps or returns"
+  },
+  "takes-it-for-a-lamp": {
+   "looks": "says that it shines by itself",
+   "suggests": "may go by how bright it looks",
+   "next": "ask: would you see it in a dark room?"
+  },
+  "takes-it-for-a-surface": {
+   "looks": "says that light comes back from it",
+   "suggests": "may think of solid colored things only",
+   "next": "ask: where is the light, in front, behind or inside?"
+  },
+  "takes-it-for-a-filter": {
+   "looks": "says that light passes through",
+   "suggests": "may go by glass or shine",
+   "next": "ask: is there light behind it that you see through it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-lamp-one-thing",
+   "can": "lamp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lamp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A card looks white in daylight, since it sends back red, green and blue light. Now the only lamp gives only red light.",
+      "a": "red",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The stage lamp gives only green light. A scarf hangs in its beam. By day the scarf is white: it returns red, green and blue light.",
+      "a": "green",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "By day you call this ticket white. It can send back red, green and blue light. Tonight it gets only blue light.",
+      "a": "blue",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In the dark hall, one lamp sends red and green light together onto a cup. The cup returns red, green and blue light, so by day it is white.",
+      "a": "yellow",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Green and blue light together falls on a toy brick. The toy brick is white at the window at noon and sends back red, green and blue light.",
+      "a": "cyan (green-blue)",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A label says: “cap, white”. That is its daylight color, because it returns red, green and blue light. The lamp above gives red and blue light together.",
+      "a": "magenta (pink-violet)",
+      "no": {
+       "white": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You carry a sock from the sunlight into a room lit with only green light. Outside it was red, for it sends back red light.",
+      "a": "nearly black",
+      "no": {
+       "red": "keeps-the-daylight-color",
+       "green": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "What a kite returns: red light. How it looks by day: red. What the lamp sends: only blue light.",
+      "a": "nearly black",
+      "no": {
+       "red": "keeps-the-daylight-color",
+       "blue": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The stage lamp gives only red light. A folder hangs in its beam. By day the folder is red: it returns red light.",
+      "a": "red",
+      "no": {
+       "nearly black": "blacks-out",
+       "white": "adds-lamp-and-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "By day you call this ribbon red. It can send back red light. Tonight it gets red and green light together.",
+      "a": "red",
+      "no": {
+       "yellow": "takes-the-lamp-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the dark hall, one lamp sends green and blue light together onto a bucket. The bucket returns red light, so by day it is red.",
+      "a": "nearly black",
+      "no": {
+       "red": "keeps-the-daylight-color",
+       "cyan (green-blue)": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Only red light falls on a flag. The flag is green at the window at noon and sends back green light.",
+      "a": "nearly black",
+      "no": {
+       "green": "keeps-the-daylight-color",
+       "red": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A label says: “card, green”. That is its daylight color, because it returns green light. The lamp above gives red and green light together.",
+      "a": "green",
+      "no": {
+       "yellow": "takes-the-lamp-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You carry a scarf from the sunlight into a room lit with red and blue light together. Outside it was green, for it sends back green light.",
+      "a": "nearly black",
+      "no": {
+       "green": "keeps-the-daylight-color",
+       "magenta (pink-violet)": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "What a ticket returns: green light. How it looks by day: green. What the lamp sends: only green light.",
+      "a": "green",
+      "no": {
+       "nearly black": "blacks-out",
+       "white": "adds-lamp-and-thing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cup looks blue in daylight, since it sends back blue light. Now the only lamp gives only red light.",
+      "a": "nearly black",
+      "no": {
+       "blue": "keeps-the-daylight-color",
+       "red": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "By day you call this toy brick blue. It can send back blue light. Tonight it gets green and blue light together.",
+      "a": "blue",
+      "no": {
+       "cyan (green-blue)": "takes-the-lamp-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the dark hall, one lamp sends red and green light together onto a cap. The cap returns blue light, so by day it is blue.",
+      "a": "nearly black",
+      "no": {
+       "blue": "keeps-the-daylight-color",
+       "yellow": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Only red light falls on a sock. The sock is yellow at the window at noon and sends back red and green light.",
+      "a": "red",
+      "no": {
+       "yellow": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A label says: “kite, yellow”. That is its daylight color, because it returns red and green light. The lamp above gives only green light.",
+      "a": "green",
+      "no": {
+       "yellow": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You carry a folder from the sunlight into a room lit with only blue light. Outside it was yellow, for it sends back red and green light.",
+      "a": "nearly black",
+      "no": {
+       "yellow": "keeps-the-daylight-color",
+       "blue": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "What a ribbon returns: red and green light. How it looks by day: yellow. What the lamp sends: green and blue light together.",
+      "a": "green",
+      "no": {
+       "yellow": "keeps-the-daylight-color",
+       "cyan (green-blue)": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bucket looks cyan (green-blue) in daylight, since it sends back green and blue light. Now the only lamp gives only red light.",
+      "a": "nearly black",
+      "no": {
+       "cyan (green-blue)": "keeps-the-daylight-color",
+       "red": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The stage lamp gives only green light. A flag hangs in its beam. By day the flag is cyan (green-blue): it returns green and blue light.",
+      "a": "green",
+      "no": {
+       "cyan (green-blue)": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In the dark hall, one lamp sends red and blue light together onto a card. The card returns green and blue light, so by day it is cyan (green-blue).",
+      "a": "blue",
+      "no": {
+       "cyan (green-blue)": "keeps-the-daylight-color",
+       "magenta (pink-violet)": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Only green light falls on a scarf. The scarf is magenta (pink-violet) at the window at noon and sends back red and blue light.",
+      "a": "nearly black",
+      "no": {
+       "magenta (pink-violet)": "keeps-the-daylight-color",
+       "green": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A label says: “ticket, magenta (pink-violet)”. That is its daylight color, because it returns red and blue light. The lamp above gives only blue light.",
+      "a": "blue",
+      "no": {
+       "magenta (pink-violet)": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You carry a cup from the sunlight into a room lit with red and green light together. Outside it was magenta (pink-violet), for it sends back red and blue light.",
+      "a": "red",
+      "no": {
+       "magenta (pink-violet)": "keeps-the-daylight-color",
+       "yellow": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "What a toy brick returns: almost no light. How it looks by day: nearly black. What the lamp sends: only red light.",
+      "a": "nearly black",
+      "no": {
+       "red": "takes-the-lamp-color",
+       "white": "adds-lamp-and-thing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A cap looks nearly black in daylight, since it sends back almost no light. Now the only lamp gives green and blue light together.",
+      "a": "nearly black",
+      "no": {
+       "cyan (green-blue)": "takes-the-lamp-color",
+       "white": "adds-lamp-and-thing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The stage lamp gives red and blue light together. A sock hangs in its beam. By day the sock is yellow: it returns red and green light.",
+      "a": "red",
+      "no": {
+       "yellow": "keeps-the-daylight-color",
+       "magenta (pink-violet)": "takes-the-lamp-color"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "By day you call this kite cyan (green-blue). It can send back green and blue light. Tonight it gets only blue light.",
+      "a": "blue",
+      "no": {
+       "cyan (green-blue)": "keeps-the-daylight-color",
+       "nearly black": "blacks-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-light",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "src",
+    "groups": {
+     "s": "It sends out light of its own.",
+     "r": "Light falls on it, and part comes back.",
+     "t": "Light comes through it from behind."
+    },
+    "items": [
+     {
+      "t": "the red of a phone screen that shows a tomato",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the green of an LED traffic light",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the orange of a candle flame",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the red numbers of a digital alarm clock at night",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a yellow-green firefly spot",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "the pale green of a glow stick",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the blue-white of lightning",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "the dull red of glowing coals",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the color of a star at night",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the blue LED that shows a speaker is switched on",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "the pink letters of a neon sign",
+      "g": "s",
+      "e": {
+       "r": "takes-it-for-a-surface",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the red of a ripe tomato on the table",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the blue of a painted door",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the yellow of the Moon near the horizon",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the green of grass at noon",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "the picture in a printed magazine",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the red of a brick wall",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the orange of a bicycle reflector in a car’s beam",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the brown of a wooden table",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the white of fresh snow by day",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the black print in a book",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a film that a projector throws on a white wall",
+      "g": "r",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "t": "takes-it-for-a-filter"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "the blue on a church window, seen from inside by day",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the red of a stage lamp with a red sheet in front of it",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "apple juice in a glass, held in front of a bright white computer screen",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the world seen through green sunglasses",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "a thin leaf with a lit white wall behind it",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "colored candy wrap laid over a flashlight",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a jar of honey in front of a bright window",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a red paper lantern with a white bulb inside",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "tea in a glass cup on a light table",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "a color slide held up to a white lampshade",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "a curtain that glows orange when the light is on behind it",
+      "g": "t",
+      "e": {
+       "s": "takes-it-for-a-lamp",
+       "r": "takes-it-for-a-surface"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-row-two-lights",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l1": "daylight at a window",
+      "l2": "the usual lamp in the evening"
+     },
+     {
+      "l1": "daylight at a window",
+      "l2": "the white light of a screen in a dim room"
+     },
+     {
+      "l1": "the usual lamp in the evening",
+      "l2": "deep dusk, before any lamp is on"
+     }
+    ]
+   },
+   "materials": "eight scraps of colored paper, cloth or packaging, among them a white one, a black one and two that look nearly alike; paper and pencil",
+   "setup": "number the scraps; you will look at them twice: in {l1} and in {l2}",
+   "ask": "write a name for each color in the first light, as exact as you can (“brick red”, not “red”) | put the list away | do it again in the second light without looking at the first list | compare: which names changed, and which pair looks alike in one light only? | explain one change with the chain light, thing, eye | names help more than eyes here: if you see some colors alike, ask a partner for the names and explain their list",
+   "watch": [
+    {
+     "see": "the names are the same",
+     "means": "the brain corrects for ordinary lamps",
+     "next": "compare two nearly equal scraps directly, side by side"
+    },
+    {
+     "see": "the white scrap is called white both times though the light is yellowish",
+     "means": "that is the correction at work",
+     "next": "lay it beside a white screen and look again"
+    },
+    {
+     "see": "in dusk all colors turn gray",
+     "means": "the part of the eye that works in dim light does not tell colors apart",
+     "next": "note which scrap is still lightest"
+    },
+    {
+     "see": "a scrap changed much more than the others",
+     "means": "its dye may return a kind of light that one lamp hardly has",
+     "next": "say which lamp you would use to choose clothes"
+    }
+   ],
+   "safety": "never look into a lamp or at the Sun; keep paper away from bulbs"
+  },
+  {
+   "id": "the-sweater-came-home-green",
+   "can": "advise",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a sweater that looked gray in the shop and greenish outside"
+     },
+     {
+      "c": "a stage costume in deep blue that vanishes under a red lamp"
+     },
+     {
+      "c": "a wall color picked from a phone screen that looks dull on the wall"
+     },
+     {
+      "c": "a poster in red ink for a room with only red light"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: {c}",
+   "ask": "draw the way of the light as a sketch: lamp or screen, thing, eye | write beside each arrow which colors of light travel there | explain in three sentences what happened, to someone who says “they sold me the wrong color” | add one piece of advice that can be followed before the choice is made",
+   "watch": [
+    {
+     "see": "blames the dye alone",
+     "means": "the thing did not change, the light did",
+     "next": "add the lamp to the sketch"
+    },
+    {
+     "see": "the sketch shows light coming from the eye",
+     "means": "an old idea; light goes to the eye",
+     "next": "turn the arrow round"
+    },
+    {
+     "see": "the advice says only “be careful”",
+     "means": "nobody can follow that",
+     "next": "name a place, a lamp and a thing to compare"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "mixing two lights or two inks": "mixing-colors-additive-and-subtractive",
+  "neighbor colors that change the look": "color-and-value-interaction-perception",
+  "warm and cool lamps": "color-temperature-in-painting-and-design",
+  "names of hue, saturation, value": "color-hue-saturation-and-value"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/26-3-color-and-color-vision",
+  "https://en.wikipedia.org/wiki/Diffuse_reflection",
+  "https://www.exploratorium.edu/snacks/colored-shadows"
+ ],
+ "lines": {
+  "lamp.i1": "The room has no other light. What color does the card look now?",
+  "lamp.i1.why": "The lamp sends red. Of that, the card sends back red.",
+  "lamp.i2": "The room has no other light. What color does the scarf look now?",
+  "lamp.i2.why": "The lamp sends green. Of that, the scarf sends back green.",
+  "lamp.i3": "The room has no other light. What color does the ticket look now?",
+  "lamp.i3.why": "The lamp sends blue. Of that, the ticket sends back blue.",
+  "lamp.i4": "The room has no other light. What color does the cup look now?",
+  "lamp.i4.why": "The lamp sends red and green. Of that, the cup sends back red and green.",
+  "lamp.i5": "The room has no other light. What color does the toy brick look now?",
+  "lamp.i5.why": "The lamp sends green and blue. Of that, the toy brick sends back green and blue.",
+  "lamp.i6": "The room has no other light. What color does the cap look now?",
+  "lamp.i6.why": "The lamp sends red and blue. Of that, the cap sends back red and blue.",
+  "lamp.i7": "The room has no other light. What color does the sock look now?",
+  "lamp.i7.why": "The sock can send back only red, and the lamp sends none of it.",
+  "lamp.i8": "The room has no other light. What color does the kite look now?",
+  "lamp.i8.why": "The kite can send back only red, and the lamp sends none of it.",
+  "lamp.i9": "The room has no other light. What color does the folder look now?",
+  "lamp.i9.why": "The lamp sends red. Of that, the folder sends back red.",
+  "lamp.i10": "The room has no other light. What color does the ribbon look now?",
+  "lamp.i10.why": "The lamp sends red and green. Of that, the ribbon sends back red.",
+  "lamp.i11": "The room has no other light. What color does the bucket look now?",
+  "lamp.i11.why": "The bucket can send back only red, and the lamp sends none of it.",
+  "lamp.i12": "The room has no other light. What color does the flag look now?",
+  "lamp.i12.why": "The flag can send back only green, and the lamp sends none of it.",
+  "lamp.i13": "The room has no other light. What color does the card look now?",
+  "lamp.i13.why": "The lamp sends red and green. Of that, the card sends back green.",
+  "lamp.i14": "The room has no other light. What color does the scarf look now?",
+  "lamp.i14.why": "The scarf can send back only green, and the lamp sends none of it.",
+  "lamp.i15": "The room has no other light. What color does the ticket look now?",
+  "lamp.i15.why": "The lamp sends green. Of that, the ticket sends back green.",
+  "lamp.i16": "The room has no other light. What color does the cup look now?",
+  "lamp.i16.why": "The cup can send back only blue, and the lamp sends none of it.",
+  "lamp.i17": "The room has no other light. What color does the toy brick look now?",
+  "lamp.i17.why": "The lamp sends green and blue. Of that, the toy brick sends back blue.",
+  "lamp.i18": "The room has no other light. What color does the cap look now?",
+  "lamp.i18.why": "The cap can send back only blue, and the lamp sends none of it.",
+  "lamp.i19": "The room has no other light. What color does the sock look now?",
+  "lamp.i19.why": "The lamp sends red. Of that, the sock sends back red.",
+  "lamp.i20": "The room has no other light. What color does the kite look now?",
+  "lamp.i20.why": "The lamp sends green. Of that, the kite sends back green.",
+  "lamp.i21": "The room has no other light. What color does the folder look now?",
+  "lamp.i21.why": "The folder can send back only red and green, and the lamp sends none of it.",
+  "lamp.i22": "The room has no other light. What color does the ribbon look now?",
+  "lamp.i22.why": "The lamp sends green and blue. Of that, the ribbon sends back green.",
+  "lamp.i23": "The room has no other light. What color does the bucket look now?",
+  "lamp.i23.why": "The bucket can send back only green and blue, and the lamp sends none of it.",
+  "lamp.i24": "The room has no other light. What color does the flag look now?",
+  "lamp.i24.why": "The lamp sends green. Of that, the flag sends back green.",
+  "lamp.i25": "The room has no other light. What color does the card look now?",
+  "lamp.i25.why": "The lamp sends red and blue. Of that, the card sends back blue.",
+  "lamp.i26": "The room has no other light. What color does the scarf look now?",
+  "lamp.i26.why": "The scarf can send back only red and blue, and the lamp sends none of it.",
+  "lamp.i27": "The room has no other light. What color does the ticket look now?",
+  "lamp.i27.why": "The lamp sends blue. Of that, the ticket sends back blue.",
+  "lamp.i28": "The room has no other light. What color does the cup look now?",
+  "lamp.i28.why": "The lamp sends red and green. Of that, the cup sends back red.",
+  "lamp.i29": "The room has no other light. What color does the toy brick look now?",
+  "lamp.i29.why": "A black thing soaks up nearly all light, whatever its color.",
+  "lamp.i30": "The room has no other light. What color does the cap look now?",
+  "lamp.i30.why": "A black thing soaks up nearly all light, whatever its color.",
+  "lamp.i31": "The room has no other light. What color does the sock look now?",
+  "lamp.i31.why": "The lamp sends red and blue. Of that, the sock sends back red.",
+  "lamp.i32": "The room has no other light. What color does the kite look now?",
+  "lamp.i32.why": "The lamp sends blue. Of that, the kite sends back blue.",
+  "src": "how does this color reach your eye?",
+  "src.s": "It sends out light of its own.",
+  "src.r": "Light falls on it, and part comes back.",
+  "src.t": "Light comes through it from behind.",
+  "src.w1": "The phone shines in a dark room too.",
+  "src.w2": "The LEDs in it make the green light themselves.",
+  "src.w3": "The flame is hot and glows.",
+  "src.w4": "They can be read with every other light off.",
+  "src.w5": "The insect makes light in its body.",
+  "src.w6": "A chemical reaction inside gives off light.",
+  "src.w7": "The air itself glows for a moment.",
+  "src.w8": "They are so hot that they shine in the dark.",
+  "src.w9": "A star is a far sun with light of its own.",
+  "src.w10": "The LED glows blue by itself.",
+  "src.w11": "The gas in the tube glows.",
+  "src.w12": "In a dark room you would not see it.",
+  "src.w13": "The paint returns mostly blue and soaks up much of the rest.",
+  "src.w14": "The Moon has no light of its own; it returns sunlight.",
+  "src.w15": "Sunlight falls on it, and the grass sends back part.",
+  "src.w16": "Ink and paper need a lamp or daylight.",
+  "src.w17": "Daylight falls on the brick, and mostly red returns.",
+  "src.w18": "It is bright only while a lamp shines on it.",
+  "src.w19": "The wood returns a little light, more red than blue.",
+  "src.w20": "Snow returns nearly all the light that falls on it.",
+  "src.w21": "Even black ink returns a little; the paper returns much more.",
+  "src.w22": "You look at the wall, and it returns the beam.",
+  "src.w23": "Daylight stands behind the glass, and mostly blue gets through.",
+  "src.w24": "The sheet lets mostly red pass.",
+  "src.w25": "The white light passes through the juice on its way to you.",
+  "src.w26": "All that light went through the lenses first.",
+  "src.w27": "The light of the wall comes through the leaf.",
+  "src.w28": "The lamp is white, and the wrap holds part of it back.",
+  "src.w29": "Window light travels through the honey.",
+  "src.w30": "The bulb is white, and the paper lets mostly red through.",
+  "src.w31": "You see the light table through the tea.",
+  "src.w32": "The slide lets different light pass at each spot.",
+  "src.w33": "The light is on the other side of the cloth."
+ }
+}

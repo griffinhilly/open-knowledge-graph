@@ -1,0 +1,190 @@
+{
+ "title": "Character development",
+ "intro": "You are learning to see when a character changes within. Then you prove it with something the character does.",
+ "errors": {
+  "outer-for-inner": {
+   "means": "A new job, place or skill may be easy to see, so it looked like a change within.",
+   "next": "Ask whether the character now wants or believes something else."
+  },
+  "inner-overlooked": {
+   "means": "Nothing around the character looked different, so a new belief or wish may have slipped past.",
+   "next": "Compare what the character wants before and after."
+  },
+  "change-where-none": {
+   "means": "You may expect every character to change.",
+   "next": "Ask whether the early character would have done this too."
+  },
+  "same-as-before": {
+   "means": "The detail is typical of the character, so it may have felt right.",
+   "next": "Ask whether the detail is new."
+  },
+  "only-around": {
+   "means": "Something is different, but it may be outside the character.",
+   "next": "Ask what the detail tells about a belief or a wish."
+  }
+ },
+ "tasks": {
+  "inside-outside-or-same": {
+   "title": "Within or around?",
+   "about": "This checks that you can tell a change within a character from a change around the character."
+  },
+  "which-detail-shows-the-change": {
+   "title": "Which detail shows it?",
+   "about": "This checks that you can pick the detail that proves a change within."
+  },
+  "has-she-really-changed": {
+   "title": "Has the character changed?",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nSomebody says:\n{c}",
+   "say": "Write two columns: “early” and “late”. What does the character do in a similar situation?\nIs the claim right?\nLook for a thought between the event and the change. What may the character have understood?\nOne view: {w}.\nWhich detail proves the claim, or speaks against it? One view: {t}.\nCould the same event change somebody else the opposite way? Tell it in two sentences.\nDo you know a series or book with an early and a late scene to compare?",
+   "watch": [
+    {
+     "see": "If you give the event as the change:",
+     "means": "An event can cause a change, but it is not the change.",
+     "next": "Say what the character thinks or wants now."
+    },
+    {
+     "see": "If you think a change has to be good:",
+     "means": "Many stories tell of a change for the worse.",
+     "next": "Count it as a change if something within is different."
+    },
+    {
+     "see": "If you take the narrator’s sentence as proof:",
+     "means": "It may be true, but it is only a claim.",
+     "next": "Find a deed that goes with it."
+    },
+    {
+     "see": "If you see no change and have a good reason:",
+     "means": "Some characters stay as they are.",
+     "next": "Say what the story gains by that."
+    }
+   ]
+  },
+  "same-place-second-time": {
+   "title": "Same place, second time",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{p}\nEarly on, the person:\n{a}\nIn between, the person:\n{b}",
+   "say": "Write the early scene in about eight sentences.\nThen write the late scene: the same place, a similar situation, another way of acting.\nLeave out what happened in between. At most one word may hint at it.\nNeither scene says “he had changed” or “now she knew”.\nLet one small thing stay the same, so that we know the person.\nA partner says what is different, and why that may be. Alone, read both scenes the next day.",
+   "watch": [
+    {
+     "see": "If your narrator explains the change:",
+     "means": "Then the scenes have nothing left to show.",
+     "next": "Cut that sentence."
+    },
+    {
+     "see": "If the person is now somebody else altogether:",
+     "means": "Too much has changed.",
+     "next": "Keep one habit or one favorite word."
+    },
+    {
+     "see": "If only the place or the clothes are different:",
+     "means": "That is a change around the person.",
+     "next": "Show the person deciding something differently."
+    },
+    {
+     "see": "If the change is for the worse:",
+     "means": "That makes just as good a story.",
+     "next": "Keep it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "inside": "What has changed between the beginning and the end? Tap one. Then tap the check mark.",
+  "inside.w1": "He was ashamed of drawing, and now he puts his name to it.",
+  "inside.c": "Something within: a belief or a wish.",
+  "inside.w2": "She no longer believes that all people steal.",
+  "inside.w3": "Something matters to him now that mattered less before.",
+  "inside.w4": "She used to believe him; now she wants proof.",
+  "inside.w5": "He now cares about what he used to look down on.",
+  "inside.w6": "He thinks now that he may keep something, too.",
+  "inside.w7": "She now thinks that the others may have something to say.",
+  "inside.w8": "He has lost his trust. A change for the worse is a change as well.",
+  "inside.w9": "She no longer wants to be her sister.",
+  "inside.w10": "He now judges for himself whether an order is right.",
+  "inside.w11": "She no longer looks down on tears.",
+  "inside.w12": "He has come to value what a young person thinks.",
+  "inside.w13": "Only the hair is different; she is as shy as before.",
+  "inside.o": "Only something around the character.",
+  "inside.w14": "His purse has changed, not his view.",
+  "inside.w15": "She has moved; her love is the old one.",
+  "inside.w16": "He has gained a skill and kept the bragging.",
+  "inside.w17": "The job is new, the blaming is not.",
+  "inside.w18": "She has more bread and the same open hand.",
+  "inside.w19": "The wall is new. The fear is still there.",
+  "inside.w20": "There are more guards, and just as little trust.",
+  "inside.w21": "He has a new home and the old habit.",
+  "inside.w22": "Fame has come to her; she still likes to be alone.",
+  "inside.w23": "He has grown up and found a job; the asking has stayed.",
+  "inside.w24": "Only the place is another one.",
+  "inside.w25": "He does and says just the same.",
+  "inside.n": "Nothing: the character is as before.",
+  "inside.w26": "She says and does just what she did at the beginning.",
+  "inside.w27": "In many series the detective stays just as he is.",
+  "inside.w28": "She speaks up to the teacher, just as she did at the start.",
+  "inside.w29": "The feather shows that it is the same old promise.",
+  "inside.w30": "Even in a hurry she does what she has always done.",
+  "inside.w31": "Neither he nor the laughter has changed.",
+  "inside.w32": "A year has gone by, and he is where he was.",
+  "inside.w33": "She cheats to the end.",
+  "inside.w34": "He meets fear just as he did at the start.",
+  "inside.w35": "Not even a four-leaf clover has changed her mind.",
+  "inside.w36": "It is the same argument, and they like it.",
+  "shows.i1": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i1.why": "He burns what used to matter most to him. The new notebook would only be a better one for the old habit.",
+  "shows.i2": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i2.why": "To ask for help is just what she would not have done.",
+  "shows.i3": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i3.why": "He loses and can laugh. The crown changes his place, not him.",
+  "shows.i4": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i4.why": "He admits something that makes him look small.",
+  "shows.i5": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i5.why": "She helps the game that she wanted to stop.",
+  "shows.i6": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i6.why": "For the first time she does not do what they do.",
+  "shows.i7": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i7.why": "He lets a person he loves go out on the sea.",
+  "shows.i8": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i8.why": "Quinn takes back a judgment. The money says nothing about what Quinn thinks.",
+  "shows.i9": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i9.why": "He asks about the person; that is new.",
+  "shows.i10": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i10.why": "Nine times: the early Arjun would have stopped after one.",
+  "shows.i11": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i11.why": "She wants to understand people from somewhere else.",
+  "shows.i12": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i12.why": "He gives up what he was proud of.",
+  "shows.i13": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i13.why": "She wants to understand it, not to laugh at it.",
+  "shows.i14": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i14.why": "Whoever plants a walnut tree is thinking of staying.",
+  "shows.i15": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i15.why": "He says aloud that he made a mistake.",
+  "shows.i16": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i16.why": "She lets everybody hear her mother.",
+  "shows.i17": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i17.why": "It asks for a reason, for the first time.",
+  "shows.i18": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i18.why": "This time his kindness has a price, and he pays it.",
+  "shows.i19": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i19.why": "He has grown hard. That is a change too, for the worse.",
+  "shows.i20": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i20.why": "She decides alone. To live elsewhere does not mean that yet, as the call home would show.",
+  "shows.i21": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i21.why": "He dares to be there without a joke.",
+  "shows.i22": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i22.why": "He keeps something old and takes trouble over it.",
+  "shows.i23": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i23.why": "She keeps something to herself.",
+  "shows.i24": "Which detail at the end shows a change within the character? Tap one. Then tap the check mark.",
+  "shows.i24.why": "One man needs one chair. The second one is for somebody else."
+ },
+ "words": {
+  "He lights the stove with the list of debts.": "He burns his list of debts.",
+  "He unties the knot for the ninth time.": "He unties the knot a ninth time.",
+  "She signs the letter and shows it to nobody.": "She signs the letter and shows nobody.",
+  "His hut has a new roof.": "His hut has a brand-new roof.",
+  "He laughs when the stable boy beats him.": "He laughs when a stable boy wins.",
+  "He throws the black hood into the river.": "He throws away the black hood."
+ }
+}

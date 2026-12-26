@@ -1,0 +1,869 @@
+{
+ "topic": "norse-ragnarok-apocalyptic-cycle",
+ "learner": "self",
+ "jobs": {
+  "before-battle-after": "recognize the order of events",
+  "lost-goes-on-or-stands-firm": "what a line shows; use in new places",
+  "how-does-it-end": "argue; which claim the text supports",
+  "the-day-before": "produce; act although you know"
+ },
+ "understand": {
+  "what": "Ragnarök is the end of the gods’ world in the Old Norse texts: signs, a battle, fire and sea, and then a green earth that rises again",
+  "word": "it means something like “fate of the gods”; “twilight of the gods” comes from another form of the word",
+  "sources": "the poem Völuspá (the seeress’s prophecy), the poem Vafthrúdnismál, and Snorri’s Edda, all written down in Iceland in the 13th century; pictures on stones may show scenes from it",
+  "told": "it is told as a prophecy: the seeress says what will come; for Odin it has not happened yet",
+  "once": "the texts tell of one end and one new beginning; that it goes round and round for ever is an idea of readers",
+  "debate": "how much of it is older and how much came in with Christianity is argued about"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "puts an event into the right part of Ragnarök"
+  },
+  "show": {
+   "claim": "transfer",
+   "does": "says what a passage shows: loss, going on, or standing firm"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "decides what the texts support and what readers have added"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a scene in which somebody acts although the end is known"
+  }
+ },
+ "errors": {
+  "picks-when-b": {
+   "looks": "thinks it is a sign before the battle",
+   "suggests": "ask whether the armies are already fighting",
+   "next": "look for a warning, a breaking or a gathering"
+  },
+  "picks-when-f": {
+   "looks": "thinks it belongs to the battle",
+   "suggests": "ask who is fighting whom here",
+   "next": "look for a fight or for fire and sea"
+  },
+  "picks-when-a": {
+   "looks": "thinks it comes afterward",
+   "suggests": "ask whether the old world is still standing",
+   "next": "look for grass, a new sun, a meeting"
+  },
+  "picks-shows-l": {
+   "looks": "thinks something is lost for good",
+   "suggests": "look for a word that brings it back",
+   "next": "ask: is it still there in some form at the end?"
+  },
+  "picks-shows-g": {
+   "looks": "thinks something goes on",
+   "suggests": "ask what is still there at the end",
+   "next": "look for a seed, an heir, a second time"
+  },
+  "picks-shows-s": {
+   "looks": "thinks somebody stands firm",
+   "suggests": "ask whether this person knows the end beforehand",
+   "next": "look for “knows” or a clear warning"
+  }
+ },
+ "tasks": [
+  {
+   "id": "before-battle-after",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "b": "the signs before it",
+     "f": "the battle and the fall",
+     "a": "what comes after"
+    },
+    "items": [
+     {
+      "t": "Three winters come one after another, with no summer between.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Brothers fight one another, and no one spares the other.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A wolf swallows the sun.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The wolf Fenrir breaks the chain that has held him.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Heimdall blows his horn, and all the gods wake up.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Three roosters crow, one of them among the gods.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The tree Yggdrasil trembles.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Odin rides to Mimir’s well to ask for advice.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The sea serpent stirs, and the waves run up on the land.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The gods put on their armor and ride out to the plain.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Fire giants ride over the bridge Bifröst, and it breaks behind them.",
+      "g": "b",
+      "e": {
+       "f": "picks-when-f",
+       "a": "picks-when-a"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Odin rides against the wolf and is swallowed.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Thor kills the serpent, takes nine steps and falls.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Heimdall and Loki kill each other.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Freyr fights without his good sword, for he gave it away for love.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Vidar steps into the wolf’s jaw with his thick shoe and avenges his father.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Surt throws fire over the earth, and everything burns.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The earth sinks into the sea.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Tyr and the hound Garm fight, and neither of them lives through it.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Thor cannot help Odin; he has his hands full with the serpent.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The stars disappear, and flames play against the sky.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The gods’ hall stands empty; everybody who can hold a spear is on the plain.",
+      "g": "f",
+      "e": {
+       "b": "picks-when-b",
+       "a": "picks-when-a"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The earth comes up out of the sea a second time, green.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "An eagle flies over a waterfall and hunts for fish.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the grass they find the golden game pieces of long ago.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Fields bear grain that nobody has sown.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Baldr comes back, and with him Höd, who once killed him without wanting to.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Lif and Lifthrasir come out of the wood in which they were hidden.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The daughter of the sun takes her mother’s road.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Thor’s sons Modi and Magni have his hammer now.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Some gods sit on the plain and talk of the great serpent and of old days.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "For their first breakfasts two people have only the morning dew.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A hall roofed with gold stands there, and good people live in it.",
+      "g": "a",
+      "e": {
+       "b": "picks-when-b",
+       "f": "picks-when-f"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lost-goes-on-or-stands-firm",
+   "can": "show",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shows",
+    "groups": {
+     "l": "something is lost for good",
+     "g": "something goes on or begins again",
+     "s": "somebody stands firm though he knows how it will end"
+    },
+    "items": [
+     {
+      "t": "Odin does not return to the plain. His seat stays empty.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The bridge of the gods has broken. The texts do not speak of a new one.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Thor takes nine steps and falls. He is not named among those who come back.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The last speaker of the language died in March. There are no recordings.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The old theater burned down with all the costumes. A parking lot is there today.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "They melted the bell down. Nobody wrote down its note.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Where are the great elms?” “There were seven. There is none.”",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The recipe was in her head only. We have tried for years; it was not that.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The glacier on the old postcard: today bare rock.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The letters lay in the cellar when the river came. The ink ran out into the water.",
+      "g": "l",
+      "e": {
+       "g": "picks-shows-g",
+       "s": "picks-shows-s"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The sun has borne a daughter before the wolf comes.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two people have hidden in a wood and live on dew.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The gold pieces are in the grass, and they play again.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "After the forest fire the first green stands between black trunks in May.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The bakery closes. Two streets on, her apprentice opens a door, and it smells the same.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "They took the stones of the ruined castle and built a school.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Nobody sings the song any more, but the children’s clapping game still has its beat.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The village was moved because of the dam. The old street signs hang in the new one.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The team was broken up in June. In September five of them call the youngest ones together.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "From the last apple of the dying tree she kept six seeds. One has come up.",
+      "g": "g",
+      "e": {
+       "l": "picks-shows-l",
+       "s": "picks-shows-s"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The gods have heard the prophecy. They bind the wolf, strengthen the wall and train every day.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Odin knows that the wolf will be his end. On that day he rides at the head.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“You cannot win this,” says the coach. “I know,” says Lea, and ties her shoes.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The captain knows that the ship is lost. He stays at the radio until all the boats are away.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“They will say no.” “Yes.” She stands up in the council and reads her speech to the last line.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The old gardener plants an oak. “I will never sit under it,” he says, and waters it.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The lawyer has been told that the judge has already decided. She pleads for four hours.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The library will close on Friday. On Thursday he repairs a torn page.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“By evening the sea will have it.” The children build the castle with four towers.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The doctor knows that there is no cure. She comes every day, talks and brings the crossword.",
+      "g": "s",
+      "e": {
+       "l": "picks-shows-l",
+       "g": "picks-shows-g"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-end",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Ragnarök is the end of everything.”",
+      "a": "Völuspá: the seeress sees the earth rise from the sea a second time, green.",
+      "k": "an end of this world, yes; of everything, no"
+     },
+     {
+      "c": "“The Norse world is destroyed and made anew again and again, for ever.”",
+      "a": "Vafthrúdnismál: the sun bears a daughter, who will ride her mother’s road. No text tells of a second Ragnarök.",
+      "k": "one end and one beginning are told; that it goes on for ever is a reader’s idea; some scholars think so because the new beginning looks like the first"
+     },
+     {
+      "c": "“The poem shows what all Vikings believed.”",
+      "a": "Völuspá was written down in Iceland in the 13th century, more than 200 years after Iceland had become Christian.",
+      "k": "it shows what Icelanders of that time wrote down; stones in England and on the Isle of Man may show that parts of it were known earlier"
+     },
+     {
+      "c": "“The new green earth was taken from the Bible.”",
+      "a": "one manuscript has an extra verse about a mighty ruler who comes from above; many scholars see a Christian hand there.",
+      "k": "for this verse there are good reasons; for the whole poem it is argued about"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}",
+   "ask": "the text or a fact: {a} | say whether the claim is supported, goes too far or is contradicted | underline the word that decides it | compare: {k} | write a better sentence that names its source | write what you would still like to know",
+   "watch": [
+    {
+     "see": "you decide by what sounds better",
+     "means": "a fine idea can be missing in the text",
+     "next": "put your finger on the line"
+    },
+    {
+     "see": "you wrote “the Vikings believed”",
+     "means": "a book of the 13th century speaks for its writers first",
+     "next": "write “the poem says”"
+    },
+    {
+     "see": "“argued about” annoys you",
+     "means": "here it is the honest state of things",
+     "next": "write one reason for each side"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-day-before",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a cinema that will be torn down; the projectionist has one last evening",
+      "t": "a reel of film, a torn ticket"
+     },
+     {
+      "p": "a sand sculpture contest before the high tide; two sisters",
+      "t": "a spoon, a bucket without a handle"
+     },
+     {
+      "p": "the last match of a team that can no longer reach the final; the goalkeeper",
+      "t": "a glove, the rain"
+     },
+     {
+      "p": "the gods’ hall on the evening before; Idunn, who hands out the apples",
+      "t": "a basket, a cup"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p}",
+   "ask": "write 120 to 150 words | everybody knows how it will end; nobody says so | let one person do something well, although it will not change the end | use these things: {t} | end before the end | under it write: what is the deed good for, if it saves nothing?",
+   "watch": [
+    {
+     "see": "somebody saves everything at the last minute",
+     "means": "then it is another story",
+     "next": "let the end stand and look at the deed"
+    },
+    {
+     "see": "they talk about the end all the time",
+     "means": "the reader feels more when they do not",
+     "next": "let them talk about the apples or the rain"
+    },
+    {
+     "see": "it became very sad",
+     "means": "that may be; a small joke or a warm room is allowed too",
+     "next": "add one thing that people will keep"
+    }
+   ],
+   "safety": "This scene is about an ending. Choose a made-up place, not a loss of your own. If it makes you sad, stop, take another card, or talk with somebody you trust."
+  }
+ ],
+ "left_out": {
+  "creation, the tree, what the Eddas say and films add": "norse-eddas-cosmology-creation",
+  "the ship made of dead men’s nails, corpses, Loki’s punishment": "too cruel, not needed",
+  "“the harsh climate made them think so”": "a guess that nobody can test; taken out",
+  "use of Norse signs by hate groups": "a matter for another lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
+  "https://www.gutenberg.org/ebooks/14726 (both Eddas in English)",
+  "own spec: norse-eddas-cosmology-creation"
+ ],
+ "lines": {
+  "when": "to which part of Ragnarök does this belong?",
+  "when.b": "the world comes apart, but the great battle has not begun",
+  "when.f": "gods and enemies meet, and the world burns and sinks",
+  "when.a": "the earth is green again",
+  "when.w1": "the great winter is the first sign",
+  "when.w2": "the bonds between people break first",
+  "when.w3": "in Snorri this comes before the armies meet",
+  "when.w4": "he must be free before he can fight",
+  "when.w5": "the horn calls to the battle",
+  "when.w6": "they announce the day",
+  "when.w7": "the shaking runs ahead of the fight",
+  "when.w8": "he asks before he fights",
+  "when.w9": "it is on its way",
+  "when.w10": "they are not there yet",
+  "when.w11": "the enemy is only arriving",
+  "when.w12": "the first of the gods falls",
+  "when.w13": "its poison reaches him",
+  "when.w14": "two old enemies meet",
+  "when.w15": "he meets the fire giant Surt",
+  "when.w16": "he does it in the battle itself",
+  "when.w17": "the fire follows the fight",
+  "when.w18": "the fall is complete",
+  "when.w19": "another pair on the plain",
+  "when.w20": "both fights go on at once",
+  "when.w21": "sky and earth go down together",
+  "when.w22": "all of them are in the fight",
+  "when.w23": "the new beginning",
+  "when.w24": "the seeress sees a quiet morning",
+  "when.w25": "something from the old days is still there",
+  "when.w26": "the new earth gives by itself",
+  "when.w27": "the two brothers live in peace",
+  "when.w28": "from them come the new people",
+  "when.w29": "there is light again",
+  "when.w30": "the sons follow the father",
+  "when.w31": "they remember what is over",
+  "when.w32": "they live on dew after the end",
+  "when.w33": "the seeress sees it near the end of the poem",
+  "shows": "what does this passage show most clearly?",
+  "shows.l": "it does not come back",
+  "shows.g": "a child, a trace or a new start",
+  "shows.s": "the knowledge does not stop the deed",
+  "shows.w1": "he is not among those who come back",
+  "shows.w2": "nobody builds it again",
+  "shows.w3": "no text brings him back",
+  "shows.w4": "nothing is left of it",
+  "shows.w5": "nothing of it was saved",
+  "shows.w6": "the sound is gone",
+  "shows.w7": "no tree is left",
+  "shows.w8": "nobody could bring it back",
+  "shows.w9": "the ice has gone",
+  "shows.w10": "the words cannot be read again",
+  "shows.w11": "the light has an heir",
+  "shows.w12": "a new beginning in small",
+  "shows.w13": "an old game goes on",
+  "shows.w14": "the forest begins again",
+  "shows.w15": "the art goes on in another shop",
+  "shows.w16": "the stones have a second life",
+  "shows.w17": "a trace stays in the game",
+  "shows.w18": "names go along",
+  "shows.w19": "a new team grows out of the old one",
+  "shows.w20": "one seed is enough",
+  "shows.w21": "they know, and they do what can be done",
+  "shows.w22": "the knowledge does not hold him back",
+  "shows.w23": "she runs although she knows",
+  "shows.w24": "he does his work to the end",
+  "shows.w25": "the no is certain, and she speaks",
+  "shows.w26": "he knows and does it for others",
+  "shows.w27": "the end is clear, and she does not give up",
+  "shows.w28": "he works as if it mattered, for it does to him",
+  "shows.w29": "they know about the tide",
+  "shows.w30": "care does not depend on winning"
+ }
+}

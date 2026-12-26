@@ -27,59 +27,90 @@ status: validated
 # Atmospheric Recession in Landscape
 
 ## Core Idea
-Atmospheric perspective creates the illusion of distance through color shifts toward cool blue-grays, reduced detail, and lower contrast in distant elements. This occurs because atmosphere scatters light differently at distances. Effective landscape painting applies warm, detailed, high-contrast elements in the foreground and progressively cooler, simpler, softer elements toward the horizon.
+You can plan a landscape in planes: near, middle and far. On a hazy day, each farther plane has weaker darks, a smaller span of tones, weaker colors and fewer details. If one plane is too strong, it jumps forward. Weather and light decide how fast this happens, and they can even turn it round.
 
 ## How It's Best Learned
-Paint landscapes with foreground, middle ground, and background. Consciously shift color temperature and detail in each layer.
+1. Choose a view or a photo and divide it into three to five planes.
+2. Write for each its lightest and its darkest value, from 1 (white) to 9 (black).
+3. Check: do the darkest values get lighter from near to far?
+4. Draw the farthest plane first, as one shape.
+5. Draw near things last, with the strongest darks and the details.
+6. Nearly close your eyes and look for a plane that jumps.
+7. Draw it once more for other weather.
+
+A pencil is enough, and you do not need color vision. If you are stuck, use three planes: dark, middle, pale. A partner can say which plane jumps.
 
 ## Common Misconceptions
-Making distant objects smaller but otherwise identical to foreground. Atmospheric recession requires color and detail shifts, not just size changes.
+- “Paint far things blue, and they go back.” If they stay as dark as near things, they hardly move.
+- “Far things must be blurred.” They may be pale and simple, with a clean edge.
+- “I know there are trees, so I draw them.” Draw what can be seen from here.
+- “The rule holds in any light.” A cloud shadow can make far hills darker than the field.
+- “The veil is blue.” In mist it is whitish, and in the evening it may be orange.
 
 ## Questions
 
 ```yaml
-- question: "A student paints a landscape where the background mountains are rendered with the same vivid greens and sharp brushwork as the foreground trees — only smaller. What is the fundamental problem?"
+- question: "1 is white, 9 is black, and the day is hazy. From near to far the darkest values are 9, 7, 8 and 4. Which plane jumps forward?"
   type: multiple-choice
   options:
-    - "The mountains should be larger than the trees since they are physically larger objects"
-    - "The painting is technically correct — linear perspective through size reduction is sufficient to represent depth"
-    - "Size reduction alone cannot produce convincing spatial depth; without color shifts toward cool blue-grays and reduced detail and contrast, the background appears as flat cutouts rather than a distant plane"
-    - "The foreground colors should also be reduced in saturation to balance the visual weight of the composition"
+    - "The first one"
+    - "The second one"
+    - "The third one"
+    - "The last one"
   answer: 2
-  explanation: "Linear perspective (size reduction) handles geometric recession but not the optical effects of distance. Real atmosphere progressively washes out local color and contrast over distance. If distant objects are painted with the same color intensity and detail as near ones — only smaller — the brain receives contradictory cues: 'this is far away' from size, but 'this looks up-close' from color and detail. The result is the 'flat cutout' effect. Both systems of depth cues must agree for the spatial illusion to work."
+  explanation: "The third plane has 8, darker than the 7 in front of it. It should be weaker."
 
-- question: "Why do objects in the far distance of a landscape appear blue-gray and hazy rather than retaining their local colors?"
+- question: "You painted a far hill blue, but it does not go back. It is as dark as the tree in front. What helps most?"
   type: multiple-choice
   options:
-    - "Distant objects receive less direct sunlight and are therefore naturally cooler and darker in value"
-    - "Atmospheric scattering by water vapor, dust, and gas preferentially scatters short-wavelength blue light, progressively replacing distant objects' local colors with a bluish haze"
-    - "Painting distant objects in cool colors is an artistic convention passed down from the Renaissance, not a representation of physical reality"
-    - "Cloud shadows and overhead haze tend to fall predominantly on mid- and far-distance landscape elements"
+    - "A stronger, darker blue"
+    - "A paler, grayer tone"
+    - "More trees on the hill"
+    - "A dark line around it"
   answer: 1
-  explanation: "Atmospheric recession has a direct physical cause: the atmosphere is filled with scattering particles. Blue light has a short wavelength and scatters most — which is also why the sky itself is blue. The more atmosphere light travels through (the farther the object), the more its original color is replaced by scattered blue, and the more contrast between lights and darks is reduced. Painters replicate this physically real effect by shifting distant elements toward cool blue-grays and reducing their value contrast."
+  explanation: "The veil lowers contrast, and blue alone does not do that."
 
-- question: "Making distant objects smaller through linear perspective is sufficient to convey convincing spatial depth in a landscape painting — color temperature changes and contrast reduction are optional stylistic choices."
+- question: "In a landscape the far hills must always be paler than the near field."
   type: true-false
   answer: false
-  explanation: "Size reduction conveys geometric recession but not atmospheric recession. The human visual system expects both cues to align. When only size changes while color and detail remain constant, the result looks like a collage — objects pasted at different scales rather than embedded in continuous space. Atmospheric effects are not stylistic additions; they are necessary depth cues that complete the spatial illusion by matching what we actually see when we look toward the horizon."
+  explanation: "On an evenly hazy day they are. But a cloud shadow can lie on the hills while the field is in the sunlight."
 
-- question: "In atmospheric recession, foreground elements should be painted with the warmest, most saturated colors and the highest contrast between light and shadow."
+- question: "In fog you may need only two or three planes."
   type: true-false
   answer: true
-  explanation: "The full atmospheric recession system works through systematic opposition: foreground is warm, saturated, high-contrast, and detailed; the background is cool, desaturated (toward blue-gray), low-contrast, and simplified. Each successive spatial plane steps toward the background extreme. Beginners often forget this means the foreground should be actively 'pushed forward' through warm color and sharp edges, not just painted neutrally while the background is cooled."
+  explanation: "What lies farther off cannot be seen, so there is only gray behind them."
 
-- question: "Describe the three main visual changes a painter applies as elements recede into the background to create convincing atmospheric recession. Why is each change necessary?"
+- question: "Your drawing has a fence, a field and a mountain, but it looks flat. All three have equally strong darks. What do you change, and in what order?"
   type: short-answer
-  answer: "Color temperature shift (warm to cool): local colors are replaced by blue-gray as atmospheric scattering mixes blue light into the scene. Contrast reduction: the gap between lights and darks narrows as scattering fills in shadows with scattered light. Detail reduction: fine textures and sharp edges soften as the atmosphere blurs optical resolution over distance. All three must work together — reducing just one while leaving the others intact produces a partially convincing but inconsistent illusion."
-  explanation: "Each change corresponds to a different physical effect of atmosphere on light: color shift (wavelength-selective scattering), contrast reduction (scattering fills shadows), and detail loss (diffusion of fine optical information). Painters who understand the physical mechanism can adapt these principles to different conditions — humid valleys, dry ridgelines, low-angle light — rather than applying a formula mechanically."
+  answer: "First the mountain: make its darks much lighter. Then the field: a little lighter. The fence keeps the strongest darks. Leave out details on the mountain."
+  explanation: "Start with light and dark. The darkest number should fall from near to far."
 ```
 
 ## Explainer
 
-Stand outside on a clear day and look toward the horizon. The trees nearest you are rich in color — deep greens, warm browns, sharp edges where branches meet sky. Now look at mountains or buildings a few miles away. Their colors have shifted toward a hazy blue-gray, their edges are softer, and you can no longer make out individual leaves or bricks. This is **atmospheric recession** in action, and it is one of the most powerful tools a landscape painter has for creating convincing depth on a flat surface.
+In one drawing, the mountain seems to stand on the fence. It looks flat, because near and far have the same strength.
 
-The effect has a physical cause. The atmosphere is not empty — it is filled with water vapor, dust, and gas molecules that scatter light. Short-wavelength blue light scatters most, which is why the sky is blue and why distant objects take on a cool, bluish cast. The farther light travels from an object to your eye, the more scattering occurs, progressively washing out the object's local color and reducing the contrast between its lights and darks. This is why you already learned about **atmospheric perspective** and **color temperature** as prerequisites — atmospheric recession is the practical, brush-in-hand application of those principles to the specific challenge of painting landscapes.
+A plane is a layer of the landscape at one distance: near, middle or far. Three to five planes are enough.
 
-In practice, painters organize their landscape into distinct **spatial planes** — typically foreground, middle ground, and background — and apply a systematic shift across them. The foreground gets the warmest colors, sharpest detail, highest value contrast, and most saturated hues. Each successive plane steps cooler, softer, lower in contrast, and more muted. A foreground tree might be painted in rich cadmium yellow-green and burnt sienna with crisp, defined edges. The same species of tree in the middle ground becomes a cooler, grayer green with less visible texture. By the background, trees are reduced to simple silhouettes in a pale blue-violet barely distinguishable from the sky.
+The distance is in the difference between the planes. Near things can show strong darks, single shapes and small details. Far things join into larger, quieter shapes.
 
-The critical mistake beginners make is rendering distant objects with the same level of detail and color intensity as foreground objects — just smaller. Size reduction alone (linear perspective) is not enough to sell depth. Your eye expects atmospheric effects, and their absence makes the painting feel like a flat collage of cutouts rather than a window into space. The complementary mistake is making the atmospheric shift too abrupt or too uniform. Real atmosphere does not operate in clean, even steps — humid valleys accumulate more haze than dry ridgelines, and low sunlight angles exaggerate the effect. Observing these subtleties in nature and adjusting your palette accordingly is what elevates atmospheric recession from a formula into a convincing illusion of infinite space.
+Plan them in numbers, from 1, white, to 9, black. Give each plane a range, its lightest and darkest value. On an evenly hazy day, the darkest value gets lighter from plane to plane, and the span shrinks.
+
+Take a fence with 1 to 9, a field with 2 to 7, and a wood with 3 to 8. The mountain has 3 to 4.
+
+1. Write the darkest values: 9, 7, 8, 4.
+2. The wood breaks the row, since 8 is darker than 7.
+3. Change the wood to 3 to 6.
+4. The new row is 9, 7, 6, 4.
+5. Leave the trunks out of the wood.
+6. Nearly close your eyes. The planes now lie behind one another.
+
+Details and strength of color get weaker too. Mix far colors toward the color of the air that day, which is not always blue.
+
+Weather sets the speed. Clean air pales things slowly, and mist quickly. In fog the change comes at once. The color of the veil goes with the light, such as whitish in fog or orange in the evening.
+
+Sometimes the order turns round. A cloud shadow can darken far hills. Sunlight can light up a far cliff. Snow can stay bright far away.
+
+Draw what can be seen from where you stand, not all that you know is there. When a plane still jumps forward, mend its darkest dark first.
+
+So this is a plan, not a law. You may put a strong color in the distance, if you do it on purpose.

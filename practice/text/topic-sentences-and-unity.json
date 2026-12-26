@@ -25,6 +25,10 @@
   "covers-one-detail-only": {
    "means": "This sentence covers one detail. That one may have been the most vivid.",
    "next": "Check it against each of the other details."
+  },
+  "takes-a-helper-for-an-echo": {
+   "means": "This sentence backs up the first one with something new. It may sound like the same idea again.",
+   "next": "Ask: does it tell something that the first sentence did not?"
   }
  },
  "tasks": {

@@ -1,0 +1,118 @@
+{
+ "title": "What a right is",
+ "intro": "You are learning what a right is: a claim that others owe you, not just a wish.",
+ "errors": {
+  "claim-for-freedom": {
+   "means": "The words “a right” can hide which kind is meant.",
+   "next": "Ask: who would do wrong if I did not get it?"
+  },
+  "power-overlooked": {
+   "means": "A power can stand right beside a claim or a freedom.",
+   "next": "Ask: does somebody here change what others may or must do, or was that settled before?"
+  },
+  "keep-off-for-provide": {
+   "means": "It can seem that every right asks for the same.",
+   "next": "Ask: would it be enough if everybody sat still?"
+  },
+  "wish-for-right": {
+   "means": "A wish and a right can both be strong and sound alike.",
+   "next": "Ask: who would wrong this person by saying no?"
+  }
+ },
+ "tasks": {
+  "claim-freedom-or-power": {
+   "title": "Which kind?",
+   "about": "This checks whether you can tell a claim, a freedom and a power apart."
+  },
+  "what-does-the-right-ask": {
+   "title": "What does it ask?",
+   "about": "This checks whether you can find the duty that belongs to a right."
+  },
+  "two-rights-one-place": {
+   "title": "Two rights, one place",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two rights meet:\n{r}",
+   "say": "Name both rights in the form “... has a right that ...”\nAsk of each: what is it there to protect?\nWhat is the least that each would have to give up?\nWrite a rule for the place that both could accept. Some thoughts:\n{x}\nLast, whose right gives way a little, and what is owed for that?",
+   "watch": [
+    {
+     "see": "If you say that one right does not count:",
+     "means": "Then the case would be too easy.",
+     "next": "Write what that right protects, for a person you like."
+    },
+    {
+     "see": "If your rule helps only the louder side:",
+     "means": "The other side has to live with it too.",
+     "next": "Change places and read the rule again."
+    },
+    {
+     "see": "If your way costs both a little:",
+     "means": "That is often the best there is.",
+     "next": "Check that nobody gives up what the right is there to protect."
+    },
+    {
+     "see": "If it depends on who was first:",
+     "means": "That can be a good reason, but not always.",
+     "next": "Say why being first should count here."
+    }
+   ],
+   "values": {
+    "Noor practices the drum in her own room. Next door Mr. Weiss works nights and sleeps by day.": "Noor practices the drum in her own room. Next door Mr. Weiss works nights and sleeps by day.",
+    "A paper wants to print what the mayor earns. The mayor wants her private life left alone.": "A paper wants to print what the mayor earns. The mayor wants her private life left alone.",
+    "Two groups have both been given the square at noon on Saturday, one for a concert, one for a silent prayer.": "Two groups have both been given the square at noon on Saturday. One wants a concert, and one a silent prayer.",
+    "Leo photographs the feast for his album. Ana does not want to be in any picture.": "Leo photographs the feast for his album. Ana does not want to be in any picture.",
+    "her room and her music, his rest; fixed hours, a carpet, a message before a long practice": "Her room and her music, his rest. Fixed hours, a carpet, a message before a long practice.",
+    "the public pays her wage, so that number is not only hers; her letters and her health are another matter": "The public pays her wage, so that number is not only hers. Her letters and her health are another matter.",
+    "both may meet; turns, distance or another hour; whoever was told first may have the stronger claim": "Both may meet: turns, distance or another hour. Whoever was told first may have the stronger claim.",
+    "he may take photos, she may say no for her own face; ask first, or choose another angle": "He may take photos, and she may say no for her own face. Ask first, or choose another angle."
+   }
+  },
+  "a-permission-with-edges": {
+   "title": "A permission with edges",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody has a right and wants to let another person do something:\n{p}",
+   "say": "Write the permission in one or two sentences.\nIt should answer: who? What exactly? Until when? Can it be taken back?\nThen read it as somebody who looks for a gap, and close the gap. One version:\n{x}\nWhich part of the right did the person keep?",
+   "watch": [
+    {
+     "see": "If the permission has no end:",
+     "means": "Then it is hard to say when it stops.",
+     "next": "Add a day or “until I say so”."
+    },
+    {
+     "see": "If it says what is forbidden and not what is allowed:",
+     "means": "The reader wants to know both.",
+     "next": "Begin with “You may ...”"
+    },
+    {
+     "see": "If you think that the right is gone now:",
+     "means": "Whoever allows something uses the right and keeps it.",
+     "next": "Write what others still may not do."
+    },
+    {
+     "see": "If your partner finds a gap:",
+     "means": "That is what the test is for.",
+     "next": "Close it with five words or fewer."
+    }
+   ],
+   "values": {
+    "Mara lets a friend read one story in her notebook, but not the rest.": "Mara lets a friend read one story in her notebook, but not the rest.",
+    "A farmer lets a class cross his field.": "A farmer lets a class cross his field.",
+    "A singer lets a school use her song at a feast.": "A singer lets a school use her song at a feast.",
+    "Mr. Oduya lends his neighbor a boat.": "Mr. Oduya lends his neighbor a boat.",
+    "“You may read the story on page 12, today, here. Please do not turn the page or tell it on.”": "“You may read the story on page 12, today, here. Please do not turn the page or tell it on.”",
+    "“The class may cross on Tuesday by the path along the hedge. If it rains, please ask again.”": "“The class may cross on Tuesday by the path along the hedge. If it rains, please ask again.”",
+    "“The school may play the song at the summer feast this year. It may not put it online.”": "“The school may play the song at the summer feast this year. It may not put it online.”",
+    "“You may use the boat until Sunday evening, on the lake only. I may ask for it back sooner if I need it.”": "“You may use the boat until Sunday evening, on the lake only. I may ask for it back sooner if I need it.”"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Which kind of right is at work? Tap one. Then tap the check mark.",
+  "kind.c": "The text says what another person owes.",
+  "kind.f": "Nobody owes anything here, and the person simply may.",
+  "kind.p": "This step changes what somebody may or must do.",
+  "duty": "What does this ask of others? Tap one. Then tap the check mark.",
+  "duty.k": "The duty is kept if nobody interferes.",
+  "duty.g": "The duty is kept only if somebody acts.",
+  "duty.w": "It may be welcome, but nobody owes it to the person."
+ }
+}

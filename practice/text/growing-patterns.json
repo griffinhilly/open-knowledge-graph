@@ -45,6 +45,10 @@
   "wrong-group": {
    "means": "The child may be guessing, or may not know yet what the question means.",
    "next": "Say in your own words what the question asks, then try one easy number."
+  },
+  "expects-smaller-jumps": {
+   "means": "The child may have looked at two jumps only, or slipped in one of them.",
+   "next": "Write each jump between the numbers."
   }
  },
  "tasks": {

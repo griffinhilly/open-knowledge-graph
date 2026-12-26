@@ -1,0 +1,201 @@
+{
+ "title": "Cooking without a thermometer",
+ "intro": "You are learning why a look or a touch cannot show that meat is safe, and what to cook when you cannot measure.",
+ "errors": {
+  "trusts-the-senses": {
+   "means": "Cooks on videos judge by sight and touch, so you may too.",
+   "next": "Ask yourself: how often would this sign have been wrong in the table?"
+  },
+  "thinks-time-is-proof": {
+   "means": "Recipes give minutes, so time may seem like proof.",
+   "next": "Ask yourself: how thick was it, and how cold at the start?"
+  },
+  "sees-danger-everywhere": {
+   "means": "You may have learned the rule without its reason.",
+   "next": "Ask yourself: is it a food whose safe sign you can see?"
+  },
+  "forgets-the-cold": {
+   "means": "Nothing has to be cooked, so the storing may slip past.",
+   "next": "Ask yourself: where did it lie until now?"
+  },
+  "sees-blood": {
+   "means": "The juice is red, so it looks like blood.",
+   "next": "Look up the word “myoglobin”."
+  },
+  "draws-too-much": {
+   "means": "A table can look like proof of everything.",
+   "next": "Say only what was counted."
+  },
+  "skips-the-heat": {
+   "means": "You may have pictured the finished dish, not the cooking before it.",
+   "next": "Ask yourself: does it have to get hot first?"
+  }
+ },
+ "tasks": {
+  "tonight-without-one": {
+   "title": "Tonight without one",
+   "about": "This checks that you can pick what can be cooked safely with no thermometer."
+  },
+  "how-good-is-the-sign": {
+   "title": "How good is the sign?",
+   "about": "This checks that you can judge a sign by how often it was wrong."
+  },
+  "two-by-two": {
+   "title": "Two by two",
+   "materials": "Paper and a pencil",
+   "setup": "The sign:\n{sign}\nMade-up readings in °F:\n{data}",
+   "say": "Draw a box with four fields: sign yes or no, safe yes or no.\nPut each reading into a field.\nWhich field is the dangerous one? Which field only wastes food?\nCompare with this answer:\n{key}\nWrite one sentence for a cook who trusts this sign.",
+   "watch": [
+    {
+     "see": "If you counted every wrong case as equally bad:",
+     "means": "One field makes people ill, the other only dries the meat.",
+     "next": "Color the dangerous field."
+    },
+    {
+     "see": "If you used one line for all meats:",
+     "means": "Each kind has its own number.",
+     "next": "Read the line in the brackets again."
+    },
+    {
+     "see": "If your four fields add up to 10:",
+     "means": "No reading got lost.",
+     "next": "Say the misses as so many out of so many."
+    },
+    {
+     "see": "If you wrote that the sign is useless:",
+     "means": "It can hint at something, but it never shows that meat is safe.",
+     "next": "Say how often it was wrong."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "brown inside": "Brown inside.",
+    "brown: 165, 150, 162, 155, 161, 148; not brown: 158, 163, 140, 152 (burgers, line at 160°F)": "Brown: 165, 150, 162, 155, 161, 148.\nNot brown: 158, 163, 140, 152 (burgers, line at 160°F).",
+    "brown and safe 3, brown and not safe 3, not brown and safe 1, not brown and not safe 3; brown was wrong every second time": "Brown and safe 3, brown and not safe 3, not brown and safe 1, not brown and not safe 3.\nBrown was wrong every second time.",
+    "clear juice": "Clear juice.",
+    "clear: 170, 160, 166, 168, 159; pink: 167, 150, 171, 155, 148 (chicken, line at 165°F)": "Clear: 170, 160, 166, 168, 159.\nPink: 167, 150, 171, 155, 148 (chicken, line at 165°F).",
+    "clear and safe 3, clear and not safe 2, pink and safe 2, pink and not safe 3": "Clear and safe 3, clear and not safe 2, pink and safe 2, pink and not safe 3.",
+    "firm to the touch": "Firm to the touch.",
+    "firm: 150, 146, 139, 155, 148, 143; soft: 135, 147, 140, 130 (pork chops, line at 145°F)": "Firm: 150, 146, 139, 155, 148, 143.\nSoft: 135, 147, 140, 130 (pork chops, line at 145°F).",
+    "firm and safe 4, firm and not safe 2, soft and safe 1, soft and not safe 3": "Firm and safe 4, firm and not safe 2, soft and safe 1, soft and not safe 3."
+   }
+  },
+  "message-to-the-cook": {
+   "title": "Message to the cook",
+   "materials": "Paper and a pencil",
+   "setup": "You write to {cook}",
+   "say": "Write three sentences, friendly and short.\nUse one reason, one number and one thing to do instead.\nAn idea:\n{turn}\nRead it as the cook. Would you feel laughed at?",
+   "watch": [
+    {
+     "see": "If you began with something the cook does well:",
+     "means": "People read on.",
+     "next": "Keep it to one sentence."
+    },
+    {
+     "see": "If you wrote only a rule:",
+     "means": "A reason lasts longer.",
+     "next": "Add what the sign cannot show."
+    },
+    {
+     "see": "If your message tells the cook to test burgers by feel:",
+     "means": "That is the habit you want to end.",
+     "next": "Put the number in its place."
+    },
+    {
+     "see": "If you offered another dinner:",
+     "means": "That solves the evening.",
+     "next": "Name one dish more."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "an uncle at the grill: “I press it. I always know.”": "an uncle at the grill: “I press it. I always know.”",
+    "ask to compare: press, guess a number, then measure; count the misses": "Ask to compare: press, guess a number, then measure.\nCount the misses.",
+    "a neighbor: “Only blood is dangerous, and this has none.”": "a neighbor: “Only blood is dangerous, and this has none.”",
+    "the red is pigment, not blood; germs have no color": "The red is pigment, not blood.\nGerms have no color.",
+    "an older cousin: “We have no thermometer, so what?”": "an older cousin: “We have no thermometer, so what?”",
+    "lentils, fish that flakes, firm eggs or a pasta dish tonight; a thermometer on the shopping list": "Lentils, fish that flakes, firm eggs or a pasta dish tonight.\nA thermometer on the shopping list.",
+    "a cook on a video: “When it is brown, it is done.”": "a cook on a video: “When it is brown, it is done.”",
+    "burgers can be brown well before 160°F": "Burgers can be brown well before 160°F."
+   }
+  }
+ },
+ "lines": {
+  "ton": "There is no food thermometer in this kitchen; a grown-up cooks; what is right for this food? Tap one. Then tap the check mark.",
+  "ton.r": "It is cooked or safe already and only had to be stored as the label says.",
+  "ton.c": "Boiling all through, firm eggs, flaking fish or soft plants can be seen.",
+  "ton.w": "For poultry, ground meat and thick or stuffed pieces no look and no touch shows the safe number.",
+  "ton.w1": "Canned fish was cooked inside the can.",
+  "ton.w2": "They were cooked in the can.",
+  "ton.w3": "Boiled eggs keep a week in the cold.",
+  "ton.w4": "Tofu in a pack is made with heat; it only has to stay cold.",
+  "ton.w5": "Lentils are done when they are soft, and boiling can be seen.",
+  "ton.w6": "Fish may be judged by eye: opaque all through and it flakes.",
+  "ton.w7": "Eggs are done when white and yolk are firm.",
+  "ton.w8": "Soup is stirred and boiled all through.",
+  "ton.w9": "Eggs are done when white and yolk are firm.",
+  "ton.w10": "Fish may be judged by eye.",
+  "ton.w11": "Soups are heated until they boil.",
+  "ton.w12": "The edge steams while the middle can still be cold; it needs 165°F (74°C).",
+  "sign.i1": "How many would have fooled the eye? Tap one. Then tap the check mark.",
+  "sign.i1.why": "20 − 14 = 6 were brown and not yet safe.",
+  "sign.i2": "What follows? Tap one. Then tap the check mark.",
+  "sign.i2.why": "Three meals out of ten would have been a risk.",
+  "sign.i3": "Does touch work, then? Tap one. Then tap the check mark.",
+  "sign.i3.why": "Other cuts, fat and thickness feel different; and a burger was not tested.",
+  "sign.i4": "What is it? Tap one. Then tap the check mark.",
+  "sign.i4.why": "The pigment is called myoglobin; nearly all blood is gone before the meat is sold.",
+  "sign.i5": "What does the pink tell? Tap one. Then tap the check mark.",
+  "sign.i5.why": "The number was reached; color goes its own way.",
+  "sign.i6": "How can that be? Tap one. Then tap the check mark.",
+  "sign.i6.why": "The pigment can change before the meat is hot enough.",
+  "sign.i7": "What do the two have in common? Tap one. Then tap the check mark.",
+  "sign.i7.why": "Firmness depends on cut, fat, thickness and the hand that presses.",
+  "sign.i8": "What has nobody checked? Tap one. Then tap the check mark.",
+  "sign.i8.why": "Without numbers a miss is not noticed; people often do not know which meal made them ill.",
+  "sign.i9": "What now? Tap one. Then tap the check mark.",
+  "sign.i9.why": "A change of menu costs nothing.",
+  "sign.i10": "What does it leave out? Tap one. Then tap the check mark.",
+  "sign.i10.why": "A thick piece from the refrigerator needs longer than a thin one.",
+  "sign.i11": "What is a fair plan? Tap one. Then tap the check mark.",
+  "sign.i11.why": "The freezer gives time; simple food thermometers cost about as much as a small meal out.",
+  "sign.i12": "What is known? Tap one. Then tap the check mark.",
+  "sign.i12.why": "A cut shows color and lets juice out, not degrees.",
+  "sign.i13": "Is that enough? Tap one. Then tap the check mark.",
+  "sign.i13.why": "A food thermometer checks breast and thigh.",
+  "sign.i14": "By which sign? Tap one. Then tap the check mark.",
+  "sign.i14.why": "The FDA gives this sign beside the 145°F (63°C).",
+  "sign.i15": "What does it say about the other 2? Tap one. Then tap the check mark.",
+  "sign.i15.why": "And nobody can tell beforehand which two it will be.",
+  "sign.i16": "What helps when nobody can measure? Tap one. Then tap the check mark.",
+  "sign.i16.why": "Soup can be stirred and boiled; a drumstick cannot.",
+  "sign.i17": "Where does this go too far? Tap one. Then tap the check mark.",
+  "sign.i17.why": "Crust, softness and flaking are real; they just are not degrees.",
+  "sign.i18": "Which menu? Tap one. Then tap the check mark.",
+  "sign.i18.why": "Everything on it is safe when it boils or was cooked before.",
+  "sign.i19": "What is true? Tap one. Then tap the check mark.",
+  "sign.i19.why": "Firm did better, but every fifth firm piece was still too cool.",
+  "sign.i20": "What is the honest answer? Tap one. Then tap the check mark.",
+  "sign.i20.why": "The only useful reply is a question: what does the thermometer say?",
+  "sign.i21": "Are they safe inside? Tap one. Then tap the check mark.",
+  "sign.i21.why": "Fast heat burns the outside long before the middle is hot.",
+  "sign.i22": "What does it measure? Tap one. Then tap the check mark.",
+  "sign.i22.why": "A food thermometer is another tool, with a tip that goes in.",
+  "sign.i23": "Is that right? Tap one. Then tap the check mark.",
+  "sign.i23.why": "A thin edge can be dry while the thick part is still cool.",
+  "sign.i24": "Why does it say so? Tap one. Then tap the check mark.",
+  "sign.i24.why": "Juice can run clear too early; the rest of the recipe may be fine.",
+  "sign.i25": "How often was brown wrong? Tap one. Then tap the check mark.",
+  "sign.i25.why": "Only the brown ones test this sign. 3 of 9 is one in three.",
+  "sign.i26": "What does that say about the thick one? Tap one. Then tap the check mark.",
+  "sign.i26.why": "The thick piece gets hot last. And white is not a safe number, not even for the thin ones.",
+  "sign.i27": "What is a sure way? Tap one. Then tap the check mark.",
+  "sign.i27.why": "They were cooked before. Small pieces in boiling, stirred sauce get hot all through.",
+  "sign.i28": "Where does the tip go? Tap one. Then tap the check mark.",
+  "sign.i28.why": "The thickest part gets hot last. Bone and pan can show a higher number than the meat.",
+  "sign.i29": "What does the smell show? Tap one. Then tap the check mark.",
+  "sign.i29.why": "Browning smells good long before the middle is hot.",
+  "sign.i30": "Which one waits? Tap one. Then tap the check mark.",
+  "sign.i30.why": "Firm eggs and hot rice show their point. Sausage is ground meat and needs 160°F (71°C)."
+ }
+}

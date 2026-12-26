@@ -1,0 +1,952 @@
+{
+ "topic": "west-african-griot-tradition-oral",
+ "learner": "self",
+ "jobs": {
+  "which-work": "recognize four kinds of work",
+  "how-to-use-a-telling": "the error in how somebody uses oral history",
+  "a-line-of-names": "produce; memory by rhythm",
+  "one-deed-two-feasts": "argue and adapt; what changes, what must not"
+ },
+ "understand": {
+  "who": "in many West African societies certain families keep history, family lines, music and the art of speech; “griot” is the word used in French and English, and the peoples have words of their own",
+  "names": "jeli in Bamana and Maninka (plural jeliw), jali in Mandinka, gewel in Wolof, gawlo in Fula (Pulaar), gesere in Soninke; a woman is a jelimuso in Mande languages",
+  "jobs": "they know who descends from whom, praise, advise, carry messages, make peace, sing at weddings and naming days, and teach their children; many play the kora, the ngoni or the balafon",
+  "rank": "their place is not simply high or low: they marry mostly among themselves and stood below the nobles in rank, and yet they were respected and sometimes feared for the power of their words",
+  "history": "a telling is made for certain listeners; a historian weighs it like any other source, and does not throw it away",
+  "now": "griots are at work today, on stages, on the radio and at family feasts"
+ },
+ "can": {
+  "work": {
+   "claim": "recognize",
+   "does": "says which part of a griot’s work a scene shows"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "tells good and bad ways of using oral history as a source"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds and performs a line of names with the help of rhythm and pictures"
+  },
+  "adapt": {
+   "claim": "explain",
+   "does": "tells one deed for two groups of listeners and says what may change and what may not"
+  }
+ },
+ "errors": {
+  "picks-work-m": {
+   "looks": "thinks it is keeping memory",
+   "suggests": "ask whether something from the past is being kept",
+   "next": "look for names, ancestors, dates"
+  },
+  "picks-work-p": {
+   "looks": "thinks it is praise",
+   "suggests": "look for a person who is being honored",
+   "next": "ask who stands taller after these words"
+  },
+  "picks-work-c": {
+   "looks": "thinks it is speaking between people",
+   "suggests": "look for two sides or for advice",
+   "next": "ask who hears something that nobody else could say"
+  },
+  "picks-work-t": {
+   "looks": "thinks it is teaching",
+   "suggests": "look for a learner who tries it",
+   "next": "ask who can do more at the end of the scene"
+  },
+  "picks-use-w": {
+   "looks": "thinks the occasion is weighed",
+   "suggests": "look for a question about listeners or patron",
+   "next": "ask: does the speaker say who paid or who sat there?"
+  },
+  "picks-use-k": {
+   "looks": "thinks a second source is used",
+   "suggests": "look for the second source",
+   "next": "count the sources in the sentence"
+  },
+  "picks-use-e": {
+   "looks": "thinks that everything is believed",
+   "suggests": "look for a question or a check",
+   "next": "ask what would make this speaker doubt"
+  },
+  "picks-use-z": {
+   "looks": "thinks that it is thrown away",
+   "suggests": "a doubt about one point is not yet that",
+   "next": "ask: is anything kept?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-work",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "work",
+    "groups": {
+     "m": "keeping memory",
+     "p": "praise",
+     "c": "speaking between people",
+     "t": "passing on the craft"
+    },
+    "items": [
+     {
+      "t": "“Who was the father of the man who built this well?” The old jeli names him, and his father, and his.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two families want to know whether they are related. They send for the jelimuso, and she counts back nine steps.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The village moved here from the river. Only the song still says in which year of drought.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Before the naming feast she sings through all the grandmothers of the child.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A teacher asks how the market got its name. “That is a story with a king and a goat,” says the gewel, and begins.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Three brothers claim the same field. The old man knows who first cleared it, and when.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "On tape his grandfather sings the names of the kings. The grandson adds the names that came after.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“We say Keita, and with that we say eight hundred years,” she explains to the visitors.",
+      "g": "m",
+      "e": {
+       "p": "picks-work-p",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "At the wedding he sings of the bride’s aunt, who once fed forty travelers. The aunt sits up straight.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The wrestler hears his drum name before the match and forgets that he is tired.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“You are the son of people who never locked their gate,” she sings to the rich man. He opens his purse.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The song for the midwife has a line for every tenth child.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "When the farmer returns from the hospital, the kora greets him with the song of his family.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The president of the football club gets a verse. It is so good that he pays for new shoes for all.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Your mother carried water for three houses,” he sings. The whole yard looks at the old woman.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The band stops. She takes the microphone and praises the doctor by name, for a full minute.",
+      "g": "p",
+      "e": {
+       "m": "picks-work-m",
+       "c": "picks-work-c",
+       "t": "picks-work-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two brothers have not spoken for a year. The jeli drinks tea with one, then with the other. On Friday there is one bowl for both.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The chief is angry,” nobody dares to tell him. She may, and she does it with a proverb.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The groom’s family sends him to ask for the bride. He knows which words open that door.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The king speaks softly. A man beside him says it loudly and well, so that all understand.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Do not ride today,” he advises the prince, and tells of another prince who did.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "After the quarrel at the well both women want him to carry their answer. He leaves out the insults.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Two villages meet at the border tree. Before anybody speaks of the land, he reminds them of the marriages between them.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The mayor asks her why the young people are leaving. She has listened in all the yards and tells him.",
+      "g": "c",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "t": "picks-work-t"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Every evening his uncle plays the same short run. Every evening the boy plays it back.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Not louder. Slower,” says her mother. Awa sings the line for the tenth time.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "At eleven he may hold the balafon sticks for the first time, at the end of the feast.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She walks beside her aunt from wedding to wedding and carries the drum. In the third year she sings the second voice.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "He makes a kora with his son: the calabash, the skin, the neck, twenty-one strings.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“When do I leave a name out?” asks the pupil. “When you see who is sitting there,” says the master.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A music school in the city has asked two jeli families for teachers. The class is full.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The boy knows the whole song. “Now forget it and tell it to the children,” says his father.",
+      "g": "t",
+      "e": {
+       "m": "picks-work-m",
+       "p": "picks-work-p",
+       "c": "picks-work-c"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-to-use-a-telling",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "use",
+    "groups": {
+     "w": "asking for whom it was told",
+     "k": "comparing it with other sources",
+     "e": "taking every word as a report",
+     "z": "throwing it all away"
+    },
+    "items": [
+     {
+      "t": "“He sang this at the house of the Traoré family. No wonder that their forefather wins every battle.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Who asked for this song, and what was being celebrated that day?”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“She left out the lost war. The grandson of the general was sitting in the first row.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“For schoolchildren he told it shorter, and the wise mother got the largest part.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“It is a praise song. I expect praise, and I look for what it does not say.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Before the vote it was a story of unity. After the vote it was a story of a just king.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The jeli of the other family would tell this differently, for he sings for the other side.”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“It was told to a foreign collector through a translator. What did the teller think he wanted to hear?”",
+      "g": "w",
+      "e": {
+       "k": "picks-use-k",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Ibn Khaldun wrote about the kings of Mali in the 14th century. I put his list beside the song.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Three tellers from three towns name the same battle. That makes me listen.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“The song speaks of an iron town. Diggers have found old furnaces there.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“On the tape of 1967 the brother is good, on the one of 1990 he is bad.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“The song names a year of darkness. Astronomers can work out when the sun was darkened there.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“The family tree in the song has nine names, the one in the family’s book has seven. Which two are extra?”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“I asked in the village and in the next one. On the well they agree, on the king they do not.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“The traveler’s diary has the same flood in the same spring.”",
+      "g": "k",
+      "e": {
+       "w": "picks-use-w",
+       "e": "picks-use-e",
+       "z": "picks-use-z"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“The song says he pulled up a whole tree. So he was the strongest man who ever lived.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The hero had a thousand horses, says the song. I write: 1,000 horses.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“She was the wisest of all women; it is in her own family’s song.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“I need no other source. Whoever is a jeli knows everything.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“It has always been told exactly like this, he says. Then that is so.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“In the song the enemy is a sorcerer. My chapter is called ‘The Sorcerer’.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“He named forty kings without a break. With such a memory there can be no mistake.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The two tellers disagree. I take the one with the nicer voice and print it as history.”",
+      "g": "e",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "z": "picks-use-z"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“What is not written down is no history. Next book, please.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“They get money for it, so every word is a lie.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“One date in the song is wrong. The rest goes into the bin.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“It has music in it. Facts do not need music.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Each time he tells it a little differently. So there is nothing in it.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“Only documents count. That the document was written by the enemy does not matter.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Nice folklore. For real history we must ask outsiders.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“A buffalo woman comes into the story. So the king never lived, either.”",
+      "g": "z",
+      "e": {
+       "w": "picks-use-w",
+       "k": "picks-use-k",
+       "e": "picks-use-e"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-line-of-names",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an invented village by a river",
+      "f": "“the one who built”, “the one who planted”, “the one who came by night”",
+      "o": "a feast at which a bridge is opened"
+     },
+     {
+      "p": "an invented ship’s crew over a hundred years",
+      "f": "“the one who steered”, “the one who sang”, “the one who stayed ashore”",
+      "o": "the last voyage of the ship"
+     },
+     {
+      "p": "the balls, dogs or teachers of an invented school",
+      "f": "“the one who bit”, “the one who waited”, “the one who was never found”",
+      "o": "the school’s birthday"
+     }
+    ]
+   },
+   "materials": "paper and pencil; your hand or a table for the beat",
+   "setup": "the line belongs to: {p}",
+   "ask": "invent seven names in a row, from the oldest to the youngest | give each a short addition such as {f} | say the line aloud and beat time with your hand | turn the paper over and say it again | mark where you got stuck; put a picture or a rhyme there | say it for this occasion: {o}; stretch one name into three sentences and shorten the others | write what stayed the same and what changed",
+   "watch": [
+    {
+     "see": "you get stuck at the same name each time",
+     "means": "it has no picture yet",
+     "next": "give it something to do or to carry"
+    },
+    {
+     "see": "the line is right but nobody would listen",
+     "means": "a list is not yet a performance",
+     "next": "slow down at one name"
+    },
+    {
+     "see": "you feel you are copying a people’s art",
+     "means": "this trial shows how hard the work is; griots learn it for many years in their families",
+     "next": "say so when you present it, and do not call yourself a griot"
+    }
+   ],
+   "safety": "Take invented names. You do not have to tell anything about your own family."
+  },
+  {
+   "id": "one-deed-two-feasts",
+   "can": "adapt",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "In a dry year an invented leader opened her grain store for strangers. Three weeks later her own village went hungry for a month.",
+      "a": "her grandchildren, at a feast",
+      "b": "the grandchildren of the strangers"
+     },
+     {
+      "d": "An invented general won a battle because his little sister had found the path through the swamp.",
+      "a": "the general’s family",
+      "b": "a school class that is looking for heroines"
+     },
+     {
+      "d": "An invented town drove out a healer. Later it needed her and asked her to come back. She came.",
+      "a": "the healer’s family",
+      "b": "the council of the town"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the deed: {d}",
+   "ask": "tell it in 90 words for {a} | tell it in 90 words for {b} | change no fact; change only what comes first, what gets many words and what gets few | write a third text of 50 words for a history book that has both versions | write two sentences: where is the line between putting weight on something and hiding it?",
+   "watch": [
+    {
+     "see": "you changed a fact",
+     "means": "now it is another deed",
+     "next": "go back and change the light, not the thing"
+    },
+    {
+     "see": "one version leaves out the hungry month",
+     "means": "perhaps the listeners would notice",
+     "next": "ask what they lose if nobody tells them"
+    },
+    {
+     "see": "the third text sounds cold",
+     "means": "it does another job",
+     "next": "write what each of the three is good for"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the plot of the Sundiata epic": "it has its own page, sundiata-epic-malian-oral-performance",
+  "burial customs and insults against griots": "named only as “prejudice” in the lesson",
+  "how a singer builds a poem from phrases": "oral-tradition-transmission-variation",
+  "knowledge that griot families keep to themselves": "it exists; not described"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Griot",
+  "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+  "https://en.wikipedia.org/wiki/Kora_(instrument)",
+  "https://en.wikipedia.org/wiki/Balla_Fass%C3%A9k%C3%A9"
+ ],
+ "lines": {
+  "work": "which part of the work does this made-up scene show most clearly?",
+  "work.m": "who descends from whom, and what happened",
+  "work.p": "a person is honored in words or song and reminded of what is expected",
+  "work.c": "advice, messages, peace",
+  "work.t": "somebody learns how it is done",
+  "work.w1": "he carries the line of names",
+  "work.w2": "she knows the descent",
+  "work.w3": "the song keeps the date",
+  "work.w4": "she puts the child into its line",
+  "work.w5": "the origin of a name is kept",
+  "work.w6": "he remembers the first owner",
+  "work.w7": "the list goes on",
+  "work.w8": "one name opens a long past",
+  "work.w9": "her good deed is honored",
+  "work.w10": "the honor gives him strength",
+  "work.w11": "praise reminds him of a duty",
+  "work.w12": "her work is honored in song",
+  "work.w13": "he is honored on his return",
+  "work.w14": "the verse lifts him and binds him",
+  "work.w15": "he turns all eyes to her",
+  "work.w16": "the doctor is honored in public",
+  "work.w17": "he makes peace",
+  "work.w18": "she can say what others cannot",
+  "work.w19": "he brings the request",
+  "work.w20": "he is the king’s voice",
+  "work.w21": "he gives advice through a story",
+  "work.w22": "a messenger who lowers the heat",
+  "work.w23": "he opens the way for an agreement",
+  "work.w24": "she carries what people say to the one in power",
+  "work.w25": "he learns by listening and repeating",
+  "work.w26": "a daughter is being taught",
+  "work.w27": "the first step into the craft",
+  "work.w28": "she learns by going along",
+  "work.w29": "he shows how the instrument is built",
+  "work.w30": "the rules of the craft are explained",
+  "work.w31": "the craft gets a new classroom",
+  "work.w32": "he learns to tell it in his own way",
+  "use": "somebody uses a griot’s telling as a source. What is this person doing?",
+  "use.w": "patron, listeners and occasion are weighed",
+  "use.k": "a second voice, a text or a find is set beside it",
+  "use.e": "nothing is asked, everything is believed",
+  "use.z": "because it is spoken or sung, it is said to be worth nothing",
+  "use.w1": "the house explains the choice",
+  "use.w2": "two questions about the occasion",
+  "use.w3": "the listener explains the gap",
+  "use.w4": "the children explain the shape",
+  "use.w5": "the kind of song guides the reading",
+  "use.w6": "the day in politics is noticed",
+  "use.w7": "the patron’s side is seen",
+  "use.w8": "the collector is a listener, too",
+  "use.w9": "an Arabic text is set beside it",
+  "use.w10": "three voices are compared",
+  "use.w11": "a find in the earth is used",
+  "use.w12": "two recordings are compared",
+  "use.w13": "the sky is the second source",
+  "use.w14": "song and book are held together",
+  "use.w15": "two villages are compared",
+  "use.w16": "a diary supports one point",
+  "use.w17": "a picture is taken as a measurement",
+  "use.w18": "a round number is taken as a count",
+  "use.w19": "the family’s praise is not questioned",
+  "use.w20": "no second source is wanted",
+  "use.w21": "the claim itself is not checked",
+  "use.w22": "the winner’s picture of the enemy is copied",
+  "use.w23": "a good memory is taken for proof",
+  "use.w24": "beauty decides, not evidence",
+  "use.w25": "everything spoken is shut out",
+  "use.w26": "pay is taken as proof of lying",
+  "use.w27": "one error sinks everything",
+  "use.w28": "the form is held against it",
+  "use.w29": "change is taken for emptiness",
+  "use.w30": "paper is believed, a voice is not",
+  "use.w31": "the people’s own voice is set aside",
+  "use.w32": "one wonder is used against all"
+ }
+}

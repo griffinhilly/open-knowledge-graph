@@ -1,0 +1,892 @@
+{
+ "topic": "myth-psychological-interpretation-jung",
+ "learner": "self",
+ "jobs": {
+  "which-idea": "recognize four ideas of Jung in readings of stories",
+  "claim-objection-or-text": "keep theory, criticism and text apart",
+  "two-readings": "produce a reading with and without Jung",
+  "could-it-be-wrong": "test; what would count against a reading"
+ },
+ "understand": {
+  "who": "Carl Gustav Jung, 1875 to 1961, a Swiss psychiatrist, at first a friend and later an opponent of Sigmund Freud",
+  "idea": "he thought that below what each person has forgotten there is a deeper layer that all people share, the collective unconscious, with patterns that he called archetypes; myths and dreams show them in pictures",
+  "words": "shadow (what we do not want to see in ourselves), persona (the face we show to others), individuation (becoming a whole person)",
+  "critics": "nobody has found a way to test the collective unconscious; likeness between stories can also come from contact or from similar lives; wide words find a match everywhere",
+  "care": "a Jungian reading is a reading of a story; it is not a test of a person, and nobody may use it to tell others what is wrong with them"
+ },
+ "can": {
+  "idea": {
+   "claim": "recognize",
+   "does": "tells which of Jung’s ideas a reading uses"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "keeps Jung’s claims, objections and what a text says apart"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads one tale with and without Jung’s ideas and compares"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "asks what would count against a reading and repairs it"
+  }
+ },
+ "errors": {
+  "picks-idea-s": {
+   "looks": "thinks it is the shadow",
+   "suggests": "ask whether the figure shows something that the hero denies in himself",
+   "next": "look for “not I”"
+  },
+  "picks-idea-p": {
+   "looks": "thinks it is the persona",
+   "suggests": "ask whether it is about what others get to see",
+   "next": "look for a mask, a role, a uniform"
+  },
+  "picks-idea-c": {
+   "looks": "thinks it is the shared layer",
+   "suggests": "ask whether the reader speaks of all people",
+   "next": "look for “everywhere”, “born with”"
+  },
+  "picks-idea-g": {
+   "looks": "thinks it is becoming whole",
+   "suggests": "ask whether something is joined or accepted",
+   "next": "look at the end of the road"
+  },
+  "picks-layer-j": {
+   "looks": "thinks it is Jung’s claim",
+   "suggests": "ask whether you could read it on the page",
+   "next": "look for “unconscious”, “inborn”, “in all of us”"
+  },
+  "picks-layer-o": {
+   "looks": "thinks it is an objection",
+   "suggests": "ask whether the sentence doubts something",
+   "next": "look for another explanation or a missing test"
+  },
+  "picks-layer-t": {
+   "looks": "thinks it is in the story",
+   "suggests": "ask whether you could underline it",
+   "next": "if you need a theory for it, it is not on the page"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-idea",
+   "can": "idea",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "idea",
+    "groups": {
+     "s": "the shadow",
+     "p": "the persona",
+     "c": "the collective unconscious",
+     "g": "individuation"
+    },
+    "items": [
+     {
+      "t": "“The wolf has everything that the good boy says he never feels: hunger, anger, envy.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“She hates the thief so much because she would like to take something, too.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The dark twin says aloud what the bright one only thinks.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The knight fights a stranger in black. Under the helmet is his own face.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The peaceful king has a locked cellar, and in it something roars.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The witch is as jealous as the princess, who swears that she knows no jealousy.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“He laughs at the coward in the tale. That is the place where he himself trembles.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The dragon in the story is the rage that the family never speaks of.”",
+      "g": "s",
+      "e": {
+       "p": "picks-idea-p",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The emperor’s robe is all that people see. Without it he does not know who he is.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“At court she smiles as one smiles at court. At home she takes the smile off like a hat.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“The mask of the brave warrior has grown onto his face.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The prince plays the prince so well that nobody notices how tired he is.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Cinderella’s dress shows the ball what the ball wants to see.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“The clown is asked to be funny at the funeral, too. He has only this one face to show.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The judge in the tale keeps his wig on in bed.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“The girl learns in the palace which words one says. It helps her, but it is not all of her.”",
+      "g": "p",
+      "e": {
+       "s": "picks-idea-s",
+       "c": "picks-idea-c",
+       "g": "picks-idea-g"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Nobody told him of the great mother, and yet he draws her. We are born with this picture, says the reader.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Dragons here, dragons there: for the reader that comes from a layer all people have in common.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“This is not her own memory, but a very old one that belongs to everybody.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“The wise old man was there before any story told of him.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Two dreamers on two continents see the same tree. He believes in one common source within us.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“As a bird can build a nest, so people have ready-made pictures, he says.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“The myth was not made up by one person; it rises from what all share.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“Peoples who never met tell of the flood, for it is in us, this reader claims.”",
+      "g": "c",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "g": "picks-idea-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“In the end he eats at one table with the giant he once fought. Now he is whole.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“She no longer runs from the voice in the well. She gives it a name and takes it along.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“The two halves of the ring fit: the gentle one and the wild one are one person.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“He comes home as neither the good boy nor the wild one, but as both.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“The road goes in circles to the middle, and in the middle she finds herself, not a treasure.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“At the wedding of sun and moon opposites meet in one heart, the reader says.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Four brothers, four gifts: only when they work together does the kingdom heal. They are sides of one person.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“The old queen puts everything she was into one cloth: the angry years as well.”",
+      "g": "g",
+      "e": {
+       "s": "picks-idea-s",
+       "p": "picks-idea-p",
+       "c": "picks-idea-c"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "claim-objection-or-text",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "j": "a claim of Jung’s theory",
+     "o": "an objection to the theory",
+     "t": "something you can see in the story"
+    },
+    "items": [
+     {
+      "t": "Archetypes are inborn patterns that take shape in myths.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A layer of the mind is the same in all people.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The monster is a part of the hero himself.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Myths tell us what our waking mind does not know.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The forest in fairy tales is the unconscious.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Every person has a shadow.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The hero’s way shows how a person becomes whole.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dreams and myths draw from the same source.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The wise old man appears when the soul needs advice.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "If you do not look at your dark side, it meets you from outside as fate.",
+      "g": "j",
+      "e": {
+       "o": "picks-layer-o",
+       "t": "picks-layer-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "How could one ever show that this shared layer does not exist?",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "People who trade also tell stories to one another.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Everybody has a mother, so no inborn picture is needed to explain mothers in stories.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "With such a wide word you will find a “shadow” in every tale.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Jung looked for likenesses and left the differences aside.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The people who tell this story explain it in quite another way.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The dreamer may have seen the picture in a book and forgotten it.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Two Jungian readers give two different meanings to the same fish. Which one is right?",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "What one culture sees as a wise old man is a wise old woman in another.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "That a reading moves me does not prove that it is true.",
+      "g": "o",
+      "e": {
+       "j": "picks-layer-j",
+       "t": "picks-layer-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The wolf asks the girl where she is going.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The hero goes down into the cave three times.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Nobody in the tale has a name except the horse.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The two brothers wear the same coat.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "After the fight the giant is not mentioned again.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The old man speaks only at night.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She lies to her sister and blushes.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The mirror breaks before the king comes in.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The forest is called “dark” four times.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "At the end there are two chairs at the table, where at first there was one.",
+      "g": "t",
+      "e": {
+       "j": "picks-layer-j",
+       "o": "picks-layer-o"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-readings",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A girl finds a room in her house that she has never seen. In it sits a wolf and knits. Every night she brings him wool. One morning he is gone, and a red coat hangs there in her size.",
+      "i": "the shadow",
+      "q": "who is the wolf, if he is only a wolf?"
+     },
+     {
+      "s": "A mayor always wears a gold mask. In a storm it flies away. Nobody knows him any more but his dog.",
+      "i": "the persona",
+      "q": "what does the dog know that the people do not?"
+     },
+     {
+      "s": "Three sisters each have a third of a map. They have not spoken for years. The well dries up, and they put the map on one table.",
+      "i": "individuation: the parts of one person come together",
+      "q": "what is lost if the three are only one person?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up tale: {s}",
+   "ask": "read it with this idea of Jung’s: {i}; write 60 words that begin with “A Jungian reader might say” | read it without any theory; write 60 words about what is told | answer: {q} | underline in both texts what stands in the tale | write which reading shows you more, and what it overlooks",
+   "watch": [
+    {
+     "see": "the first text says “the wolf is”",
+     "means": "that sounds like a fact",
+     "next": "write “could be read as”"
+    },
+    {
+     "see": "the second text is only the plot again",
+     "means": "a reading says why something matters",
+     "next": "ask why the coat, the dog or the table is there"
+    },
+    {
+     "see": "you are thinking about a real person",
+     "means": "a reading of a tale says nothing about people you know",
+     "next": "stay with the figure in the tale"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "could-it-be-wrong",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“Water in a story always means the unconscious.”",
+      "t": "a farmer waters his beans; a ship brings salt; a girl washes a cup"
+     },
+     {
+      "r": "“Peoples all over the world tell of wise old men, so we are born with this picture.”",
+      "t": "old people know a lot in many places; and who counted the wise old women?"
+     },
+     {
+      "r": "“If you do not see your shadow in this tale, that only proves how well you hide it.”",
+      "t": "what could anybody say against this sentence?"
+     },
+     {
+      "r": "“The hero’s cave stands for the womb, whatever the tellers say.”",
+      "t": "for the tellers it is a certain cave, and they can show it to you"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a reading: {r}",
+   "ask": "what does it claim? write it in your own words | cases to think about: {t} | what would have to be found for the claim to be wrong? | if nothing could show it wrong, write what that means | write a smaller claim that could be tested | write one thing for which Jung’s way of asking is still useful",
+   "watch": [
+    {
+     "see": "you write “it is nonsense”",
+     "means": "that is a verdict and not yet a test",
+     "next": "write what you would look for"
+    },
+    {
+     "see": "the smaller claim is still about everybody",
+     "means": "then nobody can check it",
+     "next": "name one tale and one group of readers"
+    },
+    {
+     "see": "you find Jung’s idea beautiful",
+     "means": "it may be both beautiful and untested",
+     "next": "write down both"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "anima and animus": "Jung’s ideas of what is male and female are disputed and not needed",
+  "reading your own dreams or your friends": "not done; a lesson is no treatment",
+  "Freud’s reading of Oedipus": "not for this page",
+  "what Jung wrote about race and in the 1930s": "a grave matter for older readers; named here so that the caller knows"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Collective_unconscious",
+  "https://en.wikipedia.org/wiki/Jungian_archetypes",
+  "own spec: archetype-universal-pattern"
+ ],
+ "lines": {
+  "idea": "a reader explains a story in Jung’s way. Which idea is used?",
+  "idea.s": "a side of oneself that one does not want to see",
+  "idea.p": "the face shown to others",
+  "idea.c": "pictures that all people are said to share",
+  "idea.g": "the parts of a person come together",
+  "idea.w1": "the wolf carries what the boy denies",
+  "idea.w2": "she fights her own wish in him",
+  "idea.w3": "the twin is the hidden side",
+  "idea.w4": "the enemy is a part of himself",
+  "idea.w5": "the roar is what he does not admit",
+  "idea.w6": "the witch shows what is denied",
+  "idea.w7": "what he mocks is his own fear",
+  "idea.w8": "an unseen side becomes a monster",
+  "idea.w9": "he mistakes the robe for himself",
+  "idea.w10": "the smile is a role",
+  "idea.w11": "the role no longer comes off",
+  "idea.w12": "the role covers the person",
+  "idea.w13": "the dress is a face for others",
+  "idea.w14": "one role has swallowed the rest",
+  "idea.w15": "he cannot put his office down",
+  "idea.w16": "the polite words are her outer face",
+  "idea.w17": "a picture without a teacher",
+  "idea.w18": "one shared layer explains it",
+  "idea.w19": "not personal but shared",
+  "idea.w20": "the pattern comes before the story",
+  "idea.w21": "the source is said to be inside all",
+  "idea.w22": "pictures compared with something inborn",
+  "idea.w23": "the shared layer is the author",
+  "idea.w24": "claimed for all people",
+  "idea.w25": "the parts sit together",
+  "idea.w26": "what was split off is accepted",
+  "idea.w27": "two sides are joined",
+  "idea.w28": "both sides are his now",
+  "idea.w29": "the aim is the whole self",
+  "idea.w30": "opposites come together",
+  "idea.w31": "the sides must work together",
+  "idea.w32": "nothing of her is left out",
+  "layer": "what kind of sentence is this?",
+  "layer.j": "it goes from the story to a hidden layer in people",
+  "layer.o": "it says why the theory may not hold",
+  "layer.t": "it can be read there without any theory",
+  "layer.w1": "nobody can read this in a myth",
+  "layer.w2": "this is the heart of the theory",
+  "layer.w3": "the story shows a monster; the rest is theory",
+  "layer.w4": "a claim about the mind",
+  "layer.w5": "“is” sets a theory on a forest",
+  "layer.w6": "said of people, not of a tale",
+  "layer.w7": "the way is read as growth of the self",
+  "layer.w8": "a common source is assumed",
+  "layer.w9": "the figure is explained by the soul",
+  "layer.w10": "a rule about people",
+  "layer.w11": "what cannot fail cannot be tested",
+  "layer.w12": "contact would explain the likeness, too",
+  "layer.w13": "a shared life is enough",
+  "layer.w14": "the match comes from the word",
+  "layer.w15": "the cases may have been picked",
+  "layer.w16": "their own reading is passed over",
+  "layer.w17": "then nothing was inborn",
+  "layer.w18": "there is no way to decide",
+  "layer.w19": "the pattern is less fixed than claimed",
+  "layer.w20": "a feeling is no evidence",
+  "layer.w21": "it stands there word for word",
+  "layer.w22": "you can count it",
+  "layer.w23": "you can check the names",
+  "layer.w24": "the coat is described",
+  "layer.w25": "look through the pages that follow",
+  "layer.w26": "each time he speaks it is dark",
+  "layer.w27": "both are told",
+  "layer.w28": "the order can be seen",
+  "layer.w29": "the word can be underlined",
+  "layer.w30": "the first and last page show it"
+ }
+}

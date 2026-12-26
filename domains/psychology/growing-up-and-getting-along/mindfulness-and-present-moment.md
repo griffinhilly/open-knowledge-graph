@@ -19,63 +19,89 @@ status: draft
 # Mindfulness and the Present Moment
 
 ## Core Idea
-Mindfulness means paying attention to what is happening right now — your thoughts, feelings, body sensations, and surroundings — without judging them as good or bad. When you are mindful, you notice your experience instead of getting swept away by it. This creates a pause between what happens to you and how you react, giving you more choice over your behavior. Regular mindfulness practice has been shown to reduce stress, improve focus, and increase emotional awareness.
+Mindfulness means noticing what is there right now, without judging it at once. Your mind will wander, and noticing that is the exercise. You can do it with open eyes, walking, listening or washing up. It helps some people a little, leaves others cold, and makes some feel worse. You may stop at any time.
 
 ## How It's Best Learned
-Practice short mindfulness exercises: one minute of focused breathing, a 'five senses' check-in (name five things you see, four you hear, three you touch, two you smell, one you taste), or a body scan. Discuss how mindfulness is different from relaxation — it is about awareness, not necessarily calm. Try mindful listening, eating, or walking to practice bringing attention to everyday activities.
+Work alone or with any partner. Never do this while cycling or crossing a street.
+
+1. Choose an anchor: sounds, colors, a cup in your hand, your steps.
+2. Leave your eyes open.
+3. Set one minute, or less.
+4. Notice what is there, and name it in one word.
+5. Elsewhere? Come back without scolding.
+6. Stop when you like.
+
+If you are stuck, change the anchor. It need not be the breath.
+
+If it gets worse, with fear, bad memories or feeling unreal, stop. Stand up, name five things in the room, and go to somebody. Do not repeat it. Tell a grown-up you trust or a doctor.
 
 ## Common Misconceptions
-- Thinking mindfulness means clearing your mind of all thoughts; it means noticing thoughts without getting attached to them.
-- Believing mindfulness is a religious practice; while it has roots in meditation traditions, secular mindfulness is a scientifically studied skill.
-- Assuming mindfulness should feel relaxing every time; sometimes being mindful reveals uncomfortable feelings, and that is part of the practice.
+- "The mind has to be empty." It wanders, and noticing that is enough.
+- "It always calms." Sometimes nothing happens, and sometimes it gets worse.
+- A common idea is "one has to get through it." No, you may stop at any time.
+- "Studies prove that it helps every class." A big British study found no benefit over usual lessons for pupils of 11 to 14.
+- "It is only religion, or has nothing to do with it." It has roots in Buddhism. For some it is part of their faith, for others not.
+- "It helps against people who hurt me." The danger has to end. Tell a grown-up.
 
 ## Questions
 
 ```yaml
-- question: "What is mindfulness?"
+- question: "Which thought notices, without judging?"
   type: multiple-choice
   options:
-    - "Clearing your mind of all thoughts"
-    - "Paying attention to what's happening right now without judgment"
-    - "Meditating for hours"
-    - "Ignoring your feelings"
+    - "“I am too stupid for this.”"
+    - "“My shoulders are pulled up.”"
+    - "“That was the best breath so far.”"
+    - "“What is for dinner tonight?”"
   answer: 1
-  explanation: "Mindfulness is about being present and noticing what's happening in the moment with curiosity and openness."
+  explanation: "It says what is there. Other thoughts here give a mark or are already at dinner."
 
-- question: "You can only practice mindfulness by meditating."
+- question: "If your mind wanders ten times in a minute, you can still be doing the exercise."
+  type: true-false
+  answer: true
+  explanation: "Each time you notice it, you have done what the exercise is about."
+
+- question: "If an exercise brings back bad memories, it is best to push on until they fade."
   type: true-false
   answer: false
-  explanation: "False. Mindfulness can happen anytime — while eating, walking, listening, or doing any activity with full attention."
+  explanation: "Stop, open your eyes, move, and go to somebody. Some people feel worse with such exercises, and that is no failure."
 
-- question: "If your mind wanders while you're trying to be mindful, you've failed."
-  type: true-false
-  answer: false
-  explanation: "False. Minds wander constantly. The skill is noticing when it's wandered and gently bringing attention back — that's what mindfulness practice is."
-
-- question: "What's a benefit of practicing mindfulness?"
+- question: "In a big British study, classes with mindfulness lessons felt no better later than the other classes. What follows?"
   type: multiple-choice
   options:
-    - "You never feel bad emotions"
-    - "You become better at noticing your thoughts and feelings, and less controlled by them"
-    - "You have to think positive all the time"
-    - "You'll never be stressed again"
-  answer: 1
-  explanation: "Mindfulness creates space between what you think/feel and how you react, so you have more choice."
+    - "Mindfulness harms everybody who tries it"
+    - "It never helps anybody"
+    - "For whole classes it was no better"
+    - "Pupils cannot learn to notice"
+  answer: 2
+  explanation: "The study was about lessons for whole classes. It does not say what happens to a person who chooses it."
 
-- question: "Describe one way you could practice mindfulness in your daily life."
+- question: "Turn this judgment into something noticed: “This exercise is boring.” How are the two different?"
   type: short-answer
-  answer: "Examples: Eat lunch without checking your phone. Take a mindful walk, noticing what you see/hear/feel. Do meditation for 5 minutes. Really listen in a conversation. Notice your breath."
-  explanation: "Good answers show bringing full attention to something you're already doing — that's what mindfulness is."
+  answer: "For example: “I looked at the clock three times” or “I notice that I want to get up”. The first gives a mark; the second says what can be perceived."
+  explanation: "A good answer says what was there and gives no mark, neither good nor bad."
 ```
 
 ## Explainer
 
-**Mindfulness is just paying attention**. Right now, your attention is probably split — you're reading this, but part of your brain is thinking about what's for dinner, or what your friend said, or what you have to do later. Mindfulness is when you bring all that scattered attention to the *present moment*. You notice what's happening right now, in your body, your senses, your thoughts, without trying to change it or judge it.
+**Mindfulness** means noticing what is there right now, without judging it at once. “My feet are cold” notices. “This is stupid” judges. “What is for dinner?” means your mind is elsewhere.
 
-**It's not meditation, but meditation is one way to practice it**. You can practice mindfulness sitting still with your eyes closed, sure. But you can also practice it while walking, eating, listening to someone, or doing dishes. Anything can be mindful if you're paying attention instead of being on autopilot. Many teens find that helpful because it fits into their real life without setting aside special meditation time.
+An **anchor** is something you come back to. It can be sounds, a cup or your steps. It need not be the breath.
 
-**Your mind will wander, and that's the whole practice**. Your brain is literally designed to plan, remember, worry, and drift. When you notice your mind wandered, that's not failure — that's the moment of practice. You notice, 'Oh, I was thinking about tomorrow,' and you gently bring attention back to the present. That noticing and redirecting? That's strengthening your mindfulness muscle.
+**An example.** Rafi washes up and chooses the water as his anchor. It is warm. A plate clinks. “What did she mean yesterday?” He is elsewhere. He comes back to the foam on his hands. “I am bad at this.” That is a judgment. He comes back to the smooth cup.
 
-**The payoff is space and choice**. Right now, when something bad happens, you might immediately panic or feel shame or get angry. Your automatic response just *happens*. But with mindfulness practice, you create a tiny bit of space. You notice the thought or feeling, and instead of it automatically controlling you, you have a choice about how to respond. You might still feel anxious, but you're not *as controlled by* the anxiety.
+After two minutes he stops. He is not calmer. But he has noticed that yesterday’s talk bothers him, and he calls her.
 
-**It works for stress, sleep, and relationships**. When you're anxious about the future, mindfulness brings you back to this moment — which is usually okay. When you can't sleep because your mind is racing, mindfulness helps you notice the thoughts without getting stuck in them. When you're with someone, mindfulness means really listening instead of planning what you'll say next. It's a small skill that changes a lot.
+Wandering belongs to it. It need not make you calm. Noticing can lead to doing something.
+
+**What studies say.** Grown-ups often felt somewhat less stress, about as with other proven ways. For whole classes of 11 to 14, a big study found no benefit. Pupils who already felt low did a little worse with the lessons. If you feel low, talk to a grown-up or a doctor first. This is no treatment to do alone.
+
+**It does not suit everybody.** Some people in meditation studies had an unpleasant effect, such as fear or low mood.
+
+**Signs to stop** are growing fear, bad memories or feeling unreal. Then open your eyes, move, name things in the room and go to somebody. Tell a grown-up you trust or a doctor.
+
+Mindfulness has roots in Buddhism and other traditions. Some do it in faith, some without.
+
+It does not replace help. If somebody hurts you, you need not become calm. The danger has to end.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

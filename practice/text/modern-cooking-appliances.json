@@ -1,0 +1,186 @@
+{
+ "title": "Kitchen machines",
+ "intro": "You are learning which heat each machine makes, how long it really takes and how to stay safe near it.",
+ "errors": {
+  "pressure-forgotten": {
+   "means": "A pressure cooker looks like a pot with a lid.",
+   "next": "Ask yourself: is the pin down, and is the food below the line?"
+  },
+  "microwave-surprise": {
+   "means": "The hot plate may make you think that the food is hot.",
+   "next": "Ask yourself: was it stirred, left to wait and measured?"
+  },
+  "slow-is-safe-anyhow": {
+   "means": "It cooks all day, so it may seem that the food must be done.",
+   "next": "Ask yourself: was it thawed, lidded and powered the whole time?"
+  },
+  "fits-everything": {
+   "means": "A box can promise that one machine does everything.",
+   "next": "Ask yourself: dry heat or wet heat, and how much time is there?"
+  },
+  "leaves-it-alone": {
+   "means": "It switches itself off, so leaving may seem fine.",
+   "next": "Ask yourself: who is in the house and hears it?"
+  },
+  "time-not-whole": {
+   "means": "A packet may give only the minutes on the display.",
+   "next": "Add the heating up and the letting off of steam."
+  }
+ },
+ "tasks": {
+  "which-machine": {
+   "title": "Which machine?",
+   "about": "This checks that you can match dish and machine by the kind of heat."
+  },
+  "is-that-all-right": {
+   "title": "Is that all right?",
+   "about": "This checks that you can judge a described use and say what to do."
+  },
+  "time-from-start-to-plate": {
+   "title": "Time from start to plate",
+   "materials": "Paper and a pencil",
+   "setup": "The dish:\n{dish}",
+   "say": "Draw two bars, one for each way, with every part in it.\nHow much time is saved?\nWhen is it worth it, and when not?\nWrite what a grown-up does with the lid, the steam and the basket.\nCompare with this answer:\n{key}\nWhat would change for twelve people?",
+   "watch": [
+    {
+     "see": "If you took only the minutes on the display:",
+     "means": "The machine also heats up and cools down.",
+     "next": "Add both ends to the bar."
+    },
+    {
+     "see": "If the machine saves nothing:",
+     "means": "That is a real result.",
+     "next": "Say when it still helps, for example no watching of a flame."
+    },
+    {
+     "see": "If your bars are honest:",
+     "means": "You could advise a neighbor.",
+     "next": "Write one sentence without praise or blame."
+    },
+    {
+     "see": "If you want to test it yourself:",
+     "means": "Steam under pressure burns badly.",
+     "next": "Watch from the table and note the times."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chickpeas for hummus: stove 75 min; pressure: 15 min to heat up, 15 min under pressure, 15 min to let off": "Chickpeas for hummus: stove 75 min.\nPressure: 15 min to heat up, 15 min under pressure, 15 min to let off.",
+    "stove 75, pressure 45: 30 minutes saved": "Stove 75, pressure 45: 30 minutes saved.",
+    "beef stew: stove 2 h 15 min; pressure: 15 min to heat up, 35 min, 20 min to let off": "Beef stew: stove 2 h 15 min.\nPressure: 15 min to heat up, 35 min, 20 min to let off.",
+    "stove 135, pressure 70: 65 minutes saved": "Stove 135, pressure 70: 65 minutes saved.",
+    "white rice: stove 5 min to boil, 17 min; pressure: 8 min to heat up, 4 min, 10 min to let off": "White rice: stove 5 min to boil, 17 min.\nPressure: 8 min to heat up, 4 min, 10 min to let off.",
+    "stove 22, pressure 22: nothing saved": "Stove 22, pressure 22: nothing saved.",
+    "fries for two: oven 15 min to heat, 25 min; air fryer 3 min to heat, 15 min": "Fries for two: oven 15 min to heat, 25 min.\nAir fryer 3 min to heat, 15 min.",
+    "oven 40, air fryer 18: 22 minutes saved; for six people the small basket needs three rounds: 3 + 45 = 48": "Oven 40, air fryer 18: 22 minutes saved.\nFor six people the small basket needs three rounds: 3 + 45 = 48."
+   }
+  },
+  "leaflet-for-the-house": {
+   "title": "A leaflet for the house",
+   "materials": "A sheet folded into four and a pencil",
+   "setup": "The machine:\n{mach}",
+   "say": "Page 1: what it does, in one sentence.\nPage 2: three foods it is good for, and one it is not.\nPage 3: four safety lines, each with its reason.\nPage 4: who does what, a grown-up and you.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If a rule stands there without a reason:",
+     "means": "People forget it.",
+     "next": "Add because."
+    },
+    {
+     "see": "If the leaflet says be careful:",
+     "means": "Nobody knows what to do.",
+     "next": "Write the exact act."
+    },
+    {
+     "see": "If someone who never saw the machine understands it:",
+     "means": "It is good.",
+     "next": "Hang it near the machine."
+    },
+    {
+     "see": "If your name is beside lid or basket:",
+     "means": "Hot steam and metal burn at once.",
+     "next": "Write a grown-up’s name there."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "electric pressure cooker": "Electric pressure cooker.",
+    "line inside, half for beans; ring clean; vent free; lid only when the pin is down; hand and face away; a grown-up opens": "Line inside, half for beans.\nRing clean.\nVent free.\nLid only when the pin is down.\nHand and face away.\nA grown-up opens.",
+    "slow cooker": "Slow cooker.",
+    "thawed food; half to two thirds full; lid on; somebody at home; no warming up of leftovers in it; no dry kidney beans": "Thawed food.\nHalf to two thirds full.\nLid on.\nSomebody at home.\nNo warming up of leftovers in it.\nNo dry kidney beans.",
+    "microwave": "Microwave.",
+    "cover, stir, wait, measure 165°F; no metal, no eggs in shells, no closed jars; water can boil up late; no broken door": "Cover, stir, wait, measure 165°F.\nNo metal, no eggs in shells, no closed jars.\nWater can boil up late.\nNo broken door.",
+    "air fryer": "Air fryer.",
+    "one layer; shake; 165°F for chicken; free space behind; basket and tray are hot; unplug and let it cool before cleaning": "One layer.\nShake.\n165°F for chicken.\nFree space behind.\nBasket and tray are hot.\nUnplug and let it cool before cleaning."
+   }
+  }
+ },
+ "lines": {
+  "mac": "Which machine suits this plan best? Tap one. Then tap the check mark.",
+  "mac.p": "Wet heat above the normal boiling point: tough and dry food gets soft in less time.",
+  "mac.s": "Wet, gentle heat for many hours with somebody at home.",
+  "mac.a": "A small oven with a strong fan: dry heat, brown and crisp.",
+  "mac.m": "It warms small amounts of food with water in it, quickly.",
+  "mac.w1": "Thawed this way it has to be cooked at once.",
+  "iar.i1": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "iar.i1.why": "Under pressure a lid can fly off, and the food sprays out boiling hot.",
+  "iar.i2": "What do you do? Tap one. Then tap the check mark.",
+  "iar.i2.why": "The cooker is not used any more; the maker’s number and recall lists help.",
+  "iar.i3": "What is the limit for beans? Tap one. Then tap the check mark.",
+  "iar.i3.why": "Beans foam and swell and can block the vent; for other food the line inside counts.",
+  "iar.i4": "Will it work? Tap one. Then tap the check mark.",
+  "iar.i4.why": "10 to 20 minutes to build pressure, and then some to let it off.",
+  "iar.i5": "What is better? Tap one. Then tap the check mark.",
+  "iar.i5.why": "Steam burns skin and spoils wood; nobody covers the vent.",
+  "iar.i6": "Good idea? Tap one. Then tap the check mark.",
+  "iar.i6.why": "It would stay for hours in the zone in which germs grow.",
+  "iar.i7": "What is wrong? Tap one. Then tap the check mark.",
+  "iar.i7.why": "The heat is too low; use canned ones, or a grown-up boils them hard on the stove for 30 minutes first.",
+  "iar.i8": "What about the stew? Tap one. Then tap the check mark.",
+  "iar.i8.why": "Nobody knows how long it stood warm.",
+  "iar.i9": "What does it cost? Tap one. Then tap the check mark.",
+  "iar.i9.why": "Each time it needs long to get hot again.",
+  "iar.i10": "Is it hot enough? Tap one. Then tap the check mark.",
+  "iar.i10.why": "The middle can be cold; leftovers need 165°F (74°C).",
+  "iar.i11": "What is the danger? Tap one. Then tap the check mark.",
+  "iar.i11.why": "Let it stand, put in a wooden stick first, and never heat it longer than the maker says.",
+  "iar.i12": "What may happen? Tap one. Then tap the check mark.",
+  "iar.i12.why": "Metal stays out unless the maker allows it.",
+  "iar.i13": "What is right? Tap one. Then tap the check mark.",
+  "iar.i13.why": "Closed in, it often goes out. The grown-up switches it off if that is safe. If it goes on burning, everyone gets out and calls 911 from outside.",
+  "iar.i14": "What happens? Tap one. Then tap the check mark.",
+  "iar.i14.why": "Steam inside has no way out; the same goes for unpierced potatoes and closed jars.",
+  "iar.i15": "What now? Tap one. Then tap the check mark.",
+  "iar.i15.why": "The FDA says: not with a damaged door, hinge or seal.",
+  "iar.i16": "What was missing? Tap one. Then tap the check mark.",
+  "iar.i16.why": "One layer, shaken halfway; the basket is hot.",
+  "iar.i17": "Is it done? Tap one. Then tap the check mark.",
+  "iar.i17.why": "Dry heat browns early.",
+  "iar.i18": "What is wrong? Tap one. Then tap the check mark.",
+  "iar.i18.why": "A firm, heat-proof place with room behind it, away from curtains and walls.",
+  "iar.i19": "What is true? Tap one. Then tap the check mark.",
+  "iar.i19.why": "That is why wet batter drips off and dry crumbs work.",
+  "iar.i20": "What will the crust be like? Tap one. Then tap the check mark.",
+  "iar.i20.why": "Browning needs dry, strong heat; the same is true for a pressure cooker.",
+  "iar.i21": "What is right? Tap one. Then tap the check mark.",
+  "iar.i21.why": "Cooked rice goes into the cold within 1 hour if you can, never more than 2, 1 if it is hotter than 90°F.",
+  "iar.i22": "What do you say? Tap one. Then tap the check mark.",
+  "iar.i22.why": "Cords get hot and can start a fire.",
+  "iar.i23": "What is the danger? Tap one. Then tap the check mark.",
+  "iar.i23.why": "Many bad burns of small children happen in this way.",
+  "iar.i24": "What do you ask first? Tap one. Then tap the check mark.",
+  "iar.i24.why": "None of them is a must; pot, pan and lid do all of it, only slower.",
+  "iar.i25": "What is a good answer? Tap one. Then tap the check mark.",
+  "iar.i25.why": "A new ring and the leaflet can often be had from the maker; recall lists are free to read.",
+  "iar.i26": "When does it start at the latest? Tap one. Then tap the check mark.",
+  "iar.i26.why": "8 hours before 6 p.m. is 10 a.m.",
+  "iar.i27": "Is that a good way? Tap one. Then tap the check mark.",
+  "iar.i27.why": "Leftovers have to reach 165°F (74°C) soon. The slow cooker leaves them warm for too long. A grown-up uses the stove or the microwave.",
+  "iar.i28": "What is the danger? Tap one. Then tap the check mark.",
+  "iar.i28.why": "A grown-up lets the steam off as the leaflet says, with hand and face away.",
+  "iar.i29": "How long do all rounds take? Tap one. Then tap the check mark.",
+  "iar.i29.why": "24 ÷ 8 = 3 rounds, and 3 × 10 = 30.",
+  "iar.i30": "What does the grown-up use? Tap one. Then tap the check mark.",
+  "iar.i30.why": "Some plastic melts or warps when hot, and metal can spark."
+ }
+}

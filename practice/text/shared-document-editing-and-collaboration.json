@@ -25,6 +25,10 @@
   "deletes-instead-of-asking": {
    "means": "You may be changing others’ words without asking.",
    "next": "Try a comment or a suggestion."
+  },
+  "misses-the-way-in": {
+   "means": "You may have passed over the name, the group or the setting that lets this person in.",
+   "next": "Look for the person on the list and in the groups, then at the link setting."
   }
  },
  "tasks": {

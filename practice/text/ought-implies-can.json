@@ -1,0 +1,119 @@
+{
+ "title": "Ought implies can",
+ "intro": "You are learning a principle: if you ought to do something, then you can do it.",
+ "errors": {
+  "hard-for-impossible": {
+   "means": "“I can’t” in everyday talk often means that it is hard or unwelcome.",
+   "next": "Ask: if a great prize were offered, could the person do it now?"
+  },
+  "one-cannot-for-another": {
+   "means": "You may be stopping once it is clear that it will not work.",
+   "next": "Ask what would have to change: the person, the situation, or what the person knows."
+  },
+  "turns-it-round": {
+   "means": "The principle may have been read backward.",
+   "next": "Try it with an easy act. You can stand on one leg. Must you?"
+  },
+  "grants-the-excuse": {
+   "means": "“I could not” can sound like an excuse before you check it.",
+   "next": "Look for what shows that it was possible after all: it was only tiring, dull, long or unpleasant."
+  }
+ },
+ "tasks": {
+  "what-stands-in-the-way": {
+   "title": "What is in the way?",
+   "about": "This checks whether you can tell ability, chance, knowledge and mere effort apart."
+  },
+  "what-follows-from-it": {
+   "title": "Does it follow?",
+   "about": "This checks whether you can tell what follows from the principle."
+  },
+  "before-and-after-i-cannot": {
+   "title": "Before and after",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says “I cannot”:\n{s}",
+   "say": "Draw a line with three marks: before, now, after.\nNow: is it really impossible, or only hard?\nBefore: did an earlier step of this person lead to it? Could they have seen it coming?\nAfter: what can the person still do? Some thoughts:\n{x}\nThen write two honest sentences for the person to say.",
+   "watch": [
+    {
+     "see": "If “now” is only hard, not impossible:",
+     "means": "Then the principle does not help the person.",
+     "next": "Ask what it would cost, and whether that is too much."
+    },
+    {
+     "see": "If the person made it impossible by an earlier step:",
+     "means": "The duty may be gone for now, and the earlier step can still be a fault.",
+     "next": "Write the earlier duty: “I ought not to have ...”"
+    },
+    {
+     "see": "If nothing seems to be left to do:",
+     "means": "There is nearly always something.",
+     "next": "Try: tell them in time, do a part or make up for it."
+    },
+    {
+     "see": "If you blame the person for a storm:",
+     "means": "Nobody could foresee it.",
+     "next": "Move the blame only to steps that were in the person’s hands."
+    }
+   ],
+   "values": {
+    "Ana has lent her only tent to a friend. Now her cousin, to whom she had promised it, stands at the door.": "Ana has lent her only tent to a friend. Now her cousin, to whom she had promised it, stands at the door.",
+    "Bo wants to come to the rehearsal as agreed. The train line is closed after a storm.": "Bo wants to come to the rehearsal as agreed. The train line is closed after a storm.",
+    "Cleo should give her speech today. She stayed up all night with a game and cannot keep her eyes open.": "Cleo should give her speech today. She stayed up all night with a game and cannot keep her eyes open.",
+    "Dev has to return ten dollars today. Yesterday he spent the last of it on a hat.": "Dev has to return ten dollars today. Yesterday he spent the last of it on a hat.",
+    "now: no tent; before: she had promised it and gave it away; after: say sorry, help to find another one": "Now: no tent. Before: she had promised it and gave it away. After: say sorry and help to find another one.",
+    "now: no way there; before: nothing he could foresee; after: tell the others at once, practice his part alone": "Now: no way there. Before: nothing he could foresee. After: tell the others at once, and practice his part alone.",
+    "now: she is really too tired; before: the choice was hers; after: say what happened, ask for another day": "Now: she is really too tired. Before: the choice was hers. After: say what happened and ask for another day.",
+    "now: the money is gone; before: he knew the date; after: name a new day, offer help until then": "Now: the money is gone. Before: he knew the date. After: name a new day and offer help until then."
+   }
+  },
+  "does-the-principle-hold": {
+   "title": "Does it hold?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A case that is used to test the principle:\n{c}",
+   "say": "First defend the principle. Why does it hold here too?\nThen attack it. Why does the “ought” seem to stay, although the “can” is gone?\nSome thoughts:\n{x}\nSay which kind of “can” each side has in mind.\nEnd with the sentence that you find hardest to answer.",
+   "watch": [
+    {
+     "see": "If defense and attack use “can” in two ways:",
+     "means": "That is often the whole dispute.",
+     "next": "Write “can right now” or “can with practice” each time."
+    },
+    {
+     "see": "If you say that it is only an ideal:",
+     "means": "Many thinkers make that move.",
+     "next": "Say how an ideal differs from a duty."
+    },
+    {
+     "see": "If you treat the old saying as silly:",
+     "means": "People have lived by it with care.",
+     "next": "Say first what it helps them to do."
+    },
+    {
+     "see": "If you find no attack:",
+     "means": "Think of how it feels to be owed something.",
+     "next": "Speak for the person who was let down."
+    }
+   ],
+   "values": {
+    "A man owes his neighbor money and has none left. Does he still owe it?": "A man owes his neighbor money and has none left. Does he still owe it?",
+    "A teacher tells the class: “You ought to be fair to everybody, always.” Nobody manages that.": "A teacher tells the class: “You ought to be fair to everybody, always.” Nobody manages that.",
+    "Two promises were made in good faith. Now they fall on the same hour.": "Two promises were made in good faith. Now they fall on the same hour.",
+    "An old saying asks people to love their enemies. Can one love on command?": "An old saying asks people to love their enemies. Can one love on command?",
+    "for: he ought to pay when he can, and today he has other duties; against: “he owes it” sounds true today": "For: he ought to pay when he can, and today he has other duties. Against: “He owes it” sounds true today.",
+    "for: the duty is to try, and that can be done; against: it is an ideal, and it guides us although we fall short": "For: the duty is to try, and that can be done. Against: it is an ideal, and it guides us although we fall short.",
+    "for: only one of them can be the duty now, or neither alone; against: whichever is broken, somebody is owed something, so both were duties": "For: only one of them can be the duty now, or neither alone. Against: whichever is broken, somebody is owed something, so both were duties.",
+    "for: what is asked is to act with good will and to practice, and that can be done; against: the saying asks for more than an act, and it is meant to pull us further": "For: what is asked is to act with good will and to practice, and that can be done. Against: the saying asks for more than an act, and it is meant to pull us further."
+   }
+  }
+ },
+ "lines": {
+  "way": "What stands in the way? Tap one. Then tap the check mark.",
+  "way.a": "The person lacks the strength or the skill.",
+  "way.o": "The person has the skill, but the situation does not allow it.",
+  "way.k": "The person had no way to know about it.",
+  "way.h": "It could be done, and it costs effort, time or pride.",
+  "follow": "Take “ought implies can” as given. How good is this conclusion? Tap one. Then tap the check mark.",
+  "follow.y": "It goes from a duty to a “can”, or from no “can” to no duty.",
+  "follow.t": "It goes from a “can” to a duty, or from no duty to no “can”. The principle does neither.",
+  "follow.x": "It drops a duty although the thing could be done."
+ }
+}

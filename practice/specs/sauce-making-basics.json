@@ -1,0 +1,847 @@
+{
+ "topic": "sauce-making-basics",
+ "learner": "self",
+ "understand": {
+  "four": "four ways to thicken: starch swells, tiny drops are held apart, water leaves, crushed food fills the liquid",
+  "lumps": "dry flour in hot liquid gets a wet skin and clumps; mix it with fat or cold water first",
+  "repair": "too thick: add liquid; too thin: starch in cold water or an open pot; too salty: more of the rest",
+  "gentle": "cheese, yogurt and egg clump when it is too hot",
+  "cold": "sauces with milk, egg or meat stand out for at most 2 hours, 1 hour if it is hotter than 90°F",
+  "allergy": "wheat, milk, egg, soy, sesame, nuts and mustard hide in sauces: ask and read the label"
+ },
+ "can": {
+  "thick": {
+   "claim": "recognize",
+   "does": "tells what makes a sauce thick"
+  },
+  "doctor": {
+   "claim": "explain",
+   "does": "finds the cause of a sauce that went wrong and names a repair"
+  },
+  "watch": {
+   "claim": "produce",
+   "does": "makes a cold dressing twice and explains the difference"
+  },
+  "family": {
+   "claim": "transfer",
+   "does": "turns one base sauce into others"
+  }
+ },
+ "errors": {
+  "mixes-up-the-thickeners": {
+   "looks": "expects from one way of thickening what another one does",
+   "suggests": "all sauces end up thick",
+   "next": "ask: what holds the water here: starch, tiny drops, or less water?"
+  },
+  "lumps-backwards": {
+   "looks": "has the reason for lumps the wrong way round",
+   "suggests": "hot and fast sounds better",
+   "next": "ask: what does the outside of a flour clump do in hot liquid?"
+  },
+  "saves-with-more-of-the-same": {
+   "looks": "adds more of what went wrong",
+   "suggests": "it is the thing at hand",
+   "next": "ask: too much or too little of what?"
+  },
+  "counts-wrong": {
+   "looks": "slips in the amounts",
+   "suggests": "three numbers have to change together",
+   "next": "write the small recipe and the big one side by side"
+  },
+  "hot-pan-alone": {
+   "looks": "lets a young cook do what belongs to a grown-up",
+   "suggests": "it is only a minute",
+   "next": "ask: is there hot fat, steam or a flame?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-makes-it-thick",
+   "can": "thick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "thick",
+    "groups": {
+     "s": "starch that swells",
+     "d": "tiny drops held apart",
+     "r": "less water",
+     "c": "crushed food"
+    },
+    "items": [
+     {
+      "t": "white sauce from butter, flour and milk",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "gravy with a spoon of flour",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "a stir-fry sauce that turns glossy when cornstarch goes in",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "cheese sauce for macaroni that begins with a roux",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "vanilla custard made from a packet of cornstarch",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "sweet and sour sauce with potato starch",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "gumbo with a dark roux",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "curry sauce from a block, with flour in it",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "mayonnaise",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "shaken oil, vinegar and mustard",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "garlic and oil, beaten to a white cream: toum",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "butter whisked into a warm sauce at the very end",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "hollandaise, made with yolk and butter",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "creamy lemon dressing with mustard",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "aioli with egg yolk from a pasteurized egg",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "balsamic vinegar, simmered to a syrup",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "teriyaki from soy sauce and sugar, boiled down",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "stock cooked until it coats the spoon",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "cream that simmers until a third is gone",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "maple syrup, made from sap in wide pans",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "orange juice, simmered to a glaze",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "dulce de leche: milk and sugar cooked for hours",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "fish stock, boiled down to a few spoons",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "c": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "applesauce",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "hummus",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "green pesto",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "salsa from tomatoes and onions",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "guacamole",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "peanut sauce for satay, mostly ground nuts",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "mole with ground chilies, seeds and nuts",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "t": "red pepper and walnut dip: muhammara",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-the-thickeners",
+       "d": "mixes-up-the-thickeners",
+       "r": "mixes-up-the-thickeners"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sauce-doctor",
+   "can": "doctor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doc",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Flour went straight into hot gravy. Now there are lumps.",
+      "a": "the outside swelled and shut dry flour in",
+      "no": {
+       "the gravy was not hot enough for the flour": "lumps-backwards",
+       "there was too little flour for so much gravy": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "There are lumps in the sauce already.",
+      "a": "press it through a sieve",
+      "no": {
+       "a spoon of dry flour to soak them up": "saves-with-more-of-the-same",
+       "a higher flame, so that they melt": "lumps-backwards"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "White sauce tastes of raw flour.",
+      "a": "the cooking",
+      "no": {
+       "the cooling": "lumps-backwards",
+       "the salting": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A dressing has split: oil on top, vinegar below.",
+      "a": "a shake",
+      "no": {
+       "a spoon of flour": "mixes-up-the-thickeners",
+       "a longer boil": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mayonnaise turned to oily soup. The oil went in all at once.",
+      "a": "too much oil too soon",
+      "no": {
+       "too little oil for the egg": "saves-with-more-of-the-same",
+       "the oil should have been hot": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Gravy is too thick.",
+      "a": "a splash of stock",
+      "no": {
+       "a longer simmer": "saves-with-more-of-the-same",
+       "more flour": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gravy is too thin and tastes just right.",
+      "a": "cornstarch stirred in cold water",
+      "no": {
+       "boiling half of it away": "mixes-up-the-thickeners",
+       "a spoon of salt": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tomato sauce is watery and tastes weak.",
+      "a": "a simmer without a lid",
+      "no": {
+       "a simmer with the lid on tight": "mixes-up-the-thickeners",
+       "a cup of water and more time": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A sauce is too salty.",
+      "a": "more of the rest, without salt",
+      "no": {
+       "a potato that soaks up only salt": "mixes-up-the-thickeners",
+       "a pinch of sugar takes salt out": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Cheese went into boiling sauce. Now it has strings and grains.",
+      "a": "take it off the heat first",
+      "no": {
+       "boil it for longer": "lumps-backwards",
+       "use twice as much cheese": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Yogurt went into a boiling curry and looks curdled.",
+      "a": "no, only not smooth",
+      "no": {
+       "yes, throw it out": "lumps-backwards",
+       "yes, yogurt is never cooked": "lumps-backwards"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Cornstarch sauce was thick. After 30 minutes of hard boiling it is thin.",
+      "a": "the swollen grains broke",
+      "no": {
+       "the water came back out of the air": "mixes-up-the-thickeners",
+       "there was too much salt in it": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pan sauce uses the brown bits on the bottom.",
+      "a": "a splash of stock, by a grown-up",
+      "no": {
+       "a dry spoon and a high flame": "hot-pan-alone",
+       "cold oil, by anybody near": "hot-pan-alone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The brown bits are black.",
+      "a": "bitter",
+      "no": {
+       "sweeter than usual": "saves-with-more-of-the-same",
+       "the same, black is only darker": "lumps-backwards"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A recipe says: thick enough to coat a spoon.",
+      "a": "a line drawn on the spoon stays",
+      "no": {
+       "the spoon stands up or floats in it": "mixes-up-the-thickeners",
+       "the spoon gets hot at the handle": "lumps-backwards"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A guest cannot eat wheat.",
+      "a": "cornstarch",
+      "no": {
+       "whole wheat flour": "mixes-up-the-thickeners",
+       "breadcrumbs": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A guest is allergic to milk. The white sauce needs milk and butter.",
+      "a": "oil and oat drink",
+      "no": {
+       "cream and butter": "mixes-up-the-thickeners",
+       "cheese and water": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A warm egg sauce has stood on the table for three hours.",
+      "a": "throw it out",
+      "no": {
+       "boil it up again": "lumps-backwards",
+       "chill it for tomorrow": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Raw eggs for homemade mayonnaise.",
+      "a": "pasteurized ones",
+      "no": {
+       "brown ones": "mixes-up-the-thickeners",
+       "the biggest ones": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“A sauce must be thick.”",
+      "a": "fish sauce with lime and chili",
+      "no": {
+       "thick brown gravy with roast potatoes": "mixes-up-the-thickeners",
+       "cheese sauce on baked cauliflower": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sauce for 4 people needs 2 spoons of flour and 1 cup of milk.",
+      "a": "3 spoons and 1½ cups",
+      "no": {
+       "4 spoons and 1½ cups": "counts-wrong",
+       "4 spoons and 2½ cups": "counts-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A cup of stock is boiled down to a quarter cup.",
+      "a": "¾ cup",
+      "no": {
+       "¼ cup": "counts-wrong",
+       "½ cup": "counts-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A packet: 1 spoon of cornstarch thickens 1 cup. There are 2½ cups.",
+      "a": "2½",
+      "no": {
+       "2": "counts-wrong",
+       "5": "counts-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A dressing: 3 parts oil, 1 part vinegar. You want 8 spoons.",
+      "a": "6 oil, 2 vinegar",
+      "no": {
+       "5 oil, 3 vinegar": "counts-wrong",
+       "7 oil, 1 vinegar": "counts-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Hummus is too stiff to dip.",
+      "a": "a little water or lemon juice, a spoon at a time",
+      "no": {
+       "ten minutes of boiling without a lid": "mixes-up-the-thickeners",
+       "more chickpeas": "saves-with-more-of-the-same"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two pots of tomato sauce cook for 40 minutes, one with a lid and one without.",
+      "a": "the one without a lid, since its steam gets away",
+      "no": {
+       "the one with a lid, since it stays hotter": "mixes-up-the-thickeners",
+       "both the same": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cook wants to thicken a cold salad dressing with cornstarch, without heat.",
+      "a": "no, starch swells only when the liquid gets hot",
+      "no": {
+       "yes, if a double amount is used": "mixes-up-the-thickeners",
+       "yes, starch works anywhere": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You shake a dressing in a jar with a lid that is only half closed.",
+      "a": "oil gets on the floor, and someone may slip",
+      "no": {
+       "the dressing gets thicker": "lumps-backwards",
+       "nothing, oil is heavy": "mixes-up-the-thickeners"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A sauce for 3 needs 1½ cups of stock. It is made for 5.",
+      "a": "2½ cups",
+      "no": {
+       "3½ cups": "counts-wrong",
+       "2 cups": "counts-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A guest is allergic to egg. The recipe is mayonnaise.",
+      "a": "mustard, or an egg-free spread whose label was read",
+      "no": {
+       "the white of the egg only": "mixes-up-the-thickeners",
+       "a brown egg": "mixes-up-the-thickeners"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shake-and-watch",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "add": "nothing more",
+      "why": "nothing holds the drops, so oil and vinegar part within minutes"
+     },
+     {
+      "add": "half a teaspoon of mustard",
+      "why": "mustard sits around the drops and keeps them apart for longer; mustard is an allergen for some people"
+     },
+     {
+      "add": "a teaspoon of plain yogurt",
+      "why": "milk protein holds the drops; not for anybody with a milk allergy"
+     },
+     {
+      "add": "a teaspoon of tahini",
+      "why": "crushed sesame thickens it; sesame is a common allergen"
+     }
+    ]
+   },
+   "materials": "two small plastic jars with tight lids, oil, vinegar or lemon juice, a teaspoon, a clock; salt; one extra from the card",
+   "setup": "ask first who is allergic to what | in each jar: 3 teaspoons of oil, 1 teaspoon of vinegar, a pinch of salt | jar one stays as it is; into jar two goes: {add}",
+   "ask": "close both tightly and shake for 20 seconds | draw them at once, after 2 minutes and after 10 | which one parts first? | explain it with the word drops | compare: {why} | the dressing goes on salad or bread, the rest into the cold",
+   "watch": [
+    {
+     "see": "If oil and vinegar part again",
+     "means": "That is normal: the drops meet and join.",
+     "next": "Shake again and time it."
+    },
+    {
+     "see": "If you changed two things in jar two",
+     "means": "You cannot tell which one helped.",
+     "next": "Start with one change."
+    },
+    {
+     "see": "If you can say what sits between the drops",
+     "means": "You have explained mayonnaise too.",
+     "next": "Say what egg yolk does there."
+    },
+    {
+     "see": "If a guest has an allergy to the extra",
+     "means": "Then it is the wrong extra.",
+     "next": "Choose another one and read its label."
+    }
+   ],
+   "safety": "cold work only: no stove, no blade | wipe drips of oil from the floor at once: they are slippery"
+  },
+  {
+   "id": "family-of-sauces",
+   "can": "family",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "base": "white sauce: butter, flour, milk",
+      "ideas": "cheese for macaroni; mustard for eggs; spinach and nutmeg for lasagna"
+     },
+     {
+      "base": "tomato sauce: tomato, onion, oil",
+      "ideas": "chili and beans; cumin and egg for shakshuka; cream for pasta"
+     },
+     {
+      "base": "yogurt sauce: yogurt, salt, lemon",
+      "ideas": "cucumber and mint: raita or tzatziki; tahini for falafel; curry powder for rice"
+     },
+     {
+      "base": "soy sauce, vinegar, a little sugar",
+      "ideas": "ginger for dumplings; sesame for noodles; chili for tofu"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the base: {base}",
+   "ask": "draw a tree: the base below, three branches above | on each branch one new thing and one dish | write what makes the base thick, if it is thick | mark allergens: milk, wheat, soy, sesame, egg, nuts | compare: {ideas} | which branch could you eat tonight with what is there?",
+   "watch": [
+    {
+     "see": "If a branch has five new things",
+     "means": "It is a new sauce, not a branch.",
+     "next": "Keep the one that changes the taste most."
+    },
+    {
+     "see": "If every branch names a dish",
+     "means": "Your tree can be used.",
+     "next": "Hang it where the cook can see it."
+    },
+    {
+     "see": "If you marked no allergen",
+     "means": "Bases often hide two or three.",
+     "next": "Read the base word by word."
+    },
+    {
+     "see": "If you got stuck after one branch",
+     "means": "Think of a country and its dishes.",
+     "next": "Ask someone at home what they put into it."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "pan sauces and hot roux": "hot fat and steam: a grown-up does it",
+  "the five mother sauces": "a list to learn by heart; one kitchen among many",
+  "wine in sauces": "not needed; stock does it"
+ },
+ "lines": {
+  "thick": "what makes this one thick?",
+  "thick.s": "grains of flour, cornstarch or potato soak up hot water and swell",
+  "thick.d": "small drops of oil or fat hang in water; mustard or egg yolk keeps them from joining",
+  "thick.r": "the pot stays open, water leaves as steam, the rest gets thicker",
+  "thick.c": "small bits of vegetable, bean, nut or fruit fill the liquid",
+  "thick.w1": "roux is flour cooked in fat; the starch in it swells",
+  "thick.w2": "garlic holds the drops of oil",
+  "thick.w3": "pasteurized eggs are safer when a sauce stays raw",
+  "thick.w4": "ground nuts fill it; nuts are a common allergy: ask first",
+  "doc.i1": "why?",
+  "doc.i1.why": "a wet skin closes around dry flour; stirred with cold water first, the grains are apart",
+  "doc.i2": "what is a good repair?",
+  "doc.i2.why": "a grown-up pours it through; a whisk helps with small lumps",
+  "doc.i3": "what was too short?",
+  "doc.i3.why": "flour needs some minutes of simmering",
+  "doc.i4": "what does it need?",
+  "doc.i4.why": "the drops found each other again; mustard would hold them longer",
+  "doc.i5": "what was wrong?",
+  "doc.i5.why": "the first drops have to be beaten small before more comes",
+  "doc.i6": "what helps?",
+  "doc.i6.why": "the swollen starch needs more water",
+  "doc.i7": "what thickens it and changes the taste least?",
+  "doc.i7.why": "boiling down makes it stronger and saltier",
+  "doc.i8": "what helps with both?",
+  "doc.i8.why": "water leaves, and the taste stays in less liquid",
+  "doc.i9": "what truly makes it less salty?",
+  "doc.i9.why": "a potato soaks up salty water, not salt alone; more sauce spreads the same salt",
+  "doc.i10": "what is better next time?",
+  "doc.i10.why": "too hot, and the cheese squeezes out fat and clumps",
+  "doc.i11": "is it spoiled?",
+  "doc.i11.why": "heat made its protein clump; next time it goes in off the heat, with a spoon of flour",
+  "doc.i12": "what happened?",
+  "doc.i12.why": "cornstarch goes in near the end",
+  "doc.i13": "what loosens them?",
+  "doc.i13.why": "liquid dissolves them; it spits and steams, so nobody else stands near",
+  "doc.i14": "what will the sauce taste like?",
+  "doc.i14.why": "burnt bits are left out, and the pan is washed when it is cold",
+  "doc.i15": "how does a cook check that?",
+  "doc.i15.why": "the cook lets the spoon cool for a moment before drawing the line",
+  "doc.i16": "which one keeps the sauce thick?",
+  "doc.i16.why": "cornstarch has no wheat; the cook still reads the label and uses a clean pan",
+  "doc.i17": "what is a possible swap?",
+  "doc.i17.why": "both are free of milk by nature; the labels still have to be read",
+  "doc.i18": "what now?",
+  "doc.i18.why": "2 hours is the limit, 1 hour if it is hotter than 90°F, and egg sauce is a favorite place for germs",
+  "doc.i19": "which ones are the safer choice?",
+  "doc.i19.why": "pasteurized eggs were warmed just enough to kill germs; store mayonnaise is made that way",
+  "doc.i20": "is there a counterexample?",
+  "doc.i20.why": "nuoc cham is thin on purpose: it only has to flavor",
+  "doc.i21": "and for 6 people?",
+  "doc.i21.why": "6 is one and a half times 4, and both amounts change alike",
+  "doc.i22": "how much water left?",
+  "doc.i22.why": "1 − ¼ = ¾",
+  "doc.i23": "how many spoons?",
+  "doc.i23.why": "one spoon for each cup",
+  "doc.i24": "how much of each?",
+  "doc.i24.why": "4 parts make 8 spoons, so one part is 2 spoons",
+  "doc.i25": "What loosens it?",
+  "doc.i25.why": "Crushed food fills the liquid. With more liquid between the bits it gets softer.",
+  "doc.i26": "Which one is thicker?",
+  "doc.i26.why": "Under a lid the steam turns back to water and drips into the pot.",
+  "doc.i27": "Will it work?",
+  "doc.i27.why": "In cold liquid the starch sinks to the bottom. Mustard helps a cold dressing.",
+  "doc.i28": "What will happen?",
+  "doc.i28.why": "The lid has to be tight. Oil on the floor is wiped up at once.",
+  "doc.i29": "How much stock is that?",
+  "doc.i29.why": "1½ ÷ 3 = ½ for each person, and 5 × ½ = 2½.",
+  "doc.i30": "What else can hold the drops of oil?",
+  "doc.i30.why": "Mustard and some plant proteins hold drops too. Egg white is egg."
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety (not opened here; from the sister specs)",
+  "https://extension.illinois.edu/food/recipe-substitutions",
+  "starch, emulsions and curdling: food science books and the page, from memory",
+  "the potato in salty soup: general knowledge, from memory",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety (opened by the checker)"
+ ]
+}

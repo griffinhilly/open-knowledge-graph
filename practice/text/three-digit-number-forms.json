@@ -25,6 +25,10 @@
   "mixes-up-the-places": {
    "means": "Your child says that two numbers are the same when the digits stand in other places. Your child may look only at which digits there are.",
    "next": "Write both in digits, one under the other."
+  },
+  "does-not-match-the-parts": {
+   "means": "Your child says that two numbers differ when both are the same. Your child may not see the parts in the words yet.",
+   "next": "Ask, \"How many hundreds, tens and ones does each one have?\""
   }
  },
  "tasks": {

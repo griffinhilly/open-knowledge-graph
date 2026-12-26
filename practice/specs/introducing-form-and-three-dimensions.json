@@ -1,0 +1,760 @@
+{
+ "topic": "introducing-form-and-three-dimensions",
+ "learner": "self",
+ "understand": {
+  "dims": "a shape has height and width; a form has depth too, so you can walk around it or hold it",
+  "four": "four forms help to begin many drawings: cube (or box), sphere, cylinder, cone",
+  "faces": "a cube has only flat faces, a sphere only a curved surface, cylinder and cone have both",
+  "views": "one form shows different outlines: a can is a circle from above and a rectangle straight from the side",
+  "light": "in light from one side a flat face is about evenly light or dark, with a sudden change at the edge; a curved surface changes little by little",
+  "start": "seeing a tree trunk as a cylinder is a way to begin; the real thing is never exactly one"
+ },
+ "can": {
+  "surf": {
+   "claim": "recognize",
+   "does": "sorts solids by their surfaces, felt in the mind all around"
+  },
+  "view": {
+   "claim": "explain",
+   "does": "predicts outlines, light and names of basic forms"
+  },
+  "lamp": {
+   "claim": "produce",
+   "does": "draws a box and a can from life with the right kind of change in light"
+  },
+  "riddle": {
+   "claim": "transfer",
+   "does": "writes view riddles and finds a second solution"
+  }
+ },
+ "errors": {
+  "mixes-shape-and-form": {
+   "looks": "uses the name of a flat shape for a solid, or the other way round",
+   "suggests": "may use circle and sphere as one word",
+   "next": "ask: could I hold it, or only draw it?"
+  },
+  "overlooks-a-surface": {
+   "looks": "forgets the flat ends or the curved side",
+   "suggests": "may think of one view only",
+   "next": "turn a can or a cup in your hands and run a finger over all of it"
+  },
+  "keeps-one-outline": {
+   "looks": "gives a form the same outline from everywhere",
+   "suggests": "may remember the most usual view",
+   "next": "look from right above, then level from the side"
+  },
+  "shades-flat-like-round": {
+   "looks": "mixes the light on a flat face with the light on a curve",
+   "suggests": "may use one shading for all",
+   "next": "put a box and a can side by side near a window"
+  }
+ },
+ "tasks": [
+  {
+   "id": "flat-or-curved-surfaces",
+   "can": "surf",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "surf",
+    "groups": {
+     "f": "only flat ones",
+     "c": "only curved ones",
+     "b": "flat and curved ones"
+    },
+    "items": [
+     {
+      "t": "a cube",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a brick with sharp edges",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a pyramid with a square base",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a closed book-shaped box",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a wedge like a door stop",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a six-sided pencil before it is sharpened, thought of as a perfect solid",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a tent form: two sloping sides, two triangles, a floor",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a sugar cube with sharp corners",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a crystal with eight triangular faces",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a domino without its dots",
+      "g": "f",
+      "e": {
+       "c": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a glass marble",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a smooth egg",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a round soap bubble",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a ring like a swimming tube",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a drop of water in flight, thought of as a ball",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a plain wedding ring with a rounded profile, no flat side",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a planet in a simple model",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a smooth, round bead without a hole",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a rugby ball, thought of as smooth",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a long balloon with round ends",
+      "g": "c",
+      "e": {
+       "f": "overlooks-a-surface",
+       "b": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a can of soup",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a cone standing on its base",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "half an orange, cut with a clean cut",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a round candle with flat ends",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a coin, thought of as smooth",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a drum",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a wheel of cheese",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a slice of a round log",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      }
+     },
+     {
+      "t": "a quarter of a melon, cut clean",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a dome on a flat floor, taken together as one solid",
+      "g": "b",
+      "e": {
+       "f": "overlooks-a-surface",
+       "c": "overlooks-a-surface"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-form-many-views",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "view",
+    "items": [
+     {
+      "id": "i1",
+      "a": "a circle",
+      "no": {
+       "a rectangle": "keeps-one-outline",
+       "a cylinder": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "very nearly a rectangle",
+      "no": {
+       "a circle": "keeps-one-outline",
+       "a cone": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "a triangle",
+      "no": {
+       "a circle": "keeps-one-outline",
+       "a pyramid": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "a sphere",
+      "no": {
+       "a cube": "keeps-one-outline",
+       "a cylinder": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "a cube",
+      "no": {
+       "a cone from below": "keeps-one-outline",
+       "a can from above": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "three",
+      "no": {
+       "two": "keeps-one-outline",
+       "four": "overlooks-a-surface"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A circle has height and width. A ___ has height, width and depth.",
+      "a": "sphere",
+      "no": {
+       "line": "mixes-shape-and-form",
+       "square": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "all at once",
+      "no": {
+       "slowly, over the whole box": "shades-flat-like-round",
+       "not at all": "shades-flat-like-round"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "little by little",
+      "no": {
+       "all at once, in the middle": "shades-flat-like-round",
+       "in three even stripes": "shades-flat-like-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A student writes: “Light runs over every solid in the same way: a bright spot, a soft middle tone, a dark band.”",
+      "a": "It leaves out solids with flat faces.",
+      "no": {
+       "It leaves out solids with round sides.": "shades-flat-like-round",
+       "It leaves out the color of the lamp.": "shades-flat-like-round"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "A drawing is flat and only looks solid.",
+      "no": {
+       "A drawing cannot show depth at all.": "mixes-shape-and-form",
+       "A statue has only one outline.": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "a cylinder",
+      "no": {
+       "a sphere": "mixes-shape-and-form",
+       "a circle": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "a cylinder and a cone",
+      "no": {
+       "a sphere and a cube": "overlooks-a-surface",
+       "a circle and a triangle": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "Every apple is an exact sphere.",
+      "no": {
+       "An apple can be begun as a sphere.": "mixes-shape-and-form",
+       "An apple is closer to a sphere than to a cone.": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "three",
+      "no": {
+       "four": "overlooks-a-surface",
+       "two": "overlooks-a-surface"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "The disk changes its outline as you walk.",
+      "no": {
+       "The ball gets a corner as you walk.": "keeps-one-outline",
+       "Nothing, both stay circles.": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "a circle",
+      "no": {
+       "a rectangle": "keeps-one-outline",
+       "a triangle": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "half as wide as the base",
+      "no": {
+       "as wide as the base": "keeps-one-outline",
+       "twice as wide as the base": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "cube, cone, sphere",
+      "no": {
+       "square, cone, circle": "mixes-shape-and-form",
+       "cube, triangle, ball": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "triangle, oval, square",
+      "no": {
+       "triangle, cone, square": "mixes-shape-and-form",
+       "circle, ball, oval": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "by showing more than one face",
+      "no": {
+       "by drawing its front larger": "keeps-one-outline",
+       "by drawing its outline darker": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "a cube or a can, among others",
+      "no": {
+       "only a cube": "keeps-one-outline",
+       "only a pyramid": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "twelve",
+      "no": {
+       "nine": "overlooks-a-surface",
+       "six": "overlooks-a-surface"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "two",
+      "no": {
+       "none": "overlooks-a-surface",
+       "three": "overlooks-a-surface"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "a circle",
+      "no": {
+       "a sphere": "mixes-shape-and-form",
+       "an oval": "keeps-one-outline"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "It goes from a circle to a strip and back.",
+      "no": {
+       "It stays a circle all the way around you.": "keeps-one-outline",
+       "It turns from a circle into a full sphere.": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "five",
+      "no": {
+       "four": "overlooks-a-surface",
+       "six": "overlooks-a-surface"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "an upright rectangle that ends in an oval",
+      "no": {
+       "an upright rectangle with a thick outline": "mixes-shape-and-form",
+       "an upright rectangle filled with even gray": "mixes-shape-and-form"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "as if the ball had an edge there",
+      "no": {
+       "as if the ball were smoother": "shades-flat-like-round",
+       "as if the ball were farther off": "shades-flat-like-round"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "a circle",
+      "no": {
+       "a rectangle": "keeps-one-outline",
+       "a cylinder": "mixes-shape-and-form"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-faces-one-lamp",
+   "can": "lamp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the light comes from the left"
+     },
+     {
+      "p": "the light comes from the right"
+     },
+     {
+      "p": "the light comes from behind your shoulder"
+     }
+    ]
+   },
+   "materials": "a closed box and a can | paper | a soft pencil | daylight from one side, or a lamp that is already on",
+   "setup": "set box and can side by side; {p}",
+   "ask": "first say what you expect: on which one does the light change suddenly, on which one slowly? | draw both lightly | give the box three tones, one for each face that you see | let the can go from light to dark without a line | close one eye and half shut the other: do the drawings agree with the things? | no box and can? describe in words how the light would run over each",
+   "watch": [
+    {
+     "see": "the box has soft changes all over",
+     "means": "the shading for round things was used",
+     "next": "give each face one tone, and stop at the edge"
+    },
+    {
+     "see": "the can has a sharp line down the middle",
+     "means": "the shading for boxes was used",
+     "next": "make the step smaller, then smaller again"
+    },
+    {
+     "see": "one face of the box is not even",
+     "means": "right: faces are often a little lighter near the light",
+     "next": "keep the big jump at the edge bigger than the change within a face"
+    },
+    {
+     "see": "behind the shoulder both look flat",
+     "means": "front light shows little form",
+     "next": "move the things or yourself so that the light comes from the side"
+    }
+   ],
+   "safety": "look at the things, never into the lamp or the sun; do not touch a hot lamp"
+  },
+  {
+   "id": "guess-the-solid",
+   "can": "riddle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "from above a circle, from the side a rectangle"
+     },
+     {
+      "v": "from above a square, from the side a triangle"
+     },
+     {
+      "v": "from above a circle, from the side a triangle"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "riddle: {v}. which solid is it?",
+   "ask": "draw the solid | then write two riddles of your own, each with two outlines | give them to a partner, or solve them yourself the next day | now the hard question: does the riddle have a second answer? try to find one for each | say why two views may not be enough",
+   "watch": [
+    {
+     "see": "cylinder, square pyramid, cone in this order",
+     "means": "the usual answers",
+     "next": "look for an unusual one: a can with a bump on the hidden side"
+    },
+    {
+     "see": "gives a flat shape as the answer",
+     "means": "a riddle about views asks for a solid",
+     "next": "say: it must have a depth"
+    },
+    {
+     "see": "says that there is only one answer",
+     "means": "the views leave something open",
+     "next": "change a part that neither view shows"
+    },
+    {
+     "see": "the riddle uses the name of the solid",
+     "means": "then nothing is left to guess",
+     "next": "use only the names of flat shapes"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which mark makes a flat drawing look solid": "two-dimensional-three-dimensional-form-transition",
+  "the names of the parts of a shadow": "light-and-shadow",
+  "volume and surface as numbers": "the math pages on solids"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elements_of_art",
+  "https://en.wikipedia.org/wiki/Shape_and_form_(visual_arts)"
+ ],
+ "lines": {
+  "surf": "run a finger over the whole outside in your mind. what kind of surfaces does this solid have?",
+  "surf.f": "every side is a flat face; faces meet in straight edges",
+  "surf.c": "the finger never finds a flat face",
+  "surf.b": "the finger finds at least one flat face and at least one curved surface",
+  "surf.w1": "it has six flat sides and two flat ends",
+  "surf.w2": "the profile is round all over, so no place on it is flat",
+  "surf.w3": "the wall is curved, the top and the bottom are flat",
+  "surf.w4": "the base is flat, the rest is curved",
+  "surf.w5": "the cut is flat, the peel is curved",
+  "surf.w6": "two flat faces and a thin curved rim",
+  "surf.w7": "two flat cuts and a curved rind",
+  "view.i1": "a can stands on the table. what outline do you see from right above?",
+  "view.i1.why": "from above only the round lid shows; a cylinder is a solid, not an outline",
+  "view.i2": "a can stands on the table. your eye is level with its middle, and you are far away. what is its outline?",
+  "view.i2.why": "the lid and the bottom look like straight lines from there",
+  "view.i3": "a cone stands on its base. what outline shows from far away, level from the side?",
+  "view.i3.why": "the two sides run to the tip; from above it would be a circle",
+  "view.i4": "which form has the same outline from every side?",
+  "view.i4.why": "a ball looks round from everywhere; a cube can show a square or a six-sided outline",
+  "view.i5": "you see a circle as the outline. which form can it not be?",
+  "view.i5.why": "no view of a cube has a curved outline",
+  "view.i6": "how many faces of a closed box can you see at once, at most, with one eye?",
+  "view.i6.why": "a corner turned toward you shows three faces; the opposite three are hidden",
+  "view.i7": "which word is missing?",
+  "view.i7.why": "the sphere is the solid; a line and a square are flat",
+  "view.i8": "a box stands beside a window. one face is turned to the window, one away. how does the light change at the edge between them?",
+  "view.i8.why": "each flat face has about one tone, and the tone jumps where the faces meet",
+  "view.i9": "a smooth white can stands beside a window. how does the light change around its side?",
+  "view.i9.why": "the wall turns away from the window bit by bit, so it darkens bit by bit",
+  "view.i10": "what is wrong here?",
+  "view.i10.why": "the soft change belongs to curved surfaces; on a cube the tone jumps from face to face",
+  "view.i11": "A sculptor says: “Only a statue has real form.” What is true in this?",
+  "view.i11.why": "the statue has real depth; the drawing gives the look of it",
+  "view.i12": "which simple form is the best start for a tree trunk?",
+  "view.i12.why": "the trunk is long and round; a circle is flat",
+  "view.i13": "which two forms help to begin a sharpened round pencil?",
+  "view.i13.why": "the shaft is a long cylinder, the point a cone; circle and triangle are flat",
+  "view.i14": "which claim goes too far?",
+  "view.i14.why": "the sphere is a start; a real apple has a dip, a stem and bumps",
+  "view.i15": "a die shows you 1, 2 and 3 at once. how many of its faces are hidden?",
+  "view.i15.why": "a cube has six faces, and you see three",
+  "view.i16": "a paper disk and a ball are both 3 inches wide. what tells them apart when you look with one eye and may move?",
+  "view.i16.why": "from the side the disk shrinks to a line, and the ball stays round",
+  "view.i17": "you cut a cylinder straight across. what is the new face?",
+  "view.i17.why": "each straight cut across shows the same circle as the ends; a cut along its length would give a rectangle",
+  "view.i18": "you cut a cone straight across, halfway up. how wide is the new circle?",
+  "view.i18.why": "the width shrinks evenly from the base to the tip, so halfway up half is left",
+  "view.i19": "which list holds only forms?",
+  "view.i19.why": "square, circle and triangle are flat",
+  "view.i20": "which list holds only flat shapes?",
+  "view.i20.why": "cone and ball are solids",
+  "view.i21": "how can a drawing show a cube so that nobody takes it for a square?",
+  "view.i21.why": "a single face straight from the front is a square; a second face shows the depth",
+  "view.i22": "a shadow on the wall is a perfect square. what can the solid be?",
+  "view.i22.why": "a can as high as it is wide throws a square shadow from the side; one shadow does not fix the solid",
+  "view.i23": "a glass cube is drawn with all its edges, also the hidden ones. how many edges are there?",
+  "view.i23.why": "four at the top, four at the bottom, four upright; nine is what you see of a cube that is not of glass",
+  "view.i24": "How many flat faces has a closed can?",
+  "view.i24.why": "The lid and the bottom are flat. The wall between them is curved.",
+  "view.i25": "You cut a ball straight through with one cut. What outline has the cut face?",
+  "view.i25.why": "Every straight cut through a ball gives a circle. A sphere is the whole solid.",
+  "view.i26": "A coin stands on its edge. You walk once around it. What happens to its outline?",
+  "view.i26.why": "Straight from the front the coin shows its round face. From the side you see only the thin rim.",
+  "view.i27": "A pyramid has a square base. How many faces has it in all?",
+  "view.i27.why": "Four triangles run up to the tip, and the square base makes five.",
+  "view.i28": "Which drawing shows a cylinder and not a flat rectangle?",
+  "view.i28.why": "The oval shows a round end seen from a little above. A thick outline or even gray adds no depth.",
+  "view.i29": "A drawn ball has a hard line down its middle, light on one side and dark on the other. What does it look like?",
+  "view.i29.why": "Tone that jumps says that two faces meet. A ball needs a slow change.",
+  "view.i30": "A can lies on its side, with its lid toward your eyes. What outline do you see?",
+  "view.i30.why": "You look straight at the round end. Lying down does not change the form, only the side you see."
+ }
+}

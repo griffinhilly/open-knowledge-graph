@@ -45,6 +45,10 @@
   "does-not-use-the-text": {
    "means": "Your child may be guessing.",
    "next": "Read the text again and ask your child to tell it in their own words."
+  },
+  "keeps-the-lighter": {
+   "means": "Your child may want to keep it safe, or may not see the danger.",
+   "next": "Say, \"A lighter stays where it is. You tell a grown-up, who takes it away.\""
   }
  },
  "tasks": {

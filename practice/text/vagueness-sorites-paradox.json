@@ -21,6 +21,10 @@
   "mixes-the-voices": {
    "means": "Two of the views sound alike. You gave the sentence to another one.",
    "next": "Ask: is there a line? If so, is it hidden or does it move? If not, is there a gap or a slope?"
+  },
+  "misses-the-second-meaning": {
+   "means": "You may have thought of one meaning only, so the sentence seems clear.",
+   "next": "Ask: could it mean something quite different, too?"
   }
  },
  "tasks": {

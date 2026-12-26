@@ -1,0 +1,116 @@
+{
+ "title": "Many values or one?",
+ "intro": "You are learning to name the values in a case and to ask whether they all go back to one.",
+ "errors": {
+  "takes-another-value": {
+   "means": "You may be going by whether the speaker sounds kind or strict.",
+   "next": "Ask: what would be lost if nobody listened to the speaker?"
+  },
+  "means-for-end": {
+   "means": "You may be looking at the thing and not at the reason.",
+   "next": "Ask: would the speaker still want it if it led to nothing further?"
+  },
+  "misses-the-both": {
+   "means": "One reason or two: that is easy to misjudge.",
+   "next": "Count what the speaker names: a use, a worth of its own, or both?"
+  }
+ },
+ "tasks": {
+  "which-value-is-named": {
+   "title": "Which value?",
+   "about": "This checks whether you can name the value that a speaker appeals to."
+  },
+  "road-or-goal": {
+   "title": "Road or goal?",
+   "about": "This checks whether you can tell what is valued as a means, for its own sake or both."
+  },
+  "map-of-the-case": {
+   "title": "Map of the case",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A case:\n{c}",
+   "say": "Write the case in the middle of the page.\nAround it, write each value at stake and what it asks for here.\nDraw a line between values that pull apart.\nThicken the ones that weigh most in this case, and say why. Some values:\n{x}\nDecide. What gives way, and how can it still be honored?\nChange one fact. Which line grows thicker?",
+   "watch": [
+    {
+     "see": "If there is only one value on your page:",
+     "means": "The other side has one too.",
+     "next": "Ask what somebody who disagrees is afraid to lose."
+    },
+    {
+     "see": "If you have ten values:",
+     "means": "Some may be the same under another name.",
+     "next": "Join those that ask for the same thing here."
+    },
+    {
+     "see": "If two people weigh them differently:",
+     "means": "That can happen with the same list.",
+     "next": "Find the fact or the experience behind it."
+    },
+    {
+     "see": "If nothing gives way in your solution:",
+     "means": "That is good if it is true.",
+     "next": "Look again at the weakest person in the case."
+    }
+   ],
+   "values": {
+    "A school wants cameras in the hallways, because bags have been stolen.": "A school wants cameras in the hallways, because bags have been stolen.",
+    "Your choir may sing at a big festival, but only without the three weakest singers.": "Your choir may sing at a big festival, but only without the three weakest singers.",
+    "A village can keep its Sunday quiet or open a market that would bring work.": "A village can keep its Sunday quiet or open a market that would bring work.",
+    "A friend shows you his plan to leave the team and asks you to keep it to yourself. The coach is planning the next match.": "A friend shows you his plan to leave the team and asks you to keep it to yourself. The coach is planning the next match.",
+    "safety, freedom from being watched, trust, fairness to those who are suspected": "Safety, freedom from being watched, trust, fairness to those who are suspected.",
+    "loyalty, achievement, honesty toward the three, joy": "Loyalty, achievement, honesty toward the three, joy.",
+    "rest and faith, work, freedom to trade, community": "Rest and faith, work, freedom to trade, community.",
+    "loyalty, honesty, fairness to the team, his freedom to tell it himself": "Loyalty, honesty, fairness to the team, his freedom to tell it himself."
+   }
+  },
+  "one-root-or-many": {
+   "title": "One root or many?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A value: {v}",
+   "say": "Speak first for one root: this value matters only because of something deeper, such as well-being or respect.\nThen speak for many roots: invent a case where the deeper thing is not touched and the value still seems to count.\nSome thoughts:\n{x}\nLet the first side answer. What would you have to settle to know who is right? You need not decide.",
+   "watch": [
+    {
+     "see": "If your first speech proves too little:",
+     "means": "The friend of one root has to explain all of it.",
+     "next": "Add: “Where it does no good, we only keep it from habit.”"
+    },
+    {
+     "see": "If your case is very strange:",
+     "means": "Such cases are allowed, since they single out one thing.",
+     "next": "Say what has been taken away and what is left."
+    },
+    {
+     "see": "If the first side says “deep down it does harm”:",
+     "means": "That is its usual reply.",
+     "next": "Ask whether that is known or only hoped."
+    },
+    {
+     "see": "If you use “well-being” for everything that is good:",
+     "means": "Then one root is true by a trick.",
+     "next": "Say what well-being is, without the word “good”."
+    }
+   ],
+   "values": {
+    "honesty": "honesty",
+    "fairness": "fairness",
+    "freedom": "freedom",
+    "friendship": "friendship",
+    "one root: lies hurt people; many roots: a lie that nobody ever finds out and that makes all happy, is something wrong with it?": "One root: lies hurt people. Many roots: is something wrong with a lie that nobody ever finds out and that makes all happy?",
+    "one root: unfair groups fall apart; many roots: a happy group in which one person is quietly cheated": "One root: unfair groups fall apart. Many roots: a happy group in which one person is quietly cheated.",
+    "one root: people know best what is good for them; many roots: somebody else always chooses well for you; is anything missing?": "One root: people know best what is good for them. Many roots: somebody else always chooses well for you. Is anything missing?",
+    "one root: friends make us happy; many roots: somebody only pretends to be your friend, and you never notice": "One root: friends make us happy. Many roots: somebody only pretends to be your friend, and you never notice."
+   }
+  }
+ },
+ "lines": {
+  "value": "Which value does the speaker appeal to? Tap one. Then tap the check mark.",
+  "value.j": "The speaker speaks of equal treatment, turns or a just share.",
+  "value.f": "The speaker speaks of being able to choose for oneself.",
+  "value.c": "The speaker speaks of somebody’s need or hurt.",
+  "value.h": "The speaker speaks of what is true and of not hiding it.",
+  "value.l": "The speaker speaks of standing by one’s own people.",
+  "road": "How does the speaker value it? Tap one. Then tap the check mark.",
+  "road.r": "The speaker would drop it if it led nowhere.",
+  "road.g": "The speaker would keep it even if nothing further came of it.",
+  "road.b": "The speaker names what it leads to and also holds to it apart from that."
+ }
+}

@@ -25,6 +25,10 @@
   "picks-what-does-not-touch-it": {
    "means": "This is on the same subject, but it leaves the thesis as it was.",
    "next": "Ask whether it makes the thesis less likely."
+  },
+  "takes-a-topic-for-a-fact": {
+   "means": "This is a topic or a plan. It may sound like a plain fact.",
+   "next": "Ask: what does it say about the topic that one could look up?"
   }
  },
  "tasks": {

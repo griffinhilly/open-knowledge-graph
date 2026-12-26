@@ -1,0 +1,171 @@
+{
+ "title": "Griots of West Africa",
+ "intro": "You are learning about families in West Africa who keep history, music and the art of speech. You will ask how to use what they tell.",
+ "errors": {
+  "picks-work-m": {
+   "means": "Nothing from the past may be kept here.",
+   "next": "Look for names, ancestors or dates."
+  },
+  "picks-work-p": {
+   "means": "Nobody may be honored in this scene.",
+   "next": "Ask who stands taller after these words."
+  },
+  "picks-work-c": {
+   "means": "There may be no two sides and no advice here.",
+   "next": "Ask who hears something that nobody else could say."
+  },
+  "picks-work-t": {
+   "means": "Nobody may be learning here.",
+   "next": "Ask who can do more at the end of the scene."
+  },
+  "picks-use-w": {
+   "means": "The speaker may not be asking about listeners or a patron.",
+   "next": "Ask: does the speaker say who paid or who sat there?"
+  },
+  "picks-use-k": {
+   "means": "There may be only one source in the sentence.",
+   "next": "Count the sources."
+  },
+  "picks-use-e": {
+   "means": "The speaker may doubt or check something.",
+   "next": "Ask what would make this speaker doubt."
+  },
+  "picks-use-z": {
+   "means": "A doubt about one point is not throwing it all away.",
+   "next": "Ask: is anything kept?"
+  }
+ },
+ "tasks": {
+  "which-work": {
+   "title": "Which work?",
+   "about": "This checks that you can say which part of a griot’s work a scene shows."
+  },
+  "how-to-use-a-telling": {
+   "title": "How to use a telling",
+   "about": "This checks that you can tell good and bad ways of using oral history as a source."
+  },
+  "a-line-of-names": {
+   "title": "A line of names",
+   "materials": "paper and pencil; your hand or a table for the beat",
+   "setup": "The line belongs to:\n{p}.",
+   "say": "Invent seven names in a row, from the oldest to the youngest. Give each a short addition such as {f}. Say the line aloud and beat time with your hand. Turn the paper over and say it again. Where you got stuck, add a picture or a rhyme. Now say it for this occasion: {o}. Stretch one name into three sentences and shorten the others. What stayed the same, and what changed?",
+   "watch": [
+    {
+     "see": "If you get stuck at the same name each time:",
+     "means": "It has no picture yet.",
+     "next": "Give it something to do or to carry."
+    },
+    {
+     "see": "If the line is right but nobody would listen:",
+     "means": "A list is not yet a performance.",
+     "next": "Slow down at one name."
+    },
+    {
+     "see": "If you feel that you are copying a people’s art:",
+     "means": "This trial shows how hard the work is. Griots learn it for many years in their families.",
+     "next": "Say so when you present it, and do not call yourself a griot."
+    }
+   ],
+   "safety": "Take invented names. You do not have to tell anything about your own family."
+  },
+  "one-deed-two-feasts": {
+   "title": "One deed, two feasts",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The deed:\n{d}",
+   "say": "Tell it in 90 words for {a}. Then tell it in 90 words for {b}. Change no fact. Change only what comes first, what gets many words and what gets few. Write a third text of 50 words for a history book that has both versions. Where is the line between putting weight on something and hiding it? Write two sentences.",
+   "watch": [
+    {
+     "see": "If you changed a fact:",
+     "means": "Now it is another deed.",
+     "next": "Go back and change the light, not the thing."
+    },
+    {
+     "see": "If one version leaves out an important part:",
+     "means": "The listeners might notice.",
+     "next": "Ask what they lose if nobody tells them."
+    },
+    {
+     "see": "If the third text sounds cold:",
+     "means": "It does another job.",
+     "next": "Write what each of the three is good for."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "work": "Which part of the work does this made-up scene show most clearly?",
+  "work.m": "Who descends from whom, and what happened.",
+  "work.p": "A person is honored in words or song and reminded of what is expected.",
+  "work.c": "Advice, messages, peace.",
+  "work.t": "Somebody learns how it is done.",
+  "work.w1": "He carries the line of names.",
+  "work.w2": "She knows the descent.",
+  "work.w3": "The song keeps the date.",
+  "work.w4": "She puts the child into its line.",
+  "work.w5": "The origin of a name is kept.",
+  "work.w6": "He remembers the first owner.",
+  "work.w7": "The list goes on.",
+  "work.w8": "One name opens a long past.",
+  "work.w9": "Her good deed is honored.",
+  "work.w10": "The honor gives him strength.",
+  "work.w11": "Praise reminds him of a duty.",
+  "work.w12": "Her work is honored in song.",
+  "work.w13": "He is honored on his return.",
+  "work.w14": "The verse lifts him and binds him.",
+  "work.w15": "He turns all eyes to her.",
+  "work.w16": "The doctor is honored in public.",
+  "work.w17": "He makes peace.",
+  "work.w18": "She can say what others cannot.",
+  "work.w19": "He brings the request.",
+  "work.w20": "He is the king’s voice.",
+  "work.w21": "He gives advice through a story.",
+  "work.w22": "A messenger who lowers the heat.",
+  "work.w23": "He opens the way for an agreement.",
+  "work.w24": "She carries what people say to the one in power.",
+  "work.w25": "He learns by listening and repeating.",
+  "work.w26": "A daughter is being taught.",
+  "work.w27": "The first step into the craft.",
+  "work.w28": "She learns by going along.",
+  "work.w29": "He shows how the instrument is built.",
+  "work.w30": "The rules of the craft are explained.",
+  "work.w31": "The craft gets a new classroom.",
+  "work.w32": "He learns to tell it in his own way.",
+  "use": "Somebody uses a griot’s telling as a source. What is this person doing?",
+  "use.w": "Patron, listeners and occasion are weighed.",
+  "use.k": "A second voice, a text or a find is set beside it.",
+  "use.e": "Nothing is asked, everything is believed.",
+  "use.z": "Because it is spoken or sung, it is said to be worth nothing.",
+  "use.w1": "The house explains the choice.",
+  "use.w2": "Two questions about the occasion.",
+  "use.w3": "The listener explains the gap.",
+  "use.w4": "The children explain the shape.",
+  "use.w5": "The kind of song guides the reading.",
+  "use.w6": "The day in politics is noticed.",
+  "use.w7": "The patron’s side is seen.",
+  "use.w8": "The collector is a listener, too.",
+  "use.w9": "An Arabic text is set beside it.",
+  "use.w10": "Three voices are compared.",
+  "use.w11": "A find in the earth is used.",
+  "use.w12": "Two recordings are compared.",
+  "use.w13": "The sky is the second source.",
+  "use.w14": "Song and book are held together.",
+  "use.w15": "Two villages are compared.",
+  "use.w16": "A diary supports one point.",
+  "use.w17": "A picture is taken as a measurement.",
+  "use.w18": "A round number is taken as a count.",
+  "use.w19": "The family’s praise is not questioned.",
+  "use.w20": "No second source is wanted.",
+  "use.w21": "The claim itself is not checked.",
+  "use.w22": "The winner’s picture of the enemy is copied.",
+  "use.w23": "A good memory is taken for proof.",
+  "use.w24": "Beauty decides, not evidence.",
+  "use.w25": "Everything spoken is shut out.",
+  "use.w26": "Pay is taken as proof of lying.",
+  "use.w27": "One error sinks everything.",
+  "use.w28": "The form is held against it.",
+  "use.w29": "Change is taken for emptiness.",
+  "use.w30": "Paper is believed, a voice is not.",
+  "use.w31": "The people’s own voice is set aside.",
+  "use.w32": "One wonder is used against all."
+ }
+}

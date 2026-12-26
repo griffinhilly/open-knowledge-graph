@@ -1,0 +1,855 @@
+{
+ "topic": "color-psychology-and-association",
+ "learner": "self",
+ "understand": {
+  "sources": "a color gets its meaning in several ways: likeness (blue for water), custom (what people wear at a wedding), a rule (traffic light, safety sign); own memories add to it",
+  "place": "the same color says different things in different places and at different times",
+  "shared": "in a study with 4,598 people in 30 countries, links between color words and feelings were rather alike, with clear local differences",
+  "weak": "whether a color changes what you feel or do is another question; many studies are small or change several things at once, so big promises are not backed",
+  "ask": "who was asked, how many, what was compared, what else was different?",
+  "context": "to know what a color says to people, ask those people",
+  "twin": "this page: meanings and evidence; warm and cool as comparison and depth are on the three temperature pages; color with a job is on color-theory-in-design"
+ },
+ "can": {
+  "evidence": {
+   "claim": "explain",
+   "does": "says what a result about color allows you to say"
+  },
+  "source": {
+   "claim": "recognize",
+   "does": "tells whether a meaning comes from likeness, custom or a rule"
+  },
+  "field": {
+   "claim": "transfer",
+   "does": "collects uses of one color and finds what gives each its meaning"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "plans one message for two groups and names what must be asked first"
+  }
+ },
+ "errors": {
+  "makes-it-hold-for-all": {
+   "looks": "makes it hold for everybody",
+   "suggests": "a short rule is easy to keep",
+   "next": "add who and where"
+  },
+  "takes-link-for-cause": {
+   "looks": "takes a link or a habit for an effect",
+   "suggests": "matching a word and changing a mood sound alike",
+   "next": "ask: was anybody’s feeling measured?"
+  },
+  "throws-it-all-away": {
+   "looks": "throws the whole finding away",
+   "suggests": "may be tired of big promises",
+   "next": "keep the small true part"
+  },
+  "forgets-the-context": {
+   "looks": "looks for one meaning in every place",
+   "suggests": "may think that it sits in the color",
+   "next": "ask where the color stands"
+  },
+  "builds-on-too-little": {
+   "looks": "builds on too little",
+   "suggests": "one story is easy to believe",
+   "next": "ask how many, and compared with what"
+  },
+  "reads-it-as-custom": {
+   "looks": "chooses custom",
+   "suggests": "many meanings are custom",
+   "next": "is it written in a rule, or does it look like the thing?"
+  },
+  "reads-it-as-rule": {
+   "looks": "chooses rule",
+   "suggests": "a strong custom can feel like a rule",
+   "next": "could anybody be fined or corrected for it?"
+  },
+  "reads-it-as-likeness": {
+   "looks": "chooses likeness",
+   "suggests": "likeness is often found afterward",
+   "next": "does the color look like the thing itself?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-may-you-say",
+   "can": "evidence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "say",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A study asked 4,598 people in 30 countries which feelings go with color words. The answers were rather alike from land to land.",
+      "a": "Many links between words and feelings are shared.",
+      "no": {
+       "Seeing red makes people angry.": "takes-link-for-cause",
+       "Every person in the world has the same links.": "makes-it-hold-for-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A study asked people in 30 countries. In most of them, white was linked with relief. In China many also linked it with sadness.",
+      "a": "Shared links and local ones exist side by side.",
+      "no": {
+       "White has no meaning at all, neither here nor there.": "throws-it-all-away",
+       "The answers from China are mistaken.": "makes-it-hold-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In one study, people in most countries linked purple with good feelings. In Greece many linked it with sadness.",
+      "a": "Ask the people for whom it is made.",
+      "no": {
+       "Never use purple on a poster anywhere.": "makes-it-hold-for-all",
+       "Purple makes Greeks sad.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A blog says, “Red makes you hungry. That is why burger places are red.”",
+      "a": "a fair test of red against other colors",
+      "no": {
+       "a longer list of red burger places": "builds-on-too-little",
+       "a nicer photo of a burger": "builds-on-too-little"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ten banks have blue signs.",
+      "a": "Blue is common among these banks.",
+      "no": {
+       "Blue makes people trust a bank.": "takes-link-for-cause",
+       "Banks need blue so that they stay honest.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Twelve students in a blue room and twelve in a red room took a test. The blue group did a bit better.",
+      "a": "Not much: the groups are small.",
+      "no": {
+       "Blue makes students smarter.": "builds-on-too-little",
+       "Red rooms should be forbidden in schools.": "builds-on-too-little"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Imagine a study that compares a vivid red with a pale gray-blue. Hearts beat a little faster with the red.",
+      "a": "whether the hue or the vividness did it",
+      "no": {
+       "whether red has any effect on anything": "throws-it-all-away",
+       "whether hearts can beat faster at all": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Imagine a study that keeps hue, strength and lightness apart. Strong, bright colors are rated more exciting, and hue counts too.",
+      "a": "Strength counts as well as hue.",
+      "no": {
+       "Only the hue matters.": "takes-link-for-cause",
+       "Colors have no effect whatever on people.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Color meanings are nonsense, since countries differ.”",
+      "a": "Many links are shared, though not all.",
+      "no": {
+       "Nothing: no two people in the world agree.": "throws-it-all-away",
+       "Countries do not differ at all.": "makes-it-hold-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Green on a traffic light, green on a salad box, green on a price that went up.",
+      "a": "It depends on where it stands.",
+      "no": {
+       "Nature, in all three places.": "forgets-the-context",
+       "Nothing in any of them.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Suppose red means a rise on one price board and a fall on another.",
+      "a": "Read the key of that board.",
+      "no": {
+       "Trust that red is always bad.": "makes-it-hold-for-all",
+       "Ignore the board’s colors as noise.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A shop paints its wall pink and sells more in that month. It also cut its prices.",
+      "a": "You cannot tell.",
+      "no": {
+       "It raised the sales.": "takes-link-for-cause",
+       "It lowered the sales.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A survey asks 40 friends for their favorite color. Blue wins.",
+      "a": "Blue won among these 40 friends.",
+      "no": {
+       "Blue is the favorite of mankind.": "makes-it-hold-for-all",
+       "Blue makes people friendly.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A black dress at a funeral, a black suit at a concert, a black belt in judo.",
+      "a": "the custom of that occasion",
+      "no": {
+       "the black dye": "forgets-the-context",
+       "the size of the thing": "forgets-the-context"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A designer says, “I use orange because every other bank here is blue.”",
+      "a": "We are not like the others.",
+      "no": {
+       "We are warmer people, by nature.": "takes-link-for-cause",
+       "Orange banks are safer.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A chart in a magazine: “Yellow means joy.” No country, no study, no number of people.",
+      "a": "weak: you cannot check it",
+      "no": {
+       "strong: it is printed": "builds-on-too-little",
+       "strong: I feel the same about yellow": "builds-on-too-little"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a study of red and mood, the people knew that it was about red and mood.",
+      "a": "They may answer what they think is wanted.",
+      "no": {
+       "None: they are used to seeing red things.": "throws-it-all-away",
+       "None: knowing makes answers better.": "builds-on-too-little"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A review of the field says that many color studies are small and do not control strength and lightness.",
+      "a": "Hold back until better tests exist.",
+      "no": {
+       "Follow it at once, just in case.": "builds-on-too-little",
+       "Believe the opposite of it.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Some brides wear white, and some brides wear red.",
+      "a": "A wedding color is a custom.",
+      "no": {
+       "Red brings luck by itself, wherever it is.": "takes-link-for-cause",
+       "One of the two groups is wrong.": "makes-it-hold-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A company tests two buttons on its page: one green, one red, everything else equal, shown by chance to 20,000 visitors. Red gets a few more clicks.",
+      "a": "On this page, red did slightly better.",
+      "no": {
+       "Red buttons work best everywhere.": "makes-it-hold-for-all",
+       "Visitors love red things of every kind.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A web page is all green, except for one red button. In a test it got a few more clicks than a green button.",
+      "a": "It stood out from the rest.",
+      "no": {
+       "Red gives people courage.": "takes-link-for-cause",
+       "Green stops people from clicking.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two friends link yellow with different things: one with lemons, one with a hospital room.",
+      "a": "Own memories add their share.",
+      "no": {
+       "One of them is lying.": "makes-it-hold-for-all",
+       "Yellow has lost its meaning for everybody.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A label calls a wall color “calm blue”.",
+      "a": "nothing: it is a name",
+      "no": {
+       "that the blue calms people": "takes-link-for-cause",
+       "that others are not calm": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A poster for a show in three countries needs one color for “luck”.",
+      "a": "Ask people from each country.",
+      "no": {
+       "Take red: it is luck for all.": "makes-it-hold-for-all",
+       "Take any color, since it never matters.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An app shows a red dot on a message. People open it quickly.",
+      "a": "A dot means that something is new.",
+      "no": {
+       "Red dots are round.": "forgets-the-context",
+       "Red light reaches the eye faster than blue.": "takes-link-for-cause"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A study with 60 people in one city finds no link between green and envy.",
+      "a": "No link was found among these 60.",
+      "no": {
+       "Nobody on earth links green with envy.": "makes-it-hold-for-all",
+       "English sayings are wrong.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A museum paints one room dark red. Visitors stay longer there. The room also has the only benches.",
+      "a": "the benches, at least in part",
+      "no": {
+       "the red, without a doubt": "takes-link-for-cause",
+       "nothing: people always stay long": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "People were shown the word “red” in one study and a red patch in another. The answers differed a little.",
+      "a": "A word lets each one imagine their own red.",
+      "no": {
+       "Color words have no meaning whatever.": "throws-it-all-away",
+       "People cannot tell one patch from another.": "throws-it-all-away"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A team in red wins a match.",
+      "a": "nothing yet: it is one match",
+      "no": {
+       "Red makes a team strong.": "builds-on-too-little",
+       "Red makes the others weak.": "builds-on-too-little"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A paint maker pays for a study. It finds that newly painted rooms make people happier.",
+      "a": "Read how it was done, and look for others.",
+      "no": {
+       "Believe it, since a study is always a proof.": "builds-on-too-little",
+       "Throw it away unread.": "throws-it-all-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-meaning-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "from",
+    "groups": {
+     "l": "The color looks like the thing.",
+     "c": "It is a custom of a group or an occasion.",
+     "r": "A written rule or standard fixes it."
+    },
+    "items": [
+     {
+      "t": "Blue for rivers on a map",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Green for woods on a map",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Yellow for lemon flavor on a candy",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Orange for a flame sign on a stove dial",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Brown for chocolate flavor on a pack",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "White for snow on a weather map",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Red for a strawberry sweet",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dark blue for the night half of a day-and-night chart",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Gray for rain clouds on a forecast",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Green for a sign that means “leaf” on a tea box",
+      "g": "l",
+      "e": {
+       "c": "reads-it-as-custom",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "White clothes at a funeral in parts of East Asia",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Black clothes at a funeral in much of Europe",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A white wedding dress",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Red envelopes with money at Chinese New Year",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Pink for girls and blue for boys on cards",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Purple for kings in old Europe",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Green on St. Patrick’s Day",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A green face for envy in English sayings",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A blue ribbon for first prize at a fair",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Fans wearing the color of their club",
+      "g": "c",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "r": "reads-it-as-rule"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Red at a traffic light",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A blue round safety sign: you must wear goggles",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A yellow safety sign with a black edge: warning",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A green safety sign: way out",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A red ring with a bar: forbidden",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A yellow card in soccer",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Red and green lights on the two sides of a ship at night",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A yellow flag shown by a car race official",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Orange for high-voltage cables in electric cars",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The color code of wires in a new house",
+      "g": "r",
+      "e": {
+       "l": "reads-it-as-likeness",
+       "c": "reads-it-as-custom"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-color-ten-places",
+   "can": "field",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "red"
+     },
+     {
+      "c": "green"
+     },
+     {
+      "c": "yellow"
+     },
+     {
+      "c": "blue"
+     }
+    ]
+   },
+   "materials": "paper and pencil; packages, a street view from the window, books, signs at home",
+   "setup": "collect ten places where {c} says something",
+   "ask": "write each one down: where, and what it says there | mark each with L, C or R: looks like the thing, custom, rule | which meaning would a visitor from far away not guess? | is there one meaning that fits all ten? | ask someone older or from another place, if you like: what did this color say where you grew up? nobody has to answer | if you do not see the color well, collect from words: sayings, names of brands, signs described in books",
+   "watch": [
+    {
+     "see": "all ten come from shops",
+     "means": "that is one kind of place",
+     "next": "look for a rule, a map and a saying"
+    },
+    {
+     "see": "one item fits two letters",
+     "means": "many have a history of both",
+     "next": "write what came first, as far as you know"
+    },
+    {
+     "see": "finds one meaning for all",
+     "means": "it is probably very vague",
+     "next": "test it on the traffic light and on a jar of jam"
+    }
+   ],
+   "safety": "look from a window or a sidewalk, not from the street"
+  },
+  {
+   "id": "one-message-two-rooms",
+   "can": "twice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“We are sorry for your loss”, a card for a shop in two countries"
+     },
+     {
+      "m": "“Good luck!”, a poster for a school with families from many places"
+     },
+     {
+      "m": "“This way is closed”, a sign for a museum"
+     },
+     {
+      "m": "“New here? Welcome!”, a door sign for a club"
+     }
+    ]
+   },
+   "materials": "paper and pencil; color names are enough",
+   "setup": "the message: {m}",
+   "ask": "write who will see it, as two groups | for each group write what you know, what you only guess, and whom you would ask | choose colors for the parts; add a word or a picture so that the message does not hang on color | write which colors you left out, and why | finish with one honest sentence: “I do not know yet whether ...”",
+   "watch": [
+    {
+     "see": "a color is chosen by a list from the web",
+     "means": "lists seldom say who was asked",
+     "next": "write where the list got it from"
+    },
+    {
+     "see": "the two groups are described by clichés",
+     "means": "you may know little about them",
+     "next": "turn each claim into a question to ask"
+    },
+    {
+     "see": "the message hangs on color alone",
+     "means": "somebody will miss it",
+     "next": "add a word"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "calming rooms, colors that make you hungry": "not taught, the evidence is weak",
+  "reading and contrast": "color-theory-in-design",
+  "warm comes forward": "color-temperature-spatial-effects"
+ },
+ "sources": [
+  "https://eprints.whiterose.ac.uk/id/eprint/169496/",
+  "https://www.bps.org.uk/node/1441",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00368/full",
+  "https://en.wikipedia.org/wiki/ISO_3864",
+  "https://en.wikipedia.org/wiki/White",
+  "https://pubmed.ncbi.nlm.nih.gov/28612080/ (summary only)"
+ ],
+ "lines": {
+  "say.i1": "What may you say?",
+  "say.i1.why": "People matched words. Nobody measured what a red room does to them.",
+  "say.i2": "What does this show?",
+  "say.i2.why": "In China white is worn at funerals, so the extra link makes sense.",
+  "say.i3": "What would a poster maker learn from it?",
+  "say.i3.why": "A link in the mind is not an effect on the mood, and it differs by place.",
+  "say.i4": "What is missing?",
+  "say.i4.why": "Shops copy one another, and red is easy to notice. That does not show hunger.",
+  "say.i5": "What may you conclude?",
+  "say.i5.why": "You counted signs. You did not test trust.",
+  "say.i6": "What may you conclude?",
+  "say.i6.why": "With twelve in each group, chance can easily do that.",
+  "say.i7": "What is unclear?",
+  "say.i7.why": "Two things were changed at once.",
+  "say.i8": "What fits best?",
+  "say.i8.why": "Pale red and glaring red are not the same thing to people.",
+  "say.i9": "What is wrong with that?",
+  "say.i9.why": "Differences in some places do not wipe out what is alike in many.",
+  "say.i10": "What does green mean?",
+  "say.i10.why": "Go, plants, a rise in price: the place gives the meaning.",
+  "say.i11": "What should a traveler do?",
+  "say.i11.why": "In China and Japan red often stands for a rise, in the US for a fall.",
+  "say.i12": "What did the pink do?",
+  "say.i12.why": "Two things changed in the same month.",
+  "say.i13": "What may you write?",
+  "say.i13.why": "The sentence names who was asked.",
+  "say.i14": "What gives black its meaning each time?",
+  "say.i14.why": "The dye is the same, and the occasions differ.",
+  "say.i15": "What does the orange say?",
+  "say.i15.why": "It works because the others share a habit that can be broken.",
+  "say.i16": "How good is it as a proof?",
+  "say.i16.why": "Ask who was asked, how, and how many.",
+  "say.i17": "What is the risk?",
+  "say.i17.why": "Expecting something shapes the answers.",
+  "say.i18": "What should follow for advice such as “paint your room blue to learn better”?",
+  "say.i18.why": "Weak evidence means “we do not know yet”, not “the opposite is true”.",
+  "say.i19": "What does this show about white and red?",
+  "say.i19.why": "Each color does the same job for the people who chose it.",
+  "say.i20": "What may it say?",
+  "say.i20.why": "A fair and large test, but of one page only.",
+  "say.i21": "Why might the red button have won?",
+  "say.i21.why": "On a red page a green one might have won. The surroundings matter.",
+  "say.i22": "What does this show?",
+  "say.i22.why": "Shared links leave room for personal ones.",
+  "say.i23": "What is tested by this name?",
+  "say.i23.why": "A name can suggest a mood without any test.",
+  "say.i24": "What is the best first step?",
+  "say.i24.why": "Luck has different colors in different places, and nobody knows them all by heart.",
+  "say.i25": "What else could explain this, apart from red?",
+  "say.i25.why": "People have learned what the dot stands for. A blue dot with the same job might do as well.",
+  "say.i26": "What may you write?",
+  "say.i26.why": "The saying belongs to a language, and other people were not asked.",
+  "say.i27": "What may explain the longer stay?",
+  "say.i27.why": "A bench is a good reason to stay. Red and benches came together.",
+  "say.i28": "What is a good reason?",
+  "say.i28.why": "One thinks of blood, one of a rose. A patch is the same for all.",
+  "say.i29": "What does it show about red?",
+  "say.i29.why": "You would need many matches, with shirts handed out by chance.",
+  "say.i30": "What do you do with it?",
+  "say.i30.why": "Who pays is a reason to look closely, not a proof of a mistake.",
+  "from": "where does this meaning mainly come from?",
+  "from.l": "The color looks like the thing.",
+  "from.c": "It is a custom of a group or an occasion.",
+  "from.r": "A written rule or standard fixes it.",
+  "from.w1": "Water often looks blue under the sky.",
+  "from.w2": "Woods are green from above.",
+  "from.w3": "Ripe lemons are yellow.",
+  "from.w4": "Flames look orange.",
+  "from.w5": "Chocolate is brown.",
+  "from.w6": "Snow is white.",
+  "from.w7": "Ripe strawberries are red.",
+  "from.w8": "The clear sky after dusk looks dark blue.",
+  "from.w9": "Rain clouds look gray.",
+  "from.w10": "Tea leaves are green on the bush.",
+  "from.w11": "People there have long done so.",
+  "from.w12": "Other places wear white.",
+  "from.w13": "Red is usual in many other places.",
+  "from.w14": "Red stands for luck there.",
+  "from.w15": "It is a habit of shops, and it has changed over time.",
+  "from.w16": "The dye was once rare and costly.",
+  "from.w17": "People wear it for the day.",
+  "from.w18": "“Green with envy” is a saying of the language.",
+  "from.w19": "In other places the first prize is red.",
+  "from.w20": "The club chose it, and the fans took it up.",
+  "from.w21": "The law says that you stop.",
+  "from.w22": "A standard for safety signs keeps blue for “must”.",
+  "from.w23": "The same standard keeps yellow for warnings.",
+  "from.w24": "The standard keeps green for safe ways.",
+  "from.w25": "Red is kept for “must not” on safety signs.",
+  "from.w26": "The rule book says what it means.",
+  "from.w27": "The rules of the sea fix which side is which.",
+  "from.w28": "The rules of the race say what yellow means.",
+  "from.w29": "Technical rules tell makers to mark them.",
+  "from.w30": "The electrical code fixes at least some of them."
+ }
+}

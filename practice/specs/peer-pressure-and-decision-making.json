@@ -51,7 +51,7 @@
   },
   "misses-the-forecast": {
    "looks": "does not see that the reason is about what will happen",
-   "suggests": "may look for a value behind everything",
+   "suggests": "this reason is about what will happen, not about a value or about what others think",
    "next": "ask: does the sentence speak about a result?"
   }
  },

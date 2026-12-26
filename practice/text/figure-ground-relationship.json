@@ -1,0 +1,143 @@
+{
+ "title": "Figure and ground",
+ "intro": "You are learning which part of a picture you read as the thing, which cues lead you there, and who gets the edge.",
+ "errors": {
+  "gives-the-edge-to-the-ground": {
+   "means": "You may be looking at the lines and not at what seems to lie in front.",
+   "next": "Ask: which part seems to go on behind the other?"
+  },
+  "mixes-the-cues": {
+   "means": "You may know the list and not the single words.",
+   "next": "Draw one cue alone: two areas that differ in this one point."
+  },
+  "makes-the-cue-a-law": {
+   "means": "You may have learned the list as facts about every picture.",
+   "next": "Think of a window: a small bright area that is not the thing."
+  },
+  "thing-in-the-ink": {
+   "means": "You may be thinking of cutouts.",
+   "next": "Look for one area that is ground here and figure there."
+  }
+ },
+ "tasks": {
+  "which-cue-speaks": {
+   "title": "Which cue speaks?",
+   "about": "This checks that you can name the cue that favors one area as the figure."
+  },
+  "thing-or-behind": {
+   "title": "Thing, or behind?",
+   "about": "This checks that you can explain the edge, weigh cues and find figures that are not obvious."
+  },
+  "one-cue-at-a-time": {
+   "title": "One cue at a time",
+   "materials": "paper, a pencil and a ruler",
+   "setup": "Draw a frame as wide as your hand. Your cue: {c}.",
+   "say": "Fill the frame with one dark and one light area that differ only in this cue.\nDraw the same picture with dark and light exchanged.\nShow one to a viewer: which part looks like a thing in front? Show the other to another viewer.\nAlone, look away for a minute between the two and note your first answer.\nDid the cue win both times, or did dark win?\nWrite: helps, does not help, or cannot tell.",
+   "watch": [
+    {
+     "see": "If your areas also differ in size:",
+     "means": "Then two cues are at work.",
+     "next": "Count squares on lined paper to make them equal."
+    },
+    {
+     "see": "If dark wins both times:",
+     "means": "Tone was stronger than the cue here.",
+     "next": "Write that down, because it is a result."
+    },
+    {
+     "see": "If your viewer says neither:",
+     "means": "That is also an answer.",
+     "next": "Ask which one they would cut out with scissors."
+    },
+    {
+     "see": "If one viewer decides the matter for you:",
+     "means": "One person is no proof.",
+     "next": "Ask three, or repeat on another day."
+    }
+   ]
+  },
+  "three-levels": {
+   "title": "Three levels",
+   "materials": "paper and pencil",
+   "setup": "Your view: {v}.",
+   "say": "Find three things that lie one before the other, and draw only their outlines.\nFor each pair, write which is figure and which is ground.\nWhich thing has both roles?\nGo along one edge with your pencil and say to whom it belongs.\nFind a small area that is not a figure: a gap, a window or the inside of a handle.\nExplain in three sentences why the smallest is not always the thing.",
+   "watch": [
+    {
+     "see": "If you give each thing one role for good:",
+     "means": "Roles belong to pairs.",
+     "next": "Ask: compared with what?"
+    },
+    {
+     "see": "If you call the gap in a handle a thing:",
+     "means": "It can be read so.",
+     "next": "Ask what you see through it."
+    },
+    {
+     "see": "If your wall ends at the coat:",
+     "means": "The wall goes on behind.",
+     "next": "Draw it with a dotted line."
+    },
+    {
+     "see": "If you find only two levels:",
+     "means": "There may be buttons, labels or shadows.",
+     "next": "Look for what lies on the smallest thing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cue": "Two areas, one dark, one light. All but one point is equal. Which cue makes one of them look like the thing? Tap one. Then tap the check mark.",
+  "cue.s": "The smaller area is more often read as the thing.",
+  "cue.e": "An area with the other all around it is mostly read as the thing.",
+  "cue.b": "The side whose edge bulges outward is more often read as the thing.",
+  "cue.l": "In a picture cut by a level edge, the lower part is more often read as the thing.",
+  "behind.i1": "A dark cat is seen on a light wall. What happens to the wall behind the cat, as we read the picture? Tap one. Then tap the check mark.",
+  "behind.i1.why": "The edge is read as the end of the cat, not of the wall.",
+  "behind.i2": "In this picture, to whom does the edge between cat and wall seem to belong? Tap one. Then tap the check mark.",
+  "behind.i2.why": "The figure gets the edge; the wall is read as going on behind.",
+  "behind.i3": "A sheet has a square hole, and you see blue through it. The blue square is small and enclosed. What is it here? Tap one. Then tap the check mark.",
+  "behind.i3.why": "Once you read it as a hole, the blue lies behind the sheet; the cues only push in one direction.",
+  "behind.i4": "Why is this a counterexample? Tap one. Then tap the check mark.",
+  "behind.i4.why": "The wall is the thing, and the small piece of sky belongs to the ground.",
+  "behind.i5": "A big dark area surrounds a small light one. Two cues point to the light one. Which? Tap one. Then tap the check mark.",
+  "behind.i5.why": "Size and enclosure are named; nothing is said about bumps or place.",
+  "behind.i6": "Cues disagree here. Which two? Tap one. Then tap the check mark.",
+  "behind.i6.why": "The place speaks for the lower half, the bumps for the upper one; the sizes are equal, and nothing is surrounded.",
+  "behind.i7": "A drawing shows a button on a jacket on a chair. What is the jacket? Tap one. Then tap the check mark.",
+  "behind.i7.why": "The roles belong to a pair of areas; one area can have both.",
+  "behind.i8": "A picture shows a dark vase on a light wall. Somebody cuts out the vase and holds it up. What does the rest of the picture have now? Tap one. Then tap the check mark.",
+  "behind.i8.why": "On the paper there was nothing behind the vase; the going on was added by the eye.",
+  "behind.i9": "What is on the paper before anybody looks at it? Tap one. Then tap the check mark.",
+  "behind.i9.why": "Figure and ground are roles that a viewer gives to the areas.",
+  "behind.i10": "In tests, the lower of two equal areas is chosen as figure more often. What is the careful conclusion? Tap one. Then tap the check mark.",
+  "behind.i10.why": "More often is not always; and the tests do not say where people do not look.",
+  "behind.i11": "What could explain the cue “lower”? Think about where things stand in the world around us.",
+  "behind.i11.why": "Researchers offer such regular facts of our surroundings as a reason; it is an explanation, not yet a proof.",
+  "behind.i12": "You see a dark thing on a light ground. You stare at the light area and try to see it as a thing. What may happen? Tap one. Then tap the check mark.",
+  "behind.i12.why": "Looking and wanting have some influence; strong cues are hard to beat.",
+  "behind.i13": "A dark sheet has a light round spot. A says “a ball on a dark wall,” and B says “a hole with light behind.” What differs? Tap one. Then tap the check mark.",
+  "behind.i13.why": "For A the spot has the edge and lies in front; for B the dark sheet has it, and the light goes on behind.",
+  "behind.i14": "A dark sheet has a light round spot. Which added mark would settle that the spot is a ball in front of the sheet? Tap one. Then tap the check mark.",
+  "behind.i14.why": "The shadow says that something lies in front of the sheet.",
+  "behind.i15": "In which picture is the ground richer in detail than the figure? Tap one. Then tap the check mark.",
+  "behind.i15.why": "The cloth has the pattern, and the plain dove still lies in front; more detail alone does not decide.",
+  "behind.i16": "An equal zigzag parts a sheet from left to right. A friend turns the sheet upside down. Which area does the cue “lower” favor now? Tap one. Then tap the check mark.",
+  "behind.i16.why": "The place in the picture counts, not the ink.",
+  "behind.i17": "A map shows a lake with an island. What is the lake? Tap one. Then tap the check mark.",
+  "behind.i17.why": "Against the island it goes on around it; against the land it is the enclosed thing.",
+  "behind.i18": "A listener cannot see the picture. Which sentence tells the roles, not only the areas? Tap one. Then tap the check mark.",
+  "behind.i18.why": "In front of tells which one is read as the thing and which goes on behind.",
+  "behind.i19": "Which statement about the cues is right? Tap one. Then tap the check mark.",
+  "behind.i19.why": "Each one pushes a little; small, enclosed and bulging together leave little doubt.",
+  "behind.i20": "A letter O is printed in black. The white inside is small and enclosed, yet hardly anybody sees a white disk. What helps the ring to win? Tap one. Then tap the check mark.",
+  "behind.i20.why": "Knowledge counts too; in another place the same ring can look like a disk in a frame.",
+  "behind.i21": "A small dark star lies in the middle of a light sheet. Which part seems to go on behind the other? Tap one. Then tap the check mark.",
+  "behind.i21.why": "The star is seen as lying in front, and the sheet seems to go on under it.",
+  "behind.i22": "A dark area is larger, lies above and has dents. A light one is smaller, lies below and has bumps. How many cues speak for the light one? Tap one. Then tap the check mark.",
+  "behind.i22.why": "Smaller, lower and bulging outward all point to it.",
+  "behind.i23": "Which cue is taken away? Tap one. Then tap the check mark.",
+  "behind.i23.why": "The areas are equal now, but one still surrounds the other.",
+  "behind.i24": "A coat hangs on a door, and the door stands before a wall. What is ground for the door? Tap one. Then tap the check mark.",
+  "behind.i24.why": "The wall seems to go on behind the door."
+ }
+}

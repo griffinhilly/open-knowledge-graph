@@ -46,9 +46,9 @@
    "next": "give both the same steps: how many of twelve is 1/2?"
   },
   "smaller-numbers-are-bigger": {
-   "looks": "takes 1/2 for more than 5/8",
+   "looks": "takes the fraction with the smaller numbers for the larger one",
    "suggests": "may think that small numbers always win with fractions",
-   "next": "give both the same steps: how many of eight is 1/2?"
+   "next": "give both the same steps, then compare how many each has"
   },
   "compares-the-wrong-way": {
    "looks": "takes the one that lies farther left",

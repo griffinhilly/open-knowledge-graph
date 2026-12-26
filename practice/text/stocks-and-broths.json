@@ -1,0 +1,199 @@
+{
+ "title": "Stocks and broths",
+ "intro": "You are learning what moves into the water when a pot simmers, and how to cool it safely.",
+ "errors": {
+  "works-the-wrong-way": {
+   "means": "The pot hides what happens inside.",
+   "next": "Say who moves: does taste leave the food, or water leave the pot?"
+  },
+  "gelatin-is-flavor": {
+   "means": "Gelatin and flavor both come from long cooking.",
+   "next": "Ask yourself: is this about how it feels, or how it tastes?"
+  },
+  "big-pot-in-the-cold": {
+   "means": "Putting the whole pot in the cold is the least work.",
+   "next": "Ask yourself: how far is the middle from the cold?"
+  },
+  "clock-forgotten": {
+   "means": "Soup looks the same all day.",
+   "next": "Write the time at which the heat went off."
+  },
+  "one-name-one-thing": {
+   "means": "A book may give one name to one thing.",
+   "next": "Read the list on two boxes."
+  },
+  "uses-too-much": {
+   "means": "You may have mixed up what helps the pot with what spoils it.",
+   "next": "Ask yourself: what will half the water do to this taste?"
+  },
+  "counts-wrong": {
+   "means": "You may have stopped one step early, or divided the wrong way round.",
+   "next": "Write all the cups first, then divide by what one box holds."
+  }
+ },
+ "tasks": {
+  "what-went-into-it": {
+   "title": "What went into it?",
+   "about": "This checks that you can say what each part gives to a pot of stock."
+  },
+  "ask-the-pot": {
+   "title": "Ask the pot",
+   "about": "This checks that you can explain and work out what happens in the pot and after it."
+  },
+  "plan-the-cooling": {
+   "title": "Plan the cooling",
+   "materials": "Paper and a pencil",
+   "setup": "The pot:\n{pot}",
+   "say": "How many flat boxes do you need?\nWhat is the latest time for the cold?\nWrite the label with name, day and last day.\nWrite the plan as orders, with a name for each. Pouring hot stock is a grown-up’s job.\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you gave the pot itself a place in the refrigerator:",
+     "means": "The middle would stay warm for hours.",
+     "next": "Divide it into flat boxes."
+    },
+    {
+     "see": "If you missed the heat of the day:",
+     "means": "Above 90°F (32°C) the limit is half as long.",
+     "next": "Read the line again and circle the degrees."
+    },
+    {
+     "see": "If your label has three facts:",
+     "means": "Nobody has to guess on Thursday.",
+     "next": "Offer it to whoever cooks."
+    },
+    {
+     "see": "If you poured the hot stock yourself in the plan:",
+     "means": "Hot stock burns badly.",
+     "next": "Write a grown-up’s name beside that step."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "10 cups of chicken stock, heat off at 7:15 p.m.; flat boxes hold 2 cups each": "10 cups of chicken stock, heat off at 7:15 p.m.\nFlat boxes hold 2 cups each.",
+    "five boxes; in the cold by 9:15 p.m. at the latest; use by day 3 or 4 or freeze": "Five boxes.\nIn the cold by 9:15 p.m. at the latest, or 8:15 if it is hotter than 90°F.\nUse by day 3 or 4, or freeze.",
+    "6 cups of beef stock, heat off at 1:40 p.m., 93°F in the kitchen; boxes hold 1½ cups": "6 cups of beef stock, heat off at 1:40 p.m., 93°F in the kitchen.\nBoxes hold 1½ cups.",
+    "four boxes; above 90°F only 1 hour: by 2:40 p.m.; use by day 3 or 4 or freeze": "Four boxes.\nAbove 90°F only 1 hour: by 2:40 p.m.\nUse by day 3 or 4 or freeze.",
+    "14 cups of vegetable stock, heat off at 5:50 p.m.; boxes hold 2 cups": "14 cups of vegetable stock, heat off at 5:50 p.m.\nBoxes hold 2 cups.",
+    "seven boxes; in the cold by 7:50 p.m.; use by day 3 or 4 or freeze": "Seven boxes.\nIn the cold by 7:50 p.m., or 6:50 if it is hotter than 90°F.\nUse by day 3 or 4, or freeze.",
+    "9 cups of pho broth, heat off at 8:20 p.m.; boxes hold 3 cups, about 2 inches deep": "9 cups of pho broth, heat off at 8:20 p.m.\nBoxes hold 3 cups, about 2 inches deep.",
+    "three boxes; in the cold by 10:20 p.m.; use by day 3 or 4 or freeze": "Three boxes.\nIn the cold by 10:20 p.m., or 9:20 if it is hotter than 90°F.\nUse by day 3 or 4, or freeze."
+   }
+  },
+  "a-stock-from-your-shelf": {
+   "title": "A stock from your shelf",
+   "materials": "Paper and a pencil",
+   "setup": "The dish:\n{dish}",
+   "say": "Choose three things for taste, one for body or none, and one to leave out.\nWrite why, in half a sentence each.\nWhen does the salt come?\nHow long will it cook, and how will you know?\nAn idea:\n{hint}\nGive it a name.",
+   "watch": [
+    {
+     "see": "If everything on your list gives taste and nothing gives body:",
+     "means": "That is fine for a light soup.",
+     "next": "Say how it should feel on the tongue, then decide."
+    },
+    {
+     "see": "If salt stands at the top:",
+     "means": "It will be too strong when water has boiled off.",
+     "next": "Move it to the last line."
+    },
+    {
+     "see": "If you used what others throw away:",
+     "means": "That is how stock was invented.",
+     "next": "Name one more: stems, tops, shells."
+    },
+    {
+     "see": "If shellfish or another common allergen is in it:",
+     "means": "A guest could be allergic.",
+     "next": "Write contains and the name on the box."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a noodle soup": "A noodle soup.",
+    "ginger, spring onion, dried mushroom; body from wing tips, or none": "Ginger, spring onion, dried mushroom.\nBody from wing tips, or none.",
+    "a bean stew without meat": "A bean stew without meat.",
+    "onion, carrot, celery, bay leaf, tomato paste; the beans themselves thicken it": "Onion, carrot, celery, bay leaf, tomato paste.\nThe beans themselves thicken it.",
+    "a rice dish that should be golden": "A rice dish that should be golden.",
+    "onion with its skin, parsley stems, a carrot": "Onion with its skin, parsley stems, a carrot.",
+    "a sour soup such as tom yum": "A sour soup such as tom yum.",
+    "lemongrass, lime leaf, shrimp shells; shellfish is a common allergy: ask first": "Lemongrass, lime leaf, shrimp shells.\nShellfish is a common allergy: ask first."
+   }
+  }
+ },
+ "lines": {
+  "part": "What does this mostly give to the pot? Tap one. Then tap the check mark.",
+  "part.b": "Skin, feet, joints and plain gelatin give body, not much taste.",
+  "part.f": "Taste and smell move out of it into the water.",
+  "part.t": "It makes the pot bitter, cloudy, too salty or unsafe.",
+  "part.w1": "They are nearly all skin and joint, so they are full of collagen.",
+  "part.w2": "The skin also colors the liquid golden brown.",
+  "part.w3": "Kombu gives a savory taste to Japanese dashi.",
+  "part.w4": "Water boils away and salt stays, so the pot gets too salty.",
+  "part.w5": "Liver can turn a stock bitter.",
+  "part.w6": "It takes over the smell of the pot.",
+  "part.w7": "Soft food with mold is thrown away.",
+  "part.w8": "It curdles and burns during long cooking.",
+  "part.w9": "Green potatoes are thrown away.",
+  "part.w10": "Too many warm hours: heat does not undo that.",
+  "pot.i1": "Where are the other three? Tap one. Then tap the check mark.",
+  "pot.i1.why": "Water leaves, taste and salt stay.",
+  "pot.i2": "What is missing? Tap one. Then tap the check mark.",
+  "pot.i2.why": "Jelly comes from collagen; for taste the pot needs vegetables, meat, time or less water.",
+  "pot.i3": "What would change that? Tap one. Then tap the check mark.",
+  "pot.i3.why": "Those parts are rich in collagen.",
+  "pot.i4": "What will it look like? Tap one. Then tap the check mark.",
+  "pot.i4.why": "Hard boiling breaks fat and bits into tiny drops; some cooks want that, as in ramen broth.",
+  "pot.i5": "What tells them apart? Tap one. Then tap the check mark.",
+  "pot.i5.why": "Cooks and shops use the names differently.",
+  "pot.i6": "How much salt is left? Tap one. Then tap the check mark.",
+  "pot.i6.why": "The same salt now sits in two cups, so it tastes twice as salty.",
+  "pot.i7": "What does the cook do? Tap one. Then tap the check mark.",
+  "pot.i7.why": "What is salty now will be three times as salty.",
+  "pot.i8": "What now? Tap one. Then tap the check mark.",
+  "pot.i8.why": "It stood two and a half hours in the warm. The limit is 2 hours, 1 hour if it is hotter than 90°F. Some germ poisons survive boiling.",
+  "pot.i9": "What is the trouble? Tap one. Then tap the check mark.",
+  "pot.i9.why": "Flat boxes about 2 inches deep cool much faster.",
+  "pot.i10": "What is that for? Tap one. Then tap the check mark.",
+  "pot.i10.why": "Cold from outside and stirring from inside save hours.",
+  "pot.i11": "What is a safe last day? Tap one. Then tap the check mark.",
+  "pot.i11.why": "Soup and stock keep 3 to 4 days in the cold.",
+  "pot.i12": "How does it last? Tap one. Then tap the check mark.",
+  "pot.i12.why": "Frozen at 0°F (-18°C) it stays safe; for taste about 3 months are a good plan.",
+  "pot.i13": "What can the cook do with it? Tap one. Then tap the check mark.",
+  "pot.i13.why": "Cold fat is hard and easy to lift; how much stays is a matter of taste.",
+  "pot.i14": "Why? Tap one. Then tap the check mark.",
+  "pot.i14.why": "Collagen is found in animals; some seaweed can thicken in another way.",
+  "pot.i15": "Why the difference? Tap one. Then tap the check mark.",
+  "pot.i15.why": "Small, thin bones are done soon; too long can make fish stock harsh.",
+  "pot.i16": "What is that? Tap one. Then tap the check mark.",
+  "pot.i16.why": "It is food; a claim about healing needs a study, and the box shows none.",
+  "pot.i17": "Why is that clever cooking? Tap one. Then tap the check mark.",
+  "pot.i17.why": "Taste and body come out of parts that nobody buys; they are kept cold like all raw meat.",
+  "pot.i18": "What follows? Tap one. Then tap the check mark.",
+  "pot.i18.why": "Thin flakes and seaweed give up their taste at once.",
+  "pot.i19": "Why wait? Tap one. Then tap the check mark.",
+  "pot.i19.why": "Only the finished pot shows how much is needed.",
+  "pot.i20": "What might wake it up? Tap one. Then tap the check mark.",
+  "pot.i20.why": "Sour makes other tastes clearer.",
+  "pot.i21": "Why not? Tap one. Then tap the check mark.",
+  "pot.i21.why": "Without it the poison of botulism can form; the freezer is the simple way.",
+  "pot.i22": "What may happen? Tap one. Then tap the check mark.",
+  "pot.i22.why": "Water takes more room as ice; leave space on top.",
+  "pot.i23": "Is that worth a pot? Tap one. Then tap the check mark.",
+  "pot.i23.why": "Many soups in the world start just like this.",
+  "pot.i24": "How many boxes are that? Tap one. Then tap the check mark.",
+  "pot.i24.why": "6 ÷ ½ = 12.",
+  "part.wx1": "Slimy food is spoiled and is thrown away.",
+  "pot.i25": "How salty is a spoonful now? Tap one. Then tap the check mark.",
+  "pot.i25.why": "9 ÷ 3 = 3. All the salt now sits in a third of the water.",
+  "pot.i26": "Where did their taste go? Tap one. Then tap the check mark.",
+  "pot.i26.why": "That is what a stock is for. The parts have given what they had.",
+  "pot.i27": "When must the boxes be in the cold? Tap one. Then tap the check mark.",
+  "pot.i27.why": "The clock starts when the heat goes off. It is 2 hours, or 1 hour if it is hotter than 90°F.",
+  "pot.i28": "What does the cook do? Tap one. Then tap the check mark.",
+  "pot.i28.why": "Bonito is a fish. Heat and a sieve do not remove an allergen.",
+  "pot.i29": "What happens when it is warmed? Tap one. Then tap the check mark.",
+  "pot.i29.why": "Gelatin melts in the warm and sets in the cold. Jelly is a sign of body.",
+  "pot.i30": "How many boxes are bought? Tap one. Then tap the check mark.",
+  "pot.i30.why": "10 × 1½ = 15 cups, and 15 ÷ 4 = 3¾, so 4 boxes."
+ }
+}

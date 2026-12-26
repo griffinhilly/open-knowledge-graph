@@ -25,6 +25,14 @@
   "stops-what-helps": {
    "means": "This writing is doing good. It need not be neat, long or daily.",
    "next": "Ask whether this person gets anything from it."
+  },
+  "takes-a-circle-for-a-report": {
+   "means": "It says what goes through the head, so it may look like a report. But the thought gets no further.",
+   "next": "Ask: does anything new come, or the same again?"
+  },
+  "worries-about-good-writing": {
+   "means": "This may sound troubled, but the writing is doing the person good.",
+   "next": "Ask: does it get easier or heavier while they write?"
   }
  },
  "tasks": {
@@ -75,7 +83,7 @@
     {
      "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
      "means": "It is serious, it is not your fault, and you need not carry it alone.",
-     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust today. Outside the US, call your country’s emergency number."
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then do not wait: tell a grown-up you trust. Outside the US, call your country’s emergency number."
     }
    ],
    "safety": "The scenes are invented, and nobody asks for yours.",
@@ -151,10 +159,10 @@
   "next.w5": "It does this person good, and there is no rule about how it must look. Leaving things out is wise, not cowardly.",
   "next.s": "Nothing new comes, or the body has had enough, so the page can wait.",
   "next.w6": "Nothing new comes, or the body has had enough, so the page can wait. Nobody has to write every day.",
-  "next.t": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number.",
-  "next.w7": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. The person did nothing wrong, should send nothing and tell a grown-up today. For pictures, call 1-800-843-5678, day and night, or go to report.cybertip.org.",
-  "next.w8": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up and a doctor can help with that, and it need not be an emergency.",
-  "next.w9": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up has to know now.",
-  "next.w10": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. Such a secret is to be told, whatever was promised."
+  "next.t": "A page cannot help with this alone, so do not wait: tell a grown-up you trust. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number.",
+  "next.w7": "A page cannot help with this alone, so do not wait: tell a grown-up you trust. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. The person did nothing wrong, should send nothing and tell a grown-up today. For pictures, call 1-800-843-5678, day and night, or go to report.cybertip.org.",
+  "next.w8": "A page cannot help with this alone, so do not wait: tell a grown-up you trust. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up and a doctor can help with that, and it need not be an emergency.",
+  "next.w9": "A page cannot help with this alone, so do not wait: tell a grown-up you trust. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up has to know now.",
+  "next.w10": "A page cannot help with this alone, so do not wait: tell a grown-up you trust. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. Such a secret is to be told, whatever was promised."
  }
 }

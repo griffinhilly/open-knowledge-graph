@@ -70,6 +70,16 @@
    "looks": "thinks the direction changes the amount",
    "suggests": "plus and minus on a line may be behind it",
    "next": "ask: does the box slide less if we roll from the other side?"
+  },
+  "overlooks-the-speed": {
+   "looks": "does not see that only the speed differs",
+   "suggests": "may have missed that only the speed differs here",
+   "next": "ask: which one is faster?"
+  },
+  "overlooks-the-weight": {
+   "looks": "does not see that only the weight differs",
+   "suggests": "may have missed that only the weight differs here",
+   "next": "ask: which one would be harder to stop with your foot?"
   }
  },
  "lines": {
@@ -126,7 +136,7 @@
       "t": "A full bus at 30 and an empty bus at 30",
       "g": "f",
       "e": {
-       "s": "speed-only"
+       "s": "overlooks-the-weight"
       },
       "w": "heavier"
      },
@@ -134,7 +144,7 @@
       "t": "A ball at 20 and the same ball at 10",
       "g": "f",
       "e": {
-       "s": "weight-only"
+       "s": "overlooks-the-speed"
       },
       "w": "faster"
      },
@@ -142,7 +152,7 @@
       "t": "A bowling ball and a tennis ball, both at 5",
       "g": "f",
       "e": {
-       "s": "speed-only"
+       "s": "overlooks-the-weight"
       },
       "w": "heavier"
      },
@@ -166,7 +176,7 @@
       "t": "The same car at 60 and at 30",
       "g": "f",
       "e": {
-       "s": "weight-only"
+       "s": "overlooks-the-speed"
       },
       "w": "faster"
      },
@@ -182,7 +192,7 @@
       "t": "A strong wind and the same air as a light breeze",
       "g": "f",
       "e": {
-       "s": "weight-only"
+       "s": "overlooks-the-speed"
       },
       "w": "faster"
      },
@@ -190,7 +200,7 @@
       "t": "A loaded cart and an empty cart, rolling side by side",
       "g": "f",
       "e": {
-       "s": "speed-only"
+       "s": "overlooks-the-weight"
       },
       "w": "heavier"
      },
@@ -222,7 +232,7 @@
       "t": "A skater at 5 and the same skater at 10",
       "g": "s",
       "e": {
-       "f": "weight-only"
+       "f": "overlooks-the-speed"
       },
       "w": "faster"
      },
@@ -230,7 +240,7 @@
       "t": "An empty wagon and a full wagon, at one speed",
       "g": "s",
       "e": {
-       "f": "speed-only"
+       "f": "overlooks-the-weight"
       },
       "w": "heavier"
      },
@@ -238,7 +248,7 @@
       "t": "A light ball and a heavy ball, equally fast",
       "g": "s",
       "e": {
-       "f": "speed-only"
+       "f": "overlooks-the-weight"
       },
       "w": "heavier"
      },
@@ -254,7 +264,7 @@
       "t": "The same bike at 8 and at 12",
       "g": "s",
       "e": {
-       "f": "weight-only"
+       "f": "overlooks-the-speed"
       },
       "w": "faster"
      },
@@ -262,7 +272,7 @@
       "t": "A ping-pong ball and a golf ball, both at 10",
       "g": "s",
       "e": {
-       "f": "speed-only"
+       "f": "overlooks-the-weight"
       },
       "w": "heavier"
      },

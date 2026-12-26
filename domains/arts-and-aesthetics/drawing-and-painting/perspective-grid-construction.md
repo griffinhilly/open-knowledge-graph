@@ -20,59 +20,86 @@ status: validated
 # Perspective Grid Construction
 
 ## Core Idea
-A perspective grid is a constructed framework showing how orthogonal lines recede to vanishing points, allowing you to place objects convincingly in space. Whether one-point or two-point, grids enforce consistent spatial logic and help you render architectural scenes, interior spaces, and receding forms accurately. Understanding grid construction makes perspective feel less mysterious and more mechanical.
+A perspective grid is a drawn floor of equal square tiles. The lines that go straight back run to the vanishing point. The cross lines get closer and closer toward the horizon, and a straight diagonal tells you exactly where they belong. With the grid you can find the right size for a thing at any place on the floor.
 
 ## How It's Best Learned
-Construct simple one-point and two-point grids on paper, then place geometric forms (boxes, cylinders) on the grids using the framework. Practice with architectural references to see how grids align with real spatial structures.
+1. Use centimeters. Draw a base line, and a horizon line 12 cm above it with a vanishing point in the middle.
+2. Mark every 3 cm on the base line and join the marks to the vanishing point.
+3. Mark a distance point on the horizon line, 6 cm to the left of the vanishing point. Join the far right mark of the base line to it.
+4. Through each crossing draw a level line. They should stand at 4, 6, 7.2 and 8 cm.
+5. Check with a second diagonal.
+6. Put two equal posts on the floor, one in front and one farther back.
+
+If you are stuck, draw only one row of tiles. Where the diagonal crosses the next line gives the first cross line.
 
 ## Common Misconceptions
-A perspective grid is not a straitjacket—objects need not snap to grid lines, but the grid provides a logical spatial armature. Grids become invisible in finished drawings; they're construction aids.
+- “Equal tiles need equal steps.” On the paper the steps shrink, for example 4, 2, 1.2, 0.8.
+- “Each step is half of the last.” That is close, but wrong, and the diagonal shows it.
+- “The middle of a tile is halfway on the paper.” It lies where the diagonals cross.
+- “Things must stand on the grid lines.” They may stand anywhere. The grid only gives the size.
 
 ## Questions
 
 ```yaml
-- question: "A student builds a one-point perspective grid with a correct horizon line and vanishing point, then spaces the horizontal depth lines at equal intervals between the converging orthogonals. The finished grid looks spatially wrong. What is the most likely problem?"
+- question: "The horizon is 12 cm above the base line. Cross lines stand at 4 and 6 cm. Where does the next one belong?"
   type: multiple-choice
   options:
-    - "The vanishing point is positioned too close to the center of the horizon line — it should be placed asymmetrically"
-    - "Equal spacing of horizontal lines ignores perspective foreshortening — depth intervals must compress as they recede, which requires a diagonal vanishing point to calculate correctly"
-    - "Horizontal lines in perspective should angle slightly toward the vanishing point rather than staying perfectly horizontal"
-    - "The baseline is too close to the bottom of the picture plane, making the receding space too shallow"
-  answer: 1
-  explanation: "In a correctly constructed perspective grid, the distance between horizontal depth lines must compress as they recede toward the vanishing point — objects farther back appear smaller and their intervals shrink. Simply spacing the horizontals equally produces a grid that feels flat and geometrically inconsistent. The diagonal vanishing point method enforces this foreshortening by using a diagonal line to mark where each compressed interval falls."
-
-- question: "What is the purpose of the 'diagonal vanishing point' in perspective grid construction?"
-  type: multiple-choice
-  options:
-    - "It determines the angle at which the picture plane intersects the ground plane, fixing the horizon line's height"
-    - "It provides the second vanishing point for two-point perspective setups when objects are oriented at 45 degrees"
-    - "It enforces consistent proportional compression of depth intervals as they recede, placing horizontal grid lines at mathematically correct foreshortened positions"
-    - "It marks the center of vision on the horizon line, ensuring the grid is symmetrically balanced"
+    - "At 8.0 cm"
+    - "At 7.0 cm"
+    - "At 7.2 cm"
+    - "At 9.0 cm"
   answer: 2
-  explanation: "The diagonal vanishing point is a construction tool, not a literal feature of the scene. You draw a diagonal from the nearest grid corner through the receding column lines; wherever the diagonal crosses each column line, you place a horizontal — and the proportional compression is automatically baked in. Without this, you'd have to calculate foreshortened intervals by hand for every depth level. The diagonal does the geometric work for you."
+  explanation: "The steps shrink from 4 to 2 to 1.2; the straight diagonal through the tiles gives the place, not a guess."
 
-- question: "Objects placed in a perspective grid scene should align precisely with grid lines to look spatially convincing."
+- question: "Which lines on a floor of square tiles run to the distance point?"
+  type: multiple-choice
+  options:
+    - "The side edges of the tiles"
+    - "The front edges of the tiles"
+    - "The upright posts on the tiles"
+    - "The diagonals of the tiles"
+  answer: 3
+  explanation: "The side edges run to the vanishing point; front edges and posts are parallel to the paper and stay as they are."
+
+- question: "Halfway up from the base line to the horizon, a tile is as wide as at the front."
   type: true-false
   answer: false
-  explanation: "The grid is a spatial armature, not a constraint that objects must snap to. You can place a figure, piece of furniture, or architectural element anywhere in the space — the grid simply provides a consistent reference for scale and spatial logic. The grid is construction scaffolding: once the spatial relationships are established, you draw over or erase it. Objects that happen to align with grid lines do so by choice, not necessity."
+  explanation: "It is half as wide; the width shrinks evenly up to the horizon."
 
-- question: "A correctly constructed perspective grid automatically handles the size reduction of objects as they are placed at increasing depth — closer objects appear larger, farther objects smaller, in the correct proportion."
+- question: "A straight line on the floor is straight in the perspective drawing."
   type: true-false
   answer: true
-  explanation: "This is the practical power of the grid. The converging lines encode consistent foreshortening throughout the scene, so anything placed using the grid framework appears at the correct relative scale for its depth position. A figure at the back of the scene, drawn to grid scale, will automatically be the right size relative to a figure at the front. Without the grid, this would require manual calculation for every element."
+  explanation: "That is why one diagonal can check a whole row of tiles."
 
-- question: "Why is constructing a perspective grid before drawing scene elements worth the setup time, particularly in architectural or interior scenes with multiple objects at varying depths?"
+- question: "A figure at the front is 6 cm tall and stands on the base line. The horizon is 12 cm up. An equal figure stands with its feet 4 cm up. How tall do you draw it, and why?"
   type: short-answer
-  answer: "A perspective grid establishes consistent spatial logic throughout the scene before any objects are drawn. All objects at the same depth automatically appear at the same scale; equally spaced elements recede at the correct rate; and the scale relationships between objects at different depths remain coherent. Drawing without a grid often produces scenes that look subtly 'off' — individual objects may be well-drawn but their spatial relationships are inconsistent in ways that trained eyes detect even without identifying the specific error."
-  explanation: "The grid's value compounds with scene complexity. For a single box, freehand perspective is manageable. For an interior with furniture, figures, windows, and architectural details at multiple depths, manually maintaining consistent scale becomes error-prone. The grid offloads that calculation structurally — you set it up once and it governs the entire space, letting you focus on observation and mark-making rather than geometric calculation."
+  answer: "4 cm: a third of the way to the horizon is gone, so two thirds of 6 are left."
+  explanation: "The front figure reaches halfway up to the horizon; the far one does the same, from 4 to 8."
 ```
 
 ## Explainer
 
-You know how vanishing points and horizon lines work from your study of one-point and two-point perspective. A perspective grid takes those principles and turns them into a reusable spatial scaffold — a pre-built framework of converging lines that lets you place objects at consistent scale and position anywhere in the scene without recalculating each time.
+Look at a tiled floor. The tiles are equal, but in a drawing they are not. Far tiles look smaller.
 
-To construct a basic **one-point perspective grid**, start with a horizon line and a single vanishing point. Draw a foreground baseline (the bottom edge of your scene). Divide this baseline into equal segments — these become the width units of your grid. Connect each segment mark to the vanishing point; these converging lines represent receding "columns" of space. Now the harder part: establishing consistent depth intervals. If you simply space horizontal lines evenly, the grid won't look right because equal spacing ignores perspective foreshortening. The classic method uses a **diagonal vanishing point**: pick a point on the horizon line to one side, then draw a diagonal from the nearest grid corner through each receding column line. Where the diagonal crosses each column line, draw a horizontal — these are your depth lines, and they compress naturally as they approach the vanishing point because the diagonal enforces consistent proportional shrinkage.
+Two points on the horizon line build the floor. The edges that go straight back run to the **vanishing point**. The diagonals run to the **distance point**. It tells how far your eye is from the paper, measured sideways from the vanishing point.
 
-A **two-point grid** works on the same principle but with two sets of converging lines, one to each vanishing point. The vertical lines remain truly vertical. You establish depth using the same diagonal method on each receding plane. Two-point grids are more complex to set up but more versatile — they let you draw buildings, furniture, vehicles, and any rectangular object seen at an angle with consistent spatial logic.
+**A worked example.** The horizon is 12 cm above the base line. The tiles are 3 cm wide in front. The distance point is 6 cm to the side.
 
-Once the grid is built, it becomes a powerful drawing tool. Need to place a door halfway along a wall? Count grid units. Need a row of windows at equal spacing? They follow the same converging lines, and the grid's foreshortening handles the size reduction automatically. Need to place a figure at a specific depth? The grid tells you how tall they should be relative to foreground figures, because the grid lines define consistent scale throughout the space. The grid is scaffolding, not the final product — you erase it (or draw over it) once the spatial logic is established. But for any scene involving architecture, interiors, or multiple objects at varying depths, building the grid first saves enormous time and prevents the spatial inconsistencies that make perspective drawings look "off" even when individual objects are drawn well.
+1. Mark every 3 cm on the base line.
+2. Join the marks to the vanishing point.
+3. Draw one diagonal to the distance point.
+4. Draw a level line through each crossing.
+
+The lines stand at 4, 6, 7.2 and 8 cm. So the steps are 4, 2, 1.2 and 0.8 cm. A second diagonal should pass through the corners. That is your check.
+
+Now try 3, 6 and 9 cm instead. Lay a ruler along the corners, and the diagonal bends. That floor is wrong.
+
+**Sizes.** Halfway up to the horizon, a tile is half as wide, and a thing is half as tall. A 6 cm figure in front is 4 cm tall with its feet 4 cm up.
+
+**The middle of a tile** is where its two diagonals cross. For a tile from 0 to 4 cm, it lies at 2.4 cm, not at 2.
+
+Do not guess by halving each step. Halves come close to the right places, but the diagonal shows that they are wrong.
+
+A two-point grid uses the same idea, with two sets of lines to two points. Its depth needs a measuring point of its own, so it takes more work.
+
+The grid is only a help. You can rub it out, and not every picture needs one.

@@ -1,0 +1,514 @@
+{
+ "topic": "adding-integers",
+ "learner": "self",
+ "understand": {
+  "move": "adding a positive number goes right, adding a negative number goes left",
+  "same": "same signs: both steps go one way, so the sizes add and the sign stays",
+  "other": "different signs: the steps partly cancel; the larger size gives the sign",
+  "zero": "a number and its opposite make zero, so −7 + 7 = 0",
+  "minus": "adding −5 is the same as taking 5 away"
+ },
+ "can": {
+  "small": {
+   "claim": "produce",
+   "does": "adds two integers up to 12"
+  },
+  "large": {
+   "claim": "produce",
+   "does": "adds two integers up to 40"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "adds several numbers in stories, finds the missing part, tests claims, finds slips"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows a sum in two ways and says why the rules hold"
+  }
+ },
+ "errors": {
+  "keeps-the-first-sign": {
+   "looks": "gives the sum the sign of the first number",
+   "suggests": "right only when the first size is larger",
+   "next": "which of the two steps is longer?"
+  },
+  "leaves-one-number-out": {
+   "looks": "leaves a number out",
+   "suggests": "may have lost the place in a long sum",
+   "next": "cross out each number once it is used"
+  },
+  "claims-too-much": {
+   "looks": "says always where it is only sometimes",
+   "suggests": "the example fits, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "leaves-out-the-start": {
+   "looks": "counts as if from zero",
+   "suggests": "the first number is a place of its own",
+   "next": "put a finger on the start before you step"
+  },
+  "goes-the-other-way": {
+   "looks": "steps in the wrong direction",
+   "suggests": "adding a negative number goes left",
+   "next": "say it as money: a debt more"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that is right, or that only carries an earlier mistake on",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-numbers",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "+"
+    ]
+   }
+  },
+  {
+   "id": "larger-numbers",
+   "can": "large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "+"
+    ],
+    "max": 40
+   }
+  },
+  {
+   "id": "sums-with-a-sense",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "add",
+    "items": [
+     {
+      "id": "i1",
+      "a": "3",
+      "no": {
+       "17": "adds-the-sizes",
+       "−3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "0",
+      "no": {
+       "88": "adds-the-sizes",
+       "−19": "leaves-one-number-out"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "−7",
+      "no": {
+       "−13": "adds-the-sizes",
+       "1": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "−5",
+      "no": {
+       "5": "loses-the-minus",
+       "11": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "5",
+      "no": {
+       "−5": "takes-the-wrong-sign",
+       "−7": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "5",
+      "no": {
+       "−13": "adds-the-sizes",
+       "−5": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "It is −3 degrees. It gets 8 degrees warmer, then 6 degrees colder.",
+      "a": "−1",
+      "no": {
+       "11": "adds-the-sizes",
+       "1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A game: you have −15 points and win 40.",
+      "a": "25",
+      "no": {
+       "55": "adds-the-sizes",
+       "−25": "keeps-the-first-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A diver at −12 meters goes down 5 meters more.",
+      "a": "−12 + (−5)",
+      "no": {
+       "−12 + 5": "goes-the-other-way",
+       "12 + (−5)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You owe 20 dollars to your sister and pay back 12.",
+      "a": "−20 + 12",
+      "no": {
+       "−20 + (−12)": "goes-the-other-way",
+       "20 + 12": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "−31 + 28",
+      "no": {
+       "−28 + 31": "keeps-the-first-sign",
+       "−31 + 31": "keeps-the-first-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "−2 + 9",
+      "no": {
+       "−9 + 2": "ignores-the-minus",
+       "−2 + (−9)": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "6 − 10",
+      "no": {
+       "10 − 6": "turns-the-subtraction-around",
+       "6 + 10": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "8 − 3",
+      "no": {
+       "3 − 8": "turns-the-subtraction-around",
+       "−8 + 3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Nia: −4 + (−6) = −2.",
+      "a": "She subtracted the sizes.",
+      "no": {
+       "She added the sizes.": "may-be-guessing",
+       "She went right both times.": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Raj: −9 + 4 = 5.",
+      "a": "The sign is wrong.",
+      "no": {
+       "The size is wrong.": "does-not-test-the-claim",
+       "Nothing is wrong.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: −8 + 5 + (−2)\nLine 2: = −8 + (−2) + 5\nLine 3: = −6 + 5\nLine 4: = −1",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Uma: the sum of a negative and a positive number is always negative.",
+      "a": "−2 + 7",
+      "no": {
+       "−7 + 2": "does-not-test-the-claim",
+       "−7 + (−2)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Vic: a sum is always greater than each of its two numbers.",
+      "a": "5 + (−1)",
+      "no": {
+       "5 + 1": "does-not-test-the-claim",
+       "1/2 + 1/2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two integers have the sum 0.",
+      "a": "They are opposites, or both are zero.",
+      "no": {
+       "Both of them must be zero.": "claims-too-much",
+       "One of them must be −1.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two integers have the sum −5.",
+      "a": "Both numbers are negative.",
+      "no": {
+       "Both numbers are positive.": "loses-the-minus",
+       "They are opposites.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "a is negative and b is positive.",
+      "a": "when b is farther from zero",
+      "no": {
+       "always, because b is positive": "claims-too-much",
+       "never, because a is negative": "claims-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An elevator starts at floor 3, goes down 5, up 2 and down 4. The building has a floor 0.",
+      "a": "at floor −4",
+      "no": {
+       "at floor 4": "loses-the-minus",
+       "at floor −7": "leaves-out-the-start"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A box holds four packs. They are off their weight by 3, −5, 4 and −2 grams.",
+      "a": "It is exactly right.",
+      "no": {
+       "It is 14 grams too heavy.": "adds-the-sizes",
+       "It is 7 grams too light.": "leaves-one-number-out"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Three numbers add up to −10. Two of them are −4 and 6.",
+      "a": "−12",
+      "no": {
+       "−8": "goes-the-other-way",
+       "−6": "leaves-one-number-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "All integers from −5 to 7 are added.",
+      "a": "13",
+      "no": {
+       "0": "leaves-one-number-out",
+       "43": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Six chips say −1 and nine chips say +1.",
+      "a": "3",
+      "no": {
+       "15": "adds-the-sizes",
+       "−3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "There are three chips with −1 on the table.",
+      "a": "put down five chips with +1",
+      "no": {
+       "put down two chips with +1": "leaves-out-the-start",
+       "take away one chip with −1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "−63 + (−37)",
+      "no": {
+       "−63 + 37": "subtracts-the-sizes",
+       "63 + (−137)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The numbers 1, 2, 3 and 4 each get a plus or a minus sign. Then they are added.",
+      "a": "5",
+      "no": {
+       "0": "does-not-test-the-claim",
+       "−10": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-to-show-it",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "−7 + 4",
+      "r": "3 gray ones: −3",
+      "w": "the 4 steps to the right undo 4 of the 7 steps to the left"
+     },
+     {
+      "s": "6 + (−9)",
+      "r": "3 gray ones: −3",
+      "w": "6 of the 9 steps to the left bring you back to zero"
+     },
+     {
+      "s": "−2 + 8",
+      "r": "6 white ones: 6",
+      "w": "the first 2 steps to the right bring you to zero"
+     },
+     {
+      "s": "−4 + (−5)",
+      "r": "9 gray ones: −9",
+      "w": "nothing: there is no pair, both ways go left"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, about 20 small things of two kinds, such as bits of white and gray paper",
+   "setup": "the sum for today: {s}; draw a number line from −10 to 10; the white bits count +1 each, the gray ones −1 each",
+   "ask": "say first whether the answer is above or below zero | do it on the line: start at the first number, then step | do it with the bits: lay down both numbers, take away pairs of one white and one gray, count the rest ({r}) | which part of the line work is the same as taking away a pair? ({w}) | change one sign so that the answer changes the most; try it | why do you add the sizes for equal signs and subtract them for different signs? answer with the bits, not with a rule",
+   "watch": [
+    {
+     "see": "with the bits you count all of them",
+     "means": "pairs were left on the table",
+     "next": "one white and one gray are worth zero: take both away"
+    },
+    {
+     "see": "the line starts with a step from zero to the wrong side",
+     "means": "the first number is a place, not a step",
+     "next": "put your finger on the first number, then move"
+    },
+    {
+     "see": "the reason is “because of the rule”",
+     "means": "the rule is a short form of what the bits show",
+     "next": "point at a pair that cancels"
+    }
+   ],
+   "safety": "small bits: keep them away from very young children"
+  }
+ ],
+ "left_out": {
+  "a missing addend with fresh numbers": "the solving games of one-step-equations; five items here",
+  "taking away a negative number": "topic subtracting-integers"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/adding-and-subtracting-integers/",
+  "https://par.nsf.gov/servlets/purl/10123108 (summary only)"
+ ],
+ "lines": {
+  "add.i1": "−7 + 3 + 7 = ?",
+  "add.i1.why": "−7 and 7 make zero. Only 3 is left.",
+  "add.i2": "−25 + 19 + 25 + (−19) = ?",
+  "add.i2.why": "Two pairs of opposites, and each pair makes zero.",
+  "add.i3": "−4 + (−6) + 3 = ?",
+  "add.i3.why": "−4 and −6 make −10. Then 3 to the right.",
+  "add.i4": "8 + ? = 3. Which number is missing?",
+  "add.i4.why": "From 8 to 3 you go 5 to the left.",
+  "add.i5": "−6 + ? = −1. Which number is missing?",
+  "add.i5.why": "From −6 to −1 you go 5 to the right.",
+  "add.i6": "? + (−9) = −4. Which number is missing?",
+  "add.i6.why": "From 5 you go 9 to the left and land at −4.",
+  "add.i7": "What is the temperature now?",
+  "add.i7.why": "−3 + 8 = 5, and 5 + (−6) = −1.",
+  "add.i8": "How many points do you have now?",
+  "add.i8.why": "15 of the 40 points bring you to zero. 25 are left.",
+  "add.i9": "Which sum fits?",
+  "add.i9.why": "Down is a step to the left: a negative number is added.",
+  "add.i10": "Which sum fits?",
+  "add.i10.why": "The debt is −20. Paying back brings you toward zero.",
+  "add.i11": "Which sum is negative?",
+  "add.i11.why": "The larger size, 31, belongs to the negative number.",
+  "add.i12": "Which sum is the greatest?",
+  "add.i12.why": "The sums are 7, −7 and −11.",
+  "add.i13": "Which one is equal to 6 + (−10)?",
+  "add.i13.why": "Adding −10 is the same as taking 10 away.",
+  "add.i14": "Which one is equal to −3 + 8?",
+  "add.i14.why": "You may change the order: 8 + (−3) = 8 − 3.",
+  "add.i15": "Which mistake fits?",
+  "add.i15.why": "6 − 4 = 2. But both steps go left, so the sizes add up: −10.",
+  "add.i16": "Which mistake fits?",
+  "add.i16.why": "9 − 4 = 5 is right, but the longer step goes left: −5.",
+  "add.i17": "Where is the first mistake?",
+  "add.i17.why": "−8 and −2 make −10. The sum is −5.",
+  "add.i18": "Which sum shows that she is wrong?",
+  "add.i18.why": "−2 + 7 = 5.",
+  "add.i19": "Which sum shows that he is wrong?",
+  "add.i19.why": "The sum is 4, less than 5.",
+  "add.i20": "What must be true?",
+  "add.i20.why": "−8 + 8 = 0 as well as 0 + 0 = 0.",
+  "add.i21": "Which one is possible?",
+  "add.i21.why": "For example −2 and −3.",
+  "add.i22": "When is a + b positive?",
+  "add.i22.why": "The longer step gives the sign: −2 + 7 = 5, −7 + 2 = −5.",
+  "add.i23": "Where does it stop?",
+  "add.i23.why": "3 + (−5) = −2, then 0, then −4.",
+  "add.i24": "How far is the whole box off?",
+  "add.i24.why": "3 + 4 = 7 and −5 + (−2) = −7.",
+  "add.i25": "Which is the third?",
+  "add.i25.why": "−4 + 6 = 2. From 2 to −10 you go 12 to the left.",
+  "add.i26": "What is the sum?",
+  "add.i26.why": "−5 to 5 make zero in pairs. 6 + 7 is left.",
+  "add.i27": "What are they worth together?",
+  "add.i27.why": "Six pairs make zero. Three chips with +1 are left.",
+  "add.i28": "How can you make 2 out of them?",
+  "add.i28.why": "Three of the five cancel the −3. Two are left.",
+  "add.i29": "Which sum gives −100?",
+  "add.i29.why": "Same signs: 63 + 37 = 100, and the minus stays.",
+  "add.i30": "Which sum cannot come out?",
+  "add.i30.why": "Turning one sign changes the sum by an even number. From 10 you reach only even sums."
+ }
+}

@@ -1,0 +1,943 @@
+{
+ "topic": "narrative-arc-simple",
+ "learner": "self",
+ "understand": {
+  "what": "the narrative arc is the shape of many stories: a beginning sets up who, where and what is wanted; a middle makes it harder; near the end comes the turn that decides it, and then we see what is different",
+  "question": "the beginning raises a question (will she get there?), and the ending answers it; not always with yes",
+  "middle": "the middle is more than more events: each trouble makes the answer less sure",
+  "terms": "school words: exposition (the set-up), rising action (it gets harder), climax or turning point (it is decided), resolution (what is different afterward)",
+  "order": "the parts can be told in another order; a story may open with the storm and explain later",
+  "notall": "many stories have this shape, not all; some stop open, some go in a circle"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "says what job a moment has in a given story"
+  },
+  "missing": {
+   "claim": "explain",
+   "does": "says which part a story outline lacks"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "draws the line of tension for a story, and moves the parts"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "plans and writes a very short story with a turn"
+  }
+ },
+ "errors": {
+  "early-for-setup": {
+   "looks": "takes a moment for the set-up because it is quiet, or misses that it only sets up",
+   "suggests": "may go by the mood",
+   "next": "do we already know what the person wants?"
+  },
+  "trouble-for-turn": {
+   "looks": "takes a new trouble for the turn",
+   "suggests": "both are exciting",
+   "next": "is the question answered now?"
+  },
+  "turn-for-trouble": {
+   "looks": "takes the turn for one more trouble",
+   "suggests": "may wait for something louder",
+   "next": "can it still go either way after this moment?"
+  },
+  "after-for-turn": {
+   "looks": "mixes up the turn and what comes after it",
+   "suggests": "both stand near the end",
+   "next": "is it being decided, or has it been decided?"
+  },
+  "sees-only-the-end": {
+   "looks": "says that the end is missing because it is sad or quiet",
+   "suggests": "may expect a happy ending",
+   "next": "do we learn how it came out?"
+  },
+  "misses-the-gap": {
+   "looks": "names a part that the outline has",
+   "suggests": "may have counted lines",
+   "next": "go through: what is wanted? what stands in the way? how does it come out?"
+  }
+ },
+ "jobs": [
+  "counterexample: stories that do not follow the arc, in the lesson and in card draw-the-line",
+  "find the error: game what-does-the-outline-lack",
+  "new use: card a-turn-in-a-hundred-words"
+ ],
+ "left_out": {
+  "what a story is, and events in a row": "the page on stories and narrative",
+  "who or what stands in the way": "the page on types of conflict",
+  "each part in depth": "the pages on set-up, rising action and turning point"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "part": "what job does this moment have in the story?",
+  "part.w1": "The kite is gone, and we learn what Noor wants.",
+  "part.b": "set-up: who, where, what is wanted",
+  "part.w2": "Now it is harder: the one way up is shut.",
+  "part.m": "middle: it gets harder",
+  "part.w3": "She has it: the question is answered.",
+  "part.t": "turn: here it is decided",
+  "part.w4": "It is all decided; we see what has remained.",
+  "part.e": "after the turn: what is different now",
+  "part.w5": "We learn who they are, where they are, and what is at stake.",
+  "part.w6": "Two new troubles make a good end less likely.",
+  "part.w7": "With the hammer it is decided who gets the house.",
+  "part.w8": "The sale lies behind them; this is life after it.",
+  "part.w9": "We learn what he knows and why it is hard.",
+  "part.w10": "Now silence hurts somebody, and the gift ties him even more.",
+  "part.w11": "He says the name: the question has its answer.",
+  "part.w12": "This is what came of it, the bad and the good.",
+  "part.w13": "Who, when, where and what they do: the ground is laid.",
+  "part.w14": "Two troubles at once: it is less sure than before.",
+  "part.w15": "They give it up: that is an answer too, and the answer is no.",
+  "part.w16": "The trip was given up long before; this shows what became of it.",
+  "part.w17": "We learn who he is and what he has lost.",
+  "part.w18": "He tries, and it goes wrong: the goal moves away.",
+  "part.w19": "With the name on the list he is in.",
+  "part.w20": "He has long been in the choir; this shows how it is now.",
+  "part.w21": "The riddle is set: here begins what we want to know.",
+  "part.w22": "The best trail fails, so the answer is farther off.",
+  "part.w23": "We see who it is.",
+  "part.w24": "The riddle is solved; something new has grown out of it.",
+  "part.w25": "The rule and the dog: from these two the trouble will come.",
+  "part.w26": "The secret can hardly be kept now.",
+  "part.w27": "It is settled where the dog will live: not with her.",
+  "part.w28": "We see how it goes on after the parting.",
+  "part.w29": "We learn who wants what, and by when.",
+  "part.w30": "A great mistake, and little time left.",
+  "part.w31": "The cart is over: it is done in time.",
+  "part.w32": "The building is long over; this is what is told of it.",
+  "part.w33": "We get to know Tam and what lies ahead.",
+  "part.w34": "No notes, and one more listener: harder on both counts.",
+  "part.w35": "He speaks. Until this moment it could have gone either way.",
+  "part.w36": "The speech has become a class joke: the time after.",
+  "lack": "what is the first thing that this story outline lacks: a wish, an obstacle or an outcome?",
+  "lack.w1": "Things happen, but Pelle wants nothing and lacks nothing.",
+  "lack.w": "a wish or a problem: nobody wants anything",
+  "lack.w2": "It is a morning at a market; nobody in it is after anything.",
+  "lack.w3": "They go and come back; we never learn what for.",
+  "lack.w4": "We learn much about her, but not a wish or a trouble.",
+  "lack.w5": "The king does what kings do; he lacks nothing.",
+  "lack.w6": "There is a row of dances, but nobody has a goal.",
+  "lack.w7": "It is a journey without anybody who wants to get anywhere.",
+  "lack.w8": "Time passes, and nothing is wanted or missing.",
+  "lack.w9": "The wish is there and the outcome too, but it goes all by itself.",
+  "lack.o": "an obstacle: nothing stands in the way",
+  "lack.w10": "The first look finds it: nothing stands in his way.",
+  "lack.w11": "All goes well from the first step to the last.",
+  "lack.w12": "She asks and gets a yes; there was nothing to get over.",
+  "lack.w13": "A need and an end, and no trouble in between.",
+  "lack.w14": "The brother wants it as well, so nothing keeps them apart.",
+  "lack.w15": "It sounds like danger, but none comes.",
+  "lack.w16": "Each step works at once.",
+  "lack.w17": "We leave him halfway: does he get there or not?",
+  "lack.e": "an outcome: we do not learn how it comes out",
+  "lack.w18": "The three suspects are there, but not the answer.",
+  "lack.w19": "The sun is going down, and we do not learn whether she makes it.",
+  "lack.w20": "Does he sing? Does it work? The outline stops before that.",
+  "lack.w21": "She looks at him, and we do not learn whether he says it.",
+  "lack.w22": "The paper could settle it, but nobody opens it before the outline ends.",
+  "lack.w23": "What does she see? That would be the outcome.",
+  "lack.w24": "The race has only just begun.",
+  "lack.w25": "We learn the colors of the cats, and nobody needs or wants anything.",
+  "lack.w26": "They look and go home. No wish and no trouble holds the day together.",
+  "lack.w27": "The first person she asks has just what she needs.",
+  "lack.w28": "There is a wish and an end. Nothing on the way slows them down.",
+  "lack.w29": "Is the ring in the nest? The outline ends before she looks.",
+  "lack.w30": "We see the trouble and the rolled-up sleeves, but no loaf."
+ },
+ "tasks": [
+  {
+   "id": "what-job-has-this-moment",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "b": "set-up: who, where, what is wanted",
+     "m": "middle: it gets harder",
+     "t": "turn: here it is decided",
+     "e": "after the turn: what is different now"
+    },
+    "items": [
+     {
+      "t": "Story question: Will Noor get her kite back?\nMoment: Noor’s kite has landed on the flat roof of the school, and she wants it back.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Story question: Will Noor get her kite back?\nMoment: The caretaker, who has the only key, has just left for the weekend.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Story question: Will Noor get her kite back?\nMoment: The caretaker turns back, unlocks the door, and hands her the kite.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Story question: Will Noor get her kite back?\nMoment: From now on Noor flies the kite in the big field, and she waves whenever the caretaker rides by.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Story question: Will the bakery be saved?\nMoment: The Riveras have baked in Elm Street for forty years, and now the owner wants to sell the house.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Story question: Will the bakery be saved?\nMoment: The bank says no, and a week later the big oven breaks down.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Story question: Will the bakery be saved?\nMoment: At the auction the neighbors bid together, and the hammer falls for them.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Story question: Will the bakery be saved?\nMoment: On the new sign stand forty names, and the bread has become a little smaller.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Story question: Will Jonas tell the truth?\nMoment: Jonas saw who scratched the car: it was his best friend. The next day the police ask at school.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Story question: Will Jonas tell the truth?\nMoment: Another boy is blamed, and the friend gives Jonas his best jacket.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Story question: Will Jonas tell the truth?\nMoment: Jonas puts the jacket on the principal’s desk and says the name.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Story question: Will Jonas tell the truth?\nMoment: For the rest of the year the seat beside Jonas stays empty; he sleeps well again.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Story question: Will the two sisters bring the mail to the island?\nMoment: It is March. Every year Aino and Silja carry the mail over the ice to the island.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Story question: Will the two sisters bring the mail to the island?\nMoment: The usual way is under water, and the fog comes down.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Story question: Will the two sisters bring the mail to the island?\nMoment: Aino looks at the dark ice, takes her sister by the sleeve, and they turn back.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Story question: Will the two sisters bring the mail to the island?\nMoment: The letters go over by boat in May. Nobody on the island is angry, and one of them has knitted two hats.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Story question: Will Rashid win back his place in the choir?\nMoment: Rashid’s voice has broken, and the choir that he loves has no part for him any more.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Story question: Will Rashid win back his place in the choir?\nMoment: He practices the low part in secret, and at the first try his voice jumps in the middle of the song.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Story question: Will Rashid win back his place in the choir?\nMoment: The conductor listens to the last note and writes his name on the list of the basses.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Story question: Will Rashid win back his place in the choir?\nMoment: At the summer concert he stands in the back row, where nobody can see him, and is content.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Story question: Who has been feeding the horse?\nMoment: Each morning there is fresh hay in front of old Bruna, and nobody on the farm has put it there.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Story question: Who has been feeding the horse?\nMoment: The tracks lead to the neighbor’s gate, but the neighbor has been in the hospital for a week.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Story question: Who has been feeding the horse?\nMoment: At five in the morning the barn door opens, and in comes the mail carrier with a bale of hay.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Story question: Who has been feeding the horse?\nMoment: Now two cups of coffee stand on the fence at five in the morning.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Story question: Can Mirela keep the dog?\nMoment: In Mirela’s building pets are forbidden, and under the stairs sits a dog with one white ear.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Story question: Can Mirela keep the dog?\nMoment: The dog begins to howl whenever Mirela is at school, and the manager lives next door.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Story question: Can Mirela keep the dog?\nMoment: “He has to go,” says the manager, and Mirela’s aunt in the country says, “Then he will come to me.”",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Story question: Can Mirela keep the dog?\nMoment: On the first Saturday of each month a dog with one white ear waits at a little station.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Story question: Will the bridge be finished in time?\nMoment: The two villages want one bridge before winter, and each has begun to build on its own bank.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Story question: Will the bridge be finished in time?\nMoment: In the middle the two halves miss each other by three feet, and the first frost comes.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Story question: Will the bridge be finished in time?\nMoment: They put in a bend, and on the last day of fall the first cart rolls across.",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Story question: Will the bridge be finished in time?\nMoment: Strangers ask why the bridge has a bend, and each village tells it in a different way.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Story question: Will Tam dare to speak in front of the class?\nMoment: Tam, who has not said a word in class since September, draws number one for the speeches.",
+      "g": "b",
+      "e": {
+       "m": "early-for-setup",
+       "t": "early-for-setup",
+       "e": "early-for-setup"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Story question: Will Tam dare to speak in front of the class?\nMoment: The night before, the notes fall into the bathtub, and a cousin from the big city will be visiting the class.",
+      "g": "m",
+      "e": {
+       "b": "early-for-setup",
+       "t": "trouble-for-turn",
+       "e": "after-for-turn"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Story question: Will Tam dare to speak in front of the class?\nMoment: Tam opens his mouth, and out comes, “My topic is silence.”",
+      "g": "t",
+      "e": {
+       "b": "early-for-setup",
+       "m": "turn-for-trouble",
+       "e": "after-for-turn"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Story question: Will Tam dare to speak in front of the class?\nMoment: Since then somebody says “My topic is silence” whenever the class is too loud, and Tam grins.",
+      "g": "e",
+      "e": {
+       "b": "early-for-setup",
+       "m": "after-for-turn",
+       "t": "after-for-turn"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-outline-lack",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lack",
+    "groups": {
+     "w": "a wish or a problem: nobody wants anything",
+     "o": "an obstacle: nothing stands in the way",
+     "e": "an outcome: we do not learn how it comes out"
+    },
+    "items": [
+     {
+      "t": "Pelle gets up. He eats an egg. He looks out of the window. In the evening he goes to bed.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The market opens at six. Fish is sold, then flowers. A dog walks by. At noon it closes.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Three friends take the train. They pass a lake, a town and a long tunnel. They arrive and take the train back.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ms. Quist is a teacher. She has a gray coat and a yellow bicycle. She likes tea. On Sunday it snows.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The king wakes, is dressed, is driven through the city, and waves. At night he takes off his crown.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "First the band plays a waltz, then a tango, then a polka. The hall is bright. Everyone goes home.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A leaf falls into the brook. It floats by the mill, under the bridge and into the sea.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dilip turns ten, then eleven, then twelve. Each year there is a cake with one candle more.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Lea wants to see the sea. She buys a ticket, gets on the train, and sees the sea.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Bogdan has lost his cap. He looks on the hook. There it is. He puts it on.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The crew looks for the treasure. The map is right, the wind is good. They dig, and there it is.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Samira wants to join the team. She asks. “Sure,” says the coach. On Saturday she plays.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The village needs a new well. They dig one. The water is clear. They drink.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Igor wants to make up with his brother. He calls him. “I was just about to call you,” says his brother. They laugh.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The knight must cross the forest at night. The moon shines, the path is wide, and in the morning he is through.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Paz needs an idea for the contest. She has one. She draws it. She wins.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Mio wants to get the giant pumpkin to the fair. Halfway there the cart loses a wheel. He looks at the clock on the tower.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Somebody steals the bell from the tower. The guard finds a glove. It fits three people in the village, and all three say no.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Fatou must bring the medicine over the pass before dark. The mule goes lame. The sun is already red.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The band has one song left to win the contest. The singer has lost her voice. The drummer walks to the microphone.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Anton has to tell his mother that he has failed. Twice he begins, and twice the phone rings. The third time she looks at him.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Both villages claim the same field. They argue for ten years. Then somebody finds an old deed in a wall, sealed.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The explorer wants to reach the lake that nobody has seen. Her boat leaks, her guide leaves. From the last hill she lifts the glass to her eye.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Sun-hi trains for a year to beat the record. She falls twice. On the day itself she stands at the start, and the gun goes off.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Mrs. Falk has three cats. One is black, one is gray, and one is striped. They sleep in the sun until evening.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The class goes to the museum. They see a ship, a mummy and a very old spoon. The bus brings them back at three.",
+      "g": "w",
+      "e": {
+       "o": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Greta needs eight chairs for the feast. Her neighbor has eight to spare. He carries them over, and everyone sits.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Two friends want to be on the tower before sunset. The door is open, the stairs are easy. They see the sun go down.",
+      "g": "o",
+      "e": {
+       "w": "misses-the-gap",
+       "e": "misses-the-gap"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Hanh has one hour to find the lost ring before the wedding. It is not in the car or in the garden. Then she sees the magpie’s nest.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The village bets that Ruben cannot bake a loaf as long as the table. The oven is too short, and the dough begins to sag. Ruben rolls up his sleeves.",
+      "g": "e",
+      "e": {
+       "w": "misses-the-gap",
+       "o": "misses-the-gap"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1 Ela finds a door behind the wallpaper. 2 It is locked. 3 The key in the attic breaks off in the lock. 4 One afternoon somebody knocks from the other side. 5 She takes a screwdriver and opens it: there stands the neighbor’s boy, with a screwdriver in his hand. 6 Since then the two apartments share one library.",
+      "t": "5"
+     },
+     {
+      "s": "1 Two brothers want to sell lemonade. 2 It rains for three days. 3 The lemons go bad. 4 They have one lemon left. 5 They cook one pot of hot lemonade, and the people under the bus shelter buy all of it. 6 In summer they sell umbrellas.",
+      "t": "5"
+     },
+     {
+      "s": "1 Ngozi wants to beat her grandmother at cards, just once. 2 She loses for a whole winter. 3 She learns a new trick, and her grandmother knows it. 4 One evening her grandmother plays the wrong card. 5 Ngozi sees it, and says, “Take it back.” 6 They play until midnight, and nobody writes down the points.",
+      "t": "5"
+     },
+     {
+      "s": "1 An old man wants to hear the nightingale once more. 2 He is hard of hearing. 3 He sits in the garden for nine nights. 4 On the tenth night his granddaughter sits beside him. 5 She lifts his hand and taps the song onto it. 6 On the eleventh night he taps it for her.",
+      "t": "5"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s}",
+   "ask": "draw a line from left to right; it climbs where it gets harder or less sure, and falls where it is decided | write the numbers on the line | write one question over the start that the story raises, and the answer over the end | where is the highest point? one view: strip {t}; yours may be the strip before it, if you can say why | now move the parts: begin with strip 4; what do you have to explain later, and what does the reader wonder at once? | draw the line of a story that you know; does it have another shape, a circle, a zigzag, an open end? then draw that",
+   "watch": [
+    {
+     "see": "the highest point is the first trouble",
+     "means": "the troubles that follow are not weighed yet",
+     "next": "after which strip can it no longer go either way?"
+    },
+    {
+     "see": "the line goes up to the last strip",
+     "means": "then nothing shows what is different",
+     "next": "what is the job of strip 6?"
+    },
+    {
+     "see": "the parts are moved, and the reader is lost",
+     "means": "something is told too late",
+     "next": "which one fact does the reader need at once?"
+    },
+    {
+     "see": "the story that you know does not fit the arc",
+     "means": "not all stories do",
+     "next": "describe its shape in your own words"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-turn-in-a-hundred-words",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody who wants to give back a borrowed book",
+      "o": "the owner has moved away",
+      "k": "there is a letter inside it"
+     },
+     {
+      "w": "a girl who wants to be alone for once",
+      "o": "it is the family feast",
+      "k": "under the table sits her uncle, who wants the same"
+     },
+     {
+      "w": "a crow that wants a shiny spoon",
+      "o": "the window is shut",
+      "k": "its own face in the glass"
+     },
+     {
+      "w": "a boy who wants to stay awake until midnight",
+      "o": "his eyes",
+      "k": "the clock has stopped"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "who and what is wanted: {w} | what stands in the way: {o} | something for the turn: {k}",
+   "ask": "write one sentence for each: the set-up, one more trouble, the turn, what is different afterward | make a story of it in about a hundred words | the turn has to come from something that the person does or notices | the end may be sad, funny or quiet; it only has to answer the question | cut: which sentence can go without anything being lost? | a partner says in one sentence what was wanted and how it came out; alone: write this sentence yourself",
+   "watch": [
+    {
+     "see": "the story is only the set-up",
+     "means": "a hundred words are few",
+     "next": "begin where the trouble is already there"
+    },
+    {
+     "see": "the turn comes by chance",
+     "means": "possible, but weaker",
+     "next": "what could the person have done to bring it about?"
+    },
+    {
+     "see": "the last sentence explains the lesson",
+     "means": "the end has already shown it",
+     "next": "stop one sentence earlier"
+    },
+    {
+     "see": "it turns out to be 150 words",
+     "means": "first drafts do",
+     "next": "cut the describing words first"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

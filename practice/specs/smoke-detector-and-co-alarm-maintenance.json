@@ -65,6 +65,11 @@
    "looks": "goes on before something is ready or checked",
    "suggests": "may be in a hurry to see the result",
    "next": "ask: what should be checked before the next step?"
+  },
+  "runs-when-nothing-sounds": {
+   "looks": "gets out where telling is enough",
+   "suggests": "your child is being careful, which is good. But no alarm is sounding, and there is time to tell someone",
+   "next": "ask: is it beeping now, or is there something to put right?"
   }
  },
  "lines": {
@@ -196,49 +201,49 @@
       "t": "the date on the back is twelve years ago",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "a cobweb hangs over the alarm",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "somebody pressed TEST, and it stayed silent",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "there is no alarm in the bedroom",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "the little battery door hangs open",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "the battery was taken out for a toy",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
       "t": "somebody painted over the alarm",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      },
      {
@@ -252,7 +257,7 @@
       "t": "a new alarm still lies in its box",
       "g": "tell",
       "e": {
-       "out": "runs-from-a-chirp"
+       "out": "runs-when-nothing-sounds"
       }
      }
     ]

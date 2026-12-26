@@ -33,6 +33,22 @@
   "sees-a-new-claim": {
    "means": "The sense did not change. You may be taking each new word for a new claim.",
    "next": "Ask whether that link was in the first version already."
+  },
+  "misses-the-joint": {
+   "means": "This sentence is right. You may have missed how its parts are joined.",
+   "next": "Look where the parts meet: is there a mark, a joining word or a dependent clause?"
+  },
+  "hears-the-old-sentence": {
+   "means": "You may still hear the old sentence.",
+   "next": "Look at the new version only. What joins or parts the two halves now?"
+  },
+  "makes-the-stop-itself": {
+   "means": "You saw no fault. You may have made the stop yourself while reading.",
+   "next": "Find where the second thought begins. Is there a mark before it?"
+  },
+  "trusts-another-linking-word": {
+   "means": "You took a word such as “instead” or “afterward” for a conjunction. It links two thoughts, but it does not join them.",
+   "next": "Look at the place just before that word. Does a comma alone, or nothing, stand there?"
   }
  },
  "tasks": {

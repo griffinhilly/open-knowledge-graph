@@ -1,0 +1,813 @@
+{
+ "topic": "values-and-decision-making",
+ "learner": "self",
+ "understand": {
+  "what": "a value is something that matters to you beyond this moment, such as honesty, fairness, loyalty, faith or freedom",
+  "use": "values do not decide by themselves; they tell you what to look at",
+  "clash": "two good values can pull in different ways; then you weigh, or look for a third way",
+  "differ": "people order values differently, and serious people of every belief do so; that alone makes nobody bad",
+  "floor": "some things are not a matter of taste: a promise or loyalty never means keeping silent about somebody being hurt",
+  "change": "values come from family, faith, friends and what you live through; some stay, some change",
+  "gap": "everybody acts against a value at times; that does not prove that it was false; nobody is to blame for what they did under threat"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "finds the value in a reason"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a value, a checkable fact and a feeling of the moment apart"
+  },
+  "clash": {
+   "claim": "transfer",
+   "does": "weighs two values that pull in different ways"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds a case that breaks a simple rule and mends the rule"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "goes-by-the-topic": {
+   "looks": "goes by the topic and not by the reason given",
+   "suggests": "the same act can come from different values",
+   "next": "read the reason once more: what would be lost if they did otherwise?"
+  },
+  "mixes-value-and-feeling": {
+   "looks": "mixes up a feeling of the moment and a value",
+   "suggests": "a strong feeling can seem important",
+   "next": "ask: will it still count next month?"
+  },
+  "mixes-fact-and-value": {
+   "looks": "takes something that can be checked for a value, or the other way round",
+   "suggests": "many sentences hold both",
+   "next": "ask: could we look it up or count it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-value-speaks",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "value",
+    "groups": {
+     "h": "honesty",
+     "l": "loyalty",
+     "f": "fairness",
+     "i": "independence"
+    },
+    "items": [
+     {
+      "t": "“She gave me too much change. I told her so.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“The report should say what we really measured.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I did not finish the book, and I will not act as if I had.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“He asked if I liked it. I will not make something up.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“The dent was me, not the wind.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I copied that sentence, so I name where it is from.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“My picture was edited. I write that under it.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I said I was ill, but I had only overslept. I will correct it.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I do not know the answer, and I say so.”",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“They all laugh at Farid. I stay beside him.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I have been with this small team since the start, and I stay.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“My aunt was there for me; now I am there for her.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“We lost nine games. They are still my team.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I promised Greta to come, and I will not drop her for a better party.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I do not talk badly about my brother when he is not here.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Others left when he got ill. I go every Friday.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“She once stood up for me. I will not forget that.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I play for my village, even if the big club asks me.”",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-topic",
+       "f": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Whoever cuts the cake chooses last.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Two had no turn yet. They go first.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“If I get extra time, others who need it should get it too.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“The same foul has to cost both teams the same.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“She did half of the work, so she gets half of the money.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“We draw lots, so nobody has an advantage.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“He was not there. We should hear him before we judge.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Everybody pays the same, no matter who their father is.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“The rule holds for my friends as well.”",
+      "g": "f",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "i": "goes-by-the-topic"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“I would like to try it my way, even if it takes longer.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I choose my own instrument, not the one that all play.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Thank you, but I want to find it out by myself.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I save up, so that I need not ask anybody.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“What I wear is my choice.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I read both sides and make up my own mind.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“Please do not finish my sentences. I can do it.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I join the club when I want to, not when they say.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "“I would like to go to school by bike, without being driven.”",
+      "g": "i",
+      "e": {
+       "h": "goes-by-the-topic",
+       "l": "goes-by-the-topic",
+       "f": "goes-by-the-topic"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "value-fact-or-mood",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "v": "says what matters",
+     "f": "can be checked",
+     "m": "a feeling of the moment"
+    },
+    "items": [
+     {
+      "t": "A promise should be kept.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Nobody should have to eat alone.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Learning matters more than winning.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "We owe something to the people before us.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Animals should not suffer for fun.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "A guest comes first.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "It is better to be cheated than to cheat.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Everybody deserves a second chance.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "One should not boast.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Beauty is worth some trouble.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Older people should be heard first.",
+      "g": "v",
+      "e": {
+       "f": "mixes-fact-and-value",
+       "m": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "The last bus leaves at 9:40.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "The club costs twelve dollars a month.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "Six of us have a key.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "It rained on every one of the last four trips.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "The form has to be in by Friday.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "Most of the class voted for the museum.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The museum opens at ten.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "Trains need less energy per person than cars.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He has borrowed three books and returned one.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "The hall holds eighty people.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "She told two people about it.",
+      "g": "f",
+      "e": {
+       "v": "mixes-fact-and-value"
+      }
+     },
+     {
+      "t": "I am so fed up with this today.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Right now I could hug the whole world.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "I do not feel like going out.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "My stomach is in knots because of tomorrow.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "At the moment everything annoys me.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "I am so in love with that jacket!",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "I am too tired to think about it.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "Just now I miss home badly.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "I am bursting with joy.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "This minute I would throw it all away.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     },
+     {
+      "t": "I got a fright, and I still feel shaky.",
+      "g": "m",
+      "e": {
+       "v": "mixes-value-and-feeling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-good-things-pull",
+   "can": "clash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Farid has seen his best friend copy in a test. The teacher asks him.",
+      "v": "honesty and loyalty",
+      "t": "he can say: “Please ask him yourself”, and tell his friend first that he will not lie"
+     },
+     {
+      "s": "Greta has promised to help at the club. Now her grandmother is ill and asks for her.",
+      "v": "keeping a promise and caring for family",
+      "t": "she calls the club today, says why, and offers another day"
+     },
+     {
+      "s": "The team can win only if the weakest player stays on the bench.",
+      "v": "success and fairness",
+      "t": "they agree beforehand how much each one plays, and keep to it"
+     },
+     {
+      "s": "Milo has saved for a bike of his own. His cousin asks him to lend the money for a class trip.",
+      "v": "independence and caring for family",
+      "t": "he lends a part, and they agree on a day when it comes back; or they ask the family together"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {s} | two values: {v}",
+   "ask": "write the best case for the first value, as somebody would who holds it | do the same for the second | what does each choice cost, and whom? | is there a third way that saves most of both? | one possibility: {t} | then say which one you would choose and what would change your mind | last: with which other case could you show that your rule does not always hold?",
+   "watch": [
+    {
+     "see": "you gave both sides a strong case",
+     "means": "then your choice is worth something",
+     "next": "let the losing side have the last word"
+    },
+    {
+     "see": "you found a third way at once",
+     "means": "good; sometimes it only hides the choice",
+     "next": "ask what happens if the third way is closed"
+    },
+    {
+     "see": "you think that there is always one right answer",
+     "means": "in some cases careful people choose differently",
+     "next": "one case is not weighed: somebody is being hurt. Then you tell, whatever you promised"
+    },
+    {
+     "see": "you and a partner end up on different sides",
+     "means": "that can happen with good reasons on both",
+     "next": "each repeats the other’s reason until the other says: “Yes, that is what I mean”"
+    },
+    {
+     "see": "you are keeping a promise about somebody being hurt, yourself or another",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented cases; you need not tell what you, your family or your faith believe"
+  },
+  {
+   "id": "a-rule-and-its-breaking-point",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Always say what you think.",
+      "c": "a stranger’s nose; a surprise party",
+      "m": "do not say false things; not everything true has to be said"
+     },
+     {
+      "r": "Always stand by your friends.",
+      "c": "a friend is hurting somebody",
+      "m": "stand by the person, not by everything that they do"
+     },
+     {
+      "r": "Never change your mind.",
+      "c": "you learn that the facts were wrong",
+      "m": "change it for a reason, not for applause"
+     },
+     {
+      "r": "Do what most people do.",
+      "c": "most people walk past somebody who lies on the ground",
+      "m": "look at what most do, and then ask why"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a rule: “{r}”",
+   "ask": "when is it a good rule? give one case | now find a case in which it goes wrong | some cases: {c} | which value is stronger there? | mend the rule in one sentence, so that it fits both cases | one way: {m} | last: attack your mended rule; does it hold?",
+   "watch": [
+    {
+     "see": "your mended rule is still short",
+     "means": "a rule that nobody can remember helps nobody",
+     "next": "test it on a third case"
+    },
+    {
+     "see": "you threw the rule away because of one case",
+     "means": "one exception shows a limit; it does not make all of it wrong",
+     "next": "write down where it still holds"
+    },
+    {
+     "see": "you wrote ten exceptions",
+     "means": "then perhaps the rule rests on another value",
+     "next": "ask what the rule was meant to protect"
+    },
+    {
+     "see": "you acted against your own rule once and feel bad",
+     "means": "everybody has; that does not make you false",
+     "next": "think of one thing that you could put right, if you want to"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a list of twenty values to rank": "left out: it asks for private beliefs",
+  "pull by others": "peer-pressure-and-decision-making has it"
+ },
+ "sources": [
+  "plain reasoning; no health claims",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/"
+ ],
+ "lines": {
+  "value": "an invented person gives a reason. which value speaks in it?",
+  "value.h": "the reason is about what is true",
+  "value.l": "the reason is about standing by somebody",
+  "value.f": "the reason is about equal chances or a just share",
+  "value.i": "the reason is about deciding for oneself",
+  "value.w1": "the reason is about equal chances or a just share | for friends too: that is fairness, even where loyalty pulls the other way",
+  "kind": "a sentence that somebody uses while deciding. what kind of sentence is it?",
+  "kind.v": "it says what should count; no measuring can settle it, but one can give reasons",
+  "kind.f": "one can look it up, count it or try it; it may also turn out false",
+  "kind.m": "it says how somebody feels right now; it is worth knowing, and it may pass",
+  "kind.w1": "one can look it up, count it or try it; it may also turn out false | that they voted so can be counted; whether they are right is another question",
+  "kind.w3": "one can look it up, count it or try it; it may also turn out false | usually; it can be measured"
+ }
+}

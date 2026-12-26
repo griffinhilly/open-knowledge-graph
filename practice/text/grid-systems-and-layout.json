@@ -1,0 +1,152 @@
+{
+ "title": "Grids and layout",
+ "intro": "You are learning the parts of a layout grid, how to work out column widths, and how to choose a grid.",
+ "errors": {
+  "forgets-the-gutters": {
+   "means": "Gutters are empty, so they are easy to overlook.",
+   "next": "Draw the page as a strip and write a number in every piece."
+  },
+  "counts-one-gutter-too-many": {
+   "means": "You may be counting columns where you need the gaps between them.",
+   "next": "Hold up three fingers and count the gaps."
+  },
+  "forgets-the-margins": {
+   "means": "The sum may have started at the first column.",
+   "next": "Begin at the edge of the paper."
+  },
+  "span-without-gaps": {
+   "means": "A wide picture covers the gutter too.",
+   "next": "Lay a strip over two columns and see what it covers."
+  },
+  "grid-as-cage": {
+   "means": "The lines can look strict.",
+   "next": "Ask how many columns one picture may take."
+  },
+  "wrong-kind-for-the-job": {
+   "means": "You may have chosen a grid by its looks.",
+   "next": "Ask how many pieces there are, and whether one reads them in a row."
+  }
+ },
+ "tasks": {
+  "do-the-columns-fit": {
+   "title": "Do the columns fit?",
+   "about": "This checks that you can work out widths and choose a grid for a job."
+  },
+  "margin-gutter-column": {
+   "title": "Margin, gutter or column?",
+   "about": "This checks that you can name the parts of a grid."
+  },
+  "fold-a-grid": {
+   "title": "Fold a grid",
+   "materials": "pencil and paper",
+   "setup": "Content: {c}.",
+   "say": "Write each piece on a slip, with empty boxes for pictures. Fold a sheet into four columns and three rows. Unfold it: the creases are your grid. Lay the slips along them; a large piece may take two or more fields. Sketch it.\nDo it again on a sheet with two columns. Which version makes one fact easier to find? Let somebody try with a watch, or try it yourself tomorrow. Last, write the order of the pieces on a narrow phone.",
+   "watch": [
+    {
+     "see": "If every piece takes one field:",
+     "means": "You may be treating the grid as a set of boxes.",
+     "next": "Let the main piece take four fields."
+    },
+    {
+     "see": "If the edges do not meet:",
+     "means": "You laid the slips by eye.",
+     "next": "Push at least one side of each slip to a crease."
+    },
+    {
+     "see": "If text runs across the crease between two columns:",
+     "means": "A crease is a line and has no width.",
+     "next": "Mark a finger’s width beside each one as a gutter."
+    }
+   ]
+  },
+  "find-the-hidden-lines": {
+   "title": "Find the hidden lines",
+   "materials": "a printed page, thin paper, ruler and pencil",
+   "setup": "Page: {x}.",
+   "say": "Lay a ruler along the left edge of a text and see what else begins there. Draw all such upright lines on thin paper, then the level ones. Measure margins, columns and gutters. Does your sum give the width of the page?\nWhich thing leaves the grid, and is it meant to? Describe the grid to someone on the phone in one sentence, so they can draw it: how many columns, how wide, what spans.",
+   "watch": [
+    {
+     "see": "If you find more lines than columns:",
+     "means": "Things that span or are set in have edges too.",
+     "next": "Keep the lines that occur three times or more."
+    },
+    {
+     "see": "If your sum is too short:",
+     "means": "A gutter or a margin was left out.",
+     "next": "Write the numbers in a row from edge to edge."
+    },
+    {
+     "see": "If you can find no grid:",
+     "means": "Some pages have none, or a loose one.",
+     "next": "Say how you know: which edges do not meet?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "col.i1": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i1.why": "100 − 10 (margins) − 6 (gutters) = 84; divided by 3: 28.",
+  "col.i2": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i2.why": "120 − 12 (margins) − 12 (gutters) = 96; divided by 4: 24.",
+  "col.i3": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i3.why": "90 − 14 (margins) − 6 (gutters) = 70; divided by 2: 35.",
+  "col.i4": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i4.why": "200 − 26 (margins) − 12 (gutters) = 162; divided by 3: 54.",
+  "col.i5": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i5.why": "84 − 12 (margins) − 12 (gutters) = 60; divided by 4: 15.",
+  "col.i6": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i6.why": "164 − 20 (margins) − 24 (gutters) = 120; divided by 4: 30.",
+  "col.i7": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i7.why": "76 − 10 (margins) − 6 (gutters) = 60; divided by 3: 20.",
+  "col.i8": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i8.why": "2 × 20 = 40, and the photo also covers 1 gutter: + 4.",
+  "col.i9": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i9.why": "3 × 15 = 45, and the photo also covers 2 gutters: + 10.",
+  "col.i10": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i10.why": "4 × 12 = 48, and the photo also covers 3 gutters: + 6.",
+  "col.i11": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i11.why": "2 × 30 = 60, and the photo also covers 1 gutter: + 6.",
+  "col.i12": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i12.why": "3 × 18 = 54, and the photo also covers 2 gutters: + 6.",
+  "col.i13": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i13.why": "5 × 10 = 50, and the photo also covers 4 gutters: + 16.",
+  "col.i14": "Why do many designers like the number 12? Tap one. Then tap the check mark.",
+  "col.i14.why": "The same page can hold halves, thirds and quarters without a new grid.",
+  "col.i15": "Which grid fits best? Tap one. Then tap the check mark.",
+  "col.i15.why": "It is read in one go from start to end; nothing stands beside it.",
+  "col.i16": "Which grid fits best? Tap one. Then tap the check mark.",
+  "col.i16.why": "With modules, a large photo can take four fields and a caption one, and all edges still meet.",
+  "col.i17": "Which grid fits best? Tap one. Then tap the check mark.",
+  "col.i17.why": "Three parallel texts stay together, and each reader follows one column.",
+  "col.i18": "Will readers notice the one? Tap one. Then tap the check mark.",
+  "col.i18.why": "An exception needs a rule around it.",
+  "col.i19": "What will readers do? Tap one. Then tap the check mark.",
+  "col.i19.why": "Nothing stops the eye at the end of the line.",
+  "col.i20": "What must be mended? Tap one. Then tap the check mark.",
+  "col.i20.why": "Under one another they are read from top to bottom, so the order must be right there too; and for listeners.",
+  "col.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "col.i21.why": "The grid fixes the edges, not the number of columns each thing takes.",
+  "col.i22": "What has Sam left out? Tap one. Then tap the check mark.",
+  "col.i22.why": "With 25 each, the columns touch one another and the edges of the paper.",
+  "col.i23": "How many gutters are there? Tap one. Then tap the check mark.",
+  "col.i23.why": "Gutters lie between columns: one fewer. The outer strips are margins.",
+  "col.i24": "What does the history say? Tap one. Then tap the check mark.",
+  "col.i24.why": "Handwritten and early printed books were laid out by plan; after World War II, designers there made the flexible grid well known.",
+  "part": "Which part of the grid is it? Tap one. Then tap the check mark.",
+  "part.m": "It lies between the content and the edge of the page.",
+  "part.g": "It is the empty strip between two neighbors inside the page.",
+  "part.c": "It is a field from top to bottom that holds content.",
+  "col.i25": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i25.why": "130 − 16 (margins) − 12 (gutters) = 102; divided by 3: 34.",
+  "col.i26": "How wide is each column? Tap one. Then tap the check mark.",
+  "col.i26.why": "110 − 18 (margins) − 12 (gutters) = 80; divided by 4: 20.",
+  "col.i27": "How wide is the photo? Tap one. Then tap the check mark.",
+  "col.i27.why": "3 × 25 = 75, and the photo also covers 2 gutters: + 6.",
+  "col.i28": "How many columns does it have? Tap one. Then tap the check mark.",
+  "col.i28.why": "Gutters lie between columns, so there is one column more than gutters.",
+  "col.i29": "Does this break the grid? Tap one. Then tap the check mark.",
+  "col.i29.why": "A part may span several columns, as long as its edges lie on the lines.",
+  "col.i30": "Which grid fits best? Tap one. Then tap the check mark.",
+  "col.i30.why": "Many pieces of the same kind can be compared when they meet in both directions."
+ }
+}

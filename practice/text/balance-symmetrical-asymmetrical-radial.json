@@ -1,0 +1,127 @@
+{
+ "title": "Three plans of balance",
+ "intro": "You are learning to tell three plans of balance apart: symmetrical, radial and asymmetrical. Two tests help you, folding and turning.",
+ "errors": {
+  "misses-one-square": {
+   "means": "You may be judging the whole pattern at a glance, without checking each pair.",
+   "next": "Compare row by row, from both ends toward the middle."
+  },
+  "stops-after-the-fold": {
+   "means": "You found the fold and left out the turn. A pattern can pass both tests.",
+   "next": "Give it a quarter turn as well. Does it still look the same?"
+  },
+  "sees-no-order": {
+   "means": "One of the tests works here. You may have compared the wrong places.",
+   "next": "Read the first row from both ends."
+  },
+  "round-means-radial": {
+   "means": "A round outline or a clear middle may have led you.",
+   "next": "Ask: do like parts stand all the way around the middle?"
+  },
+  "takes-equal-amount-for-mirror": {
+   "means": "Two full sides are not yet a mirror. You may be counting instead of comparing places.",
+   "next": "Fold it in your mind. What lands on what?"
+  }
+ },
+ "tasks": {
+  "fold-or-turn": {
+   "title": "Fold or turn?",
+   "about": "This checks that you can test a pattern by folding it and by turning it."
+  },
+  "three-plans-around-the-world": {
+   "title": "Three plans, many places",
+   "about": "This checks that you can name the plan of a thing from its description."
+  },
+  "two-tests-for-real-things": {
+   "title": "Test real things",
+   "materials": "pencil, two sheets of thin paper, three small things",
+   "setup": "Your three things: {a}.",
+   "say": "Trace each thing, or draw it as large as your hand. Fold the drawing down its middle and hold it to the light. Do the lines meet? Put your pencil point on the middle and give the paper a quarter turn. Does it look the same? Write “folds”, “turns”, “both” or “neither”. Then compare: {b}. Without sight, feel both edges at once, top to bottom, then turn the thing. Last, find a thing that fails both tests and still looks steady to you. Say what is on each side.",
+   "watch": [
+    {
+     "see": "If the lines nearly meet:",
+     "means": "Most grown things are a little uneven.",
+     "next": "Write “nearly” and say where it differs."
+    },
+    {
+     "see": "If you called something radial because its outline is round:",
+     "means": "The parts inside count too.",
+     "next": "Check a round plate with a picture on one side."
+    },
+    {
+     "see": "If something passes both tests:",
+     "means": "That is right for many wheels, flowers and the plus sign.",
+     "next": "Name the middle. If like parts stand all around it, call it radial."
+    }
+   ]
+  },
+  "break-the-wrong-rule": {
+   "title": "Break a wrong rule",
+   "materials": "paper and pencil",
+   "setup": "Somebody says: “{q}”",
+   "say": "A counterexample is one case that breaks a rule. Think of a picture that breaks this one. An idea, if you need it: {h}. Draw it in two minutes with simple shapes, or describe it in three sentences. Show it or read it to a partner. Alone, put it away for an hour, then look as if it were new. Write under it: “This rule fails, because …” Now mend the rule. Change or add one word so that it becomes true.",
+   "watch": [
+    {
+     "see": "If your picture fits the rule instead of breaking it:",
+     "means": "Your case agrees with the speaker.",
+     "next": "Put “always” into the rule and look for a case where it is false."
+    },
+    {
+     "see": "If somebody says that your picture is not balanced:",
+     "means": "Balance is a judgment, and people differ.",
+     "next": "Ask two more people you know, or move one part and ask again."
+    },
+    {
+     "see": "If your mended rule starts with “sometimes”:",
+     "means": "It is true, but it says little.",
+     "next": "Name the case: “If …, then …”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grid": "Test the pattern of squares. Fold it down the middle; give it a quarter turn. What do you find?",
+  "grid.m": "Every row reads the same from both ends, so the halves meet. After a quarter turn the picture is another one.",
+  "grid.r": "After a quarter turn each dark square lands on a dark one.",
+  "grid.n": "At least one row differs when you read it from the other end, and the turn fails as well.",
+  "grid.w14": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w15": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w16": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w17": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w18": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w19": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w20": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w21": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w22": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w23": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w24": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It folds too, but all parts share one middle.",
+  "grid.w25": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w26": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w27": "A quarter turn brings the dark squares onto dark ones again, and so does every further one. It does not fold: the parts all lean the same way round.",
+  "grid.w28": "The fourth row breaks the mirror: read from the left it is L L L D L, from the right L D L L L. The turn fails as well.",
+  "grid.w29": "The fourth row breaks the mirror: read from the left it is D D L L D, from the right D L L D D. The turn fails as well.",
+  "grid.w30": "The fourth row breaks the mirror: read from the left it is L D L L L, from the right L L L D L. The turn fails as well.",
+  "grid.w31": "The third row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w32": "The fourth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w33": "The third row breaks the mirror: read from the left it is D D D L D, from the right D L D D D. The turn fails as well.",
+  "grid.w34": "The second row breaks the mirror: read from the left it is D L L L L, from the right L L L L D. The turn fails as well.",
+  "grid.w35": "The fourth row breaks the mirror: read from the left it is D L L L L, from the right L L L L D. The turn fails as well.",
+  "grid.w36": "The fifth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w37": "The fifth row breaks the mirror: read from the left it is D L D D D, from the right D D D L D. The turn fails as well.",
+  "grid.w38": "The fifth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
+  "grid.w39": "The first row breaks the mirror: read from the left it is L D D D D, from the right D D D D L. The turn fails as well.",
+  "grid.w40": "The fifth row breaks the mirror: read from the left it is L D L D D, from the right D D L D L. The turn fails as well.",
+  "thing": "Go only by the description. If like parts stand all the way around one middle, call it radial, even if it folds too. Which plan is it?",
+  "thing.m": "One line divides it, and each part has its twin at the same distance on the other side.",
+  "thing.r": "Like parts stand all the way around one middle.",
+  "thing.a": "The sides hold different things, and nothing is repeated around a middle.",
+  "thing.w12": "The body is the line; each wing has its twin. Nothing repeats around a middle.",
+  "thing.w18": "One fold gives two equal halves and nothing more.",
+  "thing.w21": "The frame is round, but the birds are two halves, not a ring.",
+  "thing.w24": "The groups differ in size and stand at uneven places. No line gives equal halves.",
+  "thing.w25": "The plate is round, the plan is not: the carp are on one side only.",
+  "thing.w26": "Both ends hold something, but nothing has a twin.",
+  "thing.w28": "Two against one: no twin on the other side.",
+  "thing.w33": "The marks stand evenly around the middle. The hands were left out on purpose."
+ }
+}

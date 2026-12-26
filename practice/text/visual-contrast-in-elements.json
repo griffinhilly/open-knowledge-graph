@@ -1,0 +1,177 @@
+{
+ "title": "In what ways do they differ?",
+ "intro": "You are learning to take a contrast apart. You name each way in which two things differ.",
+ "errors": {
+  "misses-one-difference": {
+   "means": "There is one more difference. You may have stopped after the first.",
+   "next": "Go through the list: size, tone, surface, shape, direction."
+  },
+  "names-something-equal": {
+   "means": "This is the same in both. A general feeling of difference may have led you.",
+   "next": "Read the same word in both lines and cross it out."
+  },
+  "takes-hue-for-tone": {
+   "means": "A different color is not always a different tone.",
+   "next": "Compare the numbers for lightness."
+  },
+  "forgets-the-form": {
+   "means": "Size, shape and direction need no color.",
+   "next": "Ask: would you still see an outline?"
+  },
+  "overlooks-the-tone": {
+   "means": "The lightness numbers matter here. You may have read the color names only.",
+   "next": "Find the gap between the numbers. A larger gap shows more clearly in gray."
+  },
+  "counts-on-the-form": {
+   "means": "No difference of form is left to see here. The shapes are alike, or their edges vanish too.",
+   "next": "Ask: can you still see an edge, and do the forms differ?"
+  }
+ },
+ "tasks": {
+  "take-the-contrast-apart": {
+   "title": "Take the contrast apart",
+   "about": "This checks that you can name every way in which two shapes differ."
+  },
+  "what-is-left-in-gray": {
+   "title": "What is left in gray?",
+   "about": "This checks that you can predict which contrast is left without color."
+  },
+  "exactly-these-differences": {
+   "title": "Exactly these differences",
+   "materials": "paper, pencil",
+   "setup": "Draw three pairs of shapes.",
+   "say": "Pair one differs in {a}. Pair two differs in {b}. Pair three differs in {c}. Everything else must be equal. Words for the list: size, shape, tone, surface, direction. Label each pair on the back. Show the fronts to a partner and ask which ways they see. Alone, cover the labels, wait an hour and name the differences from the drawings only. Where the answer and the label disagree, find out why.",
+   "watch": [
+    {
+     "see": "If an extra difference slipped in:",
+     "means": "The hand changes things without asking.",
+     "next": "Trace the first shape for the second."
+    },
+    {
+     "see": "If a difference is too slight to see:",
+     "means": "It is there on paper but does not work.",
+     "next": "Make the step larger."
+    },
+    {
+     "see": "If your partner calls surface tone:",
+     "means": "A dense texture also looks darker.",
+     "next": "Say both and see whether they can be kept apart."
+    }
+   ]
+  },
+  "a-notice-without-color": {
+   "title": "A notice without color",
+   "materials": "paper, two colored pens, a plain pencil",
+   "setup": "Sketch {n}.",
+   "say": "Copy it in pencil only, so that the colors are gone. What can no longer be told apart? Repair it so that both versions work, for example with {f}. Keep the colors too. Ask a partner to read the gray one aloud. Alone, read it yourself an hour later. A second test: stand three paces away. Say which difference helped most.",
+   "watch": [
+    {
+     "see": "If you told the two apart by memory:",
+     "means": "You know the design too well.",
+     "next": "Ask somebody who has not seen the color sheet."
+    },
+    {
+     "see": "If the repair adds clutter:",
+     "means": "A new difference has a price.",
+     "next": "Try one clear step between light and dark."
+    },
+    {
+     "see": "If the colors now look odd together:",
+     "means": "That may matter for the color version.",
+     "next": "Judge both and say what you gave up."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "apart.i1": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i1.why": "Different: smooth and rough. All else is the same.",
+  "apart.i2": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i2.why": "Different: smooth and rough; upright and slanted. All else is the same.",
+  "apart.i3": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i3.why": "Different: pale and dark; oval and triangle. All else is the same.",
+  "apart.i4": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i4.why": "Different: dark and pale; smooth and rough; slanted and upright. All else is the same.",
+  "apart.i5": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i5.why": "Different: small and large. All else is the same.",
+  "apart.i6": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i6.why": "Different: rough and smooth; triangle and oval. All else is the same.",
+  "apart.i7": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i7.why": "Different: small and large; bar and leaf. All else is the same.",
+  "apart.i8": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i8.why": "Different: dark and pale; rough and smooth; oval and bar. All else is the same.",
+  "apart.i9": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i9.why": "Different: dark and pale. All else is the same.",
+  "apart.i10": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i10.why": "Different: dark and pale; smooth and rough. All else is the same.",
+  "apart.i11": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i11.why": "Different: smooth and rough; upright and slanted. All else is the same.",
+  "apart.i12": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i12.why": "Different: large and small; pale and dark; smooth and rough. All else is the same.",
+  "apart.i13": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i13.why": "Different: slanted and upright. All else is the same.",
+  "apart.i14": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i14.why": "Different: bar and triangle; upright and slanted. All else is the same.",
+  "apart.i15": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i15.why": "Different: dark and pale; slanted and upright. All else is the same.",
+  "apart.i16": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i16.why": "Different: small and large; bar and oval; slanted and upright. All else is the same.",
+  "apart.i17": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i17.why": "Different: bar and triangle. All else is the same.",
+  "apart.i18": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i18.why": "Different: triangle and oval; upright and slanted. All else is the same.",
+  "apart.i19": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i19.why": "Different: dark and pale; bar and triangle. All else is the same.",
+  "apart.i20": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i20.why": "Different: large and small; dark and pale; oval and leaf. All else is the same.",
+  "apart.i21": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i21.why": "Different: pale and dark. All else is the same.",
+  "apart.i22": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i22.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i23": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i23.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i24": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i24.why": "Different: rough and smooth; bar and triangle; slanted and upright. All else is the same.",
+  "apart.i25": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i25.why": "Different: oval and triangle. All else is the same.",
+  "apart.i26": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i26.why": "Different: smooth and rough; oval and triangle. All else is the same.",
+  "apart.i27": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i27.why": "Different: small and large; smooth and rough. All else is the same.",
+  "apart.i28": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i28.why": "Different: large and small; oval and triangle; upright and slanted. All else is the same.",
+  "apart.i29": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i29.why": "Different: small and large. All else is the same.",
+  "apart.i30": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i30.why": "Different: large and small; dark and pale. All else is the same.",
+  "apart.i31": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i31.why": "Different: small and large; dark and pale. All else is the same.",
+  "apart.i32": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i32.why": "Different: small and large; bar and oval; upright and slanted. All else is the same.",
+  "apart.i33": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i33.why": "Different: smooth and rough. All else is the same.",
+  "apart.i34": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i34.why": "Different: dark and pale; upright and slanted. All else is the same.",
+  "apart.i35": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i35.why": "Different: dark and pale; upright and slanted. All else is the same.",
+  "apart.i36": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i36.why": "Different: small and large; pale and dark; rough and smooth. All else is the same.",
+  "apart.i37": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i37.why": "Different: smooth and rough. All else is the same.",
+  "apart.i38": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i38.why": "Different: small and large; slanted and upright. All else is the same.",
+  "apart.i39": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i39.why": "Different: small and large; rough and smooth. All else is the same.",
+  "apart.i40": "In which ways do the two shapes differ? Name all, and nothing more.",
+  "apart.i40.why": "Different: large and small; pale and dark; smooth and rough. All else is the same.",
+  "gray": "The numbers tell how light a color is: 0 is black, 10 is white. A photo is printed in grays only. What about the contrast between the two things or kinds? A start like “On white” only names the ground.",
+  "gray.n": "The two differ only in color, and color is gone. Their lightness is equal or almost equal.",
+  "gray.t": "The numbers are far apart, so one becomes light gray and the other dark.",
+  "gray.f": "The lightness is equal, but size, shape, surface or direction does not need color.",
+  "gray.w2": "The letters have shapes, but without a step in lightness no edge is left to show them.",
+  "gray.w13": "Both are blue, so the contrast was one of lightness from the start.",
+  "gray.w16": "The hue is the same; the lightness is not.",
+  "gray.w21": "One hue, two degrees of lightness: gray keeps that.",
+  "gray.w26": "Both turn into the same gray, but on white you still see triangle and circle."
+ }
+}

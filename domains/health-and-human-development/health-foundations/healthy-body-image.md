@@ -26,52 +26,75 @@ status: validated
 
 ## Core Idea
 
-Body image is how you see, think about, and feel about your own body. A healthy body image means appreciating what your body can do, accepting that healthy bodies come in many shapes and sizes, and understanding that the images you see in media are often unrealistic or manipulated. During puberty, when your body is changing rapidly and unpredictably, body image becomes especially important. Negative body image -- constantly comparing yourself unfavorably to others or to media ideals -- can lead to low self-esteem, unhealthy dieting, eating disorders, and depression. Developing a healthy body image is not about ignoring your appearance but about building a realistic, appreciative relationship with your own body.
+Body image means how you see your body and how you feel about it. Pictures are chosen, posed and edited, and many are there to sell; they are no measure for you. Bodies differ, and in these years they change at different speeds. No body needs a certain look or ability to deserve respect. If thoughts about your body or food take up much of the day, tell a grown-up you trust.
 
 ## How It's Best Learned
 
-Use media literacy activities: show students before-and-after photo editing examples to demonstrate how media images are manipulated. Discuss how different cultures and historical periods have had very different body "ideals," showing that these standards are social constructions, not biological facts. Focus on what bodies can do (run, play, create, hug) rather than what they look like. Have students identify three things they appreciate about what their body allows them to do. Address boys' body image too -- the topic is not exclusive to girls.
+Work alone or with any partner. About your own body you need say or write nothing.
+
+1. Take an invented picture from an ad.
+2. Ask who made it, how, and what for.
+3. Write what is missing.
+4. Write the minute before and the minute after.
+5. Collect remarks about bodies from books or films, not about people you know.
+6. Sort them: a mark, something noticed, or care.
+7. Turn a mark into something noticed, or leave it out.
+
+If you are stuck, ask: would one say that to a small child?
+
+Does it hurt to look at such pictures? Put them away. You need no reason.
 
 ## Common Misconceptions
 
-- Thinking body image concerns only affect girls -- boys face significant pressure around muscularity, height, and body composition.
-- Believing that social media images represent what real people actually look like -- most images are filtered, edited, posed, and curated.
-- Thinking that disliking your body will motivate you to get healthier -- research consistently shows that body shame leads to less healthy behaviors, not more.
+- "It only concerns girls." It concerns boys too, and everybody else.
+- "If I disliked it enough, I would take better care of it." A study over five years found the opposite.
+- "Who knows the tricks is safe." Knowing helps a little; looking less can help more.
+- Many think "praise for looks does no harm." It is a mark too, and a change can come from an illness.
+- "An eating disorder can be seen." Many people look healthy. It is an illness and not a choice.
+- "One has to love one’s body." It is enough to treat it decently.
 
 ## Questions
 
 ```yaml
-- question: "Why are images of people in advertisements and social media often poor standards for comparison?"
+- question: "“It is the best of two hundred photos.” What does this tell about the picture?"
   type: multiple-choice
   options:
-    - "Because the people in them are from different countries"
-    - "Because the images are frequently edited, filtered, and curated to show unrealistic standards"
-    - "Because cameras always make people look different"
-    - "Because those people exercise more than average"
+    - "It was edited by a program"
+    - "It was picked out from many"
+    - "It was made in order to sell"
+    - "It shows somebody who does not exist"
   answer: 1
-  explanation: "Media images go through extensive manipulation: professional lighting, specific posing, makeup, digital editing (smoothing skin, adjusting proportions, removing blemishes), and heavy filtering on social media. Even the people in those images don't look like their own photos in real life. Comparing your real, unedited body to a heavily processed image is comparing reality to fiction."
+  explanation: "The photo may be real, but the other 199 stay unseen. So one compares an ordinary day with one lucky moment."
 
-- question: "If someone dislikes their body, that dissatisfaction will motivate them to exercise more and eat healthier."
+- question: "Somebody can look healthy and still have an eating disorder."
   type: true-false
-  answer: false
-  explanation: "Research consistently shows the opposite: body shame and negative body image are associated with less physical activity, more unhealthy dieting, higher rates of eating disorders, and worse mental health outcomes. People who appreciate and respect their bodies are more likely to take care of them through healthy eating and regular exercise. Motivation driven by self-care works better than motivation driven by self-criticism."
+  answer: true
+  explanation: "It is an illness that cannot be read from a body. It is not a choice, and it can be treated."
 
-- question: "What does it mean to have a 'healthy body image,' and why is this especially challenging during puberty?"
+- question: "“You look so much better than before!” Why can praise like this hurt?"
   type: short-answer
-  answer: "A healthy body image means seeing your body realistically, appreciating what it can do, and accepting that healthy bodies come in many shapes and sizes. It is especially challenging during puberty because your body is changing rapidly and unpredictably, making it harder to feel comfortable in your own skin. At the same time, increased social awareness and comparison to peers intensify self-consciousness."
-  explanation: "Puberty creates a perfect storm for body image concerns: your body is changing in ways you can't control, you become more socially aware and prone to comparison, media exposure increases, and the emotional intensity of adolescence magnifies any dissatisfaction. Understanding these pressures is the first step toward resisting them and building a body image based on function and health rather than appearance and comparison."
+  answer: "It says that the body was not good enough before. The change may come from illness or grief. And it shows that somebody is watching and giving marks."
+  explanation: "A good answer finds what the sentence says without saying it."
 ```
 
 ## Explainer
 
-During puberty, your body changes rapidly and sometimes unpredictably. Your proportions shift, your weight fluctuates, and you might develop faster or slower than your peers. All of this happens while you're becoming more socially aware and more exposed to media images of "ideal" bodies. This combination makes **body image** -- how you see, think about, and feel about your own body -- a critically important topic.
+**Body image** is how you see your body and what you feel about it. It can change within a day, though the body does not. In these years bodies change at different speeds, and nobody can choose that.
 
-A **healthy body image** doesn't mean thinking you look perfect. It means three things: seeing your body **realistically** (not through a distorted lens of criticism), **appreciating** what your body can do (run, think, create, recover from illness, grow), and **understanding** that healthy bodies naturally come in a wide range of shapes, sizes, and proportions. There is no single "right" way for a body to look.
+Ask three questions of a picture. Was it changed? Was it picked out? Does it sell something?
 
-**Media literacy** is a key defense against negative body image. The images you see in advertisements, movies, and especially social media are almost never accurate representations of reality. Photos are taken with professional lighting and angles, then digitally edited to smooth skin, slim waists, broaden shoulders, or whiten teeth. Social media adds another layer: people post only their best moments, from their best angles, with their best filters. Comparing your everyday, unedited self to these curated images is like comparing your first draft to someone's published novel -- the comparison is unfair because you're seeing different stages of a process.
+**An example.** An ad shows a boy at a lake, with wet hair and a drink in his hand. Changed: a filter and evening light. Picked out: it is picture 140 of 300. It sells the drink. One minute before, he had goose bumps and somebody held a lamp. One minute after, he put on a sweater. The picture says, “This is what summer looks like.” The truth is that it is what an ad looks like.
 
-Body image concerns affect **everyone**, not just girls. Boys face pressure around muscularity, height, and leanness. Athletes face pressure to look a certain way for their sport. These pressures come from media, peers, and sometimes even family. Recognizing that the pressure exists -- and that it's based on social conventions rather than biological necessity -- is the first step toward resisting it.
+So you may be comparing yourself with something that hardly ever existed.
 
-Here's an important finding from psychology research: **body shame does not motivate healthy behavior**. People who dislike their bodies tend to exercise less, eat more poorly (either over-restricting or over-eating), and experience more depression and anxiety. People who appreciate their bodies tend to take better care of them. This isn't just a feel-good claim -- it's a consistent pattern across decades of research. Taking care of your body because you value it works better than punishing your body because you dislike it.
+Knowing the tricks is not always enough. In one small trial, students of 17 to 25 halved their time on social media. All had signs of depression or anxiety. After three weeks they felt somewhat better about their looks.
 
-Building a healthy body image is an ongoing practice, not a one-time achievement. It involves noticing and questioning unfair comparisons, focusing on what your body can do rather than what it looks like, surrounding yourself with people who value you for more than appearance, and understanding that the rapid changes of puberty are temporary -- your body is a work in progress, and it deserves patience and respect.
+Shame does not help either. A study followed young people for five years. It found that those who liked their bodies less later took worse care of themselves.
+
+**Respect** has no conditions. It is also for a body that is ill, disabled or scarred, or that does not feel right. Nobody has to love every part.
+
+About remarks: say something that has nothing to do with looks. You may say, “Please do not talk about my body.” If it goes on, it is not your fault and not yours to solve. Tell a grown-up you trust, and the next one if the first does not help.
+
+**An eating disorder** is an illness, not a choice, and it can hit anybody. Signs are thoughts about food or the body that take up much of the day, eating in secret, or hardly eating. Tell a grown-up you trust and ask a doctor this week. If you are faint or very weak, or your heart races, call 911 or go to the emergency room.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

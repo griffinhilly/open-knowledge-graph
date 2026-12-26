@@ -25,6 +25,10 @@
   "same-heat-same-speed": {
    "means": "One number may seem enough.",
    "next": "Ask how big the pieces are and how much water there is."
+  },
+  "mixes-up-the-properties": {
+   "means": "You may know what happens, but not which property of water explains it.",
+   "next": "Ask: is it about steady heat, about drying, or about something mixed into the water?"
   }
  },
  "tasks": {

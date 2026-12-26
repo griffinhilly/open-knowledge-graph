@@ -60,6 +60,36 @@
    "looks": "uses more and more of a dull spice",
    "suggests": "more seems stronger",
    "next": "what is gone is not in the second spoon either"
+  },
+  "turns-fading-round": {
+   "looks": "mixes up what speeds fading and what slows it",
+   "suggests": "may have turned the groups round. Heat, light, air, damp and fine grinding speed up fading",
+   "next": "ask: does this let them in, or keep them away?"
+  },
+  "forgets-air-and-damp": {
+   "looks": "misses that air or damp gets at it",
+   "suggests": "air and damp are easy to overlook, so you may think this changes nothing",
+   "next": "ask: can air or water get at it now?"
+  },
+  "sees-no-help": {
+   "looks": "misses that it keeps the spice fresh",
+   "suggests": "it looks like a small thing, so you may think it does nothing. But it helps the spice to stay fresh",
+   "next": "ask what it keeps away from the spice"
+  },
+  "takes-order-for-care": {
+   "looks": "thinks a harmless change matters to the spice",
+   "suggests": "it has to do with the spice, so you may expect it to matter to the taste",
+   "next": "ask: does heat, light, air or damp change?"
+  },
+  "trusts-dry-spice": {
+   "looks": "keeps spice with mold or beetles, or thinks spice kills germs",
+   "suggests": "dry spice seems too clean to spoil",
+   "next": "ask: what could be in it that you cannot see?"
+  },
+  "risks-the-allergy": {
+   "looks": "would cook or weaken a spice that a guest is allergic to",
+   "suggests": "heat or age may seem to make it harmless",
+   "next": "even a little can be too much; neither heat nor age makes it safe; leave it out"
   }
  },
  "tasks": [
@@ -85,7 +115,7 @@
       "t": "The rack hangs right above the stove.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
+       "s": "turns-fading-round",
        "n": "forgets-heat-and-light"
       },
       "w": "r1"
@@ -94,7 +124,7 @@
       "t": "The clear jar stands on a sunny sill.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
+       "s": "turns-fading-round",
        "n": "forgets-heat-and-light"
       },
       "w": "r2"
@@ -103,8 +133,8 @@
       "t": "The lid is left half open.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "s": "turns-fading-round",
+       "n": "forgets-air-and-damp"
       },
       "w": "r3"
      },
@@ -113,7 +143,7 @@
       "g": "f",
       "e": {
        "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "n": "forgets-air-and-damp"
       },
       "w": "r4"
      },
@@ -121,8 +151,8 @@
       "t": "Peppercorns are ground in January for the whole year.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "s": "turns-fading-round",
+       "n": "forgets-air-and-damp"
       },
       "w": "r5"
      },
@@ -130,8 +160,8 @@
       "t": "A wet spoon goes into the paprika.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "s": "turns-fading-round",
+       "n": "forgets-air-and-damp"
       },
       "w": "r6"
      },
@@ -139,7 +169,7 @@
       "t": "The jar stands on top of the refrigerator.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
+       "s": "turns-fading-round",
        "n": "forgets-heat-and-light"
       },
       "w": "r7"
@@ -148,8 +178,8 @@
       "t": "The spice stays in a torn paper bag.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "s": "turns-fading-round",
+       "n": "forgets-air-and-damp"
       },
       "w": "r8"
      },
@@ -157,8 +187,8 @@
       "t": "A little cumin lies in a very large jar.",
       "g": "f",
       "e": {
-       "s": "forgets-damp",
-       "n": "forgets-heat-and-light"
+       "s": "turns-fading-round",
+       "n": "forgets-air-and-damp"
       },
       "w": "r9"
      },
@@ -175,8 +205,8 @@
       "t": "The cinnamon is kept as sticks.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r11"
      },
@@ -184,8 +214,8 @@
       "t": "The jar closes tight.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r12"
      },
@@ -193,8 +223,8 @@
       "t": "The jars stand in a cool, dark drawer.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r13"
      },
@@ -202,8 +232,8 @@
       "t": "A dry spoon is used each time.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r14"
      },
@@ -211,8 +241,8 @@
       "t": "The spice is poured into the hand, away from the pot.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r15"
      },
@@ -220,8 +250,8 @@
       "t": "Nutmeg is grated only when it is needed.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r16"
      },
@@ -229,8 +259,8 @@
       "t": "The big bag is split into two small, full, closed jars.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r17"
      },
@@ -238,8 +268,8 @@
       "t": "The jars move from the sill to a cupboard.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r18"
      },
@@ -247,8 +277,8 @@
       "t": "Coriander is bought as seeds.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r19"
      },
@@ -256,8 +286,8 @@
       "t": "The tin has a lid that clicks shut.",
       "g": "s",
       "e": {
-       "f": "forgets-heat-and-light",
-       "n": "date-only"
+       "f": "turns-fading-round",
+       "n": "sees-no-help"
       },
       "w": "r20"
      },
@@ -265,8 +295,8 @@
       "t": "The jars get new, colorful labels.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r21"
      },
@@ -274,8 +304,8 @@
       "t": "The jars are put in the order of the alphabet.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r22"
      },
@@ -292,8 +322,8 @@
       "t": "The jars are turned so that the names face front.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r24"
      },
@@ -301,8 +331,8 @@
       "t": "The cook learns where turmeric grows.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r25"
      },
@@ -310,8 +340,8 @@
       "t": "The closed jars move from the left to the right of a dark drawer.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r26"
      },
@@ -319,8 +349,8 @@
       "t": "A round jar is swapped for a square one, just as tight.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r27"
      },
@@ -328,8 +358,8 @@
       "t": "The price was higher at another shop.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r28"
      },
@@ -337,8 +367,8 @@
       "t": "The jar is counted in a list.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r29"
      },
@@ -346,8 +376,8 @@
       "t": "The lid is red now and not blue.",
       "g": "n",
       "e": {
-       "f": "date-only",
-       "s": "date-only"
+       "f": "takes-order-for-care",
+       "s": "takes-order-for-care"
       },
       "w": "r30"
      }
@@ -381,8 +411,8 @@
       "show": "Paprika with a gray, furry lump.",
       "a": "throw it all out",
       "no": {
-       "pick the lump out": "forgets-damp",
-       "keep it, dry spice cannot spoil": "forgets-damp"
+       "pick the lump out": "trusts-dry-spice",
+       "keep it, dry spice cannot spoil": "trusts-dry-spice"
       }
      },
      {
@@ -471,8 +501,8 @@
       "show": "Tiny beetles crawl in the chili flakes.",
       "a": "tell somebody and throw it out",
       "no": {
-       "sift them out": "forgets-damp",
-       "put it in the sun": "forgets-heat-and-light"
+       "sift them out": "trusts-dry-spice",
+       "put it in the sun": "trusts-dry-spice"
       }
      },
      {
@@ -490,7 +520,7 @@
       "a": "salad and spice carry germs, and time helps them",
       "no": {
        "pepper turns sour in salad": "stale-is-poison",
-       "none, dry spices kill all germs": "stale-is-poison"
+       "none, dry spices kill all germs": "trusts-dry-spice"
       }
      },
      {
@@ -570,8 +600,8 @@
       "show": "The label of a mix says: may contain mustard. A guest is allergic to mustard.",
       "a": "leave the mix out",
       "no": {
-       "cook it long enough": "stale-is-poison",
-       "use an older, weaker jar": "more-makes-up"
+       "cook it long enough": "risks-the-allergy",
+       "use an older, weaker jar": "risks-the-allergy"
       }
      },
      {

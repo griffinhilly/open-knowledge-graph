@@ -1,0 +1,770 @@
+{
+ "topic": "design-critique-and-feedback",
+ "learner": "self",
+ "understand": {
+  "goal": "ask for the goal and the stage of the work first; without a goal there is only liking",
+  "steps": "an order that works: say what you see, ask, say what it does to you as a reader, tie it to the goal",
+  "work": "speak of the work, never of the person: “the date is hard to find”, not “you are messy”",
+  "useful": "useful sentences name a place and a reason; both strengths and problems, so that the good parts are kept",
+  "taste": "taste may be said, but called taste: “I like blue; that is only me”",
+  "fix": "name the problem before a repair; an idea for a repair is fine as an offer",
+  "receive": "when you get critique: listen, write it down, ask back; you decide what to change, and you may leave things as they are"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells useful critique from taste and from a remark about the person"
+  },
+  "help": {
+   "claim": "explain",
+   "does": "turns remarks into useful critique and receives critique well"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "gives critique in three steps, on the work only"
+  },
+  "get": {
+   "claim": "produce",
+   "does": "receives remarks, asks back and decides"
+  }
+ },
+ "errors": {
+  "person-for-work": {
+   "looks": "speaks of the maker",
+   "suggests": "“you” slips in easily",
+   "next": "start the sentence with a part of the work"
+  },
+  "taste-for-reason": {
+   "looks": "gives liking as a reason",
+   "suggests": "a feeling comes first and fast",
+   "next": "which part made you feel it, and does that matter for the goal?"
+  },
+  "too-vague-to-use": {
+   "looks": "says something that nobody can act on",
+   "suggests": "the place or the reason is missing",
+   "next": "where exactly? what happened to you there?"
+  },
+  "order-for-problem": {
+   "looks": "gives an order and leaves out the problem",
+   "suggests": "a repair seems quicker",
+   "next": "what would be better afterward?"
+  },
+  "defends-instead-of-asks": {
+   "looks": "defends the work or gives in at once",
+   "suggests": "it hurts to hear about faults",
+   "next": "what could you ask to understand it better?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-taste-or-person",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "the work and its goal",
+     "t": "the speaker’s taste",
+     "p": "the person who made it"
+    },
+    "items": [
+     {
+      "t": "I found the date only after I had read the whole page.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "From the door I can read the title but not the room number.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "The three photos show the steps in the right order; that helped me.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "With gray on yellow, the small print disappears for me.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "The two buttons look alike, so I pressed the wrong one.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "Thanks to the large map you find the hall at once.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "At step 4 you need a tool that is not in the list.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "I thought the arrow meant the exit, not the stairs.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "The short title makes clear in two words what it is about.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "Whoever listens to this page never learns what the picture shows.",
+      "g": "w",
+      "e": {
+       "t": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "You may laugh, but green is just not my color.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "I love cats, so the cover is great.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "Round corners bore me.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "I would have taken a drawing; I like drawings more.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "It reminds me of my grandmother’s kitchen, and that is nice.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "I can’t stand handwriting on posters.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "Purple and orange together: my favorites!",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "I find old photos more charming than new ones.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "Stars are always my first choice.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "That typeface gives me no joy.",
+      "g": "t",
+      "e": {
+       "w": "taste-for-reason",
+       "p": "taste-for-reason"
+      }
+     },
+     {
+      "t": "You never think of the reader.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "A born artist made this!",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "Somebody was lazy here.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "You always want to be different.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "A beginner, one can tell.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "You have no sense for color.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "Only a genius like you gets such ideas.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "Whoever made this did not even try.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "You are too young for a job like this.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     },
+     {
+      "t": "Typical: you have to show off.",
+      "g": "p",
+      "e": {
+       "w": "person-for-work",
+       "t": "person-for-work"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-it-so-it-helps",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "help",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The poster is somehow weird.”",
+      "a": "Where did you get stuck?",
+      "no": {
+       "Why are you always so negative?": "defends-instead-of-asks",
+       "Weird to all of you?": "too-vague-to-use"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Make the title twice as large!”",
+      "a": "what is wrong with the title now",
+      "no": {
+       "how large the title should be": "order-for-problem",
+       "which part the speaker means": "too-vague-to-use"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“You are bad at colors.”",
+      "a": "The red text on green is hard for me to read.",
+      "no": {
+       "You should take a course on how to use color.": "person-for-work",
+       "Other people are better at colors than you are.": "person-for-work"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I don’t like it.”",
+      "a": "... because I looked for the second page and could not find any way to it.",
+      "no": {
+       "... and I have liked all the other things you have made.": "person-for-work",
+       "... and I am quite sure that I am not the only one here.": "too-vague-to-use"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The maker says: “It is a first sketch. I want to know if the idea is clear.”",
+      "a": "whether you get the idea",
+      "no": {
+       "whether the lines are straight": "order-for-problem",
+       "the paper": "order-for-problem"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A flyer for a loud festival looks wild and crowded. You find it hard to read.",
+      "a": "What is the flyer supposed to do?",
+      "no": {
+       "It must be made calm and tidy at once.": "order-for-problem",
+       "I like tidy flyers better.": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The date is easy to find because it stands alone.”",
+      "a": "It says what works, and why.",
+      "no": {
+       "It makes the maker feel talented.": "person-for-work",
+       "It is kind.": "person-for-work"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Super! Great! Wow!”",
+      "a": "what is good, and why",
+      "no": {
+       "a longer list of such words": "too-vague-to-use",
+       "nothing: praise is always good": "too-vague-to-use"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Somebody says about your map: “I went the wrong way at the bridge.”",
+      "a": "“What did you think it said there?”",
+      "no": {
+       "“But the bridge is clearly marked!”": "defends-instead-of-asks",
+       "“Sorry, I will throw the map away.”": "defends-instead-of-asks"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two testers want the opposite: one wants more text, one less.",
+      "a": "look for what each was missing",
+      "no": {
+       "do both, half a page for each of them": "order-for-problem",
+       "follow the louder one": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You get twelve remarks on your page.",
+      "a": "no: weigh them against the goal",
+      "no": {
+       "yes: anything else would be rude": "defends-instead-of-asks",
+       "no: taste alone decides": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I prefer photos, but that is only me. The drawing shows the knot clearly.”",
+      "a": "keeps taste and use well apart",
+      "no": {
+       "hides that they dislike it": "taste-for-reason",
+       "praises the maker’s talent": "person-for-work"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A class looks at drawings. Someone laughs at one of them.",
+      "a": "“What do you see in this one?”",
+      "no": {
+       "“Whose is the worst one?”": "person-for-work",
+       "“Let us vote on them.”": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Goal: “Everybody finds the emergency number at once.” The page is beautiful, but the number is on the back.",
+      "a": "The number is on the back.",
+      "no": {
+       "The page is really beautiful.": "taste-for-reason",
+       "The front is blue.": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The left column is hard to follow, since its lines run into the right one.”",
+      "a": "a place, an effect and a reason",
+      "no": {
+       "a place and an order to change it": "order-for-problem",
+       "an effect and a judgment on the maker": "person-for-work"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "Never say anything good; it only wastes time.",
+      "no": {
+       "Ask what the work is meant to do.": "too-vague-to-use",
+       "Speak about the work, not the maker.": "person-for-work"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A friend who sees little says: “I had to guess at the green labels.”",
+      "a": "news from a reader you need",
+      "no": {
+       "a matter of taste: some like green": "taste-for-reason",
+       "a picky friend": "person-for-work"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“You could try a wider gap there, if you want the two groups to show.”",
+      "a": "It names the aim and leaves the choice to the maker.",
+      "no": {
+       "It gives an order that is easy to follow.": "order-for-problem",
+       "It says that the maker forgot something.": "person-for-work"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The maker explains for five minutes why everything had to be as it is. Then the time is over.",
+      "a": "what the readers had to say",
+      "no": {
+       "the maker’s reasons for the work": "defends-instead-of-asks",
+       "nothing at all": "defends-instead-of-asks"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“As a designer you simply know what is good.”",
+      "a": "Nine of ten testers miss the designer’s button.",
+      "no": {
+       "A designer likes another designer’s button best.": "taste-for-reason",
+       "A tester has never drawn a button in their life.": "person-for-work"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want to say that a drawing of two hands looks wrong.",
+      "a": "The thumb is on the same side in both hands.",
+      "no": {
+       "The hands are a bit strange, if you ask me.": "too-vague-to-use",
+       "You have probably never looked at a hand.": "person-for-work"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone shares a poem and says: “I only want to share it, no critique please.”",
+      "a": "enjoy it, say thanks and leave it there",
+      "no": {
+       "give the critique in a kind voice": "order-for-problem",
+       "say what you would have changed": "order-for-problem"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The picture is cut off on my phone.”",
+      "a": "Which phone, and held which way?",
+      "no": {
+       "Why don’t you look at it on paper?": "defends-instead-of-asks",
+       "Do you like the picture otherwise?": "taste-for-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In a round, the quiet ones have said nothing.",
+      "a": "everybody writes two notes first",
+      "no": {
+       "the loudest sums up": "taste-for-reason",
+       "the maker asks them who is against it": "defends-instead-of-asks"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Something is off with the lower part.”",
+      "a": "what happened to the speaker there",
+      "no": {
+       "a stronger word than “off”": "too-vague-to-use",
+       "a guess at what the maker did wrong": "person-for-work"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Put the map on the left!”",
+      "a": "“What was hard with the map on the right?”",
+      "no": {
+       "“How many inches to the left do you want it?”": "order-for-problem",
+       "“Why do you always want something else?”": "defends-instead-of-asks"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“You must have been tired when you drew this.”",
+      "a": "the maker",
+      "no": {
+       "the drawing": "person-for-work",
+       "the goal of the drawing": "person-for-work"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A friend asks for critique on the words of a card, not on the drawing. The drawing is charming; the first line is unclear.",
+      "a": "the first line, for that was the question",
+      "no": {
+       "the drawing, for it is the nicest part": "taste-for-reason",
+       "neither, for it may hurt your friend": "too-vague-to-use"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The steps are numbered, so I found my place again after a break.”",
+      "a": "that the numbers should stay",
+      "no": {
+       "that the speaker is fond of numbers": "taste-for-reason",
+       "that the maker is a gifted person": "person-for-work"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Goal: players can tell the two games apart by their boxes. Remark one: “Blue would be nicer.” Remark two: “I took the wrong box.”",
+      "a": "the second: it touches the goal",
+      "no": {
+       "the first: it is quickly done": "order-for-problem",
+       "both the same: each is an opinion": "taste-for-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-sentences-for-one-page",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a sign, leaflet or web page whose maker you do not know",
+      "g": "what you think it is meant to do"
+     },
+     {
+      "x": "a page that you made yourself some weeks ago",
+      "g": "what you wanted with it"
+     },
+     {
+      "x": "the front of a food package",
+      "g": "to tell quickly what is inside"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "work: {x} | goal: {g}",
+   "ask": "write the goal on top | one: what I see: three things that nobody could deny | two: what happened to me: where did I look, stop, go wrong? | three: tied to the goal: one thing to keep and why, one problem, where and why | cross out every sentence with “you” or “nice” and write it anew | read it as if you had made the work: could you do something with it?",
+   "watch": [
+    {
+     "see": "step one already judges",
+     "means": "“messy” is a verdict",
+     "next": "what exactly lies where?"
+    },
+    {
+     "see": "the problem is an order",
+     "means": "“make it bigger” skips the reason",
+     "next": "what could a reader not do?"
+    },
+    {
+     "see": "nothing good is named",
+     "means": "faults are easier to see",
+     "next": "what would you be sorry to lose in the next version?"
+    }
+   ],
+   "safety": "speak only with people who want critique; do not post remarks about strangers’ work online"
+  },
+  {
+   "id": "listen-and-ask-back",
+   "can": "get",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“I don’t get it.” / “Too much stuff.” / “The top is good.”"
+     },
+     {
+      "r": "“Boring.” / “I like the bird.” / “Where is the time?”"
+     },
+     {
+      "r": "“You should use blue.” / “My eyes hurt.” / “Is this for kids?”"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "remarks about a page of yours: {r}",
+   "ask": "take a page that you made, or draw a small poster in five minutes | imagine that these three remarks come; for each, write one question back that leads to a place on the page | with a partner: let them make real remarks for two minutes; you only write and ask, you do not explain | alone: write what the speaker may have met on the page | sort the remarks: change now, find out more, leave as it is; give a reason from the goal for each",
+   "watch": [
+    {
+     "see": "the question back is a defense",
+     "means": "“Didn’t you see that ...?” is one",
+     "next": "begin with where, what or when"
+    },
+    {
+     "see": "everything lands under “change now”",
+     "means": "wants to please everybody",
+     "next": "what does the goal say?"
+    },
+    {
+     "see": "a remark hurts",
+     "means": "that happens; the work is not you",
+     "next": "write it down and come back to it tomorrow"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the rounds of a whole project": "design-process-and-iteration",
+  "the words for layout faults": "gesture-and-visual-flow and visual-hierarchy-in-design"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/design-critiques/"
+ ],
+ "lines": {
+  "kind": "what is this sentence about?",
+  "kind.w": "It names a part and says what it does for a reader or for the goal.",
+  "kind.t": "It tells what the speaker likes; another person may like the opposite.",
+  "kind.p": "It judges the maker, and says nothing that could be changed on the page.",
+  "help.i1": "Which question helps the maker most?",
+  "help.i1.why": "It leads from a feeling to a place on the page.",
+  "help.i2": "What does the maker not learn from this?",
+  "help.i2.why": "Size and part are named; the problem is not. Perhaps it is only too pale.",
+  "help.i3": "Which sentence says something about the work instead?",
+  "help.i3.why": "It names place and effect, and it can be changed.",
+  "help.i4": "Which addition makes it useful?",
+  "help.i4.why": "Now there is a place and something that happened to a reader.",
+  "help.i5": "What should you talk about?",
+  "help.i5.why": "Details may all change; help with the question that is open now.",
+  "help.i6": "What should come first?",
+  "help.i6.why": "Wild may be meant; but if the date cannot be found, that is a problem for this goal too.",
+  "help.i7": "Why is this praise useful?",
+  "help.i7.why": "The maker now knows what to keep in the next version.",
+  "help.i8": "What is missing?",
+  "help.i8.why": "It is friendly, but the maker does not know what to keep.",
+  "help.i9": "What is your best answer?",
+  "help.i9.why": "You learn how the map is read; defending it or giving up teaches you nothing.",
+  "help.i10": "What should the maker do?",
+  "help.i10.why": "Behind both orders there may be one problem, for example that the main point is hard to find.",
+  "help.i11": "Must you do all of them?",
+  "help.i11.why": "Critique gives you news; the decision is yours, and the goal is the measure.",
+  "help.i12": "What does the speaker do well?",
+  "help.i12.why": "The first sentence is called taste, the second tells what works for the reader.",
+  "help.i13": "What helps the talk about the work?",
+  "help.i13.why": "Describing brings everybody back to the page; ranking makes people hide their work.",
+  "help.i14": "Which remark matters most?",
+  "help.i14.why": "It is about the goal; beauty does not help in an emergency.",
+  "help.i15": "What does this sentence hold?",
+  "help.i15.why": "Left column; hard to follow; lines run over. No order, no person.",
+  "help.i16": "Which of these rules does harm?",
+  "help.i16.why": "If the strengths are not named, they may be lost in the next version.",
+  "help.i17": "What is this remark?",
+  "help.i17.why": "It tells who cannot read what; other readers will have the same trouble.",
+  "help.i18": "What makes this a good way to offer a repair?",
+  "help.i18.why": "The maker may find another way to show the two groups.",
+  "help.i19": "What was lost?",
+  "help.i19.why": "On a wall the page has no maker beside it to explain it.",
+  "help.i20": "Which case speaks against it?",
+  "help.i20.why": "Knowing the page is what makes it hard to see it as others do.",
+  "help.i21": "Which sentence can be checked?",
+  "help.i21.why": "Everybody can look and see whether it is so.",
+  "help.i22": "What do you do?",
+  "help.i22.why": "Critique helps somebody who has asked for it.",
+  "help.i23": "What should the maker ask next?",
+  "help.i23.why": "With these facts the maker can see the fault and mend it.",
+  "help.i24": "What brings out their view best?",
+  "help.i24.why": "With notes, nobody has to speak against the first speaker.",
+  "help.i25": "What would make this remark useful?",
+  "help.i25.why": "The place is named, but only roughly. The maker needs to know what went wrong for a reader.",
+  "help.i26": "Which question back helps the maker most?",
+  "help.i26.why": "The order hides a problem. Once it is known, there may be a better repair.",
+  "help.i27": "What does this sentence talk about?",
+  "help.i27.why": "It guesses at a person. Nothing in it can be found or changed on the page.",
+  "help.i28": "What should you talk about first?",
+  "help.i28.why": "Help with what was asked. The drawing can be praised afterward.",
+  "help.i29": "What does the maker learn?",
+  "help.i29.why": "The remark names a part and what it did for a reader, so the maker knows what to keep.",
+  "help.i30": "Which remark counts more?",
+  "help.i30.why": "The second tells that the goal was missed. The first is a matter of taste."
+ }
+}

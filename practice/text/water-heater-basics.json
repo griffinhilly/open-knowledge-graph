@@ -37,6 +37,10 @@
   "takes-on-a-trained-job": {
    "means": "You may not see yet what can go wrong.",
    "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "takes-a-sign-for-normal": {
+   "means": "Nothing dramatic happens, so you may think that this is normal.",
+   "next": "Ask: was it like this last month?"
   }
  },
  "tasks": {

@@ -1,0 +1,903 @@
+{
+ "topic": "third-person-limited-intro",
+ "learner": "self",
+ "understand": {
+  "what": "in third-person limited narration the narrator says “he” or “she” and stays with one character: we get the thoughts of this one only; this one is called the viewpoint character",
+  "others": "all the others are seen from outside: what they say and do, and what the viewpoint character guesses",
+  "color": "the telling is often colored by this character: what is noticed, what it is compared with, what it is called",
+  "guess": "“He seemed tired to her” is a guess and is allowed; “He was tired of her” is a look into another mind",
+  "switch": "a book may change the viewpoint character from chapter to chapter; within each part it stays limited",
+  "wrong": "the viewpoint character may be mistaken, and then we are mistaken as well for a while"
+ },
+ "can": {
+  "allowed": {
+   "claim": "recognize",
+   "does": "tells own thoughts, things perceived, guesses, and looks into another mind apart"
+  },
+  "eyes": {
+   "claim": "explain",
+   "does": "finds out through whose eyes a passage is told, by what is noticed and how it is named"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a slip into another mind without losing what it told us"
+  },
+  "seen": {
+   "claim": "produce",
+   "does": "describes one place through the eyes of two characters"
+  }
+ },
+ "errors": {
+  "guess-for-slip": {
+   "looks": "takes a guess for a look into another mind",
+   "suggests": "both speak of another person’s feelings",
+   "next": "is there a “seemed”, “perhaps”, or a sign that it is read from?"
+  },
+  "slip-for-guess": {
+   "looks": "overlooks that the narrator knows what the viewpoint character cannot know",
+   "suggests": "it sounds like an everyday remark",
+   "next": "how could she know this?"
+  },
+  "thought-for-thing": {
+   "looks": "mixes up what the character thinks and what can be seen or heard",
+   "suggests": "both belong to the view",
+   "next": "could somebody beside her see it, too?"
+  },
+  "own-for-other": {
+   "looks": "mixes up whose thought it is",
+   "suggests": "“he” and “she” are easily swapped",
+   "next": "who is named as the viewpoint character?"
+  },
+  "the-topic": {
+   "looks": "goes by the thing that is described, not by the way it is described",
+   "suggests": "the thing catches the eye",
+   "next": "what is noticed first, and what is it compared with?"
+  },
+  "another-pair-of-eyes": {
+   "looks": "chooses somebody who would notice something else",
+   "suggests": "one word seemed to fit",
+   "next": "which words come from this person’s life?"
+  }
+ },
+ "jobs": [
+  "counterexample: a guess about another mind is no slip, in game whose-mind-is-this",
+  "find the error: card out-of-the-other-head",
+  "new use: card one-room-two-people"
+ ],
+ "left_out": {
+  "all minds": "the page on third-person omniscient",
+  "“I” as the teller": "the page on first-person narration",
+  "finding the one sentence that breaks any point of view": "the page on point of view"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+  "own passages"
+ ],
+ "lines": {
+  "mind": "the story stays with Nia. What does this sentence give us?",
+  "mind.w1": "It is her wish.",
+  "mind.o": "Nia’s own thought or feeling",
+  "mind.w2": "The judgment is hers.",
+  "mind.w3": "She makes up her own mind.",
+  "mind.w4": "A memory comes to her.",
+  "mind.w5": "The pity is hers.",
+  "mind.w6": "Only she knows of her shame.",
+  "mind.w7": "The question goes through her head, though no “she thought” is there.",
+  "mind.w8": "It is her own feeling about the stairs.",
+  "mind.w9": "The decision is made within her.",
+  "mind.w10": "She can hear it from where she is.",
+  "mind.p": "something that Nia can see or hear",
+  "mind.w11": "Anybody in the room could see it.",
+  "mind.w12": "It is said aloud.",
+  "mind.w13": "She can see the leaf.",
+  "mind.w14": "It is something she can watch.",
+  "mind.w15": "The scales can be heard through the wall.",
+  "mind.w16": "The yawn and the tooth can be seen.",
+  "mind.w17": "One look at the envelope is enough.",
+  "mind.w18": "She sees it through the window.",
+  "mind.w19": "“Probably”: she reads it from his look.",
+  "mind.g": "Nia’s guess about somebody else",
+  "mind.w20": "“Seemed” marks it as an impression.",
+  "mind.w21": "“Perhaps”: she does not know.",
+  "mind.w22": "She concludes it from his step.",
+  "mind.w23": "“As if” is a comparison. Nia does not know whether there is one.",
+  "mind.w24": "The red eyes lead Nia to the idea.",
+  "mind.w25": "“Appeared” shows that it is Nia’s impression.",
+  "mind.w26": "“It looked as though”: she sees signs, no more.",
+  "mind.w27": "“Maybe”: she is only wondering.",
+  "mind.w28": "Nobody can see that. We are in his head now.",
+  "mind.x": "a slip into somebody else’s mind",
+  "mind.w29": "He keeps it to himself, so Nia cannot know it.",
+  "mind.w30": "The teacher has not told her yet.",
+  "mind.w31": "It is the aunt’s memory.",
+  "mind.w32": "The wish is his, and she does not even see his face.",
+  "mind.w33": "Nia sees the dog asleep, but not the sausage.",
+  "mind.w34": "The smile can be seen; what he believes, she cannot know.",
+  "mind.w35": "The relief is the mother’s own secret.",
+  "mind.w36": "The old lady does not say it, so Nia cannot know.",
+  "eyes.i1": "through whose eyes is this told?",
+  "eyes.i1.why": "Beams, pegs, and “such a shame” about nails: that is what a carpenter sees.",
+  "eyes.i2": "through whose eyes is this told?",
+  "eyes.i2.why": "The open window, a bag that nobody holds, the way out: she is looking for a chance.",
+  "eyes.i3": "through whose eyes is this told?",
+  "eyes.i3.why": "He sees tables by their numbers, and what is still to be done.",
+  "eyes.i4": "through whose eyes is this told?",
+  "eyes.i4.why": "Knees are at eye level only for somebody small.",
+  "eyes.i5": "through whose eyes is this told?",
+  "eyes.i5.why": "The leg, the color of the lips and what should be done: these are a doctor’s eyes.",
+  "eyes.i6": "through whose eyes is this told?",
+  "eyes.i6.why": "Cloth, seams and thread are what he sees in a person.",
+  "eyes.i7": "through whose eyes is this told?",
+  "eyes.i7.why": "Swells and a mast: she sees the land as if it were the sea.",
+  "eyes.i8": "through whose eyes is this told?",
+  "eyes.i8.why": "He asks what will grow and what should have been done.",
+  "eyes.i9": "through whose eyes is this told?",
+  "eyes.i9.why": "What she sees first is color, and only then a tractor.",
+  "eyes.i10": "through whose eyes is this told?",
+  "eyes.i10.why": "She does not know the way, and “here” is strange to her.",
+  "eyes.i11": "through whose eyes is this told?",
+  "eyes.i11.why": "She knows what stood there before.",
+  "eyes.i12": "through whose eyes is this told?",
+  "eyes.i12.why": "Numbers, name plates, a dog to look out for, and houses to count: that is a round.",
+  "eyes.i13": "through whose eyes is this told?",
+  "eyes.i13.why": "The stove is “the big thing”, and people are shoes: it is seen from below, by an animal.",
+  "eyes.i14": "through whose eyes is this told?",
+  "eyes.i14.why": "He hears by the pan how hot it is, and thinks of salt.",
+  "eyes.i15": "through whose eyes is this told?",
+  "eyes.i15.why": "He sits outside the kitchen and waits for his meal.",
+  "eyes.i16": "through whose eyes is this told?",
+  "eyes.i16.why": "That a room gets lighter when somebody comes in is felt by one who is in love.",
+  "eyes.i17": "through whose eyes is this told?",
+  "eyes.i17.why": "She knows whose toothpaste and whose shirt it is.",
+  "eyes.i18": "through whose eyes is this told?",
+  "eyes.i18.why": "The clock, the excuse, the work that has not been done.",
+  "eyes.i19": "through whose eyes is this told?",
+  "eyes.i19.why": "Pieces, a step to the side, a corner to be held: she sees a game.",
+  "eyes.i20": "through whose eyes is this told?",
+  "eyes.i20.why": "He hears notes and a beat where others hear noise.",
+  "eyes.i21": "through whose eyes is this told?",
+  "eyes.i21.why": "The roses come first, and then the people.",
+  "eyes.i22": "through whose eyes is this told?",
+  "eyes.i22.why": "“As always” and the counting belong to somebody who has much time and little room.",
+  "eyes.i23": "through whose eyes is this told?",
+  "eyes.i23.why": "“So this was how he lived”: she is seeing it for the first time.",
+  "eyes.i24": "through whose eyes is this told?",
+  "eyes.i24.why": "She checks the doors and knows the rules."
+ },
+ "tasks": [
+  {
+   "id": "whose-mind-is-this",
+   "can": "allowed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mind",
+    "groups": {
+     "o": "Nia’s own thought or feeling",
+     "p": "something that Nia can see or hear",
+     "g": "Nia’s guess about somebody else",
+     "x": "a slip into somebody else’s mind"
+    },
+    "items": [
+     {
+      "t": "Nia wished that the bell would ring at last.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "This was the ugliest tie that Nia had ever seen.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She would never tell him, not for a hundred cakes.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The word on the board made Nia think of the sea.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "For a moment she was sorry for the wasp.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Nia had forgotten the number again, and was ashamed of it.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Why did it always have to be her?",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "How she hated this staircase!",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Nia decided to count to ten first.",
+      "g": "o",
+      "e": {
+       "p": "thought-for-thing",
+       "g": "own-for-other",
+       "x": "own-for-other"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A plate broke in the kitchen.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Her uncle folded the newspaper three times.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Never,” said the man at the next table.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "There was a green leaf in the teacher’s hair.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two boys were pushing a piano across the street.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Behind the wall somebody was practicing scales.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The guard yawned and showed a gold tooth.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The letter had no stamp.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Outside, the first snow was falling.",
+      "g": "p",
+      "e": {
+       "o": "thought-for-thing",
+       "g": "guess-for-slip",
+       "x": "slip-for-guess"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Her brother looked away. He was probably ashamed.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The teacher seemed to be waiting for an answer.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Perhaps the old man was listening to them.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Judging by his step, her father was in a good mood.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The girl with the braid smiled as if she knew a secret.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Aunt Bo must have been crying: her eyes were red.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The driver appeared to have understood nothing.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It looked as though the two of them had had a quarrel.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Maybe the new boy did not like cake.",
+      "g": "g",
+      "e": {
+       "o": "own-for-other",
+       "p": "thought-for-thing",
+       "x": "guess-for-slip"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The new boy was thinking of his old school.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Her father felt a pain in his knee and did not mention it.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The teacher had long ago decided to give her the part.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Her aunt remembered her own first day at school.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Behind Nia’s back the clerk wished that she would leave.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The dog dreamed of a very long sausage.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "He smiled, but he did not believe a word she said.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Her mother was glad that Nia had not asked about it.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The old lady took her for somebody else, and was too polite to say so.",
+      "g": "x",
+      "e": {
+       "o": "slip-for-guess",
+       "p": "slip-for-guess",
+       "g": "slip-for-guess"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "through-whose-eyes",
+   "can": "eyes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "eyes",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Characters: a carpenter, a waiter, a thief.\nThe hall was long. She saw at once that the third beam had been put in with nails, not with pegs. Such a shame. Under it people were dancing.",
+      "a": "the carpenter",
+      "no": {
+       "a dancer": "the-topic",
+       "the thief": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Characters: a carpenter, a waiter, a thief.\nTwo windows, one of them not quite shut. The lady in red had laid her bag on the chair. Nobody was standing at the back stairs.",
+      "a": "the thief",
+      "no": {
+       "the lady in red": "the-topic",
+       "the carpenter": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Characters: a carpenter, a waiter, a thief.\nTable nine had been waiting for the bill for five minutes, and at table four a fork was missing. The music was too loud to hear anyone call.",
+      "a": "the waiter",
+      "no": {
+       "a guest at table four": "the-topic",
+       "the thief": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Characters: a five-year-old, a doctor, a tailor.\nThere were a great many knees. One of them had a hole, and the hole was at just the right height to look into.",
+      "a": "the five-year-old",
+      "no": {
+       "the one with the hole": "the-topic",
+       "the tailor": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Characters: a five-year-old, a doctor, a tailor.\nThe man was favoring his left leg, and his lips had a bluish tinge. It would be better if he sat down.",
+      "a": "the doctor",
+      "no": {
+       "the patient": "the-topic",
+       "the tailor": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Characters: a five-year-old, a doctor, a tailor.\nGood cloth, from before the war perhaps, but somebody had let it out at the sides, and with the wrong thread.",
+      "a": "the tailor",
+      "no": {
+       "the wearer": "the-topic",
+       "the doctor": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Characters: a sailor, a farmer, a painter.\nThe field rolled in long swells down to the wood. A single tree stood in it like a mast.",
+      "a": "the sailor",
+      "no": {
+       "a hiker": "the-topic",
+       "the farmer": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Characters: a sailor, a farmer, a painter.\nToo wet, down by the wood; nothing but rushes would grow there. Somebody should have cleared the ditch in the fall.",
+      "a": "the farmer",
+      "no": {
+       "the owner of the wood": "the-topic",
+       "the painter": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Characters: a sailor, a farmer, a painter.\nThe green was not one green; it went from almost yellow to almost black, and right in the middle sat one red dot, a tractor.",
+      "a": "the painter",
+      "no": {
+       "the tractor driver": "the-topic",
+       "the farmer": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Characters: somebody who is new in town, somebody who was born there, a mail carrier.\nAll the streets looked alike. Was it left at the bakery, or after it? People walked so fast here.",
+      "a": "the one who is new",
+      "no": {
+       "the baker at the corner": "the-topic",
+       "the mail carrier": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Characters: somebody who is new in town, somebody who was born there, a mail carrier.\nWhere the phone shop was now, old Lenz used to sell his pickles. You could still smell them when it rained.",
+      "a": "the one who was born there",
+      "no": {
+       "the owner of the phone shop": "the-topic",
+       "the one who is new": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Characters: somebody who is new in town, somebody who was born there, a mail carrier.\nNumber 12 had a new name plate, and number 14 still had that dog. Seven more to go, and then the hill.",
+      "a": "the mail carrier",
+      "no": {
+       "the owner of the dog": "the-topic",
+       "the one who is new": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Characters: a cat, a cook, a guest.\nThe warm place beneath the big thing was free. From above, something fell that smelled of fish. Two shoes came, too quickly.",
+      "a": "the cat",
+      "no": {
+       "the big thing": "the-topic",
+       "the cook": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Characters: a cat, a cook, a guest.\nIt needed salt. The pan was too hot again; one could hear it. And there was that cat under the stove.",
+      "a": "the cook",
+      "no": {
+       "the cat under the stove": "the-topic",
+       "the guest": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Characters: a cat, a cook, a guest.\nThe door to the kitchen swung open and shut. He caught a smell of fish, and hoped that it was meant for his table.",
+      "a": "the guest",
+      "no": {
+       "the cook": "the-topic",
+       "the cat": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Characters: a girl who is in love with Sam, Sam’s sister, Sam’s boss.\nSam came in, and the room got lighter. He had a new shirt on. Or was it only the way he wore it?",
+      "a": "the girl in love",
+      "no": {
+       "Sam, in his new shirt": "the-topic",
+       "his boss": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Characters: a girl who is in love with Sam, Sam’s sister, Sam’s boss.\nSam came in, with her toothpaste on his chin and that shirt again, which had been their father’s.",
+      "a": "his sister",
+      "no": {
+       "their father": "the-topic",
+       "the girl in love": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Characters: a girl who is in love with Sam, Sam’s sister, Sam’s boss.\nTen past nine. Sam came in, with a new excuse ready on his lips, no doubt. The parcels were still lying there.",
+      "a": "his boss",
+      "no": {
+       "Sam": "the-topic",
+       "his sister": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Characters: a chess player, a musician, a gardener.\nThe two men by the fence moved like pieces: one step forward, one to the side, and neither wanted to give up the corner.",
+      "a": "the chess player",
+      "no": {
+       "one of the men by the fence": "the-topic",
+       "the gardener": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Characters: a chess player, a musician, a gardener.\nThe gate gave a high A, the bucket a dull F, and between them the rain kept time.",
+      "a": "the musician",
+      "no": {
+       "the one who holds the bucket": "the-topic",
+       "the chess player": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Characters: a chess player, a musician, a gardener.\nSomebody had planted the roses far too close. By June they would be taking the light from one another. The two people beside them she noticed only later.",
+      "a": "the gardener",
+      "no": {
+       "one of the two people": "the-topic",
+       "the musician": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Characters: a guard, a prisoner, a visitor.\nEleven steps from wall to wall, as always. The bird was back at the window. Today it stayed until he had counted to sixty.",
+      "a": "the prisoner",
+      "no": {
+       "the bird": "the-topic",
+       "the visitor": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Characters: a guard, a prisoner, a visitor.\nSo this was how he lived. She had not thought that the walls would be so near, and she did not know where to put the oranges.",
+      "a": "the visitor",
+      "no": {
+       "the man who lives there": "the-topic",
+       "the guard": "another-pair-of-eyes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Characters: a guard, a prisoner, a visitor.\nDoor four was locked, and so was door five. In six he was feeding that bird again; it was not allowed. She looked the other way.",
+      "a": "the guard",
+      "no": {
+       "the prisoner": "the-topic",
+       "the visitor": "another-pair-of-eyes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "out-of-the-other-head",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Tarek hoped that nobody would see the hole in his bag. Mrs. Ruiz saw it, and was sorry for him.",
+      "x": "Mrs. Ruiz is sorry for him: that is in her head",
+      "m": "Mrs. Ruiz looked at the bag, and then quickly at the ceiling. “I have one I do not need,” she said."
+     },
+     {
+      "t": "Lin wanted to win the bet. Her cousin was sure that she would lose, but did not want to spoil it for her.",
+      "x": "what the cousin is sure of, and does not want",
+      "m": "Her cousin opened his mouth, closed it again, and shook her hand a little too long."
+     },
+     {
+      "t": "The boy at the counter counted his coins. Old Mr. Falk remembered how he himself had once been two cents short. The boy was sweating.",
+      "x": "his memory, if we are to stay with the boy",
+      "m": "The old man behind him laid two cents on the counter. “For next time,” he said."
+     },
+     {
+      "t": "Ona carried the soup in, proud of every step. The guests were hungry, and would have preferred meat.",
+      "x": "what the guests would have preferred",
+      "m": "The guests looked into the bowl. “Ah,” said one of them. “Soup.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a passage that is meant to stay with one character: {t}",
+   "ask": "who is the viewpoint character? | where does the narrator slip into another head? one view: {x} | mend it: tell the same through something that can be seen or heard, or as a guess; one way: {m} | does the viewpoint character understand the sign? decide, and show it | now try the opposite: let the viewpoint character draw the wrong conclusion from it | read it aloud: do you miss the thought that has gone?",
+   "watch": [
+    {
+     "see": "the sentence is simply cut out",
+     "means": "then it is gone, and with it what it told us",
+     "next": "what would be seen from outside?"
+    },
+    {
+     "see": "“seemed to be sorry” is put in",
+     "means": "allowed, and quickly done",
+     "next": "is there a deed that says it without “seemed”?"
+    },
+    {
+     "see": "the sign is so faint that nobody gets it",
+     "means": "common at first",
+     "next": "add a second one, a word that is spoken"
+    },
+    {
+     "see": "somebody would rather keep both minds",
+     "means": "then it is another kind of narrator, and that is fine",
+     "next": "do it on purpose, from the first line on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-room-two-people",
+   "can": "seen",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a waiting room",
+      "a": "somebody who has been waiting for three hours",
+      "b": "somebody who cleans it every evening"
+     },
+     {
+      "o": "a school yard at noon",
+      "a": "somebody whose first day it is",
+      "b": "somebody whose last day it is"
+     },
+     {
+      "o": "an attic",
+      "a": "somebody who wants to sell the house",
+      "b": "somebody who used to play there"
+     },
+     {
+      "o": "a market",
+      "a": "somebody who is hungry and has no money",
+      "b": "somebody who has to sell all the melons by six"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {o} | first: {a} | second: {b}",
+   "ask": "describe the place in six sentences through the eyes of the first person, with “he” or “she” | then the same place through the eyes of the second | do not say who it is, or what he or she feels | choose what is noticed first, what it is compared with, and what is not noticed at all | the same three things must stand in the place both times | a partner guesses the two people; alone: underline the words that give them away | use it on yourself: what do you notice first in a room?",
+   "watch": [
+    {
+     "see": "the two texts name different things",
+     "means": "it is a different place then",
+     "next": "keep three things the same, and change how they are seen"
+    },
+    {
+     "see": "the feeling is named: “sadly she saw”",
+     "means": "said, not shown",
+     "next": "which thing would this person look at for too long?"
+    },
+    {
+     "see": "the text says “I”",
+     "means": "then it is another kind of narrator",
+     "next": "put in “she”, and let the rest stand: what changes?"
+    },
+    {
+     "see": "the place is described like a list",
+     "means": "nobody is looking yet",
+     "next": "begin with what this person needs"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

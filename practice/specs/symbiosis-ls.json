@@ -30,7 +30,7 @@
  "errors": {
   "thinks-symbiosis-is-friendship": {
    "looks": "gives both a gain where one is harmed",
-   "suggests": "often hears symbiosis for good teamwork",
+   "suggests": "may be giving both a gain, since symbiosis is often heard as teamwork",
    "next": "ask the second partner: better or worse off?"
   },
   "overlooks-the-second-gain": {

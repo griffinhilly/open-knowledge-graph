@@ -11,7 +11,7 @@
    "next": "Ask, \"Does it tell whose?\""
   },
   "takes-it-for-a-name-word": {
-   "means": "Your child may think that it stands for a person.",
+   "means": "Your child may think that it stands for a person or a thing.",
    "next": "Ask, \"Does it point, ask, or just name?\""
   },
   "wrong-group": {

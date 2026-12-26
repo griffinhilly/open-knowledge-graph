@@ -17,61 +17,90 @@ status: draft
 # Fables: Stories That Teach Lessons
 
 ## Core Idea
-A fable is a brief story featuring animal characters that teaches a moral lesson. The moral is typically stated explicitly at the end. Fables are economical—they use simple characters and plots to illustrate universal truths about human behavior, decision-making, or consequences.
+A fable is a very short story built to show a lesson about how people act. The lesson is called the moral. Animals or things often play the parts, and each one stands for one way of acting. Look at what happens at the end, and why. A moral can be wise in one case and wrong in another.
 
 ## How It's Best Learned
-Read several fables and identify: Who are the characters? What choice or conflict drives the plot? What is the moral, and how does the story illustrate it? Are animal characters chosen for specific reasons (a fox for cunning, an ant for diligence)?
+You can do this alone or with any partner.
+
+1. Read one fable and stop before the moral.
+2. Say what each figure wants and does.
+3. Say how it ends.
+4. Ask what led to that end.
+5. Make up a moral in one sentence.
+6. Compare it with the printed one, if there is one. Two good morals can differ.
+7. Test yours. Which event shows it?
+8. Look for a case in your own world where it would be bad advice.
+
+If you are stuck, fill in this sentence: “Because someone did this, that happened.” Then say it about people in general.
 
 ## Common Misconceptions
-- Thinking fables lack sophistication because they're simple; their brevity is their strength.
-- Confusing the moral lesson with preaching; good fables show through action, not tell explicitly.
-- Assuming all morals in fables are obvious; many have layers of meaning.
+- “Every fable has animals.” Some have people, plants, tools or the wind.
+- “The moral is printed, so there is only one.” The same outcome can carry another lesson.
+- “A fable proves that its moral is true.” It was made up to show one case.
+- “A moral is any good advice.” It must be something that this story shows.
+- “Fables are only for small children.” Grown-ups have long used them to say risky things politely.
 
 ## Questions
 
 ```yaml
-- question: In Aesop's fable, a tortoise and a hare race. The hare, confident in speed, naps during the race. The tortoise wins by steady persistence. The stated moral is 'Slow and steady wins the race.' What is the deeper meaning of the fable, beyond the surface moral?
+- question: "“The scarf mocked the sock because nobody ever saw it. Then winter came, and the scarf was lost on a train. The sock was still in its boot.” Which moral does it show?"
   type: multiple-choice
   options:
-  - Only slow people succeed
-  - Going slowly is always better than going fast
-  - Overconfidence leads to failure; persistence and humility matter more than natural talent. The fable teaches that character—focus, determination, humility—can overcome raw ability
-  - Napping is bad
+  - "Take care of your clothes."
+  - "Whoever stands out is always lost."
+  - "A quiet place can be a safe one."
+  - "Winter is the hardest season."
   answer: 2
-  explanation: Fables teach through action and consequence, not just explicit morals. The tortoise's humility and focus, and the hare's arrogance, matter as much as their speed. The fable suggests that character traits like persistence and lack of arrogance are more valuable than talent alone. This is why the fable endures—it speaks to real human experience.
+  explanation: "The sock is hidden, and it is still there. “Always lost” is much too wide for one scarf. The other two are not what the story shows."
 
-- question: 'A fable shows a fox convincing a crow to drop a piece of cheese by flattering him: ''Your voice is so beautiful; sing for me!'' When the crow sings, the cheese falls and the fox takes it. The moral states: ''Beware of flatterers.'' Why does the fable show this through the specific characters of a fox and a crow?'
+- question: "“A duck practiced diving every day. When the pond froze over, she was the only one who knew where the ice was thin.” Somebody suggests: “Moral: Ducks like water.” What is wrong with it?"
   type: multiple-choice
   options:
-  - Foxes and crows are random choices
-  - Because these animals have traditional associations—the fox is known for cunning and trickery, the crow for vanity and a loud voice. These traits make the lesson vivid and believable. A fox manipulating through intelligence, and a crow being vulnerable to flattery, embodies the moral
-  - Because all fables use animals
-  - Because the animals have nothing to do with the moral
-  answer: 1
-  explanation: Fables aren't just simple stories—authors choose animals deliberately for their traditional traits. A fox represents cunning; a crow might represent gullibility or pride. This casting makes the moral memorable and illustrates it vividly. The animal characters are carefully selected to embody the lesson.
+  - "It names a fact and no lesson."
+  - "It is too long for a moral."
+  - "It is false, because not all ducks do."
+  - "It should stand at the beginning."
+  answer: 0
+  explanation: "A moral says something about how to act. A better one: what you practice may help you when you do not expect it."
 
-- question: 'True or False: The moral of a fable is always stated explicitly at the end.'
+- question: "A fable can leave out the moral and let the reader find it."
+  type: true-false
+  answer: true
+  explanation: "Many fables say it at the end, but not all of them. The outcome has to be clear enough."
+
+- question: "If a fable is well told, its moral is right in every case."
   type: true-false
   answer: false
-  explanation: While many fables state the moral explicitly (this is traditional), some leave the moral implicit, trusting readers to infer it from the action. Readers familiar with fable traditions still recognize the moral even if unstated. Modern retellings sometimes omit explicit morals, assuming readers understand what the story teaches.
+  explanation: "A fable is one made-up case. “Slow and steady” is good advice for a long task, and bad advice when the bus is leaving."
 
-- question: 'True or False: Fables are only for young children and have no value for older readers.'
-  type: true-false
-  answer: false
-  explanation: While fables are often taught to children, their brevity makes them effective for all ages. They address universal human dilemmas—greed, vanity, kindness, laziness—that remain relevant across lifespans. Many complex fables have layers of meaning that reveal themselves on repeated reading.
-
-- question: 'A fable shows a ant working diligently to store food for winter while a grasshopper plays and enjoys summer. When winter arrives, the grasshopper is hungry and asks the ant for food, but the ant refuses. The moral: ''Prepare for the future, or face hardship.'' What does this fable teach about consequences and human behavior?'
+- question: "“A squirrel gave half of her nuts to a stranger. In the winter she was hungry, and he was gone. In the spring somebody else gave her half of his.” Write a moral, and say which event shows it."
   type: short-answer
-  answer: The fable teaches that our choices (to work or play, to prepare or neglect) have consequences (plenty or hunger). Unlike lectures about responsibility, the fable demonstrates this through action and consequence. The grasshopper's suffering is the natural result of their choice, not punishment. This shows readers that the world operates on cause and effect—our choices today determine our circumstances tomorrow. The ant's refusal to help suggests that others cannot save us from consequences of our own choices.
-  explanation: This tests understanding that fables teach through showing consequences, not preaching. The story embodies the moral through a character's experience. Readers learn the lesson viscerally by seeing what happens, not by being told what to think.
+  answer: "For example: kindness may come back by another way. The third sentence shows it: the help comes from somebody else."
+  explanation: "A different moral is fine if you can point to the event. “Never give anything away” does not fit, because of the spring."
 ```
 
 ## Explainer
 
-Fables are ancient wisdom compressed into brief, memorable stories. Their power lies not in complexity but in economy—they distill a universal truth into a simple narrative that sticks with readers long after they finish. A fable stays with you because you've seen the principle played out, not just heard it explained.
+A crow sits in a tree with a piece of cheese. A fox says how fine the crow’s voice must be. The crow opens its beak to sing, the cheese falls, and the fox takes it. You have just read an old fable in four steps.
 
-The genius of fables is that they teach through action and consequence rather than lecture. Instead of saying "Overconfidence leads to failure," a fable shows a confident character making a choice, facing results, and learning (or failing to learn). Readers absorb the lesson by experiencing it through the story. This makes fables far more persuasive than direct advice because readers discover the moral themselves through the narrative.
+A fable is a very short story built to show a lesson about how people act. The lesson is called the moral. The figures are often animals that talk. Giving an animal or a thing the ways of a person is called personification.
 
-Animal characters are not decorative—they're essential to fable pedagogy. Traditional associations run deep: the fox embodies cunning, the lion courage, the owl wisdom, the ant diligence. By using these characters, fable authors activate readers' existing knowledge and make the story immediately meaningful. A fable about a vain crow being deceived by a flattering fox works because readers already associate crows with vocality and vanity. The animal characters carry cultural weight that makes the moral concrete.
+Each figure usually has one way of acting. The fox is sly, and the crow is vain, which means too proud of itself. So the story can be short.
 
-Fables often present choices with clear consequences. A character must choose between work and play, honesty and deception, kindness and cruelty. The fable doesn't say which choice is right—it shows what happens when each is made. This is what gives fables their enduring power: they model cause and effect in human behavior. They show that our choices have consequences we cannot escape. The best fables acknowledge that these consequences are natural, not punishment—they emerge from the structure of the world, from human nature itself. This is why fables survive for millennia: they speak to truths about how people actually work.
+Many old fables are linked with the name Aesop. He is said to have lived in ancient Greece. These tales were told and retold for a long time.
+
+Now find the moral of the crow and the fox.
+
+Step 1: ask what each one wants. The fox wants the cheese, and the crow wants to be admired.
+
+Step 2: ask what happens. The crow loses the cheese.
+
+Step 3: ask why. It believed the praise and opened its beak.
+
+Step 4: say it about people. “Be careful with someone who praises you to get something.”
+
+Check the sentence against the story. It does not say that all praise is false. One small story cannot show that.
+
+Is a moral always right? No. A moral fits its story, but life has other cases. A friend may praise your song because it is good.
+
+So read a fable twice. First ask what it shows. Then ask when that lesson would help, and when it would not.

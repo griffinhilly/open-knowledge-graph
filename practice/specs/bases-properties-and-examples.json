@@ -97,6 +97,16 @@
    "looks": "gives twice the number of H⁺",
    "suggests": "saw the two and multiplied",
    "next": "one unit takes care of two H⁺, so fewer units than H⁺ are needed"
+  },
+  "not-an-acid-so-a-base": {
+   "looks": "calls something neutral a base",
+   "suggests": "may think that whatever is not an acid must be a base",
+   "next": "ask whether H⁺ or OH⁻ is ahead, or neither"
+  },
+  "sees-an-acid-in-the-balance": {
+   "looks": "calls something neutral an acid",
+   "suggests": "may have missed that nothing is left over on either side",
+   "next": "ask whether H⁺ or OH⁻ is ahead, or neither"
   }
  },
  "tasks": [
@@ -320,8 +330,8 @@
       "t": "pure water at room temperature",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r23"
      },
@@ -329,8 +339,8 @@
       "t": "a drop with 40 H⁺ and 40 OH⁻",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r24"
      },
@@ -338,8 +348,8 @@
       "t": "salt from the shaker in pure water: it gives neither H⁺ nor OH⁻",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r25"
      },
@@ -347,8 +357,8 @@
       "t": "sugar in pure water: its molecules stay whole and give off no H⁺",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r26"
      },
@@ -356,8 +366,8 @@
       "t": "a strong acid and a strong base, exactly paired off, at room temperature",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r27"
      },
@@ -365,8 +375,8 @@
       "t": "a solution of pH 7.0 at room temperature",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r28"
      },
@@ -374,8 +384,8 @@
       "t": "a drop in which each H⁺ has exactly one OH⁻",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r29"
      },
@@ -383,8 +393,8 @@
       "t": "60 H⁺ met 60 OH⁻, and the pairs became water",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r30"
      },
@@ -392,8 +402,8 @@
       "t": "water with 3 H⁺ and 3 OH⁻ in a tiny speck",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r31"
      },
@@ -401,8 +411,8 @@
       "t": "a liquid that leaves red litmus red and blue litmus blue, pH 7",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r32"
      },
@@ -410,8 +420,8 @@
       "t": "the 25 OH⁻ missing from a drop with 25 extra H⁺ have been added",
       "g": "n",
       "e": {
-       "a": "takes-it-for-an-acid",
-       "b": "takes-it-for-a-base"
+       "a": "sees-an-acid-in-the-balance",
+       "b": "not-an-acid-so-a-base"
       },
       "w": "r33"
      }

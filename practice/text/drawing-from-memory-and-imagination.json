@@ -1,0 +1,174 @@
+{
+ "title": "Drawing from memory and imagination",
+ "intro": "You are learning to draw what is no longer in view and to compare it with the real thing. You also learn to build new things from known ones.",
+ "errors": {
+  "memory-is-a-photo": {
+   "means": "You may be taking memory for a photo, because it feels complete until you draw.",
+   "next": "Ask for a number: how many legs, buttons or windows?"
+  },
+  "calls-it-imagination": {
+   "means": "You may be calling a remembered thing invented, or the other way round.",
+   "next": "Ask whether such a thing was ever before your eyes."
+  },
+  "copying-is-remembering": {
+   "means": "You may be taking copying for remembering, because the drawing looks good while the model is there.",
+   "next": "Cover the model."
+  },
+  "misreads-the-gap": {
+   "means": "You may be drawing the wrong conclusion from the comparison, by judging how good it looks.",
+   "next": "Name one part, one number or one place that differs."
+  },
+  "no-rules-in-fantasy": {
+   "means": "You may think that made-up things need no rules.",
+   "next": "Ask where the lamp stands in your picture."
+  }
+ },
+ "tasks": {
+  "where-does-it-come-from": {
+   "title": "Where does it come from?",
+   "about": "This checks that you can tell looking, memory and imagination apart."
+  },
+  "what-the-gap-tells": {
+   "title": "What the gap tells",
+   "about": "This checks that you can read a comparison and decide what to do next."
+  },
+  "look-cover-draw-check": {
+   "title": "Look, cover, draw, check",
+   "materials": "the thing, a box to put over it, pencil, one colored pencil, paper",
+   "setup": "Your thing is {t}.",
+   "say": "1. Look for one minute without drawing. Say its parts and sizes.\n2. Cover it and draw from memory for three minutes.\n3. Uncover it. In color, mark what is missing, extra, misplaced or missized.\n4. Count the corrections.\n5. Write one place where you will look harder.\n6. Do rounds 2 and 3 on new sheets, old ones turned over.\n7. Compare the three numbers. Which mistake went away first?\n8. Tomorrow, draw it once more before looking. Then check.",
+   "watch": [
+    {
+     "see": "If you peek:",
+     "means": "The box is there to stop that.",
+     "next": "Write “peeked” on the sheet and go on."
+    },
+    {
+     "see": "If the numbers do not get smaller:",
+     "means": "You may be looking at the whole thing each time.",
+     "next": "Look only at the last gap."
+    },
+    {
+     "see": "If the drawing gets nicer but the mistakes stay:",
+     "means": "Neat is not the same as remembered.",
+     "next": "Count parts and compare sizes."
+    },
+    {
+     "see": "If some of it is lost again tomorrow:",
+     "means": "This happens to everyone.",
+     "next": "Take one short look, then draw once more."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse closed, blunt scissors and no knife."
+  },
+  "two-things-one-animal": {
+   "title": "Two things, one creature",
+   "materials": "a picture of each thing; animals only as pictures; pencil, paper",
+   "setup": "You join {a} and {b}: {w}.",
+   "say": "1. Draw each thing by looking, two minutes each. Note how parts join.\n2. Cover both studies.\n3. Make three tiny sketches, each joined in another place.\n4. Draw one larger. Which parts bend? What does it stand or hang on?\n5. Draw a small lamp in a corner and shade from there.\n6. Let one part cover another.\n7. Check: do shadows fall away from the lamp? Can each part move?\n8. Where you guessed, look at the model again and mend it.",
+   "watch": [
+    {
+     "see": "If the two things only lie side by side:",
+     "means": "They are not joined yet.",
+     "next": "Find a part that both have, such as a handle and a trunk."
+    },
+    {
+     "see": "If it looks flat:",
+     "means": "There is no overlap and no shade.",
+     "next": "Let one leg or part cover the body."
+    },
+    {
+     "see": "If you cannot begin:",
+     "means": "An empty sheet is hard for many people.",
+     "next": "Trace a study and change one part."
+    },
+    {
+     "see": "If it looks like a figure you know:",
+     "means": "Others have joined these things too.",
+     "next": "Change the place where they meet."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "from": "Where does this drawing come from? Tap one. Then tap the check mark.",
+  "from.l": "The model is in view while the hand draws.",
+  "from.m": "It was seen before and is now out of view.",
+  "from.i": "Known things are put together in a way nobody saw.",
+  "from.w1": "The kettle is in front of her.",
+  "from.w2": "The hand is there the whole time.",
+  "from.w3": "A photo in view is a model too.",
+  "from.w4": "She sees the roofs as she draws.",
+  "from.w5": "The shadow is on the paper in front of him.",
+  "from.w6": "Both have the shoe in view.",
+  "from.w7": "The poster is the model.",
+  "from.w8": "The picture stays in view.",
+  "from.w9": "You can measure only what is in view.",
+  "from.w10": "He looks at the duck again and again.",
+  "from.w11": "The kettle is not there, but she has seen it.",
+  "from.w12": "The page is shut. He uses what stayed.",
+  "from.w13": "It was seen, and it is gone. It may have gaps.",
+  "from.w14": "She saw it many times and does not see it now.",
+  "from.w15": "The cup is hidden, and he draws from memory.",
+  "from.w16": "The boat existed, and he saw it.",
+  "from.w17": "She has walked the way and recalls it.",
+  "from.w18": "Yesterday’s bridge is out of view.",
+  "from.w19": "While he drew, the back was hidden.",
+  "from.w20": "She has seen it often. It is not in view.",
+  "from.w21": "Kettles and chickens exist, a walking kettle does not.",
+  "from.w22": "Nobody has seen this house.",
+  "from.w23": "Harbor and moon are known. Together they are new.",
+  "from.w24": "She changes a known thing into a new one.",
+  "from.w25": "Nobody can have seen that street.",
+  "from.w26": "The parts are known, the animal is new.",
+  "from.w27": "Clocks are real, the workers are made up.",
+  "from.w28": "No such fruit was ever before his eyes.",
+  "from.w29": "She builds a figure from words and from things she knows.",
+  "from.w30": "It rests on what she knows, but it is new.",
+  "gap.i1": "What did your memory change? Tap one. Then tap the check mark.",
+  "gap.i1.why": "The height is right. 5 instead of 8 is too narrow.",
+  "gap.i2": "What do you look at next time? Tap one. Then tap the check mark.",
+  "gap.i2.why": "The gap tells you where to look: the bars.",
+  "gap.i3": "What do the numbers show? Tap one. Then tap the check mark.",
+  "gap.i3.why": "They tell about this bicycle. A tractor would need a new look.",
+  "gap.i4": "What has Noor not tested yet? Tap one. Then tap the check mark.",
+  "gap.i4.why": "Copying shows seeing. Only covering tests memory.",
+  "gap.i5": "Choose one. Tap one. Then tap the check mark.",
+  "gap.i5.why": "Counting shows what is missing. Nice or not says nothing about it.",
+  "gap.i6": "What does this suggest? Tap one. Then tap the check mark.",
+  "gap.i6.why": "We use coins without looking at details.",
+  "gap.i7": "What does the drawing prove? Tap one. Then tap the check mark.",
+  "gap.i7.why": "People may be honest and still remember a thing that was not there.",
+  "gap.i8": "What looks wrong? Tap one. Then tap the check mark.",
+  "gap.i8.why": "Shadows fall away from the light, for dragons too.",
+  "gap.i9": "How does the viewer know that the castle is far off? Tap one. Then tap the check mark.",
+  "gap.i9.why": "What covers another thing lies in front of it.",
+  "gap.i10": "What do you do next? Tap one. Then tap the check mark.",
+  "gap.i10.why": "The gap sends you back to looking, for the part that failed.",
+  "gap.i11": "What is true? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Looking fills the store that memory and invention draw on.",
+  "gap.i12": "Choose one. Tap one. Then tap the check mark.",
+  "gap.i12.why": "Words and comparisons, such as “spout as high as the lid”, give memory something to hold.",
+  "gap.i13": "What has got better? Tap one. Then tap the check mark.",
+  "gap.i13.why": "First comes the part, then its size and place.",
+  "gap.i14": "What kind of gap is that? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Both houses are there. Only their order is wrong.",
+  "gap.i15": "What could make it more believable? Tap one. Then tap the check mark.",
+  "gap.i15.why": "Borrow the place from an animal that flies.",
+  "gap.i16": "What does day 8 test? Tap one. Then tap the check mark.",
+  "gap.i16.why": "A test after some time shows what has stayed.",
+  "gap.i17": "Where can you look first? Tap one. Then tap the check mark.",
+  "gap.i17.why": "A new thing is built from known ones.",
+  "gap.i18": "Which one shows more of the lamp? Tap one. Then tap the check mark.",
+  "gap.i18.why": "The test asks what was remembered, not how neat the lines are.",
+  "gap.i19": "What is this drawing? Tap one. Then tap the check mark.",
+  "gap.i19.why": "It says “tree”, but tells nothing about any one tree. Look at a real one.",
+  "gap.i20": "Where do you look in the next round? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Use the time where the gap is.",
+  "gap.i21": "What is the simplest repair? Tap one. Then tap the check mark.",
+  "gap.i21.why": "One lamp for all makes them stand in the same place.",
+  "gap.i22": "What do you lose? Tap one. Then tap the check mark.",
+  "gap.i22.why": "Correct in another color. Then you still see the gap."
+ }
+}

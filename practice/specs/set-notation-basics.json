@@ -45,7 +45,7 @@
   },
   "mixes-in-and-not-in": {
    "looks": "reads ∈ as ∉ or the other way round",
-   "suggests": "the stroke through the sign is easy to miss",
+   "suggests": "the signs ∈ and ∉ differ only by a stroke, so they are easy to mix up",
    "next": "read it aloud: is in, is not in"
   },
   "takes-a-set-for-its-member": {

@@ -93,6 +93,11 @@
    "looks": "picks a group that does not fit",
    "suggests": "may be guessing, or may not know yet what the question means",
    "next": "say in your own words what the question asks, then try one easy number"
+  },
+  "wants-more-than-it-needs": {
+   "looks": "says a number is missing, though one sum is enough",
+   "suggests": "may be put off by an extra number, or may expect more to be told",
+   "next": "ask: what is the question? Which numbers do you need for it?"
   }
  },
  "tasks": [
@@ -622,7 +627,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w1"
      },
@@ -640,7 +645,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w3"
      },
@@ -676,7 +681,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w7"
      },
@@ -703,7 +708,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w10"
      },
@@ -730,7 +735,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w13"
      },
@@ -757,7 +762,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w16"
      },
@@ -784,7 +789,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w19"
      },
@@ -811,7 +816,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w22"
      },
@@ -838,7 +843,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w25"
      },
@@ -865,7 +870,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w28"
      },
@@ -892,7 +897,7 @@
       "g": "one",
       "e": {
        "two": "sees-too-many-steps",
-       "gone": "thinks-something-is-missing"
+       "gone": "wants-more-than-it-needs"
       },
       "w": "w31"
      },

@@ -20,62 +20,87 @@ status: validated
 # Color: Light and Pigment
 
 ## Core Idea
-Color exists as both light and physical pigment, and understanding both is crucial for effective visual communication. Light-based color (RGB) mixes additively and behaves differently than pigment-based color (RYB/CMY), which mixes subtractively. Color properties—hue (the color itself), saturation (color intensity), value (lightness/darkness), and temperature (warm/cool)—create emotional associations and spatial effects. These fundamentals enable intentional color choices in every design context.
+You see a color when light reaches your eye. A screen sends out light itself. Paint and ink send back part of the light that falls on them and soak up the rest. A pigment is the colored powder that does this in paint or ink. So a painted thing’s color depends on the lamp too: with no red light, a red thing looks nearly black.
 
 ## How It's Best Learned
-Experiment with both light-based color (RGB on screens) and pigment-based color (paint mixing) to understand the differences. Observe how colors behave in different lighting conditions and on different backgrounds.
+1. Pick five colored things and name their colors by a window.
+2. In the evening, name them again by your usual lamp. Do not look at your first list.
+3. Ask of each color around you: does it send out light, send light back, or let light through?
+4. Test your answer in your head: would I see this in a dark room?
+5. Before you choose clothes, paint or pencils, look at them in the light where they will be seen.
+
+If some colors are hard to tell apart, work with the names on the labels and with light and dark. A partner can help with names.
+
+If you are stuck, draw three boxes marked light, thing and eye, with an arrow from one to the next. Never look into a lamp or at the Sun.
 
 ## Common Misconceptions
-- Assuming the same color model works everywhere—RGB colors on screens won't print the same using CMYK inks.
-- Thinking color mixing follows the same rules whether using light or pigment—additive light mixing and subtractive pigment mixing are fundamentally different processes.
+- “The color is in the thing.” The thing decides what it sends back, but the lamp decides what there is to send.
+- “A colored lamp paints everything in its color.” Under green light a red card looks nearly black, not green.
+- “Black things send out black light.” Black is what you see where hardly any light comes back.
+- “Paint and screens work the same way.” One returns light and the other makes it: switch off the room lamp, and only the screen is left.
+- “If I see it as white, the light is white.” Your brain corrects for ordinary lamps.
 
 ## Questions
 
 ```yaml
-- question: "A lighting designer combines a red spotlight and a green spotlight so their beams overlap on a white stage floor. What color appears in the overlapping area?"
+- question: "A card sends back only red light. The only lamp in the room sends only green light. How does the card look?"
   type: multiple-choice
   options:
-    - "Brown, because mixing two colors together always produces a muddied result"
-    - "Yellow, because red and green light mix additively to stimulate color receptors in a new combination"
-    - "Black, because combining colors absorbs wavelengths and produces darkness"
-    - "Orange, because red and green are adjacent on the color wheel"
-  answer: 1
-  explanation: "This is the classic counterintuitive result of additive color mixing. Red and green light combined produce yellow — not because of any artistic color wheel, but because the eye's color receptors respond to the combined wavelengths in a way that we perceive as yellow. Additive mixing always moves toward white (all wavelengths present), not toward black. Option C is the pigment-mixing instinct applied incorrectly to light."
+    - "Red, because that is its color"
+    - "Yellow, since red and green add up"
+    - "Green, like the lamp"
+    - "Nearly black"
+  answer: 3
+  explanation: "The lamp sends no red, and the card soaks up the green, so hardly any light comes back. Red and green add up to yellow only when both kinds of light reach your eye."
 
-- question: "Why does mixing all pigment colors together produce a dark, muddy result rather than white?"
+- question: "Which of these colors would you still see with every other light in the room off?"
   type: multiple-choice
   options:
-    - "Because pigments are impure and real-world mixing always introduces contamination"
-    - "Because pigment mixing is subtractive — each pigment absorbs more wavelengths, so the combined mixture reflects very little light back to the eye"
-    - "Because the RYB color wheel has different primaries than RGB, so full-spectrum mixing behaves differently"
-    - "Because pigments are denser than light and cannot combine at full intensity"
+    - "The red cover of a book"
+    - "The blue of a phone screen"
+    - "The green of a painted chair"
+    - "The yellow of a lemon"
   answer: 1
-  explanation: "Each pigment works by absorbing (subtracting) certain wavelengths and reflecting others. A red pigment absorbs non-red wavelengths; a blue pigment absorbs non-blue wavelengths. When mixed, they absorb each other's reflected wavelengths, leaving very little light to reflect back — the result is dark and approaching black. More pigments = more absorption = darker result. This is the opposite of light mixing, where more = brighter."
+  explanation: "The screen makes its own light. The cover, the chair and the lemon only send back light that falls on them."
 
-- question: "Diagonal lines in a composition feel more dynamic than horizontal lines because they suggest instability and implied motion to viewers."
+- question: "A white sheet of paper looks red if only red light falls on it."
   type: true-false
   answer: true
-  explanation: "This question tests understanding of line direction energy as described in composition principles. Horizontal lines echo the ground and a body at rest — they feel stable. Diagonal lines are neither resting nor standing; they imply falling or rising, which our visual system reads as motion. This is why value (in color) and direction (in line) both communicate kinetic or emotional content independent of subject matter."
+  explanation: "White paper sends back every kind of light about equally. Here it gets only red, so only red comes back."
 
-- question: "The primary colors for mixing light (RGB) are the same as the primary colors for mixing paint (RYB)."
+- question: "The color of a painted wall is always the same, whatever lamp shines on it."
   type: true-false
   answer: false
-  explanation: "Additive (light) primaries are red, green, and blue (RGB). Subtractive (pigment) primaries are traditionally red, yellow, and blue (RYB) in painting, or more precisely cyan, magenta, and yellow (CMY) in printing. These systems are different because they operate on opposite physical principles — adding light versus subtracting wavelengths. Confusing the two systems is one of the most common errors when moving between screen design and print or paint."
+  explanation: "The paint stays the same, but another lamp sends other light, so other light comes back. Your brain hides small changes."
 
-- question: "Explain why combining all colors of light produces white, while combining all pigment colors produces black (or near-black)."
+- question: "You buy socks that look black in the shop. By the window at home they are dark blue. What happened?"
   type: short-answer
-  answer: "Light mixing is additive: each color adds more wavelengths to the mix, so combining all of them produces the full visible spectrum, which we perceive as white. Pigment mixing is subtractive: each pigment absorbs (removes) wavelengths rather than adding them. Combining all pigments means every wavelength is absorbed by some pigment, leaving almost no light reflected back — which we perceive as black."
-  explanation: "The underlying mechanism determines the result. A screen emits light, so combining all channels adds energy. A pigment reflects light, so each added pigment reduces what reflects. This is why the same intuition (mix everything = neutral) produces opposite results in the two systems, and why an artist mixing paints and a screen designer mixing RGB colors must think about color completely differently."
+  answer: "The socks did not change. The shop lamp had little blue light in it, so little blue came back. Daylight has more blue, and the socks send it back."
+  explanation: "That is why people carry clothes to the window before they buy them."
 ```
 
 ## Explainer
 
-Your understanding of visual perception gives you the foundation to see why color is not a single, simple phenomenon. Color is how our eyes and brain interpret electromagnetic radiation — but as artists and designers, we work with color in two fundamentally different systems, and confusing them is one of the most common sources of frustration in visual work.
+You buy socks that look black in the shop. At home, by the window, they are dark blue. The socks did not change on the way. The light did.
 
-**Additive color** is the color of light itself. Screens, projectors, and stage lighting all work this way. The primary colors are red, green, and blue (RGB), and when you combine all three at full intensity, you get white light. This is counterintuitive if you have ever mixed paints — combining all your paints together never produces white. The reason is that light adds energy: each color contributes more wavelengths to the mix, so the result gets brighter. Red light plus green light produces yellow, which seems strange until you realize your eye's color receptors are simply being stimulated in a new combination.
+Color starts with light. Sunlight and white lamps hold many colors at once. In a simple model we count three: red, green and blue.
 
-**Subtractive color** is the color of pigments, inks, and dyes. When light hits a red apple, the apple's surface absorbs most wavelengths and reflects back primarily red ones. Each layer of pigment subtracts (absorbs) more wavelengths, so mixing more colors together makes the result darker, not brighter. The subtractive primaries are cyan, magenta, and yellow (CMY) — or in traditional painting, roughly red, yellow, and blue (RYB). Mixing all subtractive primaries together theoretically produces black, because all wavelengths are absorbed. In practice, printing uses a separate black ink (the K in CMYK) because pigment mixing never produces a true, rich black on its own.
+A color can reach your eye in three ways. It can be sent out, which means the thing makes its own light, like a screen or a flame. It can be sent back, like paint, print or a leaf. Or it can be let through, like stained glass or a filter, a colored sheet that light passes through.
 
-Beyond the light-versus-pigment distinction, every color has four properties you need to control independently. **Hue** is the color family — red, blue, green, orange. **Saturation** (also called chroma or intensity) describes how pure or vivid the color is versus how gray or muted. **Value** is the lightness or darkness of the color, and it is arguably the most important property for creating readable compositions — a painting can work in grayscale if values are strong, but it will fail in full color if values are muddled. Finally, **temperature** describes where a color falls on the warm-cool spectrum: reds, oranges, and yellows feel warm; blues and blue-greens feel cool. Temperature is relative — a red-orange is warm next to blue, but cool next to pure red-orange placed beside bright yellow.
+Paint and ink hold pigment, a colored powder. A pigment soaks up part of the light (it absorbs it) and sends back the rest (it reflects it).
 
-These four properties interact constantly. A warm, saturated color at high value (like bright yellow) feels close and energetic. A cool, desaturated color at low value (like a grayed blue) feels distant and quiet. Understanding this interaction lets you make intentional decisions: choosing a color palette that serves the mood, ensuring readability through value contrast, and avoiding the common trap of selecting colors that look good in isolation but clash or flatten when placed together in a composition.
+Take a yellow scarf that sends back red and green light.
+
+1. Daylight has red, green and blue. The red and green come back. Your eye calls that mix yellow.
+2. Now use a lamp with only red light. Red comes back, so the scarf looks red.
+3. Now use a lamp with only blue light. The scarf has nothing it can send back, so it looks nearly black.
+
+That is one scarf with three looks, and the scarf never changed.
+
+Real things are not so tidy. A red apple also sends back some orange and a little of the rest. The simple model still tells you which way the color will go.
+
+Your brain helps too. It compares a thing with everything around it and corrects for the lamp. So white paper seems white by lamp and by day. This is called color constancy. With a strong colored lamp, the correction fails.
+
+The lesson for everyday life is short: choose colors in the light in which they will be seen.
+
+What happens when two colors are mixed is on the next page, about mixing colors.

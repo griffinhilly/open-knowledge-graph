@@ -22,63 +22,83 @@ status: draft
 # Myth Function: Cosmological, Social, and Psychological
 
 ## Core Idea
-Myths serve multiple interconnected functions: cosmological (explaining the structure and origin of the universe), social (justifying and maintaining social hierarchies), and psychological (integrating unconscious material). A single myth often operates simultaneously on all three levels, making myths multivalent and culturally productive.
+You can ask three questions of a myth. What does it say about the world? How should people live together? What does it do for a listener? Scholars call this the work, or function, of a myth. One story can do more than one kind of work, and each answer needs its own evidence.
 
 ## How It's Best Learned
-Select a myth and analyze it through three lenses—cosmological structure, social implications, and psychological material. Read anthropological and psychological interpretations to see how different analysts weight these functions.
+1. Take one short myth, for example the story of Prometheus.
+2. Write one sentence on the world, one on living together and one on the inner life.
+3. Put behind each what it rests on: the text, the life of the people or a listener.
+4. Look for the weakest of the three.
+5. Ask somebody else for a fourth answer that you did not have. If you are alone, try to find one yourself.
+6. Replace every “in order to” with “it was used to” or “it can.”
+
+If you are stuck, ask only: “What would be forbidden, allowed or explained by this story?”
 
 ## Common Misconceptions
-Myth's primary function is to explain natural phenomena. (Pre-scientific explanation is one function among many; social and psychological functions often dominate.) All myths within a culture serve identical functions. (Myths vary in their primary work.)
+- “Myths are there to explain nature because people had no science.” That is one kind of work, and often not the main one.
+- “Each myth has exactly one function.” Prometheus speaks to all three questions.
+- A story that helps a king was not always invented by him. It may be older and only be used by him.
+- “A function is the meaning.” The story also has beauty, jokes and riddles that serve no purpose.
+- “Unconscious work” is not a proven thing. It is a theory, and to know what a listener feels you must ask.
 
 ## Questions
 
 ```yaml
-- question: What is meant by the 'cosmological function' of myth?
+- question: "“Our clan may fish here, for our foremother found the bay.” Which work of a story is this?"
   type: multiple-choice
   options:
-  - Myth's ability to entertain audiences with exciting stories
-  - Myth's encoding of a culture's understanding of the structure and origin of the universe, reality, and the place of humans within it
-  - Myth's role in justifying social hierarchies and power structures
-  - Myth's psychological work of integrating unconscious and conscious material
-  answer: 1
-  explanation: 'The cosmological function of myth addresses ultimate questions about existence: How did the universe come to be? What is its fundamental structure? What is the relationship between the divine and the material? How do humans fit into this cosmos? These are not scientific questions but metaphysical and theological ones.'
+    - "It comforts a sad listener"
+    - "It explains how the sea began"
+    - "It describes the first animals"
+    - "It gives a group a right"
+  answer: 3
+  explanation: "The story is used to say who may do what. This is the social side of a myth."
 
-- question: How do myths simultaneously serve social, cosmological, and psychological functions?
+- question: "“Hearing this myth makes people less afraid.” Where would you have to check this?"
   type: multiple-choice
   options:
-  - Different myths serve different single functions; they don't overlap
-  - A single myth often encodes social hierarchies within a cosmic narrative while also processing psychological material, making it multivalent and culturally productive
-  - Myths serve these functions sequentially—first social, then cosmological, then psychological
-  - The three functions are unrelated aspects of mythology
-  answer: 1
-  explanation: The power of myths lies in their multivalence. A creation myth, for example, establishes cosmic order (cosmological), embeds gender or class hierarchies as divinely ordained (social), and processes anxieties about origins and mortality (psychological). The same myth operates on multiple registers simultaneously.
+    - "In the lists of the kings"
+    - "In the oldest copy of the text"
+    - "On the coins of the city"
+    - "With the people who hear it"
+  answer: 3
+  explanation: "Fear is felt by listeners. No page, coin or list can show whether they feel less of it."
 
-- question: All myths within a single culture serve the same primary function.
+- question: "One and the same myth can do several kinds of work."
+  type: true-false
+  answer: true
+  explanation: "Prometheus says something about fire, about power and about courage. Different listeners may use different sides of it."
+
+- question: "All myths were invented to explain nature before there was science."
   type: true-false
   answer: false
-  explanation: Different myths within a culture emphasize different functions. A trickster tale might primarily serve psychological functions, while a creation myth emphasizes cosmological functions, and a hero myth might justify social hierarchies. The variation reflects the complexity of cultural meaning-making.
+  explanation: "Some explain nature. Others support a right, bind a group or give comfort, and often one story does several of these."
 
-- question: The psychological function of myth refers to entertainment value and emotional engagement with narrative.
-  type: true-false
-  answer: false
-  explanation: The psychological function refers to myth's work of processing unconscious material, integrating contradictions, and mediating between conscious desire and cultural constraint—not merely entertainment. Myths allow communities to unconsciously explore anxieties, desires, and conflicts.
-
-- question: Choose a well-known myth and explain how it operates simultaneously on cosmological, social, and psychological levels.
+- question: "Take one myth and name two different kinds of work that it can do."
   type: short-answer
-  answer: "In the Prometheus myth, the theft of fire marks the boundary between gods and humans (cosmological), sets out human dependence on and defiance of divine power (social), and works through the desire for knowledge against the fear of punishment (psychological). One story does all three kinds of work at once."
-  explanation: 'Consider the myth of Prometheus stealing fire for humans. Cosmologically, it establishes the relationship between divine order and human transgression—the stealing of fire marks a boundary between divine and human realms. Socially, it justifies hierarchy (gods control knowledge and power; humans are subordinate) while also justifying human aspiration and rebellion against oppressive limits. Psychologically, it processes the human desire for knowledge and autonomy against the fear of punishment and loss. The same myth encodes a cosmology, a social arrangement, and psychological conflict. Different audiences may emphasize different layers: ancient Greeks might foreground the cosmological boundary, while modern readers might emphasize psychological or social critique. This multivalence is what makes myths endure.'
+  answer: "The story of Baucis and Philemon says that you must open your door to a guest. It can also comfort people who are afraid of being left alone."
+  explanation: "A good answer says for each kind of work what it rests on: the text, the life of the people or a listener."
 ```
 
 ## Explainer
 
-Myths are not single-purpose narratives. They function simultaneously on multiple registers—cosmological, social, and psychological—and this multivalence is central to their cultural power and persistence. When we analyze a myth, we must ask not just "what story does it tell?" but "what work is this story doing in the culture?"
+The **function** of a myth is its work: what does the story do? You can ask three questions.
 
-The cosmological function of myth addresses fundamental questions about existence and reality. Creation myths, cosmologies, and myths about the divine order answer questions that science cannot fully address: Why does something exist rather than nothing? What is the ultimate structure of reality? Is the cosmos orderly or chaotic? How do humans relate to the divine and to nature? These are not scientific questions seeking empirical verification but metaphysical questions seeking meaning and understanding. A culture's creation myth encodes its answers to these questions, establishing a worldview that shapes how members of that culture understand their place in the universe.
+The first is about the world. Scholars call this the **cosmological** function. The second is about living together, the **social** function. The third is about the inner life, the **psychological** function.
 
-The social function of myth is the way myths encode, justify, and maintain social hierarchies and relationships. By embedding social arrangements in cosmic narrative, myths make those arrangements seem inevitable rather than contingent. Gender roles, kinship structures, caste systems, and political hierarchies are presented not as human choices but as reflections of cosmic order. A myth that presents women as created after and from men's bodies, for example, is not making a biological claim but a social one: it justifies male priority through cosmological narrative. The authority of myth allows cultures to pass these social arrangements across generations without explicitly teaching them—they are absorbed through story.
+**A worked example** is Prometheus, after the Greek poet Hesiod. The gods have hidden fire. Prometheus steals it in a hollow stalk and brings it to people. Zeus has him put in chains.
 
-The psychological function of myth involves the processing of unconscious material, the integration of contradictions, and the mediation between conscious desire and cultural constraint. Myths allow communities to explore anxieties, forbidden desires, and conflicts at a symbolic remove. A myth about a son who kills his father and marries his mother (as in the Oedipal myth) is processing psychological material about family dynamics, autonomy, and prohibition. The mythic form allows this material to be explored without direct confrontation—it is narrative, not lived reality. Through myth, individuals unconsciously confront and process psychological material that their culture both requires (filial obedience, sexual prohibition) and makes psychologically difficult.
+1. World: the story says why people have fire. There is a border between gods and people. The evidence is the text.
+2. Living together: it may say that whoever takes from those above is punished. It may say that somebody dares to do it for others. How was the story used? In Athens there was a torch race in honor of Prometheus. So people celebrated the gift.
+3. Inner life: may I break a rule in order to help? For this you need evidence from listeners.
+4. What is left over? The hollow stalk is a detail that is simply good.
 
-What makes myths particularly powerful and culturally productive is that these three functions operate simultaneously and reinforce each other. A single myth establishes a cosmology, justifies a social arrangement, and processes psychological conflict. This makes myths simultaneously functional for the culture (they transmit values and maintain order) and meaningful for individuals (they provide psychological work and understanding). Moreover, because myths operate multivalently, they can speak to different audiences in different ways. An ancient audience might read a myth primarily for its cosmological significance; a medieval audience might foreground its social dimensions; a modern audience might focus on its psychological work. Yet the myth endures because it has sufficient depth to reward multiple interpretations.
+**One story can have several uses.** A myth can support a ruler. The family of the Roman emperor Augustus claimed to descend from the goddess Venus. People can also turn a story against rulers.
+
+**Two scholars** had their own answers. Bronislaw Malinowski called myth a **charter**, like a paper that gives rights. Joseph Campbell named four functions, with awe, or wonder, as the first. Both are ways of looking, not laws.
+
+**How to check.** Some claims you can check in the text. Some need the life of the people who told the story. Others need the listeners themselves. You cannot read “this myth makes people brave” off the page.
+
+**Careful words.** “It was used to” can be shown. “It exists in order to” is hard to prove.
 
 

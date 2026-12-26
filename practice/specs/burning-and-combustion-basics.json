@@ -82,6 +82,11 @@
    "looks": "picks something that the text does not support",
    "suggests": "may be guessing",
    "next": "read the text again and tell it in your own words"
+  },
+  "keeps-the-lighter": {
+   "looks": "would take or pass on a lighter that was found",
+   "suggests": "may want to keep it safe, or may not see the danger",
+   "next": "say: a lighter stays where it is; you tell a grown-up, who takes it away"
   }
  },
  "tasks": [
@@ -562,8 +567,8 @@
       "show": "You find a lighter on a bench in the park.",
       "a": "Leave it there and tell a grown-up.",
       "no": {
-       "Take it home and keep it in a drawer.": "child-fights-fire",
-       "Give it to a friend.": "child-fights-fire"
+       "Take it home and keep it in a drawer.": "keeps-the-lighter",
+       "Give it to a friend.": "keeps-the-lighter"
       }
      },
      {

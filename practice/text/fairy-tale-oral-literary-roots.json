@@ -25,6 +25,14 @@
   "sees-a-contradiction": {
    "means": "The evidence may only be too weak.",
    "next": "Ask whether both can be true at once."
+  },
+  "misses-the-contradiction": {
+   "means": "You may have missed that evidence and claim cannot both be true.",
+   "next": "Ask whether both can be true at once."
+  },
+  "doubts-a-sound-claim": {
+   "means": "You may be looking for a contradiction where the two agree.",
+   "next": "Ask whether both can be true at once."
   }
  },
  "tasks": {

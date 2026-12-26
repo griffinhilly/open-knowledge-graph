@@ -77,6 +77,11 @@
    "looks": "chooses motion",
    "suggests": "may think of what comes next",
    "next": "freeze the picture: is anything moving now?"
+  },
+  "overlooks-the-motion": {
+   "looks": "sees stored energy where something is moving",
+   "suggests": "may have missed that it is moving right now",
+   "next": "freeze the picture and ask whether it is waiting or on its way"
   }
  },
  "tasks": [
@@ -532,8 +537,8 @@
       "t": "a ball rolling along a level lane",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r23"
      },
@@ -541,8 +546,8 @@
       "t": "an arrow just after it has left the bow",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r24"
      },
@@ -550,8 +555,8 @@
       "t": "a diver speeding into the water",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r25"
      },
@@ -559,8 +564,8 @@
       "t": "wind blowing over flat land",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r26"
      },
@@ -568,8 +573,8 @@
       "t": "a pendulum racing through its lowest point",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r27"
      },
@@ -577,8 +582,8 @@
       "t": "a skater gliding over level ice",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r28"
      },
@@ -586,8 +591,8 @@
       "t": "a spinning top on the floor",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r29"
      },
@@ -595,8 +600,8 @@
       "t": "a train at full speed on a level track",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r30"
      },
@@ -604,8 +609,8 @@
       "t": "a jumper leaving the trampoline bed at top speed",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r31"
      },
@@ -613,8 +618,8 @@
       "t": "a toy car just let go by its unwound spring",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r32"
      },
@@ -622,8 +627,8 @@
       "t": "a river rushing across a plain",
       "g": "mo",
       "e": {
-       "el": "takes-it-for-elastic",
-       "hi": "takes-it-for-height"
+       "el": "overlooks-the-motion",
+       "hi": "overlooks-the-motion"
       },
       "w": "r33"
      }

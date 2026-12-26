@@ -40,11 +40,6 @@
    "suggests": "may look at the white part",
    "next": "ask: which part is colored?"
   },
-  "compares-the-two-parts": {
-   "looks": "writes 2/4 when 2 parts of 6 are meant",
-   "suggests": "may set one kind of part against the other kind",
-   "next": "count all the parts: that is the bottom number"
-  },
   "wrong-group": {
    "looks": "puts it in another group",
    "suggests": "may be guessing, or worked too fast",
@@ -74,6 +69,16 @@
    "looks": "sees a 3 or a 4 and says 3/4",
    "suggests": "may look at one number only",
    "next": "say both numbers: how many in all, how many colored?"
+  },
+  "overlooks-the-sizes": {
+   "looks": "says no though one cannot tell",
+   "suggests": "may have missed that the parts differ in size",
+   "next": "ask: are all the parts the same size? Can we know how much is colored?"
+  },
+  "sets-colored-against-white": {
+   "looks": "takes 3 colored and 4 white for three fourths",
+   "suggests": "may have set the colored parts against the white parts",
+   "next": "count all the parts; that is the bottom number"
   }
  },
  "tasks": [
@@ -552,7 +557,7 @@
       "t": "7 equal parts, 3 colored",
       "g": "no",
       "e": {
-       "yes": "compares-the-two-parts",
+       "yes": "sets-colored-against-white",
        "open": "doubts-equal-parts"
       }
      },
@@ -592,7 +597,7 @@
       "t": "14 equal parts, 6 colored",
       "g": "no",
       "e": {
-       "yes": "compares-the-two-parts",
+       "yes": "sets-colored-against-white",
        "open": "doubts-equal-parts"
       }
      },
@@ -641,7 +646,7 @@
       "g": "open",
       "e": {
        "yes": "counts-the-parts-only",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -649,7 +654,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -657,7 +662,7 @@
       "g": "open",
       "e": {
        "yes": "counts-the-parts-only",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -665,7 +670,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -673,7 +678,7 @@
       "g": "open",
       "e": {
        "yes": "counts-the-parts-only",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -681,7 +686,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -689,7 +694,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -697,7 +702,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -705,7 +710,7 @@
       "g": "open",
       "e": {
        "yes": "counts-the-parts-only",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -713,7 +718,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -721,7 +726,7 @@
       "g": "open",
       "e": {
        "yes": "counts-the-parts-only",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      },
      {
@@ -729,7 +734,7 @@
       "g": "open",
       "e": {
        "yes": "wrong-group",
-       "no": "counts-the-parts-only"
+       "no": "overlooks-the-sizes"
       }
      }
     ]

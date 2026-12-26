@@ -40,6 +40,16 @@
    "looks": "misses that the halves match",
    "suggests": "may go too fast",
    "next": "fold it in your mind: which part lands on which?"
+  },
+  "looks-for-sides-only": {
+   "looks": "sees two unlike sides where parts go around a middle",
+   "suggests": "may be looking for two sides only",
+   "next": "put a finger on the middle: what happens when you go around it?"
+  },
+  "takes-the-gap-for-a-middle": {
+   "looks": "sees parts around a middle where two sides differ",
+   "suggests": "may take the space between the things for a middle point",
+   "next": "ask: do the parts go all the way around, or do they stand on two sides?"
   }
  },
  "lines": {
@@ -134,7 +144,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -142,7 +152,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -150,7 +160,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -158,7 +168,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -166,7 +176,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -174,7 +184,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -182,7 +192,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -190,7 +200,7 @@
       "g": "around",
       "e": {
        "mirror": "overlooks-the-middle",
-       "unlike": "overlooks-the-middle"
+       "unlike": "looks-for-sides-only"
       }
      },
      {
@@ -198,7 +208,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -206,7 +216,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -214,7 +224,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -222,7 +232,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -230,7 +240,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -238,7 +248,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -246,7 +256,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      },
      {
@@ -254,7 +264,7 @@
       "g": "unlike",
       "e": {
        "mirror": "takes-unlike-for-a-mirror",
-       "around": "takes-unlike-for-a-mirror"
+       "around": "takes-the-gap-for-a-middle"
       }
      }
     ]

@@ -21,63 +21,84 @@ status: draft
 # Cognitive Reappraisal: Changing How You Think About It
 
 ## Core Idea
-Cognitive reappraisal is the skill of changing how you interpret a situation to change how you feel about it. If you fail a test, you could think 'I'm stupid' (which makes you feel hopeless) or 'I didn't prepare enough — I know what to study next time' (which feels manageable). The situation is the same; what changes is your thinking about it. This is one of the most powerful emotional regulation tools because you can use it anywhere, anytime.
+Reappraisal means looking at an event again and finding a reading that is truer or wider. It does not mean painting it pretty: the bad part stays in. It helps most with what you cannot change; what can be changed is better changed. If somebody hurts you, your thought is not the problem; tell a grown-up you trust. The first thought comes by itself, and the second takes practice.
 
 ## How It's Best Learned
-Practice the 'thought swap' exercise: write down a negative thought about a recent event, then brainstorm three alternative ways to think about the same event. Discuss how different thoughts about the same situation create different emotions. Analyze characters in books or movies and identify moments where reappraisal could have changed the outcome.
+Work alone or with any partner. If somebody hurts you, no new thought is needed, but help.
+
+1. Take an event from a book, or invent one.
+2. Write the first thought that comes.
+3. Write two columns: what speaks for it, what against it.
+4. Ask: can it be changed? If yes, plan that first.
+5. If not, try three moves: look from further away; look for another cause; look for what can be used next.
+6. Write one new sentence that is true and keeps the bad part.
+
+If you are stuck, ask what you would say to a friend. If it gets too much, stop and do something else.
 
 ## Common Misconceptions
-- Thinking reappraisal means pretending everything is fine; it means finding a more accurate and helpful way to think about a real situation.
-- Believing you should reappraise every negative emotion; sometimes the appropriate response is to feel the feeling fully and then act on it.
-- Assuming reappraisal is easy; changing habitual thought patterns takes deliberate practice and does not happen overnight.
+- "It means thinking positive." It means thinking what is true.
+- "It works anywhere." In one study it went with feeling better only where the trouble could not be changed.
+- A common idea is "if I understand why he does it, it does not hurt." A reason does not make it right, and the hurting has to stop.
+- "The first dark thought is my fault." It comes by itself.
+- "After the new thought the feeling has to be gone." Feelings follow slowly, and some may stay.
 
 ## Questions
 
 ```yaml
-- question: "What is cognitive reappraisal?"
+- question: "Priya forgot one line in the play. Which thought is fair?"
   type: multiple-choice
   options:
-    - "Avoiding your feelings"
-    - "Thinking about a situation in a new way to change how you feel"
-    - "Pretending nothing bad happened"
-    - "Asking others to fix your problems"
-  answer: 1
-  explanation: "Cognitive reappraisal means taking a different perspective on a situation, which can actually change your emotional response to it."
+    - "“It was perfect.”"
+    - "“The whole evening was ruined.”"
+    - "“Three seconds went wrong.”"
+    - "“They will talk about it for years.”"
+  answer: 2
+  explanation: "It keeps the bad part and says no more than is known. Other thoughts here paint it prettier or blacker than it was."
 
-- question: "If you reappraise a situation, your feelings will instantly disappear."
+- question: "A fair new thought can leave the sad feeling in place."
+  type: true-false
+  answer: true
+  explanation: "Feelings follow slowly, and some need no repair. The thought only has to be true."
+
+- question: "If somebody hurts you, finding a kinder thought about it is the right first step."
   type: true-false
   answer: false
-  explanation: "False. Reappraisal doesn't make feelings vanish instantly, but it can shift your perspective so the feelings become more manageable and less overwhelming."
+  explanation: "Then the hurting has to stop, not your thought. Tell a grown-up you trust. Childhelp helps too: 1-800-422-4453, call or text GO."
 
-- question: "Reappraisal means you are lying to yourself or denying the bad parts of a situation."
-  type: true-false
-  answer: false
-  explanation: "False. Reappraisal doesn't deny the truth. It acknowledges the situation while looking for other true aspects — finding opportunity in challenge, growth in difficulty, or compassion in conflict."
-
-- question: "You didn't make the soccer team. A reappraisal of this situation might be:"
+- question: "Tara is late every week, since the app shows the wrong bus. What helps most?"
   type: multiple-choice
   options:
-    - "I'm a failure and I'll never be good at anything"
-    - "This is disappointing, but it's a chance to improve my skills or try a different sport"
-    - "I should quit trying"
-    - "Everyone thinks I'm bad at sports"
-  answer: 1
-  explanation: "Reappraisal acknowledges the disappointment while seeing opportunity and possibility — a more balanced, helpful way to think about the setback."
+    - "Thinking that being late has its good side"
+    - "Thinking of how small this is in a year"
+    - "Thinking that the driver has a hard job"
+    - "Looking up the times somewhere else"
+  answer: 3
+  explanation: "It can be changed, so change comes first. A nicer thought would keep the trouble going."
 
-- question: "Describe a difficult situation and how you could reappraise it in a more helpful way."
+- question: "“There are no bad things, only bad thoughts.” Find a case that breaks this sentence."
   type: short-answer
-  answer: "Example: Getting rejected from a group → I'm not a fit for that group, but maybe I'll find friends elsewhere who share my values. Failing a test → I understand less than I thought, which shows me where to study. Argument with a friend → We both care enough to be honest, so we can work it out."
-  explanation: "Good answers acknowledge the difficulty AND find a more constructive way to think about it — without denying the challenge itself."
+  answer: "A boy is hit by his cousin. That is bad whatever he thinks about it, and it has to stop."
+  explanation: "A good answer names something that harms, not only something that annoys."
 ```
 
 ## Explainer
 
-**Cognitive reappraisal** is a fancy term for something you do naturally but can get better at: looking at a tough situation from a different angle. When something goes wrong, your first emotional reaction comes fast — you feel scared, angry, or sad. But before you stay stuck in that feeling, you can pause and ask, 'What else could this mean? What's another way to think about this?' That shift in perspective can actually change your emotional response.
+**Reappraisal** means looking at an event again and finding a reading that is truer or wider. Everybody does it at times.
 
-**It's not about positive thinking or pretending**. Reappraisal isn't saying 'Everything is fine' when it's not, or forcing yourself to smile through pain. It's being realistic while *also* staying open to other aspects of the situation. If you bomb a presentation, it genuinely sucks — AND you learned something about what to practice next time. Those two things can both be true.
+There are three moves. **Look from further away:** how will this look in a year? **Look for another cause:** what else may have led to it? **Look for what next:** what can you do or practice now?
 
-**Common reappraisal strategies**: One is finding opportunity in challenge — 'This is hard, and I can learn from it.' Another is seeing the bigger picture — 'This feels huge right now, but in a month it might feel smaller.' You can reframe failure as feedback: 'I didn't fail at this; I got information.' You can practice compassion: 'The person who said something mean is probably struggling too.' Each of these is a true perspective, just a different angle than your first reaction.
+**An example.** Elif waves, and her friend looks away. The first thought is “She does not want me any more.” For it: she looked away. Against it: they laughed together yesterday, and the sun was low.
 
-**Reappraisal gets easier with practice**. Your first instinct might be catastrophizing — 'One mistake means everything is ruined.' With practice, you train yourself to notice that thought and question it: 'Is that actually true? What's another true way to see this?' It's like strengthening a muscle. The more you do it, the faster your brain offers you multiple perspectives instead of just one.
+The new thought is “I do not know if she saw me.” The knot in Elif’s stomach gets smaller, but does not go away. At noon she asks. The answer: “I was blinded!”
 
-**It's different from just 'feeling better'**. Reappraisal isn't about making bad feelings go away or forcing yourself to be happy. It's about giving your brain more information so your emotions respond to a fuller, truer picture of the situation. That often leads to feeling less stuck, more resourceful, and more able to handle what comes next.
+The new thought was not nicer but truer, and it led to a question.
+
+It is not painting pretty. After a failed test, “I lacked two chapters” is fair. “Tests are unimportant” is pretty. “I will never learn anything” is black.
+
+**When does it help?** One study found that skill with it went with fewer signs of depression when the trouble could not be changed. When the trouble could be changed, it went with more. So first ask: can it be changed?
+
+**The wrong tool.** If somebody hurts, threatens or shames you, a kinder thought keeps you silent. The other one has to stop, and a grown-up has to see to it.
+
+Grief and fear may stay. If dark thoughts go on for days, tell a grown-up you trust. A doctor or counselor can help.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

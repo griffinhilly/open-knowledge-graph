@@ -21,6 +21,14 @@
   "rejects-a-founded-claim": {
    "means": "You may distrust any claim about an effect.",
    "next": "Find the word it names. Does it do what the remark says?"
+  },
+  "misses-the-added-part": {
+   "means": "You may have missed that the remark adds something new.",
+   "next": "Ask which word you would put your finger on."
+  },
+  "hears-a-claim-in-other-words": {
+   "means": "You may hear a claim because the remark uses other words.",
+   "next": "Ask whether it adds anything that the line does not say."
   }
  },
  "tasks": {

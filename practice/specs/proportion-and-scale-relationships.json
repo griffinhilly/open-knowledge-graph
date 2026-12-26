@@ -1,0 +1,822 @@
+{
+ "topic": "proportion-and-scale-relationships",
+ "learner": "self",
+ "understand": {
+  "proportion": "proportion compares the parts of one thing with each other: a photo 4 wide and 6 high is 2 to 3",
+  "scale": "scale compares a thing with something outside it: the page, a hand, the distance of the viewer",
+  "keep": "multiply every side by the same number and the shape stays; add the same amount to every side and it changes",
+  "look": "how large a thing looks depends on size and distance: twice as far away, it needs twice the size to look the same",
+  "measure": "a bare measure (24 points, 3 inches) says nothing yet about large or small"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "finds the number that keeps a ratio"
+  },
+  "shape": {
+   "claim": "explain",
+   "does": "keeps a shape or a look when the size changes, and finds the wrong step"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells proportion, scale and a bare measure apart"
+  },
+  "dist": {
+   "claim": "transfer",
+   "does": "plans letter sizes from the viewing distance and tests them"
+  },
+  "odd": {
+   "claim": "produce",
+   "does": "changes scale once and proportion once, and explains the difference"
+  }
+ },
+ "errors": {
+  "adds-the-same-amount": {
+   "looks": "adds one amount to both sides",
+   "suggests": "may think that equal steps keep a shape",
+   "next": "divide the long side by the short side, before and after"
+  },
+  "changes-one-side-only": {
+   "looks": "scales one side and leaves the other",
+   "suggests": "may look at one number only",
+   "next": "say it in words: how many times as wide? how many times as high?"
+  },
+  "turns-it-round": {
+   "looks": "uses the ratio the wrong way round",
+   "suggests": "may have mixed up which number goes with which",
+   "next": "write a word next to each number"
+  },
+  "forgets-the-distance": {
+   "looks": "keeps the size although the distance changes",
+   "suggests": "may take a measure as a look",
+   "next": "hold a hand near your eye, then at arm’s length"
+  },
+  "mixes-parts-and-outside": {
+   "looks": "takes a comparison of parts for one with the outside, or the reverse",
+   "suggests": "the two words are often mixed",
+   "next": "ask: is the second thing a part of the first?"
+  },
+  "takes-a-measure-for-a-comparison": {
+   "looks": "takes a bare measure as large or small",
+   "suggests": "may fill in the comparison without noticing",
+   "next": "ask: large next to what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-missing-side",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "simplify",
+     "solve"
+    ]
+   }
+  },
+  {
+   "id": "keep-the-shape",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shape",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo is 4 inches wide and 6 inches high.",
+      "a": "12 by 18 inches",
+      "no": {
+       "16 by 18 inches": "adds-the-same-amount",
+       "12 by 24 inches": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A photo is 5 inches wide and 7 inches high.",
+      "a": "10 by 14 inches",
+      "no": {
+       "13 by 15 inches": "adds-the-same-amount",
+       "10 by 21 inches": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A photo is 3 inches wide and 5 inches high.",
+      "a": "12 by 20 inches",
+      "no": {
+       "19 by 21 inches": "adds-the-same-amount",
+       "12 by 25 inches": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A photo is 8 inches wide and 10 inches high.",
+      "a": "16 by 20 inches",
+      "no": {
+       "16 by 18 inches": "adds-the-same-amount",
+       "16 by 30 inches": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A photo is 2 inches wide and 3 inches high.",
+      "a": "12 by 18 inches",
+      "no": {
+       "26 by 27 inches": "adds-the-same-amount",
+       "12 by 21 inches": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Letters 1 inch high look right from 5 feet. The next sign will be read from 20 feet.",
+      "a": "4 inches",
+      "no": {
+       "1 inch, as before": "forgets-the-distance",
+       "16 inches": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Letters 2 inches high look right from 10 feet. The next sign will be read from 40 feet.",
+      "a": "8 inches",
+      "no": {
+       "2 inches, as before": "forgets-the-distance",
+       "32 inches": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Letters 3 inches high look right from 10 feet. The next sign will be read from 30 feet.",
+      "a": "9 inches",
+      "no": {
+       "3 inches, as before": "forgets-the-distance",
+       "7 inches": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Letters 2 inches high look right from 6 feet. The next sign will be read from 30 feet.",
+      "a": "10 inches",
+      "no": {
+       "2 inches, as before": "forgets-the-distance",
+       "26 inches": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Letters 1.5 inches high look right from 5 feet. The next sign will be read from 20 feet.",
+      "a": "6 inches",
+      "no": {
+       "1.5 inches, as before": "forgets-the-distance",
+       "4.5 inches": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On a flyer the text is 10 points high and the headline 25 points. On the poster the text is 14 points.",
+      "a": "35 points",
+      "no": {
+       "29 points": "adds-the-same-amount",
+       "25 points": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a flyer the text is 12 points high and the headline 24 points. On the poster the text is 18 points.",
+      "a": "36 points",
+      "no": {
+       "30 points": "adds-the-same-amount",
+       "24 points": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On a flyer the text is 8 points high and the headline 12 points. On the poster the text is 20 points.",
+      "a": "30 points",
+      "no": {
+       "24 points": "adds-the-same-amount",
+       "12 points": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "On a flyer the text is 10 points high and the headline 15 points. On the poster the text is 16 points.",
+      "a": "24 points",
+      "no": {
+       "21 points": "adds-the-same-amount",
+       "15 points": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On a flyer the text is 12 points high and the headline 30 points. On the poster the text is 16 points.",
+      "a": "40 points",
+      "no": {
+       "34 points": "adds-the-same-amount",
+       "30 points": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A drawn sign is 3 inches wide and 1 inch high. The painted one is 12 feet wide.",
+      "a": "4 feet",
+      "no": {
+       "10 feet": "adds-the-same-amount",
+       "36 feet": "turns-it-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A drawn sign is 5 inches wide and 2 inches high. The painted one is 20 feet wide.",
+      "a": "8 feet",
+      "no": {
+       "17 feet": "adds-the-same-amount",
+       "50 feet": "turns-it-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A drawn sign is 4 inches wide and 3 inches high. The painted one is 24 feet wide.",
+      "a": "18 feet",
+      "no": {
+       "23 feet": "adds-the-same-amount",
+       "32 feet": "turns-it-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A drawn sign is 6 inches wide and 4 inches high. The painted one is 9 feet wide.",
+      "a": "6 feet",
+      "no": {
+       "7 feet": "adds-the-same-amount",
+       "13.5 feet": "turns-it-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A drawn sign is 8 inches wide and 3 inches high. The painted one is 40 feet wide.",
+      "a": "15 feet",
+      "no": {
+       "35 feet": "adds-the-same-amount",
+       "about 107 feet": "turns-it-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A real chair seat is 18 inches high, and a door in the room is 72 inches high. In your drawing the door is 6 inches high.",
+      "a": "1.5 inches",
+      "no": {
+       "2 inches": "adds-the-same-amount",
+       "4 inches": "turns-it-round"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A real chair seat is 20 inches high, and a door in the room is 80 inches high. In your drawing the door is 5 inches high.",
+      "a": "1.25 inches",
+      "no": {
+       "1 inch": "adds-the-same-amount",
+       "4 inches": "turns-it-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A real chair seat is 16 inches high, and a shelf in the room is 64 inches high. In your drawing the shelf is 7 inches high.",
+      "a": "1.75 inches",
+      "no": {
+       "3 inches": "adds-the-same-amount",
+       "4 inches": "turns-it-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A real chair seat is 16 inches high, and a door in the room is 80 inches high. In your drawing the door is 8 inches high.",
+      "a": "1.6 inches",
+      "no": {
+       "3 inches": "adds-the-same-amount",
+       "5 inches": "turns-it-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A real chair seat is 18 inches high, and a kitchen counter in the room is 36 inches high. In your drawing the counter is 5 inches high.",
+      "a": "2.5 inches",
+      "no": {
+       "3 inches": "adds-the-same-amount",
+       "2 inches": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "It comes closer to a square.",
+      "no": {
+       "It stays the same.": "adds-the-same-amount",
+       "It gets longer and thinner.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "only for a square",
+      "no": {
+       "for every rectangle at all": "adds-the-same-amount",
+       "for none, not even a square": "turns-it-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Mina: “A 3 by 5 card and a 6 by 10 card differ by 2 and by 4. So they have different shapes.”",
+      "a": "She subtracts; a shape is compared by dividing.",
+      "no": {
+       "She should have added the two sides.": "adds-the-same-amount",
+       "There is none; the shapes do differ.": "adds-the-same-amount"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Leo: “My logo is 2 inches wide. On the van I will make it 40 inches wide and leave the height.”",
+      "a": "a logo pulled wide",
+      "no": {
+       "the same logo, only larger": "changes-one-side-only",
+       "a logo that looks too tall": "turns-it-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A headline of 24 points fills a business card. The same 24 points stand on a billboard.",
+      "a": "The measure is the same, the scale is not.",
+      "no": {
+       "The billboard letters are taller.": "takes-a-measure-for-a-comparison",
+       "Both headlines dominate, as 24 is large.": "forgets-the-distance"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "parts-or-outside",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "p": "parts of one thing",
+     "o": "a thing and what is outside it",
+     "m": "nothing: it is a bare measure"
+    },
+    "items": [
+     {
+      "t": "The door is twice as high as it is wide.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "In this letter b, the stem is three times as high as the bowl is wide.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The picture’s sky takes up half of the picture.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The flag’s red stripe is as high as its two white ones together.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "Of the poster’s height, the photo takes up two thirds.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The table’s legs are longer than its top is wide.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The margin takes one tenth of the sheet.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The spoon’s handle is five times as long as its bowl.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The cover shows three parts sky to one part sea.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The lamp’s shade is wider than its foot.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The window has four panes, each as wide as it is high.",
+      "g": "p",
+      "e": {
+       "o": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The giant chair in the park is taller than the house next to it.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The handle is as wide as a hand needs.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The map symbol looks tiny from across the room.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The model car would fit into a real glove box.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The sign can be read from a passing bus.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The statue reaches the third floor of the building beside it.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The button is smaller than a fingertip.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The painted apple is as large as a real one.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The poster is seen by people who stand 30 feet away.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The toy bridge is a hundredth of the real one.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The book is too big for a coat pocket.",
+      "g": "o",
+      "e": {
+       "p": "mixes-parts-and-outside",
+       "m": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The headline is set in 24 points.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The sheet is 11 inches long.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The banner measures 9 feet.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The logo is 300 pixels wide.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The line is a quarter of an inch thick.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The frame weighs 2 pounds.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The gap is 16 pixels.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The label is 4 inches long.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The icon has a side of 24 pixels.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     },
+     {
+      "t": "The strip was cut at 7 inches.",
+      "g": "m",
+      "e": {
+       "p": "takes-a-measure-for-a-comparison",
+       "o": "takes-a-measure-for-a-comparison"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-notice-two-distances",
+   "can": "dist",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "EXIT TO THE LEFT",
+      "n": "one step",
+      "f": "ten steps"
+     },
+     {
+      "msg": "BOOKS: TAKE ONE",
+      "n": "two steps",
+      "f": "eight steps"
+     },
+     {
+      "msg": "WET PAINT",
+      "n": "one step",
+      "f": "six steps"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "message: {msg} | first reader: {n} away; second reader: {f} away",
+   "ask": "write the message by hand so that it can just be read from {n}; measure the height of a letter | work out the height for {f}: how many times as far? | write it in that height, on several sheets if need be | hang both up at eye height, or lean them on a table; walk back and test; ask a partner with other eyes, if there is one | write down where the sum was right, and what else mattered: thick strokes, light, space between the letters",
+   "watch": [
+    {
+     "see": "the height is multiplied by the number of times the distance grew",
+     "means": "the main idea is there",
+     "next": "predict the size for twice as far again"
+    },
+    {
+     "see": "the letters are higher but as thin as before",
+     "means": "the parts of the letter were not enlarged with it",
+     "next": "multiply the width of the stroke too"
+    },
+    {
+     "see": "one reader needs larger letters than another",
+     "means": "eyes differ, and many people see less sharply with age",
+     "next": "plan for the reader who sees least, not for yourself"
+    },
+    {
+     "see": "the letters do not fit on the sheet",
+     "means": "the measure is right, the sheet too small",
+     "next": "shorten the message or take more sheets"
+    }
+   ],
+   "safety": "hang and read the sheets indoors, with feet on the floor; no chair, no ladder"
+  },
+  {
+   "id": "strange-on-purpose",
+   "can": "odd",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a teapot",
+      "o": "a boat"
+     },
+     {
+      "x": "a shoe",
+      "o": "a street"
+     },
+     {
+      "x": "a pencil",
+      "o": "a tree"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "thing: {x} | neighbor: {o}",
+   "ask": "draw {x} three times, small and simple | first: as it is | second: all parts as they were, but next to {o}, and larger than it | third: change one part only, and leave the rest | write under each: which sizes did I compare? | what could each picture be used for: a joke, a warning, an ad?",
+   "watch": [
+    {
+     "see": "in the second drawing the thing itself has changed its shape",
+     "means": "scale and proportion were changed together",
+     "next": "divide height by width in drawings one and two"
+    },
+    {
+     "see": "without the neighbor the second looks like the first",
+     "means": "that is the point: scale needs something to compare with",
+     "next": "cover the neighbor with your hand and look again"
+    },
+    {
+     "see": "the third looks like a mistake",
+     "means": "the change may be too small to look planned",
+     "next": "double it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the golden ratio": "golden-ratio-in-design",
+  "which proportions people like": "proportion-and-human-perception-preference",
+  "enlarging a real spoon": "proportion-and-scale",
+  "ideal bodies": "left out on purpose: bodies differ"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "plain geometry: apparent size goes with size divided by distance"
+ ],
+ "lines": {
+  "shape.i1": "Which print shows all of it, with no strip cut off and nothing stretched?",
+  "shape.i1.why": "Both sides are multiplied by 3: 4 × 3 = 12 and 6 × 3 = 18.",
+  "shape.i2": "Which print shows all of it, with no strip cut off and nothing stretched?",
+  "shape.i2.why": "Both sides are multiplied by 2: 5 × 2 = 10 and 7 × 2 = 14.",
+  "shape.i3": "Which print shows all of it, with no strip cut off and nothing stretched?",
+  "shape.i3.why": "Both sides are multiplied by 4: 3 × 4 = 12 and 5 × 4 = 20.",
+  "shape.i4": "Which print shows all of it, with no strip cut off and nothing stretched?",
+  "shape.i4.why": "Both sides are multiplied by 2: 8 × 2 = 16 and 10 × 2 = 20.",
+  "shape.i5": "Which print shows all of it, with no strip cut off and nothing stretched?",
+  "shape.i5.why": "Both sides are multiplied by 6: 2 × 6 = 12 and 3 × 6 = 18.",
+  "shape.i6": "How high must its letters be to look the same size?",
+  "shape.i6.why": "20 feet is 4 times 5 feet, so the letters need 4 times the height.",
+  "shape.i7": "How high must its letters be to look the same size?",
+  "shape.i7.why": "40 feet is 4 times 10 feet, so the letters need 4 times the height.",
+  "shape.i8": "How high must its letters be to look the same size?",
+  "shape.i8.why": "30 feet is 3 times 10 feet, so the letters need 3 times the height.",
+  "shape.i9": "How high must its letters be to look the same size?",
+  "shape.i9.why": "30 feet is 5 times 6 feet, so the letters need 5 times the height.",
+  "shape.i10": "How high must its letters be to look the same size?",
+  "shape.i10.why": "20 feet is 4 times 5 feet, so the letters need 4 times the height.",
+  "shape.i11": "Which headline keeps the same ratio of headline to text?",
+  "shape.i11.why": "25 ÷ 10 = 2.5, and 2.5 × 14 = 35.",
+  "shape.i12": "Which headline keeps the same ratio of headline to text?",
+  "shape.i12.why": "24 ÷ 12 = 2, and 2 × 18 = 36.",
+  "shape.i13": "Which headline keeps the same ratio of headline to text?",
+  "shape.i13.why": "12 ÷ 8 = 1.5, and 1.5 × 20 = 30.",
+  "shape.i14": "Which headline keeps the same ratio of headline to text?",
+  "shape.i14.why": "15 ÷ 10 = 1.5, and 1.5 × 16 = 24.",
+  "shape.i15": "Which headline keeps the same ratio of headline to text?",
+  "shape.i15.why": "30 ÷ 12 = 2.5, and 2.5 × 16 = 40.",
+  "shape.i16": "How high is it, if nothing is stretched?",
+  "shape.i16.why": "The height is 1/3 of the width, and 1/3 of 12 is 4.",
+  "shape.i17": "How high is it, if nothing is stretched?",
+  "shape.i17.why": "The height is 2/5 of the width, and 2/5 of 20 is 8.",
+  "shape.i18": "How high is it, if nothing is stretched?",
+  "shape.i18.why": "The height is 3/4 of the width, and 3/4 of 24 is 18.",
+  "shape.i19": "How high is it, if nothing is stretched?",
+  "shape.i19.why": "The height is 4/6 of the width, and 4/6 of 9 is 6.",
+  "shape.i20": "How high is it, if nothing is stretched?",
+  "shape.i20.why": "The height is 3/8 of the width, and 3/8 of 40 is 15.",
+  "shape.i21": "How high is the seat in the drawing?",
+  "shape.i21.why": "The seat has one quarter of the height of the door; 6 ÷ 4 = 1.5.",
+  "shape.i22": "How high is the seat in the drawing?",
+  "shape.i22.why": "The seat has one quarter of the height of the door; 5 ÷ 4 = 1.25.",
+  "shape.i23": "How high is the seat in the drawing?",
+  "shape.i23.why": "The seat has one quarter of the height of the shelf; 7 ÷ 4 = 1.75.",
+  "shape.i24": "How high is the seat in the drawing?",
+  "shape.i24.why": "The seat has one fifth of the height of the door; 8 ÷ 5 = 1.6.",
+  "shape.i25": "How high is the seat in the drawing?",
+  "shape.i25.why": "The seat has one half of the height of the counter; 5 ÷ 2 = 2.5.",
+  "shape.i26": "You add 2 inches to both sides of a 4 by 6 photo. What happens to its shape?",
+  "shape.i26.why": "4 ÷ 6 is about 0.67, 6 ÷ 8 is 0.75; a square has 1.",
+  "shape.i27": "For which rectangle does adding the same amount to both sides keep the shape?",
+  "shape.i27.why": "A square stays a square; in any other rectangle the ratio moves toward 1.",
+  "shape.i28": "Where is the mistake?",
+  "shape.i28.why": "3 ÷ 5 and 6 ÷ 10 are both 0.6, so the shape is the same.",
+  "shape.i29": "What will people see?",
+  "shape.i29.why": "The width is multiplied by 20 and the height by 1, so the shape is stretched sideways.",
+  "shape.i30": "What is true?",
+  "shape.i30.why": "Points are a fixed measure (72 to an inch); next to a billboard, a third of an inch is tiny.",
+  "kind": "what does the sentence compare?",
+  "kind.p": "Both sizes belong to one thing, so this is proportion.",
+  "kind.o": "The thing is held against something that is not part of it, so this is scale.",
+  "kind.m": "There is one number and nothing to compare it with."
+ }
+}

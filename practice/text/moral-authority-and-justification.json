@@ -1,0 +1,124 @@
+{
+ "title": "Why a duty binds you",
+ "intro": "You are learning about moral authority: what gives a moral demand its force.",
+ "errors": {
+  "takes-another-source": {
+   "means": "You may be going by how sure the speaker sounds.",
+   "next": "Ask: if this one thing were taken away, would the demand fall?"
+  },
+  "force-for-authority": {
+   "means": "What makes a rule binding and what happens to those who break it are easy to mix up.",
+   "next": "Ask: would the question still make sense if nobody ever found out?"
+  },
+  "motive-for-authority": {
+   "means": "“Why” can ask for a reason or for what makes a person act.",
+   "next": "Ask: does the speaker want a reason or a push?"
+  },
+  "content-for-authority": {
+   "means": "The words right and wrong can stop you there.",
+   "next": "Ask: does the speaker already know what is right?"
+  },
+  "push-for-penalty": {
+   "means": "A penalty is one thing that can move people, so these two questions lie close together.",
+   "next": "Ask: is it about being caught or punished, or about what goes on inside people?"
+  }
+ },
+ "tasks": {
+  "where-does-the-authority-come-from": {
+   "title": "Where is the force?",
+   "about": "This checks whether you can find the source of authority that somebody names."
+  },
+  "which-question-is-asked": {
+   "title": "Which question?",
+   "about": "This checks whether you can tell four questions about a duty apart."
+  },
+  "when-nobody-would-know": {
+   "title": "When nobody would know",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Nobody would ever find out:\n{c}",
+   "say": "Let four voices answer “Why am I bound all the same?”, two sentences each: God’s will, an agreement, human nature and reason.\nSpeak each as somebody who believes it. Some thoughts:\n{x}\nThen let a doubter say, “Perhaps nothing binds me here.”\nWhich voice answers the doubter best? Why might others see it differently?",
+   "watch": [
+    {
+     "see": "If all four voices say “because it is wrong”:",
+     "means": "That is the question, not yet the answer.",
+     "next": "Add: “and what makes it hold for me is ...”"
+    },
+    {
+     "see": "If one voice sounds like a joke:",
+     "means": "People live by that view.",
+     "next": "Ask what comfort or strength it gives them."
+    },
+    {
+     "see": "If an answer speaks of being caught or feeling bad:",
+     "means": "That is about force or motive.",
+     "next": "Ask what would be left if there were neither."
+    },
+    {
+     "see": "If the doubter seems to win:",
+     "means": "This is one of the oldest open questions.",
+     "next": "Write what a doubter would have to give up in daily life."
+    }
+   ],
+   "values": {
+    "You find a wallet with money and an address on an empty road.": "You find a wallet with money and an address on an empty road.",
+    "You could look at the answers of the test, and no one is in the room.": "You could look at the answers of the test, and no one is in the room.",
+    "A dead man asked you to water his roses. Nobody else heard it.": "A man who has since died asked you to water his roses. Nobody else heard it.",
+    "The machine gives you two drinks for one coin, and the owner is far away.": "The machine gives you two drinks for one coin, and the owner is far away.",
+    "God sees and asks for honesty; all would agree on “give it back”; people cannot live without trust; I would want it back myself, so I cannot make an exception": "God sees and asks for honesty. All would agree on “Give it back.” People cannot live without trust. I would want it back myself, so I cannot make an exception.",
+    "I answer to God for it; we all sat down on the same terms; I would rob myself of learning; if everybody looked, there would be no test": "I answer to God for it. We all sat down on the same terms. I would rob myself of learning. If everybody looked, there would be no test.",
+    "my word was given before God; whoever gives a word wants words to count; loyalty belongs to a good life; a promise that dies with the hearer would be no promise": "My word was given before God. Whoever gives a word wants words to count. Loyalty belongs to a good life. A promise that dies with the hearer would be no promise.",
+    "it is not mine, and God knows it; buyers and sellers rely on a deal; greed eats up a person; my rule “take what you can get” I would not want for all": "It is not mine, and God knows it. Buyers and sellers rely on a deal. Greed eats up a person. I would not want the rule “take what you can get” for all."
+   }
+  },
+  "platos-fork": {
+   "title": "Plato’s question",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Plato let Socrates ask: is something good because it is loved from above, or loved from above because it is good?\nOne reply:\n{r}",
+   "say": "Explain the question to a newcomer, using a wallet or a promise.\nWhy does each branch look difficult? On the first, could cruelty have been good? On the second, is there something above God?\nSay the reply so that its holder would nod. Then ask it one honest question, for example:\n{x}\nNo side has to win.",
+   "watch": [
+    {
+     "see": "If you make fun of one side:",
+     "means": "People of great learning have held each of them.",
+     "next": "Write it again as if your grandmother had said it."
+    },
+    {
+     "see": "If you think that the question proves there is no God:",
+     "means": "It asks what the good rests on, and believers have discussed it for ages.",
+     "next": "Say exactly which sentence it puts in doubt."
+    },
+    {
+     "see": "If your own faith, or lack of it, wants to speak:",
+     "means": "It may, but you do not have to tell.",
+     "next": "Stay with the reply on the card."
+    },
+    {
+     "see": "If the two branches seem to be the same:",
+     "means": "On the first the good would change if the will changed. On the second it would not.",
+     "next": "Ask what would change if the will changed."
+    }
+   ],
+   "values": {
+    "A believer says: God himself is good. He does not make up the good like a whim, and he does not look it up. It is what he is.": "A believer says: “God himself is good. He does not make up the good like a whim, and he does not look it up. It is what he is.”",
+    "Another believer says: God made us and knows what lets us live well. So his will and our good fit together.": "Another believer says: “God made us and knows what lets us live well. So his will and our good fit together.”",
+    "A thinker says: the good does not depend on anybody's will. Whoever is good, also a god, loves it because it is good.": "A thinker says: “The good does not depend on anybody’s will. Whoever is good, also a god, loves it because it is good.”",
+    "A thinker says: some things are good by themselves. God's will turns some of them into duties, as a promise turns a kind act into a duty.": "A thinker says: “Some things are good by themselves. God’s will turns some of them into duties, as a promise turns a kind act into a duty.”",
+    "how do we come to know what he is like?": "How do we come to know what he is like?",
+    "does the duty then rest on his will, on our good, or on both?": "Does the duty then rest on his will, on our good, or on both?",
+    "what kind of thing is this good, if nobody made it?": "What kind of thing is this good, if nobody made it?",
+    "then why should we obey? is that a duty that was there before?": "Then why should we obey? Is that a duty that was there before?"
+   }
+  }
+ },
+ "lines": {
+  "source": "Where does the speaker think the demand gets its force? Tap one. Then tap the check mark.",
+  "source.g": "The demand stands because God asks for it.",
+  "source.a": "The demand stands because people agreed on it, or would in a fair talk.",
+  "source.n": "The demand stands because of what human beings need in order to live well.",
+  "source.r": "The demand stands because reason allows no exception for yourself.",
+  "which": "Which question is asked? Tap one. Then tap the check mark.",
+  "which.c": "The answer would be an act or a rule.",
+  "which.b": "The answer would be the ground on which the demand rests.",
+  "which.e": "The answer would be a penalty, or somebody who checks.",
+  "which.m": "The answer would be a wish, a feeling or a habit."
+ }
+}

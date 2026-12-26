@@ -82,6 +82,11 @@
    "looks": "picks something that does not follow",
    "suggests": "may be guessing",
    "next": "read again: where are iron, oxygen and water here?"
+  },
+  "not-a-metal": {
+   "looks": "expects a metal coat on something that is no metal",
+   "suggests": "may think that everything old gets such a coat",
+   "next": "ask: is it a metal at all?"
   }
  },
  "tasks": [
@@ -315,24 +320,24 @@
       "t": "a glass bottle",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a plastic bucket",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a clay flowerpot",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       },
       "w": "r27"
      },
@@ -340,32 +345,32 @@
       "t": "a wooden spoon",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a rubber boot",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a china plate",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a brown leather belt",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       },
       "w": "r31"
      },
@@ -373,8 +378,8 @@
       "t": "a red brick",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       },
       "w": "r32"
      },
@@ -382,32 +387,32 @@
       "t": "a wool scarf",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a cardboard box",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a pebble from the river",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      },
      {
       "t": "a candle",
       "g": "n",
       "e": {
-       "r": "all-metals-rust",
-       "t": "all-coats-are-alike"
+       "r": "not-a-metal",
+       "t": "not-a-metal"
       }
      }
     ]

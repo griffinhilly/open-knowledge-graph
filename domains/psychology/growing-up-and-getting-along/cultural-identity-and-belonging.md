@@ -22,63 +22,89 @@ status: draft
 # Cultural Identity and Belonging
 
 ## Core Idea
-Cultural identity is the part of your self-concept that comes from your membership in cultural groups — your ethnicity, nationality, language, religion, traditions, and community. Belonging is the feeling that you are accepted and valued by a group. Everyone needs to belong, but adolescence often brings tension between fitting in with peers and staying connected to your cultural roots. Healthy identity development means finding ways to honor where you come from while being open to the wider world.
+Cultural identity is the part of how you see yourself that comes from groups with a way of life. It may be language, faith, place or customs. Nearly everybody belongs to several groups at once. Belonging means you are welcome without giving up what matters to you, and you decide what you show and to whom. One person never stands for a whole group.
 
 ## How It's Best Learned
-Create cultural identity collages that include family traditions, languages spoken, foods, celebrations, and values. Interview a family member about their cultural background and share what you learned. Discuss the tension between assimilation and cultural preservation, using real examples. Explore how cultural identity can be a source of strength and pride.
+Work alone or with any partner. About yourself you need not write or show anything.
+
+1. Take a person from a book, or invent one.
+2. Write down their language, places, customs, and faith or view of life.
+3. Mark what this person chose and what they were born into.
+4. Draw three places and what the person shows there.
+5. Ask who makes it easy and who makes it hard.
+6. Write a question to this person that has no answer built in.
+
+If you are stuck, begin with names: who says the person’s name, and how?
+
+If somebody attacks you for who you are, it is not your fault. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- Thinking cultural identity is only about ethnicity or race; culture includes religion, region, language, socioeconomic background, and many other factors.
-- Believing you can only belong to one cultural group; most people carry multiple cultural identities simultaneously.
-- Assuming that cultural pride means thinking your culture is superior; it means valuing your heritage while respecting others'.
+- "Culture is something that other people have." Everybody has customs and a way of speaking.
+- "You have to decide for one." Most people belong to several.
+- A common idea is "who does not show it is ashamed." Some protect themselves, and some simply like it private.
+- "One person can tell what they all think." Nobody can speak for millions.
+- "A friendly stereotype does no harm." It hides the person and their work.
+- "Whoever does not know their roots has no identity." What you live now counts as well.
 
 ## Questions
 
 ```yaml
-- question: "What does cultural identity mean?"
+- question: "Which sentence turns one person into a whole group?"
   type: multiple-choice
   options:
-    - "Your race or ethnicity only"
-    - "The mix of cultures, traditions, and values that shape who you are"
-    - "Something you're born with that never changes"
-    - "Something you should hide at school"
-  answer: 1
-  explanation: "Cultural identity includes your ethnicity, but also traditions, values, language, religion, family customs, and more. It's part of how you understand yourself."
+    - "“Minh plays the violin.”"
+    - "“How do you say your name?”"
+    - "“Aylin’s sister wears no headscarf.”"
+    - "“You are good at math? Of course!”"
+  answer: 3
+  explanation: "“Of course” says that it comes from the group. It sounds friendly and hides the work of this one person."
 
-- question: "You can belong to multiple cultures or groups at the same time."
+- question: "Somebody can feel at home in two languages and need not choose between them."
   type: true-false
   answer: true
-  explanation: "True. Many people have multiple cultural identities — maybe you're Mexican-American, and also part of the skateboarding community, and also from a particular region. All of it is real."
+  explanation: "Nearly everybody belongs to several groups. In many studies, people who felt at home in two cultures tended to do well."
 
-- question: "To belong in a new group or school, you should hide the parts of your culture that are different."
+- question: "If somebody hides a part of who they are, they are being dishonest."
   type: true-false
   answer: false
-  explanation: "False. True belonging means being accepted for who you are, including your cultural identity. Hiding parts of yourself creates stress and prevents genuine connection."
+  explanation: "Sometimes it is private, and sometimes it is safer. The person decides whom to tell and when."
 
-- question: "When you move to a new place or group, the healthiest approach is to:"
+- question: "A class wants everybody to “bring a dish from your country”. Which change keeps the feast and leaves nobody out?"
   type: multiple-choice
   options:
-    - "Completely change who you are to fit in"
-    - "Build bridges by sharing your culture while also learning about others' cultures"
-    - "Refuse to engage with the new group's culture"
-    - "Feel ashamed of where you come from"
+    - "Leaving the feast out this year"
+    - "“Bring something that you like, or just yourself”"
+    - "Only those whose parents come from abroad bring something"
+    - "The teacher decides who comes from where"
   answer: 1
-  explanation: "Building bridges means you honor your own roots while also becoming part of the new community. You don't have to choose one or the other."
+  explanation: "Some were born here, some do not know, some cannot cook. Leaving the feast out does not keep it."
 
-- question: "Describe one aspect of your cultural identity and how it affects who you are."
+- question: "Ji-woo speaks Korean with her grandmother and English at school. Tobias takes off his cap on the bus because people shout at him. What is the difference?"
   type: short-answer
-  answer: "Examples: Your family's traditions shape your values. Your language connects you to your heritage. Your neighborhood's culture influences your friendships. Your religion guides your decisions."
-  explanation: "Good answers show awareness that cultural identity isn't abstract — it actually shapes how you see the world, what you care about, and how you relate to others."
+  answer: "Ji-woo chooses what fits the people. Tobias is forced by others. In his case the shouting has to stop, not the cap."
+  explanation: "A good answer says who had the choice and who would have to change something."
 ```
 
 ## Explainer
 
-**Cultural identity** is the answer to 'Where do I come from?' and how that shapes who you are. It includes your ethnicity, your family's traditions, your religion (if you have one), your neighborhood, the foods you eat, the holidays you celebrate, the values you were taught, maybe even the languages you speak. All of these things are woven into how you see the world and who you're becoming.
+**Cultural identity** is the part of how you see yourself that comes from groups with a way of life. It may be a language, a place, food, songs, customs or a faith. It can be a life without religion too. Everyone has some of this.
 
-**Your cultural identity is part of your power and worth**. Sometimes in school or media, you might get the message that some cultures are more valuable than others, or that certain traditions are weird or wrong. That's bias, and it's not true. Every culture has wisdom, beauty, and depth. Your cultural background is part of what makes you *you*, and there's nothing wrong with it.
+Nearly everybody belongs to several groups at once. They need not fit together neatly.
 
-**Most people have multiple cultural identities**, and that's normal. Maybe you're Indian-American, and also part of the drama club community, and also grew up in a specific city that shaped you. Maybe you're Jewish and Filipino, or your family blends multiple traditions. You don't have to be *just one thing*. Identity is multifaceted, and that's actually a strength — you carry multiple perspectives and communities.
+You are born into some things, choose some and grow into others. A foster child can say “home” about two places.
 
-**Belonging doesn't mean erasing yourself**. When you enter a new group — a new school, a sports team, a friend group — there's often pressure to fit in by hiding parts of who you are. But true belonging means being accepted for your actual self, including your cultural identity. It might take time to find people who get you and celebrate where you come from. And it's worth the wait, rather than pretending to be someone you're not.
+**An example.** Amina’s name is said wrongly every day. She says, “Call me Amy.” What can be behind it? Perhaps she likes it. Perhaps she is tired of correcting people. Nobody knows without asking.
 
-**Bridging cultures is a real skill**. You can honor and celebrate your own cultural roots *and* be genuinely interested in learning about others' cultures. That's not betrayal or forgetting where you come from — that's being human and building community. The people who can move between cultures, who understand multiple perspectives, who respect difference? They're some of the most valuable people to have in any group.
+A classmate asks, “Which name do you like best? I want to say it right.” She says, “Amina. A-mee-na.” He practices it twice. After that the class uses it.
+
+The question left the answer open, and the others did the work.
+
+**One person is not a group.** Watch for a sentence that means “they all,” even a friendly one. It puts one feature on many people.
+
+What you show is your choice. Hiding something to stay safe is not a lie.
+
+A large review of studies found that people who felt at home in two cultures tended to do well. It does not show what causes what.
+
+If somebody mocks or threatens you for who you are, it is not your fault. Keep the messages and tell a grown-up you trust. If the first does not help, tell the next.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

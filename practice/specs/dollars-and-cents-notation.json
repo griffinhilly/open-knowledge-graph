@@ -83,6 +83,11 @@
    "looks": "calls one of them more when both are the same",
    "suggests": "may think that $ is always more than ¢",
    "next": "write both as cents"
+  },
+  "the-bigger-digits-fool": {
+   "looks": "calls the amount in cents more though both are the same",
+   "suggests": "may take the number without a point for the larger amount",
+   "next": "write both as cents"
   }
  },
  "lines": {
@@ -303,7 +308,7 @@
       "t": "First: 406¢. Second: $4.06.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -327,7 +332,7 @@
       "t": "First: 75¢. Second: $0.75.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -343,7 +348,7 @@
       "t": "First: 7¢. Second: $0.07.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -367,7 +372,7 @@
       "t": "First: 500¢. Second: $5.00.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -391,7 +396,7 @@
       "t": "First: 309¢. Second: $3.09.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -415,7 +420,7 @@
       "t": "First: 640¢. Second: $6.40.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -439,7 +444,7 @@
       "t": "First: 125¢. Second: $1.25.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -455,7 +460,7 @@
       "t": "First: 88¢. Second: $0.88.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      },
@@ -487,7 +492,7 @@
       "t": "First: 205¢. Second: $2.05.",
       "g": "both",
       "e": {
-       "first": "the-sign-fools",
+       "first": "the-bigger-digits-fool",
        "second": "the-sign-fools"
       }
      }

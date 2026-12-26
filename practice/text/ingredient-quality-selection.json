@@ -25,6 +25,18 @@
   "unfair-test": {
    "means": "A second difference is easy to miss when you compare two things.",
    "next": "List what is the same and what is not."
+  },
+  "misses-the-sign-of-taste": {
+   "means": "You may have missed that this tells you about taste or bite.",
+   "next": "Ask what your tongue would notice."
+  },
+  "takes-the-word-for-show": {
+   "means": "You may think that each word on a pack is only there to sell.",
+   "next": "Ask what exactly it says about the farm, the catch or the plant."
+  },
+  "takes-the-show-for-the-origin": {
+   "means": "You may think that the way it is shown tells how it was grown or made.",
+   "next": "Ask what exactly you learn about the farm or the maker."
   }
  },
  "tasks": {

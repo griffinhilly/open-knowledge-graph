@@ -1,0 +1,777 @@
+{
+ "topic": "facial-expressions-gestures",
+ "learner": "self",
+ "understand": {
+  "jobs": "gestures can count, show shape or size, give things a place in the air, or guide the listeners",
+  "fit": "it helps when hands and words say the same; if they say different things, listeners get puzzled",
+  "percent": "“93 percent of a message is body language” is wrong: the numbers come from small experiments on liking and disliking with single words; the researcher himself objected to the general use",
+  "face": "a face is no proof: one review found that angry people often did not scowl; people grieve, listen and rejoice with very different faces",
+  "differ": "some people show little, for example with Parkinson’s disease, a paralyzed face, in grief, or because they are autistic or were brought up that way; that says nothing about what they feel",
+  "culture": "signs with the hand mean different things in different places; a thumb up may mean something else",
+  "few": "a few clear gestures are enough; still hands are fine as well; fidgeting is common and harmless, and it calms some people",
+  "sign": "in sign languages hands and face are the language itself, with words and grammar"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "finds what a gesture does in a talk"
+  },
+  "match": {
+   "claim": "explain",
+   "does": "tells whether a gesture fits the words, clashes, or whether one cannot say"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "finds a gesture that adds something to a sentence"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "compares a popular claim about body language with what was found"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-the-jobs": {
+   "looks": "mixes up what a gesture does",
+   "suggests": "many gestures do two jobs",
+   "next": "ask: is there a number, a shape, a place, or a request to the listeners?"
+  },
+  "takes-a-face-for-proof": {
+   "looks": "draws a conclusion about the inside from a face",
+   "suggests": "nearly everybody does it many times a day",
+   "next": "ask: could somebody look like that and feel the opposite?"
+  },
+  "overlooks-the-clash": {
+   "looks": "overlooks that hand and word say different things",
+   "suggests": "the word sounds stronger",
+   "next": "read only the gesture: what would you understand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-hand-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "c": "it counts",
+     "s": "it shows shape, size or movement",
+     "p": "it gives something a place",
+     "r": "it guides the listeners"
+    },
+    "items": [
+     {
+      "t": "“First ...” – one finger goes up.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She touches her thumb, then the next finger, for each reason.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Only two were left” – two fingers.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He folds down one finger for every point that is done.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Three times I tried” – three fingers.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Fourth ...” – the fourth finger comes up.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She holds up both hands with all fingers: “Ten years!”",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“There were five of us” – an open hand with five fingers.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“The second question ...” – he taps his second finger.",
+      "g": "c",
+      "e": {
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“As thin as this” – thumb and finger almost touch.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The hand goes up in a spiral: “The stairs wind up.”",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“The wave came like this” – the arm rolls forward.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She shows with both hands how wide the nest is.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“It fell slowly, like a leaf” – the hand sways down.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He draws the roof of the hut in the air.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“So high was the snow” – the flat hand at the hip.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She turns an invisible key.",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The fingers run across the table: “The mouse ran off.”",
+      "g": "s",
+      "e": {
+       "c": "mixes-the-jobs",
+       "p": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“On this side the farmers” – left hand; “on that side the town” – right.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Before” is on the left, “after” on the right.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She puts the first idea on the table with a flat hand, the second beside it.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He points at the empty spot where he had “put” the king.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Up here the rich, down there the poor” – hand high, hand low.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She goes back with her hand to where “the problem” was.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Here Asia, there Africa” – two spots in the air.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He lays the pros on one hand, the cons on the other.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "“Let us leave that here for now” – she puts something invisible aside.",
+      "g": "p",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "r": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "An open hand toward the class: “What do you think?”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Both palms move down gently: “One moment, please.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He points to the picture: “Look here.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She nods to the boy whose hand is up.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "A finger at the lips asks for quiet.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He raises his own hand to show: “Who has seen one?”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She passes the word to the next speaker with an open hand.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "He cups his hand behind his ear: “Louder, please.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "She beckons those at the back to come closer.",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-jobs",
+       "s": "mixes-the-jobs",
+       "p": "mixes-the-jobs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fits-clashes-or-unknown",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "match",
+    "groups": {
+     "f": "they say the same",
+     "c": "they say different things",
+     "u": "one cannot tell from this"
+    },
+    "items": [
+     {
+      "t": "“Tiny!” – thumb and finger nearly touch.",
+      "g": "f"
+     },
+     {
+      "t": "“Come in!” – the arm shows the way in.",
+      "g": "f"
+     },
+     {
+      "t": "“It went up steeply” – the hand climbs.",
+      "g": "f"
+     },
+     {
+      "t": "“Four reasons” – four fingers.",
+      "g": "f"
+     },
+     {
+      "t": "“Up there on the roof” – she points up.",
+      "g": "f"
+     },
+     {
+      "t": "“Stop here!” – a flat hand.",
+      "g": "f"
+     },
+     {
+      "t": "“It was as round as a ball” – both hands form a ball.",
+      "g": "f"
+     },
+     {
+      "t": "“Over there is the exit” – she points at the exit.",
+      "g": "f"
+     },
+     {
+      "t": "“On and on it went” – the hand makes circles.",
+      "g": "f"
+     },
+     {
+      "t": "“Wide as the sea” – the arms open.",
+      "g": "f"
+     },
+     {
+      "t": "“The two grew together” – the hands meet.",
+      "g": "f"
+     },
+     {
+      "t": "“Three points” – two fingers.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“It became smaller and smaller” – the hands move apart.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“Please look at the right-hand picture” – he points left.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“It sank” – the hand goes up.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“You may all ask now” – the flat hand says stop.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“First, the present” – she points where “the past” was a moment ago.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“It was dead quiet” – he claps loudly.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“The road was perfectly straight” – the hand draws a snake.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“It was terribly heavy” – he lifts it with one finger.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“Just one, not more” – both hands with all fingers.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“They moved apart” – the hands come together.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-clash",
+       "u": "overlooks-the-clash"
+      }
+     },
+     {
+      "t": "“I miss him,” she says, and her face does not move.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He speaks about his prize and looks at the floor.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "She smiles as she tells about the accident.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“I am looking forward to it,” he says in a flat voice.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "She has folded her arms.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He blinks a lot.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "She frowns while another speaks.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "He rubs his nose during the answer.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Her hands lie still in her lap the whole time.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "He rolls a ring between his fingers while he listens.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "She laughs, and her eyes are wet.",
+      "g": "u",
+      "e": {
+       "c": "takes-a-face-for-proof",
+       "f": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-three-hands",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“The river is narrow here, and down there it is as wide as a lake.”"
+     },
+     {
+      "l": "“At first there were many of us. In the end there were two.”"
+     },
+     {
+      "l": "“On one side stood the old rules, on the other the new idea.”"
+     },
+     {
+      "l": "“It climbed, it stopped, and then it fell.”"
+     }
+    ]
+   },
+   "materials": "nothing; perhaps a partner",
+   "setup": "a sentence: {l}",
+   "ask": "say it once with your hands still | say it with a gesture that shows shape or movement | say it with a gesture that gives something a place | if you cannot or do not want to use your hands: use your eyes, your head, your voice, or a drawing | which version adds something that the words do not say? | leave out one gesture; is anything missing? | whoever signs: which sign would you make larger, and where would you pause?",
+   "watch": [
+    {
+     "see": "one gesture showed more than the words",
+     "means": "that is what it is for",
+     "next": "keep it, and leave the rest"
+    },
+    {
+     "see": "the hands felt strange",
+     "means": "they do for nearly everybody who thinks about them",
+     "next": "think of the river, not of the hand"
+    },
+    {
+     "see": "you liked it best with still hands",
+     "means": "that is a good version too",
+     "next": "put the pause where the gesture would have been"
+    }
+   ],
+   "safety": "room for the arms; nobody stands close"
+  },
+  {
+   "id": "test-a-popular-claim",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“93 percent of every message is body language and tone.”",
+      "f": "the numbers come from experiments with single words, tones and photos of faces; it was about liking or disliking; the researcher himself wrote that the numbers hold only when somebody talks about feelings or attitudes",
+      "t": "try it: tell somebody the way to the station without words"
+     },
+     {
+      "c": "“If somebody avoids your eyes and rubs their nose, they are lying.”",
+      "f": "there is no such sure sign; people do both for many reasons, honest ones too",
+      "t": "collect five honest reasons for each"
+     },
+     {
+      "c": "“A thumb up is understood everywhere.”",
+      "f": "in some places it may mean something else; signs with the hand are learned, like words",
+      "t": "ask people from different places what they do for yes, no and come here"
+     },
+     {
+      "c": "“Who shows no feeling has none.”",
+      "f": "faces differ: habit, illness, medicine, grief, a paralyzed face, being autistic; the person can tell what they feel, the face often cannot",
+      "t": "invent three situations in which somebody feels a lot and shows little"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a popular claim: {c}",
+   "ask": "what would have to be true for it to be right? | what was found: {f} | a small test: {t} | write a sentence that is right and still short | why do such claims spread so well? | last: whom does this claim hurt?",
+   "watch": [
+    {
+     "see": "your sentence says what is known and where it ends",
+     "means": "that is hard, and rare",
+     "next": "look for the claim in an ad for a course"
+    },
+    {
+     "see": "you say: “Then body language does not matter”",
+     "means": "that goes too far to the other side",
+     "next": "find a sentence that a gesture makes clearer"
+    },
+    {
+     "see": "people have judged you by your face",
+     "means": "that is unfair, and it happens to many",
+     "next": "you can say: “My face often looks like that. I am listening”"
+    }
+   ],
+   "safety": "no gestures that are meant as an insult toward real people"
+  }
+ ],
+ "left_out": {
+  "still or moving on a stage": "posture-movement-presence has it",
+  "seen, guessed or a false rule": "nonverbal-communication-in-speaking has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Albert_Mehrabian (summary only)",
+  "https://emilms.fema.gov/is_0242c/media/206.pdf (summary only: “My findings are often misquoted”)",
+  "https://www.apa.org/monitor/2020/10/behind-smile (summary only: about 30 percent)",
+  "https://www.cbsnews.com/news/talk-to-the-hand-global-body-language-no-nos (summary only)",
+  "no sure sign of a lie; flat face with Parkinson’s; sign languages have grammar: from memory",
+  "https://en.wikipedia.org/wiki/Albert_Mehrabian (opened)",
+  "https://www.cbsnews.com/news/talk-to-the-hand-global-body-language-no-nos/ (opened)"
+ ],
+ "lines": {
+  "job": "a gesture in an invented talk. what does it do?",
+  "job.c": "the fingers show how many, or the how-manieth",
+  "job.s": "the hand draws what the thing is like",
+  "job.p": "an idea gets a spot in the air to which the speaker can return",
+  "job.r": "it asks for quiet, an answer, a look or a turn",
+  "match": "words and hands or face of an invented speaker. what can one say?",
+  "match.f": "hand and word support each other",
+  "match.c": "a listener gets two messages that do not go together",
+  "match.u": "the face or body does not show what somebody feels or means; there are many possible reasons",
+  "match.w3": "the face or body does not show what somebody feels or means; there are many possible reasons | grief looks different in everybody; for some the face does not move for medical reasons",
+  "match.w4": "the face or body does not show what somebody feels or means; there are many possible reasons | many people smile when they are uneasy",
+  "match.w5": "the face or body does not show what somebody feels or means; there are many possible reasons | cold, comfortable, unsure: nobody knows",
+  "match.w6": "the face or body does not show what somebody feels or means; there are many possible reasons | no sign of a lie",
+  "match.w7": "the face or body does not show what somebody feels or means; there are many possible reasons | many people listen better that way"
+ }
+}

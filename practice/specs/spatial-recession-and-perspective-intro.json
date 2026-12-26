@@ -1,0 +1,705 @@
+{
+ "topic": "spatial-recession-and-perspective-intro",
+ "learner": "self",
+ "understand": {
+  "over": "overlap: what covers another solid thing is in front",
+  "place": "place: on level ground, the foot of a near thing stands lower in the picture; a far one stands closer to the horizon; for clouds and ceilings above the eye it is the other way round: near ones are higher",
+  "size": "size: of things that are really equal, the smaller picture is farther",
+  "air": "air: in the same air, more distance means less contrast, weaker color, a shift toward the color of the sky",
+  "eye": "the horizon line lies at the height of your eyes; what reaches exactly to it is as tall as your eyes are high, if it stands on level ground",
+  "limits": "each rule needs its condition: solid things, level ground, equal things, the same air"
+ },
+ "can": {
+  "near": {
+   "claim": "recognize",
+   "does": "uses one rule with its condition to say which thing is nearer"
+  },
+  "if": {
+   "claim": "explain",
+   "does": "names the clue, its condition and its limits; uses eye level"
+  },
+  "window": {
+   "claim": "produce",
+   "does": "finds the four clues in a real view and marks eye level"
+  },
+  "break": {
+   "claim": "explain",
+   "does": "finds a counterexample for each rule and repairs the rule"
+  }
+ },
+ "errors": {
+  "forgets-the-condition": {
+   "looks": "uses a rule where its condition is missing",
+   "suggests": "may know the rule without its if",
+   "next": "say the rule with its if: if both stand on level ground ..."
+  },
+  "turns-the-rule-around": {
+   "looks": "names the wrong one as nearer",
+   "suggests": "may have the rule upside down",
+   "next": "look down at your feet, then up toward the far wall: which way does your eye go?"
+  },
+  "misses-a-clue": {
+   "looks": "says that nothing can be known though one rule applies",
+   "suggests": "may look for one clue only",
+   "next": "go through the four rules one by one"
+  },
+  "mixes-the-clues": {
+   "looks": "names another clue than the one at work",
+   "suggests": "may know the clues as one bundle",
+   "next": "ask: what exactly was compared: cover, foot, height or color?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-is-nearer",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "near",
+    "groups": {
+     "a": "A is nearer",
+     "b": "B is nearer",
+     "u": "it cannot be known"
+    },
+    "items": [
+     {
+      "t": "Barn A hides a corner of barn B.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two posts on level ground. The foot of A is 6 cm below the horizon line, the foot of B 2 cm below it.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two equal cars. A is 4 cm long in the picture, B is 1 cm long.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two clouds of one flat layer. A is high above the horizon, B is just over it.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two hills of the same brown rock in the same haze. A is dark, B is pale.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Hill B disappears partly behind hill A.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two chairs on one floor. Chair B stands higher in the picture, closer to eye level.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two lamps on one level ceiling. A hangs higher in the picture than B.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Equal tiles of one floor. Tile A looks larger than tile B.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Tree A covers tree C. Tree C covers tree B.",
+      "g": "a",
+      "e": {
+       "b": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "The outline of rock A stops where rock B begins; B is whole.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two boats on a calm lake. Boat A floats just below the horizon, B at the lower edge of the picture.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two twins stand on a beach. A looks half as tall as B.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two ships of the same dark paint, in the same haze. A is hardly darker than the sky.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two sheep lie on level grass. Sheep A lies close to the horizon line, B far below it.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Fence B crosses in front of the legs of horse A.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two rows of the same bricks in one wall that runs away. The bricks at A look smaller.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two balloons of equal size. A covers a third of the width that B covers.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Curtain B covers bed C. Bed C covers door A.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Two holes in a level lawn. Hole A is closer to the horizon line.",
+      "g": "b",
+      "e": {
+       "a": "turns-the-rule-around",
+       "u": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Tree A is taller in the picture than tree B. Nothing else is known.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Two kites in the sky. A flies higher in the picture than B.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Shirt A is red, shirt B is blue. Both have the same size in the picture.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     },
+     {
+      "t": "Bird A looks larger than bird B. They may be of different kinds.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     },
+     {
+      "t": "Two hills. A is paler, but A lies in a patch of fog and B does not.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Flag A is on the left side of the picture, flag B on the right.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     },
+     {
+      "t": "Two shelves on a wall, one above the other. A is the upper one.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A and B are two rocks. In the picture they are equally tall, and their feet are hidden.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     },
+     {
+      "t": "A plane, A, stands higher in the picture than a bird, B.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     },
+     {
+      "t": "A and B are photos in two frames, side by side.",
+      "g": "u",
+      "e": {
+       "a": "forgets-the-condition",
+       "b": "forgets-the-condition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-rule-and-its-if",
+   "can": "if",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "if",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The wall of the shed ends where the cart begins. The cart is seen as a whole.",
+      "a": "overlap",
+      "no": {
+       "air": "mixes-the-clues",
+       "size": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Four equal lamps on level ground. Each foot stands a little higher in the picture than the one before.",
+      "a": "place",
+      "no": {
+       "overlap": "mixes-the-clues",
+       "air": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The first ridge is dark green, the second gray-green, the third nearly as light as the sky.",
+      "a": "air",
+      "no": {
+       "place": "mixes-the-clues",
+       "size": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "if both stand on level ground below your eyes",
+      "no": {
+       "if both have the same color": "mixes-the-clues",
+       "if the picture is upright": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "if both are equal in real life",
+      "no": {
+       "if both stand side by side in the picture": "forgets-the-condition",
+       "if neither covers the other": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "a white horse in front of a dark barn",
+      "no": {
+       "a dark ship close to the shore": "turns-the-rule-around",
+       "a ridge that is as light as the sky": "turns-the-rule-around"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "5 feet",
+      "no": {
+       "It depends on how far away it is.": "forgets-the-condition",
+       "as tall as the horizon is far": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "It is taller than your eyes are high.",
+      "no": {
+       "It must stand very close to you.": "mixes-the-clues",
+       "It floats above the ground.": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "It comes down with your eyes.",
+      "no": {
+       "It stays where it was on the trees.": "forgets-the-condition",
+       "It goes up.": "turns-the-rule-around"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "nothing",
+      "no": {
+       "It rises with your view.": "forgets-the-condition",
+       "It falls.": "turns-the-rule-around"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A flat field. Two equal cows. The one near the lower edge is small, the one near the horizon is big.",
+      "a": "Size and place do not fit.",
+      "no": {
+       "Two cows cannot be equal.": "forgets-the-condition",
+       "Nothing, for cows can stand anywhere.": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "swapping their sizes",
+      "no": {
+       "making both paler": "mixes-the-clues",
+       "moving both to the left": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "air: there was little haze",
+      "no": {
+       "overlap: nothing covered it": "mixes-the-clues",
+       "place: it stood at the horizon": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tree A covers tree B. So A is much nearer than B.",
+      "a": "Nearer is sure, much is not.",
+      "no": {
+       "All of it is sure.": "forgets-the-condition",
+       "None of it is sure.": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "You see things through it or in it.",
+      "no": {
+       "Glass is always pale.": "mixes-the-clues",
+       "Glass has no size.": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "houses that get smaller toward the back",
+      "no": {
+       "houses that get darker toward the front": "mixes-the-clues",
+       "houses that all have the same height": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "painting the back wall in pale gray-blue",
+      "no": {
+       "letting a front tree hide a part of the back wall": "mixes-the-clues",
+       "painting a tiny village on the back wall": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "No, it may want to look flat.",
+      "no": {
+       "Yes, for it shows nothing.": "misses-a-clue",
+       "Yes, unless it is very old.": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "that they are ready at birth",
+      "no": {
+       "that no school is needed for them": "mixes-the-clues",
+       "that they come early in life": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "They are about equally far away.",
+      "no": {
+       "The left one is nearest.": "turns-the-rule-around",
+       "They are at the horizon.": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "cup A",
+      "no": {
+       "cup B, for it is lower": "turns-the-rule-around",
+       "Both are equally far.": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "lower than the near ones",
+      "no": {
+       "higher than the near ones, as on a floor": "turns-the-rule-around",
+       "at the same height as the near ones": "misses-a-clue"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Six equal boats. Each one is drawn a little smaller than the one before.",
+      "a": "size",
+      "no": {
+       "overlap": "mixes-the-clues",
+       "place": "mixes-the-clues"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two equal tents on level grass. A covers a part of B, is twice as large, and its foot is lower.",
+      "a": "three",
+      "no": {
+       "only one, namely overlap": "misses-a-clue",
+       "none of them": "misses-a-clue"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "window-lines",
+   "can": "window",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "the view from a closed window"
+     },
+     {
+      "v": "a long hallway"
+     },
+     {
+      "v": "a photo of a street or a field"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "your view: {v}. sit so that you do not move",
+   "ask": "draw a light level line at the height of your eyes; hold the ruler flat at arm’s length, level with your eyes, to find it | put in five things, only as simple outlines, each with its foot at the right height | beside each pair write the clue that tells the order: cover, foot, size or air | which pair has no clue at all? | stand up and look again: what has moved against what? | write one rule with its if",
+   "watch": [
+    {
+     "see": "all feet stand on one line",
+     "means": "a common habit",
+     "next": "hold the ruler level at each foot: is it really the same height?"
+    },
+    {
+     "see": "eye level is put at the top of the page",
+     "means": "the line depends on your eyes, not on the paper",
+     "next": "hold the flat ruler out at eye level: what does it meet?"
+    },
+    {
+     "see": "air is named for a colored thing",
+     "means": "a thing may simply be pale",
+     "next": "compare two things of one color"
+    },
+    {
+     "see": "finds no pair without a clue",
+     "means": "then the view is rich",
+     "next": "look for things in the air or on one wall"
+    }
+   ],
+   "safety": "the window stays shut and nobody climbs; never look at the sun"
+  },
+  {
+   "id": "break-each-rule",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "what covers is nearer; smaller is farther"
+     },
+     {
+      "r": "higher in the picture is farther; paler is farther"
+     },
+     {
+      "r": "smaller is farther; higher in the picture is farther"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "two rules without their if: {r}",
+   "ask": "draw for each a small picture in which the rule fails | write why it fails | add the missing words, so that the rule holds | test the new rule on a fresh picture | explain it to a partner, or write it as a note for a friend who missed the lesson",
+   "watch": [
+    {
+     "see": "the counterexample is a picture that merely looks odd",
+     "means": "the rule must give a false answer in it",
+     "next": "say the answer of the rule, then the true one"
+    },
+    {
+     "see": "covers is nearer seems impossible to break",
+     "means": "think of glass, or of a mirror",
+     "next": "what do you see through a window?"
+    },
+    {
+     "see": "the new rule has five ifs",
+     "means": "too many to use",
+     "next": "keep the one that saves most cases"
+    },
+    {
+     "see": "the rule is thrown away",
+     "means": "it is useful within its limits",
+     "next": "write: it holds when ..."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "clues that quarrel; other traditions": "depth-and-spatial-illusion",
+  "the sums about size": "relative-size-and-spatial-perception-depth",
+  "vanishing points": "linear-perspective-1-and-2-point"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception",
+  "https://en.wikipedia.org/wiki/Aerial_perspective",
+  "https://gutenberg.org/files/20165/20165-h/20165-h.htm",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4084977 (summary only)"
+ ],
+ "lines": {
+  "near": "which one is nearer to the viewer, A or B?",
+  "near.a": "one rule applies here, and it points to A",
+  "near.b": "one rule applies here, and it points to B",
+  "near.u": "the condition of the rule is missing",
+  "near.w1": "above your eyes near things stand higher, so A is nearer",
+  "near.w2": "both are above your eyes; the nearer one stands higher in the picture",
+  "near.w3": "without equal trees and without their feet, a big tree far away and a small one nearby look alike",
+  "near.w4": "kites do not lie in one level layer, so height in the picture says nothing here",
+  "near.w5": "the air is not the same, so paleness does not tell the distance",
+  "near.w6": "they hang on one wall; higher does not mean farther here",
+  "if.i1": "which clue is at work?",
+  "if.i1.why": "the cart hides a part of the shed, so it is in front",
+  "if.i2": "which clue is at work?",
+  "if.i2.why": "only the height of the feet in the picture is named",
+  "if.i3": "which clue is at work?",
+  "if.i3.why": "color and contrast fade toward the sky with distance",
+  "if.i4": "“higher in the picture means farther away.” which words are missing?",
+  "if.i4.why": "for clouds or ceiling lamps the rule turns around",
+  "if.i5": "“smaller means farther away.” which words are missing?",
+  "if.i5.why": "a mouse beside a horse is small and not farther away",
+  "if.i6": "“paler means farther away.” which case breaks it?",
+  "if.i6.why": "things have pale and dark colors of their own; the rule compares like with like in the same air",
+  "if.i7": "you stand on level ground and your eyes are 5 feet high. a post in your view reaches exactly up to the horizon line. how tall is it?",
+  "if.i7.why": "whatever ends on the horizon line is as high as your eyes, near or far",
+  "if.i8": "You stand on level ground with your eyes 5 feet high. A post reaches well above the horizon line. What follows?",
+  "if.i8.why": "the line marks your eye height at every distance; the rest of the post is above it",
+  "if.i9": "you sit down on the grass. what happens to the horizon line?",
+  "if.i9.why": "the line lies at eye height, so lower eyes mean a lower line on trees and houses",
+  "if.i10": "you lift your chin and look up, without standing up. what happens to your eye height?",
+  "if.i10.why": "eye height is how high your eyes are above the ground; looking up moves the horizon down in your view, but it does not lift your eyes",
+  "if.i11": "what is wrong in this picture?",
+  "if.i11.why": "near the lower edge is near, so that cow should be the larger one",
+  "if.i12": "In a picture of a flat field, the near one of two equal cows is small and the far one is big. Which change mends it?",
+  "if.i12.why": "then the near cow is the larger one, and both rules agree",
+  "if.i13": "on a clear day a mountain 30 miles away looks sharp, and visitors think it is close. which clue misled them?",
+  "if.i13.why": "used to haze, they read the sharp picture as near",
+  "if.i14": "how sure is this conclusion?",
+  "if.i14.why": "covering gives the order, never the distance between them",
+  "if.i15": "a mirror or a window can upset the overlap rule. why?",
+  "if.i15.why": "the rule needs solid things: what is seen through a pane is behind it, although nothing is hidden",
+  "if.i16": "a stage painter has a room only 10 feet deep and wants a long street. which plan uses the size clue?",
+  "if.i16.why": "equal houses are expected, so smaller ones look farther away",
+  "if.i17": "which plan uses only the air clue?",
+  "if.i17.why": "pale and bluish stands for much air; the others use overlap and size",
+  "if.i18": "is a picture that uses none of these clues a failure?",
+  "if.i18.why": "signs, patterns and many paintings are flat on purpose",
+  "if.i19": "babies begin to use such picture clues at about half a year or a little earlier, as studies with reaching and looking suggest. what does this not support?",
+  "if.i19.why": "half a year of seeing lies in between; early is not the same as from birth",
+  "if.i20": "An artist lets three equal boats float on a lake, all with the bottom at one height in the picture. What does the place clue say?",
+  "if.i20.why": "the same height below the horizon on level water means about the same distance",
+  "if.i21": "two equal cups stand on a table below your eyes. cup A stands higher in the picture. which one is farther away?",
+  "if.i21.why": "the table is level and below the eyes, so farther means higher in the picture",
+  "if.i22": "far lamps on a level ceiling: where are they in the picture?",
+  "if.i22.why": "the ceiling is above the eyes, so things on it come down toward the horizon line with distance",
+  "if.i23": "which clue is at work?",
+  "if.i23.why": "only the size of equal things is named",
+  "if.i24": "how many clues say that A is nearer?",
+  "if.i24.why": "overlap, size and place all point to A"
+ }
+}

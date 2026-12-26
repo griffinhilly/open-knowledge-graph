@@ -20,63 +20,92 @@ status: draft
 # The Bystander Effect and Taking Action
 
 ## Core Idea
-The bystander effect is the tendency for people to not help when others are present — each person assumes someone else will step in. In bullying and other harmful situations, bystanders who do nothing are unintentionally allowing the behavior to continue. Being an 'upstander' instead of a bystander means taking action — telling a trusted adult, supporting the target, or speaking up — even when it feels uncomfortable. The more people who choose to act, the harder bullying becomes.
+When others stand by, each single person often helps less. This is called the bystander effect. You may think somebody else will do it, the others look calm, or you may look foolish. You can help from a safe place: fetch a grown-up, call 911, ask one person by name, or sit with somebody afterward. Never step into a fight, and if you froze, you are not to blame and can still tell somebody.
 
 ## How It's Best Learned
-Discuss real examples of bystander situations (age-appropriate) and analyze why people did or did not help. Practice specific upstander strategies: reporting to an adult, saying 'That's not cool,' distracting the bully, or checking on the target afterward. Role-play bystander scenarios and discuss what makes it hard to act and what makes it easier.
+Work alone or with any partner.
+
+1. Take an invented scene with many watchers.
+2. Write what three of them may be thinking.
+3. Sort the thoughts: somebody else will do it; they look calm; I may do it wrong.
+4. Ask: is a life in danger? Then call 911.
+5. Ask: could somebody get hurt? Then fetch a grown-up, and keep your distance.
+6. Ask: is somebody alone with it? Then offer a word or a seat.
+7. Write one request to one person: name, task, place.
+
+If you are stuck, say only: “Please get a teacher.”
+
+If you have seen something real, tell a grown-up you trust today. If the first does not help, tell the next.
 
 ## Common Misconceptions
-- Thinking that telling an adult about bullying is snitching; reporting bullying to protect someone is courage, not tattling.
-- Believing that one person standing up will not make a difference; research shows that even one bystander intervening can change the outcome.
-- Assuming you have to confront the bully directly to be an upstander; supporting the target or getting help are equally valuable actions.
+- "With many people around, help is sure." Each one may be waiting for the others.
+- "People do not care." In filmed conflicts in three cities, somebody stepped in in about nine of ten.
+- A common idea is "helping means stepping in between." Fetching help is helping, and it keeps you safe.
+- "38 people watched a murder in New York and did nothing." Later research found no evidence for that story.
+- "Telling a grown-up is betrayal." Telling to get somebody out of danger is help.
+- "Whoever froze is as bad as the one who hurts." Freezing is common; the one who hurts is to blame.
 
 ## Questions
 
 ```yaml
-- question: "What is the bystander effect?"
+- question: "What does the bystander effect say?"
   type: multiple-choice
   options:
-    - "When someone helps an injured person"
-    - "When people are less likely to help because others are present"
-    - "When a group plans something together"
-    - "When someone stands on the sidelines of a game"
+    - "People in a crowd do not care what happens to strangers"
+    - "With others around, one person is less likely to help"
+    - "A crowd makes every fight come to a stop much sooner"
+    - "Only grown-ups in a crowd notice that help is needed"
   answer: 1
-  explanation: "The bystander effect is a real phenomenon: people are less likely to help in a situation when other people are around, often assuming someone else will handle it."
+  explanation: "It is about the chance of one single person. It does not say that crowds are heartless: in real conflicts on film, somebody usually did step in."
 
-- question: "You see a younger student being teased by a group, and there are lots of other kids around. You should definitely help because the bystander effect won't apply to you."
+- question: "In the same crowd, each single person can be slower to help while the chance that at least one helps is higher."
+  type: true-false
+  answer: true
+  explanation: "Both numbers can be true together. Many people with a small chance each can still make a large chance that somebody acts."
+
+- question: "Two students are fighting. Stepping between them is the best way to help."
   type: true-false
   answer: false
-  explanation: "False. The bystander effect can influence you too — the more people present, the easier it is to assume someone else will step in. Recognizing this helps you override it."
+  explanation: "You could be hurt too. Keep your distance, fetch a grown-up at once, and call 911 if there is a weapon or somebody is badly hurt."
 
-- question: "If you witness something wrong happening, you always need to directly confront the situation."
-  type: true-false
-  answer: false
-  explanation: "False. You can help in many ways: get a trusted adult, stand with the person being harmed, speak up, or offer support afterward. The goal is to help, not to put yourself in danger."
-
-- question: "How could you overcome the bystander effect if you see someone being bullied at lunch?"
+- question: "On a full bus a man slides from his seat and does not answer. Which sentence is most likely to bring help?"
   type: multiple-choice
   options:
-    - "Assume a teacher will handle it"
-    - "Sit with them and be a friendly presence"
-    - "Tell yourself someone else will help"
-    - "Record it on your phone to post later"
-  answer: 1
-  explanation: "Sitting with the person, being their ally, offering support, or getting a trusted adult are ways to take action instead of just standing by."
+    - "“Is there nobody at all here who can help him?”"
+    - "“Oh no, everybody, look at that poor man there!”"
+    - "“You with the red bag, call 911, please!”"
+    - "“Maybe we should all wait and see how he is.”"
+  answer: 2
+  explanation: "It names one person and one task, so nobody can think that somebody else is meant. The driver should be told as well."
 
-- question: "Think of a situation where you could help someone. What would you do?"
+- question: "An old report says that 38 people watched a murder and did nothing. What did later research find, and why does the correction matter?"
   type: short-answer
-  answer: "Examples: speak up when someone is being excluded, sit with someone alone at lunch, tell a teacher if you see bullying, include someone new in your group, defend someone's reputation."
-  explanation: "Good answers show specific, realistic ways you could take action — from small social gestures to getting an adult involved — depending on the situation."
+  answer: "There is no evidence for 38 watchers who did nothing. Few could see anything, and one shouted at the attacker. The correction matters because a false story teaches that nobody helps, and people may then not even ask."
+  explanation: "A good answer keeps two things apart: the story was wrong, and the bystander effect was still found in experiments."
 ```
 
 ## Explainer
 
-The **bystander effect** is a psychological pattern where people are *less* likely to help someone in trouble when other people are around. It sounds weird, but it happens all the time. You might see someone struggling and think, 'Someone else will help,' or 'Maybe they have it handled,' or 'I don't want to be the first one to step in.' And if *everyone* thinks that, then nobody helps — even though any one person could have made a difference.
+A **bystander** is somebody who is there when something happens. In many experiments, one person was less likely to help when others were there too. This is called the **bystander effect**.
 
-**Why does this happen?** When a lot of people are watching, you feel less responsible. There's also something called **diffusion of responsibility** — the idea that the burden is spread across everyone present, so each person feels like they're contributing less. You also look at what others are doing to figure out how concerned to be. If everyone seems calm, you assume it's not serious, even if it actually is.
+Three thoughts can be behind it.
 
-**You can recognize and override the bystander effect**. The first step is being aware that it exists and that it can happen to *you*. The moment you notice, 'Oh, I'm assuming someone else will help,' you've already broken the spell. Then you can choose: Can I help? Should I get an adult? Can I be a friendly presence? These small choices add up.
+“Somebody else will do it.” Each one feels less responsible. This is called diffusion of responsibility.
 
-**Helping doesn't always mean confrontation**. If you see someone being bullied or excluded, you don't always need to directly call out the bullies. You could sit with the person at lunch, be their ally in class, include them in something, or discreetly tell a teacher what you've noticed. You could send them a message saying you noticed and care. You could refuse to laugh at mean jokes. There are lots of ways to help that don't require you to be a hero.
+“The others look calm.” So it seems harmless.
 
-**Being an upstander matters**. An **upstander** is someone who sees something wrong and chooses to respond — as opposed to a bystander, who watches and does nothing. Being an upstander doesn't mean you're perfect or fearless. It means you notice, you care, and you do something, even if it's small. That courage is exactly what makes a difference in someone's day.
+“I may do it wrong.” Nobody wants to look foolish.
+
+A famous story has been corrected. Kitty Genovese was killed in New York in 1964. A newspaper wrote that 38 people watched and did nothing. Later research found no evidence for that. Few could see anything, and one shouted at the attacker.
+
+Cameras in three cities filmed 219 real conflicts. In about nine of ten, somebody stepped in. The more people there were, the likelier that at least one did.
+
+**An example.** Ines sees an older boy hold a younger one at the stairs. Ten people watch. She thinks, “A teacher will come.” Then she sees that all the others may think that too. She stays where she is and turns to one person: “Sam, get Ms. Reyes from room 4, please.” Ms. Reyes comes. Later Ines sits down beside the boy and says, “That was not all right. Do you want company?”
+
+Ines did not step in between them. She gave one person one task, and she was there afterward.
+
+**When a life is in danger,** go to a safe place and call 911. Anybody may call, at any age. Say where you are, then what has happened. Never step into a fight, and never go into water after somebody.
+
+If you were afraid or froze, that is common. The one who hurts is to blame, not you. You can still tell a grown-up.
+
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

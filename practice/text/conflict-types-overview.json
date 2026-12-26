@@ -1,0 +1,203 @@
+{
+ "title": "Kinds of conflict",
+ "intro": "You are learning to find what stands between a character and a wish, and whether it comes from outside or within.",
+ "errors": {
+  "person-for-rule": {
+   "means": "The person may have been easier to see than the rule.",
+   "next": "Ask whether anything would differ with somebody else in that place."
+  },
+  "rule-for-person": {
+   "means": "You may be thinking of society as other people in general.",
+   "next": "Ask whether it is a custom of many or the will of one."
+  },
+  "outer-for-inner": {
+   "means": "You may have been looking for an enemy.",
+   "next": "Ask what would happen if the character simply did it."
+  },
+  "inner-for-outer": {
+   "means": "A feeling about the obstacle may have looked like the obstacle.",
+   "next": "Ask whether the way would be clear without the feeling."
+  },
+  "nature-for-other": {
+   "means": "The weather or place is described, but it may only be the setting.",
+   "next": "Ask whether it stops anybody."
+  },
+  "misses-nature": {
+   "means": "You may have been looking for somebody to blame.",
+   "next": "Ask who wants it. If nobody does, think of nature."
+  },
+  "feeling-is-enough": {
+   "means": "A feeling is inside too, so it may have looked like a conflict.",
+   "next": "Ask which two things pull here."
+  },
+  "one-more-outside": {
+   "means": "The new obstacle makes the story harder, but it may come from outside.",
+   "next": "Ask whether it comes from within the character."
+  }
+ },
+ "tasks": {
+  "what-stands-in-the-way": {
+   "title": "What stands in the way?",
+   "about": "This checks that you can name the kind of conflict in a short outline."
+  },
+  "which-sentence-pulls-inside": {
+   "title": "Which sentence pulls inside?",
+   "about": "This checks that you can spot the sentence that adds a conflict within a character."
+  },
+  "take-it-apart": {
+   "title": "Take it apart",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nSomebody says:\n{c}",
+   "say": "Write down what the main character wants.\nList everything that stands in the way.\nTest each thing. If it were gone, would the way be clear?\nName the kinds. One view: {a}.\nWhat is wrong with the claim? {x}.\nDraw arrows to show which trouble sets off which.\nDo the same with a film or game that you know. Which conflict is left if the opponent goes home?",
+   "watch": [
+    {
+     "see": "If you name only the loudest conflict:",
+     "means": "The quiet one often decides the end.",
+     "next": "Look at what is left when the noise is over."
+    },
+    {
+     "see": "If every feeling becomes “against oneself”:",
+     "means": "Everybody in trouble feels something.",
+     "next": "Name the two wishes that pull."
+    },
+    {
+     "see": "If a conflict fits none of the four kinds:",
+     "means": "The list is short.",
+     "next": "Give it a name of your own, such as “against time”."
+    },
+    {
+     "see": "If you find two answers for one conflict:",
+     "means": "That happens, for example with a father who speaks for a custom.",
+     "next": "Say what would have to change for the conflict to end."
+    }
+   ]
+  },
+  "same-wish-other-wall": {
+   "title": "Same wish, other wall",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The wish:\n{w}\nWhat stands in the way, one after another:\n{k}",
+   "say": "Write three short openings of four sentences, one for each kind.\nThe wish stays the same. Only the wall, the thing in the way, changes.\nDo not name the kind. A reader should see it.\nChoose the opening you would go on writing.\nWrite its next step. Let the first conflict set off a second one of another kind.\nA partner names the kinds. Alone, use the test: if this were gone, would the way be clear?",
+   "watch": [
+    {
+     "see": "If all three openings are quarrels:",
+     "means": "People are the easiest opponents.",
+     "next": "Think of somebody who is nice and still has to say no."
+    },
+    {
+     "see": "When the inner conflict is only “she was afraid”:",
+     "means": "That is a feeling, not yet a pull.",
+     "next": "Add something she wants just as much."
+    },
+    {
+     "see": "If nature is only bad weather:",
+     "means": "Dry ground, distance, dark and age are nature too.",
+     "next": "Pick one of them that would stop this person."
+    },
+    {
+     "see": "If your opponent is simply evil:",
+     "means": "That is possible.",
+     "next": "Try giving this person a good reason."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "What stands in the way? Tap one. Then tap the check mark.",
+  "way.w1": "Her brother wants the same room. Without him the attic would be free.",
+  "way.p": "Another person.",
+  "way.w2": "Two people want the same thing, and only one can have it.",
+  "way.w3": "It is his will alone that stops her. They need not be enemies.",
+  "way.w4": "The cousin wants the opposite of what Theo wants.",
+  "way.w5": "The way to the title leads past this one player.",
+  "way.w6": "The storm is only the setting. It is about who gets the map.",
+  "way.w7": "Each stands in the other’s way.",
+  "way.w8": "The singer works against what Elsa wants.",
+  "way.w9": "Two people claim one letter.",
+  "way.w10": "It is the drought that makes her walk; nobody wants it so.",
+  "way.n": "Nature.",
+  "way.w11": "The snow shuts the way, not a person and not a law.",
+  "way.w12": "The frost threatens the blossoms.",
+  "way.w13": "The sea takes them; it has no will.",
+  "way.w14": "In the rain bees do not fly, and nobody can change that.",
+  "way.w15": "They cannot go on because there is no wind.",
+  "way.w16": "The plants grow over it: that is nature.",
+  "way.w17": "Animals of the forest stand in her way, and they mean her no harm.",
+  "way.w18": "They race against the thaw.",
+  "way.w19": "A custom shuts her out, not one certain person.",
+  "way.s": "A rule or custom of the community.",
+  "way.w20": "The guard himself would let him in; it is the rule that stops him.",
+  "way.w21": "A whole village keeps to this habit. Lio goes against what everyone does.",
+  "way.w22": "It is a law that she goes against.",
+  "way.w23": "A school rule is in the way, and Robin tries to change it.",
+  "way.w24": "The council’s rule counts by birth.",
+  "way.w25": "His humming is no trouble in itself. The law makes it one.",
+  "way.w26": "It is the custom of the whole valley that he stands against, not one person.",
+  "way.w27": "He breaks an order that all of them live by.",
+  "way.w28": "Nothing outside stops him.",
+  "way.i": "Something within the character.",
+  "way.w29": "Two wishes of her own pull against each other.",
+  "way.w30": "The others are done with it. He is not.",
+  "way.w31": "The choice is free. She has to settle it with herself.",
+  "way.w32": "They want him there. What holds him back is his own thought.",
+  "way.w33": "She may stay, and she may go. The pull is within her.",
+  "way.w34": "Nobody presses him; he himself wants to tell it and does not dare.",
+  "way.w35": "It is her own promise and her own fear.",
+  "way.w36": "He is free to go. He is not at one with himself.",
+  "inner.i1": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i1.why": "She wants to win, and she wants her friend to win. Joy alone pulls in one direction only.",
+  "inner.i2": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i2.why": "His goal and his care for the camel pull in different directions.",
+  "inner.i3": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i3.why": "She stands against her own earlier choice. Being furious points only outward.",
+  "inner.i4": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i4.why": "He wants it, and he knows that it is hers by right.",
+  "inner.i5": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i5.why": "Two duties pull at her. Being cold is hard, but it is not a choice between two things.",
+  "inner.i6": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i6.why": "He wants to catch him, and he feels sorry for him.",
+  "inner.i7": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i7.why": "Her job says “speak”, and her conscience says “no”.",
+  "inner.i8": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i8.why": "His oath and his love for his mother cannot both be kept.",
+  "inner.i9": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i9.why": "She wants to keep him, and she knows where he belongs. Love alone pulls one way.",
+  "inner.i10": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i10.why": "He can help or be first, not both.",
+  "inner.i11": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i11.why": "She fights for the theater, and against somebody she owes thanks.",
+  "inner.i12": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i12.why": "One part of him wants to pass, another does not.",
+  "inner.i13": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i13.why": "Her task and her liking do not go together.",
+  "inner.i14": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i14.why": "His job says “fell it”, and his memory says “leave it”.",
+  "inner.i15": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i15.why": "She wants the goal, and she wants to be fair.",
+  "inner.i16": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i16.why": "Two duties pull at her: to her brother, and to the one who needs it more.",
+  "inner.i17": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i17.why": "He wants to go, and he does not want the songs to be lost.",
+  "inner.i18": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i18.why": "She wants peace, and she wants to honor her father.",
+  "inner.i19": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i19.why": "What others expect of her, and what she wants, pull apart, and she keeps it to herself.",
+  "inner.i20": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i20.why": "He wants to beat him, and he owes him something.",
+  "inner.i21": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i21.why": "She wants them to stay calm, and she wants to be honest.",
+  "inner.i22": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i22.why": "He would like to know, and he has promised not to look.",
+  "inner.i23": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i23.why": "She wants to be fair, and she does not want to give that girl the prize.",
+  "inner.i24": "Which sentence adds a conflict within the character? Tap one. Then tap the check mark.",
+  "inner.i24.why": "He wants the bear gone, and he would miss it."
+ },
+ "words": {
+  "He is bored on the bridge.": "He is very bored up on the bridge.",
+  "Over the bridge comes his mother.": "His mother crosses the bridge.",
+  "He knows that their father had promised it to her.": "He knows Father promised it to her.",
+  "She was the one who once voted for this rule.": "She voted for this rule.",
+  "She has come to like the people she is spying on.": "She likes the people she spies on.",
+  "At the last camp lies a stranger with a broken leg.": "A hurt stranger lies at the camp."
+ }
+}

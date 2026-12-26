@@ -1,0 +1,127 @@
+{
+ "title": "Understanding consent",
+ "intro": "You are learning what consent is: a free yes to one particular thing. That helps you ask well, and see when a yes does not count.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two of the items and say aloud why each one belongs in its group."
+  },
+  "takes-silence-for-yes": {
+   "means": "You took silence or freezing for a yes. Many people learned it that way.",
+   "next": "Ask yourself what this person has said or shown that is a yes."
+  },
+  "takes-pressed-for-free": {
+   "means": "You took a yes under pressure for a free one, since the word “yes” was said.",
+   "next": "Ask yourself what would have happened after a no."
+  },
+  "stretches-the-yes": {
+   "means": "You stretched a yes to other things or to later. The first yes was real.",
+   "next": "Ask exactly what the yes was about."
+  },
+  "forgets-it-can-end": {
+   "means": "You missed that the yes has been taken back. A change of mind can come quietly.",
+   "next": "Look at the last thing that the person said or did."
+  }
+ },
+ "tasks": {
+  "free-yes-no-or-pressed": {
+   "title": "Free yes, no, or pressed?",
+   "about": "This checks that you can tell a free yes from a no and from a yes under pressure."
+  },
+  "how-far-does-the-yes-go": {
+   "title": "How far does it go?",
+   "about": "This checks that you can tell what a yes covers and when it has ended."
+  },
+  "ask-and-take-the-answer": {
+   "title": "Ask and take the answer",
+   "materials": "paper and pencil",
+   "setup": "Your scene is about {w}.",
+   "say": "Write a question that makes a no easy.\nWrite the no as somebody would really say it: short, vague, or without words.\nNow write the hardest part: your one-sentence answer to the no, with no pleading and no pouting.\nHere is one way:\n{n}\nWhich words would turn your question into pressure?\nLast, you may speak the lines aloud with a partner. Nobody touches anybody for this.",
+   "watch": [
+    {
+     "see": "If your answer to the no is short and friendly.",
+     "means": "Then the other one can go on saying what is true.",
+     "next": "Try it with a no that disappoints you a lot."
+    },
+    {
+     "see": "If you wrote “But why?”:",
+     "means": "It may be real interest, and it makes the other one defend themselves.",
+     "next": "Drop it, because a no needs no reason."
+    },
+    {
+     "see": "If you find asking embarrassing.",
+     "means": "Many people do at first.",
+     "next": "Find words that sound like you, such as “Okay with you?”"
+    },
+    {
+     "see": "If you once went over a no.",
+     "means": "Many people learn this late, and it can still be put right.",
+     "next": "Stop, and say what you did, without a “but.” If you are not sure what to do now, ask a grown-up you trust."
+    }
+   ],
+   "safety": "Only words. Nobody has to touch or be touched, and nobody has to tell about themselves."
+  },
+  "why-this-yes-does-not-count": {
+   "title": "Why this yes fails",
+   "materials": "paper and pencil",
+   "setup": "An argument in steps:\n“{a}”",
+   "say": "Number the steps.\nWhich one is wrong? Find a case that breaks it.\nHere is one answer:\n{f}\nWrite the argument again so that it is right.\nLast, whom does the wrong argument serve?",
+   "watch": [
+    {
+     "see": "If you broke one exact step with a case.",
+     "means": "That is stronger than saying “That is mean.”",
+     "next": "Look for the same step in a film or a song."
+    },
+    {
+     "see": "If you look for the fault in the one who said yes or nothing.",
+     "means": "That is common, and it hits the wrong person.",
+     "next": "Ask who had the duty to make sure."
+    },
+    {
+     "see": "If one of these sentences was used on you.",
+     "means": "You did not have to see through it at that moment, and it is not your fault.",
+     "next": "If it is about pictures, send nothing more. It is not your fault, also if you have sent one. Tell a grown-up you trust. Call 1-800-843-5678, day and night, or go to report.cybertip.org. takeitdown.ncmec.org helps to take them down, free, and you need not give your name.\nIn every case, tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO."
+    },
+    {
+     "see": "If somebody has touched you against your will, or a grown-up or somebody much older has touched you in a sexual way, also if you said yes.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust today.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "These cases are invented. The law differs from place to place, so this page gives no ages for it.",
+   "values": {
+    "the second step: silence can be fear or freezing; what is needed is a yes": "The second step. Silence can be fear or freezing, and what is needed is a yes.",
+    "the second step: a yes is for one time and one thing and can be taken back": "The second step. A yes is for one time and one thing, and it can be taken back.",
+    "she agreed to one person seeing it, not to all; whoever passes it on does wrong, and it can be against the law": "She agreed to one person seeing it, not to all. Whoever passes it on does wrong, and it can be against the law.",
+    "the last step: a couple also consists of two people who may say no each time": "The last step. A couple is still two people, and each may say no every time.",
+    "no: a grown-up, or anybody much older, may never touch a young person in a sexual way or ask for such pictures; no yes changes that; it is never the boy’s fault": "No. A grown-up, or anybody much older, may never touch a young person in a sexual way or ask for such pictures. No yes changes that. It is never the boy’s fault."
+   }
+  }
+ },
+ "lines": {
+  "hear": "These people are invented. What has the second person given? Tap one. Then tap the check mark.",
+  "hear.y": "The person could have said no, and wants it.",
+  "hear.n": "There is no clear yes, so it does not happen. Nobody has to explain a no.",
+  "hear.p": "It was got by fear, begging or a present, or while the person could not decide.",
+  "hear.w1": "The person could have said no, and wants it. This yes has a limit, and the limit counts too.",
+  "hear.w2": "There is no clear yes, so it does not happen. Nobody has to explain a no. No answer is no yes.",
+  "hear.w3": "There is no clear yes, so it does not happen. Nobody has to explain a no. Freezing is a common reaction, and it is not a yes.",
+  "hear.w4": "It was got by fear, begging or a present, or while the person could not decide. She cannot simply leave. It is his fault, not hers.",
+  "hear.w5": "It was got by fear, begging or a present, or while the person could not decide. Someone who is asleep or drunk cannot agree.",
+  "hear.w6": "A grown-up who wants touch or pictures kept secret does wrong, always. It is not the young person’s fault.",
+  "hear.w7": "It is a threat, even if it is meant, so this yes is not free. A grown-up has to help, and you can call or text 988.",
+  "reach": "There was a free yes. Does it cover what happens next? Tap one. Then tap the check mark.",
+  "reach.i": "This is exactly what the yes was about.",
+  "reach.o": "The yes was about something else or something smaller. A new question is needed.",
+  "reach.x": "The person has taken the yes back. From that moment on it stops, with no reason needed.",
+  "reach.w1": "The yes was about something else or something smaller. A new question is needed. A yes to one touch is no yes to another.",
+  "reach.w2": "The yes was only for one person. Passing on such a picture is wrong and can be against the law. The one who passes it on is to blame.",
+  "reach.w3": "The person has taken the yes back. From that moment on it stops, with no reason needed. A laugh does not cancel a stop.",
+  "reach.w4": "The person has taken the yes back. From that moment on it stops, with no reason needed. When in doubt, stop and ask."
+ }
+}

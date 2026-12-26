@@ -37,6 +37,14 @@
   "goes-beyond-the-text": {
    "means": "You claimed more than the text says. You may have added something from memory.",
    "next": "Point to the words that show it."
+  },
+  "expects-buyers-everywhere": {
+   "means": "You may expect buyers and sellers wherever goods or jobs are given out.",
+   "next": "Ask who decides: one office, or many buyers and sellers."
+  },
+  "takes-an-everyday-deal-for-custom": {
+   "means": "You may take an everyday deal for a custom.",
+   "next": "Ask what decides: habit, or price."
   }
  },
  "tasks": {

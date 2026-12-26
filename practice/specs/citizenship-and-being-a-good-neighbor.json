@@ -70,6 +70,11 @@
    "looks": "picks something that the little story does not say",
    "suggests": "may have read fast, or may be guessing",
    "next": "read the story again together and put a finger on the words that show it"
+  },
+  "takes-ask-for-danger": {
+   "looks": "stays away where asking is enough",
+   "suggests": "may think that what one may not do alone must be dangerous",
+   "next": "ask: is it dangerous, or do we only have to ask first?"
   }
  },
  "tasks": [
@@ -151,7 +156,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -159,7 +164,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -167,7 +172,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -175,7 +180,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -183,7 +188,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -191,7 +196,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {
@@ -199,7 +204,7 @@
       "g": "a",
       "e": {
        "d": "helps-without-asking",
-       "t": "does-not-dare"
+       "t": "takes-ask-for-danger"
       }
      },
      {

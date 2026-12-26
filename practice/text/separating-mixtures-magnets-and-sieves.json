@@ -33,6 +33,10 @@
   "mixed-forever": {
    "means": "Picking by hand may look hopeless to your child.",
    "next": "Ask, \"In what do they differ?\""
+  },
+  "magnet-without-metal": {
+   "means": "Your child may like the magnet best, but nothing here sticks to one.",
+   "next": "Ask, \"What would the magnet pull at?\""
   }
  },
  "tasks": {

@@ -1,0 +1,770 @@
+{
+ "topic": "space-positive-and-negative",
+ "learner": "self",
+ "understand": {
+  "two": "positive space: the area of the things; negative space: the rest of the sheet, around the things and in their holes",
+  "sum": "both together are always the whole sheet; so what one gains the other loses",
+  "area": "negative space can be measured: sheet minus things",
+  "move": "moving a thing changes the shape of the empty part and not its amount",
+  "edge": "thing and empty part share one edge; draw one and you have the other",
+  "color": "negative space need not be white: it can be black, blue or a photo of sky"
+ },
+ "can": {
+  "sum": {
+   "claim": "explain",
+   "does": "works out the empty part and tells its amount from its shape"
+  },
+  "chg": {
+   "claim": "explain",
+   "does": "predicts whether a change grows, shrinks or only reshapes the empty part"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "keeps the amount of space and changes only its shape"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "shows with one cut that thing and space share an edge"
+  }
+ },
+ "errors": {
+  "takes-the-other-part": {
+   "looks": "gives the area of the things for the empty part, or the reverse",
+   "suggests": "may have stopped one step early",
+   "next": "add both: do they make the whole sheet?"
+  },
+  "forgets-the-hole": {
+   "looks": "leaves out a hole or counts it as thing",
+   "suggests": "the hole lies inside the outline",
+   "next": "put a finger there: do you touch the thing?"
+  },
+  "counts-things-twice": {
+   "looks": "adds areas that lie on top of one another",
+   "suggests": "overlap is easy to miss",
+   "next": "what part is covered by both?"
+  },
+  "shape-for-amount": {
+   "looks": "mixes the shape of the empty part with its amount",
+   "suggests": "a moved thing makes the page look emptier or fuller",
+   "next": "has any thing grown or shrunk?"
+  },
+  "empty-means-white": {
+   "looks": "thinks that empty space must be white or unused",
+   "suggests": "the word white space suggests it",
+   "next": "where is no thing? look only for that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sheet-minus-things",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A sheet is 10 by 8 inches. A photo of 5 by 4 inches lies on it.",
+      "a": "60 square inches",
+      "no": {
+       "20 square inches": "takes-the-other-part",
+       "80 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A sheet is 12 by 10 inches. A photo of 6 by 5 inches lies on it.",
+      "a": "90 square inches",
+      "no": {
+       "30 square inches": "takes-the-other-part",
+       "120 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sheet is 8 by 11 inches. A photo of 4 by 6 inches lies on it.",
+      "a": "64 square inches",
+      "no": {
+       "24 square inches": "takes-the-other-part",
+       "20 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A sheet is 20 by 15 inches. A photo of 10 by 9 inches lies on it.",
+      "a": "210 square inches",
+      "no": {
+       "90 square inches": "takes-the-other-part",
+       "60 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sheet is 9 by 6 inches. A photo of 6 by 3 inches lies on it.",
+      "a": "36 square inches",
+      "no": {
+       "18 square inches": "takes-the-other-part",
+       "9 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A sheet has 100 square inches. Two shapes of 40 and 30 square inches lie on it; they overlap on 10.",
+      "a": "40 square inches",
+      "no": {
+       "30 square inches": "counts-things-twice",
+       "60 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sheet has 120 square inches. Two shapes of 40 and 30 square inches lie on it; they overlap on 6.",
+      "a": "56 square inches",
+      "no": {
+       "50 square inches": "counts-things-twice",
+       "64 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A sheet has 80 square inches. Two shapes of 30 and 25 square inches lie on it; they overlap on 5.",
+      "a": "30 square inches",
+      "no": {
+       "25 square inches": "counts-things-twice",
+       "50 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A sheet has 144 square inches. Two shapes of 50 and 44 square inches lie on it; they overlap on 14.",
+      "a": "64 square inches",
+      "no": {
+       "50 square inches": "counts-things-twice",
+       "80 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On a sheet of 100 square inches lies a frame. Its outline holds 40 square inches, its open window 16.",
+      "a": "76 square inches",
+      "no": {
+       "60 square inches": "forgets-the-hole",
+       "24 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On a sheet of 144 square inches lies a frame. Its outline holds 64 square inches, its open window 16.",
+      "a": "96 square inches",
+      "no": {
+       "80 square inches": "forgets-the-hole",
+       "48 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a sheet of 120 square inches lies a frame. Its outline holds 50 square inches, its open window 10.",
+      "a": "80 square inches",
+      "no": {
+       "70 square inches": "forgets-the-hole",
+       "40 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On a sheet of 80 square inches lies a frame. Its outline holds 36 square inches, its open window 4.",
+      "a": "48 square inches",
+      "no": {
+       "44 square inches": "forgets-the-hole",
+       "32 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A black square lies in the middle of a sheet. You push it into a corner.",
+      "a": "its shape, not its amount",
+      "no": {
+       "its amount, not its shape": "shape-for-amount",
+       "both of them": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A sheet with one coin. You double the width of the coin.",
+      "a": "It is four times as large.",
+      "no": {
+       "It is twice as large.": "takes-the-other-part",
+       "It stays as it was.": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A white bird on a dark blue sheet, and nothing else.",
+      "a": "dark blue",
+      "no": {
+       "white": "empty-means-white",
+       "it has none": "empty-means-white"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A donut lies on a blue plate.",
+      "a": "to the negative space",
+      "no": {
+       "to the positive space": "forgets-the-hole",
+       "to neither of the two": "forgets-the-hole"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the letter A there is a small closed triangle.",
+      "a": "negative space inside the letter",
+      "no": {
+       "a part of the stroke of the letter": "forgets-the-hole",
+       "a third kind of space of its own": "forgets-the-hole"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two sheets of the same size. One has one large star; the other has nine small stars with the same total area.",
+      "a": "Both have the same amount.",
+      "no": {
+       "the one with the large star": "shape-for-amount",
+       "the one with nine stars": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The smaller the thing, the more negative space.”",
+      "a": "when the sheet stays the same",
+      "no": {
+       "always, for any two sheets": "takes-the-other-part",
+       "never, for area has no part in it": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two faces in profile look at each other. Between them a vase seems to stand.",
+      "a": "the edge of the faces",
+      "no": {
+       "a line of its own": "forgets-the-hole",
+       "nothing: a vase has no edge": "empty-means-white"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page is full of text up to all four edges. The designer says: “There is no negative space.”",
+      "a": "There is some between lines and letters.",
+      "no": {
+       "Text is never a positive space.": "takes-the-other-part",
+       "The page has to be white for that.": "empty-means-white"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two shapes touch along one edge. You pull them an inch apart.",
+      "a": "It stays the same.",
+      "no": {
+       "It grows by the new gap.": "shape-for-amount",
+       "It shrinks by the new gap.": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kai: “Sheet 100, things 35. So the negative space is 35 percent.”",
+      "a": "given the share of the things",
+      "no": {
+       "divided by the wrong sheet": "takes-the-other-part",
+       "nothing wrong at all": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A blind friend wants to know the empty part of your picture.",
+      "a": "“The left two thirds are empty sky.”",
+      "no": {
+       "“There is nothing special there.”": "empty-means-white",
+       "“It has a lovely, airy feeling.”": "shape-for-amount"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A sheet is 10 by 6 inches. A photo of 8 by 5 inches lies on it.",
+      "a": "20 square inches",
+      "no": {
+       "40 square inches": "takes-the-other-part",
+       "60 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A sheet has 90 square inches. Two shapes of 40 and 30 square inches lie on it; they overlap on 5.",
+      "a": "25 square inches",
+      "no": {
+       "20 square inches": "counts-things-twice",
+       "65 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sheet has 70 square inches. One card of 50 square inches lies on it.",
+      "a": "20 square inches",
+      "no": {
+       "50 square inches": "takes-the-other-part",
+       "70 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "On a sheet of 80 square inches lies a frame. Its outline holds 70 square inches, its open window 20.",
+      "a": "30 square inches",
+      "no": {
+       "10 square inches": "forgets-the-hole",
+       "50 square inches": "takes-the-other-part"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A gray paper leaf lies on a sheet of the same gray.",
+      "a": "on the sheet around the leaf",
+      "no": {
+       "nowhere, for all of it is gray": "empty-means-white",
+       "on the leaf, for it lies on top": "takes-the-other-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-change-do",
+   "can": "chg",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "chg",
+    "groups": {
+     "g": "it grows",
+     "s": "it shrinks",
+     "k": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "A photo on the page is made smaller.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "One of three leaves is taken away.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A hole is cut into a paper star.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The same small cat is put on a larger sheet.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Two separate cards are laid one on the other.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Bold letters are replaced by thin ones of the same size.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A wide frame is swapped for a narrow one with the same outside.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A filled ring becomes an open ring.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Half of a cookie is eaten, and the crumbs are gone.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A thick line is redrawn as a thin one.",
+      "g": "g",
+      "e": {
+       "s": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A fifth fish is drawn on the empty blue.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The photo is blown up to twice its width.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The window in the frame is painted in.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "One inch is trimmed off the empty edge of the sheet.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Two overlapping cards are pulled apart.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Thin letters are made bold.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A second title is added at the bottom.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The balloon in the drawing gets larger.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The empty sky is filled with a hundred birds.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The hole in the ring is closed.",
+      "g": "s",
+      "e": {
+       "g": "takes-the-other-part",
+       "k": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The moon is moved from the left to the right.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A square is turned by 45 degrees, with room to spare.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The sheet is turned upside down.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The picture is mirrored.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A red apple is painted green.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "Three stars change places.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The background turns from white to black.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A photo is replaced by another of the same size.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "The boat is moved up by two inches; it stays on the sheet.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     },
+     {
+      "t": "A round spot is changed into a square spot of equal area.",
+      "g": "k",
+      "e": {
+       "g": "shape-for-amount",
+       "s": "shape-for-amount"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-area-three-places",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "one square of 2 by 2 inches"
+     },
+     {
+      "x": "four squares of 1 by 1 inch"
+     },
+     {
+      "x": "one strip of 1 by 4 inches"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "paper shape: {x} | sheet: 5 by 8 inches",
+   "ask": "tear or cut the shape from dark paper, or fill it with pencil | lay it on the sheet in three ways: in the middle, in a corner, along one edge without hanging over | each time outline the empty part with a finger: what shape is it? a ring, an L, a U or something else? | how many square inches are empty? work it out once: 40 minus 4 | in which place would you write one word, and where exactly? | describe your favorite to someone on the phone so that they can lay it too",
+   "watch": [
+    {
+     "see": "says that the corner version has more empty space",
+     "means": "one large empty piece looks like more than a ring",
+     "next": "count: the sheet and the shape are the same"
+    },
+    {
+     "see": "the shape hangs over the edge",
+     "means": "then less of the sheet is covered",
+     "next": "move it back, or work out the new sum"
+    },
+    {
+     "see": "the caller lays it wrong",
+     "means": "left, right or distance was missing",
+     "next": "give two distances from two edges"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cut-one-get-two",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a leaf"
+     },
+     {
+      "x": "a key"
+     },
+     {
+      "x": "a capital letter with a hole in it, such as A or R"
+     }
+    ]
+   },
+   "materials": "paper in two shades, pencil; tear, or use blunt scissors",
+   "setup": "shape: {x}",
+   "ask": "draw {x} large on dark paper and tear or cut it out in one piece; keep the sheet with the hole | lay both side by side on pale paper: on the left the thing, on the right its gap | where is the edge of each? | find one sentence that is true for both and one that is true for only one | what happened to the inner hole, if there is one? | explain to somebody why you cannot change one without the other",
+   "watch": [
+    {
+     "see": "the inner hole fell out and got lost",
+     "means": "it belongs to the empty part of the thing and is a loose piece of the other sheet",
+     "next": "lay it back into the right-hand picture and see what it does"
+    },
+    {
+     "see": "calls the right-hand picture a mistake",
+     "means": "may see only the piece that was cut out",
+     "next": "read it as a picture: what is it a picture of?"
+    },
+    {
+     "see": "one edge is ragged",
+     "means": "then both are, in the same places",
+     "next": "that is the proof that they share it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "gaps between lines and groups of text": "whitespace-and-breathing-room",
+  "pictures that flip, drawing through gaps": "positive-and-negative-space",
+  "figure and ground": "batch 27",
+  "logos of firms": "no brands"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Negative_space",
+  "plain geometry"
+ ],
+ "lines": {
+  "sum.i1": "How large is the negative space?",
+  "sum.i1.why": "10 × 8 = 80; 5 × 4 = 20; 80 − 20 = 60.",
+  "sum.i2": "How large is the negative space?",
+  "sum.i2.why": "12 × 10 = 120; 6 × 5 = 30; 120 − 30 = 90.",
+  "sum.i3": "How large is the negative space?",
+  "sum.i3.why": "8 × 11 = 88; 4 × 6 = 24; 88 − 24 = 64.",
+  "sum.i4": "How large is the negative space?",
+  "sum.i4.why": "20 × 15 = 300; 10 × 9 = 90; 300 − 90 = 210.",
+  "sum.i5": "How large is the negative space?",
+  "sum.i5.why": "9 × 6 = 54; 6 × 3 = 18; 54 − 18 = 36.",
+  "sum.i6": "How large is the negative space?",
+  "sum.i6.why": "The shapes cover 40 + 30 − 10 = 60; 100 − 60 = 40.",
+  "sum.i7": "How large is the negative space?",
+  "sum.i7.why": "The shapes cover 40 + 30 − 6 = 64; 120 − 64 = 56.",
+  "sum.i8": "How large is the negative space?",
+  "sum.i8.why": "The shapes cover 30 + 25 − 5 = 50; 80 − 50 = 30.",
+  "sum.i9": "How large is the negative space?",
+  "sum.i9.why": "The shapes cover 50 + 44 − 14 = 80; 144 − 80 = 64.",
+  "sum.i10": "How large is the negative space?",
+  "sum.i10.why": "The frame itself covers 40 − 16 = 24; the rest is 100 − 24 = 76, window included.",
+  "sum.i11": "How large is the negative space?",
+  "sum.i11.why": "The frame itself covers 64 − 16 = 48; the rest is 144 − 48 = 96, window included.",
+  "sum.i12": "How large is the negative space?",
+  "sum.i12.why": "The frame itself covers 50 − 10 = 40; the rest is 120 − 40 = 80, window included.",
+  "sum.i13": "How large is the negative space?",
+  "sum.i13.why": "The frame itself covers 36 − 4 = 32; the rest is 80 − 32 = 48, window included.",
+  "sum.i14": "What changes in the negative space?",
+  "sum.i14.why": "The square covers as much as before; the empty part is now an L and no longer a ring.",
+  "sum.i15": "What happens to the area that the coin covers?",
+  "sum.i15.why": "Twice as wide and twice as high make four times the area, so the negative space shrinks by three coins.",
+  "sum.i16": "What color is the negative space?",
+  "sum.i16.why": "The bird is the thing; the blue is all around it.",
+  "sum.i17": "To what does the hole belong?",
+  "sum.i17.why": "Through the hole you see the plate, not the donut.",
+  "sum.i18": "What is it?",
+  "sum.i18.why": "No ink is there, so it belongs to the empty part.",
+  "sum.i19": "Which one has more negative space?",
+  "sum.i19.why": "Same sheet, same covered area, so the rest is the same; it is only cut up differently.",
+  "sum.i20": "When is this true?",
+  "sum.i20.why": "A small thing on a tiny sheet can leave less than a large thing on a huge one.",
+  "sum.i21": "What draws the edge of the vase?",
+  "sum.i21.why": "Both share one edge; it can be read from either side.",
+  "sum.i22": "What is wrong with that?",
+  "sum.i22.why": "Every spot without ink counts, also the narrow ones.",
+  "sum.i23": "What happens to the amount of negative space?",
+  "sum.i23.why": "The gap is new, but the same area has been given up elsewhere; the shapes cover as much as before.",
+  "sum.i24": "What has Kai done?",
+  "sum.i24.why": "The things take 35 percent; the empty part is the other 65.",
+  "sum.i25": "Which sentence helps?",
+  "sum.i25.why": "It says where the empty part is, how much it is and what it is made of.",
+  "chg": "what happens to the amount of negative space?",
+  "chg.g": "The things now cover less of the sheet, or the sheet has grown, so more is left over.",
+  "chg.s": "The things now cover more of the sheet, or the sheet is smaller, so less is left over.",
+  "chg.k": "Sheet and covered area are as before; at most the shape of the empty part has changed.",
+  "sum.i26": "How large is the negative space?",
+  "sum.i26.why": "10 × 6 = 60; 8 × 5 = 40; 60 − 40 = 20.",
+  "sum.i27": "How large is the negative space?",
+  "sum.i27.why": "The shapes cover 40 + 30 − 5 = 65; 90 − 65 = 25.",
+  "sum.i28": "How large is the negative space?",
+  "sum.i28.why": "70 − 50 = 20. The card covers more than it leaves.",
+  "sum.i29": "How large is the negative space?",
+  "sum.i29.why": "The frame itself covers 70 − 20 = 50; the rest is 80 − 50 = 30, window included.",
+  "sum.i30": "Where is the negative space?",
+  "sum.i30.why": "Negative space is where no thing is. Its color does not matter."
+ }
+}

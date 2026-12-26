@@ -1,0 +1,784 @@
+{
+ "topic": "visual-hierarchy-in-design",
+ "learner": "self",
+ "understand": {
+  "what": "hierarchy: levels of importance that can be seen: first, second, third",
+  "task": "the order comes from the reader’s task: a bus rider needs the time first, the bus company perhaps its name",
+  "tools": "size, thickness, contrast, place, and room around it make a level; two that agree are stronger than two that disagree",
+  "few": "three levels are easy to tell apart; if everything is loud, nothing is first",
+  "same": "things of equal importance look equal",
+  "squint": "half-close your eyes or step back: what is left is level one; a quick check, not a proof",
+  "all": "levels must not hang on color alone, small print needs contrast too (4.5 to 1), and headings must be marked as headings for people who listen"
+ },
+ "can": {
+  "first": {
+   "claim": "explain",
+   "does": "derives the levels from the task and repairs them"
+  },
+  "fail": {
+   "claim": "recognize",
+   "does": "names what is wrong with the levels"
+  },
+  "readers": {
+   "claim": "transfer",
+   "does": "builds the levels for two different readers of the same facts"
+  },
+  "quiet": {
+   "claim": "produce",
+   "does": "makes one thing first by taking away, not by adding"
+  }
+ },
+ "errors": {
+  "maker-before-reader": {
+   "looks": "puts first what the maker wants to show",
+   "suggests": "we design for ourselves without noticing",
+   "next": "what does the reader stand there for?"
+  },
+  "all-loud": {
+   "looks": "makes everything strong",
+   "suggests": "each part seemed important on its own",
+   "next": "which one may be seen last? make it quieter"
+  },
+  "levels-against-meaning": {
+   "looks": "gives a large look to a small matter, or the reverse",
+   "suggests": "the look was chosen by taste or room",
+   "next": "write 1, 2, 3 next to the parts, then look at the sizes"
+  },
+  "equal-things-unequal": {
+   "looks": "makes a difference where none is meant",
+   "suggests": "variety looks livelier",
+   "next": "does the reader have to choose one of them first?"
+  },
+  "color-only": {
+   "looks": "lets color alone carry the level",
+   "suggests": "color is quick to use",
+   "next": "what is left in black and white?"
+  },
+  "check-as-proof": {
+   "looks": "takes the squint for a proof",
+   "suggests": "it is quick and convincing",
+   "next": "who else has tried to find it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-comes-first-here",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "first",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A rider runs to a bus stop sign.",
+      "a": "line and time of the next bus",
+      "no": {
+       "name of the bus company": "maker-before-reader",
+       "the year the sign was made": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A label on a bottle of cleaner.",
+      "a": "the warning about skin and eyes",
+      "no": {
+       "a picture of a clean kitchen": "maker-before-reader",
+       "the thanks for buying it": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A door that opens only with a badge.",
+      "a": "“Badge needed”",
+      "no": {
+       "“Welcome to our house”": "maker-before-reader",
+       "the name of the architect": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A ticket for a concert, held at the entrance.",
+      "a": "date, door and seat",
+      "no": {
+       "the names of the sponsors": "maker-before-reader",
+       "the history of the hall": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A page with a recipe, read while cooking.",
+      "a": "the steps with their amounts",
+      "no": {
+       "the story of the author’s trip": "maker-before-reader",
+       "the number of comments": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A sign at a lake where the ice is thin.",
+      "a": "“Thin ice. Keep off.”",
+      "no": {
+       "“Your town cares for you”": "maker-before-reader",
+       "the number of the rule": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A letter that says that a class trip was moved.",
+      "a": "the new date",
+      "no": {
+       "the logo of the school": "maker-before-reader",
+       "the greeting": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An elevator with ten buttons.",
+      "a": "the numbers of the floors",
+      "no": {
+       "the name of the maker": "maker-before-reader",
+       "the year of the last painting": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A flyer has seven lines. All seven are in large, bold capitals.",
+      "a": "make six of them quieter",
+      "no": {
+       "make the first one bold twice": "all-loud",
+       "add an eighth line that sums up": "all-loud"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three rooms open at the same hour. On the sign, one of them is printed twice as large.",
+      "a": "that this room matters more",
+      "no": {
+       "that this room opens first": "equal-things-unequal",
+       "nothing: size is decoration": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The words “No peanuts inside” stand in pale gray on white, at the foot of the package. Size: tiny.",
+      "a": "An important thing looks unimportant.",
+      "no": {
+       "Gray is not a pretty color for food.": "levels-against-meaning",
+       "It should stand on the inside.": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a page, headings differ from the text only by being green. It is printed in black and white.",
+      "a": "The headings can no longer be told.",
+      "no": {
+       "Nothing: they are still on top.": "color-only",
+       "They stand out even more.": "color-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You half-close your eyes before your poster. Only a yellow star is left; the title is gone.",
+      "a": "The star is stronger than the title.",
+      "no": {
+       "The title is better than the star.": "check-as-proof",
+       "Your eyes need a new pair of glasses.": "check-as-proof"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The squint test says that the date is strong. A tester reads the poster and does not know when the party is.",
+      "a": "the tester",
+      "no": {
+       "the squint": "check-as-proof",
+       "neither": "check-as-proof"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two buttons: “Send” and “Throw away”. Both are large and dark.",
+      "a": "make “Throw away” quieter",
+      "no": {
+       "make both of them larger still": "all-loud",
+       "swap the words every day": "equal-things-unequal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A page read by a program: all headings are only printed large, but not marked as headings in the file.",
+      "a": "the levels",
+      "no": {
+       "the words": "color-only",
+       "the pictures": "color-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Title 40 points, subheads 39 points, text 12 points.",
+      "a": "two: title and subhead look alike",
+      "no": {
+       "three: there are three sizes": "equal-things-unequal",
+       "one: all of it is text": "all-loud"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Title 40 points, subheads 22 points, text 12 points.",
+      "a": "three",
+      "no": {
+       "two": "equal-things-unequal",
+       "one": "all-loud"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The title is large, but pale yellow on white. A small line is black.",
+      "a": "Its contrast is much stronger.",
+      "no": {
+       "Small things are always seen first.": "levels-against-meaning",
+       "Yellow is a color for the end.": "color-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A theater program: the names of the actors, in the order of the alphabet, all in one size.",
+      "a": "no: they are meant as equals",
+      "no": {
+       "yes: every list needs a star": "equal-things-unequal",
+       "yes: the first must be larger": "equal-things-unequal"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The largest thing on a page is the most important one.”",
+      "a": "a huge photo, and a red “Closed today”",
+      "no": {
+       "a large title over a small text": "levels-against-meaning",
+       "a large number on a house door": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rosa wants small print to look quiet, so she takes light gray with a contrast of 2.5 to 1.",
+      "a": "keep it dark and make it smaller or thinner",
+      "no": {
+       "make it still paler, so that it is quieter": "levels-against-meaning",
+       "print it in light green in its place": "color-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A shop wants the price first. A buyer with an allergy wants the list of contents first.",
+      "a": "give both a fixed, clear place",
+      "no": {
+       "hide the one that sells less": "maker-before-reader",
+       "print both as large as the name": "all-loud"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A sign on the locked door of a museum, read by visitors who have just arrived.",
+      "a": "the opening hours",
+      "no": {
+       "the name of the founder": "maker-before-reader",
+       "the year of the new roof": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Title 30 points, notes 15 points, dates 14 points, all equally dark.",
+      "a": "two",
+      "no": {
+       "three": "levels-against-meaning",
+       "one": "levels-against-meaning"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Five club evenings are equally important. The designer prints Tuesday in red, for a bit of life.",
+      "a": "that Tuesday is special",
+      "no": {
+       "that all five are equal": "equal-things-unequal",
+       "that the red has no meaning": "equal-things-unequal"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A poster has one loud line and six quiet ones. Now two more lines are made just as loud.",
+      "a": "It no longer stands out alone.",
+      "no": {
+       "It becomes stronger than before.": "all-loud",
+       "Nothing, for its size is the same.": "all-loud"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On a map main roads are thick, paths are thin, and all are dark green. Somebody prints it in black and white.",
+      "a": "yes: by their thickness",
+      "no": {
+       "no: the green is gone": "color-only",
+       "yes: by the shade of green": "color-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You half-close your eyes, and the phone number is still clear.",
+      "a": "It has strong contrast.",
+      "no": {
+       "Everybody will call the number.": "check-as-proof",
+       "Readers know what it is for.": "check-as-proof"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In a file “Opening hours” is marked as a heading. A program reads the page aloud.",
+      "a": "The listener can jump to it.",
+      "no": {
+       "The voice reads it in larger type.": "levels-against-meaning",
+       "Nothing: headings are only for eyes.": "maker-before-reader"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "levels-that-fail",
+   "can": "fail",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fail",
+    "groups": {
+     "l": "all shout",
+     "f": "all whisper or look the same",
+     "w": "the wrong thing is loud"
+    },
+    "items": [
+     {
+      "t": "Every word on the flyer is bold and underlined.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Nine red boxes, each with an exclamation mark.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "All buttons are large, dark and framed twice.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Title, text and footer are all in huge capitals.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Each line has its own bright color and a star.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Five thick red arrows, each at another word.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "On the sale page each price is the largest it can be.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Three titles, all as wide as the page.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Every step of the manual is marked “Very important!”",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "All eleven names stand in giant letters over a wild pattern.",
+      "g": "l",
+      "e": {
+       "f": "all-loud",
+       "w": "all-loud"
+      }
+     },
+     {
+      "t": "Title, date and text are in one size, one weight, one gray.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The warning looks like any other line of the text.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "A page of forty lines without a heading.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The time of the last bus stands inside a long sentence in plain type.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "On the sign, room names and opening hours cannot be told apart.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The button “Send” looks like the words around it.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The new date is given in line 14, in the same type as line 13.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The headings are one point larger than the text; nobody notices.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The recipe gives ingredients and steps in one plain block.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "Map names of towns and of lanes have one size and one weight.",
+      "g": "f",
+      "e": {
+       "l": "equal-things-unequal",
+       "w": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The logo fills half of the page; the date is tiny.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "On the medicine box the slogan is huge, and the dose is hidden on the side.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The frame around the photo is the strongest thing on the invitation.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "“Page 3” is printed larger than the title of the chapter.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "On the exit sign, the maker’s name glows and the arrow does not.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The largest word on the menu is “and”.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The button “Cancel” is dark and big, “Save my work” is a thin gray word.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "The year of printing stands alone in the middle in bold type.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "On the trail sign the greeting is large; “Bridge out” is in small print.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     },
+     {
+      "t": "A drawing of a balloon is far larger and darker than “Closed today”.",
+      "g": "w",
+      "e": {
+       "l": "all-loud",
+       "f": "levels-against-meaning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-notice-two-readers",
+   "can": "readers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "pool, closed Monday, new slide, 5 dollars, children under 6 free, open 9 to 6, call 555-0100",
+      "a": "a family that plans its Monday",
+      "b": "a person who writes about water slides"
+     },
+     {
+      "f": "bus 12, every 20 minutes, not on Sundays, wheelchair ramp, 2 dollars, last bus 11 at night",
+      "a": "somebody who stands at the stop late in the evening",
+      "b": "somebody who uses a wheelchair"
+     },
+     {
+      "f": "soup, contains milk, heat for 5 minutes, for 2 people, 3 dollars, best before May",
+      "a": "somebody who must not have milk",
+      "b": "somebody who is hungry and in a hurry"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "facts: {f} | reader 1: {a} | reader 2: {b}",
+   "ask": "number the facts 1, 2, 3 for each reader; not more than three levels | make two small pages by hand, one for each, with the same facts | use only size, thickness and room, no color | half-close your eyes: is level one left? | give the page to somebody with the task of its reader and count the seconds | then make one page that serves both; what did you give a fixed place?",
+   "watch": [
+    {
+     "see": "both pages look alike",
+     "means": "the facts were ordered by the writer, not by the reader",
+     "next": "act out the reader: what do you do with the page in your hand?"
+    },
+    {
+     "see": "six levels",
+     "means": "nobody can tell them apart",
+     "next": "join them until there are three"
+    },
+    {
+     "see": "the quiet level cannot be read",
+     "means": "quiet was made pale or tiny",
+     "next": "dark and small is still quiet"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "quiet-it-down",
+   "can": "quiet",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a flyer or an ad from a newspaper"
+     },
+     {
+      "x": "a page that you draw yourself, with seven things all in capitals"
+     },
+     {
+      "x": "a food package"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "page: {x}",
+   "ask": "copy its parts as plain boxes: size and darkness only | write into each box what it is | which one does the reader need first? | now draw the boxes again; you may only make things smaller, thinner or farther away, never larger | when is it clear? count your steps | last: write the same page as a list for someone who listens: first, second, third",
+   "watch": [
+    {
+     "see": "the title was made larger",
+     "means": "against the rule of this task, and a common reflex",
+     "next": "put it back and quiet its two strongest neighbors"
+    },
+    {
+     "see": "after two steps it is clear",
+     "means": "few pages need more",
+     "next": "what else could go now?"
+    },
+    {
+     "see": "the list for the listener has another order than the page",
+     "means": "one of the two is wrong for the reader",
+     "next": "which one would you want to hear?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "letter sizes and line spacing": "typography-fundamentals",
+  "gaps": "whitespace-and-breathing-room",
+  "testing the order": "visual-path-and-compositional-flow-direction",
+  "one focal point": "batch 26 (contrast) and the page on emphasis"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "https://www.nngroup.com/videos/squint-test/",
+  "https://en.wikipedia.org/wiki/Visual_hierarchy (summary only)"
+ ],
+ "lines": {
+  "first.i1": "What belongs on level one?",
+  "first.i1.why": "The rider has to decide at once: wait or run?",
+  "first.i2": "What belongs on level one?",
+  "first.i2.why": "If it is missed, somebody gets hurt; the other two do no harm when they are missed.",
+  "first.i3": "What belongs on level one?",
+  "first.i3.why": "Whoever stands there wants to get in.",
+  "first.i4": "What belongs on level one?",
+  "first.i4.why": "With these the visitor finds the way; the rest can be read at home.",
+  "first.i5": "What belongs on level one?",
+  "first.i5.why": "The cook looks back at it again and again with full hands.",
+  "first.i6": "What belongs on level one?",
+  "first.i6.why": "It has to be understood from afar and before the first step.",
+  "first.i7": "What belongs on level one?",
+  "first.i7.why": "Families must change their plans.",
+  "first.i8": "What belongs on level one?",
+  "first.i8.why": "The number is what the finger looks for.",
+  "first.i9": "What is the first repair?",
+  "first.i9.why": "Strong is what is stronger than its neighbors; taking away works faster than adding.",
+  "first.i10": "What will visitors think?",
+  "first.i10.why": "A difference in size is read as a difference in importance, so equal rooms should look equal.",
+  "first.i11": "What is wrong?",
+  "first.i11.why": "For some buyers this line decides; pale and tiny say: do not bother.",
+  "first.i12": "What happens?",
+  "first.i12.why": "Only the color made the level; size, thickness or room would have stayed.",
+  "first.i13": "What does this suggest?",
+  "first.i13.why": "What survives the blur has the strongest contrast; if the title should be first, weaken the star.",
+  "first.i14": "Which one counts more?",
+  "first.i14.why": "The squint is a hint about contrast; the tester shows whether the message arrives.",
+  "first.i15": "Most people want to send. What would help?",
+  "first.i15.why": "The common step should be the easy one; the risky one stays readable but less strong.",
+  "first.i16": "What does the listener miss?",
+  "first.i16.why": "All words are read aloud alike; the marks would let the listener hear and jump from heading to heading.",
+  "first.i17": "Which levels does a reader see?",
+  "first.i17.why": "40 and 39 cannot be told apart at a glance.",
+  "first.i18": "Which levels does a reader see?",
+  "first.i18.why": "Each size is almost twice the next, so the steps are clear.",
+  "first.i19": "Why do some people see the small line first?",
+  "first.i19.why": "Two tools disagree here: size says title, contrast says small line. Make them agree.",
+  "first.i20": "Is a hierarchy missing?",
+  "first.i20.why": "Levels are for things of different importance; here none is meant.",
+  "first.i21": "Which page shows that this can be false?",
+  "first.i21.why": "The photo is the largest, but the news is the small line; the other two fit the sentence.",
+  "first.i22": "What would be a better way?",
+  "first.i22.why": "Quiet must still be readable: the standard asks for 4.5 to 1 for normal text.",
+  "first.i23": "How can one label serve both?",
+  "first.i23.why": "Not every reader has the same task; what is easy to find need not be the loudest.",
+  "fail": "what is wrong with the levels?",
+  "fail.l": "Everything is strong, so nothing comes first.",
+  "fail.f": "Things of different importance have the same quiet look, so no start can be seen.",
+  "fail.w": "There is a clear first, but it is not what the reader needs.",
+  "first.i24": "What belongs on level one?",
+  "first.i24.why": "The visitors want to know when they can come in.",
+  "first.i25": "How many levels does a reader see?",
+  "first.i25.why": "30 is clearly larger, but 15 and 14 cannot be told apart at a glance.",
+  "first.i26": "What may readers think?",
+  "first.i26.why": "A difference in look is read as a difference in importance.",
+  "first.i27": "What happens to the first loud line?",
+  "first.i27.why": "A thing is strong only when it is stronger than its neighbors.",
+  "first.i28": "Can one still tell roads from paths?",
+  "first.i28.why": "Thickness made the levels, not color, so they are still there.",
+  "first.i29": "What do you know now?",
+  "first.i29.why": "The check shows contrast. Whether readers understand the number, only readers can show.",
+  "first.i30": "What does the listener gain?",
+  "first.i30.why": "The mark tells the program that this is a heading, so a listener can go from heading to heading."
+ }
+}

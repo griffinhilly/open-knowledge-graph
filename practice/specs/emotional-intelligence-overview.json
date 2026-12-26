@@ -1,0 +1,761 @@
+{
+ "topic": "emotional-intelligence-overview",
+ "learner": "self",
+ "understand": {
+  "what": "emotional intelligence: noticing feelings, understanding them and dealing with them, your own and other people’s",
+  "four": "one common model has four parts: self-awareness, self-management, social awareness, relationship skills; other researchers divide it in other ways",
+  "size": "over 150 reports pooled: students who score higher tend to have somewhat better grades; intelligence and careful work count for more; the link does not prove a cause",
+  "work": "at work, tests in which people judge themselves add little once ability and personality are counted; “as important as IQ” is not what the studies say",
+  "guess": "a face is a hint, not proof: in one review angry people often did not scowl; people also scowl when they think hard",
+  "ask": "so the safest skill is to ask, in a way that leaves room for a no",
+  "worth": "it is no measure of a person’s worth; people show and read feelings in different ways, autistic people among them, and misunderstanding goes both ways",
+  "limit": "if somebody hurts you, understanding their feelings is not your job"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "finds which of the four parts is at work"
+  },
+  "know": {
+   "claim": "recognize",
+   "does": "keeps apart what was seen, what a person said and what is guessed"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "turns a guess about a feeling into a question that can be answered freely"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "compares a headline with what a study found"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-self-and-others": {
+   "looks": "mixes up feelings of one’s own with feelings of others",
+   "suggests": "may look only at the word for the feeling",
+   "next": "ask: whose feeling is it about?"
+  },
+  "mixes-noticing-and-doing": {
+   "looks": "mixes up noticing a feeling and doing something with it",
+   "suggests": "the two follow each other quickly",
+   "next": "ask: has the person done anything yet?"
+  },
+  "takes-a-guess-for-a-fact": {
+   "looks": "takes a guess about a feeling for something seen",
+   "suggests": "nearly everybody does this",
+   "next": "ask: what would a camera have recorded?"
+  },
+  "overlooks-who-says-it": {
+   "looks": "does not notice that the person said it themselves",
+   "suggests": "may look only at the feeling word",
+   "next": "ask: who says it: the person, or somebody about them?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-four",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "part",
+    "groups": {
+     "a": "self-awareness",
+     "m": "self-management",
+     "s": "social awareness",
+     "r": "relationship skills"
+    },
+    "items": [
+     {
+      "t": "Tariq notices that he is not angry but tired.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Before the visit Mia finds a knot of worry in her stomach.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "“I get loud when I feel left out,” Jonas finds.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Aiko sees that she is jealous, and is surprised.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "“Part of me is glad and part is sad,” says Luis.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Reading her diary, Dina sees that Mondays are hard for her.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Sven knows that crowds make him jumpy.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "“I am more nervous than I look,” thinks Amara.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Pavel can tell his boredom from his hunger.",
+      "g": "a",
+      "e": {
+       "m": "mixes-noticing-and-doing",
+       "s": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Tariq waits ten minutes before he answers the message.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Mia puts on slow music, because her thoughts race.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Jonas leaves the table before he shouts.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Aiko lets herself cry, then washes her face.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Luis splits the big task that scares him into three.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Dina steps outside for a minute when it all gets too loud.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sven goes to bed early after an awful day.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Amara reads her first sentence twice to settle down.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Pavel puts his phone away so that he stops brooding.",
+      "g": "m",
+      "e": {
+       "a": "mixes-noticing-and-doing",
+       "r": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Tariq sees that the new boy laughs a little too late.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Mia wonders if her aunt is lonely since the move.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Jonas notices that nobody has asked Ravi for his view.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Aiko hears that her friend’s “fine” sounds flat.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Luis thinks: “For her this joke may not be funny.”",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Dina sees her brother go quiet when the test is mentioned.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Sven guesses that the coach is under pressure today.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Amara picks up that the room has turned tense.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Pavel sees that the visitor keeps looking at the door.",
+      "g": "s",
+      "e": {
+       "r": "mixes-noticing-and-doing",
+       "a": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Tariq asks: “Do you want advice, or just company?”",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Mia says sorry for what she did, without a “but”.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Jonas suggests: “You first, then me.”",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Aiko thanks the boy who carried her bag.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Luis agrees with his friend on a time to talk it over.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Dina helps two friends who both want to make up to start talking.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Sven repeats what he has heard, to check it.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Amara says no kindly and names another day.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     },
+     {
+      "t": "Pavel writes to a friend after a long silence.",
+      "g": "r",
+      "e": {
+       "s": "mixes-noticing-and-doing",
+       "m": "mixes-self-and-others"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "seen-told-or-guessed",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "know",
+    "groups": {
+     "c": "it could be seen or heard",
+     "t": "the person says it about themselves",
+     "g": "somebody guesses a feeling"
+    },
+    "items": [
+     {
+      "t": "Leila looks at the floor.",
+      "g": "c"
+     },
+     {
+      "t": "His voice gets quieter in the last sentence.",
+      "g": "c"
+     },
+     {
+      "t": "She has folded her arms.",
+      "g": "c"
+     },
+     {
+      "t": "He laughs and turns away.",
+      "g": "c"
+     },
+     {
+      "t": "Tears run down her cheeks.",
+      "g": "c",
+      "w": "w1"
+     },
+     {
+      "t": "He answers with one word.",
+      "g": "c"
+     },
+     {
+      "t": "She walks up and down the hall.",
+      "g": "c"
+     },
+     {
+      "t": "His hands shake when he takes the cup.",
+      "g": "c"
+     },
+     {
+      "t": "She has not written back since Tuesday.",
+      "g": "c"
+     },
+     {
+      "t": "He frowns at the page.",
+      "g": "c",
+      "w": "w2"
+     },
+     {
+      "t": "She sits down two seats away from the others.",
+      "g": "c"
+     },
+     {
+      "t": "“I am furious,” says Leila.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Hugo writes: “That made me really happy.”",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "“It scares me when you shout,” she says.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "“I am not sad, I have a cold,” Emre explains.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "She tells her friend: “I am ashamed of it.”",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "“To be honest, I am bored,” says Yusuf.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Nora signs: “I am proud of this.”",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "“I do not know what I feel,” says Hugo.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He writes on the card: “I miss you.”",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "“I am nervous, but I want to try,” she says.",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Emre says: “It hurt me that nobody asked.”",
+      "g": "t",
+      "e": {
+       "g": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Leila must be offended.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "He clearly does not like me.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "She is quiet, so she is angry with us.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "He only smiles because he is embarrassed.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "She looks down. She must have a bad conscience.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Hugo did not wave: he thinks he is better than us.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "He is surely jealous of her prize.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "With that face, she cannot be interested.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "She did not cry at the funeral, so it did not touch her.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He taps his foot, so he wants to leave.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      }
+     },
+     {
+      "t": "Yusuf avoids my eyes: he is lying.",
+      "g": "g",
+      "e": {
+       "c": "takes-a-guess-for-a-fact",
+       "t": "overlooks-who-says-it"
+      },
+      "w": "w6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-guess-you-can-take-back",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Your cousin has said almost nothing at dinner.",
+      "r": "tired; worried about something; does not like the food; listens; wants to be asked"
+     },
+     {
+      "s": "A classmate frowns the whole time you read your story aloud.",
+      "r": "thinks hard; cannot hear well; does not like it; has a headache"
+     },
+     {
+      "s": "A friend answers your long message with “ok”.",
+      "r": "in a hurry; hurt; has nothing to add; types little"
+     },
+     {
+      "s": "A new girl never looks at people when they talk to her.",
+      "r": "listens better that way; shy; it is polite where she grew up; sees badly"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented scene: {s}",
+   "ask": "write only what can be seen or heard | write three things that may be behind it; make at least one of them harmless | possible: {r} | now write a question that begins with what you saw, offers no answer and allows a no: “I noticed that ... Do you want to say what is up? It is fine if not.” | compare with “Why are you angry with me?” What does that question already claim? | last: find a scene in which it is better not to ask",
+   "watch": [
+    {
+     "see": "your question starts with something seen",
+     "means": "the other person can answer without defending themselves",
+     "next": "make it shorter; ten words can do"
+    },
+    {
+     "see": "you found only one reason",
+     "means": "the first guess feels like knowledge",
+     "next": "think of a day on which you did the same for quite another reason"
+    },
+    {
+     "see": "you think that you ought to know without asking",
+     "means": "nobody can read feelings safely, not even people who study them",
+     "next": "ask, or say: “I am not sure how you mean that”"
+    },
+    {
+     "see": "you find reading faces hard, or people often read yours wrongly",
+     "means": "that is a difference, not a fault; misunderstanding goes both ways",
+     "next": "tell people what helps you: “Please say it in words”"
+    },
+    {
+     "see": "you watch a person’s face all day because you are afraid of them",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented scenes; nobody has to tell a feeling"
+  },
+  {
+   "id": "how-big-is-the-claim",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "“Feelings count as much as intelligence for success at school”",
+      "f": "over 150 reports pooled: a link with grades, but a smaller one than for intelligence and for careful work",
+      "a": "“Students who deal well with feelings tend to have somewhat better grades”"
+     },
+     {
+      "h": "“Test your emotional intelligence in 5 minutes”",
+      "f": "in many short tests people judge themselves; that shows how they see themselves",
+      "a": "“Five questions about how you see yourself”"
+     },
+     {
+      "h": "“Train your emotions, and your grades will rise”",
+      "f": "the pooled studies found a link; the researchers say that this does not show what causes what",
+      "a": "“Good grades and skill with feelings often go together; why is not settled”"
+     },
+     {
+      "h": "“A scowl shows that somebody is angry”",
+      "f": "one review: angry people often did not scowl; people also scowl for other reasons",
+      "a": "“A scowl may mean anger, or thinking, or sun in the eyes”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a headline: {h} | what was found: {f}",
+   "ask": "underline the word in the headline that claims too much | is it about how strong, what causes what, or for whom? | write a headline that is true and still makes people want to read | one way: {a} | then argue the other side: what is right in the old headline? | last: what would you have to measure to find out more?",
+   "watch": [
+    {
+     "see": "you found the one word that goes too far",
+     "means": "that is how to read claims about people",
+     "next": "look for the same trick in an advertisement"
+    },
+    {
+     "see": "you say: “Then it is all nonsense”",
+     "means": "a small link is still a link",
+     "next": "write down what remains true"
+    },
+    {
+     "see": "you ask how one can measure such a thing",
+     "means": "a very good question: some tests set tasks, others ask people about themselves",
+     "next": "think up one task that would show skill, not opinion"
+    },
+    {
+     "see": "you worry that you have too little of it",
+     "means": "a score says little about one person, and all four parts can be practiced",
+     "next": "pick the part that you would like more of, for your own sake"
+    }
+   ],
+   "safety": "nobody rates themselves or others here"
+  }
+ ],
+ "left_out": {
+  "rating your own four parts": "on purpose: a feeling is not graded",
+  "calming down": "emotional-regulation-strategies has it"
+ },
+ "sources": [
+  "https://pubmed.ncbi.nlm.nih.gov/31829667/ (summary only: 158 reports, link .20, third after intelligence and conscientiousness, no proof of cause)",
+  "https://experts.illinois.edu/en/publications/why-does-self-reported-emotional-intelligence-predict-job-perform/ (summary only)",
+  "https://www.apa.org/monitor/2020/10/behind-smile (summary only: about 30 percent)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/",
+  "https://www.ebi.ac.uk/europepmc/ record 31829667 (abstract read)"
+ ],
+ "lines": {
+  "part": "an invented person does this. which of the four parts shows most?",
+  "part.a": "the person notices or names something in themselves; nothing has been done about it yet",
+  "part.m": "the person does something with a feeling of their own",
+  "part.s": "the person picks up something about how others may feel",
+  "part.r": "the person does something between people: asks, mends, agrees, thanks",
+  "part.w1": "the person does something with a feeling of their own | she takes care of her own state",
+  "part.w2": "the person does something between people: asks, mends, agrees, thanks | he settles something between two people",
+  "part.w3": "The person does something between people: asks, mends, agrees or thanks. It helps here because both friends want it.",
+  "know": "a sentence about an invented person. how do we know it?",
+  "know.c": "a camera or a microphone would have recorded it",
+  "know.t": "the person names their own feeling; that is the best source, though people do not always want to tell",
+  "know.g": "somebody fills in what is going on inside; it may be true, and it needs a question",
+  "know.w1": "a camera or a microphone would have recorded it | why she cries is not known yet: grief, laughing, onions",
+  "know.w2": "a camera or a microphone would have recorded it | people also frown when they think hard",
+  "know.w3": "the person names their own feeling; that is the best source, though people do not always want to tell | that is an honest answer too",
+  "know.w4": "somebody fills in what is going on inside; it may be true, and it needs a question | faces at rest differ, and some people show little",
+  "know.w5": "somebody fills in what is going on inside; it may be true, and it needs a question | people grieve in very different ways",
+  "know.w6": "somebody fills in what is going on inside; it may be true, and it needs a question | looking away has many reasons; it is no sign of a lie"
+ }
+}

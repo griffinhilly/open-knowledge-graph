@@ -301,8 +301,8 @@
       "t": "The bowl tips a little when somebody sits down.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w21"
      },
@@ -310,8 +310,8 @@
       "t": "A puddle comes back at the foot of the toilet after each flush. Tank and hose are dry.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w22"
      },
@@ -319,8 +319,8 @@
       "t": "A stain on the ceiling below grows each time the toilet above is flushed.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w23"
      },
@@ -328,8 +328,8 @@
       "t": "A smell of sewage hangs low by the foot, and cleaning does not help.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w24"
      },
@@ -337,8 +337,8 @@
       "t": "The floor beside the toilet feels soft underfoot.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w25"
      },
@@ -346,8 +346,8 @@
       "t": "The nuts at the foot have rusted through.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w26"
      },
@@ -355,8 +355,8 @@
       "t": "The edge of the floor covering at the foot turns dark and wet. Hose and tank are dry.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w27"
      },
@@ -364,8 +364,8 @@
       "t": "One nut at the foot spins and never gets tight.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w28"
      },
@@ -373,8 +373,8 @@
       "t": "The toilet has shifted a finger's width to the left since spring.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w29"
      },
@@ -382,8 +382,8 @@
       "t": "Water seeps out around the foot, but only when the bowl empties.",
       "g": "r",
       "e": {
-       "f": "treats-the-sign",
-       "v": "treats-the-sign"
+       "f": "does-not-know-it-yet",
+       "v": "does-not-know-it-yet"
       },
       "w": "w30"
      }

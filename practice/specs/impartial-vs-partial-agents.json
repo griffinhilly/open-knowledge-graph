@@ -1,0 +1,764 @@
+{
+ "topic": "impartial-vs-partial-agents",
+ "learner": "self",
+ "understand": {
+  "q": "must I give everybody's good the same weight, or may I (or even must I) do more for those close to me?",
+  "impartial": "nobody counts more only because he or she is mine or near; its strength: it is fair and stops favoritism",
+  "partial": "ties such as family, friendship or a promise give reasons of their own; its strength: without them there would be no friendship",
+  "bridge": "a two-step view: it is best for everybody if each person mainly cares for some; so special care gets an impartial ground",
+  "old debate": "in China the followers of Mozi asked for care that includes all alike; Confucians such as Mencius answered that care rightly starts at home and reaches outward",
+  "not the same": "partial is not selfish: a friend acts for the friend, not for himself; and in some roles (referee, judge, grader) nearly everybody asks for impartiality"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells an impartial reason, a reason from a tie, and plain self-interest"
+  },
+  "voice": {
+   "claim": "explain",
+   "does": "tells which view speaks: impartial, partial, or the two-step view"
+  },
+  "role": {
+   "claim": "transfer",
+   "does": "finds where special care is in place and where it is favoritism"
+  },
+  "debate": {
+   "claim": "produce",
+   "does": "argues both sides of the old debate"
+  }
+ },
+ "errors": {
+  "tie-for-self-interest": {
+   "looks": "mixes up care for one's own people and care for oneself",
+   "suggests": "may take every special care as selfish",
+   "next": "ask: who gains by it, the speaker or the friend?"
+  },
+  "near-for-everyone": {
+   "looks": "mixes up a reason that anybody has and a reason from a tie",
+   "suggests": "may look only at whether help is given",
+   "next": "cross out “my”: does the reason still work?"
+  },
+  "misses-the-second-step": {
+   "looks": "overlooks that a view allows special care only because it is best for all",
+   "suggests": "a view with two steps can sound like a view with one",
+   "next": "ask: does the speaker allow special care? If so, is it because of the tie, or because it is good for everybody?"
+  },
+  "takes-one-side-for-the-other": {
+   "looks": "mixes up the two sides",
+   "suggests": "may go by which one sounds warmer",
+   "next": "ask: does closeness count as a reason here?"
+  },
+  "gain-for-reason": {
+   "looks": "a reason that holds for anybody and a reason of one’s own gain can ask for the same act",
+   "suggests": "a reason that holds for anybody and a reason of one’s own gain can ask for the same act",
+   "next": "ask: would the reason still stand if the speaker got nothing out of it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "i": "impartial: it does not matter whose good it is",
+     "p": "partial: a special tie gives the reason",
+     "s": "self-interest: the speaker gains"
+    },
+    "items": [
+     {
+      "t": "She needs the seat more than the others do, whoever she is. Let her have it.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Flip a coin for the last ticket. All ten have the same claim.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Pain is bad, in this house and at the other end of the world.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "The map helps forty hikers and the bench helps four. So first the map.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Read the entries without the names on them, then give the prize.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Whoever came first gets served first, be it me, a neighbor or a stranger.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "I have two apples and he has none. It does not matter that he lives far off. One is for him.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "“Would I say the same if the two people changed places? Yes. Good.”",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Give the medicine to the sickest patient, says the nurse. She does not look at the family names.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Count each child on the list as one, also the child of the mayor.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "An hour of my time would do most good at the shelter, so I go there. I know nobody in it.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "The rule on late work holds for each student, the teacher's nephew among them.",
+      "g": "i",
+      "e": {
+       "p": "near-for-everyone",
+       "s": "gain-for-reason"
+      }
+     },
+     {
+      "t": "Ben is my brother. I sit with him first, then with the others.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I promised Lia, not the whole class. So it is Lia's fence that I paint.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "You do not leave an old friend alone on such a day. For somebody else I might have sent a card.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "These are the parents who raised me. That is why I drive them.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "We have been through a lot together, she and I. That counts when she asks.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "As their guest I owe the hosts a thank-you that I do not owe the street.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I read to my little daughter each night. No, I do not read to every child in town. She is mine.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "He is on our team, so I stay late to practice with him, though I would rather be home.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "My village lost its school. I give there first, because it is my village.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Grandmother asked for my help, and to her I say yes before I say yes to others.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "“Why him?” “Because he is my friend, and friends show up.”",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Our neighbors watched our house for years. Now that they are away, we watch theirs, gladly.",
+      "g": "p",
+      "e": {
+       "i": "near-for-everyone",
+       "s": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I help Karl first, not the others. He has a pool, and it is getting hot.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Give the job to my cousin. Then the money stays where I can borrow it.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I vote for the rule that lets me play longer. The others can look after themselves.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "She may ride with us. She always pays for the snacks.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Of course I grade my friends higher. They will grade me next week.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Let us be nice to the new boy. His mother owns the ice cream shop.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I will visit Aunt Olga. She is about to decide who gets her piano, and I want it.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "Put me at the top of the list. I like being at the top.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I carry the coach's bag, since the coach decides who plays.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "The big room for me, the small one for my sister. Why? I sleep better so.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "If the bus stops in our street, I need not get up so early. That is why I am for it.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     },
+     {
+      "t": "I cheer for the winner, whoever it is. Winners give the better parties.",
+      "g": "s",
+      "e": {
+       "i": "gain-for-reason",
+       "p": "tie-for-self-interest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-voice-in-the-debate",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "groups": {
+     "i": "impartial: give everybody the same weight when you choose",
+     "p": "partial: a tie counts by itself",
+     "b": "two-step: care for your own, because that is best for all"
+    },
+    "items": [
+     {
+      "t": "When I choose whom to help, “she is my cousin” should weigh nothing.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Care for other families as for your own. Whoever draws a line between them starts quarrels.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Nearness is a fact about roads. We have no reason to count it in ethics.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "A stranger's hunger is as bad as my brother's, so they get the same place on my list.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "To favor your own people is like favoring people with green eyes.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "If my hour does more good far away, I ought to spend it far away, even if my friends miss me.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "In every choice, take the view of somebody who does not know which of the people is you.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "That he is mine explains why I want to help him first. It does not show that I should.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Each counts for one, also when I am tired and also when it is my own aunt.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "The good person looks at the need and forgets the name.",
+      "g": "i",
+      "e": {
+       "p": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "A son who has to work out whether his mother should come first has already missed something.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Friendship means that this person counts more for me. Take that away, and no friend is left.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Love begins at home and grows outward. It is right that it is strongest where it begins.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "I owe my parents what I owe nobody else, and no sum could change that.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "She helped me because I was her friend. If she had done it for the good of the world, I would be sad.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Whoever loves all alike loves nobody in particular, and that is a poor way to love.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "My promise binds me to you and not to the best use of my afternoon.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "To stand by your own people is itself a part of being good. It needs no further proof.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "A parent who treats her own child like any other child fails that child.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Being his sister is reason enough. We need not ask what the rest of the world gets out of it.",
+      "g": "p",
+      "e": {
+       "i": "takes-one-side-for-the-other",
+       "b": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Let each look after a few people whom he knows well. In that way nobody is forgotten, and that is why it is right.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Parents know best what their children need. So the world does better if they mind their own.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "If all cared for everybody a little, no child would be put to bed. Hence families share out the work.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Friendships make people happy and strong. A good plan for all therefore leaves room for them.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Why may a doctor see her own patients first? More people get well that way.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Seen from above, all count the same. And from above one sees that it goes best if each tends one garden.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "I put my village first, and I am glad that others put theirs first. Together we reach more people so.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Special care is like a division of labor. We allow it because everyone gains by it.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "If it turned out that families were bad for people on the whole, we would have to give up favoring them.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     },
+     {
+      "t": "Count all alike when you make the rules. One of the rules will then be: look after your own.",
+      "g": "b",
+      "e": {
+       "i": "misses-the-second-step",
+       "p": "misses-the-second-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hat-off-hat-on",
+   "can": "role",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "On Saturday Mr. Adu is the referee in his daughter's match. In the evening he cooks her favorite dish.",
+      "x": "as a referee he owes both teams the same eye; as a father he may cook for one"
+     },
+     {
+      "m": "Ms. Lind grades thirty essays, one by her niece. On Sunday she helps the niece with a poem.",
+      "x": "grades: the others would be cheated; Sunday: nobody loses; hard: may she help with the next essay?"
+     },
+     {
+      "m": "Kofi hands out the club's ten free tickets. He also has one ticket of his own to give away.",
+      "x": "the ten belong to the club; the one is his"
+     },
+     {
+      "m": "A mayor decides which street is repaired first. At noon she shovels the snow in front of her neighbor's door.",
+      "x": "the street money is everybody's; the shovel and the noon hour are hers"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one person, two moments: {m}",
+   "ask": "say for each moment: may closeness count here? why, or why not? | name the role in each moment | who would be wronged if closeness counted, and who if it did not? | some thoughts: {x} | then find a third moment that is hard to decide, and say what makes it hard",
+   "watch": [
+    {
+     "see": "you say no to closeness in both moments",
+     "means": "then a father may not cook for his own child first",
+     "next": "ask whether anybody is cheated by it"
+    },
+    {
+     "see": "you say yes to closeness in both",
+     "means": "think of the other team or the other students",
+     "next": "let the parent of another child speak"
+    },
+    {
+     "see": "you found that it depends on whose money or time it is",
+     "means": "a useful test",
+     "next": "try it on your third moment"
+    },
+    {
+     "see": "the third moment is still open",
+     "means": "it should be",
+     "next": "write what each side would need to know"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mozi-and-mencius",
+   "can": "debate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "You have one free Saturday. A cousin wants help with a move, and a shelter far away needs hands.",
+      "x": "Mozi's side: where is the need greater? Mencius: if you do not learn to care here, where will you learn it?"
+     },
+     {
+      "c": "Two families are flooded, your friend's and one that you do not know. You have one pump.",
+      "x": "Mozi's side: look at the water, not at the name; Mencius: your friend counts on you, and the others have friends too"
+     },
+     {
+      "c": "A village has little rice. The headman's own brother asks for a second bowl.",
+      "x": "Mozi's side: this is how quarrels begin; Mencius: he may love his brother more, and still he has a duty to the whole village"
+     },
+     {
+      "c": "You won a hundred dollars and want to give it away: to the club you grew up in, or to people in another country who have much less.",
+      "x": "Mozi's side: the same money does more there; Mencius: thankfulness to those who raised you is no small thing"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an old debate in China: the followers of Mozi say that we should care for all alike; Mencius says that care rightly begins with one's own family and reaches outward from there. today's case: {c}",
+   "ask": "speak first for Mozi's side, then for Mencius, four sentences each, as if each were your own view | some thoughts: {x} | let each side ask the other one question | write the best answer to each question | with a partner: change sides after the first round",
+   "watch": [
+    {
+     "see": "one side sounds heartless",
+     "means": "its holders would not know themselves in it",
+     "next": "begin with what that side is worried about"
+    },
+    {
+     "see": "you look for the winner",
+     "means": "the task is to make both strong",
+     "next": "mark the best sentence of each side"
+    },
+    {
+     "see": "both sides want to help the stranger in some way",
+     "means": "yes: Mencius wants care to reach outward too",
+     "next": "say where they still differ: in the order or in the weight"
+    },
+    {
+     "see": "you thought of a middle way",
+     "means": "many thinkers have",
+     "next": "say whether its ground is the tie or the good of all"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "saving a wife or a stranger": "left out; flooded cellars and free Saturdays carry the same question",
+  "which side is right": "never scored",
+  "“one thought too many”": "given in plain words and without a drowning",
+  "the reasons that only I have": "moral-constraints-vs-promotion"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/impartiality/",
+  "https://plato.stanford.edu/entries/special-obligations/",
+  "https://plato.stanford.edu/entries/mohism/",
+  "https://plato.stanford.edu/entries/mencius/",
+  "https://plato.stanford.edu/entries/ethics-chinese/"
+ ],
+ "lines": {
+  "reason": "what kind of reason is this?",
+  "reason.i": "the reason would hold for anybody, near or far",
+  "reason.p": "the reason comes from who this person is to the speaker, or from a word given",
+  "reason.s": "the reason is what the speaker gets out of it, not the other person's good",
+  "voice": "which view speaks?",
+  "voice.i": "closeness is no reason here, neither first nor second",
+  "voice.p": "the tie gives the reason, whatever comes of it for the world",
+  "voice.b": "special care is allowed, and the ground for it is the good of everybody"
+ }
+}

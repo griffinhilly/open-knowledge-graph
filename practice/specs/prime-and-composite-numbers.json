@@ -928,7 +928,7 @@
       "t": "An odd number is prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w1"
@@ -982,7 +982,7 @@
       "t": "A number that ends in 7 is prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w7"
@@ -1000,7 +1000,7 @@
       "t": "A composite number has exactly three factors.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w9"
@@ -1009,7 +1009,7 @@
       "t": "A composite number is even.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w10"
@@ -1036,7 +1036,7 @@
       "t": "The number after a prime number is prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w13"
@@ -1045,7 +1045,7 @@
       "t": "A prime number plus 2 is prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w14"
@@ -1117,7 +1117,7 @@
       "t": "Three odd numbers in a row, such as 11, 13, 15, are all prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w22"
@@ -1126,7 +1126,7 @@
       "t": "A number with the digits of a prime turned round is prime.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w23"
@@ -1180,7 +1180,7 @@
       "t": "A number is prime if 2, 3 and 5 do not go in.",
       "g": "s",
       "e": {
-       "a": "misses-the-one-exception",
+       "a": "knows-one-example-only",
        "n": "calls-a-rare-case-never"
       },
       "w": "w29"

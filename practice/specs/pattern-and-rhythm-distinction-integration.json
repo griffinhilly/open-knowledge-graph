@@ -1,0 +1,923 @@
+{
+ "topic": "pattern-and-rhythm-distinction-integration",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: two questions about one row: what repeats (the unit), and at what gaps (the spacing)? change one, keep the other",
+  "unit": "pattern asks for the unit and its arrangement",
+  "gap": "rhythm asks for the intervals, the beat of the repeats",
+  "both": "the same unit can have many spacings, the same spacing many units; an even row has a rhythm too, a regular one",
+  "words": "books use the two words differently; some call an even row a pattern, others a regular rhythm"
+ },
+ "can": {
+  "changed": {
+   "claim": "recognize",
+   "does": "says whether unit, spacing, both or neither changed between two rows"
+  },
+  "speech": {
+   "claim": "explain",
+   "does": "tells whether a remark is about the unit, the spacing or the viewer"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "gives one unit a new beat and one beat a new unit"
+  },
+  "notate": {
+   "claim": "transfer",
+   "does": "writes a score for a pattern that somebody else can perform"
+  }
+ },
+ "errors": {
+  "mixes-up-unit-and-gap": {
+   "looks": "mixes up unit and spacing",
+   "suggests": "both belong to the same row",
+   "next": "cover the shapes and look at the gaps; then the other way round"
+  },
+  "misses-the-second-change": {
+   "looks": "sees only one of two changes",
+   "suggests": "may stop after the first",
+   "next": "check shapes and gaps one after the other"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "sees a change where only the start moved",
+   "suggests": "the rows look shifted",
+   "next": "read both rows from their first shape"
+  },
+  "takes-a-feeling-for-a-feature": {
+   "looks": "takes a feeling for something in the row",
+   "suggests": "words such as lively sound like facts",
+   "next": "can you point to it or count it?"
+  },
+  "takes-a-feature-for-a-feeling": {
+   "looks": "takes something in the row for a feeling",
+   "suggests": "may think that all talk about art is feeling",
+   "next": "could a ruler settle it?"
+  },
+  "sees-one-change-too-many": {
+   "looks": "says shapes and gaps when only one changed",
+   "suggests": "only one thing changed here. The other is the same in both rows.",
+   "next": "Read both rows aloud: first the shapes, then the gaps."
+  },
+  "takes-a-change-for-a-late-start": {
+   "looks": "says it only starts later when shapes or gaps changed",
+   "suggests": "both rows start at the same place. Something else changed.",
+   "next": "Compare the shapes of the two rows, then the gaps."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-changed-between-the-rows",
+   "can": "changed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "changed",
+    "groups": {
+     "u": "the shapes, not the gaps",
+     "g": "the gaps, not the shapes",
+     "b": "shapes and gaps",
+     "n": "neither: it only starts later"
+    },
+    "items": [
+     {
+      "t": "★ · ● · ★ · ● · ★ · ●\n★ · ■ · ★ · ■ · ★ · ■\nIn words. First row: star, gap 1, circle, gap 1, star, gap 1, circle, gap 1, star, gap 1, circle. Second row: star, gap 1, square, gap 1, star, gap 1, square, gap 1, star, gap 1, square",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "▲ · · · ■ · ▲ · · · ■ · ▲ · · · ■\n▲ · ■ · · ▲ · ■ · · ▲ · ■\nIn words. First row: triangle, gap 3, square, gap 1, triangle, gap 3, square, gap 1, triangle, gap 3, square. Second row: triangle, gap 1, square, gap 2, triangle, gap 1, square, gap 2, triangle, gap 1, square",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "▲ · ▲ · ▲ · ▲ · ▲ · ▲\n● · · ● · ● · · ● · ● · · ●\nIn words. First row: triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle. Second row: circle, gap 2, circle, gap 1, circle, gap 2, circle, gap 1, circle, gap 2, circle",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "● · ▲ · ● · ▲ · ● · ▲\n· · ● · ▲ · ● · ▲ · ● · ▲\nIn words. First row: circle, gap 1, triangle, gap 1, circle, gap 1, triangle, gap 1, circle, gap 1, triangle. Second row: begins 2 steps later; circle, gap 1, triangle, gap 1, circle, gap 1, triangle, gap 1, circle, gap 1, triangle",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "● · ● · ● · · · ● · ● · ●\n▲ · ▲ · ▲ · · · ▲ · ▲ · ▲\nIn words. First row: circle, gap 1, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 1, circle. Second row: triangle, gap 1, triangle, gap 1, triangle, gap 3, triangle, gap 1, triangle, gap 1, triangle",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "■ · · · ★ · ■ · · · ★ · ■ · · · ★\n■ · · ★ · · ■ · · ★ · · ■ · · ★\nIn words. First row: square, gap 3, star, gap 1, square, gap 3, star, gap 1, square, gap 3, star. Second row: square, gap 2, star, gap 2, square, gap 2, star, gap 2, square, gap 2, star",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲\n★ · · ★ · · ★ · · ★ · · ★ · · ★\nIn words. First row: triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle. Second row: star, gap 2, star, gap 2, star, gap 2, star, gap 2, star, gap 2, star",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "■ · · · ■ · ■ · · · ■ · ■ · · · ■\n· · · ■ · · · ■ · ■ · · · ■ · ■ · · · ■\nIn words. First row: square, gap 3, square, gap 1, square, gap 3, square, gap 1, square, gap 3, square. Second row: begins 3 steps later; square, gap 3, square, gap 1, square, gap 3, square, gap 1, square, gap 3, square",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "● · ★ · · ● · ★ · · ● · ★\n■ · ★ · · ■ · ★ · · ■ · ★\nIn words. First row: circle, gap 1, star, gap 2, circle, gap 1, star, gap 2, circle, gap 1, star. Second row: square, gap 1, star, gap 2, square, gap 1, star, gap 2, square, gap 1, star",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "★ · · ● · · ★ · · ● · · ★ · · ●\n★ · · · ● · · · ★ · · · ● · · · ★ · · · ●\nIn words. First row: star, gap 2, circle, gap 2, star, gap 2, circle, gap 2, star, gap 2, circle. Second row: star, gap 3, circle, gap 3, star, gap 3, circle, gap 3, star, gap 3, circle",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "▲ · · · ▲ · ▲ · · · ▲ · ▲ · · · ▲\n● · ● · ● · ● · ● · ●\nIn words. First row: triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle. Second row: circle, gap 1, circle, gap 1, circle, gap 1, circle, gap 1, circle, gap 1, circle",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "● · ● · ● · · · ● · ● · ●\n· ● · ● · ● · · · ● · ● · ●\nIn words. First row: circle, gap 1, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 1, circle. Second row: begins 1 step later; circle, gap 1, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 1, circle",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "■ · · · ● · ■ · · · ● · ■ · · · ●\n★ · · · ● · ★ · · · ● · ★ · · · ●\nIn words. First row: square, gap 3, circle, gap 1, square, gap 3, circle, gap 1, square, gap 3, circle. Second row: star, gap 3, circle, gap 1, star, gap 3, circle, gap 1, star, gap 3, circle",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "● · · · ● · ● · · · ● · ● · · · ●\n● · ● · · ● · ● · · ● · ●\nIn words. First row: circle, gap 3, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 3, circle. Second row: circle, gap 1, circle, gap 2, circle, gap 1, circle, gap 2, circle, gap 1, circle",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "★ · ★ · ★ · ★ · ★ · ★\n● · · · ● · ● · · · ● · ● · · · ●\nIn words. First row: star, gap 1, star, gap 1, star, gap 1, star, gap 1, star, gap 1, star. Second row: circle, gap 3, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 3, circle",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "● · · ● · · ■ · · ● · · ● · · ■\n· · · ● · · ● · · ■ · · ● · · ● · · ■\nIn words. First row: circle, gap 2, circle, gap 2, square, gap 2, circle, gap 2, circle, gap 2, square. Second row: begins 3 steps later; circle, gap 2, circle, gap 2, square, gap 2, circle, gap 2, circle, gap 2, square",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "★ · · · ★ · · · ▲ · · · ★ · · · ★ · · · ▲\n★ · · · ★ · · · ■ · · · ★ · · · ★ · · · ■\nIn words. First row: star, gap 3, star, gap 3, triangle, gap 3, star, gap 3, star, gap 3, triangle. Second row: star, gap 3, star, gap 3, square, gap 3, star, gap 3, star, gap 3, square",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "▲ · ▲ · ■ · ▲ · ▲ · ■\n▲ · ▲ · ■ · · · ▲ · ▲ · ■\nIn words. First row: triangle, gap 1, triangle, gap 1, square, gap 1, triangle, gap 1, triangle, gap 1, square. Second row: triangle, gap 1, triangle, gap 1, square, gap 3, triangle, gap 1, triangle, gap 1, square",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "■ · · · ● · · · ■ · · · ● · · · ■ · · · ●\n■ · · · ▲ · ■ · · · ▲ · ■ · · · ▲\nIn words. First row: square, gap 3, circle, gap 3, square, gap 3, circle, gap 3, square, gap 3, circle. Second row: square, gap 3, triangle, gap 1, square, gap 3, triangle, gap 1, square, gap 3, triangle",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "● · · ● · · ▲ · · ● · · ● · · ▲\n· · ● · · ● · · ▲ · · ● · · ● · · ▲\nIn words. First row: circle, gap 2, circle, gap 2, triangle, gap 2, circle, gap 2, circle, gap 2, triangle. Second row: begins 2 steps later; circle, gap 2, circle, gap 2, triangle, gap 2, circle, gap 2, circle, gap 2, triangle",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "▲ · ▲ · ▲ · · · ▲ · ▲ · ▲\n★ · ★ · ★ · · · ★ · ★ · ★\nIn words. First row: triangle, gap 1, triangle, gap 1, triangle, gap 3, triangle, gap 1, triangle, gap 1, triangle. Second row: star, gap 1, star, gap 1, star, gap 3, star, gap 1, star, gap 1, star",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "● · ▲ · · ● · ▲ · · ● · ▲\n● · · · ▲ · · · ● · · · ▲ · · · ● · · · ▲\nIn words. First row: circle, gap 1, triangle, gap 2, circle, gap 1, triangle, gap 2, circle, gap 1, triangle. Second row: circle, gap 3, triangle, gap 3, circle, gap 3, triangle, gap 3, circle, gap 3, triangle",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "★ · ★ · · ★ · ★ · · ★ · ★\n▲ · ▲ · ▲ · ▲ · ▲ · ▲\nIn words. First row: star, gap 1, star, gap 2, star, gap 1, star, gap 2, star, gap 1, star. Second row: triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle, gap 1, triangle",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "★ · · · ★ · · · ★ · · · ★ · · · ★ · · · ★\n· · ★ · · · ★ · · · ★ · · · ★ · · · ★ · · · ★\nIn words. First row: star, gap 3, star, gap 3, star, gap 3, star, gap 3, star, gap 3, star. Second row: begins 2 steps later; star, gap 3, star, gap 3, star, gap 3, star, gap 3, star, gap 3, star",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "▲ · · · ▲ · ▲ · · · ▲ · ▲ · · · ▲\n● · · · ● · ● · · · ● · ● · · · ●\nIn words. First row: triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle. Second row: circle, gap 3, circle, gap 1, circle, gap 3, circle, gap 1, circle, gap 3, circle",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "★ · · · ★ · ★ · · · ★ · ★ · · · ★\n★ · ★ · · ★ · ★ · · ★ · ★\nIn words. First row: star, gap 3, star, gap 1, star, gap 3, star, gap 1, star, gap 3, star. Second row: star, gap 1, star, gap 2, star, gap 1, star, gap 2, star, gap 1, star",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "■ · ■ · ■ · ■ · ■ · ■\n★ · · ★ · ★ · · ★ · ★ · · ★\nIn words. First row: square, gap 1, square, gap 1, square, gap 1, square, gap 1, square, gap 1, square. Second row: star, gap 2, star, gap 1, star, gap 2, star, gap 1, star, gap 2, star",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "■ · ★ · ■ · ★ · ■ · ★\n· · ■ · ★ · ■ · ★ · ■ · ★\nIn words. First row: square, gap 1, star, gap 1, square, gap 1, star, gap 1, square, gap 1, star. Second row: begins 2 steps later; square, gap 1, star, gap 1, square, gap 1, star, gap 1, square, gap 1, star",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "▲ · · ● · · ▲ · · ● · · ▲ · · ●\n▲ · · ★ · · ▲ · · ★ · · ▲ · · ★\nIn words. First row: triangle, gap 2, circle, gap 2, triangle, gap 2, circle, gap 2, triangle, gap 2, circle. Second row: triangle, gap 2, star, gap 2, triangle, gap 2, star, gap 2, triangle, gap 2, star",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "★ · ★ · ★ · · · ★ · ★ · ★\n★ · · · ★ · · · ★ · · · ★ · · · ★ · · · ★\nIn words. First row: star, gap 1, star, gap 1, star, gap 3, star, gap 1, star, gap 1, star. Second row: star, gap 3, star, gap 3, star, gap 3, star, gap 3, star, gap 3, star",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲\n■ · · · ■ · ■ · · · ■ · ■ · · · ■\nIn words. First row: triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle. Second row: square, gap 3, square, gap 1, square, gap 3, square, gap 1, square, gap 3, square",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "★ · ■ · · ★ · ■ · · ★ · ■\n· ★ · ■ · · ★ · ■ · · ★ · ■\nIn words. First row: star, gap 1, square, gap 2, star, gap 1, square, gap 2, star, gap 1, square. Second row: begins 1 step later; star, gap 1, square, gap 2, star, gap 1, square, gap 2, star, gap 1, square",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "■ · · · ■ · · · ■ · · · ■ · · · ■ · · · ■\n▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲ · · · ▲\nIn words. First row: square, gap 3, square, gap 3, square, gap 3, square, gap 3, square, gap 3, square. Second row: triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle, gap 3, triangle",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "▲ · · ▲ · · ▲ · · ▲ · · ▲ · · ▲\n▲ · · · ▲ · ▲ · · · ▲ · ▲ · · · ▲\nIn words. First row: triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle, gap 2, triangle. Second row: triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle, gap 1, triangle, gap 3, triangle",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "▲ · ■ · ▲ · ■ · ▲ · ■\n● · ■ · · ● · ■ · · ● · ■\nIn words. First row: triangle, gap 1, square, gap 1, triangle, gap 1, square, gap 1, triangle, gap 1, square. Second row: circle, gap 1, square, gap 2, circle, gap 1, square, gap 2, circle, gap 1, square",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "■ · · ■ · · ● · · ■ · · ■ · · ●\n· · ■ · · ■ · · ● · · ■ · · ■ · · ●\nIn words. First row: square, gap 2, square, gap 2, circle, gap 2, square, gap 2, square, gap 2, circle. Second row: begins 2 steps later; square, gap 2, square, gap 2, circle, gap 2, square, gap 2, square, gap 2, circle",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "■ · · · ■ · ■ · · · ■ · ■ · · · ■\n★ · · · ★ · ★ · · · ★ · ★ · · · ★\nIn words. First row: square, gap 3, square, gap 1, square, gap 3, square, gap 1, square, gap 3, square. Second row: star, gap 3, star, gap 1, star, gap 3, star, gap 1, star, gap 3, star",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "★ · · ★ · · ★ · · ★ · · ★ · · ★\n★ · · ★ · ★ · · ★ · ★ · · ★\nIn words. First row: star, gap 2, star, gap 2, star, gap 2, star, gap 2, star, gap 2, star. Second row: star, gap 2, star, gap 1, star, gap 2, star, gap 1, star, gap 2, star",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "b": "sees-one-change-too-many",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "★ · · · ★ · ★ · · · ★ · ★ · · · ★\n■ · ■ · ■ · ■ · ■ · ■\nIn words. First row: star, gap 3, star, gap 1, star, gap 3, star, gap 1, star, gap 3, star. Second row: square, gap 1, square, gap 1, square, gap 1, square, gap 1, square, gap 1, square",
+      "g": "b",
+      "e": {
+       "u": "misses-the-second-change",
+       "g": "misses-the-second-change",
+       "n": "takes-a-change-for-a-late-start"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "▲ · · ▲ · · ■ · · ▲ · · ▲ · · ■\n· ▲ · · ▲ · · ■ · · ▲ · · ▲ · · ■\nIn words. First row: triangle, gap 2, triangle, gap 2, square, gap 2, triangle, gap 2, triangle, gap 2, square. Second row: begins 1 step later; triangle, gap 2, triangle, gap 2, square, gap 2, triangle, gap 2, triangle, gap 2, square",
+      "g": "n",
+      "e": {
+       "u": "sees-a-change-that-is-not-there",
+       "g": "sees-a-change-that-is-not-there",
+       "b": "sees-a-change-that-is-not-there"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "unit-spacing-or-viewer",
+   "can": "speech",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "speech",
+    "groups": {
+     "u": "the unit: what comes back",
+     "g": "the spacing: at what intervals",
+     "v": "the viewer: how it strikes someone"
+    },
+    "items": [
+     {
+      "t": "A bird and a branch come back all over the cloth.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "It is always the same key, printed upside down every second time.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "The border is made of one hook and its mirror twin.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "One star with eight points is all you need to lay the floor.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Two arrows and a dot: that is the piece she used.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "The stamp shows a running hare.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Each arch holds one lamp, arch after arch.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Every tile has a quarter circle in one corner.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "He carved the same knot forty times.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Fish, wave, fish, wave: nothing else is on the bowl.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "The posts stand two steps apart, then one, then two again.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Toward the door the lines crowd closer and closer.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "There is a hand’s width between any two of them.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "After every fourth one comes a wide pause.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Each space is twice as wide as the one before.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "The rows touch at the top and are far apart at the hem.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "The intervals are even, whatever stands there.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Short gap, long gap, short gap, long gap.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Halfway along, the distance doubles.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "Nothing separates them: they stand edge to edge.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-unit-and-gap",
+       "v": "takes-a-feature-for-a-feeling"
+      }
+     },
+     {
+      "t": "I hear a drum when I look at it.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "It makes my little brother dizzy.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "To me the end feels like slowing down.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The wall seems to breathe.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "She finds the carpet restless.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "It looks happier than the gray one.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "We both got bored halfway down the row.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "The floor pulls me along.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "That border reminds him of the sea.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     },
+     {
+      "t": "For a hospital it would be too loud.",
+      "g": "v",
+      "e": {
+       "u": "takes-a-feeling-for-a-feature",
+       "g": "takes-a-feeling-for-a-feature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-unit-new-beat",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "a small house",
+      "b": "1, 1, 3, and again",
+      "v": "a cup"
+     },
+     {
+      "u": "a half circle",
+      "b": "1, 2, 3, 4",
+      "v": "a tooth of a comb"
+     },
+     {
+      "u": "a bean",
+      "b": "2, 2, 2, 2",
+      "v": "a boat"
+     },
+     {
+      "u": "a hook",
+      "b": "4, 3, 2, 1",
+      "v": "a flag"
+     }
+    ]
+   },
+   "materials": "squared paper or a ruler, pencil",
+   "setup": "unit: {u}. Beat: gaps of {b} squares or fingers.",
+   "ask": "row one: the unit {u}, all gaps 1 | row two: the same unit, gaps {b} | row three: the beat of row two, but the unit is now {v} | which two rows share the pattern unit? which two share the beat? | tap the three rows; which two sound alike? | say with your own words what the word pattern asks for and what the word rhythm asks for | look into one book or page about art: does it use the words as you do? both ways are in use | without sight: lay the rows with beads and buttons",
+   "watch": [
+    {
+     "see": "rows two and three sound alike",
+     "means": "right: the beat stays when the unit changes",
+     "next": "now make two rows that look alike and sound different"
+    },
+    {
+     "see": "the gaps get lost in drawing",
+     "means": "the hand prefers even gaps",
+     "next": "mark the places first with tiny lines"
+    },
+    {
+     "see": "you say that row one has no rhythm",
+     "means": "an even beat is a beat: like a clock",
+     "next": "write “regular rhythm”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-score-for-a-cloth",
+   "can": "notate",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "stripes on a shirt, a towel or a bag",
+      "s": "clap for dark, wait for light"
+     },
+     {
+      "p": "a brick wall or a tiled floor",
+      "s": "stamp for a joint, step for a stone"
+     },
+     {
+      "p": "the border of a plate, a carpet or a page",
+      "s": "hum high for one shape and low for the other"
+     },
+     {
+      "p": "a radiator, a fence or a bookshelf",
+      "s": "tap for each bar, wait for the gap"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the pattern: {p}",
+   "ask": "find the unit and write a sign for it | find the gaps and write numbers for them | write a score in one line: signs and numbers only | perform it: {s} | give the score to somebody who has not seen the thing; they perform it, then draw it; alone: perform it tomorrow from the paper and draw it | hold drawing and thing side by side: what did the score tell, and what is lost: color, stuff, size? | one more step: change only the numbers in the score and perform it again: is it still the same pattern?",
+   "watch": [
+    {
+     "see": "the performer gets stuck",
+     "means": "the score may not say how long a wait is",
+     "next": "write: 1 = one quiet beat"
+    },
+    {
+     "see": "two rows run at the same time",
+     "means": "as in many woven cloths",
+     "next": "write two lines, and perform them with two hands or two people"
+    },
+    {
+     "see": "you argue whether it is still the same pattern",
+     "means": "good question: the word is used in two ways",
+     "next": "say which of the two you mean: same unit, or same arrangement"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of the kinds of rhythm": "rhythm-through-repetition-and-variation",
+  "finding the smallest unit": "pattern-organization-through-repetition (younger)",
+  "which word is right for an even row": "both; not scored",
+  "merge": "could be a section of rhythm-through-repetition-and-variation"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://en.wikipedia.org/wiki/Kuba_textiles"
+ ],
+ "lines": {
+  "changed": "Each small dot is one step of empty space. What is different in the second row?",
+  "changed.u": "Other shapes, same gaps.",
+  "changed.g": "Same shapes, other gaps.",
+  "changed.b": "Both have changed.",
+  "changed.n": "Same shapes, same gaps.",
+  "changed.w1": "First star, circle, then star, square. The gaps are the same.",
+  "changed.w2": "The shapes are the same. The gaps change from 3 and 1 to 1 and 2.",
+  "changed.w3": "The shapes change from triangle to circle, the gaps from 1 to 2 and 1.",
+  "changed.w4": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w5": "First circle, then triangle. The gaps are the same.",
+  "changed.w6": "The shapes are the same. The gaps change from 3 and 1 to 2.",
+  "changed.w7": "The shapes change from triangle to star, the gaps from 3 to 2.",
+  "changed.w8": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w9": "First circle, star, then square, star. The gaps are the same.",
+  "changed.w10": "The shapes are the same. The gaps change from 2 to 3.",
+  "changed.w11": "The shapes change from triangle to circle, the gaps from 3 and 1 to 1.",
+  "changed.w12": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w13": "First square, circle, then star, circle. The gaps are the same.",
+  "changed.w14": "The shapes are the same. The gaps change from 3 and 1 to 1 and 2.",
+  "changed.w15": "The shapes change from star to circle, the gaps from 1 to 3 and 1.",
+  "changed.w16": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w17": "First star, star, triangle, then star, star, square. The gaps are the same.",
+  "changed.w18": "The shapes are the same. The gaps change from 1 to 1 and 3.",
+  "changed.w19": "The shapes change from square, circle to square, triangle, the gaps from 3 to 3 and 1.",
+  "changed.w20": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w21": "First triangle, then star. The gaps are the same.",
+  "changed.w22": "The shapes are the same. The gaps change from 1 and 2 to 3.",
+  "changed.w23": "The shapes change from star to triangle, the gaps from 1 and 2 to 1.",
+  "changed.w24": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w25": "First triangle, then circle. The gaps are the same.",
+  "changed.w26": "The shapes are the same. The gaps change from 3 and 1 to 1 and 2.",
+  "changed.w27": "The shapes change from square to star, the gaps from 1 to 2 and 1.",
+  "changed.w28": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w29": "First triangle, circle, then triangle, star. The gaps are the same.",
+  "changed.w30": "The shapes are the same. The gaps change from 1 and 3 to 3.",
+  "changed.w31": "The shapes change from triangle to square, the gaps from 3 to 3 and 1.",
+  "changed.w32": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w33": "First square, then triangle. The gaps are the same.",
+  "changed.w34": "The shapes are the same. The gaps change from 2 to 3 and 1.",
+  "changed.w35": "The shapes change from triangle, square to circle, square, the gaps from 1 to 1 and 2.",
+  "changed.w36": "The second row only begins later. Shapes and gaps are the same.",
+  "changed.w37": "First square, then star. The gaps are the same.",
+  "changed.w38": "The shapes are the same. The gaps change from 2 to 2 and 1.",
+  "changed.w39": "The shapes change from star to square, the gaps from 3 and 1 to 1.",
+  "changed.w40": "The second row only begins later. Shapes and gaps are the same.",
+  "speech": "What does this remark speak about?",
+  "speech.u": "It names the piece that is repeated.",
+  "speech.g": "It tells how far apart the repeats are.",
+  "speech.v": "It tells an impression. Other viewers may have another one.",
+  "speech.w23": "“Slowing down” is a feeling here. The gaps themselves could be measured.",
+  "speech.w28": "The floor does not pull. Somebody tells how it feels."
+ }
+}

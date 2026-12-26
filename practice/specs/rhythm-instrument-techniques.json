@@ -35,7 +35,7 @@
   },
   "thinks-it-is-stopped": {
    "looks": "thinks that it is stopped although it is free",
-   "suggests": "may take a soft stroke for a short sound",
+   "suggests": "may be taking a soft or quick stroke for a short sound",
    "next": "soft and short are two things: try it"
   },
   "harder-is-the-answer": {

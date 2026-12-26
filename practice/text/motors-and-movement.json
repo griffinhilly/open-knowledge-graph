@@ -37,6 +37,10 @@
   "engine-is-the-same": {
    "means": "Both are called motor, so your child may take a gasoline engine for an electric motor.",
    "next": "Ask, \"What does it take in, fuel or current?\""
+  },
+  "round-not-seen": {
+   "means": "Your child may look at what the tool does, not at how the part itself moves.",
+   "next": "Ask, \"Does one point of it go round and come back to the same place?\""
   }
  },
  "tasks": {

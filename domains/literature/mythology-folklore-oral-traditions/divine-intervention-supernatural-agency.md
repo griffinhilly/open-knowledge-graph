@@ -20,61 +20,84 @@ status: draft
 # Divine Intervention and the Role of Supernatural Agency in Myth
 
 ## Core Idea
-Myths frequently involve gods or supernatural beings intervening in human affairs—blessing or cursing, aiding or hindering quests, shaping destiny. Divine intervention raises questions about human agency and determinism: when gods intervene, do mortals lose freedom, or do divine and mortal agency coexist? Different cultures answer differently, some emphasizing human heroism despite divine will, others stressing mortals' subjection to fate.
+In many old poems, gods take part in what people do. Sometimes a god only advises, sometimes a god lends help, and sometimes a god does the deed. Gods step in because of a bond, an offense or a rule. The people in the poems are often held responsible all the same.
 
 ## How It's Best Learned
-Examine myths where divine intervention is crucial and analyze how characters respond—do they struggle against the gods, accept divine will, or negotiate? Compare cultures' attitudes toward divine intervention and human freedom.
+1. Read a scene from the “Iliad” or the “Odyssey” in which a god appears. Try Athena and Achilles in book 1.
+2. Write who has the idea, who gives something and who does the deed.
+3. Choose: advice, help, the god’s own deed, or humans alone.
+4. Ask why the god does it: a bond, an offense or a rule.
+5. Tell the scene without the god. What is missing?
+6. Decide who is responsible, which means who has to answer for the deed. Give your reason.
+
+If you are stuck, ask: “Could the human have said no?” You can work alone or talk it over with a partner.
 
 ## Common Misconceptions
-Divine intervention means mortals are powerless. (Cultures conceptualize agency differently; divine and human agency often coexist.) Gods intervene for clear moral reasons. (Gods often act from preference or honor-codes that differ from human morality.)
+- “If a god is in it, people are puppets.” Achilles could have refused, for Athena says “if you will listen to me.”
+- “The gods always help the good.” They help those whom they like.
+- A god who solves things is not always bad writing. Homer’s gods act from the first page and have their reasons.
+- “Zeus can do whatever he likes.” He grieves for Sarpedon and still lets him die.
+- This lesson is not about whether God helps people today. It is about old Greek poems, and faith is another matter.
 
 ## Questions
 
 ```yaml
-- question: "In mythological narratives, divine intervention typically serves which function(s):"
+- question: "Athena tells Achilles to put back his sword, and he does. How large is her part?"
   type: multiple-choice
   options:
-    - "To demonstrate gods' capriciousness and lack of moral consistency with the community's values"
-    - "To resolve impossible human situations, explain inexplicable events, or demonstrate how divine will shapes human outcomes—thus bridging the gap between human agency and cosmic order"
-    - "To replace human agency entirely, making clear that mortals have no meaningful choice or responsibility"
-    - "To provide entertainment and excitement without any thematic or philosophical significance"
+    - "She advises, and he decides"
+    - "She does it with her own hand"
+    - "She has no part in it at all"
+    - "She takes his strength away"
+  answer: 0
+  explanation: "She says “if you will listen to me”. He could have refused."
+
+- question: "Why does Apollo send sickness to the Greek camp in the “Iliad”?"
+  type: multiple-choice
+  options:
+    - "He has lost a race with Zeus"
+    - "His priest has been insulted"
+    - "He has sworn to end all wars"
+    - "He is the father of Achilles"
   answer: 1
-  explanation: "Divine intervention is a narrative mechanism that addresses a fundamental problem: how do human agency and cosmic order relate? When a mortal faces an impossible situation that human effort cannot resolve, divine intervention shows one answer: cosmic forces intervene to achieve divine purposes. This establishes a theology in which human action matters but is ultimately subject to divine will—a negotiation between human responsibility and cosmic determination. Different mythologies handle this negotiation differently, but divine intervention always serves to articulate the relationship between these two levels of agency."
+  explanation: "Agamemnon sent the priest away with harsh words. This offends the god as well."
 
-- question: "A warrior prays to a goddess before battle, then unexpectedly survives what should have been a fatal wound. In mythological terms, how should this divine intervention be understood?"
-  type: multiple-choice
-  options:
-    - "It is a coincidence; the goddess had nothing to do with it"
-    - "It proves gods exist and regularly alter physical reality according to individual prayers"
-    - "It illustrates how the warrior's relationship to divine power (through piety, prayer, or favor) shapes outcomes—the warrior is not merely a physical being but embedded in a network of cosmic relationships that affect what is possible for him"
-    - "It shows that the warrior is the sole agent of his own survival; the goddess is merely symbolic decoration"
-  answer: 2
-  explanation: "In mythological worldview, divine intervention works through relationship. The warrior who has cultivated a relationship with the goddess through piety and prayer is embedded differently in the cosmos than one who has not; divine favor makes certain outcomes possible. This is not reducible to physical causation or psychological coincidence. The intervention reveals that human agency is not autonomous but situated within networks of cosmic relationship. Understanding what is 'possible' for a mortal requires understanding their divine relationships, not just their individual effort."
-
-- question: "Divine intervention in mythological narratives always replaces human agency entirely, making clear that mortals are powerless to shape their own outcomes."
+- question: "In Homer people are never to blame if a god had a hand in what they did."
   type: true-false
   answer: false
-  explanation: "Different mythologies handle the relationship between divine intervention and human agency in distinct ways. Some emphasize divine foreknowledge and predetermination (Greek fate); others emphasize that human action invites divine response (prayer-based intervention); still others present human and divine action as parallel forces that can align or conflict. What is consistent is that divine intervention does not eliminate human agency but rather complicates its meaning—mortals remain agents, but their agency exists within networks of cosmic relationship and divine will."
+  explanation: "Agamemnon says that Zeus made him blind, and still he pays for the wrong. In the “Odyssey” Zeus himself says that people bring much on themselves."
 
-- question: "In mythological narratives, a mortal's piety, prayer, or relationship to a god often increases the likelihood that the god will intervene on their behalf."
+- question: "Homer’s gods sometimes help people simply because they like them."
   type: true-false
   answer: true
-  explanation: "Across mythologies, divine favor is typically earned or cultivated through relationship—through ritual, prayer, virtuous action, or genealogical connection. This makes divine intervention not arbitrary but responsive to the mortal's standing. The mortal's piety and the god's favor form a relationship that increases the possibility of intervention. This theological mechanism ties human and divine agency together: mortals cannot command divine action, but their relationship affects what is possible."
+  explanation: "Athena is fond of clever Odysseus. The good are not always the ones who are helped."
 
-- question: "Explain how divine intervention functions as a narrative and theological mechanism. What problem does it solve in mythology?"
+- question: "Take one scene with a god from Homer. Say what the god does, why, and what the human does."
   type: short-answer
-  answer: "Divine intervention addresses the fundamental problem of relating human agency to cosmic order. Humans act within time and with limited knowledge; gods act from eternity and with full knowledge. When human effort cannot resolve a situation, divine intervention provides an answer: cosmic forces can reshape outcomes according to divine purposes. This establishes a theology where both human and divine action matter: mortals remain agents responsible for their efforts, but outcomes also depend on their relationship to cosmic powers. Divine intervention negotiates between human responsibility and cosmic determination—showing that agency is not purely individual but situated within networks of cosmic relationship and divine will."
-  explanation: "This theological negotiation is crucial to mythological worldviews. It avoids both extremes: mortals are not purely responsible for outcomes (cosmic forces intervene), but neither are they powerless (their piety and action affect divine favor). Different mythologies calibrate this negotiation differently, but the mechanism itself serves to articulate a coherent relationship between human and cosmic agency."
+  answer: "Thetis brings Achilles new armor because she is his mother. He puts it on and goes to fight."
+  explanation: "A good answer keeps the share of the god and the share of the human apart."
 ```
 
 ## Explainer
 
-**Divine intervention** refers to moments in mythology when gods or supernatural powers act directly in human affairs, reshaping events beyond what human effort alone could achieve. An impossible situation is resolved, an inexplicable event is explained, a mortal is saved or destroyed by divine action. Divine intervention is not decoration or random plot device; it is a **theological and narrative mechanism** that addresses a fundamental problem: how do human agency and cosmic order relate?
+In many old poems, gods take part in what people do. How large is a god’s part? Here are four degrees.
 
-In mythological worldview, this is not a trivial question. Humans act within time with limited knowledge and power; gods act from eternity or special vantage points with superior knowledge and power. When human effort proves insufficient—when a warrior faces a situation no mortal strength can overcome, when a mortal seeks knowledge beyond mortal reach, when justice requires powers humans lack—divine intervention provides the answer: cosmic powers can reshape circumstances to serve divine purposes.
+**Advice:** Athena tells Achilles to put back his sword. **Help:** Thetis brings her son new armor. **The god’s own deed:** Poseidon turns a ship to stone. **Humans alone:** Penelope tests the stranger with a question about the bed.
 
-**Divine intervention typically depends on relationship.** A mortal who has cultivated piety toward a god, who has performed the proper rituals, who has earned divine favor through virtue or genealogy—that mortal is embedded in cosmic relationships that make divine intervention possible. The warrior who prays to a goddess before battle is not merely a physical being; he is situated within a network of cosmic relationship that affects what outcomes are possible for him. His piety does not guarantee victory (divine will remains autonomous), but it makes divine favor possible, which makes certain outcomes accessible to him.
+**A worked example** comes from book 1 of the “Iliad.”
 
-This negotiation between human and divine agency distinguishes mythology from pure determinism (where mortals have no agency) and from pure voluntarism (where gods are irrelevant). **Mortals remain agents.** They act, choose, struggle. But their agency exists within networks of cosmic relationship and divine will. Outcomes depend on both their effort and their relationship to cosmic powers.
+1. The situation: Agamemnon has insulted Achilles, who draws his sword.
+2. The god: Athena, seen only by him, takes him by the hair.
+3. Her words: she has come to stop his anger, “if you will listen to me.” She promises him rich gifts later.
+4. The human: Achilles says that one had better obey the gods. He puts the sword back.
+5. The degree: this is advice, and he decides.
+6. Why does she come? Hera has sent her, and Hera loves both men. That is a bond.
+7. Without her, he would have to stop himself. We would need another sign of the struggle in him.
 
-**The form of intervention varies across mythologies.** Some cultures depict direct intervention (god appears and reshapes events). Others depict indirect intervention (divine forces predetermine outcomes, which mortals unknowingly enact). Some emphasize intervention responsive to prayer and piety; others depict divine action according to inscrutable cosmic law. But the theological function remains constant: it articulates how human agency relates to cosmic order, establishing both that mortals matter and that they are not ultimately autonomous. This is why divine intervention is not ornament but central to mythological meaning-making.
+**Three reasons** bring gods in. One is a bond: Thetis is the mother of Achilles. Another is an offense: Apollo’s priest was insulted, and the sun god’s cattle were eaten. The third is a rule: Zeus protects guests. Fate and an oath by the river Styx are rules too.
+
+**Who is to blame?** Agamemnon says that Zeus made him blind, and he pays all the same. At the start of the “Odyssey,” Zeus himself complains. People blame the gods, he says, for what they bring on themselves.
+
+**The god from the machine.** In Greek theater, a crane could lower a god who ended the play. Today a sudden rescue that nothing prepared is called by the Latin name **deus ex machina**.
+
+**Old poems and living faith.** Many people believe today that God acts in their lives. This lesson does not judge that.

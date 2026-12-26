@@ -1,0 +1,216 @@
+{
+ "title": "Cooking protein safely",
+ "intro": "You are learning the safe inside temperatures and the four places where a dinner can go wrong.",
+ "errors": {
+  "sees-only-the-heat": {
+   "means": "Everybody learns 165°F, so the rest of the way may slip by.",
+   "next": "Follow the meat from the shop to the box of leftovers."
+  },
+  "misses-an-early-slip": {
+   "means": "Nothing looks different yet, so an early slip is easy to miss.",
+   "next": "Ask yourself: how long was it warm, and what did it touch?"
+  },
+  "forgets-after-cooking": {
+   "means": "Heat has killed the germs, so the job may seem over.",
+   "next": "Ask yourself: what does the clean food touch next, and for how long?"
+  },
+  "trusts-the-senses": {
+   "means": "Cooks use their senses every day, so you may trust yours.",
+   "next": "Ask yourself: what did the thermometer show?"
+  },
+  "sees-danger-everywhere": {
+   "means": "You may think that raw meat can never be handled safely.",
+   "next": "Name the exact germ road, or let it pass."
+  },
+  "wrong-number": {
+   "means": "The numbers look alike.",
+   "next": "Say it in three words: bird, ground, whole."
+  },
+  "mixes-up-method-and-safety": {
+   "means": "Boiling and frying look strong.",
+   "next": "Ask yourself: how hot is the middle?"
+  }
+ },
+ "tasks": {
+  "where-did-it-slip": {
+   "title": "Where did it slip?",
+   "about": "This checks that you can find the moment at which a plan went wrong."
+  },
+  "method-and-middle": {
+   "title": "Method and middle",
+   "about": "This checks that you can explain how the way of cooking changes outside, middle and time."
+  },
+  "map-of-a-bird": {
+   "title": "Map of a bird",
+   "materials": "Paper and a pencil",
+   "setup": "Draw this food from the side, as if cut open:\n{food}",
+   "say": "Draw arrows for the heat. From where does it come?\nShade the part that gets hot last.\nMark each place for the thermometer tip, with a cross for bone.\nWrite the number, and what happens if one place is lower.\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your mark lies just under the skin:",
+     "means": "That is the hottest part.",
+     "next": "Follow the arrows until they meet."
+    },
+    {
+     "see": "If you marked one place only:",
+     "means": "Big or uneven pieces have more than one slow spot.",
+     "next": "Look for the next thickest part."
+    },
+    {
+     "see": "If you wrote the lowest number decides:",
+     "means": "That is the rule for every big piece.",
+     "next": "Explain it to a partner with your drawing."
+    },
+    {
+     "see": "If your tip touches the bone:",
+     "means": "Bone misleads.",
+     "next": "Move it a finger’s width into the meat."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a whole chicken": "A whole chicken.",
+    "the thickest part of the breast, the inner thigh and the wing root, each away from bone; the lowest number decides: 165°F": "The thickest part of the breast, the inner thigh and the wing root, each away from bone.\nThe lowest number decides: 165°F.",
+    "a tray of six thighs, one much bigger": "A tray of six thighs, one much bigger.",
+    "the thickest part of the biggest one, then one more; away from bone: 165°F": "The thickest part of the biggest one, then one more.\nAway from bone: 165°F.",
+    "a filled chicken breast, tied with string": "A filled chicken breast, tied with string.",
+    "the middle of the filling as well as the meat: 165°F in both": "The middle of the filling as well as the meat: 165°F in both.",
+    "a turkey meat loaf in a long pan": "A turkey meat loaf in a long pan.",
+    "the middle of the loaf, and once near the middle of each half: 165°F": "The middle of the loaf, and once near the middle of each half: 165°F."
+   }
+  },
+  "one-dish-four-stops": {
+   "title": "One dish, four stops",
+   "materials": "A strip of paper with four boxes",
+   "setup": "The dish:\n{dish}",
+   "say": "Fill the boxes: before, getting it ready, on the heat and after.\nWrite one short order in each, with a number where there is one.\nWrite who does it. With raw meat, blade and stove it is a grown-up.\nCompare with this answer:\n{key}\nWhich box would a hurried cook forget?",
+   "watch": [
+    {
+     "see": "If box four is empty:",
+     "means": "Many people stop thinking when the food is done.",
+     "next": "Write plate, time and box size."
+    },
+    {
+     "see": "If your orders have no number:",
+     "means": "A cook has to guess.",
+     "next": "Add degrees or hours."
+    },
+    {
+     "see": "If every box has one clear order:",
+     "means": "A cook could hang it on the refrigerator.",
+     "next": "Offer it to whoever cooks."
+    },
+    {
+     "see": "If you wrote until it looks done:",
+     "means": "A look is no number.",
+     "next": "Put the degrees in its place."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chicken in tomato sauce": "Chicken in tomato sauce.",
+    "cold until its turn; own board, then soap; 165°F in the biggest piece; shallow boxes within 2 hours, 1 hour if it is hotter than 90°F": "Cold until its turn.\nOwn board, then soap.\n165°F in the biggest piece.\nShallow boxes within 2 hours, 1 hour if it is hotter than 90°F.",
+    "burgers for a yard party at 93°F": "Burgers for a yard party at 93°F.",
+    "in the ice box until its turn; clean plate for the cooked ones; 160°F, turkey 165°F; at most 1 hour out": "In the ice box until its turn.\nClean plate for the cooked ones.\n160°F, turkey 165°F.\nAt most 1 hour out.",
+    "egg and potato tortilla": "Egg and potato tortilla.",
+    "eggs cold; hands washed after the shells; 160°F in the middle; the rest cold within 2 hours, 1 hour if it is hotter than 90°F": "Eggs cold.\nHands washed after the shells.\n160°F in the middle.\nThe rest cold within 2 hours, 1 hour if it is hotter than 90°F.",
+    "baked fish with rice": "Baked fish with rice.",
+    "fish cold; own board; opaque and flaking, or 145°F; rice into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F)": "Fish cold.\nOwn board.\nOpaque and flaking, or 145°F.\nRice into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F)."
+   }
+  }
+ },
+ "lines": {
+  "slip": "A grown-up cooks; where is the slip? Tap one. Then tap the check mark.",
+  "slip.b": "The slip came before cooking: too long in the warm, or germs carried to other food.",
+  "slip.d": "The middle did not reach its safe number, or nobody knows.",
+  "slip.a": "The food was safe and then met germs or warm hours.",
+  "slip.n": "Cold, clean, hot enough and soon eaten or chilled.",
+  "slip.w1": "The outside was warm for hours while the middle was still ice; thaw in the refrigerator, in cold water or in the microwave.",
+  "slip.w2": "The lettuce is never cooked.",
+  "slip.w3": "Above 90°F (32°C) the limit is 1 hour, and heat does not destroy every poison.",
+  "slip.w4": "The splashes carry germs; chicken is not washed.",
+  "slip.w5": "Marinating is done in the refrigerator.",
+  "slip.w6": "Hands are washed with soap for 20 seconds after raw meat.",
+  "slip.w7": "Raw meat goes in a closed box on the lowest shelf.",
+  "slip.w8": "Time and color do not show the middle.",
+  "slip.w9": "Ground poultry needs 165°F (74°C).",
+  "slip.w10": "The thigh takes longer, so it has to be measured too.",
+  "slip.w11": "145°F is for whole cuts; ground pork needs 160°F (71°C).",
+  "slip.w12": "Fish needs 145°F (63°C), or it is opaque and flakes.",
+  "slip.w13": "The middle warms slowly; only a thermometer shows it.",
+  "slip.w14": "Egg dishes need 160°F (71°C).",
+  "slip.w15": "A brown crust can sit on a raw middle.",
+  "slip.w16": "The plate gave the germs back.",
+  "slip.w17": "Cooked food may stand for 2 hours, no longer, and only 1 hour if it is hotter than 90°F.",
+  "slip.w18": "The knife carried germs onto cooked meat.",
+  "slip.w19": "Germs grow in the warm hours after cooking.",
+  "slip.w20": "Five hours without cold.",
+  "slip.w21": "Big pots cool too slowly; shallow boxes are needed.",
+  "slip.w22": "Used marinade has to boil first.",
+  "slip.w23": "3 to 4 days is the limit for leftovers.",
+  "slip.w24": "For fish the look is allowed as a sign.",
+  "slip.w25": "Tofu carries no such number, and nothing raw touched the salad.",
+  "slip.w26": "No meat is needed for protein.",
+  "slip.w27": "Frozen pieces may go into an oven, not into a slow cooker.",
+  "meth.i1": "Why? Tap one. Then tap the check mark.",
+  "meth.i1.why": "Heat has to travel inward; a strong flame does not hurry the middle.",
+  "meth.i2": "Which one gets brown? Tap one. Then tap the check mark.",
+  "meth.i2.why": "Browning needs a dry surface much hotter than boiling water.",
+  "meth.i3": "What decides? Tap one. Then tap the check mark.",
+  "meth.i3.why": "Every method can stop too soon or go far enough.",
+  "meth.i4": "Where does the tip go? Tap one. Then tap the check mark.",
+  "meth.i4.why": "The thickest part is the last to get hot.",
+  "meth.i5": "Which one counts? Tap one. Then tap the check mark.",
+  "meth.i5.why": "Bone misleads; the lowest reading in the meat decides.",
+  "meth.i6": "Why so much more? Tap one. Then tap the check mark.",
+  "meth.i6.why": "Thighs hold much tissue that softens with more heat; the safe number is a floor, not a goal.",
+  "meth.i7": "What is it like? Tap one. Then tap the check mark.",
+  "meth.i7.why": "Above the safe number it goes on losing water.",
+  "meth.i8": "Which one is measured? Tap one. Then tap the check mark.",
+  "meth.i8.why": "The biggest is last; when it is ready, the others were ready before.",
+  "meth.i9": "What is gained? Tap one. Then tap the check mark.",
+  "meth.i9.why": "An even piece has no thin end that dries out.",
+  "meth.i10": "What do they share? Tap one. Then tap the check mark.",
+  "meth.i10.why": "The numbers differ; beans need to be soft and well boiled.",
+  "meth.i11": "What does clear juice prove? Tap one. Then tap the check mark.",
+  "meth.i11.why": "Juice can run clear too early, and pink juice can come from safe meat.",
+  "meth.i12": "What does the cook do? Tap one. Then tap the check mark.",
+  "meth.i12.why": "165°F (74°C) is reached; the color comes from pigment.",
+  "meth.i13": "Is a piece safe? Tap one. Then tap the check mark.",
+  "meth.i13.why": "A big piece can be cooler inside than the broth.",
+  "meth.i14": "Which number for which? Tap one. Then tap the check mark.",
+  "meth.i14.why": "Cubes are whole pieces and also rest for 3 minutes; grinding mixes germs in.",
+  "meth.i15": "What is known about the fish? Tap one. Then tap the check mark.",
+  "meth.i15.why": "The coat browns first; the fish has to be opaque and flake, or show 145°F.",
+  "meth.i16": "What is still useful to her? Tap one. Then tap the check mark.",
+  "meth.i16.why": "Egg dishes, leftovers and cooked rice carry the same kind of risk.",
+  "meth.i17": "What does it change? Tap one. Then tap the check mark.",
+  "meth.i17.why": "Each look lets hot air out.",
+  "meth.i18": "Which plan is right? Tap one. Then tap the check mark.",
+  "meth.i18.why": "From frozen it takes about half as long again, and the thermometer decides.",
+  "meth.i19": "What is the answer? Tap one. Then tap the check mark.",
+  "meth.i19.why": "A limit is a limit; it takes only a minute more.",
+  "meth.i20": "What do they need? Tap one. Then tap the check mark.",
+  "meth.i20.why": "They are cooked already; they are heated for taste, and as leftovers to 165°F.",
+  "meth.i21": "What went wrong? Tap one. Then tap the check mark.",
+  "meth.i21.why": "Hot air has to reach every side; then each big one is measured.",
+  "meth.i22": "What is wrong? Tap one. Then tap the check mark.",
+  "meth.i22.why": "A thermometer tells it without a risk.",
+  "meth.i23": "What is needed in between? Tap one. Then tap the check mark.",
+  "meth.i23.why": "The tip goes into food; it is washed after each raw piece.",
+  "meth.i24": "Which one wins? Tap one. Then tap the check mark.",
+  "meth.i24.why": "Minutes are a guess about somebody else’s oven.",
+  "meth.i25": "Which number decides? Tap one. Then tap the check mark.",
+  "meth.i25.why": "The slowest spot must be hot enough too. So the chicken goes back until the lowest one shows 165°F.",
+  "meth.i26": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "meth.i26.why": "Fish has to be opaque and flake all through, or show 145°F (63°C).",
+  "meth.i27": "Which number does the pot need? Tap one. Then tap the check mark.",
+  "meth.i27.why": "The food with the highest safe number decides for the whole pot.",
+  "meth.i28": "Can cooking it to 165°F make it good again? Tap one. Then tap the check mark.",
+  "meth.i28.why": "Some germs leave poisons that heat does not destroy. The slip was before the kitchen.",
+  "meth.i29": "Which one is safer? Tap one. Then tap the check mark.",
+  "meth.i29.why": "The number in the middle decides, not the way of cooking.",
+  "meth.i30": "How long may it stay out? Tap one. Then tap the check mark.",
+  "meth.i30.why": "Above 90°F (32°C) the limit is 1 hour. After that it is thrown out."
+ }
+}

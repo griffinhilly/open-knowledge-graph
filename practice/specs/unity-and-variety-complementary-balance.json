@@ -1,0 +1,932 @@
+{
+ "topic": "unity-and-variety-complementary-balance",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: read a set by two questions at once: what stays, what changes? Both can be strong in the same work",
+  "both": "unity and variety are not two ends of one stick: keep the shape strictly, change the colors wildly",
+  "theme": "theme and variation: enough stays that you know it again, something new comes each time",
+  "ends": "nothing changes: a row of equals; nothing stays: a heap; both can be wanted",
+  "taste": "how much change is right is judged by people for a purpose"
+ },
+ "can": {
+  "stays": {
+   "claim": "recognize",
+   "does": "finds everything that four pieces share"
+  },
+  "kind": {
+   "claim": "transfer",
+   "does": "says for described works whether something stays, changes, or both"
+  },
+  "theme": {
+   "claim": "produce",
+   "does": "makes a theme with five variations"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "finds how far a variation can go before the theme is lost"
+  }
+ },
+ "errors": {
+  "misses-what-stays": {
+   "looks": "leaves out something that all four share",
+   "suggests": "may stop after the first",
+   "next": "go property by property down all four lines"
+  },
+  "names-what-changes": {
+   "looks": "names a property that changes",
+   "suggests": "may have compared only two or three pieces",
+   "next": "one exception is enough to cross it out"
+  },
+  "sees-only-the-change": {
+   "looks": "sees only the differences",
+   "suggests": "differences call louder",
+   "next": "what would you tell a person who should add one more piece?"
+  },
+  "sees-only-the-sameness": {
+   "looks": "sees only what is equal",
+   "suggests": "may read the description too quickly",
+   "next": "which word tells you that something differs?"
+  },
+  "finds-a-link-that-is-not-there": {
+   "looks": "finds a link that the description rules out",
+   "suggests": "the mind likes to find order",
+   "next": "could you predict anything about the next piece?"
+  },
+  "sees-a-change-that-is-not-told": {
+   "looks": "finds variety where all pieces are equal",
+   "suggests": "the description names no difference. All the pieces are equal.",
+   "next": "Look for a word that says how the pieces differ."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-do-all-four-share",
+   "can": "stays",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stays",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1  small, pale, frayed, upright oval\n2  large, dark, frayed, lying triangle\n3  large, pale, frayed, lying oval\n4  tiny, pale, frayed, upright leaf",
+      "a": "edge only",
+      "no": {
+       "size, filling, edge and shape": "names-what-changes",
+       "edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1  tiny, pale, soft-edged, upright leaf\n2  large, pale, soft-edged, lying leaf\n3  large, pale, sharp-edged, upright leaf\n4  large, pale, soft-edged, upright leaf",
+      "a": "filling and shape",
+      "no": {
+       "edge, shape and direction": "names-what-changes",
+       "edge and shape": "names-what-changes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1  large, dark, frayed, lying fish\n2  large, dark, soft-edged, lying oval\n3  large, dark, sharp-edged, lying oval\n4  large, pale, sharp-edged, lying triangle",
+      "a": "size and direction",
+      "no": {
+       "size only": "misses-what-stays",
+       "size and shape": "names-what-changes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1  small, dark, frayed, upright leaf\n2  small, dark, frayed, lying leaf\n3  small, striped, frayed, upright leaf\n4  small, dark, frayed, slanted leaf",
+      "a": "size, edge and shape",
+      "no": {
+       "edge and shape": "misses-what-stays",
+       "size, edge, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1  small, striped, sharp-edged, upright fish\n2  small, striped, frayed, lying fish\n3  small, striped, frayed, upright fish\n4  large, pale, soft-edged, slanted fish",
+      "a": "shape only",
+      "no": {
+       "size, edge, shape and direction": "names-what-changes",
+       "size, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1  large, pale, frayed, slanted triangle\n2  small, pale, frayed, slanted triangle\n3  large, pale, sharp-edged, upright triangle\n4  large, pale, soft-edged, upright triangle",
+      "a": "filling and shape",
+      "no": {
+       "filling and edge": "names-what-changes",
+       "filling only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1  tiny, striped, frayed, lying leaf\n2  small, pale, frayed, lying triangle\n3  tiny, pale, frayed, lying fish\n4  tiny, striped, frayed, lying triangle",
+      "a": "edge and direction",
+      "no": {
+       "filling, edge, shape and direction": "names-what-changes",
+       "edge only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1  tiny, striped, soft-edged, upright fish\n2  small, striped, soft-edged, lying fish\n3  large, striped, soft-edged, lying fish\n4  tiny, striped, soft-edged, lying fish",
+      "a": "filling, edge and shape",
+      "no": {
+       "edge and direction": "names-what-changes",
+       "edge and shape": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1  large, pale, sharp-edged, slanted triangle\n2  small, striped, sharp-edged, slanted triangle\n3  large, dark, sharp-edged, slanted triangle\n4  large, dark, soft-edged, lying triangle",
+      "a": "shape only",
+      "no": {
+       "shape and direction": "names-what-changes",
+       "filling, edge, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1  tiny, pale, frayed, lying oval\n2  tiny, pale, sharp-edged, slanted oval\n3  tiny, pale, sharp-edged, lying oval\n4  tiny, striped, sharp-edged, slanted oval",
+      "a": "size and shape",
+      "no": {
+       "shape only": "misses-what-stays",
+       "size, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1  tiny, striped, frayed, slanted oval\n2  small, striped, sharp-edged, lying oval\n3  small, striped, soft-edged, slanted oval\n4  large, striped, soft-edged, slanted oval",
+      "a": "filling and shape",
+      "no": {
+       "filling, shape and direction": "names-what-changes",
+       "size, filling, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1  tiny, pale, sharp-edged, slanted fish\n2  tiny, pale, frayed, slanted triangle\n3  tiny, pale, frayed, slanted fish\n4  tiny, pale, soft-edged, slanted fish",
+      "a": "size, filling and direction",
+      "no": {
+       "size and filling": "misses-what-stays",
+       "size, filling and edge": "names-what-changes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1  small, dark, soft-edged, lying leaf\n2  small, pale, soft-edged, upright triangle\n3  small, striped, sharp-edged, lying leaf\n4  small, dark, soft-edged, upright leaf",
+      "a": "size only",
+      "no": {
+       "size and direction": "names-what-changes",
+       "size and filling": "names-what-changes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1  small, dark, frayed, slanted leaf\n2  small, striped, frayed, slanted triangle\n3  large, pale, frayed, slanted leaf\n4  small, striped, frayed, slanted oval",
+      "a": "edge and direction",
+      "no": {
+       "size, edge and shape": "names-what-changes",
+       "edge only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1  tiny, dark, soft-edged, lying oval\n2  small, dark, frayed, lying oval\n3  small, dark, frayed, lying leaf\n4  tiny, dark, frayed, lying oval",
+      "a": "filling and direction",
+      "no": {
+       "filling and shape": "names-what-changes",
+       "filling only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1  small, striped, sharp-edged, lying triangle\n2  small, striped, sharp-edged, lying fish\n3  small, striped, sharp-edged, lying leaf\n4  small, pale, sharp-edged, lying fish",
+      "a": "size, edge and direction",
+      "no": {
+       "size, filling, edge and direction": "names-what-changes",
+       "size and edge": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1  tiny, pale, frayed, lying fish\n2  tiny, striped, soft-edged, lying oval\n3  large, dark, frayed, lying oval\n4  tiny, pale, soft-edged, lying fish",
+      "a": "direction only",
+      "no": {
+       "filling, edge, shape and direction": "names-what-changes",
+       "edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1  small, striped, soft-edged, lying triangle\n2  small, dark, sharp-edged, upright triangle\n3  small, dark, frayed, upright triangle\n4  small, dark, frayed, lying triangle",
+      "a": "size and shape",
+      "no": {
+       "shape only": "misses-what-stays",
+       "edge and shape": "names-what-changes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1  large, pale, soft-edged, lying leaf\n2  large, pale, frayed, lying leaf\n3  large, striped, frayed, lying leaf\n4  large, striped, sharp-edged, slanted leaf",
+      "a": "size and shape",
+      "no": {
+       "size only": "misses-what-stays",
+       "size, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1  small, dark, sharp-edged, slanted oval\n2  large, dark, sharp-edged, slanted oval\n3  tiny, dark, sharp-edged, slanted oval\n4  large, dark, sharp-edged, lying oval",
+      "a": "filling, edge and shape",
+      "no": {
+       "filling, shape and direction": "names-what-changes",
+       "size, filling, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1  large, striped, frayed, lying triangle\n2  large, striped, sharp-edged, slanted oval\n3  small, striped, sharp-edged, upright triangle\n4  large, striped, sharp-edged, lying fish",
+      "a": "filling only",
+      "no": {
+       "size, filling, edge and shape": "names-what-changes",
+       "size and filling": "names-what-changes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1  small, dark, sharp-edged, upright triangle\n2  small, dark, frayed, upright triangle\n3  small, striped, sharp-edged, upright triangle\n4  small, striped, frayed, upright oval",
+      "a": "size and direction",
+      "no": {
+       "size and edge": "names-what-changes",
+       "direction only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1  tiny, dark, sharp-edged, slanted leaf\n2  tiny, dark, sharp-edged, slanted fish\n3  tiny, dark, sharp-edged, lying oval\n4  large, dark, sharp-edged, lying triangle",
+      "a": "filling and edge",
+      "no": {
+       "edge and shape": "names-what-changes",
+       "edge, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1  small, pale, sharp-edged, upright leaf\n2  small, pale, sharp-edged, upright fish\n3  small, pale, sharp-edged, upright oval\n4  tiny, pale, sharp-edged, upright triangle",
+      "a": "filling, edge and direction",
+      "no": {
+       "size, edge and direction": "names-what-changes",
+       "edge and direction": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1  large, pale, frayed, upright triangle\n2  tiny, striped, sharp-edged, upright oval\n3  tiny, dark, frayed, upright leaf\n4  large, pale, frayed, upright oval",
+      "a": "direction only",
+      "no": {
+       "edge, shape and direction": "names-what-changes",
+       "filling and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1  tiny, striped, soft-edged, slanted fish\n2  tiny, striped, sharp-edged, lying fish\n3  tiny, dark, soft-edged, slanted fish\n4  tiny, dark, frayed, slanted fish",
+      "a": "size and shape",
+      "no": {
+       "size, filling and edge": "names-what-changes",
+       "size and edge": "names-what-changes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1  large, pale, frayed, lying fish\n2  tiny, pale, sharp-edged, lying fish\n3  large, pale, frayed, slanted fish\n4  tiny, pale, soft-edged, lying fish",
+      "a": "filling and shape",
+      "no": {
+       "shape only": "misses-what-stays",
+       "size and shape": "names-what-changes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1  tiny, pale, sharp-edged, slanted oval\n2  tiny, pale, sharp-edged, slanted leaf\n3  tiny, striped, sharp-edged, slanted fish\n4  tiny, pale, sharp-edged, slanted triangle",
+      "a": "size, edge and direction",
+      "no": {
+       "size and edge": "misses-what-stays",
+       "size, filling, shape and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1  tiny, pale, frayed, upright leaf\n2  small, pale, frayed, upright triangle\n3  small, pale, sharp-edged, upright triangle\n4  tiny, pale, sharp-edged, slanted oval",
+      "a": "filling only",
+      "no": {
+       "size, filling and edge": "names-what-changes",
+       "filling and edge": "names-what-changes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1  tiny, striped, soft-edged, slanted fish\n2  small, striped, frayed, slanted leaf\n3  large, striped, soft-edged, slanted leaf\n4  small, striped, sharp-edged, slanted leaf",
+      "a": "filling and direction",
+      "no": {
+       "filling and shape": "names-what-changes",
+       "filling only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "1  small, pale, sharp-edged, slanted oval\n2  large, pale, frayed, lying oval\n3  large, pale, sharp-edged, slanted oval\n4  large, pale, sharp-edged, lying oval",
+      "a": "filling and shape",
+      "no": {
+       "size and shape": "names-what-changes",
+       "filling, edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1  tiny, dark, frayed, slanted leaf\n2  tiny, dark, sharp-edged, lying leaf\n3  tiny, dark, frayed, lying leaf\n4  tiny, dark, frayed, upright leaf",
+      "a": "size, filling and shape",
+      "no": {
+       "filling and shape": "misses-what-stays",
+       "edge and shape": "names-what-changes"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "1  small, striped, soft-edged, upright fish\n2  tiny, striped, sharp-edged, slanted triangle\n3  small, striped, sharp-edged, slanted triangle\n4  small, striped, soft-edged, upright oval",
+      "a": "filling only",
+      "no": {
+       "size and filling": "names-what-changes",
+       "size, filling, edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "1  small, pale, soft-edged, lying fish\n2  small, pale, frayed, lying oval\n3  small, pale, sharp-edged, slanted fish\n4  small, pale, frayed, lying fish",
+      "a": "size and filling",
+      "no": {
+       "size only": "misses-what-stays",
+       "size, filling, edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "1  large, striped, sharp-edged, upright leaf\n2  large, striped, sharp-edged, slanted fish\n3  large, pale, sharp-edged, lying oval\n4  large, striped, sharp-edged, lying triangle",
+      "a": "size and edge",
+      "no": {
+       "edge, shape and direction": "names-what-changes",
+       "size, edge and direction": "names-what-changes"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "1  small, dark, soft-edged, upright fish\n2  tiny, dark, soft-edged, upright triangle\n3  small, dark, soft-edged, upright leaf\n4  small, dark, soft-edged, upright triangle",
+      "a": "filling, edge and direction",
+      "no": {
+       "shape and direction": "names-what-changes",
+       "edge and direction": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "1  small, pale, sharp-edged, lying leaf\n2  small, pale, frayed, slanted leaf\n3  small, dark, soft-edged, lying fish\n4  small, dark, soft-edged, lying triangle",
+      "a": "size only",
+      "no": {
+       "size, edge and direction": "names-what-changes",
+       "size and filling": "names-what-changes"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "1  small, striped, frayed, slanted triangle\n2  small, dark, soft-edged, slanted triangle\n3  small, dark, frayed, slanted oval\n4  small, striped, sharp-edged, slanted triangle",
+      "a": "size and direction",
+      "no": {
+       "size, edge and shape": "names-what-changes",
+       "size and edge": "names-what-changes"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "1  large, striped, soft-edged, upright leaf\n2  tiny, striped, soft-edged, lying fish\n3  tiny, striped, soft-edged, upright triangle\n4  tiny, striped, soft-edged, lying oval",
+      "a": "filling and edge",
+      "no": {
+       "edge and shape": "names-what-changes",
+       "edge only": "misses-what-stays"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "1  small, pale, soft-edged, lying fish\n2  large, pale, soft-edged, lying fish\n3  small, striped, soft-edged, lying fish\n4  tiny, pale, soft-edged, lying fish",
+      "a": "edge, shape and direction",
+      "no": {
+       "edge and shape": "misses-what-stays",
+       "filling, shape and direction": "names-what-changes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stays-changes-or-both",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "b": "something stays and something changes",
+     "s": "everything stays",
+     "c": "nothing is shared"
+    },
+    "items": [
+     {
+      "t": "Thirty lanterns, all paper and all round, each painted with another animal",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Kuba cloth: angular lines all over, while the figure changes from patch to patch",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "A set of picture cards with one border and a different scene on each",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Quilts from one town: strips of old clothes, never the same order twice",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "A street in Portugal: every house has tiles, each house another design",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Eight portraits by one hand: same chair, same light, other faces",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "A row of clay jars, one form, glazes from white to black",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Ten prints of the same mountain, seen in ten kinds of weather",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Dance troupe: one costume in seven colors",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "An alphabet cut from one grid of squares: 26 different letters",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "A wall of hands, each printed in the same red earth, no two of one size",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Stamps of one country: one format, always another bird",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "Doors in one lane: all blue, some narrow, some wide, some arched",
+      "g": "b",
+      "e": {
+       "s": "sees-only-the-sameness",
+       "c": "sees-only-the-change"
+      }
+     },
+     {
+      "t": "A sheet of forty equal stamps, not yet torn apart",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "Bathroom wall: one white tile, laid the same way 600 times",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "A crate of new bottles, just out of one mold, all empty and clear",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "A roll of tape with one printed star, over and over",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "Twelve chairs of one model in one row, all in one color",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "A page filled with one letter in one size",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "Fence of machine-made boards: equal height, width, color and gap",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "A box of new white chalks",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "Paper napkins with the same printed leaf, stacked edge on edge",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "Screen test: the same gray square in every place",
+      "g": "s",
+      "e": {
+       "b": "sees-a-change-that-is-not-told",
+       "c": "sees-a-change-that-is-not-told"
+      }
+     },
+     {
+      "t": "A drawer: a fork, a stamp, a feather and a red wire",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Lost things on a table: glove, tooth of a comb, green marble, train ticket",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "A page from five magazines, cut and glued: other letters, colors and papers each time",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Random shapes from a computer: other size, color, edge and angle for each one",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "On the beach: a rope, a shoe, a plank with nails, a bright toy",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "A menu where every line has another typeface, size, color and slant",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Four sketches by four people who had no common task, size, tool or theme",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Moving day on the sidewalk: lamp, sled, birdcage, frying pan",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "A shelf where jar, skate, trumpet and brick stand next to each other",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Scraps on the floor: silk, tin, bark, a torn map",
+      "g": "c",
+      "e": {
+       "b": "finds-a-link-that-is-not-there",
+       "s": "finds-a-link-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "theme-with-five-variations",
+   "can": "theme",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a leaf with three points",
+      "k": "the three points and the stem",
+      "w": "size, filling, direction, edge"
+     },
+     {
+      "t": "a house with a pointed roof and one door",
+      "k": "the roof and the one door",
+      "w": "width, windows, tilt, pattern"
+     },
+     {
+      "t": "a fish with a fin like a triangle",
+      "k": "the triangle fin",
+      "w": "length, mouth, scales, direction"
+     },
+     {
+      "t": "a cup with one handle",
+      "k": "the one handle",
+      "w": "height, foot, pattern, tilt"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your theme: {t}. This must stay in each: {k}.",
+   "ask": "draw the theme in the middle | around it five variations; for each one change something: {w} | write beside each what you changed | variation six: change as much as you dare, but {k} must stay | show the six to somebody without the theme: can they say what is common to all? alone: cover the theme and write it from the six | would the set be better with more change or with less? for what use: a child’s room, a warning, a cloth? | without sight: do it with a clapped rhythm of four beats: keep one beat, change the others",
+   "watch": [
+    {
+     "see": "all variations differ in the same thing",
+     "means": "then it is one idea five times",
+     "next": "choose another property for the next one"
+    },
+    {
+     "see": "they name something common that you did not plan",
+     "means": "your hand has a manner of its own: it ties too",
+     "next": "write it down as a second thing that stays"
+    },
+    {
+     "see": "they find nothing in common",
+     "means": "the thing that stays is too small",
+     "next": "make it larger, or change less around it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-the-theme-get-lost",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a face: two dots and a curved line in a circle",
+      "a": "the circle becomes a square, then the dots move, then the curve turns over"
+     },
+     {
+      "t": "the letter A",
+      "a": "the bar goes, then the top opens, then the legs bend"
+     },
+     {
+      "t": "a bicycle",
+      "a": "the wheels become squares, then the frame goes, then only the handlebar is left"
+     },
+     {
+      "t": "a tree with a round crown",
+      "a": "the crown becomes a square, then the trunk goes, then one leaf is left"
+     }
+    ]
+   },
+   "materials": "a strip of paper with eight boxes, pencil",
+   "setup": "your theme: {t}",
+   "ask": "box one: the theme | from box to box change one thing and leave the rest, for example: {a} | where is it no longer the theme? draw a line there | show somebody the strip from the end to the beginning: where do they first recognize it? alone: ask yourself tomorrow, from the end | compare the two lines | what carried the theme the longest: outline, number of parts, or place of the parts? | complete the sentence: a variation keeps ...; without it, it is something new",
+   "watch": [
+    {
+     "see": "the two lines are far apart",
+     "means": "whoever knows the theme sees it longer",
+     "next": "ask a third person who has not seen the start"
+    },
+    {
+     "see": "two things change in one box",
+     "means": "then you cannot say which one mattered",
+     "next": "split it into two boxes"
+    },
+    {
+     "see": "you look for the exact place of the line",
+     "means": "there is no measured one",
+     "next": "write “between box 4 and 6 for us”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the four ties": "unity-harmony-and-consistency",
+  "a rule for a set and its strays": "repetition-and-visual-unity",
+  "what brings variety": "unity-and-variety (younger)",
+  "the best mix": "taste; card only",
+  "merge": "near twin of repetition-and-visual-unity"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://en.wikipedia.org/wiki/Kuba_textiles"
+ ],
+ "lines": {
+  "stays.i1": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i1.why": "All four are frayed. The size changes: number 1 is small, number 2 is large. The filling changes: number 1 is pale, number 2 is dark. The direction changes: number 1 is upright, number 2 is lying. The shape changes: number 1 is an oval, number 2 is a triangle.",
+  "stays.i2": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i2.why": "All four are pale, of the shape “leaf”. The edge changes: number 1 is soft-edged, number 3 is sharp-edged. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i3": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i3.why": "All four are large, lying. The shape changes: number 1 is a fish, number 2 is an oval.",
+  "stays.i4": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i4.why": "All four are small, frayed, of the shape “leaf”. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i5": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i5.why": "All four are of the shape “fish”. The size changes: number 1 is small, number 4 is large. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is upright, number 2 is lying.",
+  "stays.i6": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i6.why": "All four are pale, of the shape “triangle”. The edge changes: number 1 is frayed, number 3 is sharp-edged.",
+  "stays.i7": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i7.why": "All four are frayed, lying. The filling changes: number 1 is striped, number 2 is pale. The shape changes: number 1 is a leaf, number 2 is a triangle.",
+  "stays.i8": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i8.why": "All four are striped, soft-edged, of the shape “fish”. The direction changes: number 1 is an exception.",
+  "stays.i9": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i9.why": "All four are of the shape “triangle”. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is sharp-edged, number 4 is soft-edged. The direction changes: number 1 is slanted, number 4 is lying.",
+  "stays.i10": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i10.why": "All four are tiny, of the shape “oval”. The direction changes: number 1 is lying, number 2 is slanted.",
+  "stays.i11": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i11.why": "All four are striped, of the shape “oval”. The size changes: number 1 is tiny, number 2 is small. The direction changes: number 1 is slanted, number 2 is lying.",
+  "stays.i12": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i12.why": "All four are tiny, pale, slanted. The edge changes: number 1 is sharp-edged, number 2 is frayed.",
+  "stays.i13": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i13.why": "All four are small. The filling changes: number 1 is dark, number 2 is pale. The direction changes: number 1 is lying, number 2 is upright.",
+  "stays.i14": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i14.why": "All four are frayed, slanted. The size changes: number 1 is small, number 3 is large. The shape changes: number 1 is a leaf, number 2 is a triangle.",
+  "stays.i15": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i15.why": "All four are dark, lying. The shape changes: number 1 is an oval, number 3 is a leaf.",
+  "stays.i16": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i16.why": "All four are small, sharp-edged, lying. The filling changes: number 4 is an exception.",
+  "stays.i17": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i17.why": "All four are lying. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is frayed, number 2 is soft-edged. The shape changes: number 1 is a fish, number 2 is an oval.",
+  "stays.i18": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i18.why": "All four are small, of the shape “triangle”. The edge changes: number 1 is soft-edged, number 2 is sharp-edged.",
+  "stays.i19": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i19.why": "All four are large, of the shape “leaf”. The direction changes: number 4 is an exception.",
+  "stays.i20": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i20.why": "All four are dark, sharp-edged, of the shape “oval”. The size changes: number 1 is small, number 2 is large. The direction changes: number 1 is slanted, number 4 is lying.",
+  "stays.i21": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i21.why": "All four are striped. The size changes: number 1 is large, number 3 is small. The edge changes: number 1 is frayed, number 2 is sharp-edged. The shape changes: number 1 is a triangle, number 2 is an oval.",
+  "stays.i22": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i22.why": "All four are small, upright. The edge changes: number 1 is sharp-edged, number 2 is frayed.",
+  "stays.i23": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i23.why": "All four are dark, sharp-edged. The direction changes: number 1 is slanted, number 3 is lying. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i24": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i24.why": "All four are pale, sharp-edged, upright. The size changes: number 4 is an exception.",
+  "stays.i25": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i25.why": "All four are upright. The filling changes: number 1 is pale, number 2 is striped. The edge changes: number 1 is frayed, number 2 is sharp-edged. The shape changes: number 1 is a triangle, number 2 is an oval.",
+  "stays.i26": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i26.why": "All four are tiny, of the shape “fish”. The filling changes: number 1 is striped, number 3 is dark. The edge changes: number 1 is soft-edged, number 2 is sharp-edged.",
+  "stays.i27": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i27.why": "All four are pale, of the shape “fish”. The size changes: number 1 is large, number 2 is tiny.",
+  "stays.i28": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i28.why": "All four are tiny, sharp-edged, slanted. The filling changes: number 1 is pale, number 3 is striped. The shape changes: number 1 is an oval, number 2 is a leaf.",
+  "stays.i29": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i29.why": "All four are pale. The size changes: number 1 is tiny, number 2 is small. The edge changes: number 1 is frayed, number 3 is sharp-edged.",
+  "stays.i30": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i30.why": "All four are striped, slanted. The shape changes: number 1 is an exception.",
+  "stays.i31": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i31.why": "All four are pale, of the shape “oval”. The size changes: number 1 is small, number 2 is large. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is slanted, number 2 is lying.",
+  "stays.i32": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i32.why": "All four are tiny, dark, of the shape “leaf”. The edge changes: number 2 is an exception.",
+  "stays.i33": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i33.why": "All four are striped. The size changes: number 1 is small, number 2 is tiny. The edge changes: number 1 is soft-edged, number 2 is sharp-edged. The direction changes: number 1 is upright, number 2 is slanted.",
+  "stays.i34": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i34.why": "All four are small, pale. The edge changes: number 1 is soft-edged, number 2 is frayed. The direction changes: number 1 is lying, number 3 is slanted.",
+  "stays.i35": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i35.why": "All four are large, sharp-edged. The direction changes: number 1 is upright, number 2 is slanted. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i36": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i36.why": "All four are dark, soft-edged, upright. The shape changes: number 1 is a fish, number 2 is a triangle.",
+  "stays.i37": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i37.why": "All four are small. The filling changes: number 1 is pale, number 3 is dark. The edge changes: number 1 is sharp-edged, number 2 is frayed. The direction changes: number 1 is lying, number 2 is slanted.",
+  "stays.i38": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i38.why": "All four are small, slanted. The edge changes: number 1 is frayed, number 2 is soft-edged. The shape changes: number 1 is a triangle, number 3 is an oval.",
+  "stays.i39": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i39.why": "All four are striped, soft-edged. The shape changes: number 1 is a leaf, number 2 is a fish.",
+  "stays.i40": "Four pieces of one set: size, filling, edge, direction, shape. What stays the same in all four?",
+  "stays.i40.why": "All four are soft-edged, of the shape “fish”, lying. The filling changes: number 3 is an exception.",
+  "kind": "Go by the description. Does something stay, does something change?",
+  "kind.b": "You can say what all pieces share, and also in what they differ.",
+  "kind.s": "All pieces are equal; the description names no difference.",
+  "kind.c": "The description names no quality that the pieces have in common.",
+  "kind.w11": "The red earth and the hand shape stay; the size changes.",
+  "kind.w26": "Being glued on one page is a place, not a shared look."
+ }
+}

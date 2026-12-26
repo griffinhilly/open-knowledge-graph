@@ -1,0 +1,777 @@
+{
+ "topic": "cultural-identity-and-belonging",
+ "learner": "self",
+ "understand": {
+  "what": "cultural identity: the part of how you see yourself that comes from groups with a way of life: language, faith, place, customs, food, songs",
+  "many": "nearly everybody belongs to several; they need not fit like puzzle pieces",
+  "one": "one person never stands for all; nobody has to explain a whole people",
+  "choice": "you decide what you show, and to whom; showing little in some places is no betrayal, and sometimes it is safer",
+  "unknown": "some people do not know where their family comes from, or have more than one family; what they live now counts as well",
+  "study": "83 studies pooled: people who feel at home in two cultures tended to be doing better; that is a link, and researchers argue about what causes what",
+  "belong": "a group can make belonging easier or harder; if somebody is shut out, that is not their failure",
+  "unfair": "mocking somebody for language, faith or skin is wrong and can be reported"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "finds which part of a way of life a sentence is about"
+  },
+  "speak": {
+   "claim": "recognize",
+   "does": "tells a sentence about one person from one about a whole group, and an open question from both"
+  },
+  "shift": {
+   "claim": "explain",
+   "does": "explains why somebody shows different sides in different places, and who chose it"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "changes a plan so that more people can belong without giving something up"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-sources": {
+   "looks": "mixes up where a part of an identity comes from",
+   "suggests": "the parts often touch",
+   "next": "ask: is it about words, about a place, about something people do together, or about faith?"
+  },
+  "makes-one-stand-for-all": {
+   "looks": "does not notice that one person has become a whole group",
+   "suggests": "the word “all” is often missing",
+   "next": "ask: about how many people does the sentence speak?"
+  },
+  "takes-a-guess-for-a-question": {
+   "looks": "takes a question that already knows the answer for an open one",
+   "suggests": "it does end with a question mark",
+   "next": "ask: could the answer be a surprise?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "source",
+    "groups": {
+     "l": "language",
+     "c": "a custom",
+     "p": "a place",
+     "f": "faith or view of life"
+    },
+    "items": [
+     {
+      "t": "With my mother I speak Tamil, with my brother a mix.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I dream in Spanish and count in English.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "My first conversations were in sign.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "My grandfather says a word for snow that I cannot translate.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I read from right to left as well.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "When I say “r”, people hear that I learned another tongue first.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I am learning Navajo now, because my aunt still speaks it.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "My language has two words for “you”, and I mix them up.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I have two names for the same bread.",
+      "g": "l",
+      "e": {
+       "c": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "At weddings in my family all dance in one long line.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "We take off our shoes at the door.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "On birthdays we eat long noodles.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "Every fall we make tomato sauce for the whole year.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "My uncles greet each other with a kiss on each cheek.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "On the last day of school we all go out for dumplings.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "Whoever is youngest pours the tea.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "On the first day of spring we clean the whole house.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "We always sing before we open the presents.",
+      "g": "c",
+      "e": {
+       "l": "mixes-sources",
+       "p": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I am from the coast, and I miss the wind.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I was born in one city and grew up in four.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "Our street feels like a village.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I count myself as part of the desert, not of the town.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I have never seen the island that my family comes from.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "On the reservation everybody knows my cousins.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "I am a child of the mountains.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "We live above the shop, and the whole block is home.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "My foster family lives by the river; by now I am from here.",
+      "g": "p",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "f": "mixes-sources"
+      }
+     },
+     {
+      "t": "On Friday evenings we light candles and rest, as our faith asks.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "I fast in Ramadan, since I decided to last year.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "We are not religious. We think about right and wrong without a god.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "My baptism means a lot to me.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "I wear the turban because it belongs to my faith.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "I pray, but not in a building.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "My parents believe in different things, and I am still looking.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "For us the river is holy.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     },
+     {
+      "t": "Before big decisions I sit in the temple for a while.",
+      "g": "f",
+      "e": {
+       "l": "mixes-sources",
+       "c": "mixes-sources",
+       "p": "mixes-sources"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-all-or-asking",
+   "can": "speak",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "speak",
+    "groups": {
+     "o": "tells about one person",
+     "a": "speaks for a whole group",
+     "q": "asks without knowing already"
+    },
+    "items": [
+     {
+      "t": "“Minh plays the violin.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“My cousin does not eat pork.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Aylin wears a headscarf. Her sister does not.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Diego told me that he hates soccer.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Our neighbor came from Ghana ten years ago.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Rosa speaks three languages and is learning a fourth.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“My grandmother does not like the word ‘immigrant’.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Sanjay was born here, in the hospital round the corner.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Mr. Cohen is not at work today, because of a holiday.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Keisha explained to me how she cares for her hair.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“Pilar opens her presents in January.”",
+      "g": "o",
+      "e": {
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "“You are good at math? Of course, with those parents!”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“People from there are always late.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“Say something in African!”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Girls from such families are not allowed anything.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“You do not look like somebody from here.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“They all have rhythm in their blood.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“What do your people think about the war?”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“For somebody from the country you are very clever.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“Those who believe do not think for themselves.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“Those who do not believe have no morals.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      }
+     },
+     {
+      "t": "“You cannot be from here, with that name.”",
+      "g": "a",
+      "e": {
+       "o": "makes-one-stand-for-all",
+       "q": "takes-a-guess-for-a-question"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“How do you say your name? I want to get it right.”",
+      "g": "q"
+     },
+     {
+      "t": "“Is there anything that you do not eat?”",
+      "g": "q"
+     },
+     {
+      "t": "“Would you like to tell me about the holiday? You need not.”",
+      "g": "q"
+     },
+     {
+      "t": "“What was it like for you to move here?”",
+      "g": "q"
+     },
+     {
+      "t": "“May I ask what the bracelet means to you?”",
+      "g": "q"
+     },
+     {
+      "t": "“Which language do you two speak at home?”",
+      "g": "q"
+     },
+     {
+      "t": "“What do you call this dish in your family?”",
+      "g": "q"
+     },
+     {
+      "t": "“Do you want to say a few words about it, or shall I?”",
+      "g": "q"
+     },
+     {
+      "t": "“Is Saturday all right for you, or is it a holiday?”",
+      "g": "q"
+     },
+     {
+      "t": "“Which name should I put on the poster?”",
+      "g": "q"
+     },
+     {
+      "t": "“How does your family do it?”",
+      "g": "q"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-doors",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Ji-woo speaks Korean with her grandmother, English at school, and with her cousin both in one sentence.",
+      "c": "mostly her own choice: each fits the people there"
+     },
+     {
+      "w": "Tobias puts away his cap before he gets on the bus, because some people there shout at him.",
+      "c": "not free: others make it unsafe; he is not to blame for hiding it, and the shouting can be reported"
+     },
+     {
+      "w": "Amina’s name is said wrongly every day. By now she says: “Call me Amy.”",
+      "c": "unclear: some like a second name, some give up; one could ask her, and learn the right name"
+     },
+     {
+      "w": "Luca has been with his foster family for a year. He cooks his old family’s soup there, and he says “home” to both.",
+      "c": "he need not choose; two homes can both be true"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {w}",
+   "ask": "draw three doors: home, school, street or bus | write behind each door what this person shows there | mark each: chosen freely, a habit, or forced by others | one reading: {c} | what could the people behind the door change, so that the person has more choice? | last: “Whoever hides something is not real.” Find or invent a case that breaks this sentence",
+   "watch": [
+    {
+     "see": "you say who would have to change something",
+     "means": "you do not leave the work to the one who is shut out",
+     "next": "write one thing that a class could do on Monday"
+    },
+    {
+     "see": "you say: “They should simply be themselves”",
+     "means": "that is meant kindly; in some places it costs a lot",
+     "next": "ask what it would cost here, and who pays"
+    },
+    {
+     "see": "you thought of your own doors",
+     "means": "most people have several",
+     "next": "that is private; you need not show anybody"
+    },
+    {
+     "see": "there is a part of you that nobody may know about",
+     "means": "you decide whom you tell, and when",
+     "next": "somebody threatens to tell it: that is wrong; go to a grown-up you trust or a school counselor"
+    },
+    {
+     "see": "somebody attacks or threatens you because of your language, faith, skin or whom you love",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people; nobody tells about their own family, faith or papers"
+  },
+  {
+   "id": "what-makes-a-place-open",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a class breakfast with ham rolls, in the week in which some are fasting",
+      "i": "ask beforehand what people eat; another week; or a meeting without food"
+     },
+     {
+      "p": "a poster: “Bring a dish from your country!”",
+      "i": "some were born here, some do not know, some cannot cook; better: “Bring something that you like, or just yourself”"
+     },
+     {
+      "p": "a family tree as homework for everybody",
+      "i": "some live with foster or adoptive families or have lost somebody; let them choose: a tree of people who matter, or an invented family"
+     },
+     {
+      "p": "team photo: “All without headgear, please, so that it looks the same”",
+      "i": "let each wear what belongs to them; the same shirt is enough"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented plan: {p}",
+   "ask": "who could take part only by giving something up? | nobody meant harm: write what the planners had probably thought | change the plan with one sentence | one way: {i} | does your new plan put somebody on the spot? | which question would you ask, and to whom, before you plan? | last: argue the other side: when may a group ask everybody to do the same?",
+   "watch": [
+    {
+     "see": "your change helps some and costs the others nothing",
+     "means": "many good changes are like that",
+     "next": "look for one that does cost something, and weigh it"
+    },
+    {
+     "see": "you leave the feast out altogether",
+     "means": "then nobody is shut out, and something is lost for all",
+     "next": "find a way that keeps the feast"
+    },
+    {
+     "see": "you ask the one person whom it concerns, in front of all",
+     "means": "kindly meant, but now everybody is looking",
+     "next": "ask all of them, on paper"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "interviewing a relative": "left out: not everybody has somebody to ask",
+  "stereotypes in detail": "understanding-stereotypes-and-bias follows"
+ },
+ "sources": [
+  "https://vufind.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-a398t-251acec83850df4502b745f10d48daeda869ac92d7adff78ae760f9899532633 (summary only: Nguyen and Benet-Martinez, 83 studies, 23,197 people)",
+  "https://www.psychologicalscience.org/journals/psychological-science/09567976211006432/ (summary only: critique)",
+  "customs, languages in Africa: from memory",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/"
+ ],
+ "lines": {
+  "source": "an invented person tells about themselves. what is it mostly about?",
+  "source.l": "it is about words, sounds or writing",
+  "source.c": "it is about something that people do together in a certain way",
+  "source.p": "it is about where somebody lives or comes from",
+  "source.f": "it is about what somebody believes, or how they do without a belief",
+  "speak": "somebody says this. what does the sentence do?",
+  "speak.o": "it stays with one person and what is known about them",
+  "speak.a": "one feature is put on everybody, or one person has to stand for all; that is how a stereotype works, also when it sounds friendly",
+  "speak.q": "the answer is open, and the other one may also say no",
+  "speak.w1": "one feature is put on everybody, or one person has to stand for all; that is how a stereotype works, also when it sounds friendly | a compliment that hides the person’s own work",
+  "speak.w2": "one feature is put on everybody, or one person has to stand for all; that is how a stereotype works, also when it sounds friendly | there are far more than a thousand languages in Africa",
+  "speak.w3": "one feature is put on everybody, or one person has to stand for all; that is how a stereotype works, also when it sounds friendly | one person cannot answer for millions",
+  "speak.w4": "one feature is put on everybody, or one person has to stand for all; that is how a stereotype works, also when it sounds friendly | the sentence decides from a name where somebody belongs"
+ }
+}

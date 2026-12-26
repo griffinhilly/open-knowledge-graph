@@ -1,0 +1,116 @@
+{
+ "title": "Duties and where they come from",
+ "intro": "You are learning what a duty is: something you are bound to do, whether you feel like it or not.",
+ "errors": {
+  "wrong-ground": {
+   "means": "You may see that something is owed, and miss why it is owed.",
+   "next": "Ask what happened before: a promise, a wrong, a kindness, or nothing special?"
+  },
+  "leeway-overlooked": {
+   "means": "A duty with room to choose can look like no duty, and every duty can look strict.",
+   "next": "Ask: may you choose the day, the person or the amount?"
+  },
+  "gift-for-duty": {
+   "means": "A duty and a gift can both be good deeds, so they can look alike.",
+   "next": "Ask: could the person be blamed for never doing it?"
+  }
+ },
+ "tasks": {
+  "where-does-the-duty-come-from": {
+   "title": "Where from?",
+   "about": "This checks whether you can find where a duty comes from."
+  },
+  "strict-leeway-or-gift": {
+   "title": "Strict, open or gift?",
+   "about": "This checks whether you can tell a strict duty, a duty with leeway and a gift apart."
+  },
+  "when-two-duties-collide": {
+   "title": "When duties collide",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two duties, one hour:\n{c}",
+   "say": "Name both duties and where each comes from.\nMake the best case for each, in two sentences.\nDecide this case, and say which fact decided it.\nIs anything still owed for the duty that gave way? What, and to whom?\nSome thoughts:\n{x}\nThen change one fact so that you would decide the other way.",
+   "watch": [
+    {
+     "see": "If one of the two is suddenly no duty at all:",
+     "means": "Then the case would not have been hard.",
+     "next": "Write what the person on that side could rightly complain about."
+    },
+    {
+     "see": "If you found a way to do both, in part:",
+     "means": "That is often the best way.",
+     "next": "Say what each side still has to put up with."
+    },
+    {
+     "see": "If you decided and see no need to say anything to anybody:",
+     "means": "A duty that gives way can still leave something owed.",
+     "next": "Write one honest sentence to the person who had to wait."
+    },
+    {
+     "see": "If somebody else decides the other way:",
+     "means": "Thinkers disagree about such cases too.",
+     "next": "Find the fact that weighs more for that person."
+    }
+   ],
+   "values": {
+    "Ada promised to be at the rehearsal at five. On the way she meets a man who has lost his way and speaks no English.": "Ada promised to be at the rehearsal at five. On the way she meets a man who has lost his way and speaks no English.",
+    "Ben knows from a friend, in confidence, that the friend scratched the teacher's car. The teacher asks him.": "Ben knows from a friend, in confidence, that the friend scratched the teacher’s car. The teacher asks him.",
+    "Carla owes her aunt a visit for all her help. On the same day she had promised a neighbor to look after his dog.": "Carla owes her aunt a visit for all her help. On the same day she had promised a neighbor to look after his dog.",
+    "Dmitri broke a cup at the feast and wants to stay to find out how to replace it. His ride home, which he had agreed to, leaves now.": "Dmitri broke a cup at the feast and wants to stay to find out how to replace it. His ride home, which he had agreed to, leaves now.",
+    "a promise and help; five minutes of help hardly hurt the rehearsal; a word of excuse is owed; if the solo began at five, it might be different": "A promise and help. Five minutes of help hardly hurt the rehearsal. A word of excuse is owed. If her solo began at five, it might be different.",
+    "a confidence and honesty; he can say that he will not answer; he can press his friend to speak; if somebody else is blamed, more is at stake": "A confidence and honesty. He can say that he will not answer. He can press his friend to speak. If somebody else is blamed, more is at stake.",
+    "thanks and a promise; the visit can move, the dog cannot; a call to the aunt is owed": "Thanks and a promise. The visit can move, and the dog cannot. A call to the aunt is owed.",
+    "a repair and an agreement; a note with his number keeps both alive": "A repair and an agreement. A note with his number keeps both alive."
+   }
+  },
+  "say-it-to-the-person": {
+   "title": "Put people back",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A duty as a note on the wall:\n“{n}”",
+   "say": "The note has no people in it. Put them back.\nWho owes it? To whom? Because of what? Who could let you off?\nWrite it as one sentence that you could say to that person. One version:\n{x}\nIs there a duty with nobody to say it to? Then who, if anyone, is wronged when it is broken?",
+   "watch": [
+    {
+     "see": "If your sentence says “one should”:",
+     "means": "Then nobody is speaking yet.",
+     "next": "Begin with a name and “I owe you”."
+    },
+    {
+     "see": "If nobody could let you off:",
+     "means": "Some duties are like that.",
+     "next": "Say why: is the person far away, not yet born, or is nobody the owner?"
+    },
+    {
+     "see": "If your sentence sounds stiff:",
+     "means": "It is meant for a real person.",
+     "next": "Say it aloud and cross out what you would never say."
+    },
+    {
+     "see": "If it is owed to several people:",
+     "means": "That is common with shared things.",
+     "next": "Choose one person and write the sentence for them."
+    }
+   ],
+   "values": {
+    "Return borrowed things.": "Return borrowed things.",
+    "Keep the stairs clean.": "Keep the stairs clean.",
+    "Tell the truth about mistakes.": "Tell the truth about mistakes.",
+    "Leave the forest as you found it.": "Leave the forest as you found it.",
+    "“Mr. Lee, I have your drill. You lent it to me until Sunday, and I will bring it back unless you tell me to keep it.”": "“Mr. Lee, I have your drill. You lent it to me until Sunday, and I will bring it back unless you tell me to keep it.”",
+    "“Neighbors, it is my week. You all did yours, so I sweep today.”": "“Neighbors, it is my week. You all did yours, so I sweep today.”",
+    "“Coach, I gave you the wrong time. You planned the bus by it, so you must know.”": "“Coach, I gave you the wrong time. You planned the bus by it, so you must know.”",
+    "“You who come after us: we take our trash along, because it is your forest too.” Hard: who can let us off? Some say nobody, some say that it is owed to the living things or to God": "“You who come after us: we take our trash along, because it is your forest too.” This one is hard. Who can let us off? Some say nobody. Some say it is owed to living things or to God."
+   }
+  }
+ },
+ "lines": {
+  "source": "Where does this duty come from? Tap one. Then tap the check mark.",
+  "source.p": "Somebody promised or agreed, and others count on it.",
+  "source.r": "Somebody has done harm and owes a repair.",
+  "source.t": "Somebody did this person good before.",
+  "source.h": "Nothing went before, somebody is in need, and help is possible.",
+  "source.n": "Something must be left undone, because it would hurt somebody.",
+  "room": "As the sentence tells it, how much room is there? Tap one. Then tap the check mark.",
+  "room.s": "Whoever leaves it out this time already wrongs somebody.",
+  "room.l": "Nobody can demand this very act today, yet never doing any would be wrong.",
+  "room.g": "Nobody could complain if it had not been done."
+ }
+}

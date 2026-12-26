@@ -1,0 +1,213 @@
+{
+ "title": "The pigeonhole principle",
+ "intro": "You are learning why more things than boxes means that some box holds two, and how to use that.",
+ "errors": {
+  "stops-at-the-boxes": {
+   "means": "With as many things as boxes, each box could get just one.",
+   "next": "Ask whether they could all still be different."
+  },
+  "hopes-for-luck": {
+   "means": "“Certain” has to hold with bad luck too.",
+   "next": "Find the unluckiest way."
+  },
+  "takes-the-most-of-one-kind": {
+   "means": "The kinds are the boxes, not the single pieces.",
+   "next": "Count how many different kinds there are."
+  },
+  "takes-too-many": {
+   "means": "That number works, but a smaller one works too.",
+   "next": "Test whether one fewer still works."
+  },
+  "names-the-box": {
+   "means": "The principle does not tell which box it is.",
+   "next": "Ask whether the full box could be another one."
+  },
+  "takes-likely-for-certain": {
+   "means": "What happens often does not have to happen.",
+   "next": "Try to arrange it so that it does not happen."
+  },
+  "misses-that-it-must": {
+   "means": "This one cannot be avoided, however the things fall.",
+   "next": "Put the things in and try to avoid it."
+  },
+  "thinks-they-spread-evenly": {
+   "means": "Things can fall into boxes in any way.",
+   "next": "Ask whether they could all be in one box."
+  },
+  "forgets-which-kind-is-asked": {
+   "means": "The question names one color, so any color will not do.",
+   "next": "Think which socks can come first if you are unlucky."
+  },
+  "takes-one-too-few": {
+   "means": "That gives only one of the wanted kind for certain, and two are asked.",
+   "next": "Count on by one."
+  },
+  "takes-the-smaller-kind": {
+   "means": "With bad luck the larger kind comes first.",
+   "next": "Find the longest run of one color."
+  },
+  "stops-at-two-of-a-kind": {
+   "means": "That count is for two of any one kind, or for a smaller group.",
+   "next": "Say what is asked. Then think which things can come first if you are unlucky."
+  },
+  "miscounts-the-boxes": {
+   "means": "The number of boxes is not right.",
+   "next": "List the first box and the last, and count again."
+  },
+  "rounds-down": {
+   "means": "The rest has to sit somewhere too.",
+   "next": "Ask what happens to the ones left over."
+  },
+  "swaps-things-and-boxes": {
+   "means": "The boxes are what you sort the things by.",
+   "next": "Say what is put into what."
+  },
+  "shows-a-case-that-fits": {
+   "means": "A case where the claim is true does not break it.",
+   "next": "Look for a case where it is false."
+  },
+  "changes-the-question": {
+   "means": "The claim must be tested with its own numbers.",
+   "next": "Keep the numbers that the claim names."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-one-example-for-all": {
+   "means": "One example cannot settle a claim about every case.",
+   "next": "Try a case that looks quite different."
+  }
+ },
+ "tasks": {
+  "must-or-may": {
+   "title": "Must or may?",
+   "about": "This checks that you can tell what must happen from what only can."
+  },
+  "how-many-to-be-certain": {
+   "title": "How many to be certain?",
+   "about": "This checks that you can find the smallest number that makes it certain."
+  },
+  "try-to-avoid-it": {
+   "title": "Try to avoid it",
+   "materials": "{m}, a pencil and paper",
+   "setup": "Take {n} small things and draw {b} circles, or set out {b} cups.",
+   "say": "1. Put all {n} things in so that no cup or circle holds more than {k}. Can you?\n2. Write how far you got before breaking the rule: {f}.\n3. What is the unluckiest way to fill them? How many things does it use?\n4. What is certain with {n} things, and what is not? Which cup? Are all used?\n5. With {n} things, some cup or circle is certain to hold more than {k}.\nHow many things make it certain that one holds even one more than that? Check: {q}.\n6. Find a case from your day and say what is what.",
+   "watch": [
+    {
+     "see": "If you think there may be a clever way:",
+     "means": "It is good to doubt.",
+     "next": "Count how many fit at most, without putting any in."
+    },
+    {
+     "see": "If you say that each cup has at least one:",
+     "means": "The principle does not say that.",
+     "next": "Put all of them into one cup and see if the rule still holds."
+    },
+    {
+     "see": "If your case from the day is only likely:",
+     "means": "Certain needs more things than boxes.",
+     "next": "Count the boxes."
+    }
+   ],
+   "safety": "Small things: keep them away from very young children."
+  }
+ },
+ "lines": {
+  "hole.i1": "How many must you take to be certain of two of one color? Tap one. Then tap the check mark.",
+  "hole.i1.why": "The first two can differ, but the third matches one of them.",
+  "hole.i2": "How many must you take to be certain of two of one color? Tap one. Then tap the check mark.",
+  "hole.i2.why": "Four socks can all differ, so the fifth must match.",
+  "hole.i3": "How many must you take to be certain of two black ones? Tap one. Then tap the check mark.",
+  "hole.i3.why": "With bad luck all 10 white ones come first.",
+  "hole.i4": "How many must you take to be certain of one of each color? Tap one. Then tap the check mark.",
+  "hole.i4.why": "With bad luck all 8 blue ones come first.",
+  "hole.i5": "How many must you take to be certain of three of one color? Tap one. Then tap the check mark.",
+  "hole.i5.why": "Two of each color make 6, and the next one makes three.",
+  "hole.i6": "How many must you take to be certain of four of one color? Tap one. Then tap the check mark.",
+  "hole.i6.why": "Three of each color make 15, so take one more.",
+  "hole.i7": "How many people make it certain that two share a month? Tap one. Then tap the check mark.",
+  "hole.i7.why": "Twelve could have a month each.",
+  "hole.i8": "How many people make it certain that four share a month? Tap one. Then tap the check mark.",
+  "hole.i8.why": "Three in each month make 36, so take one more.",
+  "hole.i9": "How many numbers make it certain that two end in the same digit? Tap one. Then tap the check mark.",
+  "hole.i9.why": "The digits 0 to 9 make ten boxes.",
+  "hole.i10": "How many numbers make it certain that two leave the same remainder? Tap one. Then tap the check mark.",
+  "hole.i10.why": "The remainders 0 to 6 make 7 boxes.",
+  "hole.i11": "How many rolls make it certain that some number comes twice? Tap one. Then tap the check mark.",
+  "hole.i11.why": "Six rolls can all be different.",
+  "hole.i12": "What is certain? Tap one. Then tap the check mark.",
+  "hole.i12.why": "With at most 7 on each shelf there would be only 49.",
+  "hole.i13": "How many children are at least in the fullest bus? Tap one. Then tap the check mark.",
+  "hole.i13.why": "With at most 7 in each there would be only 28.",
+  "hole.i14": "What are the boxes here? Tap one. Then tap the check mark.",
+  "hole.i14.why": "Each person is put into the month of the birthday.",
+  "hole.i15": "What are the boxes in the proof? Tap one. Then tap the check mark.",
+  "hole.i15.why": "Two numbers with the same remainder differ by a multiple of 3.",
+  "hole.i16": "What must happen? Tap one. Then tap the check mark.",
+  "hole.i16.why": "Six numbers for five boxes, so both numbers of one box are picked.",
+  "hole.i17": "How many make it certain? Tap one. Then tap the check mark.",
+  "hole.i17.why": "The list 1, 3, 5, 7 avoids it, so take a fifth number.",
+  "hole.i18": "Must two have the same number of hairs? Tap one. Then tap the check mark.",
+  "hole.i18.why": "Zero counts too, and one more person would make it certain.",
+  "hole.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "hole.i19.why": "Some month has two, and it can differ each time.",
+  "hole.i20": "Which case shows that she is wrong? Tap one. Then tap the check mark.",
+  "hole.i20.why": "With all 10 in one hole, 8 holes stay empty.",
+  "hole.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hole.i21.why": "The three are all different. The fourth sock makes the pair.",
+  "hole.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "hole.i22.why": "Only some day has at least 3. Others can have none.",
+  "hole.i23": "How many must you take to be certain of a left and a right one? Tap one. Then tap the check mark.",
+  "hole.i23.why": "With bad luck the first four are all left ones.",
+  "hole.i24": "How many students make it certain that two have the same pair? Tap one. Then tap the check mark.",
+  "hole.i24.why": "Each pair of letters is one box, so take 676 and one more.",
+  "hole.i25": "What is certain? Tap one. Then tap the check mark.",
+  "hole.i25.why": "There are five points for four small squares.",
+  "hole.i26": "Can one have 0 while another has 5? Tap one. Then tap the check mark.",
+  "hole.i26.why": "Only 5 of the 6 numbers can appear together, so two people share one.",
+  "hole.i27": "How many kinds are there? Tap one. Then tap the check mark.",
+  "hole.i27.why": "One of each kind makes n, so the next one must repeat.",
+  "must": "Must it happen, or can it only happen? Tap one. Then tap the check mark.",
+  "must.r1": "With at most one in each box there would be at most 4 balls.",
+  "must.r2": "There are 12 months for 13 people.",
+  "must.r3": "There are only 7 days of the week.",
+  "must.r4": "Two colors for three socks.",
+  "must.r5": "There are 26 letters.",
+  "must.r6": "With February 29 there are 366 days.",
+  "must.r7": "There are 10 last digits, 0 to 9.",
+  "must.r8": "The remainder can only be 0, 1 or 2.",
+  "must.r9": "With at most 2 in each there would be at most 6.",
+  "must.r10": "With at most 2 in each month there would be at most 24.",
+  "must.r11": "One on each chair makes only 9.",
+  "must.r12": "Even and odd are two boxes for three numbers.",
+  "must.r13": "One in each uses up only 5.",
+  "must.r14": "Four colors for five cards.",
+  "must.r15": "A month has at most 31 days, so there are 31 boxes.",
+  "must.r16": "All 5 balls could lie in one box.",
+  "must.r17": "It could be any of the boxes.",
+  "must.r18": "Each could have a month of their own.",
+  "must.r19": "Some month has two, but nobody says which.",
+  "must.r20": "One can be black and one white.",
+  "must.r21": "It is very likely, but there are 366 days for 60 people.",
+  "must.r22": "The numbers 0, 1, 2 and so on to 9 end in ten different digits.",
+  "must.r23": "Two in each drawer: none has 3.",
+  "must.r24": "Two in each month is possible.",
+  "must.r25": "One for each day is possible.",
+  "must.r26": "All could be born in June.",
+  "must.r27": "Two mailboxes could have 3 letters each.",
+  "must.r28": "There are 26 letters, so all 20 could begin differently.",
+  "must.r29": "All four could pick lemon.",
+  "must.r30": "One of each color is possible.",
+  "hole.i28": "Which case shows that she is wrong? Tap one. Then tap the check mark.",
+  "hole.i28.why": "All 9 beans can sit in one cup. Then no cup has exactly 3.",
+  "hole.i29": "How many can you pick at most? Tap one. Then tap the check mark.",
+  "hole.i29.why": "The boxes are 1 and 11, 2 and 12, up to 10 and 20. Each box gives one number at most.",
+  "hole.i30": "What would follow? Tap one. Then tap the check mark.",
+  "hole.i30.why": "One thing for each box uses up only as many things as there are boxes. So the supposition is false."
+ }
+}

@@ -73,6 +73,11 @@
    "looks": "claims more than the text says",
    "suggests": "may add from memory",
    "next": "point to the words that show it"
+  },
+  "unpaid-family-work": {
+   "looks": "does not count unpaid work in a family business",
+   "suggests": "no pay is named, so you may not count it as a job. Fifteen hours or more a week in a family business count",
+   "next": "ask whose business it is, and for how many hours"
   }
  },
  "tasks": [
@@ -98,7 +103,7 @@
       "g": "e",
       "e": {
        "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "n": "few-hours-do-not-count"
       },
       "w": "e1"
      },
@@ -106,7 +111,7 @@
       "t": "Ken is on vacation from his job as a driver.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
+       "u": "away-means-no-job",
        "n": "away-means-no-job"
       },
       "w": "e2"
@@ -116,7 +121,7 @@
       "g": "e",
       "e": {
        "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "n": "few-hours-do-not-count"
       },
       "w": "e3"
      },
@@ -124,7 +129,7 @@
       "t": "Mr. Hale was ill all week; the garage keeps his job.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
+       "u": "away-means-no-job",
        "n": "away-means-no-job"
       },
       "w": "e4"
@@ -133,7 +138,7 @@
       "t": "Ada is on strike with the others at her plant.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
+       "u": "away-means-no-job",
        "n": "away-means-no-job"
       },
       "w": "e5"
@@ -142,8 +147,8 @@
       "t": "Leo helped 20 hours on his parents' farm without pay.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "u": "unpaid-family-work",
+       "n": "unpaid-family-work"
       },
       "w": "e6"
      },
@@ -151,8 +156,8 @@
       "t": "Zoe has a job and went to an interview for a better one.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "u": "wrong-group",
+       "n": "wrong-group"
       },
       "w": "e7"
      },
@@ -160,8 +165,8 @@
       "t": "Bo repairs bikes for pay in his own garage.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "u": "wrong-group",
+       "n": "wrong-group"
       },
       "w": "e8"
      },
@@ -169,8 +174,8 @@
       "t": "Tess worked until Thursday of the survey week and then lost her job.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
-       "n": "away-means-no-job"
+       "u": "wrong-group",
+       "n": "wrong-group"
       },
       "w": "e9"
      },
@@ -178,7 +183,7 @@
       "t": "Nora is at home with her new baby and has a job to return to.",
       "g": "e",
       "e": {
-       "u": "few-hours-do-not-count",
+       "u": "away-means-no-job",
        "n": "away-means-no-job"
       },
       "w": "e10"

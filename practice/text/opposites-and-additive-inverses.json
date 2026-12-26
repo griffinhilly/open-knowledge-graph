@@ -1,0 +1,161 @@
+{
+ "title": "Opposites",
+ "intro": "You are learning about opposites: two numbers equally far from zero that add up to zero.",
+ "errors": {
+  "takes-the-reciprocal": {
+   "means": "The reciprocal, 1 over the number, belongs to multiplying.",
+   "next": "Check whether the two add up to zero."
+  },
+  "turns-only-once": {
+   "means": "There is a second “opposite” to work through.",
+   "next": "Turn the inner one first, then the outer one."
+  },
+  "thinks-opposite-means-negative": {
+   "means": "An opposite is below zero only when the number is positive.",
+   "next": "Find the opposite of −7."
+  },
+  "thinks-zero-has-no-opposite": {
+   "means": "Zero is its own opposite.",
+   "next": "Ask what you must add to 0 to get 0."
+  },
+  "turns-one-part-only": {
+   "means": "The whole sum must be turned over, both parts.",
+   "next": "Put in numbers and check that both add up to zero."
+  },
+  "takes-the-reverse-action": {
+   "means": "The opposite has to bring you back exactly to the start.",
+   "next": "Do both and see where you are."
+  },
+  "takes-the-whole-distance-for-each": {
+   "means": "Zero lies in the middle, so each number gets half.",
+   "next": "Halve the distance."
+  },
+  "mixes-up-adding-and-multiplying": {
+   "means": "Opposites belong to adding, and reciprocals to multiplying.",
+   "next": "Try it with 5 and −5."
+  },
+  "leaves-out-the-last": {
+   "means": "One number was left out.",
+   "next": "Cross out each pair and see what is left."
+  },
+  "does-not-test-the-claim": {
+   "means": "The answer was not tried out.",
+   "next": "Put the numbers in, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly, or only repeats an earlier mistake.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "turns-the-first-number-too": {
+   "means": "The first number stays as it is. Only the number that is taken away is turned over.",
+   "next": "Copy the first number. Then add the opposite of the second."
+  }
+ },
+ "tasks": {
+  "mirror-and-distance": {
+   "title": "Mirror and distance",
+   "about": "This checks that you can find opposites and distances from zero."
+  },
+  "make-it-vanish": {
+   "title": "Make it vanish",
+   "about": "This checks that you can use an opposite to solve an equation."
+  },
+  "opposites-everywhere": {
+   "title": "Opposites everywhere",
+   "about": "This checks that you can use opposites in sums, stories and worked steps."
+  },
+  "fold-at-zero": {
+   "title": "Fold at zero",
+   "materials": "a strip of thin paper and a pencil",
+   "setup": "Draw a line on the strip, zero in the middle, with equal steps to 10 and −10.\nToday’s number is {n}.",
+   "say": "1. Fold at zero. Which number meets {n}? Check: {o}.\n2. Which number meets zero?\n3. Fold again from {o}. Say where you are, with minus signs.\n4. Write three sums that give zero, one with a fraction.\n5. Mark a point left of zero, call it p, and mark −p. Is −p negative?\n6. Work out {a} by adding the opposite. Check: {b}.\n7. Take {q}. Which number adds to it to give zero, and which multiplies to 1? Check: {z}.",
+   "watch": [
+    {
+     "see": "If you say −p is negative because of the minus:",
+     "means": "The sign says “opposite”, and p itself is negative here.",
+     "next": "Read it aloud as the opposite of p."
+    },
+    {
+     "see": "If the numbers do not meet when you fold:",
+     "means": "The steps differ on the two sides, or the fold misses zero.",
+     "next": "Draw the steps with a ruler."
+    },
+    {
+     "see": "If you give the reciprocal as the opposite:",
+     "means": "Both undo something, one a sum and one a product.",
+     "next": "Add the two numbers, then multiply them."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "opp.i1": "What is the opposite of −12? Tap one. Then tap the check mark.",
+  "opp.i1.why": "The number 12 lies just as far from zero, on the other side.",
+  "opp.i2": "What is the opposite of 3/4? Tap one. Then tap the check mark.",
+  "opp.i2.why": "Adding 3/4 + (−3/4) gives 0, and top and bottom stay put.",
+  "opp.i3": "What is the opposite of 0? Tap one. Then tap the check mark.",
+  "opp.i3.why": "Since 0 + 0 = 0, zero is its own opposite.",
+  "opp.i4": "What is the opposite of the opposite of 9? Tap one. Then tap the check mark.",
+  "opp.i4.why": "You go over zero to −9, and back again to 9.",
+  "opp.i5": "What is −(−(−5))? Tap one. Then tap the check mark.",
+  "opp.i5.why": "Two of the minus signs undo each other. One is left.",
+  "opp.i6": "Which pair are opposites? Tap one. Then tap the check mark.",
+  "opp.i6.why": "They add up to zero.",
+  "opp.i7": "Which pair has the sum 0? Tap one. Then tap the check mark.",
+  "opp.i7.why": "The number 0.5 is another way to write 1/2.",
+  "opp.i8": "Which number shows that she is wrong? Tap one. Then tap the check mark.",
+  "opp.i8.why": "The opposite of −8 is 8, a positive number.",
+  "opp.i9": "What is −x? Tap one. Then tap the check mark.",
+  "opp.i9.why": "The sign in −x means the opposite of x, and the opposite of −6 is 6.",
+  "opp.i10": "What do you know about x? Tap one. Then tap the check mark.",
+  "opp.i10.why": "The opposite lies on the other side of zero.",
+  "opp.i11": "Which numbers are they? Tap one. Then tap the check mark.",
+  "opp.i11.why": "Zero lies in the middle, so each is half of 18 away.",
+  "opp.i12": "Which sum is equal to 7 − 10? Tap one. Then tap the check mark.",
+  "opp.i12.why": "Taking away 10 is the same as adding its opposite.",
+  "opp.i13": "Which sum is equal to 4 − (−6)? Tap one. Then tap the check mark.",
+  "opp.i13.why": "The opposite of −6 is 6.",
+  "opp.i14": "What do you add on both sides, so that x stands alone? Tap one. Then tap the check mark.",
+  "opp.i14.why": "Adding 8 + (−8) gives 0, so x is left.",
+  "opp.i15": "What do you add on both sides, so that x stands alone? Tap one. Then tap the check mark.",
+  "opp.i15.why": "Adding −3 + 3 gives 0, so x is left.",
+  "opp.i16": "What is the opposite of 5 + 2? Tap one. Then tap the check mark.",
+  "opp.i16.why": "The opposite of 7 is −7.",
+  "opp.i17": "What is the opposite of 6 − 9? Tap one. Then tap the check mark.",
+  "opp.i17.why": "The value of 6 − 9 is −3, and 9 − 6 is 3.",
+  "opp.i18": "What is b − a? Tap one. Then tap the check mark.",
+  "opp.i18.why": "Try a = 12 and b = 1: 12 − 1 = 11, but 1 − 12 = −11.",
+  "opp.i19": "Which walk is the opposite and brings you back? Tap one. Then tap the check mark.",
+  "opp.i19.why": "Both together bring you to the start.",
+  "opp.i20": "Which card cancels it? Tap one. Then tap the check mark.",
+  "opp.i20.why": "Adding 30 + (−30) gives 0.",
+  "opp.i21": "Which one is the opposite? Tap one. Then tap the check mark.",
+  "opp.i21.why": "Only the same amount the other way brings back what was there.",
+  "opp.i22": "Which number is equal to its own opposite? Tap one. Then tap the check mark.",
+  "opp.i22.why": "Only zero stays put at the fold; 1 and −1 are their own reciprocals.",
+  "opp.i23": "What is true of the product? Tap one. Then tap the check mark.",
+  "opp.i23.why": "One is positive, one negative: 4 × (−4) = −16.",
+  "opp.i24": "Which one says that two numbers are reciprocals, not opposites? Tap one. Then tap the check mark.",
+  "opp.i24.why": "For example, 5 × 1/5 = 1, while opposites add up to 0.",
+  "opp.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "opp.i25.why": "In line 2, 7 was added on the left but −7 on the right.",
+  "opp.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "opp.i26.why": "The opposite of −8 is 8, so the answer is 3 + 8 = 11.",
+  "opp.i27": "What is m + n + 6? Tap one. Then tap the check mark.",
+  "opp.i27.why": "Together m and n make zero.",
+  "opp.i28": "Where is −p? Tap one. Then tap the check mark.",
+  "opp.i28.why": "The point −p is the opposite of p, equally far on the other side.",
+  "opp.i29": "You add −4, 9, 4, −9 and 7. What is the quick way? Tap one. Then tap the check mark.",
+  "opp.i29.why": "The pairs −4 and 4, and 9 and −9, each make zero.",
+  "opp.i30": "Which numbers show that he is wrong? Tap one. Then tap the check mark.",
+  "opp.i30.why": "For 2 and 3 the first gives −5, but the second gives 1."
+ }
+}

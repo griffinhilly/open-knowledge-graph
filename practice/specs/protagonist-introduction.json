@@ -1,0 +1,799 @@
+{
+ "topic": "protagonist-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "the protagonist is the main character: the one whose wish, trouble or choice the story follows from start to end",
+  "job": "it names a job in the story, not a virtue; a protagonist can be mean, weak or wrong",
+  "nothero": "hero can mean a brave and good person; that is another thing",
+  "nots": "the strongest, the nicest, the first one named, the one in the title or the teller need not be the protagonist",
+  "find": "test: take the character out: does the story still have its question?",
+  "more": "a story can have two protagonists, or a whole group; and sometimes readers have good reasons for different answers"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "finds the protagonist of a short outline by the question that the story follows"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "tells a reason that shows whose story it is from one that shows only what somebody is like or how it is told"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "makes another character the protagonist of the same events"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a claim with the take-out test and finds a story with two"
+  }
+ },
+ "errors": {
+  "nicest-or-strongest": {
+   "looks": "chooses the nicest or the mightiest character",
+   "suggests": "hero and main character get mixed up",
+   "next": "whose wish or trouble is followed to the end?"
+  },
+  "teller-or-first": {
+   "looks": "chooses the one who tells it, who is named first, or who is in the title",
+   "suggests": "this one catches the eye",
+   "next": "is it this person’s question that the end answers?"
+  },
+  "trait-for-job": {
+   "looks": "takes a trait for a reason",
+   "suggests": "we like to follow good or strong people",
+   "next": "could a side character be like that, too?"
+  },
+  "telling-for-job": {
+   "looks": "takes the way of telling for a reason",
+   "suggests": "teller and main character are often the same person, but not always",
+   "next": "could a bystander tell it?"
+  },
+  "job-overlooked": {
+   "looks": "overlooks that the reason is about wish, choice or outcome",
+   "suggests": "it may be about somebody who is not nice",
+   "next": "does the story’s question hang on it?"
+  }
+ },
+ "jobs": [
+  "counterexample: a protagonist who is not nice, in both games",
+  "find the error: game is-that-a-good-reason",
+  "new use: card the-side-door"
+ ],
+ "left_out": {
+  "the one who stands against the protagonist": "the page on the antagonist",
+  "whether the character changes": "the page on character development",
+  "who tells the story": "the pages on point of view"
+ },
+ "sources": [
+  "own passages; plain reasoning"
+ ],
+ "lines": {
+  "who.i1": "who is the protagonist?",
+  "who.i1.why": "The story follows Pip’s wish until it comes true. The king is mighty, but he wants nothing here.",
+  "who.i2": "who is the protagonist?",
+  "who.i2.why": "It is his wish and his way. She tells it and holds the lamp.",
+  "who.i3": "who is the protagonist?",
+  "who.i3.why": "He is not nice, but every step of the story is his.",
+  "who.i4": "who is the protagonist?",
+  "who.i4.why": "The dragon is in the title and says one sentence. The way is Sana’s.",
+  "who.i5": "who is the protagonist?",
+  "who.i5.why": "The question is whether he will say it. Her work is admirable, but it is not what the story is about.",
+  "who.i6": "who is the protagonist?",
+  "who.i6.why": "Her search for the coat goes on to the end; the others only look on.",
+  "who.i7": "who is the protagonist?",
+  "who.i7.why": "The best one is only mentioned. We wait with Yusra.",
+  "who.i8": "who is the protagonist?",
+  "who.i8.why": "The question of the children tells us: it is the girl’s story.",
+  "who.i9": "who is the protagonist?",
+  "who.i9.why": "We are told of one worry and of one goal, and both are the cook’s.",
+  "who.i10": "who is the protagonist?",
+  "who.i10.why": "Ines does something, suffers from it, and puts it right. Marisa knows nothing about it.",
+  "who.i11": "who is the protagonist?",
+  "who.i11.why": "The question “Will he be found?” is about him.",
+  "who.i12": "who is the protagonist?",
+  "who.i12.why": "The knight rides out of the story. The digger looks for the owner.",
+  "who.i13": "who is the protagonist?",
+  "who.i13.why": "She is looking and finds something. He watches her.",
+  "who.i14": "who is the protagonist?",
+  "who.i14.why": "The story keeps to Nuno, who will not give up.",
+  "who.i15": "who is the protagonist?",
+  "who.i15.why": "It is his hunger that the story follows, even if one is on the side of the sheep.",
+  "who.i16": "who is the protagonist?",
+  "who.i16.why": "The clever inventor stays behind. It is the cat who wants to go home.",
+  "who.i17": "who is the protagonist?",
+  "who.i17.why": "The strong man is named first, and then comes the “but”. The goal is hers.",
+  "who.i18": "who is the protagonist?",
+  "who.i18.why": "The wish, the deeds and the open question are all Dario’s.",
+  "who.i19": "who is the protagonist?",
+  "who.i19.why": "One person wants something and gets a chance: Betje.",
+  "who.i20": "who is the protagonist?",
+  "who.i20.why": "We do not ask, “Who was it?” We ask, “What will the boy do?”",
+  "who.i21": "who is the protagonist?",
+  "who.i21.why": "The goal is the boat, and it is Fritz who wants it. The angel only helps.",
+  "who.i22": "who is the protagonist?",
+  "who.i22.why": "Leave or stay? This question runs through all the chapters, and it is hers.",
+  "who.i23": "who is the protagonist?",
+  "who.i23.why": "She has a riddle and sets out. The reporter writes it down.",
+  "who.i24": "who is the protagonist?",
+  "who.i24.why": "He is famous, but the plan is hers.",
+  "reason": "“This is the protagonist, because ...” What kind of reason is this?",
+  "reason.w1": "The end hangs on her decision, so the question was hers.",
+  "reason.j": "a good one: it shows whose story it is",
+  "reason.w2": "His wish sets everything going.",
+  "reason.w3": "The obstacles are obstacles to her goal.",
+  "reason.w4": "The open question of the story is about him.",
+  "reason.w5": "That is the take-out test.",
+  "reason.w6": "The story follows his way through.",
+  "reason.w7": "The deed that all hangs on is hers.",
+  "reason.w8": "A thief can have this job, too.",
+  "reason.w9": "The others are grouped around his goal.",
+  "reason.w10": "The central question is hers, even though the answer is no.",
+  "reason.w11": "A side character can be kind as well.",
+  "reason.t": "it shows only what the character is like",
+  "reason.w12": "That makes him a hero in one sense, but not the main character.",
+  "reason.w13": "Important in the land is not the same as central to the story.",
+  "reason.w14": "The bad one can be the one that the story follows.",
+  "reason.w15": "Clever people also turn up at the edge of a story.",
+  "reason.w16": "To be liked is a trait, not a job.",
+  "reason.w17": "The one with the magic is often only the helper.",
+  "reason.w18": "That may be why you like him. It does not say whose story it is.",
+  "reason.w19": "One won fight does not carry a story.",
+  "reason.w20": "Pity shows how you feel about him.",
+  "reason.w21": "A bystander can tell the story of somebody else.",
+  "reason.w": "it shows only how the story is told",
+  "reason.w22": "A title can name a place, a thing or a side character.",
+  "reason.w23": "Many stories begin with somebody who soon disappears.",
+  "reason.w24": "Covers are made to sell; they are not proof.",
+  "reason.w25": "Somebody who talks a lot can still be a side character.",
+  "reason.w26": "That is a chance, or a joke of the writer’s.",
+  "reason.w27": "A long description can belong to somebody who only opens a door.",
+  "reason.w28": "One chapter is not yet the whole story.",
+  "reason.w29": "The order tells little about whose question it is.",
+  "reason.w30": "That says something about the film, not about the story."
+ },
+ "tasks": [
+  {
+   "id": "whose-story-is-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "King Orm rules nine lands. His kitchen boy, Pip, wants to learn to read. He steals candle ends, is caught, and starts again. On the last page he reads the first line of a book.",
+      "a": "Pip, the kitchen boy",
+      "no": {
+       "King Orm": "nicest-or-strongest",
+       "the book": "teller-or-first"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "My name is Lotte, and I am telling this because my friend Aron cannot. He wanted to cross the great forest. He crossed it, and I carried the lamp.",
+      "a": "Aron, her friend",
+      "no": {
+       "the great forest": "nicest-or-strongest",
+       "Lotte": "teller-or-first"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mr. Grubb cheats everyone in the street. He wants to buy the last house. He lies, he forges a letter, and at the end he stands alone in an empty street. Good old Mrs. Finch shakes her head.",
+      "a": "Mr. Grubb, the cheat",
+      "no": {
+       "Mrs. Finch": "nicest-or-strongest",
+       "the last house": "teller-or-first"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The Dragon of Mount Ash” tells of Sana. She has to bring the dragon a letter. She is afraid, turns round twice, and gets there in the end. The dragon says one sentence.",
+      "a": "Sana, with her letter",
+      "no": {
+       "the dragon": "nicest-or-strongest",
+       "Mount Ash": "teller-or-first"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Doctor Amadi saves many lives. Her son Obi wants to tell her that he does not want to be a doctor. He tries at breakfast, in the car, at the hospital. In the evening he says it.",
+      "a": "Obi, her son",
+      "no": {
+       "Doctor Amadi": "nicest-or-strongest",
+       "the hospital": "teller-or-first"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "First came the baker, then the smith, then the priest: all of them wanted to see the woman who had come out of the sea. She wanted only one thing: her coat. She looked for it for seven years.",
+      "a": "the woman from the sea",
+      "no": {
+       "the priest": "nicest-or-strongest",
+       "the baker": "teller-or-first"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The team had the best goalkeeper in the country. But the story is about how Yusra, the substitute, waited on the bench. In the ninetieth minute she was sent on, and tripped. She got up again.",
+      "a": "Yusra",
+      "no": {
+       "the goalkeeper": "nicest-or-strongest",
+       "the team doctor": "teller-or-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Old Bo tells the children by the fire about a girl who wanted to catch the moon. She built a ladder, then a net, then a boat. The children ask, “Did she get it?”",
+      "a": "the girl",
+      "no": {
+       "the brightest child": "nicest-or-strongest",
+       "Old Bo, the teller": "teller-or-first"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The general won every battle. His cook had only one worry: how to make a cake without eggs, in the middle of the war, for the day when his daughter would come.",
+      "a": "the cook",
+      "no": {
+       "the general": "nicest-or-strongest",
+       "the daughter": "teller-or-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Everyone loves Marisa. She is kind, clever and brave. Her sister Ines envies her, hides her letter, and does not sleep for three nights. On the fourth she puts it on Marisa’s pillow.",
+      "a": "Ines",
+      "no": {
+       "Marisa": "nicest-or-strongest",
+       "the letter writer": "teller-or-first"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The ship is called Hope, and so is the book. On board are forty people and a stowaway. Will he be found? He hides in a barrel, in a boat, in a piano.",
+      "a": "the stowaway",
+      "no": {
+       "the captain": "nicest-or-strongest",
+       "Hope": "teller-or-first"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A knight in golden armor rides past. “Out of the way!” he calls. The ditch digger gets out of the way, falls into the ditch, and finds a ring there. To whom does it belong? He goes from door to door.",
+      "a": "the ditch digger",
+      "no": {
+       "the knight": "nicest-or-strongest",
+       "the ring": "teller-or-first"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "I was only the driver. Every Monday I drove Madame Rosa to a different cemetery. She was looking for a name. I waited in the car. In May she found it.",
+      "a": "Madame Rosa",
+      "no": {
+       "the name": "nicest-or-strongest",
+       "the driver": "teller-or-first"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The mayor promises a park, and the people cheer. Little Nuno plants a bean in a crack in the parking lot. It is run over. He plants another one, and another one.",
+      "a": "Nuno",
+      "no": {
+       "the mayor": "nicest-or-strongest",
+       "the bean": "teller-or-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The wolf is hungry. He asks the sheep, the goats and the geese, and they all say no. He tries on a coat and learns to say “please”. At the end he sits by the pond and eats a turnip.",
+      "a": "the wolf",
+      "no": {
+       "a sheep": "nicest-or-strongest",
+       "the geese": "teller-or-first"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Professor Lindqvist has invented a time machine. Her cat gets into it. The cat wants to go home. She meets kings, floods and very large mice.",
+      "a": "the cat",
+      "no": {
+       "Professor Lindqvist": "nicest-or-strongest",
+       "the time machine": "teller-or-first"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "My grandfather was the strongest man in the village; he could lift a calf. But this is about how my grandmother got the school. She wrote sixty letters.",
+      "a": "the grandmother",
+      "no": {
+       "the grandfather": "nicest-or-strongest",
+       "the grandchild": "teller-or-first"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Captain Vela is kind and wise. On her ship serves Dario, who steals. First he takes bread, then money, then the map. He wants to buy his brother free. Will he do it before the ship lands?",
+      "a": "Dario",
+      "no": {
+       "Captain Vela": "nicest-or-strongest",
+       "the brother": "teller-or-first"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The dress hangs in the shop window. Queens have asked for it. Betje, who sweeps the shop, wants to wear it once, for one hour. One night she has the key.",
+      "a": "Betje, who sweeps the shop",
+      "no": {
+       "the queens": "nicest-or-strongest",
+       "the dress": "teller-or-first"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sergeant Holt solves every case. In this one the point of view stays with the boy who broke the window. He sees the sergeant come closer, house by house.",
+      "a": "the boy",
+      "no": {
+       "Sergeant Holt": "nicest-or-strongest",
+       "the owner of the window": "teller-or-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The angel comes to earth to help Fritz. Fritz does not want any help. He wants to finish building his boat before his eyes give out. The angel hands him the nails.",
+      "a": "Fritz",
+      "no": {
+       "the angel": "nicest-or-strongest",
+       "the boat": "teller-or-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three sisters inherit an inn. The eldest does the books, the youngest sings. The middle one wants to leave, and has a suitcase under her bed. In each chapter she takes it out, and puts it back.",
+      "a": "the middle sister",
+      "no": {
+       "the youngest": "nicest-or-strongest",
+       "the eldest": "teller-or-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A star reporter writes about the quiet woman who has counted the birds on the same beach for fifty years. This year one species is missing. She sets out to look for it.",
+      "a": "the woman who counts the birds",
+      "no": {
+       "the star reporter": "nicest-or-strongest",
+       "the missing species": "teller-or-first"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The great magician Zamboni saws the box in half. In the box lies his assistant, Peg, who has a plan. Tonight, for the first time, she will do a trick of her own.",
+      "a": "Peg",
+      "no": {
+       "Zamboni": "nicest-or-strongest",
+       "the box": "teller-or-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-a-good-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "j": "a good one: it shows whose story it is",
+     "t": "it shows only what the character is like",
+     "w": "it shows only how the story is told"
+    },
+    "items": [
+     {
+      "t": "... because the story ends when she has made her decision.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "... because without his wish nothing would have started.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "... because each trouble in the story stands in her way.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "... because the last chapter tells whether he gets what he wants.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "... because if you take her out, there is no question left.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "... because we go with him from the first trouble to the last.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "... because it is her lie that has to be put right in the end.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "... because the thief’s plan is what goes well or badly here.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "... because all the others are there to help him or to stop him.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "... because the story asks whether she will forgive, and she does not.",
+      "g": "j",
+      "e": {
+       "t": "job-overlooked",
+       "w": "job-overlooked"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "... because she is the kindest of them all.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "... because he is braver than the others.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "... because she is a queen, and queens are important.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "... because he is a good person, and the other one is bad.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "... because she is the cleverest detective in the city.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "... because everybody in the story likes him.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "... because she has magic powers.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "... because he is a boy of my age.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "... because she is the strongest and wins the fight in chapter two.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "... because he is poor, and I am sorry for him.",
+      "g": "t",
+      "e": {
+       "j": "trait-for-job",
+       "w": "trait-for-job"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "... because she says “I” and tells it.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "... because his name is in the title.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "... because she is mentioned in the very first sentence.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "... because his picture is on the cover.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "... because she talks more than the others do.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "... because the writer has the same first name.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "... because he is described in the most detail: hat, beard and boots.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "... because she has a chapter of her own in the middle.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "... because the film shows him first.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "... because a famous actor plays her.",
+      "g": "w",
+      "e": {
+       "j": "telling-for-job",
+       "t": "telling-for-job"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-side-door",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A princess is to be freed from a tower. The knight fights for three days. The guard at the door has not slept for a week.",
+      "n": "the guard",
+      "q": "will he let them both go, or do his duty?"
+     },
+     {
+      "s": "A girl wins the great cooking contest. Her brother has carried all the bags. The judge has a cold and cannot taste anything.",
+      "n": "the judge",
+      "q": "will she admit it before the winner is named?"
+     },
+     {
+      "s": "A detective finds the stolen painting. The thief had hung it in his kitchen. The neighbor had seen it there and said nothing.",
+      "n": "the neighbor",
+      "q": "what is his silence worth to him?"
+     },
+     {
+      "s": "A boy runs away from home and comes back in the evening. His father has looked for him everywhere. The bus driver recognized him at once.",
+      "n": "the bus driver",
+      "q": "does she say something, or does she drive one round more?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the events: {s} | the new protagonist: {n}",
+   "ask": "who is the protagonist of the story as it stands? do the take-out test | now tell the same events in eight sentences as the story of the new one | give this person a wish or a worry; one question that you could follow: {q} | what becomes unimportant, what becomes big? | does your new protagonist have to be nice? | the next time you see a film, ask at the end: whose story would the one at the edge tell?",
+   "watch": [
+    {
+     "see": "the old main character still does everything important",
+     "means": "the center has not moved",
+     "next": "what does the new one decide?"
+    },
+    {
+     "see": "the new one only looks on and tells",
+     "means": "then this is the teller, not the protagonist",
+     "next": "what does he or she want?"
+    },
+    {
+     "see": "the events are changed",
+     "means": "not needed here",
+     "next": "the same events, another question"
+    },
+    {
+     "see": "two people seem equally important",
+     "means": "some stories do have two protagonists",
+     "next": "give each a question of their own"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-one-out",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“The protagonist is the best person in the story.”",
+      "e": "in “A Christmas Carol” by Charles Dickens the story follows Scrooge, a miser",
+      "f": "“best” is a judgment about goodness; the job is another matter"
+     },
+     {
+      "c": "“The one who says ‘I’ is the protagonist.”",
+      "e": "in the stories about Sherlock Holmes it is mostly Doctor Watson who says “I”",
+      "f": "the teller can stand at the edge"
+     },
+     {
+      "c": "“There can be only one protagonist.”",
+      "e": "in “Romeo and Juliet” two people share one question",
+      "f": "a pair or a group can carry a story as well"
+     },
+     {
+      "c": "“The protagonist always wins.”",
+      "e": "many tragedies end with the fall of their main character, “Macbeth” for one",
+      "f": "whose story it is does not depend on how it comes out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a claim: {c}",
+   "ask": "is it true? look for one story, film or game that breaks it | one that you could use: {e} | say in one sentence why the claim is wrong; one way: {f} | now build a better sentence: “The protagonist is the one who ...” | test it: take three characters of a story that you know out of it, one after another; when does the question of the story disappear? | with a partner: choose a story on which you do not agree, and give a reason each",
+   "watch": [
+    {
+     "see": "the example is from a game, with yourself as the main character",
+     "means": "that counts",
+     "next": "what does this figure want?"
+    },
+    {
+     "see": "“It depends on how you look at it”",
+     "means": "sometimes it does",
+     "next": "then name the two answers, with a reason for each"
+    },
+    {
+     "see": "a better sentence that shuts out the villain",
+     "means": "goodness has slipped back in",
+     "next": "try it with a thief"
+    },
+    {
+     "see": "no example comes to mind",
+     "means": "take the one in the task",
+     "next": "which story do you know by heart, perhaps from your childhood?"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Food groups and nutrients",
+ "intro": "You are learning the difference between food groups, the shelves of foods, and nutrients, the parts inside them.",
+ "errors": {
+  "group-for-nutrient": {
+   "means": "Both are short lists of words, so they are easy to mix up.",
+   "next": "Say it to yourself: a group is a shelf of foods, a nutrient is a part inside."
+  },
+  "one-food-one-nutrient": {
+   "means": "We call bread a carb, so you may see one part only.",
+   "next": "Ask yourself: what else is in it?"
+  },
+  "wrong-job": {
+   "means": "You may have mixed up the three: what each one does and where it is.",
+   "next": "Say the jobs: energy at hand, building, storing and wrapping."
+  },
+  "good-food-bad-food": {
+   "means": "Ads make heroes and villains of nutrients, and that can stick.",
+   "next": "Say its job, not its grade."
+  },
+  "sum-instead-of-sense": {
+   "means": "Numbers look exact, so you may reach for a sum.",
+   "next": "Ask yourself: what does the body do with it?"
+  }
+ },
+ "tasks": {
+  "mostly-what": {
+   "title": "Mostly what?",
+   "about": "This checks that you can tell which of the three nutrients makes up most of a food, water aside."
+  },
+  "inside-the-food": {
+   "title": "Inside the food",
+   "about": "This checks that you can explain the jobs of the three and keep groups and nutrients apart."
+  },
+  "two-lists": {
+   "title": "Two lists",
+   "materials": "Paper and a pencil",
+   "setup": "Here is the dish:\n{dish}",
+   "say": "Draw the dish in the middle.\nOn the left, write its food groups.\nOn the right, write carbohydrate, protein and fat. Draw a line from each to the things that bring it.\nWhich thing has two lines? Use no amounts and no numbers.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If protein stands on the left:",
+     "means": "The group is called protein foods.",
+     "next": "Write foods on the left, parts on the right."
+    },
+    {
+     "see": "If a thing has only one line:",
+     "means": "Most foods hold more than one.",
+     "next": "Look again at beans, milk and nuts."
+    },
+    {
+     "see": "If your page has numbers on it:",
+     "means": "They are not needed.",
+     "next": "Cross them out and draw lines."
+    },
+    {
+     "see": "If you can explain the two lists to a partner:",
+     "means": "That is the whole lesson.",
+     "next": "Let the partner choose the next dish."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "bean chili with cornbread and cheese": "Bean chili with cornbread and cheese.",
+    "groups: vegetables, protein foods, grains, milk foods; carbohydrate from corn and beans, protein from beans and cheese, fat from cheese": "Groups: vegetables, protein foods, grains, milk foods.\nCarbohydrate from corn and beans, protein from beans and cheese, fat from cheese.",
+    "sushi with salmon and avocado": "Sushi with salmon and avocado.",
+    "groups: grains, protein foods, vegetables; carbohydrate from rice, protein and fat from salmon, fat from avocado": "Groups: grains, protein foods, vegetables.\nCarbohydrate from rice, protein and fat from salmon, fat from avocado.",
+    "peanut stew with sweet potato and greens": "Peanut stew with sweet potato and greens.",
+    "groups: protein foods, vegetables; carbohydrate from sweet potato, fat and protein from peanuts, fiber from greens": "Groups: protein foods, vegetables.\nCarbohydrate from sweet potato, fat and protein from peanuts, fiber from greens.",
+    "yogurt with oats, dates and walnuts": "Yogurt with oats, dates and walnuts.",
+    "groups: milk foods, grains, fruit, protein foods; carbohydrate from oats and dates, protein from yogurt, fat from walnuts": "Groups: milk foods, grains, fruit, protein foods.\nCarbohydrate from oats and dates, protein from yogurt, fat from walnuts."
+   }
+  },
+  "check-the-claim": {
+   "title": "Check the claim",
+   "materials": "Paper and a pencil",
+   "setup": "The ad says:\n{claim}",
+   "say": "Who earns money with it?\nWhich of the three nutrients is made a hero or a villain?\nWrite its real job in one sentence.\nWrite a new line that is true and still friendly.\nThen compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your answer makes another nutrient the villain:",
+     "means": "Then it is the same trick.",
+     "next": "Say what each one does."
+    },
+    {
+     "see": "If you named a job of the body:",
+     "means": "Now the ad has to compete with facts.",
+     "next": "Read your line aloud."
+    },
+    {
+     "see": "If you wrote guilty, clean or bad:",
+     "means": "These words sell and hurt.",
+     "next": "Swap them for what the food brings."
+    },
+    {
+     "see": "If an ad makes you want to leave out food:",
+     "means": "It has done harm.",
+     "next": "Talk with a grown-up you trust."
+    }
+   ],
+   "safety": "No weighing, no counting, no lists of what anybody eats. If thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common and there is help.",
+   "values": {
+    "“Fat-free, so guilt-free!”": "“Fat-free, so guilt-free!”",
+    "fat has jobs: cells, vitamins, taste; and nobody is guilty for eating": "Fat has jobs: cells, vitamins, taste.\nAnd nobody is guilty for eating.",
+    "“Carb-free bread for a clear mind!”": "“Carb-free bread for a clear mind!”",
+    "the brain runs mostly on sugar from food; bread feeds much of the world": "The brain runs mostly on sugar from food.\nBread feeds much of the world.",
+    "“Protein water: grow while you sit!”": "“Protein water: grow while you sit!”",
+    "muscles grow by moving, food and rest": "Muscles grow by moving, food and rest.",
+    "“One shake is a meal!”": "“One shake is a meal!”",
+    "a shake has no crunch, no company and lacks much; meals are more than parts": "A shake has no crunch, no company and lacks much.\nMeals are more than parts."
+   }
+  }
+ },
+ "lines": {
+  "mos": "Leave the water aside; what is it mostly made of? Tap one. Then tap the check mark.",
+  "mos.c": "Starch or sugar: energy that is quickly at hand; plants also bring fiber.",
+  "mos.p": "What muscles, skin, blood and hair are built from.",
+  "mos.f": "Energy in store, wrapping for cells, and a carrier for some vitamins.",
+  "mos.w1": "The starch is washed out; what stays is wheat protein.",
+  "ins.i1": "What is more exact? Tap one. Then tap the check mark.",
+  "ins.i1.why": "Wheat has protein too: gluten.",
+  "ins.i2": "What is the difference? Tap one. Then tap the check mark.",
+  "ins.i2.why": "Rice also holds some protein, yet it stands with the grains.",
+  "ins.i3": "What do they bring? Tap one. Then tap the check mark.",
+  "ins.i3.why": "Most foods are mixtures.",
+  "ins.i4": "Which one? Tap one. Then tap the check mark.",
+  "ins.i4.why": "Muscles keep a store made from starch and sugar.",
+  "ins.i5": "What gives a good part of the energy? Tap one. Then tap the check mark.",
+  "ins.i5.why": "Fat is the big store, used all day long.",
+  "ins.i6": "Which nutrient does much of the building? Tap one. Then tap the check mark.",
+  "ins.i6.why": "New skin is built from protein; vitamins help.",
+  "ins.i7": "Why does the fat help? Tap one. Then tap the check mark.",
+  "ins.i7.why": "The orange in carrots, which becomes vitamin A, is taken up better with fat.",
+  "ins.i8": "What would be missing without it? Tap one. Then tap the check mark.",
+  "ins.i8.why": "Every cell in the body is wrapped in a thin skin of fat.",
+  "ins.i9": "What is left out? Tap one. Then tap the check mark.",
+  "ins.i9.why": "Most young people get enough from food; powders are not checked before sale in the US.",
+  "ins.i10": "Which of the three does it hold? Tap one. Then tap the check mark.",
+  "ins.i10.why": "Sugar of milk, protein and fat.",
+  "ins.i11": "What is exact? Tap one. Then tap the check mark.",
+  "ins.i11.why": "The nutrient is fat, the food is oil.",
+  "ins.i12": "Why? Tap one. Then tap the check mark.",
+  "ins.i12.why": "Tiny amounts, big jobs.",
+  "ins.i13": "What does it do then? Tap one. Then tap the check mark.",
+  "ins.i13.why": "Beans, whole grains, fruit and vegetables bring it.",
+  "ins.i14": "What can you tell the friend? Tap one. Then tap the check mark.",
+  "ins.i14.why": "The body makes sugar out of starch, and the brain lives on it; if food worries a friend for long, tell a grown-up.",
+  "ins.i15": "Which one lists nutrients? Tap one. Then tap the check mark.",
+  "ins.i15.why": "A names shelves of food.",
+  "ins.i16": "What is it mostly inside? Tap one. Then tap the check mark.",
+  "ins.i16.why": "Its group tells where it belongs, not all that is in it.",
+  "ins.i17": "Are they alike inside? Tap one. Then tap the check mark.",
+  "ins.i17.why": "That is why a mix within a group is good.",
+  "ins.i18": "What is there even more of in them? Tap one. Then tap the check mark.",
+  "ins.i18.why": "Groups are a rough help.",
+  "ins.i19": "So is it useless? Tap one. Then tap the check mark.",
+  "ins.i19.why": "Not every food has to give energy.",
+  "ins.i20": "What is known? Tap one. Then tap the check mark.",
+  "ins.i20.why": "Starch with fiber and protein is used up more slowly; candy is candy, not medicine.",
+  "ins.i21": "What is a good idea? Tap one. Then tap the check mark.",
+  "ins.i21.why": "Nobody needs these sums; worry about food is common, and there is help.",
+  "ins.i22": "What does the picture not show? Tap one. Then tap the check mark.",
+  "ins.i22.why": "Fiber and vitamin C are not in a steak.",
+  "ins.i23": "Which one can give energy? Tap one. Then tap the check mark.",
+  "ins.i23.why": "But protein is needed for building first.",
+  "ins.i24": "Why do they suit each other on the plate? Tap one. Then tap the check mark.",
+  "ins.i24.why": "Corn starch, bean protein, squash with vitamins.",
+  "ins.i25": "What else is in an egg? Tap one. Then tap the check mark.",
+  "ins.i25.why": "The white is mostly water and protein. The yolk brings fat and vitamins.",
+  "ins.i26": "What is the reason? Tap one. Then tap the check mark.",
+  "ins.i26.why": "The group is built around what milk brings, such as calcium. Butter stands beside the groups, with the fats.",
+  "ins.i27": "What do they share? Tap one. Then tap the check mark.",
+  "ins.i27.why": "Starch is a long chain of sugar, and the body takes it apart.",
+  "ins.i28": "What fits as an answer? Tap one. Then tap the check mark.",
+  "ins.i28.why": "Fuel, building and wrapping are different jobs. One cannot simply replace the others.",
+  "ins.i29": "Does the body need it? Tap one. Then tap the check mark.",
+  "ins.i29.why": "Not every need is about energy. Water moves things through the body and leaves as sweat.",
+  "ins.i30": "What are they mostly? Tap one. Then tap the check mark.",
+  "ins.i30.why": "Flour brings starch, and sugar is a carbohydrate too. The ad names only what is missing."
+ }
+}

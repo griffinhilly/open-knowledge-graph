@@ -1,0 +1,797 @@
+{
+ "topic": "gesture-and-visual-flow",
+ "learner": "self",
+ "understand": {
+  "gesture": "gesture: the main direction of a thing, as if one stroke ran through it: a leaning figure, a bent tree, a row of boxes that climbs",
+  "order": "a layout with steps needs an order that can be told without guessing: numbers, one column, equal gaps, a clear start",
+  "faults": "three faults: two starts (two things equally strong), a dead end (the next part is not where you look for it), a jump (parts that belong together lie apart)",
+  "readers": "languages run left to right, right to left or in columns; comics made for right-to-left readers start at the right",
+  "voice": "a program that reads a page aloud follows the order in which the parts are written in the file, not how they look; both orders must make sense"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "names what stops a reader"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "repairs an order for viewers, listeners and other reading directions"
+  },
+  "stroke": {
+   "claim": "produce",
+   "does": "finds the main direction of things and uses it"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "lays out steps so that eye and ear get the same order"
+  }
+ },
+ "errors": {
+  "takes-one-fault-for-another": {
+   "looks": "names another fault",
+   "suggests": "the faults feel alike: one is lost",
+   "next": "ask: where did I start? where did I not know how to go on?"
+  },
+  "mends-the-look-only": {
+   "looks": "makes it prettier without changing the order",
+   "suggests": "color and size are the first tools that come to mind",
+   "next": "read it aloud in the order you see: is it right now?"
+  },
+  "own-habit-for-all": {
+   "looks": "takes the reading direction of one language for all",
+   "suggests": "it is the one we learned",
+   "next": "where does a reader of Arabic or Hebrew begin?"
+  },
+  "forgets-the-listener": {
+   "looks": "leaves out readers who listen",
+   "suggests": "we test with our eyes",
+   "next": "read the parts aloud in the order of the file"
+  },
+  "mood-for-direction": {
+   "looks": "names a mood instead of the main direction",
+   "suggests": "the word gesture sounds like feeling",
+   "next": "draw one stroke: where does it start and end?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-fault-is-it",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "two": "two starts",
+     "dead": "a dead end",
+     "jump": "parts torn apart"
+    },
+    "items": [
+     {
+      "t": "Headlines of the same size stand side by side.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Both columns begin with a large number 1.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "A recipe shows two photos of equal size, each with “Start here”.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The flyer has a title at the top and one just as large at the bottom.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Two boxes of equal size are both marked “A”; the others are “B” to “F”.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Left page and right page both open with a big first letter.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The board game has a square marked “Go” in each corner.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The box on the left says “Read this first”, and so does the one on the right.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The menu lists soups twice, at the top of each column, in the same type.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "On the map, both red dots are labeled “You are here”.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Two buttons, same size, same color: “Begin” and “Start”.",
+      "g": "two",
+      "e": {
+       "dead": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Step 3 ends at the bottom; step 4 is on the back, and nobody says so.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Two arrows both point to the same empty corner.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The story stops in the middle of a sentence, and nobody says where it goes on.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The trail signs end at a fork in the path.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The form’s last box has no button after it.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The timetable says “see below”, and below there is nothing.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The comic’s last panel in the row looks at a wall; the next row is hidden under a flap.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The leaflet says “Turn over”, but its back is blank.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "After the two questions there is a page number that does not exist.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The link “Next” leads to the same page again.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The arrow after step 5 runs off the edge of the sheet.",
+      "g": "dead",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "jump": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The warning about step 2 stands after step 8.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The two maps are on page 1, their key on page 6.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The label “Salt” is at the other end of the shelf picture.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The price is on the left, the thing it belongs to on the right, with three others between.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The chart is at the top; the names of its colors are at the foot of the next page.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The question stands in one column, its answers under another question.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The photo of the bird is on page 2, its name on page 5.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The list of parts is on the back, the drawing that needs it on the front.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The date is in the title, the time in the small print at the bottom.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "The box “Name” is on top, the word that tells whose name is 12 lines lower.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "t": "Step 4 needs the size that is given only in the introduction.",
+      "g": "jump",
+      "e": {
+       "two": "takes-one-fault-for-another",
+       "dead": "takes-one-fault-for-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-order",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A file holds, in this order: menu, price, title, picture. On the screen the title stands on top.",
+      "a": "the menu, the price, then the title",
+      "no": {
+       "the title first, as it stands on top": "forgets-the-listener",
+       "the picture, as it is the largest": "forgets-the-listener"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two columns look like a table: names left, phone numbers right. In the file all names come first, then all numbers.",
+      "a": "Names and numbers are torn apart.",
+      "no": {
+       "The numbers are read aloud too slowly.": "forgets-the-listener",
+       "None: a table is a table for all.": "forgets-the-listener"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A comic made in Japan is printed as it was drawn: it is read from right to left and from top to bottom.",
+      "a": "at the upper right",
+      "no": {
+       "at the upper left of it": "own-habit-for-all",
+       "in the middle": "own-habit-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A flyer in English and Hebrew uses one drawing with three steps from left to right.",
+      "a": "turn the order of the steps around",
+      "no": {
+       "print the drawing larger there": "mends-the-look-only",
+       "nothing: steps go left to right": "own-habit-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Steps 1, 2 and 3 stand in the left column, 4, 5 and 6 in the right one. Readers go 1, 4, 2, 5.",
+      "a": "more space between the columns",
+      "no": {
+       "a stronger color for all of the steps": "mends-the-look-only",
+       "a larger picture for step 4 and step 5": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two equal headlines stand side by side. The left one is the news, the right one an ad.",
+      "a": "make the ad clearly smaller",
+      "no": {
+       "make both twice as large": "mends-the-look-only",
+       "print both in red type": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A leaflet for a tent: step 4 is on the back. Many people stop after step 3.",
+      "a": "“Step 4 is on the back” after step 3",
+      "no": {
+       "thicker paper for the whole leaflet": "mends-the-look-only",
+       "a nicer drawing for step 3": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A drawing of a person who pulls a rope: one stroke could run from the back foot to the hands.",
+      "a": "the gesture",
+      "no": {
+       "the outline": "mood-for-direction",
+       "the margin": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A figure stands straight; another leans forward so far that it would fall.",
+      "a": "the main direction",
+      "no": {
+       "the number of lines": "mood-for-direction",
+       "the size of the sheet": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lena puts a big arrow from step 5 back to step 2, “if the glue is still wet”.",
+      "a": "no: it says when to go back",
+      "no": {
+       "yes: a path may never lead back": "takes-one-fault-for-another",
+       "yes: it makes two starts": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A form asks for name, then street, then name again in the same words.",
+      "a": "that they have come back to the start",
+      "no": {
+       "that the form has now ended": "takes-one-fault-for-another",
+       "that two forms are faster": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A page in Arabic with a picture of a bicycle that rides to the right.",
+      "a": "back toward the start of a line",
+      "no": {
+       "on toward the end of a line": "own-habit-for-all",
+       "neither: pictures have no direction": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Every page must be read from the upper left.”",
+      "a": "a newspaper in Hebrew",
+      "no": {
+       "a novel in French": "own-habit-for-all",
+       "a letter in English": "own-habit-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The word NEXT stands on the left under the text, BACK on the right. Readers of English press the wrong one.",
+      "a": "They expect “next” on the right.",
+      "no": {
+       "The two words are too short to read.": "mends-the-look-only",
+       "They do not want to go on.": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A sign with four lines: “Pool / closed / Gym / open”. All gaps are equal.",
+      "a": "at “closed Gym”",
+      "no": {
+       "at “Pool closed”": "takes-one-fault-for-another",
+       "at “Gym open”": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a game rule, a reader finds: “Now take the card from step 1.” Step 1 says nothing of a card.",
+      "a": "something was left out",
+      "no": {
+       "the type is too small": "mends-the-look-only",
+       "there are two starts": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You check a poster by listening: a friend reads all its words from top to bottom, with no pictures.",
+      "a": "whether the words work in order",
+      "no": {
+       "whether the poster looks good enough": "mends-the-look-only",
+       "where most viewers look first": "forgets-the-listener"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The picture carries the news: a crossed-out bottle. The text says only “Thank you!”",
+      "a": "nothing about the bottle",
+      "no": {
+       "that bottles are not allowed": "forgets-the-listener",
+       "that there is a picture": "forgets-the-listener"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two texts stand one above the other. The upper one begins: “As we saw above, ...”",
+      "a": "The order was changed later.",
+      "no": {
+       "The upper text is too long for its place.": "mends-the-look-only",
+       "The lower text is not needed any more.": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Panels of a comic: 1 and 2 on top, a tall panel 3 at the right over both rows, 4 and 5 below at the left.",
+      "a": "1, 2, 4, 5, 3",
+      "no": {
+       "5, 4, 3, 2, 1": "own-habit-for-all",
+       "3, 1, 5, 2, 4": "own-habit-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Read from top to bottom” is painted on a round table.",
+      "a": "The top depends on where you sit.",
+      "no": {
+       "Tables are not made for reading.": "mood-for-direction",
+       "People always read from the left.": "own-habit-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A wall text has eight parts. The designer adds the numbers 1 to 8.",
+      "a": "for readers of any direction",
+      "no": {
+       "only for people who read from the left": "own-habit-for-all",
+       "only for people who like mathematics": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page has a clear start, one column and no jumps. A reader still stops halfway.",
+      "a": "the text itself is hard",
+      "no": {
+       "there must be two starts": "takes-one-fault-for-another",
+       "the page needs an arrow": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Tom’s repair for a dead end: he frames it in gold.",
+      "a": "the look, not the way on",
+      "no": {
+       "the way on, as gold leads": "mends-the-look-only",
+       "the order of the steps": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sheet has one clear title. Step 3 is printed between step 6 and step 7.",
+      "a": "parts torn apart",
+      "no": {
+       "two starts": "takes-one-fault-for-another",
+       "a dead end": "takes-one-fault-for-another"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Readers of a leaflet do not notice that the back is printed too.",
+      "a": "“More on the back”",
+      "no": {
+       "“Please read with care”": "mends-the-look-only",
+       "“Important!” in red": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A dancer bends back like a bow.",
+      "a": "one curve from the heels to the head",
+      "no": {
+       "proud, wild and full of joy": "mood-for-direction",
+       "a line all around her body": "mood-for-direction"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A menu in Hebrew has two equal columns side by side.",
+      "a": "the right one",
+      "no": {
+       "the left one": "own-habit-for-all",
+       "the longer one": "mends-the-look-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In the file the steps stand in the order 1, 3, 2. On the screen they are placed in the order 1, 2, 3.",
+      "a": "whoever listens to the page",
+      "no": {
+       "whoever looks at the screen": "forgets-the-listener",
+       "nobody, for it looks right": "forgets-the-listener"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A leaflet has two titles of the same size. Sam makes both of them red.",
+      "a": "There are still two starts.",
+      "no": {
+       "The red shows where to begin.": "mends-the-look-only",
+       "The page has a dead end now.": "takes-one-fault-for-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-stroke",
+   "can": "stroke",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a person who lifts a heavy box, one who throws a ball, one who waits"
+     },
+     {
+      "x": "a tree in wind, a tree without wind, a cut tree"
+     },
+     {
+      "x": "a cat that stretches, a cat that sleeps, a cat that hides"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "three things: {x}",
+   "ask": "draw each as one single stroke, no more | then add as few lines as you need until each can be told apart | cover the drawings and leave the strokes: can a partner, or you tomorrow, match them? | describe each stroke for someone who cannot see it: where it starts, how it bends, where it ends",
+   "watch": [
+    {
+     "see": "the strokes are outlines",
+     "means": "the line runs around and not through",
+     "next": "start at the foot and go to the hand or the top"
+    },
+    {
+     "see": "two strokes look alike",
+     "means": "the main direction does not tell them apart",
+     "next": "make one steeper or more bent than in life"
+    },
+    {
+     "see": "the words say sad or strong",
+     "means": "an effect, not a direction",
+     "next": "start, bend, end: three facts"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cut-up-instructions",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "how to fold a paper boat",
+      "n": "six"
+     },
+     {
+      "x": "how to tie a shoe",
+      "n": "five"
+     },
+     {
+      "x": "how to play a card game that you know",
+      "n": "six"
+     }
+    ]
+   },
+   "materials": "paper, pencil; tear the slips, no scissors needed",
+   "setup": "instructions: {x} | parts: {n}",
+   "ask": "write {n} steps, each on its own slip | lay them on a sheet so that the order is clear without numbers: gaps, one column, a clear start | a partner lays a finger on them in the order they seem to go; alone: photograph or sketch it, look after a day | then plant a fault: two starts, a dead end or a jump, and see whether it is found | mend it | last: read the slips aloud from top to bottom without showing them: does it still work?",
+   "watch": [
+    {
+     "see": "the finger goes across, not down",
+     "means": "the gap across is smaller than the gap down",
+     "next": "move the columns apart, or use one"
+    },
+    {
+     "see": "a step says “like this”",
+     "means": "the drawing carries it alone",
+     "next": "say in words what the hands do"
+    },
+    {
+     "see": "the planted fault is not found",
+     "means": "the reader guessed the order from the words",
+     "next": "that is fine: clear words can save a poor layout"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cues such as glances and arrows": "visual-movement-directing-the-eye",
+  "tests with viewers": "visual-path-and-compositional-flow-direction",
+  "gesture drawing of people": "drawing pages",
+  "gaps that group": "whitespace-and-breathing-room"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html",
+  "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+  "https://en.wikipedia.org/wiki/Manga (right-to-left reading; from memory)"
+ ],
+ "lines": {
+  "fault": "what stops the reader here?",
+  "fault.two": "Two parts ask to be read first, and nothing tells which one is.",
+  "fault.dead": "The reader has finished a part and is not told where the next one is.",
+  "fault.jump": "Two parts that need each other lie far apart, with other things between them.",
+  "mend.i1": "What does somebody hear whose program reads the page aloud?",
+  "mend.i1.why": "The voice follows the order in the file, not the look.",
+  "mend.i2": "What is the trouble for a listener?",
+  "mend.i2.why": "The eye joins a row; the ear hears all the names and only then the numbers.",
+  "mend.i3": "Where does the first panel of the page stand?",
+  "mend.i3.why": "Such books run from right to left.",
+  "mend.i4": "What should be changed for the Hebrew side?",
+  "mend.i4.why": "Hebrew runs from right to left, so step 1 belongs on the right; numbers help both groups.",
+  "mend.i5": "What mends it best?",
+  "mend.i5.why": "The rows were closer than the columns, so readers went across; the gap has to say: go down first.",
+  "mend.i6": "What gives the page one start?",
+  "mend.i6.why": "Only a difference between the two makes a first and a second.",
+  "mend.i7": "What is the smallest repair?",
+  "mend.i7.why": "The reader only lacks the way to the next part.",
+  "mend.i8": "What is this stroke called in drawing?",
+  "mend.i8.why": "The outline runs around the figure; the gesture runs through it.",
+  "mend.i9": "What differs?",
+  "mend.i9.why": "One stroke through the first is upright, through the second it slants.",
+  "mend.i10": "Is the way back a fault?",
+  "mend.i10.why": "A loop with a condition is clear; a loop without one would be a trap.",
+  "mend.i11": "What will readers think?",
+  "mend.i11.why": "The same words again look like a loop; if a second person is meant, say so.",
+  "mend.i12": "Toward what does the bicycle ride, for a reader of Arabic?",
+  "mend.i12.why": "Lines start at the right there, so what looks like “forward” to an English reader goes backward.",
+  "mend.i13": "Which example breaks the sentence?",
+  "mend.i13.why": "Hebrew starts at the upper right; the other two fit the sentence.",
+  "mend.i14": "What is the likely reason?",
+  "mend.i14.why": "In a language that runs to the right, on is right and back is left.",
+  "mend.i15": "Where can a reader go wrong?",
+  "mend.i15.why": "Nothing says which word belongs to which; put each pair on one line.",
+  "mend.i16": "What kind of trouble is that?",
+  "mend.i16.why": "The order is clear, but a piece of it is missing.",
+  "mend.i17": "What does this test show?",
+  "mend.i17.why": "It shows what a listener gets; what viewers do needs another test.",
+  "mend.i18": "What does a blind visitor learn?",
+  "mend.i18.why": "The rule is only in the picture; it has to stand in the words too.",
+  "mend.i19": "What has happened?",
+  "mend.i19.why": "“Above” points to something that now stands below.",
+  "mend.i20": "Which order may a reader of English take by mistake?",
+  "mend.i20.why": "After 2 one may go down to the next row on the left and find the tall panel last.",
+  "mend.i21": "Why does that not help?",
+  "mend.i21.why": "A round table has no upper edge; numbers would work from every seat.",
+  "mend.i22": "For whom do the numbers help?",
+  "mend.i22.why": "A number says the order without a direction, and it can be spoken.",
+  "mend.i23": "What may be the reason?",
+  "mend.i23.why": "Order cannot repair words that the reader does not understand.",
+  "mend.i24": "What does the frame change?",
+  "mend.i24.why": "The reader now stops at a pretty place and still does not know where to go.",
+  "mend.i25": "Which fault is that?",
+  "mend.i25.why": "Step 3 belongs beside step 2, and now other steps stand between them.",
+  "mend.i26": "Which words at the foot of the front mend this?",
+  "mend.i26.why": "The reader lacks the way on. Only these words say where the next part is.",
+  "mend.i27": "Which words describe the gesture?",
+  "mend.i27.why": "Gesture is the main direction, as if one stroke ran through the figure. A line around it is the outline.",
+  "mend.i28": "Which column will its readers expect to come first?",
+  "mend.i28.why": "Hebrew runs from right to left, so a page begins at the upper right.",
+  "mend.i29": "Who gets the wrong order?",
+  "mend.i29.why": "A program that reads aloud follows the order in the file.",
+  "mend.i30": "What is true now?",
+  "mend.i30.why": "Both titles changed in the same way, so nothing tells which one is first."
+ }
+}

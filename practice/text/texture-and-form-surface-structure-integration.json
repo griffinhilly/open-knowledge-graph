@@ -1,0 +1,155 @@
+{
+ "title": "Marks that follow a form",
+ "intro": "You are learning how even marks crowd and bend on round things, and what they tell about the form.",
+ "errors": {
+  "keeps-the-marks-equal": {
+   "means": "You may be thinking of the pattern lying flat on a table.",
+   "next": "Roll striped or ruled paper around a can and look at the sides."
+  },
+  "crowds-the-wrong-way": {
+   "means": "You may be mixing up which part faces you.",
+   "next": "Ask: where does the surface turn away from me?"
+  },
+  "bends-the-ring-the-wrong-way": {
+   "means": "You may not be asking where your eye is.",
+   "next": "Hold a mug low, then high, and watch the rim."
+  },
+  "mixes-marks-and-tone": {
+   "means": "You may know shading as the only way to show form.",
+   "next": "Cover the shading. What do the lines alone say?"
+  }
+ },
+ "tasks": {
+  "what-do-the-marks-lie-on": {
+   "title": "What lies under the marks?",
+   "about": "This checks that you can read from the marks which surface they lie on."
+  },
+  "mend-the-marks": {
+   "title": "Mend the marks",
+   "about": "This checks that you can predict and mend marks on round and flat things."
+  },
+  "stripes-from-above": {
+   "title": "Stripes from above",
+   "materials": "paper, a pencil, a ruler, and a mug or jar to trace",
+   "setup": "Trace the mug; this is the can seen from above. Divide the circle into {n}.",
+   "say": "Below it, draw an upright rectangle just as wide: the can from the side.\nCarry each mark of the front half straight down with the ruler.\nMeasure the gaps from the middle outward and write them down.\nDraw the same rectangle again with equal gaps. From across the room, which looks round?\nAdd three rings: one at eye level, one above it and one below it.",
+   "watch": [
+    {
+     "see": "If your gaps do not shrink evenly from step to step:",
+     "means": "You are right: they shrink slowly at first, then fast near the edge.",
+     "next": "Compare the first two gaps with the last two."
+    },
+    {
+     "see": "If you carried down marks of the back half too:",
+     "means": "Then the stripes are doubled.",
+     "next": "Use only the half that faces you."
+    },
+    {
+     "see": "If your rings have corners at the ends:",
+     "means": "Each ring is an oval, and an oval has no corners.",
+     "next": "Draw the whole oval lightly, then darken the near half."
+    },
+    {
+     "see": "If the one with equal gaps looks round as well:",
+     "means": "The outline and the rings may help it.",
+     "next": "Cover the rings and look again."
+    }
+   ]
+  },
+  "same-marks-new-skin": {
+   "title": "Same marks, new surface",
+   "materials": "paper, a pencil and something round to trace",
+   "setup": "Draw a square, a ball and an upright can. Use no shading today.",
+   "say": "Fill all three with {m}.\nOn the square, keep them even everywhere. On the ball, squeeze them toward the whole rim. On the can, squeeze them at two sides.\nCover the outlines with scraps of paper. Can you still tell which is which?\nThen draw the ball once more with an even, flat pattern, on purpose.\nWrite one line about a poster or a cloth where flat is the better choice.",
+   "watch": [
+    {
+     "see": "If your ball looks like a disk:",
+     "means": "The marks near the rim are as wide as those in the middle.",
+     "next": "Make them thinner and closer in the last finger’s width."
+    },
+    {
+     "see": "If dark and light do the work:",
+     "means": "Then it is shading, not the marks.",
+     "next": "Use one pressure for all marks."
+    },
+    {
+     "see": "If your can looks like a ball:",
+     "means": "Your marks crowd at the top and bottom as well.",
+     "next": "Keep them even from top to bottom."
+    },
+    {
+     "see": "If you say that the flat one is wrong:",
+     "means": "It is a choice when it is meant.",
+     "next": "Think of a printed curtain in a comic."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "read": "The marks are even on the real thing. Here is how they look from where you stand. What do they lie on? Tap one. Then tap the check mark.",
+  "read.p": "Nothing turns away, so gaps and marks look the same everywhere.",
+  "read.c": "The wall turns away to the left and to the right only, so marks crowd at those two sides.",
+  "read.b": "The surface turns away on all sides, so marks crowd along the whole rim.",
+  "read.f": "The marks run away from you in one direction, so they shrink toward the far end.",
+  "mend.i1": "A can is 10 inches wide, with a stripe every 15 degrees around. From the middle to the edge the stripes stand at these places. What happens to the gaps? Tap one. Then tap the check mark.",
+  "mend.i1.why": "The gaps are 1.3, 1.2, 1.0, 0.8, 0.5 and 0.2 inches.",
+  "mend.i2": "A drawn can has stripes at 0, 1, 2, 3, 4 and 5 inches from its middle. What does this look like? Tap one. Then tap the check mark.",
+  "mend.i2.why": "Equal gaps say that nothing turns away from the viewer.",
+  "mend.i3": "A mug stands on a low table, below your eyes. A ring is painted around it. How does the near side of the ring look? Tap one. Then tap the check mark.",
+  "mend.i3.why": "You look at it from above, so the near side of the ring lies lower in your view than its ends.",
+  "mend.i4": "A lamp shade hangs above your eyes. A ring is painted around it. How does the near side of the ring look? Tap one. Then tap the check mark.",
+  "mend.i4.why": "You look at it from below, so the near side lies higher in your view than its ends.",
+  "mend.i5": "A tall column has a ring exactly as high as your eyes. How does it look? Tap one. Then tap the check mark.",
+  "mend.i5.why": "Seen from neither above nor below, the ring shows only its edge.",
+  "mend.i6": "What is wrong with this rule from a drawing book? Tap one. Then tap the check mark.",
+  "mend.i6.why": "The bend depends on where the eye is; one ring at eye level breaks the rule.",
+  "mend.i7": "Your eyes are 5 feet above the ground. A column has rings at 1, 3, 7 and 9 feet. Which rings bow up? Tap one. Then tap the check mark.",
+  "mend.i7.why": "Rings above the eye bow up, rings below it bow down.",
+  "mend.i8": "Your eyes are 5 feet above the ground. Which ring on the column bows most? Tap one. Then tap the check mark.",
+  "mend.i8.why": "The farther from eye level, the rounder the ring looks: 9 is 4 feet away, 2 is 3 feet away, 6 only 1.",
+  "mend.i9": "A drawn ball is covered with straight, even checks, all of one size. Many viewers see a disk. Which change would show a ball? Tap one. Then tap the check mark.",
+  "mend.i9.why": "The surface turns away near the rim, so the checks there must look squeezed.",
+  "mend.i10": "Which reply is fair? Tap one. Then tap the check mark.",
+  "mend.i10.why": "Many painters and designers lay flat patterns over round things on purpose.",
+  "mend.i11": "Dots on a ball become ovals near the rim. What form does each oval have? Tap one. Then tap the check mark.",
+  "mend.i11.why": "The surface turns away in the direction of the rim, so that direction looks short; along the rim nothing is lost.",
+  "mend.i12": "A pipe lies on the ground and runs from left to right. Even stripes run along its whole length, all the way around. Where do they crowd? Tap one. Then tap the check mark.",
+  "mend.i12.why": "The wall of a lying pipe turns away at the top and at the bottom.",
+  "mend.i13": "The marks on a floor and the marks on a can both crowd. How do you tell them apart? Tap one. Then tap the check mark.",
+  "mend.i13.why": "The floor runs away from you; the can turns away on two sides.",
+  "mend.i14": "An artist hatches a cylinder with bent lines and no shading at all. What can a viewer still see? Tap one. Then tap the check mark.",
+  "mend.i14.why": "The bend of the lines shows the form; without light and dark nothing is said about the lamp.",
+  "mend.i15": "Two drawings of the same column: in one all rings bow down, in the other all rings bow up. What differs? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Seen from above all rings bow down, seen from below all bow up.",
+  "mend.i16": "In a drawing the lower rings of a tower bow up and the upper rings bow down. What follows? Tap one. Then tap the check mark.",
+  "mend.i16.why": "Rings below the eye bow down and rings above it bow up.",
+  "mend.i17": "A word is printed around a can. The letter in the middle looks 1 inch wide. How wide does an equal letter near the edge look? Tap one. Then tap the check mark.",
+  "mend.i17.why": "The wall near the edge is turned away, so the letter looks squeezed.",
+  "mend.i18": "How can you find the right places for the stripes without any sums? Tap one. Then tap the check mark.",
+  "mend.i18.why": "On the circle the marks are even; straight lines down to the side view give the squeezed places.",
+  "mend.i19": "A cloth with even stripes hangs flat, then falls over a ball. Where do its stripes bend? Tap one. Then tap the check mark.",
+  "mend.i19.why": "The cloth takes the form of the ball, and the stripes go with the cloth.",
+  "mend.i20": "Fur is drawn on a round animal. In the middle of its body the hairs point at the viewer. How long do they look there? Tap one. Then tap the check mark.",
+  "mend.i20.why": "A hair that points at you shows little of its length; at the outline you see it from the side.",
+  "mend.i21": "A photo shows a wall of even bricks. Toward the right the bricks get shorter in width and also lower. What is the wall like? Tap one. Then tap the check mark.",
+  "mend.i21.why": "On a round column the bricks would get narrow and keep their height when seen from far away; here both shrink, as with distance.",
+  "mend.i22": "A can has 24 even stripes all the way around. You look at it from far away. About how many do you see at once? Tap one. Then tap the check mark.",
+  "mend.i22.why": "You see the half that faces you. The other half is behind.",
+  "mend.i23": "A box with even upright stripes shows you one side squarely. How do the gaps on this side look? Tap one. Then tap the check mark.",
+  "mend.i23.why": "A flat side that faces you turns away nowhere. Crowding at the edges would say that it is round.",
+  "mend.i24": "An arm hangs straight down, and its elbow is as high as your eyes. The sleeve has rings. Which rings bow down? Tap one. Then tap the check mark.",
+  "mend.i24.why": "You look down on the rings below your eyes. The ring at eye level looks straight.",
+  "mend.i25": "Equal coins lie in a row on a table, and the row runs away from you. How do the far coins look? Tap one. Then tap the check mark.",
+  "mend.i25.why": "They are farther away, and you see them more from the side. So their ovals get flatter.",
+  "mend.i26": "A ball has stripes from pole to pole, like a globe. One stripe runs down the exact middle, facing you. How does it look? Tap one. Then tap the check mark.",
+  "mend.i26.why": "It turns neither to the left nor to the right. The stripes beside it bend more and more toward the rim.",
+  "mend.i27": "An artist draws bark without any outline of the trunk. Which cracks still show that the trunk is round? Tap one. Then tap the check mark.",
+  "mend.i27.why": "The trunk turns away at both sides, so even cracks look squeezed there.",
+  "mend.i28": "You sink down, and your eyes go from above the rim of a bucket to below it. What does the near side of the rim do? Tap one. Then tap the check mark.",
+  "mend.i28.why": "From above, the near side lies lower in your view. From below, it lies higher.",
+  "mend.i29": "A checked floor is drawn with checks of one size up to the far wall. What does it look like? Tap one. Then tap the check mark.",
+  "mend.i29.why": "Marks that stay equal say that the surface faces you. A floor needs checks that shrink toward the far end.",
+  "mend.i30": "A round pot is covered with equal round dots. Which ones do you draw as full circles? Tap one. Then tap the check mark.",
+  "mend.i30.why": "Only where the wall faces you do you see a dot in full. Toward the sides the dots become thin ovals."
+ }
+}

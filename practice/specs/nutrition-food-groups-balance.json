@@ -1,0 +1,917 @@
+{
+ "topic": "nutrition-food-groups-balance",
+ "learner": "self",
+ "understand": {
+  "five": "vegetables, fruit, grains, protein foods, milk and foods like it; beans count in two; fats stand beside",
+  "why": "each group brings something else, so different foods help each other",
+  "join": "balance means that something joins, over some days, not that something is taken away",
+  "all": "every kitchen, every budget and every faith can fill the groups; canned and frozen count",
+  "words": "no food is good or bad, and no food has to be earned",
+  "help": "if you often worry about food or your body, tell a grown-up you trust; a doctor, school nurse or counselor can help; it is nobody’s fault"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "puts foods of many kitchens into groups"
+  },
+  "join": {
+   "claim": "transfer",
+   "does": "finds what could join a meal and answers sayings about food"
+  },
+  "dish": {
+   "claim": "produce",
+   "does": "builds groups into dishes from three kitchens"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers a remark about food without a grade"
+  }
+ },
+ "errors": {
+  "one-food-one-group": {
+   "looks": "puts a food by looks or by its place in the shop",
+   "suggests": "shops sort by shelves",
+   "next": "ask: what plant or animal is it from, and what does it bring?"
+  },
+  "good-food-bad-food": {
+   "looks": "gives foods grades",
+   "suggests": "many people talk like that",
+   "next": "say what it brings, and leave out the grade"
+  },
+  "takes-away": {
+   "looks": "tries to balance by taking food away",
+   "suggests": "rules often begin with no",
+   "next": "ask: what could join it?"
+  },
+  "every-plate-perfect": {
+   "looks": "wants all groups on every single plate",
+   "suggests": "pictures show one plate",
+   "next": "look at some days, not at one plate"
+  },
+  "only-one-kitchen": {
+   "looks": "knows balance only from one kitchen",
+   "suggests": "books show the same plate again and again",
+   "next": "name a dish from another home"
+  },
+  "waits-alone": {
+   "looks": "keeps a friend’s trouble to themselves",
+   "suggests": "it seems private, or seems to pass",
+   "next": "ask: which grown-up can help?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-group",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "grp",
+    "groups": {
+     "v": "vegetables",
+     "f": "fruit",
+     "g": "grains",
+     "p": "protein foods",
+     "m": "milk and foods like it"
+    },
+    "items": [
+     {
+      "t": "okra",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "bok choy",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "cassava leaves",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "nopales: cactus pads",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "beets",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "kimchi",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "callaloo greens",
+      "g": "v",
+      "e": {
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "mango",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "dates",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "frozen berries",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "guava",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "canned peaches",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "lychees",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "raisins",
+      "g": "f",
+      "e": {
+       "v": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "corn tortillas",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "injera",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "congee",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "oatmeal",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "couscous",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "soba noodles",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "millet porridge",
+      "g": "g",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "p": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "lentils",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "canned sardines",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "tempeh",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "eggs",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "peanut stew",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "goat meat",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "pumpkin seeds",
+      "g": "p",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "m": "one-food-one-group"
+      }
+     },
+     {
+      "t": "kefir",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "plain yogurt",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "cheddar",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "lassi without sugar",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "soy drink with calcium",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "labneh",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     },
+     {
+      "t": "cottage cheese",
+      "g": "m",
+      "e": {
+       "v": "one-food-one-group",
+       "f": "one-food-one-group",
+       "g": "one-food-one-group",
+       "p": "one-food-one-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-could-join",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "joi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rice with butter, day after day this week, since money is short.",
+      "a": "beans, an egg or canned corn",
+      "no": {
+       "nothing, just swap the rice for something": "takes-away",
+       "only fresh fish and berries": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Noodle soup with egg and spring onion.",
+      "a": "grains, protein foods, vegetables",
+      "no": {
+       "only grains, for it is a noodle dish": "one-food-one-group",
+       "none, soup is a drink": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Pizza with tomato, cheese and mushrooms.",
+      "a": "grain, vegetables, milk foods",
+      "no": {
+       "a bad food without any group": "good-food-bad-food",
+       "protein only, because of the oven": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Breakfast had no vegetables.",
+      "a": "no, other meals follow",
+      "no": {
+       "yes, each plate needs all groups": "every-plate-perfect",
+       "yes, and lunch must make up for it": "every-plate-perfect"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Carbs are bad.”",
+      "a": "bread and rice feed half the world",
+      "no": {
+       "that all bread is bad for all people": "good-food-bad-food",
+       "that they should be eaten only at night": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Fat has no job in the body.”",
+      "a": "it helps to take up some vitamins",
+      "no": {
+       "it is only there to be avoided": "good-food-bad-food",
+       "it is a kind of water": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Beans stand in two groups.",
+      "a": "protein foods and vegetables",
+      "no": {
+       "fruit and grains": "one-food-one-group",
+       "milk foods and grains": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A potato: in the ground, starchy, eaten like bread.",
+      "a": "vegetables",
+      "no": {
+       "grains": "one-food-one-group",
+       "protein foods": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tomato: a fruit for the plant expert.",
+      "a": "a vegetable",
+      "no": {
+       "a grain": "one-food-one-group",
+       "a milk food": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Coconut oil, butter, olive oil.",
+      "a": "none: fats stand beside the groups",
+      "no": {
+       "milk foods, all three of them": "one-food-one-group",
+       "fruit, since they come from plants": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lina drinks no milk; it hurts her stomach.",
+      "a": "soy drink with calcium, tofu",
+      "no": {
+       "nothing: calcium is only in milk": "only-one-kitchen",
+       "more bread, the whiter the better": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ravi’s family eats no meat.",
+      "a": "lentils, beans, eggs, nuts, tofu",
+      "no": {
+       "from nowhere: that cannot work": "only-one-kitchen",
+       "only from pills or powders out of a shop": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Halal, kosher, no beef, no pork.",
+      "a": "each group can still be filled",
+      "no": {
+       "the protein group stays empty": "only-one-kitchen",
+       "the groups are not for them": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A picture shows a plate with fork, salmon and broccoli.",
+      "a": "bowls, stews and shared dishes",
+      "no": {
+       "nothing: food has to look like this": "only-one-kitchen",
+       "the only right way to eat": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One poster shows a plate, another one a pyramid.",
+      "a": "the pictures change over time",
+      "no": {
+       "one of them is for rich people only": "good-food-bad-food",
+       "one of them shows food, one does not": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Dessert ruins a meal.”",
+      "a": "cake can be part of a good day",
+      "no": {
+       "cake has to be earned by running": "good-food-bad-food",
+       "cake is no food at all, only a treat": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Amir likes only five foods. Dinner turns into a fight.",
+      "a": "a new food beside a liked one",
+      "no": {
+       "the five foods go off the table": "takes-away",
+       "a grade for each new bite he eats": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Canned corn, frozen spinach, fresh carrots.",
+      "a": "all three",
+      "no": {
+       "only the fresh carrots": "good-food-bad-food",
+       "only the ones without a can": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A guest calls Mei’s chicken feet strange.",
+      "a": "“How do you eat them?”",
+      "no": {
+       "“We have real food at home.”": "only-one-kitchen",
+       "“That is not in any group.”": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A friend cuts out one group after another and is often cold and tired.",
+      "a": "tell a grown-up; say that you care",
+      "no": {
+       "say nothing and wait for some weeks": "waits-alone",
+       "promise to keep it a secret for good": "waits-alone"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Half the plate empty, and Tom is still hungry.",
+      "a": "more food; hunger is a signal",
+      "no": {
+       "praise for his strong will": "good-food-bad-food",
+       "a different plate with all the groups": "every-plate-perfect"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Beans, rice, salsa, avocado, cheese in one burrito.",
+      "a": "four: all but fruit",
+      "no": {
+       "only one: it is one thing": "one-food-one-group",
+       "none: it is only fast food": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An app gives each food a red, yellow or green light.",
+      "a": "your day, your needs, your joy",
+      "no": {
+       "whether red is a color": "one-food-one-group",
+       "which foods must never be eaten": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The school lunch: chili, cornbread, an orange, milk.",
+      "a": "protein foods and vegetables",
+      "no": {
+       "only a spice, that is no group": "one-food-one-group",
+       "fruit, because chili is so red": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Zoe’s plate: rice, chicken and mango.",
+      "a": "grains, protein foods and fruit",
+      "no": {
+       "only two, for rice is a side dish": "one-food-one-group",
+       "milk foods and grains": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A friend says: “I ate white bread. That was bad of me.”",
+      "a": "“Bread is food, and you did nothing wrong.”",
+      "no": {
+       "“Then eat brown bread next time.”": "good-food-bad-food",
+       "“Yes, try harder.”": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Fresh berries cost too much in January.",
+      "a": "frozen berries, canned peaches or raisins",
+      "no": {
+       "nothing before the summer": "every-plate-perfect",
+       "berry candy": "one-food-one-group"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A family eats with hands from one big shared dish.",
+      "a": "yes, they are in the stew and in the flatbread",
+      "no": {
+       "no, groups need a plate with parts": "only-one-kitchen",
+       "no, only with forks": "only-one-kitchen"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your friend often skips lunch and says food is scary.",
+      "a": "stay kind, and tell a grown-up you trust",
+      "no": {
+       "keep it to yourself": "waits-alone",
+       "watch each bite and write it down": "waits-alone"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A menu for five days has no milk foods. One person cannot have milk.",
+      "a": "soy drink with calcium, tofu made with calcium, greens",
+      "no": {
+       "cream, since it is not white milk": "one-food-one-group",
+       "more rice": "one-food-one-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-in",
+   "can": "dish",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a pot of plain rice",
+      "ideas": "lentils and spinach; egg and kimchi; beans and salsa; peanut stew with greens"
+     },
+     {
+      "start": "a stack of flatbreads",
+      "ideas": "chickpeas and tomato; yogurt and cucumber; eggs and peppers"
+     },
+     {
+      "start": "a pan of cooked potatoes",
+      "ideas": "herring and beet; cheese and leek; curry with peas"
+     },
+     {
+      "start": "a bowl of noodles",
+      "ideas": "tofu and bok choy; tomato and lentils; peanut sauce and carrots"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the start: {start}",
+   "ask": "invent three dishes from three kitchens | write which groups came along | make one of them with food from cans and the dry shelf only | make one for a guest who is allergic to milk or peanuts | ideas: {ideas} | which one would you like to eat with someone?",
+   "watch": [
+    {
+     "see": "If you took away the start",
+     "means": "It is good food.",
+     "next": "Put it back and ask what joins it."
+    },
+    {
+     "see": "If all three dishes come from one kitchen",
+     "means": "The world is big.",
+     "next": "Ask a neighbor or a classmate what they put with it."
+    },
+    {
+     "see": "If your cheap dish is as good as the others",
+     "means": "Many famous dishes began like that.",
+     "next": "Give it a proud name."
+    },
+    {
+     "see": "If you began to count or to grade",
+     "means": "That is not the task.",
+     "next": "Go back to colors, smells and names."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  },
+  {
+   "id": "answer-kindly",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a friend: “I was bad today, I had fries.”",
+      "idea": "you were not bad, you ate; was it fun? what are you doing later?"
+     },
+     {
+      "who": "an uncle: “Seconds? Really?”",
+      "idea": "yes, I am still hungry; it tastes good"
+     },
+     {
+      "who": "a classmate to another: “Free lunch? Cheap food.”",
+      "idea": "it is lunch, and I am glad when everybody eats"
+     },
+     {
+      "who": "a poster: “Clean eating starts today!”",
+      "idea": "food is not dirty; what does the poster want to sell?"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody says: {who}",
+   "ask": "write what the words may do to the person who hears them | write an answer of one or two sentences, kind and clear | say it aloud | one idea: {idea} | to whom could you go if such words follow you around?",
+   "watch": [
+    {
+     "see": "If your answer grades the food back",
+     "means": "Then it is still about good and bad.",
+     "next": "Say what people did or felt."
+    },
+    {
+     "see": "If you wrote a sentence about someone’s body",
+     "means": "Bodies are not a topic for others.",
+     "next": "Turn it to what they enjoy."
+    },
+    {
+     "see": "If your answer is short and friendly",
+     "means": "It can be used tomorrow.",
+     "next": "Practice it once more."
+    },
+    {
+     "see": "If the remark hurts you because you hear it often",
+     "means": "That is not your fault.",
+     "next": "Tell a grown-up you trust."
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help"
+  }
+ ],
+ "left_out": {
+  "portions, energy, plates measured": "nobody counts or measures",
+  "the new drawing of 2026": "only told that pictures change",
+  "planning a day": "planning-a-balanced-daily-menu"
+ },
+ "lines": {
+  "grp": "to which group does it belong?",
+  "grp.v": "leaves, roots, stems and other plant parts that are not sweet fruit",
+  "grp.f": "the sweet or sour, juicy part around seeds",
+  "grp.g": "grain seeds such as wheat, rice, corn, millet or buckwheat, and what is made of them",
+  "grp.p": "meat, fish, eggs, beans, nuts, seeds, tofu",
+  "grp.m": "milk, yogurt, cheese, and soy drink with calcium",
+  "joi.i1": "what could join it cheaply?",
+  "joi.i1.why": "rice stays; school meals, food banks and SNAP help many families",
+  "joi.i2": "which groups are in it?",
+  "joi.i2.why": "one bowl can hold several groups",
+  "joi.i3": "what is it?",
+  "joi.i3.why": "foods from several groups on one piece of bread",
+  "joi.i4": "is something wrong?",
+  "joi.i4.why": "look at some days together",
+  "joi.i5": "what is left out?",
+  "joi.i5.why": "grains give energy and fiber; no whole group is bad",
+  "joi.i6": "what is right?",
+  "joi.i6.why": "cells and the brain need it too",
+  "joi.i7": "which two?",
+  "joi.i7.why": "they bring much protein and are plants with fiber",
+  "joi.i8": "which group in US lists?",
+  "joi.i8.why": "it is a starchy vegetable, though it often takes the place of bread",
+  "joi.i9": "and in the kitchen lists?",
+  "joi.i9.why": "groups follow how we eat a food, not only the plant",
+  "joi.i10": "which of the five groups?",
+  "joi.i10.why": "they are needed, but they are not one of the five",
+  "joi.i11": "what could give calcium?",
+  "joi.i11.why": "a doctor can find out what hurts and what helps",
+  "joi.i12": "where does protein come from?",
+  "joi.i12.why": "millions of families eat this way",
+  "joi.i13": "what does that mean for the groups?",
+  "joi.i13.why": "every group has many foods",
+  "joi.i14": "what does it leave out?",
+  "joi.i14.why": "groups fit into a stew or a taco as well",
+  "joi.i15": "why?",
+  "joi.i15.why": "the US used a plate from 2011 to 2025 and brought back a pyramid in 2026; the groups stay useful",
+  "joi.i16": "what is calmer?",
+  "joi.i16.why": "no food has to be earned",
+  "joi.i17": "what helps more?",
+  "joi.i17.why": "liking takes time; if it is hard for long, a doctor can help",
+  "joi.i18": "which one counts as vegetables?",
+  "joi.i18.why": "canned and frozen food keeps well and often costs less",
+  "joi.i19": "what is a better sentence?",
+  "joi.i19.why": "they are a protein food with a long history",
+  "joi.i20": "what do you do?",
+  "joi.i20.why": "this can be a sign of an eating disorder; early help works",
+  "joi.i21": "what is right?",
+  "joi.i21.why": "bodies need more in years of growth",
+  "joi.i22": "how many of the five groups?",
+  "joi.i22.why": "vegetables, grains, protein foods, milk foods; avocado counts as a vegetable in US lists",
+  "joi.i23": "what can it not know?",
+  "joi.i23.why": "one color for a food says nothing about a whole week",
+  "joi.i24": "what is hidden in the chili?",
+  "joi.i24.why": "beans or meat, tomato and onion",
+  "joi.i25": "Which groups are there?",
+  "joi.i25.why": "Rice is a grain, chicken a protein food and mango a fruit.",
+  "joi.i26": "What is a kind answer?",
+  "joi.i26.why": "Eating is not a matter of being good or bad. If such thoughts come often, a grown-up can help.",
+  "joi.i27": "What could bring fruit to the table?",
+  "joi.i27.why": "Frozen, canned and dried fruit belong to the group just like fresh fruit.",
+  "joi.i28": "Can you find the groups there?",
+  "joi.i28.why": "The groups are about what is eaten, not about plates.",
+  "joi.i29": "What do you do?",
+  "joi.i29.why": "Fear of food can be a sign of an eating disorder. It is nobody’s fault, and early help is worth it.",
+  "joi.i30": "What could join it for calcium?",
+  "joi.i30.why": "Several foods bring calcium. The label tells whether it was added."
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002093.htm",
+  "https://cales.arizona.edu/news/new-food-pyramid-explained",
+  "https://policylab.chop.edu/node/22378",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html",
+  "signs of eating disorders: practice/SAFETY-FACTS.md and general knowledge (not opened again)",
+  "https://medlineplus.gov/eatingdisorders.html (opened by the checker)"
+ ]
+}

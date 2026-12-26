@@ -21,61 +21,94 @@ status: validated
 # Segments and Distance
 
 ## Core Idea
-A line segment is a portion of a line bounded by two endpoints. The distance between two points is the length of the segment connecting them, always a nonneg value. On a number line, distance is computed via absolute value of the difference. The Segment Addition Postulate states that if B is between A and C, then AB + BC = AC. This concept underpins all measurement in geometry.
+A segment is the part of a line between two end points.
+Its length is the distance between them, which is zero or more, never negative.
+On a number line, subtract and take the absolute value: |a − b|.
+If B lies between A and C on the segment, the parts add up: AB + BC = AC.
+In the plane, the distance comes from a right triangle of steps across and up.
 
 ## How It's Best Learned
-Start on a number line where distance = |a - b|. Then move to the coordinate plane and derive the distance formula from the Pythagorean theorem. Give problems where students must use the Segment Addition Postulate to find unknown lengths. Reinforce that distance is always positive.
+1. On a number line, mark −4 and 9. Count the steps, then check that |−4 − 9| = 13.
+2. Turn it around: |9 − (−4)| gives the same.
+3. Mark B at 2 between them. Then 6 + 7 = 13.
+4. Now use squared paper. From (1, 2) to (4, 6) you go 3 across and 4 up.
+5. Draw the right triangle. Work out 3² + 4² = 25. The root of 25 is 5.
+6. Compare with the way along the grid, which is 7. The straight way is shorter.
+
+If you are stuck, draw it and write each known length on the drawing.
 
 ## Common Misconceptions
-- Forgetting absolute value and getting negative distances.
-- Confusing "between" in everyday language with the geometric definition (B is between A and C only if A, B, C are collinear and AB + BC = AC).
-- Applying the distance formula but forgetting to square the differences or forgetting the square root.
+- “From 3 to −5 it is −8.” A distance is never negative, so it is 8.
+- “B is between A and C, so it is the middle.” B can be anywhere on the segment.
+- “From (1, 2) to (4, 6) it is 3 + 4 = 7.” That is the way along the grid. Straight it is 5.
+- “√(9 + 16) is 3 + 4.” Add first, and then √25 = 5.
+- “AB + BC = AC for any three points.” Only if B lies on the segment AC.
 
 ## Questions
 
 ```yaml
-- question: "Point A is at position 3 on a number line, point C is at position 11, and point B is between A and C at position 7. What is AB + BC, and what does this tell you?"
+- question: "On a number line A is at 3, B at 7 and C at 12. What is AB + BC?"
   type: multiple-choice
   options:
-    - "AB + BC = 4 + 4 = 8; this is a coincidence for this specific case"
-    - "AB + BC = 4 + 4 = 8 = AC; this confirms the Segment Addition Postulate because B lies between A and C"
-    - "AB + BC = 7 + 4 = 11; you add the position of B to the remaining distance"
-    - "AB + BC cannot be computed without knowing if A, B, C are collinear"
+    - "4"
+    - "9"
+    - "12"
+    - "19"
   answer: 1
-  explanation: "AB = |7 − 3| = 4 and BC = |11 − 7| = 4, so AB + BC = 8 = AC = |11 − 3|. This illustrates the Segment Addition Postulate: when B lies between A and C on a line, the two partial lengths add to the total. Option D is wrong because on a number line, collinearity is given — all three points are on the same line by definition."
+  explanation: "Here AB = 4 and BC = 5, which makes 9. That is the same as AC = 12 − 3, because B lies between A and C. The number 12 is only the place of C, and 19 adds places."
 
-- question: "A student computes the distance from point P at (1, 2) to point Q at (4, 6) as (4−1) + (6−2) = 7. What error did they make?"
+- question: "Tom finds the distance from (1, 2) to (4, 6) as 3 + 4 = 7. What is the distance?"
   type: multiple-choice
   options:
-    - "They should have computed (4+1) + (6+2) = 13 instead"
-    - "They added the horizontal and vertical differences directly instead of using the Pythagorean theorem: d = √(3² + 4²) = 5"
-    - "They forgot to take the absolute value of each difference before adding"
-    - "Distance in the coordinate plane cannot be computed from coordinates alone"
+    - "7"
+    - "5"
+    - "25"
+    - "13"
   answer: 1
-  explanation: "The distance formula d = √((x₂−x₁)² + (y₂−y₁)²) comes from the Pythagorean theorem. The horizontal gap (3) and vertical gap (4) are the legs of a right triangle; the actual distance is the hypotenuse: √(9 + 16) = √25 = 5. Simply adding the differences gives the sum of the legs, not the hypotenuse — a common error that ignores the geometry underlying the formula."
+  explanation: "The steps 3 across and 4 up are the short sides of a right triangle, so 9 + 16 = 25 and the root is 5. The number 7 is the way along the grid, and 25 comes before the root. The number 13 adds coordinates instead of subtracting."
 
 - question: "Distance between two points can be negative if the second point is to the left of the first on a number line."
   type: true-false
   answer: false
-  explanation: "Distance is always nonnegative. On a number line, distance is computed as |a − b|, and the absolute value ensures a positive result regardless of order. If A is at 8 and B is at 3, then AB = |3 − 8| = |−5| = 5, not −5. Directed distance (displacement) can be negative, but distance — which measures 'how far apart' — never can."
+  explanation: "A distance is never negative. It is 0 when A and B are the same point. If A is at 8 and B is at 3, the distance is |3 − 8| = |−5| = 5."
 
-- question: "The Segment Addition Postulate applies only when B lies between A and C on the same line — not merely between them in everyday language."
+- question: "The rule AB + BC = AC holds only when B lies on the segment from A to C."
   type: true-false
   answer: true
-  explanation: "The geometric definition of 'between' is stricter than the everyday meaning. B is geometrically between A and C only if (1) all three points are collinear — on the same line — and (2) AB + BC = AC. If B is not on the line through A and C, you cannot use the postulate, even if B is spatially 'between' them in some loose sense. This precision matters in proofs and in problems where B's position must be established, not assumed."
+  explanation: "B is between A and C only when it lies on the segment from A to C. Then AB + BC = AC. If B lies beside the segment, the way over B is longer than AC."
 
-- question: "Why do we use the absolute value when computing distance on a number line, and why is it not needed explicitly in the coordinate-plane distance formula?"
+- question: "Why do you need the absolute value for a distance on a number line, but no bars in the distance rule for the plane?"
   type: short-answer
-  answer: "On a number line, subtraction can yield a negative result depending on order (e.g., 3 − 7 = −4), but distance is always positive, so we write |a − b|. In the coordinate-plane formula, each difference is squared before taking the square root — squaring automatically makes the result nonnegative — so the absolute value is built into the squaring step."
-  explanation: "This reveals the structural relationship between the number-line and coordinate-plane formulas: they are the same idea. The number-line version uses |a − b| to ensure positivity; the coordinate-plane version achieves the same result by squaring. Understanding this connection shows that the distance formula is not a separate rule to memorize but the Pythagorean theorem applied to coordinate differences."
+  answer: "A distance is never negative. But 3 − 7 = −4, so you need the bars and write |a − b|. In the plane, each difference is squared. A square is never negative, so no bars are needed."
+  explanation: "Both ways get rid of the minus sign. On the line, the bars do it. In the plane, the square does it. The formula in the plane is the Pythagorean theorem."
 ```
 
 ## Explainer
 
-From your work with points, lines, and planes, you know that a line extends infinitely in both directions. A **line segment** is what you get when you cut a line between two specific **endpoints** — it has a definite start and a definite end. The length of that segment is the **distance** between the two endpoints. Distance is always a nonnegative number; it measures "how far apart," not "which direction."
+How far is it from your home to a friend’s home? Along the roads it may be long. In a straight line, as a bird flies, it is shorter. Here you learn to work out straight distances.
 
-On a number line, computing distance is straightforward: just subtract and take the absolute value. If point A is at position 2 and point B is at position 7, then AB = |7 − 2| = 5. You need the absolute value (a concept you already know) because subtraction can produce a negative number, but distance cannot be negative. Whether you compute 7 − 2 or 2 − 7, the absolute value gives you the same positive answer.
+A **segment** is a part of a line with two end points. Its length is the distance between them. A length is zero or more.
 
-In the coordinate plane, the same idea extends using the **distance formula**: d = √((x₂ − x₁)² + (y₂ − y₁)²). This formula comes directly from the Pythagorean theorem — the horizontal gap and vertical gap between two points form the legs of a right triangle, and the segment connecting the points is the hypotenuse. Squaring automatically removes the sign issue (so you do not need the absolute value), and the square root recovers the length.
+On a number line, subtract and take the absolute value: |a − b|. From 2 to 7 it is 5, in either order.
 
-The **Segment Addition Postulate** formalizes what it means for one point to lie between two others: B is between A and C (in the geometric sense) if and only if AB + BC = AC. This sounds obvious, but the postulate pins down the word "between" precisely — B must lie on the same line as A and C, and the two partial lengths must add to the total. This postulate is the engine behind almost every "find the missing length" problem in geometry, and it is the foundation for the midpoint concept you will encounter next.
+Now take three points. If B lies on the segment AC, then AB + BC = AC. This is called the **Segment Addition Postulate**, a rule we accept without proof. Between does not mean in the middle. B can be close to one end.
+
+In the plane, you cannot just count along one line. The steps across and the steps up make the two short sides of a right triangle. The distance is its longest side.
+
+Here is a worked example. How far is it from (−2, 1) to (4, 9)?
+
+Find the steps across:
+4 − (−2) = 6
+Find the steps up:
+9 − 1 = 8
+Square each and add:
+6² + 8² = 36 + 64 = 100
+Take the root:
+√100 = 10
+So the distance is 10. Check it: it is longer than 8, and shorter than 6 + 8 = 14.
+
+Written as a rule:
+d = √((x₂ − x₁)² + (y₂ − y₁)²)
+The order of the points does not matter, because each difference is squared.
+
+This also shows why going over a third point is longer. If that point is not on the segment, the two legs together are more than the straight distance. That matches what you see when you cut across a field instead of walking round it.

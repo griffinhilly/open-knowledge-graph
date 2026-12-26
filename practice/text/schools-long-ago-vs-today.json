@@ -29,6 +29,10 @@
   "not-in-the-story": {
    "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
    "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "still-done-today": {
+   "means": "Your child may think that this belongs to the old days only, but it is still done.",
+   "next": "Ask, \"Have you seen this at your school?\""
   }
  },
  "tasks": {

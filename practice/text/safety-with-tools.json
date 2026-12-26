@@ -25,6 +25,10 @@
   "hides-it": {
    "means": "Your child may be afraid of a scolding.",
    "next": "Say, \"I am always glad when you tell me.\""
+  },
+  "careful-beside-a-grown-up": {
+   "means": "Your child is being careful, which is good. Together with a grown-up, this tool is allowed.",
+   "next": "Ask, \"Who must stand beside you when you use it?\""
   }
  },
  "tasks": {

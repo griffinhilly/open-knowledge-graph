@@ -1,0 +1,148 @@
+{
+ "title": "Typography",
+ "intro": "You are learning the names of letter parts and spaces, and what makes text readable.",
+ "errors": {
+  "mixes-the-three-spaces": {
+   "means": "All three are gaps, so they are easy to mix up.",
+   "next": "Ask: is it between lines, between all letters, or between two letters?"
+  },
+  "wrong-letter-part": {
+   "means": "The names of the letter parts sound alike.",
+   "next": "Draw the baseline first, then ask whether the part is above it or below."
+  },
+  "forgets-large-text": {
+   "means": "There are two limits, one for normal text and one for large text.",
+   "next": "Ask how many points the text has and whether it is bold."
+  },
+  "nearly-is-enough": {
+   "means": "You may think that 4.48 is as good as 4.5.",
+   "next": "Look for the words “at least”."
+  },
+  "taste-for-reading": {
+   "means": "How a type feels and how well it is read are both judged at a glance.",
+   "next": "Ask who read it and what was counted."
+  }
+ },
+ "tasks": {
+  "which-space-is-it": {
+   "title": "Which space is it?",
+   "about": "This checks that you can tell leading, tracking and kerning apart."
+  },
+  "can-it-be-read": {
+   "title": "Can it be read?",
+   "about": "This checks that you can use the parts of letters and the numbers for readable text."
+  },
+  "same-words-four-ways": {
+   "title": "Same words, two ways",
+   "materials": "paper, pencil, ruler and a book to copy from",
+   "setup": "Text: {x}.\nChange: {c}.",
+   "say": "First draw light lines: a baseline for each row, and a line for the height of the small x. Write the text by hand the first way, then the second. Keep the letter size and pencil the same.\nRead each aloud, or let somebody read, and mark every slip. Which had fewer slips? Which do you like more? Write the two answers apart. Hold both at one arm’s length, then three. Does the answer change?",
+   "watch": [
+    {
+     "see": "If you changed size and spacing together:",
+     "means": "Nobody knows now which one helped.",
+     "next": "Copy it again with the size as before."
+    },
+    {
+     "see": "If there are no slips in either one:",
+     "means": "The text is short.",
+     "next": "Try from farther away, or with a page of text."
+    },
+    {
+     "see": "When your favorite had more slips:",
+     "means": "Liking and reading are two things.",
+     "next": "Ask where you would use each."
+    }
+   ]
+  },
+  "letters-on-their-lines": {
+   "title": "Letters on their lines",
+   "materials": "pencil and paper",
+   "setup": "Word: {w}.",
+   "say": "Draw four level lines: the top of tall letters, the height of the small x, the baseline and the bottom of tails. Write the word large between them. Mark each ascender with “a” and each descender with “d”.\nWrite it again with a higher small x, keeping the outer lines. Which looks larger from across the room? Tell someone who cannot see it how the letter g stands on the lines.",
+   "watch": [
+    {
+     "see": "If your g stands on the baseline with its tail:",
+     "means": "Many people write it that way by hand.",
+     "next": "Let the round part stand on the line and the tail hang below."
+    },
+    {
+     "see": "If you marked t just like d:",
+     "means": "A t is often shorter than a d.",
+     "next": "Check that it rises above the small x; then it counts, only less."
+    },
+    {
+     "see": "If both versions look alike:",
+     "means": "The change was too small.",
+     "next": "Make the small x half as high again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gap": "Which space was changed? Tap one. Then tap the check mark.",
+  "gap.l": "The lines have moved up or down; the letters in each line are as before.",
+  "gap.t": "Every gap between letters in the text has changed by the same step.",
+  "gap.k": "Only the gap between two certain letters has changed.",
+  "read.i1": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i1.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 4.48 is less.",
+  "read.i2": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i2.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 4.6 is enough.",
+  "read.i3": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i3.why": "Text of 24 points counts as large, so the limit is 3 to 1; 3.2 is enough.",
+  "read.i4": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i4.why": "Text of 24 points counts as large, so the limit is 3 to 1; 2.9 is less.",
+  "read.i5": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i5.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 3.8 is less.",
+  "read.i6": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i6.why": "Text of 12 points counts as normal, so the limit is 4.5 to 1; 7.1 is enough.",
+  "read.i7": "Which letters reach below the baseline? Tap one. Then tap the check mark.",
+  "read.i7.why": "The tail of g hangs under the line; d rises above.",
+  "read.i8": "Which letters reach below the baseline? Tap one. Then tap the check mark.",
+  "read.i8.why": "The p’s and the y hang below the line; the h rises above.",
+  "read.i9": "Which letters reach below the baseline? Tap one. Then tap the check mark.",
+  "read.i9.why": "The j and the p reach below the line; u and m stand on it.",
+  "read.i10": "Which letters have an ascender? Tap one. Then tap the check mark.",
+  "read.i10.why": "The b and the d rise above the height of a small x; the e does not.",
+  "read.i11": "Which of them looks larger in a paragraph? Tap one. Then tap the check mark.",
+  "read.i11.why": "Most letters of a text are small ones, so their height makes the difference.",
+  "read.i12": "What does the standard for easy reading (level AAA) say? Tap one. Then tap the check mark.",
+  "read.i12.why": "Long lines can make it hard for some readers to find the start of the next one.",
+  "read.i13": "Is that large text for the web standard? Tap one. Then tap the check mark.",
+  "read.i13.why": "Large means 18 points, or 14 points if it is bold.",
+  "read.i14": "What will happen? Tap one. Then tap the check mark.",
+  "read.i14.why": "With so few words, the leftover room goes into four gaps; over several lines they form rivers.",
+  "read.i15": "What do reviews of the studies say? Tap one. Then tap the check mark.",
+  "read.i15.why": "Size, contrast and spacing matter more surely than the small feet of letters.",
+  "read.i16": "What kind of sentence is that? Tap one. Then tap the check mark.",
+  "read.i16.why": "Others may feel something else; to know how it is read, let people read.",
+  "read.i17": "What should be changed first? Tap one. Then tap the check mark.",
+  "read.i17.why": "The trouble is between the rows; one and a half times 16 is 24.",
+  "read.i18": "Where would that hurt most? Tap one. Then tap the check mark.",
+  "read.i18.why": "Each letter of an address matters, and small loops run together.",
+  "read.i19": "What must not happen? Tap one. Then tap the check mark.",
+  "read.i19.why": "Fewer words a line and a longer page are normal; text that cannot be read any more is the fault.",
+  "read.i20": "From where to where should it be measured? Tap one. Then tap the check mark.",
+  "read.i20.why": "The baseline is the same for all lines, whichever letters are in them.",
+  "read.i21": "What is the best reply? Tap one. Then tap the check mark.",
+  "read.i21.why": "Half of the contrast that the standard asks for is missing, above all for older eyes.",
+  "read.i22": "What may you say? Tap one. Then tap the check mark.",
+  "read.i22.why": "Speed was measured with this text and these people; beauty was not.",
+  "read.i23": "Which test fits best? Tap one. Then tap the check mark.",
+  "read.i23.why": "Test where it will be used; what is clear at a desk can blur at a distance.",
+  "read.i24": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i24.why": "Text of 18 points counts as large, so the limit is 3 to 1; 3.4 is enough.",
+  "read.i25": "Does it meet the web standard for contrast? Tap one. Then tap the check mark.",
+  "read.i25.why": "14 points count as large only in bold. So the limit is 4.5 to 1, and 4.2 is less.",
+  "read.i26": "Which letters have an ascender? Tap one. Then tap the check mark.",
+  "read.i26.why": "The b and both l’s rise above the height of a small x; the a does not.",
+  "read.i27": "Which letters reach below the baseline? Tap one. Then tap the check mark.",
+  "read.i27.why": "All three letters stand on the baseline and end there.",
+  "read.i28": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "read.i28.why": "1.5 × 10 = 15. One multiplies by one and a half; one does not add it.",
+  "read.i29": "What should be changed? Tap one. Then tap the check mark.",
+  "read.i29.why": "Kerning is the space between one pair. Tracking would move all the letters.",
+  "read.i30": "Which result counts first here? Tap one. Then tap the check mark.",
+  "read.i30.why": "In a flood people must understand quickly. Reading time was measured, and it fits this aim."
+ }
+}

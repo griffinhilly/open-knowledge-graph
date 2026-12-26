@@ -25,6 +25,10 @@
   "reads-more-than-stands-there": {
    "means": "You may be making a law of one study or one number.",
    "next": "Ask who was studied, how long and compared with what."
+  },
+  "wants-to-miss-nothing": {
+   "means": "You may want to miss nothing, but this only tries to bring you back.",
+   "next": "Ask what you would lose if it never came."
   }
  },
  "tasks": {

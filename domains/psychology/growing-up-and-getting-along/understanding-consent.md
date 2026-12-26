@@ -21,63 +21,90 @@ status: draft
 # Understanding Consent
 
 ## Core Idea
-Consent means giving and receiving clear, voluntary permission. It applies to physical touch, sharing personal information, borrowing belongings, and many other situations. Real consent is freely given (no pressure), specific (agreeing to one thing does not mean agreeing to everything), and reversible (you can change your mind). Understanding consent is about respecting other people's autonomy and expecting the same respect for your own.
+Consent is a free yes to one particular thing. It counts for touch, pictures, secrets and things. Silence is not a yes, and neither is a yes under pressure. You may take your yes back at any time, with no reason. No grown-up, and nobody much older than you, may ever touch you sexually or ask for such pictures. No yes makes that right, and it is never your fault.
 
 ## How It's Best Learned
-Discuss everyday consent scenarios: borrowing a friend's phone, sharing someone's photo online, physical affection like hugs. Practice asking for consent and giving or declining it clearly. Analyze scenarios where consent was and was not present and discuss the impact. Establish that consent is not just about big situations — it is a daily practice of respecting each other.
+Work alone or with any partner. Do all of it with words; nobody touches anybody.
+
+1. Take an invented scene about a photo, a bike or a hug.
+2. Write the question so that a no is easy.
+3. Write three answers: a clear yes, an unclear one, and a no without words.
+4. Mark the clear yes. Only that one is a yes.
+5. Write what the asker does after each of the others.
+6. Ask exactly what the yes covers, and when it ends.
+
+If you are stuck, ask what would have happened after a no.
+
+If somebody has gone over your no, or a grown-up or somebody much older wants touch, pictures or a secret, it is not your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO.
 
 ## Common Misconceptions
-- Thinking consent is only relevant in romantic situations; consent applies to all interactions involving someone's body, property, or personal information.
-- Believing that silence or not saying no means yes; real consent requires a clear, active yes.
-- Assuming that once someone gives consent, it cannot be taken back; you always have the right to change your mind.
+- "Whoever does not say no agrees." Many people freeze. What is needed is a yes.
+- "Yes is yes." A yes does not count if somebody begged, threatened or gave a present for it.
+- A common idea is "one yes covers everything." It covers one thing, one time.
+- "Consent is only about love." It is also about photos, secrets and bikes.
+- "If I said yes to a grown-up, I am part of it." No. The grown-up did wrong, always.
+- Some say "boys always want it." Boys may say no, and it can happen to them too.
+- "Asking spoils the moment." It takes two seconds, and then both know.
 
 ## Questions
 
 ```yaml
-- question: "What is consent?"
+- question: "“Can I post this picture?” Ben does not answer. What does that mean?"
   type: multiple-choice
   options:
-    - "Doing whatever anyone asks"
-    - "Clear, enthusiastic agreement from all people involved in an activity"
-    - "Staying silent"
-    - "Saying yes once covers all future situations"
-  answer: 1
-  explanation: "Consent is clear agreement. It's ongoing, it can change, and everyone involved has to say yes."
+    - "Yes, since he did not object"
+    - "Yes, as long as the picture is a nice one"
+    - "It is no yes, so it is not posted"
+    - "It counts as a yes after a day"
+  answer: 2
+  explanation: "Silence is not a yes. Ben may not have seen the question, or may not dare to say no."
 
-- question: "If someone doesn't say no, that means they're okay with it."
+- question: "If you said yes an hour ago, you may still say stop now."
+  type: true-false
+  answer: true
+  explanation: "A yes can be taken back at any time, and you need not give a reason. From that moment on it stops."
+
+- question: "If a young person says yes, a grown-up may touch them in a sexual way."
   type: true-false
   answer: false
-  explanation: "False. Silence is not consent. People might be scared, confused, or pressured and still not say no. Real consent is a clear yes."
+  explanation: "Never. A young person cannot agree to that with a grown-up or with anybody much older. The older one does wrong, and it is not the young person’s fault, whatever they said."
 
-- question: "Consent applies to physical contact, but not to things like sharing private photos or talking about someone's business."
-  type: true-false
-  answer: false
-  explanation: "False. Consent applies to everything involving someone else's body or information. You need permission to share someone's secrets, photos, or details."
-
-- question: "Your friend wants to hug you, but you don't feel like it. What should you do?"
+- question: "He has asked nine times. In the end she says: “All right, so that you stop.” What is this yes worth?"
   type: multiple-choice
   options:
-    - "Just let them even though you don't want to"
-    - "Say no — it's okay to not want physical contact"
-    - "Hug them so they don't feel bad"
-    - "Fake being okay with it"
-  answer: 1
-  explanation: "You have the right to say no to physical contact. Real friends respect your boundaries."
+    - "It is worth as much as any other yes"
+    - "It is worth more, since she thought it over"
+    - "It counts, but only for the rest of today"
+    - "Nothing, since it was pressed out of her"
+  answer: 3
+  explanation: "She did not want it; she wanted the asking to end. A free yes needs a no that would have been taken."
 
-- question: "Describe a situation where asking for consent matters (other than just hugging)."
+- question: "“She sent me the picture herself, so I may show it.” Which step is wrong?"
   type: short-answer
-  answer: "Examples: Before touching someone. Before posting someone's photo. Before telling someone's secret. Before playing roughly. Before borrowing something. Before taking their food."
-  explanation: "Good answers show consent extending beyond romantic situations to respect in everyday interactions."
+  answer: "She agreed that one person may see it. That is no yes to all the others. Whoever passes it on goes over her no, and it can be against the law."
+  explanation: "A good answer says how far her yes went and who is to blame for the rest."
 ```
 
 ## Explainer
 
-**Consent is agreement**. It means everyone involved agrees to what's happening. It applies to physical stuff (hugging, holding hands, any touch), but also to other things: using someone's photos, sharing their secrets, borrowing their things, making plans that affect them. Consent is about respecting that other people's bodies and boundaries and choices matter.
+**Consent** means saying a free yes to one particular thing, knowing what it is about. It counts for touch, pictures, secrets and things.
 
-**Consent is clear and enthusiastic**. A real yes means the person actually wants it, not that they're pressured, scared, or just going along with it. Silence is not consent. Saying yes to one thing is not consent for everything else. Consent can change — someone can say yes at first and then say they don't want to continue. That's okay. You respect that.
+A real yes has three marks. It is free, so no would have been fine too. It is about this one thing. And it can end at any time.
 
-**Consent applies in friendships too**. Your friend doesn't have to hug you even if everyone else is. Your classmate doesn't have to share their snacks. Your sibling doesn't want their private stuff talked about to others. Even seemingly small things matter. When you ask and respect no, you're teaching everyone — including yourself — that boundaries matter.
+Silence is not a yes. Freezing or turning away is not one either. A yes after begging, for a present or out of fear does not count. Somebody who is asleep or drunk cannot agree. The one who asks makes sure, and a no needs no reason.
 
-**Pressure isn't consent**. If someone is afraid, if there's a power imbalance, if they're not sure — that's not real consent. Real consent is clear, free, and informed. Everyone has the right to change their mind. Everyone has the right to say no without being punished or shamed.
+**An example.** Sami and Noa wrestle on the lawn. Before that they agree: “Whoever says stop, stops.” Noa laughs and calls, “Stop!” Sami lets go at once, though Noa is laughing. Noa catches a breath and says, “Go on.”
 
-**Asking for consent isn't awkward**. It's actually the clearest, kindest thing you can do: 'Is it okay if I hug you?' 'Can I borrow this?' 'Can I tell someone what you told me?' This removes confusion, shows respect, and builds trust. The people who respect consent are the ones people want to be around.
+Later Sami films the wrestling. Noa says, “I did not say yes to that.” Sami deletes the clip and asks, “May I film the next one?” “No.” “Okay.”
+
+The first yes was for wrestling, not for filming. A stop counts, laughing or not. And a no is taken without a fuss.
+
+There are exceptions. Somebody may pull you away from a car without asking. A doctor or nurse explains first and asks, and you may have somebody with you.
+
+**One line is clear.** No grown-up, and nobody much older than you, may touch you in a sexual way or ask for such pictures. No yes, no present and no good feeling changes that. It is never your fault. A secret about touching is always told, also if you promised. The law sets ages for this, and they differ from state to state.
+
+**Pictures.** Send nothing more. It is not your fault, also if you have sent one. Tell a grown-up you trust. Call 1-800-843-5678, day and night, or go to report.cybertip.org. takeitdown.ncmec.org helps to take pictures down, free, and you need not give your name.
+
+**If somebody went over your no,** it is not your fault, also if you could not say it. Tell a grown-up you trust. If the first does not help, tell the next.
+
+**Help you can get yourself.** If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911.

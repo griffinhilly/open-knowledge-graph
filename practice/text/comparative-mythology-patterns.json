@@ -1,0 +1,167 @@
+{
+ "title": "Comparing myths",
+ "intro": "You are learning to set two stories side by side. You will name what is alike, what differs, and what a likeness can and cannot show.",
+ "errors": {
+  "picks-compare-g": {
+   "means": "The likeness may be named while the difference is missing or too much is claimed.",
+   "next": "Look for the difference. Is it there?"
+  },
+  "picks-compare-d": {
+   "means": "The difference may be named and given its weight.",
+   "next": "Read to the end of the sentence."
+  },
+  "picks-compare-w": {
+   "means": "The word may be narrow enough to shut some things out.",
+   "next": "Find one thing that the word does not cover."
+  },
+  "picks-compare-c": {
+   "means": "The sentence may compare without claiming where the likeness came from.",
+   "next": "Look for “so”, “must” or “proves”."
+  },
+  "picks-contact-y": {
+   "means": "The likeness may be a common one that needs no contact.",
+   "next": "Look for a carrier: a book, a trader, a family."
+  },
+  "picks-contact-n": {
+   "means": "The finding may leave contact possible.",
+   "next": "Ask: could anybody have carried the tale before it was written down?"
+  },
+  "picks-contact-o": {
+   "means": "A road or a date may be hidden in the finding.",
+   "next": "Ask: would I expect this with contact and without it?"
+  }
+ },
+ "tasks": {
+  "fair-comparison": {
+   "title": "Is it fair?",
+   "about": "This checks that you can find what is missing or wrong in a comparison."
+  },
+  "contact-or-not": {
+   "title": "Contact or not?",
+   "about": "This checks that you can weigh what a finding says about contact between two tales."
+  },
+  "two-cinderellas": {
+   "title": "Two Cinderellas",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Telling one:\n{a}\nTelling two:\n{b}",
+   "say": "Write what is alike, in two lines, and what differs, in three lines. Which difference changes the meaning most? Say why. Then answer: “{q}” Write a comparison of 60 to 80 words. Say who, where and when for each telling. Read it again. Is there a “must” or an “all” in it?",
+   "watch": [
+    {
+     "see": "If you list ten likenesses and one difference:",
+     "means": "Likeness is easier to see than difference.",
+     "next": "Ask what the first tellers would miss in the other version."
+    },
+    {
+     "see": "If you wrote “the original”:",
+     "means": "The oldest page is not always the first telling.",
+     "next": "Write “the oldest written version that I know”."
+    },
+    {
+     "see": "If you want to know which is better:",
+     "means": "A comparison does not have to choose.",
+     "next": "Say what each one is good at."
+    }
+   ]
+  },
+  "break-the-all": {
+   "title": "Break the “all”",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim:\n{c}",
+   "say": "Underline the word that claims the most. Here is a hint:\n“{t}”\nWrite what somebody would have to do to prove the claim. Then write one case that breaks it, or say why you cannot know. Write a better claim that you can support. What is the better claim still good for?",
+   "watch": [
+    {
+     "see": "If you know no case that breaks it:",
+     "means": "The claim is not proven, only unbroken.",
+     "next": "Write how many peoples you have really looked at."
+    },
+    {
+     "see": "If your new claim is “some myths are alike”:",
+     "means": "It is true and says little.",
+     "next": "Put in where, which and how many."
+    },
+    {
+     "see": "If you fear that nothing is left of the likeness:",
+     "means": "A counted likeness is worth more than a claimed one.",
+     "next": "Write one likeness that you would sign."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "compare": "What would you say to this comparison?",
+  "compare.g": "Both tales keep their own face.",
+  "compare.d": "The speaker knows of it or shows it, and jumps over it.",
+  "compare.w": "With such a wide word everything is alike.",
+  "compare.c": "A likeness is taken as proof of where it came from.",
+  "compare.w1": "The slipper is alike, the help is not.",
+  "compare.w2": "Thief and punishment differ.",
+  "compare.w3": "Same winner, different reason.",
+  "compare.w4": "The ride is alike, the rider is not.",
+  "compare.w5": "One rule, two reasons.",
+  "compare.w6": "The treatment of the dragon differs.",
+  "compare.w7": "Greed in one, clumsiness in the other.",
+  "compare.w8": "The laugh is counted as well.",
+  "compare.w9": "The speaker says what is compared.",
+  "compare.w10": "The ending is no detail.",
+  "compare.w11": "Thief and guest are not the same.",
+  "compare.w12": "Harvest and war are not the same task.",
+  "compare.w13": "What the song is for matters.",
+  "compare.w14": "Plan or accident changes everything.",
+  "compare.w15": "The feast turns the meaning around.",
+  "compare.w16": "Who acts is the heart of it.",
+  "compare.w17": "The speaker jumps over his character.",
+  "compare.w18": "How it is meant to be taken matters.",
+  "compare.w19": "If every change is a journey, nothing is left out.",
+  "compare.w20": "The word no longer means anything.",
+  "compare.w21": "Who would not be a hero then?",
+  "compare.w22": "Such a fire burns everywhere.",
+  "compare.w23": "The word has swallowed too much.",
+  "compare.w24": "The likeness comes from the wide word.",
+  "compare.w25": "Everything good is called treasure.",
+  "compare.w26": "Then every morning is a myth.",
+  "compare.w27": "A list like this can never fail.",
+  "compare.w28": "No date and no road are named.",
+  "compare.w29": "A likeness alone proves no common home.",
+  "compare.w30": "“Only” shuts out all other causes.",
+  "compare.w31": "One letter is a weak road.",
+  "compare.w32": "Whoever builds high often builds wide at the bottom.",
+  "compare.w33": "The story is taken as proof of the thing.",
+  "compare.w34": "How likely chance is was never tested.",
+  "compare.w35": "Older does not mean that anybody knew it.",
+  "compare.w36": "The cause is made up.",
+  "contact": "Two tales are alike. What does this finding say about contact?",
+  "contact.y": "It shows a road, or a rare detail that hardly comes up twice.",
+  "contact.n": "At this time, or in this way, the tale could hardly have been carried.",
+  "contact.o": "It is true with or without contact.",
+  "contact.w1": "Nobody makes the same mistake twice by chance.",
+  "contact.w2": "The letter shows the carrier.",
+  "contact.w3": "The road is printed there.",
+  "contact.w4": "People who trade also talk.",
+  "contact.w5": "So many small things in a row hardly come up twice.",
+  "contact.w6": "The songs moved with the families.",
+  "contact.w7": "A borrowed word came with speakers.",
+  "contact.w8": "The dates walk along the road.",
+  "contact.w9": "The teller names the carrier.",
+  "contact.w10": "The river gives away where it came from.",
+  "contact.w11": "No one could have carried it by that way.",
+  "contact.w12": "Nobody came to bring it.",
+  "contact.w13": "The local tale is older than the visit.",
+  "contact.w14": "The likeness is a modern slip.",
+  "contact.w15": "The translator made the likeness.",
+  "contact.w16": "There is no second tale at all.",
+  "contact.w17": "Both tales were there before anybody met.",
+  "contact.w18": "There was no road between them.",
+  "contact.w19": "The tale was there before the visit.",
+  "contact.w20": "The printer made the match.",
+  "contact.w21": "Hunger is known everywhere.",
+  "contact.w22": "Evening is a good time for tales in many places.",
+  "contact.w23": "Mothers need no road.",
+  "contact.w24": "An opinion about voices, not about tales.",
+  "contact.w25": "That is so wherever people live.",
+  "contact.w26": "Length says nothing about where a tale is from.",
+  "contact.w27": "Liking is no evidence.",
+  "contact.w28": "Strong, proud men are in many stories.",
+  "contact.w29": "Most stories do.",
+  "contact.w30": "The publisher chose the color."
+ }
+}

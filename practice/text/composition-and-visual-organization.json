@@ -1,0 +1,150 @@
+{
+ "title": "Composition",
+ "intro": "You are learning how the arrangement of the parts changes what a picture says.",
+ "errors": {
+  "names-another-choice": {
+   "means": "Two choices often change together, so you may have named the other one.",
+   "next": "Lay the two pictures side by side and ask what stayed the same."
+  },
+  "wrong-frame": {
+   "means": "A tight frame makes a thing look larger, so frame and size can be mixed up.",
+   "next": "Ask: did the thing change, or the edge around it?"
+  },
+  "rule-as-law": {
+   "means": "A helper such as thirds is taught early and often works. It can start to sound like a law.",
+   "next": "Find one picture with its main thing in the middle."
+  },
+  "taste-as-reason": {
+   "means": "You may not have asked what the picture has to say.",
+   "next": "Say: it shows that ..., because ..."
+  },
+  "mixes-parts-and-arrangement": {
+   "means": "The things are noticed before the way they stand.",
+   "next": "Ask: would it still be true if the parts were moved?"
+  }
+ },
+ "tasks": {
+  "which-choice-was-changed": {
+   "title": "Which choice was changed?",
+   "about": "This checks that you can name the one choice that changed."
+  },
+  "what-does-it-say-now": {
+   "title": "What does it say now?",
+   "about": "This checks that you can tell what an arrangement says and what it cannot."
+  },
+  "five-parts-three-stories": {
+   "title": "Five parts, three stories",
+   "materials": "pencil and paper",
+   "setup": "Parts: {p}.\nMessage 1: {a}.\nMessage 2: {b}.\nMessage 3: {c}.",
+   "say": "Draw the parts on slips, each in two sizes, and cut or tear them out. Fold paper into a frame. Lay the parts in it so that they say the first message. Sketch it in one minute. Use the same parts for the other two messages.\nUnder each sketch, write which choice did the most: frame, place, size, overlap or turn. Show the sketches without titles. Which message does a partner, or you next week, match to which?",
+   "watch": [
+    {
+     "see": "If you added new things:",
+     "means": "You may not trust the arrangement yet.",
+     "next": "Take them out and try size or distance."
+    },
+    {
+     "see": "If all three sketches look alike:",
+     "means": "Only the title differs.",
+     "next": "Change the largest thing, or cut something off at the edge."
+    },
+    {
+     "see": "When a sketch is matched to another message:",
+     "means": "That tells you something about the sketch.",
+     "next": "Ask what made them think so, and change that one thing."
+    }
+   ]
+  },
+  "move-the-frame": {
+   "title": "Move the frame",
+   "materials": "pencil and paper",
+   "setup": "Scene: {x}.",
+   "say": "Fold two paper corners into L shapes and lay them as a frame you can make larger or smaller. Find three frames that tell three different things.\nFor each, write what is in, what is cut off and what a viewer now believes. Which frame would be unfair to somebody in the picture, and why? Describe one frame in two sentences for somebody who cannot see it.",
+   "watch": [
+    {
+     "see": "If every frame has its thing in the middle:",
+     "means": "That is a habit, not a fault.",
+     "next": "Try one with the thing at the edge and see what fills the rest."
+    },
+    {
+     "see": "If a frame seems to lie:",
+     "means": "A frame leaves things out, and that can mislead.",
+     "next": "Write a caption that would make it fair."
+    },
+    {
+     "see": "If your pictures differ only in size:",
+     "means": "You moved the edge in or out, never sideways.",
+     "next": "Keep the frame small and wander with it."
+    }
+   ],
+   "safety": "At a window, stay inside with the window closed."
+  }
+ },
+ "lines": {
+  "chc": "The scene is the same. What was changed? Tap one. Then tap the check mark.",
+  "chc.f": "The edge of the picture was moved: more or less of the scene is inside. The things stay as they were.",
+  "chc.p": "A thing stands somewhere else in the picture; its size is as before.",
+  "chc.s": "One thing is now larger or smaller next to the others.",
+  "chc.o": "Two things overlap, and the order of near and far has changed.",
+  "say.i1": "Which change says that best? Tap one. Then tap the check mark.",
+  "say.i1.why": "Room between her and the others shows the distance; paper and more children do not.",
+  "say.i2": "What news differs? Tap one. Then tap the check mark.",
+  "say.i2.why": "Only the size next to the boy has changed, so only what size tells has changed.",
+  "say.i3": "Which choice changed the story? Tap one. Then tap the check mark.",
+  "say.i3.why": "Cutting off the pool took away what explains the jump.",
+  "say.i4": "Which picture breaks that rule and works? Tap one. Then tap the check mark.",
+  "say.i4.why": "Only the clock stands in the middle; the other two keep the rule and say nothing against it.",
+  "say.i5": "Where do the two upright lines stand? Tap one. Then tap the check mark.",
+  "say.i5.why": "30 ÷ 3 = 10; 6 and 12 are the level lines, since 18 ÷ 3 = 6.",
+  "say.i6": "Where do the lines cross in the lower left? Tap one. Then tap the check mark.",
+  "say.i6.why": "24 ÷ 3 = 8 and 12 ÷ 3 = 4; 12 and 6 would be the middle.",
+  "say.i7": "What is missing? Tap one. Then tap the check mark.",
+  "say.i7.why": "A rule kept is no reason yet; say what the viewer gets from it.",
+  "say.i8": "What can version B tell? Tap one. Then tap the check mark.",
+  "say.i8.why": "The parts are the same; the turn is the news.",
+  "say.i9": "What does the change tell? Tap one. Then tap the check mark.",
+  "say.i9.why": "What covers is in front. Size and age are not shown by it.",
+  "say.i10": "Which sentence is about the arrangement? Tap one. Then tap the check mark.",
+  "say.i10.why": "Move the boat and the sentence is false; the other two would still be true.",
+  "say.i11": "Which sentence is about the arrangement? Tap one. Then tap the check mark.",
+  "say.i11.why": "Covering is a relation between two parts.",
+  "say.i12": "What do you change in it? Tap one. Then tap the check mark.",
+  "say.i12.why": "If three things change, nobody can tell which one made the difference.",
+  "say.i13": "Which text fits version A better? Tap one. Then tap the check mark.",
+  "say.i13.why": "In A one sees the space; face and buttons are too small there to be seen.",
+  "say.i14": "What does the arrangement say? Tap one. Then tap the check mark.",
+  "say.i14.why": "Same size, same line, same gap: no part is set apart.",
+  "say.i15": "Which picture is a counterexample that still does its job? Tap one. Then tap the check mark.",
+  "say.i15.why": "With the slanting arrow, the left half of the sign does not mirror the right half, and people still understand it. Face and plate are nearly symmetrical, so they break nothing.",
+  "say.i16": "What can you be sure of? Tap one. Then tap the check mark.",
+  "say.i16.why": "The frame is a fact; why it is so, the picture does not tell.",
+  "say.i17": "What made the difference? Tap one. Then tap the check mark.",
+  "say.i17.why": "The things are the same in both, so they cannot be the reason; if the groups of viewers were alike, only the arrangement is left.",
+  "say.i18": "Which sentence gives the composition? Tap one. Then tap the check mark.",
+  "say.i18.why": "It says where, how large and what is empty.",
+  "say.i19": "What can the photographer do? Tap one. Then tap the check mark.",
+  "say.i19.why": "Where the camera stands decides what is inside the frame and what covers what.",
+  "say.i20": "What stays the same? Tap one. Then tap the check mark.",
+  "say.i20.why": "Turning moves top and direction; neighbors remain neighbors.",
+  "say.i21": "What does the viewer not learn? Tap one. Then tap the check mark.",
+  "say.i21.why": "The face is outside the frame; what is inside can be seen better than before.",
+  "say.i22": "What can Lou conclude? Tap one. Then tap the check mark.",
+  "say.i22.why": "Another band, another day, rain: compare both posters at the same time with similar people.",
+  "say.i23": "What is true? Tap one. Then tap the check mark.",
+  "say.i23.why": "Every map has a middle that somebody chose; the distances can still be right.",
+  "say.i24": "What may a painter hope for? Tap one. Then tap the check mark.",
+  "say.i24.why": "Places were found by most; the route differed.",
+  "say.i25": "How far above the lower edge is the first level line? Tap one. Then tap the check mark.",
+  "say.i25.why": "24 ÷ 3 = 8. The second level line is at 16, and 12 is a third of the width.",
+  "say.i26": "What was changed? Tap one. Then tap the check mark.",
+  "say.i26.why": "Only the overlap has changed: now the tree covers the house.",
+  "say.i27": "What does the size tell here? Tap one. Then tap the check mark.",
+  "say.i27.why": "Size beside size is a choice of the maker; it tells what counts here, not how large things are in life.",
+  "say.i28": "Which answer gives a reason from the arrangement? Tap one. Then tap the check mark.",
+  "say.i28.why": "It names what should be noticed and the choice that serves it.",
+  "say.i29": "Which choice was changed? Tap one. Then tap the check mark.",
+  "say.i29.why": "Place, size and edge are as before; only the way the dog faces is new.",
+  "say.i30": "What does this sentence leave out? Tap one. Then tap the check mark.",
+  "say.i30.why": "It lists the parts. Composition is how they stand: what is near, large, cut off or in front."
+ }
+}

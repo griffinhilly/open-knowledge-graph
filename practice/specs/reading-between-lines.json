@@ -1,0 +1,843 @@
+{
+ "topic": "reading-between-lines",
+ "learner": "self",
+ "understand": {
+  "what": "reading between the lines means finding what a text makes clear without saying it; the school word is implied meaning, and the layer under the words of a talk is called subtext",
+  "how": "people say less than they mean, or something else: they ask for a thing without asking, say the opposite, or change the subject",
+  "proof": "the hidden meaning has to be held by something on the page: a deed, a pause, an odd detail, what was said before",
+  "irony": "irony means saying the opposite of what is meant, so that the listener can notice it",
+  "limits": "where the page gives no hold, stop; “I cannot tell” is a good answer",
+  "plain": "many sentences mean just what they say"
+ },
+ "can": {
+  "mean": {
+   "claim": "recognize",
+   "does": "tells whether a remark is meant word for word, means the opposite, or asks for something without saying so"
+  },
+  "under": {
+   "claim": "explain",
+   "does": "says what a short talk makes clear without saying it, and by which words"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "shows how the same sentence changes its meaning when the lines around it change"
+  },
+  "hide": {
+   "claim": "produce",
+   "does": "writes a talk in which the main thing is never said"
+  }
+ },
+ "errors": {
+  "takes-the-words": {
+   "looks": "takes the words at face value although the scene speaks against them",
+   "suggests": "may look only at the sentence, not at the scene",
+   "next": "what does the person do while saying it?"
+  },
+  "goes-too-far": {
+   "looks": "claims more than the page holds",
+   "suggests": "a small sign may have grown into a whole story",
+   "next": "which words would you show to somebody who doubts it?"
+  },
+  "sees-irony-everywhere": {
+   "looks": "hears the opposite where nothing speaks for it",
+   "suggests": "may expect a trick",
+   "next": "does anything in the scene clash with the words?"
+  },
+  "misses-the-request": {
+   "looks": "overlooks that somebody wants something",
+   "suggests": "the wish is not said",
+   "next": "what would the speaker like to happen next?"
+  },
+  "request-for-plain": {
+   "looks": "hears a request where there is none",
+   "suggests": "may expect a hint in every remark",
+   "next": "is there anything that the other one could do about it?"
+  }
+ },
+ "jobs": [
+  "counterexample: the group “word for word” in what-is-meant-by-it",
+  "new use: card same-words-new-scene",
+  "find the error: card same-words-new-scene, the reading that goes too far"
+ ],
+ "left_out": {
+  "how sure a guess about facts may be, and the hidden step from clue to conclusion": "the page on inference and prediction",
+  "what single words do in a line": "the page on close reading",
+  "what a talk changes in the plot": "the page on what dialogue does"
+ },
+ "sources": [
+  "https://srlevine.people.stanford.edu/sites/g/files/sbiybj25166/files/media/file/journal_of_the_learning_sciences_2018_levine.pdf (summary only)"
+ ],
+ "lines": {
+  "mean": "how is the remark in quotation marks meant?",
+  "mean.w1": "The tent lies on top of her, so it is not going well.",
+  "mean.i": "ironic: the opposite is meant",
+  "mean.w2": "Nothing about the fall was elegant, and both of them saw it.",
+  "mean.w3": "A basket full of water is no lovely day for a picnic.",
+  "mean.w4": "They missed it by seconds; that is the worst timing.",
+  "mean.w5": "She has heard it five times. Her book shows how little she wants it again.",
+  "mean.w6": "They have walked in a circle, so the praise means the opposite.",
+  "mean.w7": "Everyone reaches for water because of the salt; more of it is the last thing they need.",
+  "mean.w8": "She praises a kitchen full of dirty plates.",
+  "mean.w9": "Drilling at three in the morning is the opposite of thoughtful.",
+  "mean.w10": "It broke at once, so the money was not well spent.",
+  "mean.w11": "The lifted plate shows that he would like some.",
+  "mean.r": "as a request, without asking",
+  "mean.w12": "She looks at the one who could close the window.",
+  "mean.w13": "She wants him to open the door for her.",
+  "mean.w14": "She says it to those who could stop whispering.",
+  "mean.w15": "She waits, because she would like to have it next.",
+  "mean.w16": "He yawns and tells them why it would be good to go now.",
+  "mean.w17": "He would like one of the hooks to be free.",
+  "mean.w18": "He tells the one who could take the dog out.",
+  "mean.w19": "He hopes that there is a pump, or some help, at the other’s house.",
+  "mean.w20": "The finger on her lips says what she wants: be quiet.",
+  "mean.w21": "She gives a time, and nothing speaks against it.",
+  "mean.w": "word for word",
+  "mean.w22": "He pays for them, so he means what he says.",
+  "mean.w23": "The shaking voice fits great news; nothing speaks for the opposite.",
+  "mean.w24": "The conductor explains why the train stands there.",
+  "mean.w25": "Three bowls prove that he likes it.",
+  "mean.w26": "A piano is heavy; he is sitting down because he is tired.",
+  "mean.w27": "She has watched it and tells the others.",
+  "mean.w28": "She goes back to look, so she means it.",
+  "mean.w29": "The last piece is in: it is finished.",
+  "mean.w30": "She shows the thorn, so it is meant as it is said.",
+  "under.i1": "what does the text make clear without saying it?",
+  "under.i1.why": "He asks about the speech, and she praises everything else.",
+  "under.i2": "what does the text make clear without saying it?",
+  "under.i2.why": "The table is empty, and she listens to the car until it is gone.",
+  "under.i3": "what does the text make clear without saying it?",
+  "under.i3.why": "Coffee is all the good that he can find to say about it.",
+  "under.i4": "what does the text make clear without saying it?",
+  "under.i4.why": "He turns the card over twice, and all are silent: the next street is news.",
+  "under.i5": "what does the text make clear without saying it?",
+  "under.i5.why": "“Just an old hat” does not fit: nobody else may touch it. Whose it was, the text does not say.",
+  "under.i6": "what does the text make clear without saying it?",
+  "under.i6.why": "A shoe that is tied four times does not need tying; it is her hands that need something to do.",
+  "under.i7": "what does the text make clear without saying it?",
+  "under.i7.why": "The fish is as round as an orange, and all three avoid the question.",
+  "under.i8": "what does the text make clear without saying it?",
+  "under.i8.why": "“Quickly” and the white knuckles speak of fear, and so does his wish not to look down.",
+  "under.i9": "what does the text make clear without saying it?",
+  "under.i9.why": "She knows very well where he got it: from her.",
+  "under.i10": "what does the text make clear without saying it?",
+  "under.i10.why": "The winner sings; the other one says nothing and takes his time with the jacket.",
+  "under.i11": "what does the text make clear without saying it?",
+  "under.i11.why": "“Another Barlow” shows that he knows the name, and he saves his inkwell from what he remembers.",
+  "under.i12": "what does the text make clear without saying it?",
+  "under.i12.why": "Whoever really wants to meet again needs to know where. She does not ask.",
+  "under.i13": "what does the text make clear without saying it?",
+  "under.i13.why": "He was asked about the vase, and he answers about the shelf. How it happened stays open.",
+  "under.i14": "what does the text make clear without saying it?",
+  "under.i14.why": "She claps longer than she needs to, and then she hides her face until all have gone.",
+  "under.i15": "what does the text make clear without saying it?",
+  "under.i15.why": "Lights that go out say the opposite of “take your time”.",
+  "under.i16": "what does the text make clear without saying it?",
+  "under.i16.why": "They look at her chair and change the subject. What has happened, the text does not say.",
+  "under.i17": "what does the text make clear without saying it?",
+  "under.i17.why": "“All day” turns the praise into a complaint. It is about the playing, not about him.",
+  "under.i18": "what does the text make clear without saying it?",
+  "under.i18.why": "Everything else is there once, for one person; only the spoon is there twice.",
+  "under.i19": "what does the text make clear without saying it?",
+  "under.i19.why": "The cake was baked for their visit, so it was no surprise.",
+  "under.i20": "what does the text make clear without saying it?",
+  "under.i20.why": "There is no tea; she needs a reason to end it. What happened at the lake, nobody tells us.",
+  "under.i21": "what does the text make clear without saying it?",
+  "under.i21.why": "The pile is there to hold up a window, not to be read.",
+  "under.i22": "what does the text make clear without saying it?",
+  "under.i22.why": "She brings it up herself, with each one who comes near.",
+  "under.i23": "what does the text make clear without saying it?",
+  "under.i23.why": "His sister speaks of the shed, and he only says his word again.",
+  "under.i24": "what does the text make clear without saying it?",
+  "under.i24.why": "The handshake says one thing, and the wiping, on both sides, says the other.",
+  "under.i25": "what does the text make clear without saying it?",
+  "under.i25.why": "There is ink on her wrist, and she hides it.",
+  "under.i26": "what does the text make clear without saying it?",
+  "under.i26.why": "She still wants to know how it tastes, and reads it from his face.",
+  "under.i27": "what does the text make clear without saying it?",
+  "under.i27.why": "Whoever knows about the sugar and the cup has seen him at breakfast more than once.",
+  "under.i28": "what does the text make clear without saying it?",
+  "under.i28.why": "Whoever crosses out that very word was not sure of it."
+ },
+ "tasks": [
+  {
+   "id": "what-is-meant-by-it",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mean",
+    "groups": {
+     "w": "word for word",
+     "i": "ironic: the opposite is meant",
+     "r": "as a request, without asking"
+    },
+    "items": [
+     {
+      "t": "The tent has fallen down for the third time. “This is going really well,” says Aisha from under it.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Jorge drops the eggs, slips on them and sits down in the flour. “Elegant,” says his sister.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It has rained since breakfast, and the picnic basket is full of water. “Lovely day for it,” says Grandpa.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The bus leaves just as they reach the stop. The next one comes in two hours. “Perfect timing,” says Mei.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Ravi has told the same joke for the fifth time today. “I have never heard that one,” says Lena, and goes on reading.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The map is upside down, and they are back at the same gate. “You are a born guide,” says Tariq.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The soup is so salty that everyone reaches for the water. “A little more salt, perhaps?” says Uncle Leo.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Nobody has washed up for four days. “I love what you have done with the kitchen,” says Mom.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It is three in the morning, and the neighbor starts up his drill. “How thoughtful of him,” says Dad.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The new umbrella turns inside out at the first gust. “Money well spent,” says Noor.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words",
+       "r": "takes-the-words"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Everyone is at the table. Dev looks at the pot at the far end. “That rice smells good,” he says, and lifts his empty plate.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Grandma rubs her arms and looks at Sam, who sits by the open window. “It is getting cool in here,” she says.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Ana stands at the door with a bag in each hand. “I cannot reach the handle,” she says to her brother.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The film is on. Pia leans over to the two who are whispering. “It is hard to hear,” she says.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Her friend is reading the last page of the magazine. “I have not seen that one yet,” says Yuki, and waits.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It is late, and the guests are still talking. The host yawns. “We have to get up so early tomorrow,” he says.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Omar holds his jacket and looks at the full coat hooks. “Is that your scarf on two hooks?” he asks his cousin.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“The dog has been standing at the door for ten minutes,” says Dad to Ella, who is lying on the sofa.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Milan has a flat tire and no pump. “You live quite near here, don’t you?” he asks.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The baby is asleep at last. Kai comes in singing. “She has only just dropped off,” says Mom, with a finger on her lips.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-request",
+       "i": "misses-the-request"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The nurse looks at the list. “The doctor will see you at ten,” she says.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Hugo tries on the shoes and walks up and down. “They fit,” he says, and pays.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Nina reads the letter twice and puts down her bag. “I got the place,” she says, and her voice shakes.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The train stands still in the fields. “We are waiting for a signal,” says the conductor.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Ben takes a second bowl, and then a third one. “This is the best stew that I have ever had,” he says.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The two boys carry the piano up to the fourth floor. “That was heavy,” says one of them, and sits down on the floor.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Zeynep has watched the oven the whole time. “The bread is done,” she calls.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The guide counts the group at the gate. “One is missing,” she says, and goes back.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Amir puts the last piece into the puzzle. “Finished!” he says.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The vet lifts the cat’s paw. “It is only a thorn,” she says, and shows it to them.",
+      "g": "w",
+      "e": {
+       "i": "sees-irony-everywhere",
+       "r": "request-for-plain"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-not-said",
+   "can": "under",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "under",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Did you like my speech?” asked Carlos. “The hall was lovely,” said Ines. “And so many flowers!”",
+      "a": "Ines did not like the speech much.",
+      "no": {
+       "Ines liked the speech and the flowers.": "takes-the-words",
+       "Ines and Carlos are no longer friends.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“No, no, go without me,” said Lin. “I have plenty to do.” She listened to the car until it had turned the corner. Then she sat down in front of the empty table.",
+      "a": "Lin would have liked to go with them.",
+      "no": {
+       "Lin has a lot of work to do.": "takes-the-words",
+       "Lin will never go anywhere with them again.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“How is the new job?” asked his mother. “The coffee is good,” said Pavel.",
+      "a": "Pavel is not happy there.",
+      "no": {
+       "Pavel enjoys the new job.": "takes-the-words",
+       "Pavel has lost the job again.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Every year the card came from another country. This year it came from the next street. Nobody at breakfast said anything. Father turned it over twice.",
+      "a": "They did not expect the sender to be so near.",
+      "no": {
+       "None of them has noticed where the card is from.": "takes-the-words",
+       "The sender has come back to ask for money.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“It is just an old hat,” said Grandpa, and hung it up himself. He never let anybody else touch it.",
+      "a": "The hat means a great deal to him.",
+      "no": {
+       "The hat is worth nothing to him.": "takes-the-words",
+       "The hat belonged to his dead brother.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I am not nervous,” said Dana. She tied her left shoe for the fourth time.",
+      "a": "Dana is nervous.",
+      "no": {
+       "Dana has trouble with her shoes.": "takes-the-words",
+       "Dana will fail as soon as she goes in.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "When the aunt asked who had fed the fish, all three children looked at the ceiling. The fish swam slowly. It was as round as an orange.",
+      "a": "All three of them have fed it.",
+      "no": {
+       "None of them has fed it.": "takes-the-words",
+       "The fish will not live until tomorrow.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“You can have the window seat,” said Emil quickly. “I don’t like looking down.” The plane had not even started. His knuckles were white.",
+      "a": "Emil is afraid of flying.",
+      "no": {
+       "Emil is being polite to the other one.": "takes-the-words",
+       "Emil has been in a plane crash.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two years ago Marta had lent him the drill. “Nice drill,” she said, when he showed it to her. “Where did you get it?”",
+      "a": "Marta wants him to remember whose it is.",
+      "no": {
+       "Marta would like to buy the same drill.": "takes-the-words",
+       "Marta believes that he is a thief.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Who won?” asked Mother. Her two sons came in, muddy up to the ears. One of them hung up his jacket with great care. The other one was already at the top of the stairs, singing.",
+      "a": "The one on the stairs has won.",
+      "no": {
+       "The careful one has won.": "takes-the-words",
+       "They will not play against each other again.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The old teacher read out the names. At “Toby Barlow” he looked up over his glasses. “Another Barlow,” he said, and moved the inkwell to the far side of his desk.",
+      "a": "He has taught others of that family.",
+      "no": {
+       "He is glad to have a new pupil.": "takes-the-words",
+       "He is going to throw the boy out.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“We must meet again soon,” said Mrs. Hall. She did not ask for his address.",
+      "a": "Mrs. Hall does not expect to see him again.",
+      "no": {
+       "Mrs. Hall wants to meet him soon.": "takes-the-words",
+       "Mrs. Hall was insulted by him.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Is Grandma’s vase still on the shelf?” asked Father on the phone. “The shelf is fine,” said Nils.",
+      "a": "Something has happened to the vase.",
+      "no": {
+       "The vase is on the shelf.": "takes-the-words",
+       "Nils broke the vase in anger.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The coach read out the team. Imani was not on it. She clapped for each name, a little longer than the others did. Then she stayed bent over her shoelaces until the room was empty.",
+      "a": "Imani is trying not to show how sad she is.",
+      "no": {
+       "Imani is happy for all of them.": "takes-the-words",
+       "Imani will leave the club today.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Take your time,” said the shopkeeper. He had already turned off half of the lights.",
+      "a": "He would like to close.",
+      "no": {
+       "There is no hurry at all.": "takes-the-words",
+       "He has a secret behind the shop.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "At the reunion they all asked about his work, his house, his car. Then they looked at the empty chair beside him, where Clara had always sat, and asked about his work again.",
+      "a": "They noticed that Clara was missing.",
+      "no": {
+       "They forgot that there was a Clara.": "takes-the-words",
+       "Clara has died.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Your brother plays the piano beautifully,” said the visitor. “Yes,” said Ada, “all day.”",
+      "a": "Ada is tired of the playing.",
+      "no": {
+       "Ada is proud of her brother.": "takes-the-words",
+       "Ada hates her brother.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "She had packed one toothbrush, one towel, one spoon. At the door she turned back and put in a second spoon.",
+      "a": "She hopes that she will not eat alone.",
+      "no": {
+       "She is afraid of losing her spoon.": "takes-the-words",
+       "She is running away with somebody.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“What a surprise,” said Mr. Osei, and took the cake that he had baked for their visit out of the oven.",
+      "a": "Mr. Osei knew that they were coming.",
+      "no": {
+       "Mr. Osei did not expect anybody.": "takes-the-words",
+       "Mr. Osei has been spying on them.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Nobody in the family talked about the summer at the lake. The boat stood in the garage, under a sheet. When a visitor lifted a corner of it, Mother said, “Tea is ready,” though there was none.",
+      "a": "She does not want to talk about the boat.",
+      "no": {
+       "She wants them to drink their tea.": "takes-the-words",
+       "Somebody drowned at the lake.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“I will think about it,” said the director, and laid the script on the pile that held up the broken window.",
+      "a": "The director is not going to read it.",
+      "no": {
+       "The director is going to think it over.": "takes-the-words",
+       "The director hates the young author.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Mine is only from the market,” said Petra. She said it to everyone who came near enough to see the dress.",
+      "a": "She wants the dress to be noticed.",
+      "no": {
+       "She does not want to talk about the dress.": "takes-the-words",
+       "She has stolen the dress.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The doctor asked how the arm had come to be broken. “Stairs,” said Finn. “He did not have to climb the shed at all,” said his sister. “Stairs,” said Finn.",
+      "a": "Finn was on the shed.",
+      "no": {
+       "Finn fell down the stairs.": "takes-the-words",
+       "His sister pushed him off the shed.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "They shook hands. Then each of them wiped his hand on his pants.",
+      "a": "They do not like each other.",
+      "no": {
+       "They are glad that the quarrel is over.": "takes-the-words",
+       "They will fight before the evening.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Do you still draw?” asked Uncle Jin. Haruka pushed her sleeve down over the ink on her wrist. “Not really,” she said.",
+      "a": "Haruka still draws, but does not want to say so.",
+      "no": {
+       "Haruka has given up drawing.": "takes-the-words",
+       "Haruka is no longer allowed to draw.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On the first day the cook tasted every dish herself. Since the new boy came, she only watches his face when he tastes.",
+      "a": "The cook trusts the boy’s taste.",
+      "no": {
+       "The cook has stopped caring about the food.": "takes-the-words",
+       "The cook is going to leave him the kitchen.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“I hardly know him,” said Vera. “He takes two sugars, and he hates the blue cup.”",
+      "a": "Vera knows him better than she says.",
+      "no": {
+       "Vera has met him only once.": "takes-the-words",
+       "Vera is secretly married to him.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The letter ended with “Everything is fine here.” The word “Everything” had been crossed out and written again.",
+      "a": "Not everything is fine.",
+      "no": {
+       "Everything is fine there.": "takes-the-words",
+       "Somebody forced the writer to say it.": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-words-new-scene",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“You are early.”",
+      "a": "the guest stands there with flowers; the host still has wet hair",
+      "b": "the shop opens at nine; the new helper came at six and has swept the whole yard",
+      "x": "She hates visitors."
+     },
+     {
+      "l": "“Is that what you are wearing?”",
+      "a": "a friend asks it before a hike; the other one has sandals on",
+      "b": "two sisters stand in front of the mirror; both have on the same dress",
+      "x": "She has always been jealous."
+     },
+     {
+      "l": "“I did not hear the bell.”",
+      "a": "he stands at the door in his coat, with the dog on the leash",
+      "b": "he looks at the parcel that lies on the wet doorstep",
+      "x": "He is losing his hearing."
+     },
+     {
+      "l": "“Keep it.”",
+      "a": "she says it after her friend has asked for the third time for the pen",
+      "b": "she gives him back the ring, no, she closes his hand around it",
+      "x": "She has fallen in love with another."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the line: {l} | scene 1: {a} | scene 2: {b} | a reading that somebody wrote about scene 1: “{x}”",
+   "ask": "say the line aloud as it would sound in scene 1, then as in scene 2 | write under each: what is meant, without being said? | underline the words of the scene that tell you | now the reading “{x}”: which words back it? if there are none, it goes too far; write one that stays with the page | invent scene 3, in which the same line means just what it says | the next time somebody says one thing and seems to mean another, ask instead of guessing: a real person can answer you",
+   "watch": [
+    {
+     "see": "both scenes get the same meaning",
+     "means": "the line alone was read",
+     "next": "what does the speaker see at that moment?"
+    },
+    {
+     "see": "a whole life story grows out of one line",
+     "means": "the page does not hold it",
+     "next": "cross out all that has no words behind it"
+    },
+    {
+     "see": "another meaning than you expected, with words to back it",
+     "means": "the scene may allow two",
+     "next": "keep both and say what would decide it"
+    },
+    {
+     "see": "scene 3 still has a hidden meaning",
+     "means": "it is hard to take away the hint",
+     "next": "take out the odd detail"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-thing-nobody-says",
+   "can": "hide",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "two friends wait for the bus",
+      "u": "one of them is moving away and has not told the other yet"
+     },
+     {
+      "p": "a boy and his grandfather repair a chair",
+      "u": "each of them knows that the other one broke it"
+     },
+     {
+      "p": "two sisters do the dishes",
+      "u": "both have applied for the same summer job"
+     },
+     {
+      "p": "a customer and a baker, at the counter",
+      "u": "the bread was bad yesterday, and neither wants to hurt the other"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p} | what nobody says: {u}",
+   "ask": "write eight to twelve lines of talk; they speak only of what they are doing | the hidden thing must not be named, by them or by you | let it show in three places: a wrong answer, a pause, a thing that one of them does with the hands | give it to a partner: what is going on here, and which line gave it away? | alone: leave it for a day, then mark the line at which a stranger would notice",
+   "watch": [
+    {
+     "see": "somebody says it in the end",
+     "means": "then the subtext has become text",
+     "next": "stop one line earlier"
+    },
+    {
+     "see": "nobody can guess it",
+     "means": "the signs are too small",
+     "next": "make one answer fit the question badly"
+    },
+    {
+     "see": "the reader finds something else",
+     "means": "your signs allow it",
+     "next": "which line led there? change that one"
+    },
+    {
+     "see": "the talk is only about the hidden thing, in riddles",
+     "means": "people really do have a chair to repair",
+     "next": "give them more to do with their hands"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

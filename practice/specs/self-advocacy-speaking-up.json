@@ -1,0 +1,679 @@
+{
+ "topic": "self-advocacy-speaking-up",
+ "learner": "self",
+ "understand": {
+  "what": "self-advocacy: finding out what you need, and saying it to somebody who can do something about it",
+  "three": "a request that can be answered has three pieces: what is the matter, what I ask for, by when",
+  "answers": "there are three kinds of answers: yes, no, and no real answer; each needs another next step",
+  "who": "it matters whom you ask: the one who can decide",
+  "ways": "you may write, sign, use a device, bring somebody along or let somebody speak for you; that counts just as much",
+  "silent": "many people cannot speak up at some moments, out of fear or because it was dangerous; that is no failure, and your needs count all the same",
+  "rights": "at school in the US pupils with a disability can get support in writing (a 504 plan or an IEP); a parent or caregiver has to agree before the school tests for it",
+  "limit": "if a grown-up hurts you, you need not negotiate; tell another grown-up"
+ },
+ "can": {
+  "answer": {
+   "claim": "recognize",
+   "does": "tells a yes, a no and a missing answer apart"
+  },
+  "ask": {
+   "claim": "recognize",
+   "does": "finds the sentences that can be answered"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a request that can be answered"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "plans the next step after a no or an open answer"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-delay-for-yes": {
+   "looks": "takes a friendly delay for a yes",
+   "suggests": "a kind tone sounds like agreement",
+   "next": "ask: what will happen now, and when?"
+  },
+  "takes-delay-for-no": {
+   "looks": "mixes up an open answer and a no",
+   "suggests": "both can disappoint",
+   "next": "ask: has anything been decided?"
+  },
+  "hears-only-the-tone": {
+   "looks": "goes by how kind it sounds",
+   "suggests": "tone and answer are two things",
+   "next": "cover the kind words: what is left?"
+  },
+  "thinks-a-wish-is-a-request": {
+   "looks": "takes a complaint or a hint for a request",
+   "suggests": "the speaker surely wants something",
+   "next": "ask: could the other one answer yes or no?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "yes-no-or-not-yet",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "answer",
+    "groups": {
+     "y": "a yes that can be used",
+     "n": "a clear no",
+     "o": "no real answer yet"
+    },
+    "items": [
+     {
+      "t": "“All right, you sit in front from tomorrow.”",
+      "g": "y"
+     },
+     {
+      "t": "“Fine. You get ten more minutes on Friday.”",
+      "g": "y"
+     },
+     {
+      "t": "“You can write it instead of speaking. Hand it in on Tuesday.”",
+      "g": "y"
+     },
+     {
+      "t": "“Here is the key to the elevator. Bring it back at three.”",
+      "g": "y"
+     },
+     {
+      "t": "“Hm. Well. Take the quiet room, then.”",
+      "g": "y",
+      "w": "w1"
+     },
+     {
+      "t": "“I have just sent you the notes.”",
+      "g": "y"
+     },
+     {
+      "t": "“If you must. Leave five minutes early.”",
+      "g": "y",
+      "w": "w2"
+     },
+     {
+      "t": "“Okay, we meet at my place, not at the pool.”",
+      "g": "y"
+     },
+     {
+      "t": "“I have put your right name on the list.”",
+      "g": "y"
+     },
+     {
+      "t": "“You may bring your cousin along to the talk.”",
+      "g": "y"
+     },
+     {
+      "t": "“From Monday there is a meal without meat.”",
+      "g": "y"
+     },
+     {
+      "t": "“That will not work this year, I am sorry.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“I understand you well, and still I have to refuse.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“No.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“The rule is the same for everybody. I cannot change it.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“What a nice idea! Sadly there is no money for it.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“I do not lend my bike to anybody.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“You will take part in the race like all the others.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“We have thought about it and decided against it.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Thank you for asking. I would rather not.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“The room is taken until summer.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Not with me.”",
+      "g": "n",
+      "e": {
+       "y": "hears-only-the-tone",
+       "o": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“I will see what I can do.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Good that you say so. Something has to be done!”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Remind me some time.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“That is really not so simple.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Let us talk about it some other time.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“You are not the first to ask.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Hm, I would have to ask the principal.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Maybe after the holidays.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Of course your needs matter to us.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Did you not say something about that last week?”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     },
+     {
+      "t": "“Let me sleep on it.”",
+      "g": "o",
+      "e": {
+       "y": "takes-delay-for-yes",
+       "n": "takes-delay-for-no"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "request-hint-or-blame",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ask",
+    "groups": {
+     "d": "a request that can be answered",
+     "w": "a hint or a complaint",
+     "b": "an attack on the person"
+    },
+    "items": [
+     {
+      "t": "“May I hand it in on Thursday instead of Tuesday?”",
+      "g": "d"
+     },
+     {
+      "t": "“Please turn to me when you speak. I read lips.”",
+      "g": "d"
+     },
+     {
+      "t": "“Could you explain step three once more?”",
+      "g": "d"
+     },
+     {
+      "t": "“I would like a table by the window from Monday.”",
+      "g": "d"
+     },
+     {
+      "t": "“Please call me Alex.”",
+      "g": "d"
+     },
+     {
+      "t": "“Can I take the test in the quiet room on Friday?”",
+      "g": "d"
+     },
+     {
+      "t": "“I need to go to the restroom now, please.”",
+      "g": "d"
+     },
+     {
+      "t": "“Please send me the notes by tonight.”",
+      "g": "d"
+     },
+     {
+      "t": "“Would you come with me to the counselor at noon?”",
+      "g": "d"
+     },
+     {
+      "t": "“I would like to speak with the doctor alone for five minutes.”",
+      "g": "d"
+     },
+     {
+      "t": "“Please do not touch my wheelchair without asking me.”",
+      "g": "d"
+     },
+     {
+      "t": "“It is always so loud in here.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“I did not get any of that.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Well, some people have a ramp at their school.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“I do not know how I am supposed to manage it all.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Nobody told me.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“It would be nice to be asked for once.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“My hand hurts from all this writing.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Oh, never mind.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“I guess I am just not good at this.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Others get more time, I have heard.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“It is cold by the door.”",
+      "g": "w",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You cannot explain anything.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You people never think of anybody but yourselves.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Are you deaf, or what?”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“A good teacher would have noticed.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You are doing this to annoy me.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“With you it is no use anyway.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You just like the others better.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“Do your job for once.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You are the worst coach I have ever had.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“How can anybody be so mean?”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     },
+     {
+      "t": "“You have no idea about anything.”",
+      "g": "b",
+      "e": {
+       "d": "thinks-a-wish-is-a-request"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-pieces-one-page",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Imani is dyslexic. She knows the answers but runs out of time in written tests.",
+      "w": "the teacher first; then the counselor about a written plan",
+      "r": "“I know the answers, but reading takes me longer. May I have fifteen more minutes in the test on Friday?”"
+     },
+     {
+      "s": "Oskar hears badly on the left. He sits by the right wall, so the whole class is on his bad side.",
+      "w": "the class teacher",
+      "r": "“I hear better on my right side. Could I sit on the left side of the room from Monday? Then the class is on my right.”"
+     },
+     {
+      "s": "Yara needs the restroom often because of an illness, and does not want to explain it in front of everybody.",
+      "w": "the school nurse, or a teacher she trusts",
+      "r": "“For health reasons I have to go out at times without asking. Could we agree on a card that I put on the desk?”"
+     },
+     {
+      "s": "Tomas looks after his little sisters every afternoon. His homework is late again and again.",
+      "w": "the counselor",
+      "r": "“I look after my sisters until seven. Can we find a way for homework that needs less time in the afternoon?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {s}",
+   "ask": "who can decide this? possible: {w} | write three pieces: what is the matter, what is asked for, by when | keep it to three sentences | one way: {r} | which part is nobody’s business, and may stay out? | write the version for somebody who would rather not speak: a note, an email, or a sentence for a companion | last: what will this person do if the answer is: “I will see”?",
+   "watch": [
+    {
+     "see": "your request says what and when",
+     "means": "it can be answered on the spot",
+     "next": "offer two dates; that makes a yes easier"
+    },
+    {
+     "see": "you told the whole story of the illness",
+     "means": "nobody needs to tell more than is needed",
+     "next": "cut it down to “for health reasons”"
+    },
+    {
+     "see": "you wrote “sorry” three times",
+     "means": "many people do; asking is not a fault",
+     "next": "leave one “please” and one “thank you”"
+    },
+    {
+     "see": "you think: “I could never say that aloud”",
+     "means": "writing, signing or bringing somebody along counts just as much",
+     "next": "choose the way that costs you least"
+    },
+    {
+     "see": "you need something like this yourself",
+     "means": "then it is no exercise",
+     "next": "ask a counselor, a nurse or a grown-up you trust to help you with it; at school in the US there can be a written plan"
+    }
+   ],
+   "safety": "invented cases; nobody has to tell about their own health or family"
+  },
+  {
+   "id": "and-if-the-answer-is-no",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Imani hears: “If I do that for you, everybody will come.”",
+      "p": "ask for the reason in writing; go to the counselor; say: “It is not an extra. It lets me show what I know.”"
+     },
+     {
+      "a": "Oskar hears: “Good that you tell me!” Two weeks later nothing has happened.",
+      "p": "a friendly reminder with a day: “Can we do it by Monday?” After that the class teacher or a caregiver"
+     },
+     {
+      "a": "Lina asked a friend to stop using her nickname. He says: “Come on, it is funny.”",
+      "p": "say it once more, shorter; go away when he uses it; ask a third person for help if it goes on"
+     },
+     {
+      "a": "Karim told a teacher that his cousin hits him. She said: “You two will work it out.”",
+      "p": "that was a wrong answer to a right question; he tells the next grown-up the same day: counselor, nurse, doctor; Childhelp 1-800-422-4453, call day or night, or text GO"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the answer in an invented case: {a}",
+   "ask": "is it a no, or no real answer? | write what it can mean, in a kind and in an unkind reading | draw three steps of a ladder: say it again more clearly; ask somebody else; get somebody to go along | write the exact sentence for the first step | one way: {p} | if somebody is being hurt, do not ask the same person again and do not let it be: go straight to the next grown-up | last: when may one let a small thing be, such as a seat or a nickname, and who decides that?",
+   "watch": [
+    {
+     "see": "your second sentence is shorter than the first",
+     "means": "that is often stronger",
+     "next": "add a day"
+    },
+    {
+     "see": "you gave up after the first no",
+     "means": "that is easy to understand; one no is one person’s answer",
+     "next": "write down one more person who could decide"
+    },
+    {
+     "see": "you think that Karim said it wrong",
+     "means": "he said it right; the answer was wrong",
+     "next": "find the next grown-up for him"
+    },
+    {
+     "see": "speaking up brings danger for somebody",
+     "means": "then do not say it to the dangerous person; say it to somebody else",
+     "next": "tell a counselor or another grown-up outside, or call Childhelp, 1-800-422-4453, or text GO; in danger now: 911"
+    },
+    {
+     "see": "you have told somebody already, and nobody helped",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented cases"
+  }
+ ],
+ "left_out": {
+  "passive, aggressive, assertive": "communication-skills-assertive has it",
+  "details of plans at school": "only named; they differ from place to place"
+ },
+ "sources": [
+  "https://www.understood.org/en/articles/the-difference-between-ieps-and-504-plans",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/",
+  "plain reasoning"
+ ],
+ "lines": {
+  "answer": "an invented person has asked for something and hears this. what kind of answer is it?",
+  "answer.y": "it says what will happen; write it down",
+  "answer.n": "it is decided for now; one can ask for the reason, ask somebody else, or let it be",
+  "answer.o": "nothing is decided; ask: “When will I know?”",
+  "answer.w1": "it says what will happen; write it down | it sounds grumpy, and it is still a yes",
+  "answer.w2": "it says what will happen; write it down | the tone is unfriendly; the answer is clear",
+  "answer.w3": "it is decided for now; one can ask for the reason, ask somebody else, or let it be | kind, and still a no",
+  "answer.w4": "it is decided for now; one can ask for the reason, ask somebody else, or let it be | one can ask who is able to change it",
+  "answer.w5": "it is decided for now; one can ask for the reason, ask somebody else, or let it be | if it is about health, a doctor’s note or another grown-up can help",
+  "answer.w6": "nothing is decided; ask: “When will I know?” | warm words, and nothing is settled",
+  "answer.w7": "nothing is decided; ask: “When will I know?” | a good next question: “Will you, and by when?”",
+  "ask": "a sentence by an invented person who needs something. what kind is it?",
+  "ask.d": "it says what is wanted, so the other one can say yes or no",
+  "ask.w": "one hears that something is wrong, but not what is asked for",
+  "ask.b": "the other one will defend themselves, and the need gets lost"
+ }
+}

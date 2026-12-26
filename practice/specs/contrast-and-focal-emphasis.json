@@ -1,0 +1,973 @@
+{
+ "topic": "contrast-and-focal-emphasis",
+ "learner": "self",
+ "understand": {
+  "job": "this page alone: emphasis is relative: a thing stands out by differing from the rest, also a small or pale one; use it for the most important information",
+  "odd": "among large dark things the small pale one is the odd one",
+  "all": "if everything is made strong, nothing differs, and nothing is emphasized",
+  "turn": "two ways: make one thing different, or make the rest more alike",
+  "match": "the thing that stands out should be the thing that matters; else it misleads",
+  "study": "size, color and direction are among the differences that help people find a thing quickly"
+ },
+ "can": {
+  "odd": {
+   "claim": "recognize",
+   "does": "finds the item that differs from the rest in the most ways"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "finds what is wrong with the emphasis in a notice"
+  },
+  "notice": {
+   "claim": "transfer",
+   "does": "makes one line of a notice stand out in three ways"
+  },
+  "shout": {
+   "claim": "explain",
+   "does": "shows why emphasis on all is emphasis on none"
+  }
+ },
+ "errors": {
+  "takes-the-loudest": {
+   "looks": "takes something large and dark although most are so",
+   "suggests": "may think that strong always stands out",
+   "next": "what are most of them like? Which one is not?"
+  },
+  "counts-too-few-ways": {
+   "looks": "takes one that differs, but in fewer ways",
+   "suggests": "may stop at the first odd one",
+   "next": "count the differences for each odd one"
+  },
+  "turns-everything-up": {
+   "looks": "makes even more things strong",
+   "suggests": "it feels as if louder must be clearer",
+   "next": "ask: what will be quieter afterwards?"
+  },
+  "stresses-the-wrong-thing": {
+   "looks": "makes something stand out that matters less",
+   "suggests": "may go by what looks nice",
+   "next": "what must the reader know, even if they read only one line?"
+  },
+  "changes-all-alike": {
+   "looks": "changes everything in the same way",
+   "suggests": "then no difference grows",
+   "next": "compare before and after: who gained?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-differs-most",
+   "can": "odd",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "odd",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1  large dark square\n2  small pale square\n3  large dark square\n4  large dark square\n5  large pale square\n6  large dark square",
+      "a": "number 2",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1  small pale star\n2  large dark circle\n3  large dark circle\n4  large dark square\n5  large dark circle\n6  large dark circle",
+      "a": "number 1",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1  large dark square\n2  large pale square\n3  large dark square\n4  large dark square\n5  large dark square\n6  small pale circle",
+      "a": "number 6",
+      "no": {
+       "number 2": "counts-too-few-ways",
+       "number 3": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1  large dark star\n2  large dark star\n3  large pale star\n4  small pale square\n5  large dark star\n6  large dark star",
+      "a": "number 4",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1  large dark circle\n2  large dark circle\n3  small dark star\n4  large pale circle\n5  large dark circle\n6  large dark circle",
+      "a": "number 3",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1  large dark circle\n2  large dark square\n3  large dark square\n4  large dark square\n5  small pale circle\n6  large dark square",
+      "a": "number 5",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 4": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1  large dark circle\n2  large pale square\n3  large dark circle\n4  large pale circle\n5  large dark circle\n6  large dark circle",
+      "a": "number 2",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1  small pale square\n2  large pale square\n3  large pale square\n4  large pale square\n5  large pale square\n6  small dark star",
+      "a": "number 6",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 4": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1  large dark square\n2  large dark square\n3  small dark star\n4  large dark square\n5  large dark star\n6  large dark square",
+      "a": "number 3",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1  large dark square\n2  small pale square\n3  large dark square\n4  large dark square\n5  large dark square\n6  small dark square",
+      "a": "number 2",
+      "no": {
+       "number 6": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1  large dark circle\n2  large dark circle\n3  large dark circle\n4  large pale square\n5  large dark circle\n6  large dark star",
+      "a": "number 4",
+      "no": {
+       "number 6": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1  large dark star\n2  small pale square\n3  large dark star\n4  large dark star\n5  large dark star\n6  large dark circle",
+      "a": "number 2",
+      "no": {
+       "number 6": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1  large dark star\n2  large dark star\n3  large dark star\n4  large pale star\n5  small pale star\n6  large dark star",
+      "a": "number 5",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1  small pale circle\n2  large pale circle\n3  small pale square\n4  large pale circle\n5  large pale circle\n6  large pale circle",
+      "a": "number 3",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1  large dark circle\n2  large dark circle\n3  large pale circle\n4  large dark circle\n5  large pale star\n6  large dark circle",
+      "a": "number 5",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1  small pale square\n2  small pale square\n3  large pale square\n4  small pale square\n5  large dark square\n6  small pale square",
+      "a": "number 5",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1  large dark circle\n2  small pale square\n3  large dark star\n4  large dark circle\n5  large dark circle\n6  large dark circle",
+      "a": "number 2",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1  small dark star\n2  small dark star\n3  small dark star\n4  large pale star\n5  large dark star\n6  small dark star",
+      "a": "number 4",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1  large dark circle\n2  large dark circle\n3  large pale circle\n4  small pale square\n5  large dark circle\n6  large dark circle",
+      "a": "number 4",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1  small dark square\n2  small dark square\n3  small dark square\n4  large dark square\n5  small dark square\n6  large pale circle",
+      "a": "number 6",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1  large dark star\n2  large dark star\n3  large dark star\n4  large dark star\n5  large dark circle\n6  small pale circle",
+      "a": "number 6",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 4": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1  large dark star\n2  small pale star\n3  small pale star\n4  small pale square\n5  small pale star\n6  small pale star",
+      "a": "number 1",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 3": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1  large dark star\n2  large dark square\n3  large dark star\n4  small pale square\n5  large dark star\n6  large dark star",
+      "a": "number 4",
+      "no": {
+       "number 2": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1  large pale circle\n2  large pale circle\n3  large pale circle\n4  large pale star\n5  large pale circle\n6  large dark square",
+      "a": "number 6",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1  small pale square\n2  large dark circle\n3  large dark circle\n4  large dark circle\n5  large dark square\n6  large dark circle",
+      "a": "number 1",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 4": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1  small pale star\n2  small dark star\n3  small dark circle\n4  small pale star\n5  small pale star\n6  small pale star",
+      "a": "number 3",
+      "no": {
+       "number 2": "counts-too-few-ways",
+       "number 6": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1  large dark star\n2  large dark star\n3  large dark star\n4  large pale circle\n5  large dark star\n6  large dark square",
+      "a": "number 4",
+      "no": {
+       "number 6": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1  small pale circle\n2  small pale square\n3  small pale square\n4  small pale square\n5  small pale square\n6  large dark square",
+      "a": "number 6",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 3": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1  large dark square\n2  large dark square\n3  small dark square\n4  large dark square\n5  large dark square\n6  small pale circle",
+      "a": "number 6",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 4": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1  large pale square\n2  large pale square\n3  large pale square\n4  large pale square\n5  large pale circle\n6  small dark circle",
+      "a": "number 6",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "1  small dark square\n2  large dark square\n3  large dark square\n4  large dark square\n5  large dark square\n6  small pale circle",
+      "a": "number 6",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 3": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1  large dark star\n2  small pale circle\n3  large dark circle\n4  large dark circle\n5  large dark circle\n6  large dark circle",
+      "a": "number 2",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 3": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "1  large dark square\n2  large dark square\n3  small dark square\n4  large dark square\n5  large dark square\n6  small pale star",
+      "a": "number 6",
+      "no": {
+       "number 3": "counts-too-few-ways",
+       "number 1": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "1  small pale square\n2  small pale circle\n3  small pale circle\n4  small dark square\n5  small pale circle\n6  small pale circle",
+      "a": "number 4",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "1  large dark square\n2  large dark square\n3  large dark square\n4  large pale square\n5  large dark square\n6  small pale square",
+      "a": "number 6",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "1  large dark square\n2  small dark square\n3  small dark square\n4  small dark square\n5  small dark square\n6  small pale star",
+      "a": "number 6",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 5": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "1  large dark square\n2  large dark square\n3  large dark square\n4  large pale square\n5  small pale circle\n6  large dark square",
+      "a": "number 5",
+      "no": {
+       "number 4": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "1  small pale square\n2  small pale square\n3  small pale square\n4  small pale square\n5  small dark square\n6  small dark star",
+      "a": "number 6",
+      "no": {
+       "number 5": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "1  large dark circle\n2  large dark star\n3  large dark star\n4  large dark star\n5  large dark star\n6  small pale square",
+      "a": "number 6",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "1  large dark square\n2  large dark circle\n3  large dark circle\n4  large dark circle\n5  small dark star\n6  large dark circle",
+      "a": "number 5",
+      "no": {
+       "number 1": "counts-too-few-ways",
+       "number 2": "takes-the-loudest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "repair-the-emphasis",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Notice: “Pool closed today.” Every word is in huge red capitals, and so are the opening hours, the rules and the address.",
+      "a": "Print all but the first line small and black",
+      "no": {
+       "Give the first line an even brighter red": "turns-everything-up",
+       "Print the address below in a thick black frame": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A ticket: the seller’s name fills half of it. Date and gate are tiny.",
+      "a": "Swap the sizes of name and date",
+      "no": {
+       "Print the ticket on larger paper": "changes-all-alike",
+       "Draw a star beside the name of the seller": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A page of 30 gray lines. One of them says that the class trip is canceled.",
+      "a": "Set this one line in thick black",
+      "no": {
+       "Set all 30 lines in thick black": "turns-everything-up",
+       "Set the page number in thick black": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On a black poster with glowing letters everywhere, the time of the show is lost.",
+      "a": "Leave an empty dark strip around the time",
+      "no": {
+       "Let the time glow like the rest": "turns-everything-up",
+       "Make the whole poster a little darker at its edges": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A recipe has every second word underlined.",
+      "a": "Underline only the oven time",
+      "no": {
+       "Underline the other words as well": "turns-everything-up",
+       "Underline the name of the cook": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A menu: each of its 40 dishes has the mark “Special!”",
+      "a": "Keep the mark for two dishes",
+      "no": {
+       "Print each mark in gold": "turns-everything-up",
+       "Give the mark to the drinks too": "turns-everything-up"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A chart shows five gray bars. The text is about the rise in May.",
+      "a": "Color the bar for May only",
+      "no": {
+       "Color each bar in its own way": "turns-everything-up",
+       "Color the title of the chart": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An app has six equal buttons. Nearly everybody comes to press “Save”.",
+      "a": "Fill Save, leave the others as outlines",
+      "no": {
+       "Fill all six buttons in one strong color": "turns-everything-up",
+       "Fill the button “About us”": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a list of 20 medicines on a poster, the warning “Keep away from children” stands in the same small type.",
+      "a": "Put the warning in a frame of its own",
+      "no": {
+       "Put a frame around every line": "turns-everything-up",
+       "Put the logo in a frame": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A road sign has eight place names, all equal. The road to the hospital must be found quickly.",
+      "a": "Give the hospital line a red field with an H",
+      "no": {
+       "Make all eight names larger": "changes-all-alike",
+       "Give the nearest village a large red field": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "White cards with black text. One card is urgent.",
+      "a": "Use a colored card for the urgent one",
+      "no": {
+       "Use a new and brighter color for each card": "turns-everything-up",
+       "Use thicker paper for all cards": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A long email. The question that needs an answer is in line 14.",
+      "a": "Move the question to its own line on top",
+      "no": {
+       "Write three exclamation marks in each line": "turns-everything-up",
+       "Write your job title in bold": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A timetable in seven bright colors, one for each line.",
+      "a": "Turn all pale but the line that changed",
+      "no": {
+       "Make the seven colors still brighter": "turns-everything-up",
+       "Print the date of the last printing in red": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A museum label starts with the number of the store room in large type. The title comes in tiny type.",
+      "a": "Set the title large, the store number small",
+      "no": {
+       "Set the number of the store room in bold as well": "stresses-the-wrong-thing",
+       "Enlarge the whole label": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A speaker says every sentence of a talk loudly.",
+      "a": "Speak calmly, and the key sentence slowly",
+      "no": {
+       "Speak the whole talk louder still": "turns-everything-up",
+       "Speak the greeting louder than the rest": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A quilt of tiny gray flowers has a hidden name in gray thread. The maker wants it found.",
+      "a": "Stitch the name in dark blue thread",
+      "no": {
+       "Stitch the flowers in dark blue": "stresses-the-wrong-thing",
+       "Make the quilt twice as large": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "All eight pictures of a set of instructions have a red arrow. Step 5 is the one where people make mistakes.",
+      "a": "Keep the red arrow for step 5",
+      "no": {
+       "Give the cover a red arrow too": "stresses-the-wrong-thing",
+       "Draw all arrows in green": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bus stop list in small print. It is for people who wait in the evening.",
+      "a": "Mark the evening buses with a dark band",
+      "no": {
+       "Print the list on shiny paper": "changes-all-alike",
+       "Mark the year of the timetable": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A map for visitors, full of icons: shops, trees, benches, lamps. They cannot find the exit.",
+      "a": "Take away the lamps, benches and trees",
+      "no": {
+       "Draw every icon a little larger": "changes-all-alike",
+       "Add a friendly sun with a face at the top": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A book cover: title, author and price all in the same big letters.",
+      "a": "Choose one of the three to stay big",
+      "no": {
+       "Print the three in three loud colors": "turns-everything-up",
+       "Make the price the biggest": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A class list in black. Three pupils still have to bring a form.",
+      "a": "Put a dot before these three names",
+      "no": {
+       "Put a dot before every name": "turns-everything-up",
+       "Print the list in blue": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A game screen flashes at all four corners. The player overlooks the empty fuel tank.",
+      "a": "Let only the fuel tank flash",
+      "no": {
+       "Let the four corners flash still faster": "turns-everything-up",
+       "Let the score flash": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A letter: “Please pay by June 3” stands in the middle of a paragraph.",
+      "a": "Set the date apart with space around it",
+      "no": {
+       "Set the paragraph in capitals": "turns-everything-up",
+       "Set the greeting in bold": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A shop window with 60 shoes, all at the same height. One pair is new.",
+      "a": "Put the new pair alone on a high box",
+      "no": {
+       "Put every pair on its own high box": "turns-everything-up",
+       "Clean all of the shoes": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A class schedule has a star beside every lesson. Only the test matters today.",
+      "a": "Star only the test",
+      "no": {
+       "Put two stars beside every lesson": "turns-everything-up",
+       "Draw all the stars as small moons": "changes-all-alike"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Twelve flags of one size mark a race course. The finish must be seen from far off.",
+      "a": "Make the finish flag three times as tall",
+      "no": {
+       "Make all twelve flags taller": "turns-everything-up",
+       "Give the start a striped flag": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An invitation is printed all in curly letters. Guests keep missing the new address.",
+      "a": "Set the address in plain letters",
+      "no": {
+       "Set the greeting in plain letters instead": "stresses-the-wrong-thing",
+       "Add more curls to all of the letters": "turns-everything-up"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A team photo: all wear green. People should find the captain at once.",
+      "a": "Give the captain a white shirt",
+      "no": {
+       "Give every player a white shirt": "changes-all-alike",
+       "Give the ball a bright new color": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A slide shows nine facts in nine boxes with thick borders. The talk is about fact 4.",
+      "a": "Drop the borders of the other eight boxes",
+      "no": {
+       "Make all nine borders thicker": "turns-everything-up",
+       "Add a border around the title": "stresses-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A garden map marks every plant with a red dot, also the one poisonous shrub.",
+      "a": "Use red for the shrub only",
+      "no": {
+       "Use a larger red dot for each plant": "turns-everything-up",
+       "Use red for the garden benches too": "changes-all-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-three-ways",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a list of twelve things to bring to a camp",
+      "l": "Medicine goes to the leader, not into the bag"
+     },
+     {
+      "n": "the rules of a library, ten lines",
+      "l": "Closed on Friday this week"
+     },
+     {
+      "n": "a program with eight acts",
+      "l": "Act 5 has moved to the yard"
+     },
+     {
+      "n": "a plan for a shared kitchen, nine lines",
+      "l": "The left tap is broken"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, one pencil",
+   "setup": "the notice: {n}. The line that matters: “{l}”.",
+   "ask": "fill the other lines with short scribbles | sheet one: make the line stand out by tone or thickness | sheet two: only by room and place, same letters | sheet three: only by changing the others, the line itself stays as it was | show each sheet for as long as it takes to say “one”; ask what they read; alone: hang them up and pass by later | which one would still work with ten such important lines? | without sight: do the same with a spoken list: loudness, a pause, a slower voice",
+   "watch": [
+    {
+     "see": "the line stands out, but it is hard to read",
+     "means": "different is not the same as clear",
+     "next": "keep the letters simple, change the room around them"
+    },
+    {
+     "see": "on sheet three nothing seems to happen",
+     "means": "the others are still too strong",
+     "next": "shrink or pale them more"
+    },
+    {
+     "see": "they read another line first",
+     "means": "something else differs more",
+     "next": "find it and make it like the rest"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-shouting-poster",
+   "can": "shout",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a flea market",
+      "b": "what, when, where, what may be sold"
+     },
+     {
+      "a": "a lost key",
+      "b": "what was lost, where, the reward, how to give it back"
+     },
+     {
+      "a": "a choir that looks for singers",
+      "b": "who may come, when, where, whom to ask"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the poster is for {a}; it says: {b}",
+   "ask": "version one: emphasize everything: big, thick, framed | version two: emphasize one thing | hold both at arm’s length, then across the room: what can you name after one glance? | complete the argument: a thing stands out because it differs from ...; if all are strong, then ...; so ... | a clever friend says: “Then make the important thing even stronger.” How far does that go? try it once",
+   "watch": [
+    {
+     "see": "the argument says “it is too much”",
+     "means": "that is a feeling, not yet a reason",
+     "next": "use the words differ and rest"
+    },
+    {
+     "see": "you find version one funny or lively",
+     "means": "it may suit a fair or a joke",
+     "next": "say what it does well, and what gets lost"
+    },
+    {
+     "see": "you cannot decide what matters most",
+     "means": "that is the real work",
+     "next": "ask: if they read one thing only, what must it be?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ranks two and three": "emphasis-focal-point-and-hierarchy",
+  "size alone": "emphasis-and-scale-relationship-dominance",
+  "focus in a drawing": "emphasis-contrast-and-focal-points",
+  "that light against dark is the strongest of all": "taken off the page: no fair ranking of kinds was found",
+  "merge": "near twin of emphasis-focal-point-and-hierarchy"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5678963 (summary only)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+ ],
+ "lines": {
+  "odd.i1": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i1.why": "Most are large dark squares. Number 2 differs in size and tone, number 5 only in tone.",
+  "odd.i2": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i2.why": "Most are large dark circles. Number 1 differs in size, tone and shape, number 4 only in shape.",
+  "odd.i3": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i3.why": "Most are large dark squares. Number 6 differs in size, tone and shape, number 2 only in tone.",
+  "odd.i4": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i4.why": "Most are large dark stars. Number 4 differs in size, tone and shape, number 3 only in tone.",
+  "odd.i5": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i5.why": "Most are large dark circles. Number 3 differs in size and shape, number 4 only in tone.",
+  "odd.i6": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i6.why": "Most are large dark squares. Number 5 differs in size, tone and shape, number 1 only in shape.",
+  "odd.i7": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i7.why": "Most are large dark circles. Number 2 differs in shape and tone, number 4 only in tone.",
+  "odd.i8": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i8.why": "Most are large pale squares. Number 6 differs in size, tone and shape, number 1 only in size.",
+  "odd.i9": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i9.why": "Most are large dark squares. Number 3 differs in size and shape, number 5 only in shape.",
+  "odd.i10": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i10.why": "Most are large dark squares. Number 2 differs in tone and size, number 6 only in size.",
+  "odd.i11": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i11.why": "Most are large dark circles. Number 4 differs in shape and tone, number 6 only in shape.",
+  "odd.i12": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i12.why": "Most are large dark stars. Number 2 differs in size, tone and shape, number 6 only in shape.",
+  "odd.i13": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i13.why": "Most are large dark stars. Number 5 differs in tone and size, number 4 only in tone.",
+  "odd.i14": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i14.why": "Most are large pale circles. Number 3 differs in shape and size, number 1 only in size.",
+  "odd.i15": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i15.why": "Most are large dark circles. Number 5 differs in tone and shape, number 3 only in tone.",
+  "odd.i16": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i16.why": "Most are small pale squares. Number 5 differs in tone and size, number 3 only in size.",
+  "odd.i17": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i17.why": "Most are large dark circles. Number 2 differs in size, tone and shape, number 3 only in shape.",
+  "odd.i18": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i18.why": "Most are small dark stars. Number 4 differs in tone and size, number 5 only in size.",
+  "odd.i19": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i19.why": "Most are large dark circles. Number 4 differs in size, tone and shape, number 3 only in tone.",
+  "odd.i20": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i20.why": "Most are small dark squares. Number 6 differs in size, tone and shape, number 4 only in size.",
+  "odd.i21": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i21.why": "Most are large dark stars. Number 6 differs in size, tone and shape, number 5 only in shape.",
+  "odd.i22": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i22.why": "Most are small pale stars. Number 1 differs in tone and size, number 4 only in shape.",
+  "odd.i23": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i23.why": "Most are large dark stars. Number 4 differs in size, tone and shape, number 2 only in shape.",
+  "odd.i24": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i24.why": "Most are large pale circles. Number 6 differs in shape and tone, number 4 only in shape.",
+  "odd.i25": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i25.why": "Most are large dark circles. Number 1 differs in size, tone and shape, number 5 only in shape.",
+  "odd.i26": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i26.why": "Most are small pale stars. Number 3 differs in tone and shape, number 2 only in tone.",
+  "odd.i27": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i27.why": "Most are large dark stars. Number 4 differs in shape and tone, number 6 only in shape.",
+  "odd.i28": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i28.why": "Most are small pale squares. Number 6 differs in tone and size, number 1 only in shape.",
+  "odd.i29": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i29.why": "Most are large dark squares. Number 6 differs in size, tone and shape, number 3 only in size.",
+  "odd.i30": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i30.why": "Most are large pale squares. Number 6 differs in size, tone and shape, number 5 only in shape.",
+  "odd.i31": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i31.why": "Most are large dark squares. Number 6 differs in size, tone and shape, number 1 only in size.",
+  "odd.i32": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i32.why": "Most are large dark circles. Number 2 differs in size and tone, number 1 only in shape.",
+  "odd.i33": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i33.why": "Most are large dark squares. Number 6 differs in size, tone and shape, number 3 only in size.",
+  "odd.i34": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i34.why": "Most are small pale circles. Number 4 differs in tone and shape, number 1 only in shape.",
+  "odd.i35": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i35.why": "Most are large dark squares. Number 6 differs in tone and size, number 4 only in tone.",
+  "odd.i36": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i36.why": "Most are small dark squares. Number 6 differs in shape and tone, number 1 only in size.",
+  "odd.i37": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i37.why": "Most are large dark squares. Number 5 differs in size, tone and shape, number 4 only in tone.",
+  "odd.i38": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i38.why": "Most are small pale squares. Number 6 differs in tone and shape, number 5 only in tone.",
+  "odd.i39": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i39.why": "Most are large dark stars. Number 6 differs in size, tone and shape, number 1 only in shape.",
+  "odd.i40": "Which of the six differs from the usual kind in the most ways?",
+  "odd.i40.why": "Most are large dark circles. Number 5 differs in size and shape, number 1 only in shape.",
+  "fix.i1": "What helps the most important information to stand out?",
+  "fix.i1.why": "The first line can only stand out if the rest gives way.",
+  "fix.i2": "What helps the most important information to stand out?",
+  "fix.i2.why": "You need date and gate to use the ticket.",
+  "fix.i3": "What helps the most important information to stand out?",
+  "fix.i3.why": "One dark line among gray ones differs. Thirty dark ones do not.",
+  "fix.i4": "What helps the most important information to stand out?",
+  "fix.i4.why": "Where all glows, quiet room around one line makes it different.",
+  "fix.i5": "What helps the most important information to stand out?",
+  "fix.i5.why": "An underline works as an exception. A reader needs the time.",
+  "fix.i6": "What helps the most important information to stand out?",
+  "fix.i6.why": "Forty exceptions are a rule.",
+  "fix.i7": "What helps the most important information to stand out?",
+  "fix.i7.why": "Four gray bars and one colored one: the exception is the point of the text.",
+  "fix.i8": "What helps the most important information to stand out?",
+  "fix.i8.why": "The filled one differs from five outlines.",
+  "fix.i9": "What helps the most important information to stand out?",
+  "fix.i9.why": "One frame is a difference, twenty-one are a pattern.",
+  "fix.i10": "What helps the most important information to stand out?",
+  "fix.i10.why": "If all grow, no line gains on the others.",
+  "fix.i11": "What helps the most important information to stand out?",
+  "fix.i11.why": "One colored card in a white pile is odd. In a rainbow it is not.",
+  "fix.i12": "What helps the most important information to stand out?",
+  "fix.i12.why": "Place and room make it differ without any shouting.",
+  "fix.i13": "What helps the most important information to stand out?",
+  "fix.i13.why": "You may lower the many instead of raising the one.",
+  "fix.i14": "What helps the most important information to stand out?",
+  "fix.i14.why": "Visitors ask what they are looking at, not where it is stored.",
+  "fix.i15": "What helps the most important information to stand out?",
+  "fix.i15.why": "The same rule holds for the ear: a change stands out, not a level.",
+  "fix.i16": "What helps the most important information to stand out?",
+  "fix.i16.why": "The name needs a tone or color that the flowers do not have.",
+  "fix.i17": "What helps the most important information to stand out?",
+  "fix.i17.why": "If red only marks trouble, red means something.",
+  "fix.i18": "What helps the most important information to stand out?",
+  "fix.i18.why": "The band makes the part that these readers need different from the rest.",
+  "fix.i19": "What helps the most important information to stand out?",
+  "fix.i19.why": "With fewer rivals the exit is easier to find.",
+  "fix.i20": "What helps the most important information to stand out?",
+  "fix.i20.why": "Somebody must decide what comes first.",
+  "fix.i21": "What helps the most important information to stand out?",
+  "fix.i21.why": "A tiny mark is enough, if only three have it.",
+  "fix.i22": "What helps the most important information to stand out?",
+  "fix.i22.why": "One flashing thing in a still screen differs from all else.",
+  "fix.i23": "What helps the most important information to stand out?",
+  "fix.i23.why": "Empty room is a difference too, and it needs no color.",
+  "fix.i24": "What helps the most important information to stand out?",
+  "fix.i24.why": "Height and room make it differ, as long as the others stay down.",
+  "fix.i25": "What helps the most important information to stand out?",
+  "fix.i25.why": "A mark on all lessons tells you nothing about one of them.",
+  "fix.i26": "What helps the most important information to stand out?",
+  "fix.i26.why": "Only one flag is taller, so only one differs.",
+  "fix.i27": "What helps the most important information to stand out?",
+  "fix.i27.why": "Plain letters are the exception among curly ones, and they are easier to read.",
+  "fix.i28": "What helps the most important information to stand out?",
+  "fix.i28.why": "One white shirt among green ones differs. If all are white, nobody does.",
+  "fix.i29": "What helps the most important information to stand out?",
+  "fix.i29.why": "Fact 4 keeps its border and is then the only one with it.",
+  "fix.i30": "What helps the most important information to stand out?",
+  "fix.i30.why": "A warning color works only while nothing else wears it."
+ }
+}

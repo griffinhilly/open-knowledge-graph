@@ -37,6 +37,10 @@
   "thinks-the-same-one-returns": {
    "means": "Your child may think the same butterfly comes back, as birds do.",
    "next": "Ask, \"How long does a butterfly live?\""
+  },
+  "true-of-both-missed": {
+   "means": "Your child may know this from hibernation and not see that it fits the sleeping dog, too.",
+   "next": "Ask, \"Does the dog do this, too?\""
   }
  },
  "lines": {

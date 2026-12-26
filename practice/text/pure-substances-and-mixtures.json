@@ -37,6 +37,10 @@
   "mixing-makes-new": {
    "means": "Both things can happen when stuffs meet.",
    "next": "Ask, \"Can you get the first things back? Did something new come, such as bubbles?\""
+  },
+  "mixes-cleaners": {
+   "means": "Two cleaners may seem stronger than one.",
+   "next": "Say, \"Never mix cleaners, not even by an open window. Some pairs make poison gas.\""
   }
  },
  "tasks": {

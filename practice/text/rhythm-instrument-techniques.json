@@ -7,7 +7,7 @@
    "next": "Ask, \"Is anything lying on it or holding it while it sounds?\""
   },
   "thinks-it-is-stopped": {
-   "means": "Your child may be taking a soft stroke for a short sound.",
+   "means": "Your child may be taking a soft or quick stroke for a short sound.",
    "next": "Soft and short are two different things. Try it."
   },
   "harder-is-the-answer": {

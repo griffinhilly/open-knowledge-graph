@@ -1,0 +1,111 @@
+{
+ "title": "Judging deeds and judging people",
+ "intro": "You are learning the difference between judging a deed (something somebody does) and judging the person who does it.",
+ "errors": {
+  "person-for-deed": {
+   "means": "You may be hearing only praise or blame, without asking what it is aimed at.",
+   "next": "Ask: would the sentence still fit if somebody else had done the same?"
+  },
+  "motive-for-person": {
+   "means": "One reason for one deed may look as if it showed the whole person.",
+   "next": "Look for how long: this once, or always?"
+  },
+  "one-verdict-for-two": {
+   "means": "You may be taking the judgment of the deed as the judgment of the person too.",
+   "next": "Read the speech twice: once for the deed and once for the person."
+  }
+ },
+ "tasks": {
+  "what-is-being-judged": {
+   "title": "What is judged?",
+   "about": "This checks whether you can tell if a deed, a motive or a person is judged."
+  },
+  "two-verdicts-in-one-speech": {
+   "title": "Two verdicts",
+   "about": "This checks whether you can read two verdicts out of one speech."
+  },
+  "from-both-ends": {
+   "title": "From both ends",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two people do much the same:\n{c}",
+   "say": "Start from the deed. Was it right? Use a duty or a result, and leave the persons out.\nThen start from the person. What kind of person acts like this?\nWrite both verdicts for both people, in four short sentences. Some thoughts:\n{x}\nWhich question matters for a judge, a friend or an employer?\nSay what each starting point would overlook.",
+   "watch": [
+    {
+     "see": "If your verdict on the deed mentions what the person wished for:",
+     "means": "Then the deed and the motive are mixed.",
+     "next": "Write the verdict so that it would fit a stranger."
+    },
+    {
+     "see": "If you say that the two people are alike because their deeds are:",
+     "means": "One deed can come from very different characters.",
+     "next": "Ask what each would do when nobody looks."
+    },
+    {
+     "see": "If you say that the motive makes the deed wrong:",
+     "means": "Some thinkers agree, and others, like John Stuart Mill, do not.",
+     "next": "Say what exactly is wrong: the deed, or the reason for it."
+    },
+    {
+     "see": "If one starting point seems useless to you:",
+     "means": "A judge and a friend ask different questions.",
+     "next": "Write down who needs that starting point."
+    }
+   ],
+   "values": {
+    "Mei and Rolf each hand in a wallet that they found. Mei thinks of the owner. Rolf hopes for a reward.": "Mei and Rolf each hand in a wallet that they found. Mei thinks of the owner. Rolf hopes for a reward.",
+    "Two drivers stop for a man whose car has broken down. One is glad to help. The other groans and helps because he thinks he must.": "Two drivers stop for a man whose car has broken down. One is glad to help. The other groans and helps because he thinks he must.",
+    "Two cooks each use the wrong label, and two guests are ill for a night. One had checked twice. The other never checks.": "Two cooks each use the wrong label, and two guests are ill for a night. One had checked twice. The other never checks.",
+    "Two girls vote against an unfair rule. One has always spoken up. The other does so for the first time, with shaking knees.": "Two girls vote against an unfair rule. One has always spoken up. The other does so for the first time, with shaking knees.",
+    "the owner is helped twice, and both did what they ought; Mill would say: same deed, different worth of the person; Aristotle: only Mei acts as an honest person acts": "The owner is helped either way, and both did what they ought. Mill would say: same deed, different worth of the person. Aristotle: only Mei acts as an honest person acts.",
+    "the man gets home both times; is it better to be glad, or to do it although one is not?": "The man gets home both times. Is it better to be glad to help, or to help although you are not glad?",
+    "same mistake, same result; one was unlucky, one careless; the deeds look alike, the habits do not": "Same mistake, same result. One cook was unlucky and one careless. The deeds look alike, and the habits do not.",
+    "same vote; one shows a settled trait, the other perhaps the beginning of one": "Same vote. One girl shows a settled trait, the other perhaps the beginning of one."
+   }
+  },
+  "say-it-about-the-deed": {
+   "title": "Name the deed",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody shouts:\n“{s}”",
+   "say": "That sentence judges a whole person.\nWrite what may have happened: a time, a place, a deed.\nWrite a new sentence that names the deed and what it did to somebody.\nAdd what you want to happen now. One version:\n{x}\nThen do the same with praise. Which says more: “You are so good”, or a sentence about what the person did?",
+   "watch": [
+    {
+     "see": "If your new sentence still says “you always”:",
+     "means": "That is again about the whole person.",
+     "next": "Name one day."
+    },
+    {
+     "see": "If your new sentence sounds too soft:",
+     "means": "A sentence about a deed is more exact, and it can be quite hard.",
+     "next": "Check that the deed is named plainly."
+    },
+    {
+     "see": "If you feel that the person really is like that:",
+     "means": "Maybe so, but a habit shows in many deeds.",
+     "next": "List three deeds before you use the word."
+    },
+    {
+     "see": "If praise for a deed feels cooler to you:",
+     "means": "Such praise tells the person what was good.",
+     "next": "Say what the deed did for you."
+    }
+   ],
+   "values": {
+    "“You told me that you were ill, and I saw you at the lake. Now I do not know what to believe. Tell me what happened.”": "“You told me that you were ill, and I saw you at the lake. Now I do not know what to believe. Tell me what happened.”",
+    "“You took the last two seats for your bags, and Ana had to stand. Please clear one.”": "“You took the last two seats for your bags, and Ana had to stand. Please clear one.”",
+    "“He has not washed up for three days, and today I had no cup. I want to make a plan with him.”": "“He has not washed up for three days, and today I had no cup. I want to make a plan with him.”",
+    "“You waited for me in the rain yesterday. I was so glad not to walk alone.”": "“You waited for me in the rain yesterday. I was so glad not to walk alone.”"
+   }
+  }
+ },
+ "lines": {
+  "object": "What is being judged here? Tap one. Then tap the check mark.",
+  "object.d": "The verdict is about something that was done. It would fit whoever did it.",
+  "object.m": "The verdict is about why somebody did it this time.",
+  "object.p": "The verdict is about what somebody is like over time.",
+  "both": "What does the speaker think of the deed, and what of the person? Tap one. Then tap the check mark.",
+  "both.gg": "The speaker approves of the deed and speaks well of the person.",
+  "both.gb": "The speaker approves of the deed and thinks little of the person.",
+  "both.bg": "The speaker calls the deed wrong and still thinks well of the person.",
+  "both.bb": "The speaker calls the deed wrong and thinks that it fits the person."
+ }
+}

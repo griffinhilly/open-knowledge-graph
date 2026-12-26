@@ -59,7 +59,7 @@
   },
   "night-goes-alone": {
    "looks": "uses in or on with night",
-   "suggests": "follows in the evening",
+   "suggests": "may be following the pattern of in the evening or on Monday",
    "next": "at night is a fixed pair; say it five times"
   }
  },

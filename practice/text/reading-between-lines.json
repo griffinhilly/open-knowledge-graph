@@ -1,0 +1,188 @@
+{
+ "title": "Reading between the lines",
+ "intro": "You are learning to find what a text makes clear without saying it, and to show which words tell you.",
+ "errors": {
+  "takes-the-words": {
+   "means": "You may have read the sentence without the scene around it.",
+   "next": "Ask what the person does while saying it."
+  },
+  "goes-too-far": {
+   "means": "A small sign may have grown into a whole story.",
+   "next": "Find the words you would show to somebody who doubts it."
+  },
+  "sees-irony-everywhere": {
+   "means": "You may have expected a trick.",
+   "next": "Ask whether anything in the scene clashes with the words."
+  },
+  "misses-the-request": {
+   "means": "The wish is not said, so it is easy to overlook.",
+   "next": "Ask what the speaker would like to happen next."
+  },
+  "request-for-plain": {
+   "means": "You may be expecting a hint in every remark.",
+   "next": "Ask whether the other person could do anything about it."
+  }
+ },
+ "tasks": {
+  "what-is-meant-by-it": {
+   "title": "What is meant by it?",
+   "about": "This checks that you can tell whether a remark is meant as said, the opposite or as a request."
+  },
+  "what-is-not-said": {
+   "title": "What is not said?",
+   "about": "This checks that you can find what a short scene makes clear without saying it."
+  },
+  "same-words-new-scene": {
+   "title": "Same words, new scene",
+   "materials": "paper and pencil",
+   "setup": "The line:\n{l}\nScene 1:\n{a}\nScene 2:\n{b}\nSomebody’s reading of scene 1:\n“{x}”",
+   "say": "Say the line aloud as in scene 1, then as in scene 2.\nUnder each, write what is meant without being said.\nUnderline the words of the scene that tell you.\nWhich words back the reading “{x}”? If none do, it goes too far. Write one that stays with the page.\nInvent scene 3, where the line means just what it says.\nWith real people, ask instead of guessing.",
+   "watch": [
+    {
+     "see": "If both scenes get the same meaning:",
+     "means": "Only the line alone was read.",
+     "next": "Ask what the speaker sees at that moment."
+    },
+    {
+     "see": "If a whole life story grows out of one line:",
+     "means": "The page does not hold it.",
+     "next": "Cross out everything with no words behind it."
+    },
+    {
+     "see": "If you find another meaning, with words to back it:",
+     "means": "The scene may allow two.",
+     "next": "Keep both and say what would decide it."
+    },
+    {
+     "see": "If scene 3 still has a hidden meaning:",
+     "means": "It is hard to take away the hint.",
+     "next": "Take out the odd detail."
+    }
+   ]
+  },
+  "the-thing-nobody-says": {
+   "title": "The thing nobody says",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place:\n{p}\nWhat nobody says:\n{u}",
+   "say": "Write eight to twelve lines of talk about only what the people are doing.\nNeither they nor you name the hidden thing.\nLet it show in three places: a wrong answer, a pause and something one does with the hands.\nA partner says what is going on, and which line gave it away.\nAlone, wait a day, then mark the line where a stranger would notice.",
+   "watch": [
+    {
+     "see": "If somebody says it in the end:",
+     "means": "Then the subtext, the meaning under the words, has become text.",
+     "next": "Stop one line earlier."
+    },
+    {
+     "see": "If nobody can guess it:",
+     "means": "The signs are too small.",
+     "next": "Make one answer fit its question badly."
+    },
+    {
+     "see": "If the reader finds something else:",
+     "means": "Your signs allow it.",
+     "next": "Find the line that led there and change it."
+    },
+    {
+     "see": "If the talk is only about the hidden thing, in riddles:",
+     "means": "People really do have a chair to repair.",
+     "next": "Give them more to do with their hands."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mean": "How is the remark in quotation marks meant? Tap one. Then tap the check mark.",
+  "mean.w1": "The tent lies on top of her, so it is not going well.",
+  "mean.i": "Ironic: the opposite is meant.",
+  "mean.w2": "Nothing about the fall was elegant, and both of them saw it.",
+  "mean.w3": "A basket full of water is no lovely day for a picnic.",
+  "mean.w4": "They missed it by seconds; that is the worst timing.",
+  "mean.w5": "She has heard it five times. Her book shows how little she wants it again.",
+  "mean.w6": "They have walked in a circle, so the praise means the opposite.",
+  "mean.w7": "Everyone reaches for water because of the salt; more of it is the last thing they need.",
+  "mean.w8": "She praises a kitchen full of dirty plates.",
+  "mean.w9": "Drilling at three in the morning is the opposite of thoughtful.",
+  "mean.w10": "It broke at once, so the money was not well spent.",
+  "mean.w11": "The lifted plate shows that he would like some.",
+  "mean.r": "As a request, without asking.",
+  "mean.w12": "She looks at the one who could close the window.",
+  "mean.w13": "She wants him to open the door for her.",
+  "mean.w14": "She says it to those who could stop whispering.",
+  "mean.w15": "She waits, because she would like to have it next.",
+  "mean.w16": "He yawns and tells them why it would be good to go now.",
+  "mean.w17": "He would like one of the hooks to be free.",
+  "mean.w18": "He tells the one who could take the dog out.",
+  "mean.w19": "He hopes that there is a pump, or some help, at the other’s house.",
+  "mean.w20": "The finger on her lips says what she wants: be quiet.",
+  "mean.w21": "She gives a time, and nothing speaks against it.",
+  "mean.w": "Word for word.",
+  "mean.w22": "He pays for them, so he means what he says.",
+  "mean.w23": "The shaking voice fits great news; nothing speaks for the opposite.",
+  "mean.w24": "The conductor explains why the train stands there.",
+  "mean.w25": "Three bowls prove that he likes it.",
+  "mean.w26": "A piano is heavy; he is sitting down because he is tired.",
+  "mean.w27": "She has watched it and tells the others.",
+  "mean.w28": "She goes back to look, so she means it.",
+  "mean.w29": "The last piece is in: it is finished.",
+  "mean.w30": "She shows the thorn, so it is meant as it is said.",
+  "under.i1": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i1.why": "He asks about the speech, and she praises everything else.",
+  "under.i2": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i2.why": "The table is empty, and she listens to the car until it is gone.",
+  "under.i3": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i3.why": "Coffee is all the good that he can find to say about it.",
+  "under.i4": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i4.why": "He turns the card over twice, and all are silent: the next street is news.",
+  "under.i5": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i5.why": "“Just an old hat” does not fit: nobody else may touch it. Whose it was, the text does not say.",
+  "under.i6": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i6.why": "A shoe that is tied four times does not need tying; it is her hands that need something to do.",
+  "under.i7": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i7.why": "The fish is as round as an orange, and all three avoid the question.",
+  "under.i8": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i8.why": "“Quickly” and the white knuckles speak of fear, and so does his wish not to look down.",
+  "under.i9": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i9.why": "She knows very well where he got it: from her.",
+  "under.i10": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i10.why": "The winner sings; the other one says nothing and takes his time with the jacket.",
+  "under.i11": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i11.why": "“Another Barlow” shows that he knows the name, and he saves his inkwell from what he remembers.",
+  "under.i12": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i12.why": "Whoever really wants to meet again needs to know where. She does not ask.",
+  "under.i13": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i13.why": "He was asked about the vase, and he answers about the shelf. How it happened stays open.",
+  "under.i14": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i14.why": "She claps longer than she needs to, and then she hides her face until all have gone.",
+  "under.i15": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i15.why": "Lights that go out say the opposite of “take your time”.",
+  "under.i16": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i16.why": "They look at her chair and change the subject. What has happened, the text does not say.",
+  "under.i17": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i17.why": "“All day” turns the praise into a complaint. It is about the playing, not about him.",
+  "under.i18": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i18.why": "Everything else is there once, for one person; only the spoon is there twice.",
+  "under.i19": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i19.why": "The cake was baked for their visit, so it was no surprise.",
+  "under.i20": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i20.why": "There is no tea; she needs a reason to end it. What happened at the lake, nobody tells us.",
+  "under.i21": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i21.why": "The pile is there to hold up a window, not to be read.",
+  "under.i22": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i22.why": "She brings it up herself, with each one who comes near.",
+  "under.i23": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i23.why": "His sister speaks of the shed, and he only says his word again.",
+  "under.i24": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i24.why": "The handshake says one thing, and the wiping, on both sides, says the other.",
+  "under.i25": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i25.why": "There is ink on her wrist, and she hides it.",
+  "under.i26": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i26.why": "She still wants to know how it tastes, and reads it from his face.",
+  "under.i27": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i27.why": "Whoever knows about the sugar and the cup has seen him at breakfast more than once.",
+  "under.i28": "What does the text make clear without saying it? Tap one. Then tap the check mark.",
+  "under.i28.why": "Whoever crosses out that very word was not sure of it."
+ },
+ "words": {
+  "Marta wants him to remember whose it is.": "Marta wants him to recall the owner.",
+  "He has taught others of that family.": "He has taught that family before."
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "One-point and two-point perspective",
+ "intro": "You are learning when to use one vanishing point or two, and where each edge of a box runs.",
+ "errors": {
+  "every-edge-runs-to-a-point": {
+   "means": "You may think that all lines must meet.",
+   "next": "Ask whether this edge goes away from you at all."
+  },
+  "forgets-the-edge-that-runs-back": {
+   "means": "You may be drawing what you know: the edges are parallel.",
+   "next": "Ask which end of the edge is farther away."
+  },
+  "puts-every-point-on-the-line": {
+   "means": "You may have learned the rule without the word “level.”",
+   "next": "Ask: would a ball roll along this edge?"
+  },
+  "mixes-one-and-two": {
+   "means": "You may be counting walls and not asking how the box is turned.",
+   "next": "Ask: is one face turned flat toward me?"
+  },
+  "gives-each-thing-its-own-eye": {
+   "means": "You may be drawing each thing by itself.",
+   "next": "Ask: how many eyes look at this picture?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  }
+ },
+ "tasks": {
+  "where-does-this-edge-run": {
+   "title": "Where does this edge run?",
+   "about": "This checks that you can say what an edge in the world does in a drawing."
+  },
+  "one-two-or-more": {
+   "title": "One, two or more?",
+   "about": "This checks that you can choose the system, count points and find what does not fit."
+  },
+  "turn-the-box": {
+   "title": "Turn the box",
+   "materials": "paper with the wide side at the bottom, a pencil and a ruler",
+   "setup": "Draw a level line across the sheet, the horizon line. It lies {h}.",
+   "say": "Box one: a square that faces you. Mark one point on the line, run light lines from the corners to it, and close the back.\nBox two, beside it: draw the nearest upright. Mark two points on the line, far apart. Run lines from top and bottom to both, and close the sides.\nBeside each edge write 1, 2 or “none.”\nCheck with the ruler that each edge going back hits its point.\nSay when you choose which way.",
+   "watch": [
+    {
+     "see": "If the uprights of box two lean:",
+     "means": "Uprights have no point.",
+     "next": "Draw them parallel to the side of the sheet."
+    },
+    {
+     "see": "If box two bulges like the front of a ship:",
+     "means": "Your points are close together.",
+     "next": "Lay a second sheet beside the first and move a point out."
+    },
+    {
+     "see": "If your two boxes have two horizon lines:",
+     "means": "Then two eyes look at one picture.",
+     "next": "Lengthen the edges of both until they meet one line."
+    },
+    {
+     "see": "If you had to guess where the far edges go:",
+     "means": "The depth of a box is your choice here.",
+     "next": "Know that only a grid or a measure can fix it."
+    }
+   ]
+  },
+  "photo-to-points": {
+   "title": "From photo to points",
+   "materials": "a printed photo you may draw on, or a careful sketch of it, a pencil, a long ruler or straight strip of paper, and extra paper",
+   "setup": "Your photo: {k}.",
+   "say": "Mark edges that are level in the real world and run away from the camera. Lengthen them, also beyond the photo.\nWhere do those of one direction meet?\nJoin two such points, or draw a level line through your one point. How high was the camera?\nFind a person or a door on the same ground. Does your answer fit?\nLook for one edge that must not run to this line, and say why.",
+   "watch": [
+    {
+     "see": "If your lines miss each other by a little:",
+     "means": "Lenses bend and pencils slip.",
+     "next": "Take the longest edges and use the middle of the crossings."
+    },
+    {
+     "see": "If a roof edge runs to a point above the line:",
+     "means": "That is right if the edge climbs.",
+     "next": "Mark it with an “s” for sloping."
+    },
+    {
+     "see": "If the uprights run together:",
+     "means": "The camera was tilted up or down.",
+     "next": "Give them a third point of their own."
+    },
+    {
+     "see": "If your camera height comes out as 30 feet:",
+     "means": "The photo was perhaps taken from a window.",
+     "next": "Look at what is seen from above."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "edge": "You look straight ahead, and the paper stands upright before you. What does this edge do in the drawing? Tap one. Then tap the check mark.",
+  "edge.h": "The edge is level and goes away from you.",
+  "edge.u": "An upright edge is parallel to the paper.",
+  "edge.l": "The edge runs from left to right, parallel to the paper.",
+  "edge.s": "The edge goes away from you and also climbs or falls.",
+  "edge.w1": "The ladder rises and goes away from you at the same time.",
+  "choose.i1": "You stand in the middle of a long hallway and look at its far end. How many points do its edges run to? Tap one. Then tap the check mark.",
+  "choose.i1.why": "The far wall faces you; only the edges that go straight back run together.",
+  "choose.i2": "A box lies on a table with one corner turned toward you. Its level edges run to how many points? Tap one. Then tap the check mark.",
+  "choose.i2.why": "No face looks straight at you; the left edges run to one point, the right edges to another.",
+  "choose.i3": "Two boxes lie on one floor. Each is turned another way, and neither faces you squarely. How many points for all their level edges? Tap one. Then tap the check mark.",
+  "choose.i3.why": "Each box has two directions of its own; four directions give four points.",
+  "choose.i4": "Together the two boxes have four vanishing points. Where do those four points lie? Tap one. Then tap the check mark.",
+  "choose.i4.why": "All edges are level, and one eye looks at them, so there is one horizon line.",
+  "choose.i5": "A box is turned so that one side faces you squarely. What do the left and right edges of this side do? Tap one. Then tap the check mark.",
+  "choose.i5.why": "The side is parallel to the paper, so it keeps its form.",
+  "choose.i6": "What is wrong with this textbook line? Tap one. Then tap the check mark.",
+  "choose.i6.why": "The window lies in the wall. Its level edges run to the point of that wall.",
+  "choose.i7": "A door in a turned wall stands half open. Where does the top edge of the door run? Tap one. Then tap the check mark.",
+  "choose.i7.why": "The edge is level, so its point is on the line; its direction differs from that of the wall.",
+  "choose.i8": "A ramp climbs straight away from you on a flat street. Where is the point of its side edges? Tap one. Then tap the check mark.",
+  "choose.i8.why": "Same direction on the map, but climbing: so the point moves up.",
+  "choose.i9": "You squat to draw the street. What happens to the horizon line on the houses? Tap one. Then tap the check mark.",
+  "choose.i9.why": "It lies at the height of your eyes, and they are lower now.",
+  "choose.i10": "People of your height stand on a flat beach, near and far. Your eyes are at the height of theirs. Where are their eyes in the drawing? Tap one. Then tap the check mark.",
+  "choose.i10.why": "Whatever is as high as your eyes falls on the line, at every distance; only the feet move.",
+  "choose.i11": "Many people stand on a flat beach, and most have their eyes on the horizon line. One person has the eyes far below it. What follows? Tap one. Then tap the check mark.",
+  "choose.i11.why": "Distance does not move the eyes off the line; only height does.",
+  "choose.i12": "What is wrong here? Tap one. Then tap the check mark.",
+  "choose.i12.why": "Level edges have their points at one height, that of the eye.",
+  "choose.i13": "Your eye is 30 cm from the paper. A box is turned by half a right angle. How far apart are its two points? Tap one. Then tap the check mark.",
+  "choose.i13.why": "Each point lies 30 cm from the middle, one to the left and one to the right.",
+  "choose.i14": "Your eye is 30 cm from the paper. A box is turned a little, 30 degrees one way and 60 the other. Where are its points? Tap one. Then tap the check mark.",
+  "choose.i14.why": "They are not equally far away unless the box is turned exactly halfway.",
+  "choose.i15": "Both points were drawn only 10 cm apart, and the box looks wildly stretched. For which eye would it look right? Tap one. Then tap the check mark.",
+  "choose.i15.why": "The drawing is right for a very near eye; nobody looks from there, so set the points farther apart.",
+  "choose.i16": "The box is turned little by little until one side faces you squarely. What happens to the second point? Tap one. Then tap the check mark.",
+  "choose.i16.why": "At last its edges are parallel to the paper and have no point: two points have become one.",
+  "choose.i17": "Which scene is no case for one point only? Tap one. Then tap the check mark.",
+  "choose.i17.why": "Both streets run away from the corner, each to its own point.",
+  "choose.i18": "An old scroll shows a house whose slanting edges stay parallel and never meet. What is the best remark? Tap one. Then tap the check mark.",
+  "choose.i18.why": "Parallel slanting edges have been used on purpose for centuries; near and far things keep their size, which suits a long scroll.",
+  "choose.i19": "Which edges of a box have no point, whether you use one point or two? Tap one. Then tap the check mark.",
+  "choose.i19.why": "As long as the paper stands upright, the uprights are parallel to it.",
+  "choose.i20": "You tilt your head and paper back to draw a tower from its foot. What changes for the uprights? Tap one. Then tap the check mark.",
+  "choose.i20.why": "They are no longer parallel to the paper; a third point appears.",
+  "choose.i21": "What is wrong with this reason? Tap one. Then tap the check mark.",
+  "choose.i21.why": "On the ground they keep their distance; in the view the gap gets smaller and smaller.",
+  "choose.i22": "A box faces you squarely. It is lifted straight up above your eyes. Where is its vanishing point now? Tap one. Then tap the check mark.",
+  "choose.i22.why": "Its edges are still level and run back; only the box has moved, not your eyes.",
+  "choose.i23": "The box hangs above the horizon line. Which side of it do you see besides the front? Tap one. Then tap the check mark.",
+  "choose.i23.why": "It is higher than your eyes, so you look at it from below.",
+  "choose.i24": "A square table faces you, and a square rug lies turned on the floor. How many points do you need for both? Tap one. Then tap the check mark.",
+  "choose.i24.why": "One for the table edges that run back, and two for the rug."
+ }
+}

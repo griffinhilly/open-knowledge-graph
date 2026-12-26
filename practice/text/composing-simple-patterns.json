@@ -25,6 +25,10 @@
   "does-not-add-up": {
    "means": "The rhythm keeps both rules but has five beats. Your child may have counted sounds and not beats.",
    "next": "Write 2 over each long one and 1 over the others."
+  },
+  "misses-the-new-start": {
+   "means": "Your child may not have compared the beginnings.",
+   "next": "Ask, \"Is the first sound the same?\""
   }
  },
  "tasks": {

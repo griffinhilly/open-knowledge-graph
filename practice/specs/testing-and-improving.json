@@ -91,6 +91,11 @@
    "looks": "trusts a single try",
    "suggests": "the first result is exciting",
    "next": "ask: would it come out the same again?"
+  },
+  "clear-changes-missed": {
+   "looks": "takes several clear changes for a wish",
+   "suggests": "there is a lot in it, so your child may not see that each change is clear",
+   "next": "ask: could you do this now? How many changes is it?"
   }
  },
  "lines": {
@@ -238,7 +243,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -246,7 +251,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -254,7 +259,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -262,7 +267,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -270,7 +275,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -278,7 +283,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -286,7 +291,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -294,7 +299,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -302,7 +307,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -310,7 +315,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -318,7 +323,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
@@ -326,7 +331,7 @@
       "g": "m",
       "e": {
        "o": "changes-too-much",
-       "v": "one-change-missed"
+       "v": "clear-changes-missed"
       }
      },
      {
